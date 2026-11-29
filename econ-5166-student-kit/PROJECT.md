@@ -11,7 +11,7 @@
 | Remote repository | `origin`：https://github.com/chester931225/DSSI2026-group-2.git （2026-11-25 本機設定唯讀核對；不等於已核對遠端提交狀態）。 |
 | Target branch | 本機目前為 `main`，追蹤 `origin/main`；本次不變更分支或同步。 |
 | Setup status | Git 根目錄為 `DSSI2026-group-2/`；研究工作包根目錄為其下 `econ-5166-student-kit/`，含 `AGENTS.md` 與 `templates/`。依學生 Unit 0.3 指示維持現有結構；下列研究路徑均相對於工作包根目錄。 |
-| Last push verification | 遠端推送狀態待核對；本機與快取的遠端追蹤紀錄不能證明即時推送狀態。本次僅核對本機 Git 設定，不執行 fetch、pull／sync 或其他 Git 寫入。 |
+| Last push verification | 2026-11-29學生於Unit3.1指示確認Chapter0–2已GitHub Push；本機HEAD及快取origin/main均為`931377e4ee25503cc298d90557baeb622bc161c6`（完成 Chapter 2 資料工程與正式分析資料交付），起始main／工作區乾淨。Push完成為學生回報，不是本次獨立遠端驗證，也不代表教師／團隊驗收、歷史證據散布權或跨電腦重現已通過。未fetch／pull／sync或Git寫入。 |
 
 ## Research Question
 
@@ -53,6 +53,7 @@
 - K-means 為主要候選；Hierarchical Clustering（Ward）為替代及穩健性方法。PCA 視特徵相關性及研究需求決定，不強制使用。
 - 候選主分析：合併兩年各項事故分子與有效分母後重算比例，不直接平均兩年比例；保留 village-year 基礎資料以支援分年比較。兩年合併規格的觀察單位是里，不將同里兩年當作獨立社區。
 - 候選跨年驗證：所有前處理參數及分群中心僅以 2024 擬合，再指派 2025 群組；Ward 的跨年比較方式須另行規劃，不能假定與 K-means 相同。
+- Unit3.1現行路線區分：Route A可依2024–2025 S0 Pooled規劃描述性分群，不宣稱樣本外預測；Route B的特徵／低樣本政策資料驅動選擇、平滑／缺失參數、Scaler、PCA、群數／超參數及中心只能用2024擬合，再固定套用2025。前期及本次已接觸兩年，2025不是完全未見測試集；不能把2025或Pooled診斷回饋Route B規格後仍稱未受影響驗證。本次未擬合。
 - 群數、低樣本門檻、比例平滑、尺度與特徵權重、最終特徵及模型均待 EDA 後審查。零事故里不把所有組成比例設為 0；低樣本里不自行刪除。
 - 若群組不穩定或難以解釋，據實呈現，不強行建立分群結論。RQ6 的預測目標、時點及防洩漏設計尚未決定。
 
@@ -126,6 +127,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | Unit 2.5 Dataset B2 Urban Planning Processing | 謝子詮（DE）：分類版本化、幾何工程、不確定範圍及正式交付 | 詹明翰（DA）：observed／條件式區間、補充用途及品質限制驗收 | 曾翊涵（PM）：規範、進度與交付完整性 | [處理Notebook](data/code/prepare_taipei_dataset_b2.ipynb)、[helper](data/code/unit25_zoning_support.py)、一份B2及schema／獨立說明、v2 crosswalk及schema／獨立說明；完整版本見下方交接與Data Artifacts | Codex協助本地執行及技術驗證；共同作者保留三人，成員實際修改、DE交付確認及DA／PM驗收待據實記錄，預定職務不等於已完成貢獻。 |
 | Unit 2.6 Dataset B3 Transportation Infrastructure Processing | 謝子詮（DE）：交通來源、CRS、點線面工程、品質及正式交付 | 詹明翰（DA）：操作型定義、外部比較用途及分析品質驗收 | 曾翊涵（PM）：範圍、規範、進度與交付完整性 | [處理Notebook](data/code/prepare_taipei_dataset_b3.ipynb)、[helper](data/code/unit26_transportation_support.py)、[B3](data/processed/taipei_dataset_b3.csv)及[schema](data/processed/taipei_dataset_b3_schema.json)／[獨立說明](data/processed/taipei_dataset_b3_documentation.ipynb)；Readiness Matrix及道路分類嵌入schema | Codex協助本地執行及技術驗證；共同作者維持三人，成員實際修改、DE交付確認、DA驗收及PM審查待據實記錄，不由預定職務推定完成貢獻。 |
 | Unit 2.7 Final Analytical Dataset Integration & Validation | 謝子詮（DE）：正式整合、主鍵／schema、品質、可重現性及資料交付 | 詹明翰（DA）：候選特徵、外部環境／負擔、敏感度與分析需求驗收 | 曾翊涵（PM）：規範、版本、交付完整性與Chapter2結束條件 | [主處理](data/code/prepare_taipei_final_analytical_datasets.ipynb)、[helper](data/code/unit27_integration_support.py)、[Annual](data/processed/taipei_final_analytical_annual.csv)／[Pooled](data/processed/taipei_final_analytical_pooled.csv)及各schema／獨立說明、[Feature Registry](data/processed/taipei_feature_registry.json)及[獨立說明](data/processed/taipei_feature_registry_documentation.ipynb)；完整17項Chapter2資料交付見Registry | Codex協助完成本地處理與技術驗證；三位共同作者保留，成員實際修改、DE交付確認、DA驗收及PM審查待完成，不由職務推定已完成貢獻。 |
+| Unit 3.1 Analytical Dataset Audit | 詹明翰（DA）：樣本定義、特徵角色、分母／缺失、描述性資格及方法規劃 | 謝子詮（DE）：資料契約、分子分母、品質及上游限制確認 | 曾翊涵（PM）：研究範圍、規範、版本、交付及審查 | [稽核Notebook](finding/taipei_analytical_dataset_audit.ipynb)、[必要helper](finding/taipei_analytical_dataset_audit_support.py)、[完整診斷表](finding/assets/taipei_analytical_dataset_audit/audit_tables.json)、七圖及[Completion Report](report/taipei-analytical-dataset-audit-completion.md) | 預定分工；Codex協助本地執行，三位共同作者保留。成員實際工作、人工驗收及本次Git提交待據實補錄，不以職務推定完成。 |
+| Unit 3.2 Univariate Distribution Analysis | 詹明翰（DA）統計分析及方法建議 | 謝子詮（DE）定義、分母及品質 | 曾翊涵（PM）範圍、規範及審查 | [Notebook](finding/taipei_univariate_distribution_analysis.ipynb) 與[完整報告](report/taipei-univariate-distribution-completion.md) | Codex 協助本地編寫、執行及驗證。共同作者維持三人，個別實際工作及人工驗收待確認。 |
 
 ## Student Preferences
 
@@ -150,8 +153,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Chapter2本地技術完成；2026-11-27交付修訂完成來源證據manifest及缺ZIP隔離存取驗證。五項Final CSV／schema／Registry可供Analysis-ready使用；只有五項輸出時使用獨立Analysis-only工具，完整上游重現仍要求113項原依賴及原證據ZIP。S0 pooled及A1/A2仍為候選，未選最終特徵／樣本／低分母規則。DE交付確認、DA驗收、PM審查及本人Git提交待完成；Chapter3未開始。 |
-| Assignment constraints | 本次僅Chapter2交付文件與唯讀存取驗證；原證據ZIP留原路徑、保留bytes及固定hash，暫不提交GitHub、不上傳或向他人散布。新增manifest不取代原件或既有依賴；不改既有raw／CSV／schema／Registry／Notebook／helper或expected hash，不重跑處理／GIS／模型。三份資料說明僅在ignored temp副本測試；Git／LFS／ignore／attributes及環境設定未變，學生自行提交。完成停止，等待審查，不開始Chapter3。 |
+| Current task / target variables | Chapter 3 的 Unit 3.2 已完成本地描述性分析。Unit 3.1 技術報告據學生指示已審查，其成果尚無本機 Git 提交。主樣本 S0 Pooled 456 里，A1／A2、嚴格路口、分母門檻及外部變數已完成分布診斷。Unit 3.2 等待人工審查與提交。 |
+| Assignment constraints | Mode A 使用兩份固定 Final CSV、兩份 schema 及 Feature Registry。Mode B 原件、113 項依賴及授權限制依既有規則。本單元範圍為單變量描述、配對差與診斷性子樣本比較。Route B 所有資料驅動設定限 2024，本次僅描述 2025 及 Pooled。正式門檻、前處理、特徵、分群規格與後續 Unit 待審查。 |
 
 ### Known Data Issues and Verification Status
 
@@ -172,7 +175,7 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 ### Project Roadmap and Sequential Handoff
 
-PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter2／Unit2.1–2.7本地正式資料處理及整合完成，人工驗收另記；保留舊交接當時狀態，不將全部資料無條件通過。停止Unit2.7等待學生、DE／DA／PM審查，Chapter3未開始；B2／B3不足不阻核心事故＋B1，糖廍正常納入，環境及C負擔不自動入A主分群。
+PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter0–2技術完成，學生於2026-11-29回報已Push；本機931377e基準存在。舊交接與各Unit歷史提交／驗收字樣保留當時狀態，不因本次Push回報改寫人工驗收紀錄。Chapter3正式開始且3.1本地完成，等待DA／DE／PM審查，不自動進3.2；B2／B3不足不阻核心事故＋B1，糖廍正常納入，環境及C負擔不自動入A主分群。
 
 | Chapter / Unit | 狀態 | 研究範圍與條件 |
 | --- | --- | --- |
@@ -190,7 +193,7 @@ PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter2／U
 | Chapter 1 / Unit 1.5 Geometry & Zoning Validation | 已依Unit 1.6指示審查通過；Git提交仍由學生自行處理 | [驗證Notebook](data/code/taipei_urban_planning_geometry_validation.ipynb)、[分類crosswalk說明](data/processed/urban_zoning_crosswalk_documentation.ipynb)、[分類來源說明](data/raw/unit15_zoning_classification_evidence_documentation.ipynb)原檔保留；linework優先、296鍵／13類、方案B及例外待確認政策已採用，不代表所有幾何／B2已無條件通過。 |
 | Chapter 1 / Unit 1.6 Data Integration Review | 本地完成；待學生驗收及PM審查，未自行提交 | [Notebook](data/code/taipei_data_integration_readiness.ipynb)15 code cells／六圖，兩CRS結果相同但datum未認證，143修復105算法一致候選／38待審，456里品質及912／456整合通過。B2僅部分就緒，其餘可依明示假設進正式處理。 |
 | Chapter 1 / Unit 1.7 Supplementary Data Validation | 本地技術完成；人工驗收待完成 | 12新來源、九家族raw說明＋證據文件、兩主驗證、歷史界／跨來源／B3診斷及其候選限制保留，未重跑。 |
-| Chapter 2 Data Processing | Unit2.1–2.7本地技術完成；人工交付／驗收待完成 | 正式事故、固定里／歸里、A／C、B1、補充B2、分項B3及Final Annual／Pooled／Feature Registry均已保存驗證。DA可直接用正式檔啟動後續稽核，不必重跑Chapter1／2；尚未選正式模型特徵、樣本或低分母規則，不代表人工驗收或Git提交完成。 |
+| Chapter 2 Data Processing | 技術完成；本機931377e已核對，學生回報已Push；人工驗收仍待完成 | 17項正式交付及五項Final版本保留。Mode A直接分析；Mode B原件與113項依賴限制不變。學生Push回報不代表教師／團隊驗收、歷史證據散布許可或跨機器驗證完成。 |
 | Chapter 2 / Unit 2.1 Standardized Accident Data | 正式CSV及兩Notebook已完成本地驗證；待學生審查 | 45,130列、191欄，一份事故資料及schema；保留全部第一當事人候選、原欄／NA／品質與來源追溯，不提前歸里。 |
 | Chapter 2 / Unit 2.2 Village Base Data & Accident Spatial Assignment | 兩份正式資料及三Notebook已完成本地驗證；人工驗收待完成 | 456×41里基礎及45,130×91事故配對、四規格、兩schema、獨立說明與helper；未建立正式A／B／C，停止等待學生審查。 |
 | Chapter 2 / Unit 2.3 Dataset A & C Feature Engineering | 四份資料與五Notebook本地驗證完成；人工驗收待完成 | A年度3648×128、合併1824×127；C年度3648×80、合併1824×79；各四規格完整里骨架、獨立分母／NA／R20與密度。未建B或模型，停止等待學生審查。 |
@@ -198,7 +201,9 @@ PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter2／U
 | Chapter 2 / Unit 2.5 Dataset B2 Urban Planning Processing | 一份B2、分類支援v2及三Notebook本地驗證完成；人工驗收待完成 | 456×127 B2、296×21 v2 crosswalk，兩schema及獨立說明；五observed／條件式區間、Q聯集、品質／數值殘差與同政策分類比較，全部456里保留，不建B3或最終整合。 |
 | Chapter 2 / Unit 2.6 Dataset B3 Transportation Infrastructure Processing | 一份B3及兩Notebook本地驗證完成；人工驗收待完成 | 456×113 B3、schema／獨立說明及必要helper；七候選及敏感度，精確線／面／點處理與原固定面積，逐特徵readiness，全部456里保留；未建最終整合或模型。 |
 | Chapter 2 / Unit 2.7 Final Analytical Dataset Integration & Validation | Final兩表／schema／Registry及四Notebook本地驗證完成；人工驗收待完成 | Annual3648×490、Pooled1824×490、494欄Registry，完整四規格／固定456里；來源逐值／dtype／NA與五輸出重現通過，新增人口品質註記，原GIS微量超界保留；停止等待DE交付確認、DA驗收及PM審查。 |
-| Chapter 3 Exploratory Data Analysis | 待執行 | 沿既有事故時空、樣本／涵蓋、特徵分布、缺失／極端值／相關性及前處理研究範圍；Unit2.7只提出3.1–3.7交接順序建議，最終單元規格待學生另行審查，未開始執行。 |
+| Chapter 3 Exploratory Data Analysis | Unit 3.1 學生端技術審查完成，Unit 3.2 本地完成 | 單變量分布、邊界與分母診斷已交付。Unit 3.3 待另行授權。 |
+| Chapter 3 / Unit 3.1 Analytical Dataset Audit | 本地技術完成，學生端已審查報告，Git 待提交 | 本次核對 Notebook、helper 及 audit_tables 三項 SHA 吻合。起始 HEAD 與快取 origin/main 為 Chapter 2 基準 931377e，Unit 3.1 正式成果尚未追蹤。 |
+| Chapter 3 / Unit 3.2 Univariate Distribution Analysis | 本地技術完成，審查及 Git 待辦 | 五項固定輸入通過。十比例、分母分組、門檻、年度／規格、B1／B2／B3／C 的描述統計與 14 張圖已產生，主要數值獨立核對一致。 |
 | Chapter 4 Accident Pattern Segmentation | 待執行 | 模型與群數比較、穩定性、Cluster Profiling、GIS 群組地圖及跨年驗證；不預設必有穩定分群。 |
 | Chapter 5 Urban Environmental Analysis（D 原版） | 主要設計；待執行 | 人口與可用都市環境比較、統計分析、效果量、穩健性、社會意義及政策意涵；不作因果推論。 |
 | Chapter 6 Urban Environment Segmentation | 有條件；尚未決定執行 | Dataset B 資料品質、特徵適切性及分群可解釋性評估通過後再決定。 |
@@ -668,6 +673,28 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 - **Git blob與本機bytes的補充核對**：47項tracked依賴本機均維持原固定SHA；HEAD中30項blob直接吻合、OSM另1項LFS pointer OID吻合（不代表遠端LFS可取回）。其餘16項為15份Notebook及114年原始事故CSV，HEAD保存LF、本機固定版本為CRLF；16項均已在記憶體驗證僅LF→CRLF即可精確還原expected hash，未改檔或hash。因而不能全面套`-text`到這16項，否則新checkout可能取得與既有依賴不同的bytes；上述逐路徑`text eol=crlf`建議保留它們既有工作區版本，其餘規則依實際bytes。此為唯讀比對及方案，不是已套用或已跨機器驗證。
 - **教師及團隊待確認**：已讀AGENTS／FINDING-RULES／README及context／資料交接skills要求精確版本、來源可追溯及學生自行Git提交；未找到明文要求此完整ZIP必須上GitHub或每份Notebook僅靠repo獨立重現，不能據此推定教師已批准排除。README另列尚未完整核對的原課程交付規範，外部要求及本交付模式仍請PM向教師確認；不自行降低要求。歷史三證據包另審、受限原件取得／保存權、DE交付、DA人工驗收、PM規範審查、學生Git／跨機器與LFS驗證均待完成。具Mode A本地技術條件；整體授權／正式提交與Mode B跨機器重現尚未通過驗收。完成停止，不開始Chapter3。
 
+### Unit 3.1 Analytical Dataset Audit Handoff — 2026-11-29
+
+- **交付及執行**：[正式Notebook](finding/taipei_analytical_dataset_audit.ipynb)沿用stat-analysis範本Background欄位、packages、讀入前10列、使用變數摘要及actual analysis順序；[必要分析helper](finding/taipei_analytical_dataset_audit_support.py)、[24份完整診斷表JSON](finding/assets/taipei_analytical_dataset_audit/audit_tables.json)、同目錄七張PNG及[40項Completion Report](report/taipei-analytical-dataset-audit-completion.md)。JSON為本Unit描述性結果，不是新Final資料或永久排除清單。預定DA詹明翰主責、DE謝子詮協作、PM曾翊涵審查；共同作者維持三人，實際Codex協助，成員工作及人工驗收待據實記錄。
+- **版本及模式**：起始main／HEAD與快取origin/main同為931377e4ee25503cc298d90557baeb622bc161c6、工作區乾淨；Chapter2 Push為學生回報，不作即時遠端認證。既有validator通過五項SHA、Annual3648×490／Pooled1824×490、nullable型態與主鍵、494欄聯集；只讀Mode A，不要求證據ZIP、不重驗113項、不重跑上游。原件授權及Mode B限制全部保留。
+- **骨架與比例**：12組specification×period各456里／12區，事故總數S0為21920／22292／44212，S1為22351／22732／45083，S2為21931／22302／44233，S3為22350／22730／45080。45130候選為固定Registry的既有上游metadata核對，不是本次事故層重驗。十比例（A2九＋嚴格路口）54,720列逐列計數／coverage／NA／0–1核對，rtol1e-12、atol1e-14；四種計數pooled逐里等於年度加總，不能平均年度比例。
+- **有效樣本與缺失**：S0 Pooled／2024的A1／A2全有效456里，2025為455里，公館2025零觀測與比例NA保留；十比例有效分母各自統計，並保留原始missing_count，不把缺失當False。觀測零、零分母、無路寬標註、地理不適用、B2不完整辨識及Blocked分開，不用490欄總缺失率判定分群品質。
+- **候選門檻**：432組specification／period／A1-A2／三定義／0-50門檻診斷及5184列行政區明細均保存；A_count_only、A_count_valid與B_min_denominator分開，B不忽略NA。S0 Pooled事故門檻5／10／20／30／50保留453／450／434／404／333里、44203／44185／43939／43211／40367起；A1／A2最小有效分母於本合併期同結果，不代表兩特徵組等價。≥50保留73.03%里與91.30%事故，僅描述涵蓋權衡。
+- **代表性與跨年**：S0 Pooled／A1最小分母≥50各區保留率中山95.24%、北投57.14%、士林58.82%等；排除組固定面積mean1.0583km²但median0.1880km²，保留組mean0.4155／median0.2119，顯示分布尾端不能由均數概括。人口密度保留／排除中位數約25689.91／31054.30，不能將少事故當低人口密度或暴露代理。S0／A1最小分母≥20跨年兩年皆符356、僅2024為18、僅2025為17、皆不符65，變動35/456；≥50為147／13／28／268。完整S0/S1、A1/A2及各定義72組四類合計均456；未建正式train/test。
+- **外部與特殊里**：糖廍依既定接受政策正常納入、不再查碼或做糖廍排除敏感度；龍福／幸福人口註記保留、不推論原因。B1三核心可讀，非交通暴露；B2五observed連I/A、Q/A與條件式上下界補充使用（非信賴區間），湖田I=0不當完整分區不存在。B3道路優先、號誌／行穿／路寬有條件、MRT2026當期補充，平等／湖山／湖田三里無路寬樣本不刪A骨架。C九個burden_outcome與分母／品質／R20分開，中性死亡欄命名不改，固定／歷史及累計／平均年度密度不混用，C不入主要分群。
+- **方法路線與Finding**：Route A pooled描述性分群可依pooled診斷規劃；Route B所有資料驅動規格／參數只用2024擬合，2025固定套用。兩年度已接觸，不能稱2025完全未見；不能把本次2025／pooled診斷回饋Route B選擇後仍稱未受影響驗證。只產生data validation／sample diagnostic／methodological evidence，沒有新增正式Research Finding；門檻涵蓋差異可供學生審查為候選方法觀察，非都市環境因果結論。
+- **重現、保護及停止**：正式Notebook19 code cells／7個PNG；第二獨立乾淨kernel重跑並額外以獨立NumPy計算核對全部432種資格政策，24份表完整數值一致；不要求Notebook bytes相同。圖例已移至圖外並檢查實際圖。既有Chapter0–2與raw不寫入、不改expected hash／環境／Git設定。原有未完成人工驗收、教師要求、歷史證據授權與跨電腦／LFS事項仍待確認；本次成果待學生自行commit／push。Unit3.2優先檢查候選特徵單變量分布、零值與有效分母；3.4處理詳細空間、3.5審查低樣本政策，最終A1/A2／門檻／平滑／模型尚未選定。具進3.2本地技術條件，完成停止等待學生審查，不自動執行。
+
+### Unit 3.2 Univariate Distribution Analysis Handoff — 2026-11-29
+
+- Unit 3.1 Completion Report 的學生端審查依本次指示記錄，Notebook、helper 及診斷表三項版本與交接 SHA 吻合。起始 main／HEAD 及本機快取 origin/main 為 931377e。Unit 3.1 正式成果仍待本地提交。Chapter 2 Push 依學生回報，教師、團隊及跨機器驗收、歷史證據散布權及 Mode B 原件存取依既有待辦。
+- Unit 3.2 採 Mode A。Final Annual／Pooled、兩份 schema、Feature Registry 五項輸入沿用 Data Artifacts 中的 SHA-256，由 Analysis-ready validator 核對。DA 詹明翰主責、DE 謝子詮協作、PM 曾翊涵審查為預定分工，實際由 Codex 協助。三位共同作者保留，個別貢獻與人工審查待確認。
+- S0 Pooled 456 里的十比例以各自分母分析。路口及附近：比例離散最大（SD 0.1235），深夜：比例最小（SD 0.0507）。追撞事故加權較里等權高 1.90 個百分點。寬鬆減嚴格路口逐里差值的中位數為 17.80 個百分點。多人受傷零 2 里、精確一 1 里，精確一來自分母 1 的公館里。
+- 36 種候選資格與 3.1 完全吻合。A2 最小有效分母 ≥50 時，保留 333 里、40,367 起事故，多人受傷 SD 由 0.0850 為 0.0667。固定及各門檻重算的 IQR 旗標分開。2024／2025 各項全部有效 456／455 里，共同有效 455 里。S0–S3 合併分布及逐里差值分開比較。
+- B1 設籍人口只供外部比較，龍福／幸福保留註記。B2 工業觀測零 424 里，搭配 I/A、Q/A 及條件式範圍。B3 路寬 3 里 NA，MRT 為 2026 補充。C 原死亡與 2–30 日死亡欄分別解讀，保留有效分母、R20 政策及結構不適用。
+- [正式 Notebook](finding/taipei_univariate_distribution_analysis.ipynb) 由 DSSI Urban Crash 乾淨核心執行並保留 14 圖。[分布表](finding/assets/taipei_univariate_distribution_analysis/distribution_tables.json) SHA-256 為 `c31f8dd0cd57362032ca1ca0663bdcfb697dc58152339d43c8453c91a592f225`。獨立 csv／NumPy／SciPy 程序重算主要分布、加權、門檻、年度與規格差通過。[完整 Completion Report](report/taipei-univariate-distribution-completion.md) 含 37 項交付說明。
+- 原尺度、StandardScaler、RobustScaler、有界轉換、適當 B／C 變數的 log、平滑、低分母、極端值及區塊權重均為待評估方法。Route A 使用 Pooled 作描述，Route B 未來只由 2024 資料選擇設定，並揭露既有 2025 接觸。Unit 3.3 優先研究共同分母、定義套疊及 A2 與 C 的來源重疊。完成本單元後等待學生審查。
+
 ## Historical Research Context
 
 以下保留原夜間事故研究問題與當時的工作焦點原文，**僅為歷史研究階段**；其中「目前」「下一步」「必要範圍」指原記錄時間，不是新案的工作指令。原 Team／AI Agent Context 中的「本次對話」亦指當時紀錄，不用來推定本次學生身分、模型或貢獻歸屬。
@@ -794,6 +821,8 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 
 | Name | Contribution | Commit reference |
 | --- | --- | --- |
+| 待人工驗收後記錄 | 2026-11-29 Unit 3.2 由 Codex 協助建立並執行[單變量 Notebook](finding/taipei_univariate_distribution_analysis.ipynb)，產生分布表及 14 圖，獨立核對主要數值並完成[交付報告](report/taipei-univariate-distribution-completion.md)。成員個別實際工作與審查待確認。 | 待提交（貢獻紀錄未完成） |
+| 待成員實際執行／驗收後記錄 | 2026-11-29 Unit3.1：Codex協助完成[分析稽核Notebook](finding/taipei_analytical_dataset_audit.ipynb)、[helper](finding/taipei_analytical_dataset_audit_support.py)、24份診斷表／七圖與[Completion Report](report/taipei-analytical-dataset-audit-completion.md)，核對五輸出、比例與候選資格，兩次乾淨kernel重現，更新PROJECT現行脈絡。預定DA詹明翰、DE謝子詮、PM曾翊涵的實際工作／人工審查未推定，不因Chapter2 Push回報填寫本次貢獻或回改既有共同作者。 | 待提交（貢獻紀錄未完成；成員實際工作／人工驗收待完成） |
 | 待成員實際執行／驗收後記錄 | 2026-11-27 Chapter2交付修訂：Codex協助建立[14成員事實性manifest](data/raw/unit17_supplementary_source_evidence_manifest.json)及[來源清單說明](data/raw/unit17_supplementary_source_evidence_manifest_documentation.ipynb)、[Analysis-only工具](data/code/validate_taipei_analysis_ready.py)，完成兩種缺ZIP隔離情境、三說明成功／缺直接依賴失敗紀錄、113項固定依賴與47 tracked來源核對、有限散布檢查、75項pending及100條attributes建議，更新PROJECT政策與索引。預定PM曾翊涵／DE謝子詮／DA詹明翰的實際工作、交付確認及人工驗收未推定；原件及既有成果不改，未開始Chapter3、未代作Git寫入。 | 待提交（貢獻紀錄未完成；成員實際工作、DE交付／DA驗收／PM審查待完成） |
 | 待確認 | 評估同儕對類別變數與 PCA 的建議，核對夜間樣本類別數並局部修訂 [Project Proposal](report/taipei-nighttime-unlit-crash-proposal.md) 的方法與限制；實際負責成員待確認。 | 待提交（貢獻紀錄未完成） |
 | 謝子詮 | 提供 [臺北市 114 年死傷交通事故原始資料](data/raw/114年-臺北市死傷交通事故明細.csv)與[事故對照表](data/raw/事故對照表.pdf)，並建立及核對 [原始資料說明 Notebook](data/raw/taipei_2025_casualty_crashes_documentation.ipynb)。 | 待提交（貢獻紀錄未完成） |
