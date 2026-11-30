@@ -1,0 +1,49 @@
+{
+  "gate": {
+    "technical_ready": true,
+    "protocol_approved": true,
+    "chapter4_execution_authorized": true,
+    "authorized_unit": "4.1",
+    "full_upstream_reproduction_verified": false,
+    "approval_id": "student-review-2026-11-30-unit-4.1",
+    "approved_sha256": "51f86e6c3d072ae3fcc1a379712ac028902ace1f9248dc7debaccc0934f818bd",
+    "parent_readiness": {
+      "technical_ready": true,
+      "protocol_approved": false,
+      "chapter4_execution_authorized": false,
+      "full_upstream_reproduction_verified": false,
+      "mode": "Mode A + fixed spatial research inputs",
+      "protocol_approval_status": "pending_student_approval",
+      "verified_chapter2_files": 5,
+      "verified_handoff_files": 29,
+      "matrices": 80,
+      "parameters": 45,
+      "frozen_transforms": 18,
+      "protocol_sha256": "87be1d5f0205a21d722a9dd39ea44ee00998f3c621736fc4959830ac504abd6b",
+      "route_b_2024_frozen_sha256": "255776ea972b4bd1ec1285813ee4a6c196b56deaf53d4fc0ef616073237da3f5"
+    }
+  },
+  "negative_tests": [
+    {
+      "case": "missing_approval",
+      "unit": "4.1",
+      "authorized": false,
+      "reason_matches": "Missing student approval record",
+      "passed": true
+    },
+    {
+      "case": "approved_protocol_sha_mismatch",
+      "unit": "4.1",
+      "authorized": false,
+      "reason_matches": "SHA-256 mismatch",
+      "passed": true
+    },
+    {
+      "case": "unauthorized_4.2",
+      "unit": "4.2",
+      "authorized": false,
+      "reason_matches": "unauthorized Unit 4.2",
+      "passed": true
+    }
+  ]
+}

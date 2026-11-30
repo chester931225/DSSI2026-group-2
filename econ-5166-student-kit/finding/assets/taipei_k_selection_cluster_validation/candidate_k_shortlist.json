@@ -1,0 +1,462 @@
+{
+  "policy": "Report the K=1–8 perpendicular chord heuristic on normalized inertia and inspect adjacent gains. Retain contrasting candidates for stability using silhouette/CH/DB, parsimony, adjacent gain, group size, denominator quality and profiles; no composite score or hard exclusion thresholds.",
+  "pipelines": {
+    "B-M03": {
+      "route": "B",
+      "period": "2024",
+      "candidate_id": "M03",
+      "best": {
+        "silhouette": 6,
+        "CH": 2,
+        "DB": 8
+      },
+      "elbow_heuristic": 4,
+      "shortlist": [
+        {
+          "k": 2,
+          "model_id": "B-M03-K2",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "CH"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.1197490763880302
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.043859649122807015,
+            "minimum_cluster_size": 223,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            233,
+            223
+          ],
+          "max_cluster_lt10_share": 0.06437768240343347,
+          "max_cluster_lt10_n": 15,
+          "max_cluster_lt10_group_n": 233,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.05099951375511162,
+            "Location": 0.05259233317911238,
+            "Collision": 0.04624543263024938
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 6,
+          "model_id": "B-M03-K6",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "silhouette"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.036196723587090376
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "CH",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.06578947368421052,
+            "minimum_cluster_size": 62,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            85,
+            63,
+            63,
+            103,
+            62,
+            80
+          ],
+          "max_cluster_lt10_share": 0.07766990291262135,
+          "max_cluster_lt10_n": 8,
+          "max_cluster_lt10_group_n": 103,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.1308397157618805,
+            "Location": 0.18814614930849566,
+            "Collision": 0.1320985826402735
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 8,
+          "model_id": "B-M03-K8",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "DB"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.023963727783785072
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "CH"
+            ],
+            "negative_silhouette_share": 0.13157894736842105,
+            "minimum_cluster_size": 36,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            36,
+            87,
+            55,
+            61,
+            44,
+            71,
+            50,
+            52
+          ],
+          "max_cluster_lt10_share": 0.1388888888888889,
+          "max_cluster_lt10_n": 5,
+          "max_cluster_lt10_group_n": 36,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.16627511199040237,
+            "Location": 0.20180694347096917,
+            "Collision": 0.17587095939112207
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        }
+      ],
+      "criterion_disagreement": true,
+      "limits": "Internal descriptive evidence only. No final K, final pipeline, or natural cluster claim."
+    },
+    "B-M04": {
+      "route": "B",
+      "period": "2024",
+      "candidate_id": "M04",
+      "best": {
+        "silhouette": 2,
+        "CH": 2,
+        "DB": 2
+      },
+      "elbow_heuristic": 3,
+      "shortlist": [
+        {
+          "k": 2,
+          "model_id": "B-M04-K2",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "silhouette",
+              "CH",
+              "DB"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.21946599200299266
+          },
+          "contrary": {
+            "metrics_favor_other_k": [],
+            "negative_silhouette_share": 0.008771929824561403,
+            "minimum_cluster_size": 186,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            186,
+            270
+          ],
+          "max_cluster_lt10_share": 0.06989247311827956,
+          "max_cluster_lt10_n": 13,
+          "max_cluster_lt10_group_n": 186,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.01034172769267221,
+            "Location": 0.2049823399144161,
+            "Collision": 0.035971697338922894
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 3,
+          "model_id": "B-M04-K3",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [],
+            "chord_candidate": true,
+            "marginal_drop_from_previous_K1_scaled": 0.07296946593070007
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "CH",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.06140350877192982,
+            "minimum_cluster_size": 135,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            178,
+            135,
+            143
+          ],
+          "max_cluster_lt10_share": 0.07407407407407407,
+          "max_cluster_lt10_n": 10,
+          "max_cluster_lt10_group_n": 135,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.023355038036634985,
+            "Location": 0.2488238273485387,
+            "Collision": 0.08337489189590468
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        }
+      ],
+      "criterion_disagreement": false,
+      "limits": "Internal descriptive evidence only. No final K, final pipeline, or natural cluster claim."
+    },
+    "A-M03": {
+      "route": "A",
+      "period": "Pooled",
+      "candidate_id": "M03",
+      "best": {
+        "silhouette": 2,
+        "CH": 2,
+        "DB": 8
+      },
+      "elbow_heuristic": 3,
+      "shortlist": [
+        {
+          "k": 2,
+          "model_id": "A-M03-K2",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "silhouette",
+              "CH"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.13242687837784664
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "DB"
+            ],
+            "negative_silhouette_share": 0.03728070175438596,
+            "minimum_cluster_size": 211,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            211,
+            245
+          ],
+          "max_cluster_lt10_share": 0.014218009478672985,
+          "max_cluster_lt10_n": 3,
+          "max_cluster_lt10_group_n": 211,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.03624287598820235,
+            "Location": 0.01403724246964777,
+            "Collision": 0.05551355253824092
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 3,
+          "model_id": "A-M03-K3",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [],
+            "chord_candidate": true,
+            "marginal_drop_from_previous_K1_scaled": 0.09412891103358538
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "CH",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.041666666666666664,
+            "minimum_cluster_size": 132,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            161,
+            132,
+            163
+          ],
+          "max_cluster_lt10_share": 0.015151515151515152,
+          "max_cluster_lt10_n": 2,
+          "max_cluster_lt10_group_n": 132,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.04562501052069491,
+            "Location": 0.11384668409848842,
+            "Collision": 0.0953325127120136
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 8,
+          "model_id": "A-M03-K8",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "DB"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.027034881263973957
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "CH"
+            ],
+            "negative_silhouette_share": 0.10307017543859649,
+            "minimum_cluster_size": 28,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            62,
+            36,
+            63,
+            56,
+            86,
+            69,
+            56,
+            28
+          ],
+          "max_cluster_lt10_share": 0.03571428571428571,
+          "max_cluster_lt10_n": 2,
+          "max_cluster_lt10_group_n": 56,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.1212473988849527,
+            "Location": 0.2980046264527065,
+            "Collision": 0.1656007122814376
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        }
+      ],
+      "criterion_disagreement": true,
+      "limits": "Internal descriptive evidence only. No final K, final pipeline, or natural cluster claim."
+    },
+    "A-M04": {
+      "route": "A",
+      "period": "Pooled",
+      "candidate_id": "M04",
+      "best": {
+        "silhouette": 2,
+        "CH": 2,
+        "DB": 2
+      },
+      "elbow_heuristic": 3,
+      "shortlist": [
+        {
+          "k": 2,
+          "model_id": "A-M04-K2",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "silhouette",
+              "CH",
+              "DB"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.2198330531175022
+          },
+          "contrary": {
+            "metrics_favor_other_k": [],
+            "negative_silhouette_share": 0.02412280701754386,
+            "minimum_cluster_size": 177,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            177,
+            279
+          ],
+          "max_cluster_lt10_share": 0.02824858757062147,
+          "max_cluster_lt10_n": 5,
+          "max_cluster_lt10_group_n": 177,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.004881665722416006,
+            "Location": 0.1891182969404141,
+            "Collision": 0.03267499157770181
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 3,
+          "model_id": "A-M04-K3",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [],
+            "chord_candidate": true,
+            "marginal_drop_from_previous_K1_scaled": 0.08036250079549352
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "CH",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.05043859649122807,
+            "minimum_cluster_size": 99,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            204,
+            153,
+            99
+          ],
+          "max_cluster_lt10_share": 0.030303030303030304,
+          "max_cluster_lt10_n": 3,
+          "max_cluster_lt10_group_n": 99,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.02629186702089424,
+            "Location": 0.2518923057893685,
+            "Collision": 0.06975978431498724
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        }
+      ],
+      "criterion_disagreement": false,
+      "limits": "Internal descriptive evidence only. No final K, final pipeline, or natural cluster claim."
+    }
+  },
+  "frozen_route_b_sha256": "b60c0e4b26c042b56ffdc6f388ef488e34769c63f5cf6a2b0df631dbcee1d016",
+  "final_k": null,
+  "final_pipeline": null
+}

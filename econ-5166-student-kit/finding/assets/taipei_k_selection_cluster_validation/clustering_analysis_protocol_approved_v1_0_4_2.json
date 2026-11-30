@@ -1,0 +1,101 @@
+{
+  "version": "1.0-4.2",
+  "approval_id": "student-review-2026-11-30-unit-4.2",
+  "approved_on": "2026-11-30",
+  "parent_protocol": {
+    "path": "finding/assets/taipei_eda_synthesis_and_clustering_readiness/clustering_analysis_protocol.json",
+    "version": "1.0",
+    "sha256": "87be1d5f0205a21d722a9dd39ea44ee00998f3c621736fc4959830ac504abd6b"
+  },
+  "unit41_addendum": {
+    "path": "finding/assets/taipei_clustering_model_design_baseline/clustering_analysis_protocol_approved.json",
+    "sha256": "51f86e6c3d072ae3fcc1a379712ac028902ace1f9248dc7debaccc0934f818bd"
+  },
+  "student_accepted_unit41_completion_report": true,
+  "authorized_units": [
+    "4.2"
+  ],
+  "unauthorized_units": [
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "5"
+  ],
+  "scope": {
+    "route_order": [
+      "B",
+      "A"
+    ],
+    "periods": {
+      "B": "2024",
+      "A": "Pooled"
+    },
+    "specification": "S0",
+    "eligibility": "T0",
+    "feature_set": "A1",
+    "matrix_sha256": {
+      "A:S0:Pooled:M01:fit": "9866d60c000c66adb32dd123c1830b8a8e9b5930e288b301968df04b08527a4e",
+      "A:S0:Pooled:M02:fit": "bd2711f88defd780f53ca70014aafb85e6cce2870ab01f83fb8aba630d323ec8",
+      "A:S0:Pooled:M03:fit": "21af862e0b186353895025b79a2a4bcbe50d5714792c05ad66916a1e90e59589",
+      "A:S0:Pooled:M04:fit": "7163eb212012cf4e55c02a00d742ef0df7c976136544f1344eba14a9ef42e5c5",
+      "B:S0:2024:M01:fit": "1e020749676c0b11414722011401fe2d6afc1e0984c2d01b41d5d075842b97b2",
+      "B:S0:2024:M02:fit": "b10fe2f13c24228daecb3f4e12cf1d56775dd111623fed3aabfe6d76b7cc6e8c",
+      "B:S0:2024:M03:fit": "423c344c5f541e6d841d73a9d9b200ca59a944200331407f9acf253e8578b8b8",
+      "B:S0:2024:M04:fit": "8572aaef078400ed56d50dcad910ea9692200642cf0296dfb09db972d52155ce"
+    },
+    "primary": [
+      "M03",
+      "M04"
+    ],
+    "supplement": [
+      "M01",
+      "M02"
+    ],
+    "primary_k": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "reuse_k": 2,
+    "fitted_k": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "analytic_k": 1,
+    "algorithm": "K-means",
+    "2025": "version and structure only",
+    "shortlist_rule": "Report the K=1–8 perpendicular chord heuristic on normalized inertia and inspect adjacent gains. Retain contrasting candidates for stability using silhouette/CH/DB, parsimony, adjacent gain, group size, denominator quality and profiles; no composite score or hard exclusion thresholds.",
+    "excluded": [
+      "Ward",
+      "formal stability",
+      "final K",
+      "final pipeline",
+      "Dataset B/C selection"
+    ]
+  },
+  "settings": {
+    "init": "k-means++",
+    "n_init": 50,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "algorithm": "lloyd",
+    "copy_x": true,
+    "sample_weight": null
+  },
+  "seeds": {
+    "A": 37401,
+    "B": 37402
+  },
+  "fit_thread_limit": 1,
+  "finding_01": "approved_for_adoption"
+}

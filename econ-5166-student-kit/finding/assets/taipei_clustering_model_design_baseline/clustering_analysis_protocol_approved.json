@@ -1,0 +1,88 @@
+{
+  "addendum_version": "1.0-4.1",
+  "approval_id": "student-review-2026-11-30-unit-4.1",
+  "approval_date": "2026-11-30",
+  "status": "approved_by_requesting_student",
+  "parent_protocol": {
+    "path": "finding/assets/taipei_eda_synthesis_and_clustering_readiness/clustering_analysis_protocol.json",
+    "version": "1.0",
+    "sha256": "87be1d5f0205a21d722a9dd39ea44ee00998f3c621736fc4959830ac504abd6b"
+  },
+  "execution": {
+    "authorized_units": [
+      "4.1"
+    ],
+    "unauthorized_units": [
+      "4.2",
+      "4.3",
+      "4.4",
+      "4.5",
+      "4.6",
+      "4.7"
+    ],
+    "algorithm": "K-means",
+    "analytic_null_K": 1,
+    "fitted_K": 2,
+    "candidate_keys_sha256": {
+      "A:S0:Pooled:M01:fit": "9866d60c000c66adb32dd123c1830b8a8e9b5930e288b301968df04b08527a4e",
+      "A:S0:Pooled:M02:fit": "bd2711f88defd780f53ca70014aafb85e6cce2870ab01f83fb8aba630d323ec8",
+      "A:S0:Pooled:M03:fit": "21af862e0b186353895025b79a2a4bcbe50d5714792c05ad66916a1e90e59589",
+      "A:S0:Pooled:M04:fit": "7163eb212012cf4e55c02a00d742ef0df7c976136544f1344eba14a9ef42e5c5",
+      "B:S0:2024:M01:fit": "1e020749676c0b11414722011401fe2d6afc1e0984c2d01b41d5d075842b97b2",
+      "B:S0:2024:M02:fit": "b10fe2f13c24228daecb3f4e12cf1d56775dd111623fed3aabfe6d76b7cc6e8c",
+      "B:S0:2024:M03:fit": "423c344c5f541e6d841d73a9d9b200ca59a944200331407f9acf253e8578b8b8",
+      "B:S0:2024:M04:fit": "8572aaef078400ed56d50dcad910ea9692200642cf0296dfb09db972d52155ce"
+    },
+    "routes": {
+      "A": {
+        "period": "Pooled",
+        "specification": "S0"
+      },
+      "B": {
+        "period": "2024",
+        "specification": "S0"
+      }
+    }
+  },
+  "model_implementation": {
+    "init": "k-means++",
+    "n_init": 50,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "algorithm": "lloyd",
+    "copy_x": true,
+    "sample_weight": null
+  },
+  "route_seeds": {
+    "A": 37401,
+    "B": 37402
+  },
+  "methodological_enhancements": {
+    "initialization_stability": {
+      "single_start_n_init": 1,
+      "formal_repeat_n_init": 50,
+      "execution": "later Unit 4.3"
+    },
+    "small_cluster_diagnostics": {
+      "fields": [
+        "min_cluster_size",
+        "cluster_share",
+        "low_denominator_share",
+        "subsampling_stability"
+      ],
+      "policy": "retain small groups; no automatic deletion",
+      "subsampling": "later Unit 4.3"
+    },
+    "no_meaningful_clustering": {
+      "possible_outcome": true,
+      "interpretation": "continuous heterogeneity or descriptive partition without stable separation"
+    }
+  },
+  "execution_limits": [
+    "Unit 4.1 baseline only",
+    "2025 structural verification only",
+    "no selection of final K or pipeline",
+    "later units require distinct approval to execute"
+  ],
+  "higher_K_and_stability": "Authorized as research plan only; no execution in Unit 4.1."
+}

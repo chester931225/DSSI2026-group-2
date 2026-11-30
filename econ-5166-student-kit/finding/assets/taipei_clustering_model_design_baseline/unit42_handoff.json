@@ -1,0 +1,244 @@
+{
+  "status": "local_readiness_pending_student_authorization",
+  "unit": "4.2",
+  "execution_authorized": false,
+  "approved_parent_protocol": {
+    "path": "finding/assets/taipei_eda_synthesis_and_clustering_readiness/clustering_analysis_protocol.json",
+    "version": "1.0",
+    "sha256": "87be1d5f0205a21d722a9dd39ea44ee00998f3c621736fc4959830ac504abd6b"
+  },
+  "unit41_authorized": true,
+  "references": {
+    "chapter4_student_approval.json": "ff970a3a6537d70165cd81fd27399c78afa95546a3f1fd154b04ff8e98db85cc",
+    "clustering_analysis_protocol_approved.json": "51f86e6c3d072ae3fcc1a379712ac028902ace1f9248dc7debaccc0934f818bd",
+    "finding_status_register.json": "a105b2a6035f6ad5a06272e56c868b9d7be2be5e555fb2ad6d75a622e48fee7a",
+    "execution_readiness.json": "edce437d42a706c2344ced981478f7c2d2ab82983fafecdfbcc21a9ce9143f7d",
+    "baseline_model_registry.json": "96c6cc3409bb2dbfb11037bedd58877453940c1714d7ad6545fdd31d91096294",
+    "baseline_cluster_centers.json": "774a12706a79f612d7a9189cc9ae7b32b7d29ae73143c5bc1dacd028841a4686",
+    "baseline_cluster_assignments.csv": "fc93e648d5065fb685dc4e63767aa153f581cc0986122d36f988e46eb570c6b2",
+    "baseline_clustering_diagnostics.json": "430125c6cf8501f95f2b95216f2d9f2508f9ab7e467f3bb9c499f29fee7d71a9",
+    "baseline_reproducibility.json": "a93d4d112ffda5b500425cd875a8979f54ad6460f7fd549b2f9becd9e3a50ebc"
+  },
+  "eight_matrices": {
+    "B:S0:2024:M01:fit": {
+      "matrix_sha256": "1e020749676c0b11414722011401fe2d6afc1e0984c2d01b41d5d075842b97b2",
+      "parameter_id": "5071d5bcd6ea1e29453b75fcba4688db774cfc05ed788d45182206f14d6f3755",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "2024",
+      "fit_route": "B",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    },
+    "B:S0:2024:M02:fit": {
+      "matrix_sha256": "b10fe2f13c24228daecb3f4e12cf1d56775dd111623fed3aabfe6d76b7cc6e8c",
+      "parameter_id": "263d9e9dadd0e398fd09fc4d74673db2b6a2dfdc17c93ab9e42520a69e87d22f",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "2024",
+      "fit_route": "B",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    },
+    "B:S0:2024:M03:fit": {
+      "matrix_sha256": "423c344c5f541e6d841d73a9d9b200ca59a944200331407f9acf253e8578b8b8",
+      "parameter_id": "29d7cf0a9129e175ae23e5bcd1fd50f8fd9bdd98e3ae4e8314d9a50f35ad7f03",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "2024",
+      "fit_route": "B",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    },
+    "B:S0:2024:M04:fit": {
+      "matrix_sha256": "8572aaef078400ed56d50dcad910ea9692200642cf0296dfb09db972d52155ce",
+      "parameter_id": "6b59a6b16847c28187e6f8f14a938f1cc48a549926868c34d32673ee6a5dcef9",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "2024",
+      "fit_route": "B",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    },
+    "A:S0:Pooled:M01:fit": {
+      "matrix_sha256": "9866d60c000c66adb32dd123c1830b8a8e9b5930e288b301968df04b08527a4e",
+      "parameter_id": "d6bb69d348ed5a813d15bc7f771bc9584fbd658c307a414aa31d7136567e0824",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "Pooled",
+      "fit_route": "A",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    },
+    "A:S0:Pooled:M02:fit": {
+      "matrix_sha256": "bd2711f88defd780f53ca70014aafb85e6cce2870ab01f83fb8aba630d323ec8",
+      "parameter_id": "8dd208dc660376f583ff9afd59ea8476abe8ed2d26a29cf2dc4483408e1e1a54",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "Pooled",
+      "fit_route": "A",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    },
+    "A:S0:Pooled:M03:fit": {
+      "matrix_sha256": "21af862e0b186353895025b79a2a4bcbe50d5714792c05ad66916a1e90e59589",
+      "parameter_id": "669961ee657d6d217767825473449ebf3d1dbc7b9ed4ebd7a9e51932ba0ab7f1",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "Pooled",
+      "fit_route": "A",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    },
+    "A:S0:Pooled:M04:fit": {
+      "matrix_sha256": "7163eb212012cf4e55c02a00d742ef0df7c976136544f1344eba14a9ef42e5c5",
+      "parameter_id": "21f0d54d0a88adbf52934d1df15191e7777384618e2a082f95fc9e02eb6076d3",
+      "shape": [
+        456,
+        8
+      ],
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ],
+      "fit_period": "Pooled",
+      "fit_route": "A",
+      "eligibility": "S0 / T0 all valid; 456 identifiers",
+      "eligibility_reference": "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv"
+    }
+  },
+  "baseline_model_ids": [
+    "B-M01-K2",
+    "B-M02-K2",
+    "B-M03-K2",
+    "B-M04-K2",
+    "A-M01-K2",
+    "A-M02-K2",
+    "A-M03-K2",
+    "A-M04-K2"
+  ],
+  "baseline_status": {
+    "B-M01-K2": "verified",
+    "B-M02-K2": "verified",
+    "B-M03-K2": "verified",
+    "B-M04-K2": "verified",
+    "A-M01-K2": "verified",
+    "A-M02-K2": "verified",
+    "A-M03-K2": "verified",
+    "A-M04-K2": "verified"
+  },
+  "reuse_rule": "K=2 可於 Unit 4.2 核准後核對相同輸入、參數與技術狀態再引用；目前只交接。",
+  "future_core": [
+    "A:S0:Pooled:M03:fit",
+    "A:S0:Pooled:M04:fit",
+    "B:S0:2024:M03:fit",
+    "B:S0:2024:M04:fit"
+  ],
+  "future_K_candidate_range": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "future_pending": [
+    "elbow/multi-K internal metrics",
+    "final K and Pipeline",
+    "formal initialization and subsampling stability",
+    "Ward",
+    "2025 fixed-model application",
+    "B/C external comparisons"
+  ]
+}

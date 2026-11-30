@@ -11,7 +11,7 @@
 | Remote repository | `origin`：https://github.com/chester931225/DSSI2026-group-2.git （2026-11-25 本機設定唯讀核對；不等於已核對遠端提交狀態）。 |
 | Target branch | 本機目前為 `main`，追蹤 `origin/main`；本次不變更分支或同步。 |
 | Setup status | Git 根目錄為 `DSSI2026-group-2/`；研究工作包根目錄為其下 `econ-5166-student-kit/`，含 `AGENTS.md` 與 `templates/`。依學生 Unit 0.3 指示維持現有結構；下列研究路徑均相對於工作包根目錄。 |
-| Last push verification | 2026-11-30 本機 main／快取 origin/main 為 `c0c20e7aba095b3bdea2de98975541a390d242e1`，包含 3.3–3.5。3.6 及 3.7 成果待提交。Chapter 0–2 Push 依學生回報；即時遠端及跨機器仍待核對。 |
+| Last push verification | 2026-11-30 本機 main 及快取 origin/main 為 `f2b78de78901aae8de8e37f413f0e34941ca179a`，查得含 3.6／3.7 Chapter 3 成果。Unit 4.1／4.2 成果待學生檢閱及提交。即時遠端及跨機器仍待核對。 |
 
 ## Research Question
 
@@ -134,6 +134,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | Unit 3.5 Low-Count & Proportion Estimation | 詹明翰（DA）比例估計、模擬及驗證 | 謝子詮（DE）分子、有效分母及契約 | 曾翊涵（PM）研究範圍、估計政策及規範審查 | [Notebook](finding/taipei_low_count_proportion_estimation.ipynb)、[統計表](finding/assets/taipei_low_count_proportion_estimation/proportion_estimation_tables.json)、[完成報告](report/taipei-low-count-proportion-completion.md) | 預定分工；共同作者三人，Codex 協助編寫、運算與核驗，人工驗收及個別貢獻待確認。 |
 | Unit 3.6 Preprocessing & Candidate Selection | 詹明翰（DA）尺度、權重、距離及 PCA | 謝子詮（DE）資料輸入、分母與候選契約 | 曾翊涵（PM）範圍、規範及成果審查 | [Notebook](finding/taipei_preprocessing_candidate_selection.ipynb)、[候選索引](finding/assets/taipei_preprocessing_candidate_selection/candidate_pipeline_registry.json)、[完成報告](report/taipei-preprocessing-candidate-completion.md) | 預定分工；共同作者三位；Codex 協助實作、執行、驗證，個別人工作業與驗收待確認。 |
 | Unit 3.7 EDA Synthesis & Clustering Readiness | 詹明翰（DA）證據與方法計畫 | 謝子詮（DE）資料、參數及矩陣契約 | 曾翊涵（PM）規範、Finding 與計畫審查 | [Notebook](finding/taipei_eda_synthesis_and_clustering_readiness.ipynb)、[候選 Finding](finding/taipei_village_spatial_heterogeneity_finding.ipynb)、[完成報告](report/taipei-eda-synthesis-and-clustering-readiness-completion.md) | 預定分工及共同作者；Codex 協助綜整、執行與核驗。個別人工貢獻、學生及教師驗收待確認。 |
+| Unit 4.1 Clustering Model Design & Baseline | 詹明翰（DA）K-means 設計與基準 | 謝子詮（DE）矩陣與資料契約 | 曾翊涵（PM）授權、規範及成果審查 | [Notebook](finding/taipei_clustering_model_design_baseline.ipynb)、[模型索引](finding/assets/taipei_clustering_model_design_baseline/baseline_model_registry.json)、[完成報告](report/taipei-clustering-model-design-baseline-completion.md) | 預定角色、共同作者三人；Codex 協助編寫、執行與核驗，個別人工工作待確認。 |
+| Unit 4.2 K Selection & Cluster Validation | 詹明翰（DA）搜尋與統計診斷 | 謝子詮（DE）固定矩陣與成果契約 | 曾翊涵（PM）範圍與成果審查 | [Notebook](finding/taipei_k_selection_cluster_validation.ipynb)、[完成報告](report/taipei-k-selection-cluster-validation-completion.md) | 預定分工及三位共同作者。Codex 實際協助編寫、運算、圖表及核驗。個別人工工作及審查待確認。 |
 
 ## Student Preferences
 
@@ -158,8 +160,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Unit 3.1–3.6 報告層級已審查，3.7 完成 Chapter 3 綜整、RQ1 候選 Finding 與 Chapter 4 技術準備。學生與教師驗收待確認。 |
-| Assignment constraints | Unit 3.7 採 Mode A，核對固定矩陣及先驗，Chapter 4 計畫待學生核准及明確授權。Route B 模型設定限 2024；2025 固定模型應用。原證據授權、Mode B、跨機器及完整上游限制依既有紀錄。 |
+| Current task / target variables | 學生接受 Unit 4.1 技術報告並授權 Unit 4.2。群數搜尋與驗證已在 Mode A 本地完成。保留候選 K 短名單，Unit 4.2 人工審查待確認。 |
+| Assignment constraints | 維持 D 原版、Mode A、S0／T0／A1。Unit 4.2 的 M03/M04 限 K=2–8，M01/M02 僅 K=2。B 擬合及候選決策僅 2024，年度 2025 僅技術稽核。4.3–4.7 未獲執行授權，最終 K／Pipeline 待定。歷史來源授權、Mode B 與跨機器限制保留。 |
 
 ### Known Data Issues and Verification Status
 
@@ -206,7 +208,7 @@ PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter0–2
 | Chapter 2 / Unit 2.5 Dataset B2 Urban Planning Processing | 一份B2、分類支援v2及三Notebook本地驗證完成；人工驗收待完成 | 456×127 B2、296×21 v2 crosswalk，兩schema及獨立說明；五observed／條件式區間、Q聯集、品質／數值殘差與同政策分類比較，全部456里保留，不建B3或最終整合。 |
 | Chapter 2 / Unit 2.6 Dataset B3 Transportation Infrastructure Processing | 一份B3及兩Notebook本地驗證完成；人工驗收待完成 | 456×113 B3、schema／獨立說明及必要helper；七候選及敏感度，精確線／面／點處理與原固定面積，逐特徵readiness，全部456里保留；未建最終整合或模型。 |
 | Chapter 2 / Unit 2.7 Final Analytical Dataset Integration & Validation | Final兩表／schema／Registry及四Notebook本地驗證完成；人工驗收待完成 | Annual3648×490、Pooled1824×490、494欄Registry，完整四規格／固定456里；來源逐值／dtype／NA與五輸出重現通過，新增人口品質註記，原GIS微量超界保留；停止等待DE交付確認、DA驗收及PM審查。 |
-| Chapter 3 Exploratory Data Analysis | 本地技術完成，學生最終審查待確認 | Unit 3.1–3.6 已完成報告層級審查；3.7 綜整、80 矩陣稽核與 Chapter 4 protocol 待核准。 |
+| Chapter 3 Exploratory Data Analysis | 本地技術完成，本次學生審查已接受 | 固定版本及 3.7 成果保留，Finding 01 核准採用。全組、PM 與教師另待確認。 |
 | Chapter 3 / Unit 3.1 Analytical Dataset Audit | 本地技術完成，報告層級已審查，已本機提交 | 已核對交接 Notebook、helper 與 JSON。ec8b5a1 包含正式成果，即時遠端待核對。 |
 | Chapter 3 / Unit 3.2 Univariate Distribution Analysis | 本地技術完成，報告層級已審查，已本機提交 | 已核對三項固定交接 SHA。ec8b5a1 包含正式成果，即時遠端待核對。 |
 | Chapter 3 / Unit 3.3 Feature Dependence & Correlation | 本地完成，報告層級已審查，提交待辦 | 雙相關、共變異數、門檻／年度／規格、VIF、外部及距離診斷均有實際表圖及獨立驗證。 |
@@ -214,7 +216,9 @@ PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter0–2
 | Chapter 3 / Unit 3.5 Low-Count & Proportion Estimation | 本地技術完成，報告層級已審查，已本機提交 | 十項 Wilson、固定先驗與 EB、30 次訓練期分割、模擬與比例候選，c0c20e7。 |
 | Chapter 3 / Unit 3.6 Preprocessing & Candidate Selection | 本地技術完成，報告層級已審查，提交待辦 | 兩路線各十核心與八敏感度，18 組 2025 固定轉換。 |
 | Chapter 3 / Unit 3.7 EDA Synthesis & Clustering Readiness | 本地技術完成，人工審查待確認 | RQ1 候選 Finding、綜整、候選矩陣驗證、分群計畫與學生核准門檻。 |
-| Chapter 4 Accident Pattern Segmentation | 待執行 | 模型與群數比較、穩定性、Cluster Profiling、GIS 群組地圖及跨年驗證；不預設必有穩定分群。 |
+| Chapter 4 Accident Pattern Segmentation | 計畫已由學生核准，4.1 與 4.2 已分別獲執行授權 | K-means 主候選與 Ward 等後續規劃；最終 K、方法與離散群組證據仍待評估。 |
+| Chapter 4 / Unit 4.1 Clustering Model Design & Baseline | 本地技術完成，學生接受技術報告 | 八組 K=1 與八組 K=2、原標籤及群中心、固定重擬與低分母檢查。全組與教師人工紀錄待確認。 |
+| Chapter 4 / Unit 4.2 K Selection & Cluster Validation | 已授權，Mode A 本地技術完成，學生驗收待確認 | 28 組主模型及四組補充基準、內部及共同空間評估、候選短名單與交接。4.3 尚未授權。 |
 | Chapter 5 Urban Environmental Analysis（D 原版） | 主要設計；待執行 | 人口與可用都市環境比較、統計分析、效果量、穩健性、社會意義及政策意涵；不作因果推論。 |
 | Chapter 6 Urban Environment Segmentation | 有條件；尚未決定執行 | Dataset B 資料品質、特徵適切性及分群可解釋性評估通過後再決定。 |
 | Chapter 7 Dual-Clustering Association | 有條件；尚未決定執行 | 兩套獨立且足夠穩定的分群可用後才比較，不預設顯著關聯。 |
@@ -749,6 +753,23 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 - [Chapter 4 計畫](finding/assets/taipei_eda_synthesis_and_clustering_readiness/clustering_analysis_protocol.md)／[JSON](finding/assets/taipei_eda_synthesis_and_clustering_readiness/clustering_analysis_protocol.json) 規劃兩路線各 M03/M04 搜尋 K=2–8，K-means 為主，Ward 同年度替代，品質、穩定、規模、解釋及敏感度並列。Route A S0 合併期描述。Route B 2024-only 先保存凍結先驗、Scaler、權重及真正模型選擇紀錄，再固定指派 2025 觀測；2025 未完全盲測。B／C 限群組確認後的外部對照。
 - [綜整 Notebook](finding/taipei_eda_synthesis_and_clustering_readiness.ipynb)、[驗證狀態](finding/assets/taipei_eda_synthesis_and_clustering_readiness/readiness_validation.json)、[交付清單](finding/assets/taipei_eda_synthesis_and_clustering_readiness/chapter3_delivery_inventory.json)及[完成報告](report/taipei-eda-synthesis-and-clustering-readiness-completion.md)。Chapter 3 技術完成，人工驗收待確認；Chapter 4 technical_ready=true，protocol_approved=false，chapter4_execution_authorized=false。Mode B 完整上游重現、原證據授權、跨機器與即時遠端依既有限制，等待學生最終審查及另行授權。
 
+### Unit 4.1 Clustering Model Design and Baseline Handoff — 2026-11-30（交接當時狀態）
+
+- 本次學生接受 Chapter 3 最終技術審查、正式核准採用 [Finding 01 原始依據](finding/taipei_village_spatial_heterogeneity_finding.ipynb)、核准 Chapter 4 計畫及方法補強、授權 4.1。原 Finding Notebook 保留歷史送審標記與固定數字，[採用狀態](finding/assets/taipei_clustering_model_design_baseline/finding_status_register.json) 以新核准記錄為準。見[學生授權](finding/assets/taipei_clustering_model_design_baseline/chapter4_student_approval.json)與[核准附錄](finding/assets/taipei_clustering_model_design_baseline/clustering_analysis_protocol_approved.md)。
+- 三項補強：單次 n_init=1 與 50 次起點的穩定性分開；小群另報大小、占比、低分母、子樣本穩定性並保留；允許研究最後支持連續異質性或無穩定離散群。4.2–4.7 執行尚未授權。
+- Mode A 五項正式及 37 項 Chapter 3 成果吻合；原 Protocol 1.0 保存，版本化授權閘門在擬合前通過並拒絕三反例。Route B 先用獨立 2024，A 後用 Pooled，八組固定 456×8 的 S0/T0/A1。固定 K-means++、n_init=50、max_iter=300、tol=1e−4、Lloyd、里等權，seed A 37401／B 37402；K=1 數學，K=2 基準。
+- 八個模型有效 K=2，群中心近似固定點，指派、Inertia、WSS/BSS、比例反轉換和同設定獨立重擬均通過。M03／M04 的觀測成員 ARI 為 A 0.020、B 0.030。保留分母、Wilson、中心距離與小群診斷；這是基準方法差異，最終 K 與 Pipeline 仍待研究。
+- DA 詹明翰、DE 謝子詮、PM 曾翊涵為預定分工及共同作者；Codex 協助執行與驗證。main／快取 origin/main 為 `f2b78de78901aae8de8e37f413f0e34941ca179a`，含 Chapter 3，4.1 待提交。即時遠端、全部成員、PM、教師、跨機器及 Mode B 重現待確認或沿用既有限制。
+- [Notebook](finding/taipei_clustering_model_design_baseline.ipynb)、[模型 Registry](finding/assets/taipei_clustering_model_design_baseline/baseline_model_registry.json)、[完成報告](report/taipei-clustering-model-design-baseline-completion.md)及[Unit 4.2 交接](finding/assets/taipei_clustering_model_design_baseline/unit42_handoff.json)。4.2 已具本地技術條件，等待學生審查與另行授權。
+
+### Unit 4.2 K Selection and Cluster Validation — 2026-11-30
+
+- 學生接受 4.1 技術報告並授權 4.2。[授權](finding/assets/taipei_k_selection_cluster_validation/unit42_student_approval.json)與[附錄 1.0-4.2](finding/assets/taipei_k_selection_cluster_validation/clustering_analysis_protocol_approved_v1_0_4_2.json)綁定原 1.0／4.1；新版閘門與三項拒絕測試通過。核對 Chapter 2 五個輸出、Chapter 3 29＋8 個成果、7 個地理輸入、16 個 4.1 固定交接。Research Finding 01 維持核准採用及原 Notebook。
+- S0／T0／A1 八矩陣各 456×8；原 K=1 保留、K=2 八組重用、M03/M04 K=3–8 共 24 組新增。K-means++、n_init=50、max_iter=300、tol 0.0001、Lloyd、一執行緒、里等權，A seed 37401／B 37402。32 組獨立驗證與 24 組同設定重擬通過。兩條原生 M04 在 K=2 同獲最高 Silhouette（B 0.193、A 0.199）、最高 CH 及最低 DB。兩條 M03 的 CH 偏向 K=2、DB 偏向 K=8，Silhouette 最優為 B K=6／A K=2；弦距提示 B-M03 K=4，其餘 K=3。M03 邊際改善漸降。
+- 同 K M03/M04 的 ARI 在 B 為 0.030–0.293、A 為 0.020–0.327。兩路線 7 個 K 在各自共同空間均由該空間的 Pipeline 獲優勢。未加權空間中 M04 K=2 的位置區塊占 BSS 約 75%。主要模型唯一 <20 里的群為 A-M04 K=8 的 10 里群，4 里負 Silhouette、無分母 <10。低分母診斷及原標籤保留。指標差異與低至有限的分離度容許連續異質性。
+- 先固定 [Route B 的 2024 決策](finding/assets/taipei_k_selection_cluster_validation/route_b_2024_k_selection_record.json)（SHA-256 `b60c0e4b26c042b56ffdc6f388ef488e34769c63f5cf6a2b0df631dbcee1d016`），再擬合 Route A。短名單 B-M03 2／6／8、B-M04 2／3、A-M03 2／3／8、A-M04 2／3。最終 K、Pipeline 待定。年度 2025 僅版本與結構查核。
+- [Notebook](finding/taipei_k_selection_cluster_validation.ipynb)、[完整指標](finding/assets/taipei_k_selection_cluster_validation/k_selection_metrics.json)、[完成報告](report/taipei-k-selection-cluster-validation-completion.md)及[4.3 交接](finding/assets/taipei_k_selection_cluster_validation/unit43_handoff.json)。初始化／重抽樣及 Ward 為後續計畫。4.3 技術就緒，待學生審查、另行授權。Mode B 與跨機器重現未在本次驗證。Git main／快取 origin/main 皆 `f2b78de78901aae8de8e37f413f0e34941ca179a`，無暫存檔，4.1／4.2 成果待提交。
+
 ## Historical Research Context
 
 以下保留原夜間事故研究問題與當時的工作焦點原文，**僅為歷史研究階段**；其中「目前」「下一步」「必要範圍」指原記錄時間，不是新案的工作指令。原 Team／AI Agent Context 中的「本次對話」亦指當時紀錄，不用來推定本次學生身分、模型或貢獻歸屬。
@@ -860,6 +881,8 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 | Unit2.7 Feature Registry | metadata_feature_use_contract | [JSON](data/processed/taipei_feature_registry.json) | [獨立說明](data/processed/taipei_feature_registry_documentation.ipynb)；[Annual說明](data/processed/taipei_final_analytical_annual_documentation.ipynb)／[Pooled說明](data/processed/taipei_final_analytical_pooled_documentation.ipynb) | [主處理](data/code/prepare_taipei_final_analytical_datasets.ipynb)；[helper](data/code/unit27_integration_support.py) | 2026-11-27：3,213,528 bytes；494個欄位聯集條目、十角色、A1/A2及環境／負擔／敏感度集合、Blocked、readiness、時間隔離、來源版本與17項Chapter2交付清單；兩Final schema逐欄互核及兩次重現通過。非第三份分析CSV，人工驗收待完成。 | `57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c` |
 | Unit 3.6 轉換特徵 | candidate_analysis | [資料](finding/assets/taipei_preprocessing_candidate_selection/candidate_feature_matrices.csv.gz) | [輸出契約](finding/assets/taipei_preprocessing_candidate_selection/candidate_pipeline_registry.json)、[完成報告](report/taipei-preprocessing-candidate-completion.md) | [Notebook](finding/taipei_preprocessing_candidate_selection.ipynb) | 2026-11-30：293,973 列；matrix_key、里碼、特徵唯一；固定順序、浮點值、參數鏈及重現通過。待人工審查。 | `064c61d309f1f21fc7642017885114aa4b6ba54dadfd76b5ca5d64e7a2ec880a` |
 | Unit 3.6 完整資格 | candidate_eligibility | [資料](finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv) | [輸出契約](finding/assets/taipei_preprocessing_candidate_selection/candidate_pipeline_registry.json)、[完成報告](report/taipei-preprocessing-candidate-completion.md) | [Notebook](finding/taipei_preprocessing_candidate_selection.ipynb) | 2026-11-30：36,480 列；每矩陣 456 里；原分母、排除原因及年度凍結核對通過。待人工審查。 | `329e0def610e077e9814877e812488ac465824e6e29d8422db0185a39a0aad56` |
+| Unit 4.1 基準群組指派 | baseline_model_output | [CSV](finding/assets/taipei_clustering_model_design_baseline/baseline_cluster_assignments.csv) | [模型契約](finding/assets/taipei_clustering_model_design_baseline/baseline_model_registry.json)、[完成報告](report/taipei-clustering-model-design-baseline-completion.md) | [Notebook](finding/taipei_clustering_model_design_baseline.ipynb) | 2026-11-30：3,648 列、model_id＋village_id 唯一；8 組各 456 里，最近中心及固定重擬核對通過。原始標籤與低分母旗標只供基準。 | `fc93e648d5065fb685dc4e63767aa153f581cc0986122d36f988e46eb570c6b2` |
+| Unit 4.2 群數候選指派 | candidate_model_output | [CSV.gz](finding/assets/taipei_k_selection_cluster_validation/k_search_cluster_assignments.csv.gz) | [模型索引](finding/assets/taipei_k_selection_cluster_validation/k_search_model_registry.json)、[完成報告](report/taipei-k-selection-cluster-validation-completion.md) | [Notebook](finding/taipei_k_selection_cluster_validation.ipynb) | 2026-11-30：32 組模型、14,592 列、model_id＋village_id 唯一，八組 K=2 重用、24 組固定配置擬合。 | `af3f762cf634f1bac3846394fc2debbf56e3572e277426a7e14535837748b21c` |
 
 路徑與連結相對於本專案根目錄。Role 記錄 raw／analysis／train／test 或已確認用途；Verification 說明實際執行的檢查、日期與限制，未完成時明列 pending／failed。SHA-256 由實際檔案計算。外部整理檔沒有產生程式可記 not available；原始來源可記 not applicable (source)。
 
@@ -904,5 +927,7 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 | 待成員實際執行／驗收後記錄 | 2026-11-27 Unit2.6：Codex協助完成[處理Notebook](data/code/prepare_taipei_dataset_b3.ipynb)、[helper](data/code/unit26_transportation_support.py)、[B3](data/processed/taipei_dataset_b3.csv)與[schema](data/processed/taipei_dataset_b3_schema.json)／[獨立說明](data/processed/taipei_dataset_b3_documentation.ipynb)，兩Notebook共22 code cells／六組圖，最終版主流程兩次獨立kernel的CSV／schema hash一致；分項品質、時間／單位、道路分類、Readiness／Blocked、唯讀鍵交付與PROJECT索引。共同作者維持三人；DE謝子詮、DA詹明翰、PM曾翊涵為預定職務，成員實際修改、交付確認、驗收、審查及本人Git證據待據實補錄。 | 待提交（成員實際工作、DA／PM驗收待完成） |
 | 待成員實際執行／驗收後記錄 | 2026-11-27 Unit2.7：Codex協助完成[Final整合](data/code/prepare_taipei_final_analytical_datasets.ipynb)、[helper](data/code/unit27_integration_support.py)、[Annual](data/processed/taipei_final_analytical_annual.csv)／[Pooled](data/processed/taipei_final_analytical_pooled.csv)及兩schema／獨立說明、[Feature Registry](data/processed/taipei_feature_registry.json)及[獨立說明](data/processed/taipei_feature_registry_documentation.ipynb)，四Notebook共34 code cells／一組品質圖；主流程兩次乾淨kernel五輸出hash相同，所有來源保留欄逐值／dtype／NA、主鍵／合併／期間／特殊里／浮點容忍核對通過，更新PROJECT、17項Chapter2交付、Chapter3建議與只讀Git稽核。三位共同作者維持；DE謝子詮、DA詹明翰、PM曾翊涵為預定職務，成員實際修改、交付確認、人工驗收／審查及本人Git證據待據實補錄，未開始Chapter3。 | 待提交（成員實際工作、DE交付／DA驗收／PM審查待完成） |
 | 待人工驗收後記錄 | 2026-11-30 Codex 協助本地執行 [Unit 3.5](finding/taipei_low_count_proportion_estimation.ipynb)，完成比例估計、驗證及候選交接，[完成報告](report/taipei-low-count-proportion-completion.md) 保存結果及人工驗收待辦。 | `c0c20e7aba095b3bdea2de98975541a390d242e1`（本機已核對，遠端待核對；個別貢獻待確認） |
-| 待人工驗收後記錄 | 2026-11-30 Codex 協助本地執行 [Unit 3.6](finding/taipei_preprocessing_candidate_selection.ipynb)，交付前處理、凍結契約與獨立核驗。 [完成報告](report/taipei-preprocessing-candidate-completion.md) | 待提交（貢獻紀錄未完成） |
-| 待人工驗收後記錄 | 2026-11-30 Codex 協助執行 [Unit 3.7](finding/taipei_eda_synthesis_and_clustering_readiness.ipynb)，綜整、候選 Finding、Chapter 4 計畫與準備驗證。 [完成報告](report/taipei-eda-synthesis-and-clustering-readiness-completion.md) | 待提交（貢獻紀錄未完成） |
+| 待人工驗收後記錄 | 2026-11-30 Codex 協助本地執行 [Unit 3.6](finding/taipei_preprocessing_candidate_selection.ipynb)，交付前處理、凍結契約與獨立核驗。 [完成報告](report/taipei-preprocessing-candidate-completion.md) | `f2b78de78901aae8de8e37f413f0e34941ca179a`（本機已核對，遠端與個別貢獻待確認） |
+| 待人工驗收後記錄 | 2026-11-30 Codex 協助執行 [Unit 3.7](finding/taipei_eda_synthesis_and_clustering_readiness.ipynb)，綜整、候選 Finding、Chapter 4 計畫與準備驗證。 [完成報告](report/taipei-eda-synthesis-and-clustering-readiness-completion.md) | `f2b78de78901aae8de8e37f413f0e34941ca179a`（本機已核對，遠端與個別貢獻待確認） |
+| 待人工驗收後記錄 | 2026-11-30 Codex 協助執行 [Unit 4.1](finding/taipei_clustering_model_design_baseline.ipynb)，完成核准契約、八組基準、獨立重擬與 4.2 交接。[完成報告](report/taipei-clustering-model-design-baseline-completion.md) | 待提交（貢獻紀錄未完成） |
+| 待人工驗收後記錄 | 2026-11-30 Codex 協助編寫、擬合、驗證及呈現 [Unit 4.2](finding/taipei_k_selection_cluster_validation.ipynb)，[完成報告](report/taipei-k-selection-cluster-validation-completion.md)。各成員實際工作及審查待確認。 | 待提交（貢獻紀錄未完成） |

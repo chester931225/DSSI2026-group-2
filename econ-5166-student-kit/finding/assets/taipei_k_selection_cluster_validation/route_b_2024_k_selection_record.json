@@ -1,0 +1,907 @@
+{
+  "route": "B",
+  "period": "2024",
+  "policy": "Report the K=1–8 perpendicular chord heuristic on normalized inertia and inspect adjacent gains. Retain contrasting candidates for stability using silhouette/CH/DB, parsimony, adjacent gain, group size, denominator quality and profiles; no composite score or hard exclusion thresholds.",
+  "fixed_before_route_a_fit": true,
+  "inputs": {
+    "M03": "423c344c5f541e6d841d73a9d9b200ca59a944200331407f9acf253e8578b8b8",
+    "M04": "8572aaef078400ed56d50dcad910ea9692200642cf0296dfb09db972d52155ce"
+  },
+  "model_ids": [
+    "B-M01-K2",
+    "B-M02-K2",
+    "B-M03-K2",
+    "B-M03-K3",
+    "B-M03-K4",
+    "B-M03-K5",
+    "B-M03-K6",
+    "B-M03-K7",
+    "B-M03-K8",
+    "B-M04-K2",
+    "B-M04-K3",
+    "B-M04-K4",
+    "B-M04-K5",
+    "B-M04-K6",
+    "B-M04-K7",
+    "B-M04-K8"
+  ],
+  "software": {
+    "Python": "3.12.2",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.1",
+    "scikit-learn": "1.9.1",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.11.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "settings": {
+    "init": "k-means++",
+    "n_init": 50,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "algorithm": "lloyd",
+    "copy_x": true,
+    "sample_weight": null,
+    "n_clusters": 2,
+    "random_state": 37402
+  },
+  "curves": {
+    "B-M03": {
+      "points": [
+        {
+          "k": 1,
+          "inertia": 3648.0,
+          "normalized_inertia": 1.0,
+          "inertia_reduction": 0.0,
+          "partition_share": 0.0,
+          "delta_w": null,
+          "delta_r": null,
+          "delta_relative_previous": null,
+          "elbow_chord_distance": 0.0
+        },
+        {
+          "k": 2,
+          "inertia": 3211.155369336466,
+          "normalized_inertia": 0.8802509236119698,
+          "inertia_reduction": 0.11974907638803023,
+          "partition_share": 0.11974907638803065,
+          "delta_w": 436.8446306635342,
+          "delta_r": 0.1197490763880302,
+          "delta_relative_previous": 0.1197490763880302,
+          "elbow_chord_distance": 0.0575248367600856
+        },
+        {
+          "k": 3,
+          "inertia": 2898.4650463756884,
+          "normalized_inertia": 0.7945353745547391,
+          "inertia_reduction": 0.2054646254452609,
+          "partition_share": 0.20546462544526134,
+          "delta_w": 312.6903229607774,
+          "delta_r": 0.08571554905723064,
+          "delta_relative_previous": 0.09737626710519146,
+          "elbow_chord_distance": 0.08349357046010307
+        },
+        {
+          "k": 4,
+          "inertia": 2680.287125295801,
+          "normalized_inertia": 0.7347278303990683,
+          "inertia_reduction": 0.2652721696009317,
+          "partition_share": 0.2652721696009319,
+          "delta_w": 218.17792107988726,
+          "delta_r": 0.05980754415567085,
+          "delta_relative_previous": 0.07527360778516279,
+          "elbow_chord_distance": 0.08544023719045589
+        },
+        {
+          "k": 5,
+          "inertia": 2511.1968479762154,
+          "normalized_inertia": 0.6883763289408485,
+          "inertia_reduction": 0.31162367105915145,
+          "partition_share": 0.3116236710591514,
+          "delta_w": 169.09027731958577,
+          "delta_r": 0.046351501458219785,
+          "delta_relative_previous": 0.06308662819134524,
+          "elbow_chord_distance": 0.0749103755253177
+        },
+        {
+          "k": 6,
+          "inertia": 2379.1512003305097,
+          "normalized_inertia": 0.6521796053537582,
+          "inertia_reduction": 0.3478203946462418,
+          "partition_share": 0.34782039464624215,
+          "delta_w": 132.04564764570569,
+          "delta_r": 0.036196723587090376,
+          "delta_relative_previous": 0.052582754614446836,
+          "elbow_chord_distance": 0.05496493921407268
+        },
+        {
+          "k": 7,
+          "inertia": 2261.7869800432404,
+          "normalized_inertia": 0.6200073958451865,
+          "inertia_reduction": 0.3799926041548135,
+          "partition_share": 0.3799926041548134,
+          "delta_w": 117.36422028726929,
+          "delta_r": 0.03217220950857162,
+          "delta_relative_previous": 0.04933029068138467,
+          "elbow_chord_distance": 0.03128794784554428
+        },
+        {
+          "k": 8,
+          "inertia": 2174.3673010879925,
+          "normalized_inertia": 0.5960436680614014,
+          "inertia_reduction": 0.4039563319385986,
+          "partition_share": 0.40395633193859803,
+          "delta_w": 87.41967895524795,
+          "delta_r": 0.023963727783785072,
+          "delta_relative_previous": 0.03865071278886603,
+          "elbow_chord_distance": 0.0
+        }
+      ],
+      "monotone": true,
+      "elbow_k_heuristic": 4,
+      "elbow_suspect_of_boundary_bias": false,
+      "assessed_elbow": "descriptive heuristic, gains decrease in stages; see adjacent gains",
+      "last_gain_relative_to_first": 0.20011618048839017
+    },
+    "B-M04": {
+      "points": [
+        {
+          "k": 1,
+          "inertia": 3647.9999999999995,
+          "normalized_inertia": 1.0,
+          "inertia_reduction": 0.0,
+          "partition_share": 0.0,
+          "delta_w": null,
+          "delta_r": null,
+          "delta_relative_previous": null,
+          "elbow_chord_distance": 0.0
+        },
+        {
+          "k": 2,
+          "inertia": 2847.3880611730824,
+          "normalized_inertia": 0.7805340079970073,
+          "inertia_reduction": 0.21946599200299266,
+          "partition_share": 0.21946599200299385,
+          "delta_w": 800.6119388269171,
+          "delta_r": 0.21946599200299266,
+          "delta_relative_previous": 0.21946599200299266,
+          "elbow_chord_distance": 0.13996576212050713
+        },
+        {
+          "k": 3,
+          "inertia": 2581.1954494578886,
+          "normalized_inertia": 0.7075645420663073,
+          "inertia_reduction": 0.29243545793369274,
+          "partition_share": 0.29243545793369347,
+          "delta_w": 266.19261171519383,
+          "delta_r": 0.07296946593070007,
+          "delta_relative_previous": 0.09348659402804631,
+          "elbow_chord_distance": 0.14676246418150748
+        },
+        {
+          "k": 4,
+          "inertia": 2368.200786380474,
+          "normalized_inertia": 0.6491778471437704,
+          "inertia_reduction": 0.35082215285622964,
+          "partition_share": 0.3508221528562306,
+          "delta_w": 212.99466307741477,
+          "delta_r": 0.05838669492253695,
+          "delta_relative_previous": 0.08251783611432781,
+          "elbow_chord_distance": 0.14030305730746193
+        },
+        {
+          "k": 5,
+          "inertia": 2229.813216787666,
+          "normalized_inertia": 0.6112426581106541,
+          "inertia_reduction": 0.38875734188934585,
+          "partition_share": 0.3887573418893456,
+          "delta_w": 138.38756959280772,
+          "delta_r": 0.03793518903311616,
+          "delta_relative_previous": 0.05843574176170992,
+          "elbow_chord_distance": 0.11525271255171081
+        },
+        {
+          "k": 6,
+          "inertia": 2133.673322827569,
+          "normalized_inertia": 0.5848885205119433,
+          "inertia_reduction": 0.4151114794880567,
+          "partition_share": 0.4151114794880572,
+          "delta_w": 96.1398939600972,
+          "delta_r": 0.02635413759871086,
+          "delta_relative_previous": 0.0431156714097332,
+          "elbow_chord_distance": 0.07967489813255295
+        },
+        {
+          "k": 7,
+          "inertia": 2051.4037227345543,
+          "normalized_inertia": 0.5623365468022353,
+          "inertia_reduction": 0.4376634531977647,
+          "partition_share": 0.4376634531977645,
+          "delta_w": 82.26960009301456,
+          "delta_r": 0.02255197370970794,
+          "delta_relative_previous": 0.038557730095247156,
+          "elbow_chord_distance": 0.04064082024513466
+        },
+        {
+          "k": 8,
+          "inertia": 1975.5821231701082,
+          "normalized_inertia": 0.5415521170970692,
+          "inertia_reduction": 0.4584478829029308,
+          "partition_share": 0.4584478829029307,
+          "delta_w": 75.82159956444616,
+          "delta_r": 0.020784429705166165,
+          "delta_relative_previous": 0.036960837461762396,
+          "elbow_chord_distance": 0.0
+        }
+      ],
+      "monotone": true,
+      "elbow_k_heuristic": 3,
+      "elbow_suspect_of_boundary_bias": false,
+      "assessed_elbow": "descriptive heuristic, gains decrease in stages; see adjacent gains",
+      "last_gain_relative_to_first": 0.09470455771062128
+    }
+  },
+  "model_metrics": {
+    "B-M01-K2": {
+      "inertia": 23.980873285885117,
+      "silhouette": {
+        "min": -0.0495374202433124,
+        "p25": 0.09713016257938159,
+        "median": 0.18447189017583748,
+        "p75": 0.26292040033137815,
+        "p95": 0.3395821871358594,
+        "max": 0.38712273029280314,
+        "mean": 0.17833638718436748,
+        "sd": 0.10409478769074554,
+        "p5": 0.0070286004033116726,
+        "n": 456,
+        "negative_n": 21,
+        "negative_share": 0.046052631578947366
+      },
+      "ch": 100.31195331860981,
+      "db": 1.90053891971818,
+      "sizes": [
+        279,
+        177
+      ],
+      "undefined_reason": null
+    },
+    "B-M02-K2": {
+      "inertia": 3251.025006417611,
+      "silhouette": {
+        "min": -0.017673197795000917,
+        "p25": 0.05719770104345824,
+        "median": 0.10370135441953396,
+        "p75": 0.15548315843856872,
+        "p95": 0.2300564212750148,
+        "max": 0.2942451570847753,
+        "mean": 0.10882282158384954,
+        "sd": 0.06740267824044117,
+        "p5": 0.0083885077033596,
+        "n": 456,
+        "negative_n": 16,
+        "negative_share": 0.03508771929824561
+      },
+      "ch": 55.43686890461692,
+      "db": 2.5720174027192595,
+      "sizes": [
+        254,
+        202
+      ],
+      "undefined_reason": null
+    },
+    "B-M03-K2": {
+      "inertia": 3211.155369336466,
+      "silhouette": {
+        "min": -0.03248323181315982,
+        "p25": 0.05683484664734385,
+        "median": 0.1016991261867021,
+        "p75": 0.17070627409652672,
+        "p95": 0.23931966843844013,
+        "max": 0.29251758065967326,
+        "mean": 0.1110442013861442,
+        "sd": 0.07180318776941168,
+        "p5": 0.0011252438414118932,
+        "n": 456,
+        "negative_n": 20,
+        "negative_share": 0.043859649122807015
+      },
+      "ch": 61.762026283463996,
+      "db": 2.602798688495093,
+      "sizes": [
+        233,
+        223
+      ],
+      "undefined_reason": null
+    },
+    "B-M03-K3": {
+      "inertia": 2898.4650463756884,
+      "silhouette": {
+        "min": -0.02608552936356267,
+        "p25": 0.050551039654045664,
+        "median": 0.1007892909362866,
+        "p75": 0.15941858871660833,
+        "p95": 0.23801267182471908,
+        "max": 0.31909554481492514,
+        "mean": 0.10914180598151664,
+        "sd": 0.07317054925224564,
+        "p5": 0.005929174731723384,
+        "n": 456,
+        "negative_n": 17,
+        "negative_share": 0.03728070175438596
+      },
+      "ch": 58.57226645123467,
+      "db": 2.1910539281151036,
+      "sizes": [
+        165,
+        133,
+        158
+      ],
+      "undefined_reason": null
+    },
+    "B-M03-K4": {
+      "inertia": 2680.287125295801,
+      "silhouette": {
+        "min": -0.024958184243421958,
+        "p25": 0.050601439454363,
+        "median": 0.09912326208371608,
+        "p75": 0.16166809500528473,
+        "p95": 0.24074551499271687,
+        "max": 0.3363311927543413,
+        "mean": 0.11105617154390514,
+        "sd": 0.0729791099909549,
+        "p5": 0.014909852180341231,
+        "n": 456,
+        "negative_n": 9,
+        "negative_share": 0.019736842105263157
+      },
+      "ch": 54.39793063439368,
+      "db": 2.0567383160373813,
+      "sizes": [
+        106,
+        123,
+        124,
+        103
+      ],
+      "undefined_reason": null
+    },
+    "B-M03-K5": {
+      "inertia": 2511.1968479762154,
+      "silhouette": {
+        "min": -0.04027411592486286,
+        "p25": 0.04859488496971273,
+        "median": 0.10108436514726543,
+        "p75": 0.16415883262771094,
+        "p95": 0.256738907219208,
+        "max": 0.36170203911132115,
+        "mean": 0.1111622073256607,
+        "sd": 0.08044717409712909,
+        "p5": -0.005437097339513155,
+        "n": 456,
+        "negative_n": 25,
+        "negative_share": 0.05482456140350877
+      },
+      "ch": 51.04122183570677,
+      "db": 1.9341499299433287,
+      "sizes": [
+        93,
+        66,
+        94,
+        103,
+        100
+      ],
+      "undefined_reason": null
+    },
+    "B-M03-K6": {
+      "inertia": 2379.1512003305097,
+      "silhouette": {
+        "min": -0.05607116205082532,
+        "p25": 0.05070562750333682,
+        "median": 0.09824458784888121,
+        "p75": 0.17649019348522638,
+        "p95": 0.25314379232154527,
+        "max": 0.3410704046720717,
+        "mean": 0.11268657800026909,
+        "sd": 0.08263224557930095,
+        "p5": -0.010593118406727962,
+        "n": 456,
+        "negative_n": 30,
+        "negative_share": 0.06578947368421052
+      },
+      "ch": 47.9987955176578,
+      "db": 1.8885978227758953,
+      "sizes": [
+        85,
+        63,
+        63,
+        103,
+        62,
+        80
+      ],
+      "undefined_reason": null
+    },
+    "B-M03-K7": {
+      "inertia": 2261.7869800432404,
+      "silhouette": {
+        "min": -0.10554837324856314,
+        "p25": 0.04622732259126271,
+        "median": 0.10800773308194783,
+        "p75": 0.17100570488055603,
+        "p95": 0.2665895838560054,
+        "max": 0.3423197012997671,
+        "mean": 0.10944570997133651,
+        "sd": 0.09096811158003734,
+        "p5": -0.04277520692580711,
+        "n": 456,
+        "negative_n": 54,
+        "negative_share": 0.11842105263157894
+      },
+      "ch": 45.864151623795976,
+      "db": 1.8605444020239612,
+      "sizes": [
+        72,
+        59,
+        67,
+        52,
+        94,
+        55,
+        57
+      ],
+      "undefined_reason": null
+    },
+    "B-M03-K8": {
+      "inertia": 2174.3673010879925,
+      "silhouette": {
+        "min": -0.08669474866792783,
+        "p25": 0.044484816596862216,
+        "median": 0.10865155477313668,
+        "p75": 0.16778383902134555,
+        "p95": 0.26156398456415797,
+        "max": 0.3308497658170935,
+        "mean": 0.10905214533270159,
+        "sd": 0.08813719280197449,
+        "p5": -0.035370754185552036,
+        "n": 456,
+        "negative_n": 60,
+        "negative_share": 0.13157894736842105
+      },
+      "ch": 43.374683147220296,
+      "db": 1.774445223745678,
+      "sizes": [
+        36,
+        87,
+        55,
+        61,
+        44,
+        71,
+        50,
+        52
+      ],
+      "undefined_reason": null
+    },
+    "B-M04-K2": {
+      "inertia": 2847.3880611730824,
+      "silhouette": {
+        "min": -0.007489102783772372,
+        "p25": 0.10266443905412667,
+        "median": 0.19509979951777945,
+        "p75": 0.28295623550072047,
+        "p95": 0.3462448505036498,
+        "max": 0.3995044056165467,
+        "mean": 0.19319764240447132,
+        "sd": 0.10254259050527197,
+        "p5": 0.03112973810403859,
+        "n": 456,
+        "negative_n": 4,
+        "negative_share": 0.008771929824561403
+      },
+      "ch": 127.65306744935754,
+      "db": 1.7799987581103551,
+      "sizes": [
+        186,
+        270
+      ],
+      "undefined_reason": null
+    },
+    "B-M04-K3": {
+      "inertia": 2581.1954494578886,
+      "silhouette": {
+        "min": -0.05692263828833849,
+        "p25": 0.06388259868559554,
+        "median": 0.1198503784857789,
+        "p75": 0.1896234264157423,
+        "p95": 0.26469335174412434,
+        "max": 0.32138637376123674,
+        "mean": 0.1264625635135435,
+        "sd": 0.08360411452162934,
+        "p5": -0.005397110433786382,
+        "n": 456,
+        "negative_n": 28,
+        "negative_share": 0.06140350877192982
+      },
+      "ch": 93.61214035478685,
+      "db": 2.0571951860272417,
+      "sizes": [
+        178,
+        135,
+        143
+      ],
+      "undefined_reason": null
+    },
+    "B-M04-K4": {
+      "inertia": 2368.200786380474,
+      "silhouette": {
+        "min": -0.05471531780029954,
+        "p25": 0.0638398601367972,
+        "median": 0.11735824819201401,
+        "p75": 0.18727422546058878,
+        "p95": 0.2772377466383739,
+        "max": 0.3171449968213693,
+        "mean": 0.1257206327773641,
+        "sd": 0.08052049372870994,
+        "p5": 0.007476705840780085,
+        "n": 456,
+        "negative_n": 15,
+        "negative_share": 0.03289473684210526
+      },
+      "ch": 81.42176230478502,
+      "db": 1.9696389091611395,
+      "sizes": [
+        131,
+        134,
+        66,
+        125
+      ],
+      "undefined_reason": null
+    },
+    "B-M04-K5": {
+      "inertia": 2229.813216787666,
+      "silhouette": {
+        "min": -0.07274066186356443,
+        "p25": 0.051187731830396224,
+        "median": 0.11240171343925043,
+        "p75": 0.1773019581455098,
+        "p95": 0.2626373868338554,
+        "max": 0.3300201503147393,
+        "mean": 0.11938356314875248,
+        "sd": 0.0843982144765104,
+        "p5": -0.0030772971178928085,
+        "n": 456,
+        "negative_n": 26,
+        "negative_share": 0.05701754385964912
+      },
+      "ch": 71.71029331216711,
+      "db": 1.9704604313560057,
+      "sizes": [
+        101,
+        105,
+        70,
+        117,
+        63
+      ],
+      "undefined_reason": null
+    },
+    "B-M04-K6": {
+      "inertia": 2133.673322827569,
+      "silhouette": {
+        "min": -0.09325106868199343,
+        "p25": 0.05194404215231874,
+        "median": 0.10958747897659402,
+        "p75": 0.1752571708465052,
+        "p95": 0.26928377747459564,
+        "max": 0.331863143080907,
+        "mean": 0.11532776691855558,
+        "sd": 0.08608810419048968,
+        "p5": -0.012534949806091619,
+        "n": 456,
+        "negative_n": 42,
+        "negative_share": 0.09210526315789473
+      },
+      "ch": 63.87547685364819,
+      "db": 1.9100222808384772,
+      "sizes": [
+        56,
+        74,
+        61,
+        93,
+        85,
+        87
+      ],
+      "undefined_reason": null
+    },
+    "B-M04-K7": {
+      "inertia": 2051.4037227345543,
+      "silhouette": {
+        "min": -0.06887129431503584,
+        "p25": 0.054033585935581094,
+        "median": 0.10833529900109291,
+        "p75": 0.17755215044038758,
+        "p95": 0.2652327013870791,
+        "max": 0.3375853405503591,
+        "mean": 0.117035953795699,
+        "sd": 0.0820935502389627,
+        "p5": 0.0014548604226524975,
+        "n": 456,
+        "negative_n": 22,
+        "negative_share": 0.04824561403508772
+      },
+      "ch": 58.24237330333842,
+      "db": 1.8762421970302825,
+      "sizes": [
+        98,
+        67,
+        53,
+        72,
+        83,
+        25,
+        58
+      ],
+      "undefined_reason": null
+    },
+    "B-M04-K8": {
+      "inertia": 1975.5821231701082,
+      "silhouette": {
+        "min": -0.0651394246065298,
+        "p25": 0.051476986434512866,
+        "median": 0.10337703946798409,
+        "p75": 0.16501058776882224,
+        "p95": 0.26266867106826836,
+        "max": 0.3335129986534548,
+        "mean": 0.11125085016918028,
+        "sd": 0.08407084119362576,
+        "p5": -0.017709939514304718,
+        "n": 456,
+        "negative_n": 33,
+        "negative_share": 0.07236842105263158
+      },
+      "ch": 54.17883815700872,
+      "db": 1.8991654285246957,
+      "sizes": [
+        66,
+        58,
+        79,
+        53,
+        46,
+        73,
+        58,
+        23
+      ],
+      "undefined_reason": null
+    }
+  },
+  "decision": {
+    "B-M03": {
+      "route": "B",
+      "period": "2024",
+      "candidate_id": "M03",
+      "best": {
+        "silhouette": 6,
+        "CH": 2,
+        "DB": 8
+      },
+      "elbow_heuristic": 4,
+      "shortlist": [
+        {
+          "k": 2,
+          "model_id": "B-M03-K2",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "CH"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.1197490763880302
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.043859649122807015,
+            "minimum_cluster_size": 223,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            233,
+            223
+          ],
+          "max_cluster_lt10_share": 0.06437768240343347,
+          "max_cluster_lt10_n": 15,
+          "max_cluster_lt10_group_n": 233,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.05099951375511162,
+            "Location": 0.05259233317911238,
+            "Collision": 0.04624543263024938
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 6,
+          "model_id": "B-M03-K6",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "silhouette"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.036196723587090376
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "CH",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.06578947368421052,
+            "minimum_cluster_size": 62,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            85,
+            63,
+            63,
+            103,
+            62,
+            80
+          ],
+          "max_cluster_lt10_share": 0.07766990291262135,
+          "max_cluster_lt10_n": 8,
+          "max_cluster_lt10_group_n": 103,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.1308397157618805,
+            "Location": 0.18814614930849566,
+            "Collision": 0.1320985826402735
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 8,
+          "model_id": "B-M03-K8",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "DB"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.023963727783785072
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "CH"
+            ],
+            "negative_silhouette_share": 0.13157894736842105,
+            "minimum_cluster_size": 36,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            36,
+            87,
+            55,
+            61,
+            44,
+            71,
+            50,
+            52
+          ],
+          "max_cluster_lt10_share": 0.1388888888888889,
+          "max_cluster_lt10_n": 5,
+          "max_cluster_lt10_group_n": 36,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.16627511199040237,
+            "Location": 0.20180694347096917,
+            "Collision": 0.17587095939112207
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        }
+      ],
+      "criterion_disagreement": true,
+      "limits": "Internal descriptive evidence only. No final K, final pipeline, or natural cluster claim."
+    },
+    "B-M04": {
+      "route": "B",
+      "period": "2024",
+      "candidate_id": "M04",
+      "best": {
+        "silhouette": 2,
+        "CH": 2,
+        "DB": 2
+      },
+      "elbow_heuristic": 3,
+      "shortlist": [
+        {
+          "k": 2,
+          "model_id": "B-M04-K2",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [
+              "silhouette",
+              "CH",
+              "DB"
+            ],
+            "chord_candidate": false,
+            "marginal_drop_from_previous_K1_scaled": 0.21946599200299266
+          },
+          "contrary": {
+            "metrics_favor_other_k": [],
+            "negative_silhouette_share": 0.008771929824561403,
+            "minimum_cluster_size": 186,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            186,
+            270
+          ],
+          "max_cluster_lt10_share": 0.06989247311827956,
+          "max_cluster_lt10_n": 13,
+          "max_cluster_lt10_group_n": 186,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.01034172769267221,
+            "Location": 0.2049823399144161,
+            "Collision": 0.035971697338922894
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        },
+        {
+          "k": 3,
+          "model_id": "B-M04-K3",
+          "status": "retain_for_stability_only",
+          "support": {
+            "best_internal_metrics": [],
+            "chord_candidate": true,
+            "marginal_drop_from_previous_K1_scaled": 0.07296946593070007
+          },
+          "contrary": {
+            "metrics_favor_other_k": [
+              "silhouette",
+              "CH",
+              "DB"
+            ],
+            "negative_silhouette_share": 0.06140350877192982,
+            "minimum_cluster_size": 135,
+            "centroid_status_sensitive": false
+          },
+          "cluster_sizes": [
+            178,
+            135,
+            143
+          ],
+          "max_cluster_lt10_share": 0.07407407407407407,
+          "max_cluster_lt10_n": 10,
+          "max_cluster_lt10_group_n": 135,
+          "raw_profile_mean_spread_by_block": {
+            "Temporal": 0.023355038036634985,
+            "Location": 0.2488238273485387,
+            "Collision": 0.08337489189590468
+          },
+          "stability_tests": [
+            "Initialization: fixed seed grid, n_init=1 and 50 separately",
+            "Subsampling: 80% without replacement, 50 repetitions, common villages; fixed preprocessing and full pipeline refit separately",
+            "Ward: Euclidean Ward linkage, same matrix/K, internal metrics and ARI/NMI"
+          ]
+        }
+      ],
+      "criterion_disagreement": false,
+      "limits": "Internal descriptive evidence only. No final K, final pipeline, or natural cluster claim."
+    }
+  },
+  "provenance": "Only 2024 labels, metrics and profiles enter B decision",
+  "decision_canonical_sha256": "6d250a001e19cc6a7162b6fd921c165cdbc4b8859fbcd3cd6974b1ae1bd9e9f1"
+}

@@ -1,0 +1,68 @@
+{
+  "approval_id": "student-review-2026-11-30-unit-4.1",
+  "approval_date": "2026-11-30",
+  "approval_source": {
+    "kind": "explicit_current_student_request",
+    "section": "Unit 4.1 — Explicit Student Authorization §2–2.2",
+    "decisions": [
+      "同意：接受 Chapter 3 最終技術審查結果",
+      "同意：正式採用 Research Finding 01",
+      "同意：核准 Chapter 4 分群分析計畫及上述方法補強",
+      "同意：授權開始 Unit 4.1"
+    ]
+  },
+  "chapter3_student_review": "accepted",
+  "research_finding_01": "approved_for_adoption",
+  "chapter4_protocol_approved": true,
+  "chapter4_execution_authorized": true,
+  "authorized_units": [
+    "4.1"
+  ],
+  "team_review_verified": false,
+  "teacher_acceptance_verified": false,
+  "unauthorized_units": [
+    "4.2",
+    "4.3",
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7"
+  ],
+  "parent_protocol": {
+    "path": "finding/assets/taipei_eda_synthesis_and_clustering_readiness/clustering_analysis_protocol.json",
+    "version": "1.0",
+    "sha256": "87be1d5f0205a21d722a9dd39ea44ee00998f3c621736fc4959830ac504abd6b"
+  },
+  "approved_protocol": {
+    "path": "finding/assets/taipei_clustering_model_design_baseline/clustering_analysis_protocol_approved.json",
+    "sha256": "51f86e6c3d072ae3fcc1a379712ac028902ace1f9248dc7debaccc0934f818bd"
+  },
+  "methodological_enhancements": {
+    "initialization_stability": {
+      "single_start_n_init": 1,
+      "formal_repeat_n_init": 50,
+      "execution": "later Unit 4.3"
+    },
+    "small_cluster_diagnostics": {
+      "fields": [
+        "min_cluster_size",
+        "cluster_share",
+        "low_denominator_share",
+        "subsampling_stability"
+      ],
+      "policy": "retain small groups; no automatic deletion",
+      "subsampling": "later Unit 4.3"
+    },
+    "no_meaningful_clustering": {
+      "possible_outcome": true,
+      "interpretation": "continuous heterogeneity or descriptive partition without stable separation"
+    }
+  },
+  "limitations": [
+    "requesting student decision only",
+    "whole-team and independent PM assessment pending",
+    "teacher assessment pending",
+    "full Mode B and cross-machine verification not established by this approval",
+    "cached ref is not live remote proof"
+  ]
+}
