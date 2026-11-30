@@ -1,0 +1,147 @@
+{
+  "version": "1.0-4.3",
+  "approval_id": "student-review-2026-11-30-unit-4.3",
+  "date": "2026-11-30",
+  "accepted_unit42_completion_report": true,
+  "authorized_units": [
+    "4.3"
+  ],
+  "unauthorized_units": [
+    "4.4",
+    "4.5",
+    "4.6",
+    "4.7",
+    "5"
+  ],
+  "parents": [
+    {
+      "path": "finding/assets/taipei_eda_synthesis_and_clustering_readiness/clustering_analysis_protocol.json",
+      "version": "1.0",
+      "sha256": "87be1d5f0205a21d722a9dd39ea44ee00998f3c621736fc4959830ac504abd6b"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_model_design_baseline/clustering_analysis_protocol_approved.json",
+      "sha256": "51f86e6c3d072ae3fcc1a379712ac028902ace1f9248dc7debaccc0934f818bd"
+    },
+    {
+      "path": "finding/assets/taipei_k_selection_cluster_validation/clustering_analysis_protocol_approved_v1_0_4_2.json",
+      "sha256": "09df401c3306f76c9f001513fe5a981db1304dc364ddebfc06bb746f58fce76e"
+    }
+  ],
+  "route_order": [
+    "B",
+    "A"
+  ],
+  "periods": {
+    "B": "2024",
+    "A": "Pooled"
+  },
+  "candidate_k": {
+    "B": {
+      "M03": [
+        2,
+        6,
+        8
+      ],
+      "M04": [
+        2,
+        3
+      ]
+    },
+    "A": {
+      "M03": [
+        2,
+        3,
+        8
+      ],
+      "M04": [
+        2,
+        3
+      ]
+    }
+  },
+  "expected_attempts": {
+    "init1": 500,
+    "init50": 500,
+    "fixed": 500,
+    "refit": 200,
+    "ward_full": 10,
+    "ward_sub": 500
+  },
+  "feature_set": "A1",
+  "specification": "S0",
+  "eligibility": "T0",
+  "year_2025": "input version and structure only",
+  "kmeans_defaults": {
+    "init": "k-means++",
+    "n_init": 50,
+    "max_iter": 300,
+    "tol": 0.0001,
+    "algorithm": "lloyd",
+    "copy_x": true,
+    "sample_weight": null
+  },
+  "reference_seeds": {
+    "A": 37401,
+    "B": 37402
+  },
+  "fit_thread_limit": 1,
+  "design": {
+    "replicates_per_route_candidate": 50,
+    "sample_n": 365,
+    "population_n": 456,
+    "seed_policy": {
+      "B": {
+        "initialization_first": 43001,
+        "samples_first": 44001,
+        "sample_kmeans_first": 45001
+      },
+      "A": {
+        "initialization_first": 43101,
+        "samples_first": 44101,
+        "sample_kmeans_first": 45101
+      }
+    },
+    "sampling": "NumPy Generator(PCG64), uniform without replacement, sorted fixed village order",
+    "init": {
+      "starts": [
+        1,
+        50
+      ],
+      "paired_seeds": true,
+      "fit_full_sample": true
+    },
+    "fixed": "select rows of frozen matrix",
+    "refit": {
+      "k": 2,
+      "pipelines": [
+        "M03",
+        "M04"
+      ],
+      "candidate_count": 4,
+      "scope": "recompute sample p0=sum(x)/sum(n), retain per-feature original m, StandardScaler and original weights; paired KMeans seed"
+    },
+    "ward": {
+      "family": "scipy.cluster.hierarchy.linkage(method=ward,metric=euclidean,optimal_ordering=False)",
+      "cut": "merge order; keep first n-K merges; deterministic fixed village order under ties",
+      "same_rows_and_space": true
+    },
+    "reproducibility_spots": {
+      "index_1based": [
+        1,
+        50
+      ],
+      "families": [
+        "init1",
+        "init50",
+        "fixed",
+        "refit",
+        "ward_sub"
+      ],
+      "ward_full": "all four trees; all ten cuts"
+    },
+    "nmi_average_method": "arithmetic",
+    "recommendation_rule": "consider initialization, own-reference subsamples, weakest groups, Ward agreement, and block breadth independently; no aggregate ranking"
+  },
+  "model_selection": "shortlisted evidence only; final K and Pipeline pending"
+}
