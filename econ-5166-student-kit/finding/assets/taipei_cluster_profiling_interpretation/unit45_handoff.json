@@ -1,0 +1,706 @@
+{
+  "unit": "4.5",
+  "execution_authorized": false,
+  "unit44_technical_ready": true,
+  "review_required": true,
+  "mode": "A",
+  "full_mode_b_reproduction_verified": false,
+  "candidates": {
+    "B-M03-K2": {
+      "model_id": "B-M03-K2",
+      "route": "B",
+      "purpose": "2024 多面向對照",
+      "silhouette": 0.1110442013861442,
+      "ch": 61.762026283463996,
+      "db": 2.602798688495093,
+      "fixed_subsample_ari": {
+        "min": 0.011212238113832833,
+        "p25": 0.2762191283821117,
+        "median": 0.48715607409013123,
+        "p75": 0.8094836688625952,
+        "p95": 0.898849719400186,
+        "max": 0.9565254282970629,
+        "mean": 0.52801950590732,
+        "sd": 0.29511293219734847,
+        "p5": 0.015953871550418434,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.7380952380952381,
+      "location_bss_share": 0.037111312296051704,
+      "block_bss_shares": {
+        "Temporal": 0.6090514714165179,
+        "Location": 0.037111312296051704,
+        "Collision": 0.35383721628743026
+      },
+      "raw_feature_span_pp": [
+        5.536811788042614,
+        1.4748207499829857,
+        5.4606277398609855,
+        7.927545224158064,
+        5.259233317911239,
+        0.8266563513137162,
+        9.164586729821089,
+        3.882386707940011
+      ],
+      "smoothed_span_pp": [
+        4.0640267968315715,
+        1.209359916512795,
+        4.023112914601633,
+        6.159365580393797,
+        3.488403326747469,
+        0.5812556645066219,
+        5.7577759626005225,
+        2.1896202322607126
+      ],
+      "ward_ari": 0.39203839010463026,
+      "ward_nmi": 0.3097541949488285,
+      "min_cluster_n": 223,
+      "negative_silhouette_n": 20,
+      "stability_lt075_n": 110,
+      "same_label_edge_share": 0.5798525798525799,
+      "size_matched_baseline_edge_share": 0.49914208598419124,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 2,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "B-M03-K6": {
+      "model_id": "B-M03-K6",
+      "route": "B",
+      "purpose": "高解析度補充壓力測試",
+      "silhouette": 0.11268657800026909,
+      "ch": 47.9987955176578,
+      "db": 1.8885978227758953,
+      "fixed_subsample_ari": {
+        "min": 0.4146394269035449,
+        "p25": 0.5060725637724596,
+        "median": 0.5773100022809246,
+        "p75": 0.6621703775369358,
+        "p95": 0.7685531186277265,
+        "max": 0.9214024715863368,
+        "mean": 0.5845709752270304,
+        "sd": 0.11292837352703984,
+        "p5": 0.4255350029763878,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.6104497354497355,
+      "location_bss_share": 0.10661581934069853,
+      "block_bss_shares": {
+        "Temporal": 0.5518238955995807,
+        "Location": 0.10661581934069853,
+        "Collision": 0.3415602850597207
+      },
+      "raw_feature_span_pp": [
+        17.431913879098115,
+        11.561091877994432,
+        12.749096391267479,
+        10.59378415639217,
+        18.814614930849565,
+        11.182230911849896,
+        18.722926334511104,
+        9.724417545721039
+      ],
+      "smoothed_span_pp": [
+        12.347725392102808,
+        8.12949961093808,
+        9.00128345407586,
+        8.444375466691598,
+        13.506938239348898,
+        7.226158925914857,
+        11.597292312622093,
+        5.080489344915939
+      ],
+      "ward_ari": 0.24897727636858638,
+      "ward_nmi": 0.3565482261313898,
+      "min_cluster_n": 62,
+      "negative_silhouette_n": 30,
+      "stability_lt075_n": 167,
+      "same_label_edge_share": 0.2375102375102375,
+      "size_matched_baseline_edge_share": 0.17139001349527666,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 0,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "B-M03-K8": {
+      "model_id": "B-M03-K8",
+      "route": "B",
+      "purpose": "高解析度補充壓力測試",
+      "silhouette": 0.10905214533270159,
+      "ch": 43.374683147220296,
+      "db": 1.774445223745678,
+      "fixed_subsample_ari": {
+        "min": 0.39839836190179606,
+        "p25": 0.5027609724714386,
+        "median": 0.5786194296958931,
+        "p75": 0.6776434773189943,
+        "p95": 0.796091144832377,
+        "max": 0.8287825524633251,
+        "mean": 0.5905543504448759,
+        "sd": 0.11374883480659628,
+        "p5": 0.4406613997914533,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.5223880597014925,
+      "location_bss_share": 0.10473161453590916,
+      "block_bss_shares": {
+        "Temporal": 0.500799262322877,
+        "Location": 0.10473161453590916,
+        "Collision": 0.39446912314121385
+      },
+      "raw_feature_span_pp": [
+        16.559840529058775,
+        16.40800764492909,
+        12.597578802428384,
+        20.9446178197447,
+        20.180694347096917,
+        14.121362104699381,
+        22.950231224297283,
+        15.689694488339953
+      ],
+      "smoothed_span_pp": [
+        11.837342217127132,
+        11.222510637818731,
+        9.316506372933283,
+        15.51558252865195,
+        14.603530602404325,
+        8.96108190194358,
+        14.173202999261541,
+        8.542557053458154
+      ],
+      "ward_ari": 0.29204840796295845,
+      "ward_nmi": 0.43255197721523847,
+      "min_cluster_n": 36,
+      "negative_silhouette_n": 60,
+      "stability_lt075_n": 191,
+      "same_label_edge_share": 0.19656019656019655,
+      "size_matched_baseline_edge_share": 0.13175245806824754,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 0,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "B-M04-K2": {
+      "model_id": "B-M04-K2",
+      "route": "B",
+      "purpose": "2024 主要高穩定性候選",
+      "silhouette": 0.19319764240447132,
+      "ch": 127.65306744935754,
+      "db": 1.7799987581103551,
+      "fixed_subsample_ari": {
+        "min": 0.8722036087124806,
+        "p25": 0.9672723818479483,
+        "median": 0.9781263530662845,
+        "p75": 0.9890274547800276,
+        "p95": 1.0,
+        "max": 1.0,
+        "mean": 0.975636943380842,
+        "sd": 0.02253989061708301,
+        "p5": 0.950559912710915,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.9868421052631579,
+      "location_bss_share": 0.7525732188924777,
+      "block_bss_shares": {
+        "Temporal": 0.026946977324137724,
+        "Location": 0.7525732188924777,
+        "Collision": 0.22047980378338428
+      },
+      "raw_feature_span_pp": [
+        0.808489680978075,
+        0.6466755943270758,
+        1.2870843772280551,
+        1.3944414245356778,
+        20.498233991441612,
+        4.57125152024357,
+        5.655536032018754,
+        0.564721649414543
+      ],
+      "smoothed_span_pp": [
+        0.29139458124718687,
+        0.6866257587535424,
+        0.9256517115637533,
+        0.9394432748626419,
+        14.515497215186157,
+        3.0296002133452267,
+        3.0530057957301766,
+        0.1098849786103015
+      ],
+      "ward_ari": 0.5670247664838605,
+      "ward_nmi": 0.4599662117204373,
+      "min_cluster_n": 186,
+      "negative_silhouette_n": 4,
+      "stability_lt075_n": 4,
+      "same_label_edge_share": 0.5601965601965602,
+      "size_matched_baseline_edge_share": 0.5159051474840949,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 2,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "B-M04-K3": {
+      "model_id": "B-M04-K3",
+      "route": "B",
+      "purpose": "2024 三群區塊等權對照",
+      "silhouette": 0.1264625635135435,
+      "ch": 93.61214035478685,
+      "db": 2.0571951860272417,
+      "fixed_subsample_ari": {
+        "min": 0.279603654250576,
+        "p25": 0.7724053546886189,
+        "median": 0.9001454021763935,
+        "p75": 0.9522909586428883,
+        "p95": 0.9754969285440941,
+        "max": 0.9785025893848706,
+        "mean": 0.8001784256706883,
+        "sd": 0.22327846584883648,
+        "p5": 0.3757800069558661,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.9139622387959416,
+      "location_bss_share": 0.45335955128121186,
+      "block_bss_shares": {
+        "Temporal": 0.06989487391578193,
+        "Location": 0.45335955128121186,
+        "Collision": 0.4767455748030063
+      },
+      "raw_feature_span_pp": [
+        4.023625310608886,
+        0.8602582879528115,
+        1.6684236014037193,
+        2.789708014688577,
+        24.88238273485387,
+        8.56917783304427,
+        7.634465114075059,
+        8.808824621652072
+      ],
+      "smoothed_span_pp": [
+        2.926665801237818,
+        0.8442643117951065,
+        1.2838965858783733,
+        2.0733897042908342,
+        17.91179707065368,
+        5.301748031524955,
+        4.623867601950188,
+        4.6962003976434215
+      ],
+      "ward_ari": 0.3474538391609751,
+      "ward_nmi": 0.32691200887768473,
+      "min_cluster_n": 135,
+      "negative_silhouette_n": 28,
+      "stability_lt075_n": 63,
+      "same_label_edge_share": 0.3857493857493858,
+      "size_matched_baseline_edge_share": 0.33690958164642376,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 3,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "A-M03-K2": {
+      "model_id": "A-M03-K2",
+      "route": "A",
+      "purpose": "兩群多面向對照",
+      "silhouette": 0.12513561206767354,
+      "ch": 69.2988305943928,
+      "db": 2.441415640844004,
+      "fixed_subsample_ari": {
+        "min": 0.07398677000496043,
+        "p25": 0.5873450230854428,
+        "median": 0.9087720522569708,
+        "p75": 0.9565255515800212,
+        "p95": 1.0,
+        "max": 1.0,
+        "mean": 0.7629117537317263,
+        "sd": 0.2630088209694382,
+        "p5": 0.1444021345297597,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.9503354326396495,
+      "location_bss_share": 0.003143817717493454,
+      "block_bss_shares": {
+        "Temporal": 0.42867878298695083,
+        "Location": 0.003143817717493454,
+        "Collision": 0.5681773992955559
+      },
+      "raw_feature_span_pp": [
+        2.4881353959350596,
+        3.418547780258373,
+        2.9392787191459604,
+        5.651188499941548,
+        1.403724246964777,
+        6.87927464086301,
+        4.367247726439313,
+        5.407543394169953
+      ],
+      "smoothed_span_pp": [
+        1.9404732220215353,
+        2.839820160761078,
+        2.35599124695951,
+        4.987838472902951,
+        1.128173596289539,
+        5.1108652246552895,
+        3.162636539974864,
+        4.028638062035962
+      ],
+      "ward_ari": 0.3388299890765886,
+      "ward_nmi": 0.2683564651059882,
+      "min_cluster_n": 211,
+      "negative_silhouette_n": 17,
+      "stability_lt075_n": 23,
+      "same_label_edge_share": 0.6060606060606061,
+      "size_matched_baseline_edge_share": 0.5016869095816464,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 2,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "A-M03-K3": {
+      "model_id": "A-M03-K3",
+      "route": "A",
+      "purpose": "主要多面向候選",
+      "silhouette": 0.1241157245050724,
+      "ch": 66.34594402437916,
+      "db": 2.060113761093945,
+      "fixed_subsample_ari": {
+        "min": 0.7421693911146116,
+        "p25": 0.8565076140114968,
+        "median": 0.8900918543239984,
+        "p75": 0.908432379834434,
+        "p95": 0.9401237542759066,
+        "max": 0.9600837374944292,
+        "mean": 0.8797514046250846,
+        "sd": 0.04664326802702605,
+        "p5": 0.8027784200638879,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.9095004095004096,
+      "location_bss_share": 0.09010339699908597,
+      "block_bss_shares": {
+        "Temporal": 0.30033239870052425,
+        "Location": 0.09010339699908597,
+        "Collision": 0.6095642043003897
+      },
+      "raw_feature_span_pp": [
+        3.630073098170933,
+        3.7254167392625144,
+        4.673248903198324,
+        6.221265467646192,
+        11.384668409848842,
+        10.490069812928422,
+        11.428607392076861,
+        6.681076608598794
+      ],
+      "smoothed_span_pp": [
+        2.880355206331325,
+        3.065672413487708,
+        3.814717050834314,
+        5.53918979807341,
+        9.515388318500905,
+        7.8739006552297095,
+        8.527132762514425,
+        4.814453670228061
+      ],
+      "ward_ari": 0.320910895864959,
+      "ward_nmi": 0.32717357139355463,
+      "min_cluster_n": 132,
+      "negative_silhouette_n": 19,
+      "stability_lt075_n": 34,
+      "same_label_edge_share": 0.4774774774774775,
+      "size_matched_baseline_edge_share": 0.3347696163485637,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 3,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "A-M03-K8": {
+      "model_id": "A-M03-K8",
+      "route": "A",
+      "purpose": "高解析度補充壓力測試",
+      "silhouette": 0.11252871452272295,
+      "ch": 45.5488018300282,
+      "db": 1.8111408806100988,
+      "fixed_subsample_ari": {
+        "min": 0.3486849458156783,
+        "p25": 0.4563584947145077,
+        "median": 0.5228952593452283,
+        "p75": 0.5865370464122555,
+        "p95": 0.7051656465301877,
+        "max": 0.7383259512508836,
+        "mean": 0.5275400357666105,
+        "sd": 0.09789859557989905,
+        "p5": 0.3904083131356954,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.46136363636363636,
+      "location_bss_share": 0.12400116423070612,
+      "block_bss_shares": {
+        "Temporal": 0.4425581734614833,
+        "Location": 0.12400116423070612,
+        "Collision": 0.4334406623078106
+      },
+      "raw_feature_span_pp": [
+        11.481122455690153,
+        13.4331924877792,
+        9.148536992523203,
+        14.436107617988528,
+        29.80046264527065,
+        14.164850132387647,
+        20.15669639758695,
+        15.358667154456684
+      ],
+      "smoothed_span_pp": [
+        9.220123532597583,
+        10.561622530768776,
+        7.607204332449906,
+        12.740361747251011,
+        24.04406765645028,
+        10.730848786091709,
+        14.445658423633345,
+        10.569107031447084
+      ],
+      "ward_ari": 0.3146411364230648,
+      "ward_nmi": 0.44444281009343395,
+      "min_cluster_n": 28,
+      "negative_silhouette_n": 47,
+      "stability_lt075_n": 203,
+      "same_label_edge_share": 0.257985257985258,
+      "size_matched_baseline_edge_share": 0.13430692114902643,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 0,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "A-M04-K2": {
+      "model_id": "A-M04-K2",
+      "route": "A",
+      "purpose": "主要高穩定性候選",
+      "silhouette": 0.19914315646971964,
+      "ch": 127.92672967517768,
+      "db": 1.7625445372791233,
+      "fixed_subsample_ari": {
+        "min": 0.6770217741680624,
+        "p25": 0.8393717650784426,
+        "median": 0.935023656420163,
+        "p75": 0.9672524821870869,
+        "p95": 0.9890023273356174,
+        "max": 1.0,
+        "mean": 0.8977544867150341,
+        "sd": 0.09614435187823961,
+        "p5": 0.7045191624572722,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.958904109589041,
+      "location_bss_share": 0.7489859973661146,
+      "block_bss_shares": {
+        "Temporal": 0.01641220976292327,
+        "Location": 0.7489859973661146,
+        "Collision": 0.23460179287096158
+      },
+      "raw_feature_span_pp": [
+        1.0742207408072053,
+        0.24117927218130497,
+        0.4292703302033171,
+        0.20799594577457503,
+        18.91182969404141,
+        3.8902885789003276,
+        4.625167097235308,
+        1.287041797174908
+      ],
+      "smoothed_span_pp": [
+        0.9894122996330385,
+        0.12241915776237955,
+        0.2687637816156149,
+        0.2613701399102164,
+        15.417626118866412,
+        3.1962010576517734,
+        3.3276133040841787,
+        0.8772346510005178
+      ],
+      "ward_ari": 0.376098441306866,
+      "ward_nmi": 0.3791989179891399,
+      "min_cluster_n": 177,
+      "negative_silhouette_n": 11,
+      "stability_lt075_n": 15,
+      "same_label_edge_share": 0.5986895986895987,
+      "size_matched_baseline_edge_share": 0.5239733950260266,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 2,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    },
+    "A-M04-K3": {
+      "model_id": "A-M04-K3",
+      "route": "A",
+      "purpose": "三群區塊等權對照",
+      "silhouette": 0.13761013364174743,
+      "ch": 97.16184762970205,
+      "db": 2.0089806344699777,
+      "fixed_subsample_ari": {
+        "min": 0.24071525808910033,
+        "p25": 0.7644576594583198,
+        "median": 0.8528845364376128,
+        "p75": 0.9352888898453826,
+        "p95": 0.9686207024862563,
+        "max": 0.9919973877460886,
+        "mean": 0.8337293532256244,
+        "sd": 0.13862692328539075,
+        "p5": 0.6780890132711506,
+        "n": 50
+      },
+      "weakest_group_jaccard": 0.879746835443038,
+      "location_bss_share": 0.45506558276542997,
+      "block_bss_shares": {
+        "Temporal": 0.1368211132247241,
+        "Location": 0.45506558276542997,
+        "Collision": 0.4081133040098456
+      },
+      "raw_feature_span_pp": [
+        1.6827337613281674,
+        1.7880867624811614,
+        1.6326463764980619,
+        5.413279908050306,
+        25.18923057893685,
+        8.376062595662484,
+        8.172177529310456,
+        4.379695169523227
+      ],
+      "smoothed_span_pp": [
+        1.4120684332609879,
+        1.4551170183258244,
+        1.3138474210812947,
+        4.728368367780744,
+        20.639156402239895,
+        6.300597700521592,
+        6.053009267627319,
+        3.193386368384718
+      ],
+      "ward_ari": 0.5037405406580113,
+      "ward_nmi": 0.4544357678545827,
+      "min_cluster_n": 99,
+      "negative_silhouette_n": 23,
+      "stability_lt075_n": 43,
+      "same_label_edge_share": 0.46355446355446356,
+      "size_matched_baseline_edge_share": 0.3584441873915558,
+      "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+      "naming_status": "provisional",
+      "names_with_feature_evidence": 3,
+      "limitations": [
+        "Clustering inputs are also profiling features. Group separations are descriptive.",
+        "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+        "Counts provide sample context and feature-specific denominators."
+      ]
+    }
+  },
+  "focus": [
+    "B-M04-K2",
+    "A-M03-K3",
+    "A-M04-K2"
+  ],
+  "detailed": {
+    "B": [
+      "B-M04-K2",
+      "B-M03-K2",
+      "B-M04-K3"
+    ],
+    "A": [
+      "A-M03-K3",
+      "A-M04-K2",
+      "A-M03-K2",
+      "A-M04-K3"
+    ]
+  },
+  "pending_sensitivity_design": [
+    "raw/block-compatible/EB",
+    "A1/A2",
+    "broad versus strict intersection",
+    "T0/T5/T10",
+    "S0/S1",
+    "S2/S3 if necessary",
+    "M03/M04",
+    "location dominance diagnostics; feature ablation requires additional authorization"
+  ],
+  "candidate_finding_status": "Pending student review",
+  "candidate_finding_path": "finding/assets/taipei_cluster_profiling_interpretation/research_finding_02_candidate.json",
+  "pending_decisions": [
+    "final K",
+    "final Pipeline",
+    "provisional names",
+    "Finding 02 adoption",
+    "team and instructor scheme C review"
+  ],
+  "track_b_execution_authorized": false,
+  "outputs": {
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_profile_tables.json": "0fe181933160c47a8ca86c6ba7741d04fbe3397a107b0e2c98d53d0df6dc2e3e",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_feature_contrasts.json": "043362114251dbc35789bbee0a59f1db47d9a1e215d6b040d848681946f8361e",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_block_diagnostics.json": "c648cf373da1a85d0cd571ba2e6bc56d6708e850ee72cd1be726ccc5ba4cbc38",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_profile_stability.json": "ee4f12a2c0685a6465c4e98d4cfe04b846ab9de4e6d2ae895457dc665aa66c88",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_geographic_distribution.json": "bd3754d1ca05ff8fd79dde8b9aeaaa67632ae17095c5b7d2c4ec4b9e67c750b7",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_village_reliability.json": "5db5a4733df3019883ac004f6e1bbe34e76c55f28ed6e9381577ac28e57e3489",
+    "finding/assets/taipei_cluster_profiling_interpretation/ward_profile_comparison.json": "0ed42f8289f9141b5ff42f2afed9b57a85818f505dbe5a3d70101265e628f5d6",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_naming_proposals.json": "948689d646dbb2164771e91973fe9e0bf4d99fea1a83b6218e77e35031fdfa8b",
+    "finding/assets/taipei_cluster_profiling_interpretation/candidate_interpretation_summary.json": "9bfb71a85941f2b6ceefe3db59b4c7c9d57874296bf86022af37b98aa42d4a07",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_profile_registry.json": "35bfc11e86a5723618a75d20ad4554fa0f25d5ffab473501e0f370c26816f8cd",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_village_profiles.csv.gz": "a9bafa389ec1802ca9442a2659e8a05bb52aac15ed15c038c0783bb0438900f2",
+    "finding/assets/taipei_cluster_profiling_interpretation/research_finding_02_candidate.json": "ca740f6d2d94f5f1ba9b0b2e41877baaee8ecbed503d232934d32063f89eb3b9",
+    "finding/assets/taipei_cluster_profiling_interpretation/route_b_2024_interpretation_record.json": "c0c01dfd2fd34bd2c4f938a7e7d095c717ad8c35da2834046e265cab580fc6cc",
+    "finding/assets/taipei_cluster_profiling_interpretation/profile_run_summary.json": "79a6a74231f479dae86254ca44080c8fba6659c62f2f94210f30500891727751",
+    "finding/assets/taipei_cluster_profiling_interpretation/execution_readiness.json": "efb8b25d29d837922b5789c1347dab3b9afc7570f0bfefb49243e0fab66533a3",
+    "finding/assets/taipei_cluster_profiling_interpretation/unit44_student_approval.json": "b08848be2f67234ac738cbf15c2416a44b802ea313ab9e15dc180d4719928591",
+    "finding/assets/taipei_cluster_profiling_interpretation/clustering_analysis_protocol_approved_v1_0_4_4.json": "2ea38f4de144627f6db4c80b0a00621d97ecff89d0ff046161f474fe92867942",
+    "finding/assets/taipei_cluster_profiling_interpretation/research_framework_revision_v2.json": "dab3d2b69b5c65f7e8492773e2a727eb22cca017d5a22fdaffe285eff6938d0d",
+    "finding/assets/taipei_cluster_profiling_interpretation/track_b_research_plan.json": "057075519c877779d0c3da7a4bc24358a28d55a8d9a5b0909cb4b388e647e58b",
+    "finding/assets/taipei_cluster_profiling_interpretation/cluster_profiling_reproducibility.json": "5e52aa5f15afc5004e71e4a0bc789360327275abe7dda699f00c3fcd921acd08"
+  },
+  "figures": {
+    "finding/assets/taipei_cluster_profiling_interpretation/01-cluster-size-and-low-denominator.png": "b8ac0e7adea5529834337fff7611bed7ce853b25ad8c4c604a364d47814b0db5",
+    "finding/assets/taipei_cluster_profiling_interpretation/02-raw-profiles-and-city-contrasts.png": "67dd8416a4595e9e4512e019342e83939152027528c4edea70d15cd47281d6b0",
+    "finding/assets/taipei_cluster_profiling_interpretation/03-a-m03-k3-feature-distributions.png": "6ffdc6e9a5c3826acaab46835e36128fb48e054462798e5bde9e7c5176843af7",
+    "finding/assets/taipei_cluster_profiling_interpretation/03-a-m04-k2-feature-distributions.png": "cb8842a89e66d4bc87570464be5810b37e0483d8b814ba3bacf856ae55847cab",
+    "finding/assets/taipei_cluster_profiling_interpretation/03-b-m04-k2-feature-distributions.png": "8d2c2d2b7f617c820c41e6ca19db8aab0ef498521ac31e844f74342c19ea5868",
+    "finding/assets/taipei_cluster_profiling_interpretation/04-feature-blocks.png": "77d314a7d33ba5cb4cda79f8bf6cfd9483691065476d8c3d4d4c1477216d9b73",
+    "finding/assets/taipei_cluster_profiling_interpretation/05-profile-resampling.png": "8b221ed5ee113d15b3c9affb31745f5b051e44e4321a918330f3806d582ea7cd",
+    "finding/assets/taipei_cluster_profiling_interpretation/06-route-b-cluster-maps.png": "c6091cf67b3f204c9e18491a0abe259317762e6e293d4b594ebd47276299ed79",
+    "finding/assets/taipei_cluster_profiling_interpretation/06-route-a-cluster-maps.png": "04204da11f5a04a95b25cd9bb4a91a031a9ea85c8bd7ab49a6d4d995946b7b4c",
+    "finding/assets/taipei_cluster_profiling_interpretation/07-district-cluster-distribution.png": "3c1c4dff9223ba2e6a59d0a14cbcdd5676c4ecac945ee3b86fd2ab6b235aa35b",
+    "finding/assets/taipei_cluster_profiling_interpretation/08-village-reliability-maps.png": "af1d29e5149059a87baa451a69dd6738153b7352b5bc84eaa9cdd2c835c615fd",
+    "finding/assets/taipei_cluster_profiling_interpretation/09-aligned-ward-profiles.png": "02f50f2a7b945613048e75f671c0e9e97c89a927bac58bcf736c8b53acbbc131",
+    "finding/assets/taipei_cluster_profiling_interpretation/10-ward-comparison-maps.png": "53f639e8d6c7495bb0e395a9dcd2d864115256a4541348107fff601630fc7e23",
+    "finding/assets/taipei_cluster_profiling_interpretation/11-interpretability-diagnostics.png": "0b0595bdd795b7400d53994b4862c68556463eb3caf4ee9f51618dba55425fc7"
+  }
+}

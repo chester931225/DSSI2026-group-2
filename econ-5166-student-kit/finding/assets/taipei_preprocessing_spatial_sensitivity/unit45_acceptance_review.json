@@ -1,0 +1,321 @@
+{
+  "unit": "4.5",
+  "overall": "technical completion with explicit historical Ward-subsample restriction; human review pending",
+  "criteria": [
+    {
+      "criterion": 1,
+      "requirement": "Unit 4.5 核准完整。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 2,
+      "requirement": "執行閘門及負向測試通過。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 3,
+      "requirement": "方案 C 研究架構受保護。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 4,
+      "requirement": "正式資料固定版本一致。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 5,
+      "requirement": "前序正式成果固定版本一致。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 6,
+      "requirement": "Reference Models 正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 7,
+      "requirement": "歷史 233 筆未映射紀錄核對及補充完成。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 8,
+      "requirement": "主要候選未受歷史問題影響，或已據實回報。",
+      "status": "附限制",
+      "evidence": "七個詳細候選 fixed K-means 0列未映射；擴大檢查兩候選 Ward_sub 有697／348列，停止受影響解讀，未影響本次81組。"
+    },
+    {
+      "criterion": 9,
+      "requirement": "實驗 Registry 於正式運算前建立。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 10,
+      "requirement": "Tier 1／2／3 範圍正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 11,
+      "requirement": "Route A／B 時間隔離。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 12,
+      "requirement": "K-means 固定參數正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 13,
+      "requirement": "Raw／Compatible／EB 比較完成。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 14,
+      "requirement": "尺度敏感度正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 15,
+      "requirement": "權重敏感度正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 16,
+      "requirement": "A1／A2 比較正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 17,
+      "requirement": "寬鬆／嚴格路口比較正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 18,
+      "requirement": "T0／T5／T10 樣本資格正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 19,
+      "requirement": "固定及重擬前處理明確區分。",
+      "status": "通過",
+      "evidence": "T5/T10 refit是既有T0先驗加門檻子樣本Scaler重擬，S1 full才重新估計S1先驗與Scaler。"
+    },
+    {
+      "criterion": 20,
+      "requirement": "S1 必要比較完成。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 21,
+      "requirement": "S1 三種模型處理政策正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 22,
+      "requirement": "Route B S1 矩陣未使用其他期間資料。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 23,
+      "requirement": "S2／S3 補充分析完成或明確說明限制。",
+      "status": "通過",
+      "evidence": "RouteA S2/S3已做；RouteB缺凍結年度矩陣，依允許範圍明列未執行，沒有重跑GIS。"
+    },
+    {
+      "criterion": 24,
+      "requirement": "Leave-location-out 特徵集合正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 25,
+      "requirement": "七維權重正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 26,
+      "requirement": "未重新搜尋 K。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 27,
+      "requirement": "共同有效行政里比較正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 28,
+      "requirement": "ARI／NMI 正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 29,
+      "requirement": "標籤對齊及缺席群組處理正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 30,
+      "requirement": "個別群組 Jaccard 正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 31,
+      "requirement": "模型指標及變異拆解正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 32,
+      "requirement": "原始及平滑事故輪廓正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 33,
+      "requirement": "等里及事故加權比例區分清楚。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 34,
+      "requirement": "M03 K=3 多面向穩健性完整。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 35,
+      "requirement": "M04 K=2 路口主導穩健性完整。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 36,
+      "requirement": "逐里方法敏感度分母正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 37,
+      "requirement": "地理資料連接正確。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 38,
+      "requirement": "Finding 02 支持及反對證據完整。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 39,
+      "requirement": "未強制產生正式研究發現。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 40,
+      "requirement": "未以外部變數選擇模型。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 41,
+      "requirement": "未執行 2025 指派。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 42,
+      "requirement": "未選定最終 K 或 Pipeline。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 43,
+      "requirement": "Route B 決策在 Route A 解讀前固定。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 44,
+      "requirement": "正式圖表使用實際研究資料。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 45,
+      "requirement": "Notebook 乾淨 kernel 執行完成。",
+      "status": "通過",
+      "evidence": "最終9 code cells／17圖，零錯誤；Windows ACL需沙箱外啟動既有kernel，無環境安裝。"
+    },
+    {
+      "criterion": 46,
+      "requirement": "獨立驗證完成。",
+      "status": "通過",
+      "evidence": "81組公式、57矩陣及Scaler公式核對；3項事先指定固定參數重擬通過；Notebook重驗未再擬合。"
+    },
+    {
+      "criterion": 47,
+      "requirement": "正式成果可機器讀取。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 48,
+      "requirement": "PROJECT.md 正確更新。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 49,
+      "requirement": "既有正式成果受保護。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 50,
+      "requirement": "未執行 Git 寫入。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 51,
+      "requirement": "Unit 4.6 交接完整。",
+      "status": "通過",
+      "evidence": "以實際資產、獨立公式驗證、Notebook輸出及範圍檢查核對。"
+    },
+    {
+      "criterion": 52,
+      "requirement": "具備下一單元本地技術條件，等待授權。",
+      "status": "條件具備",
+      "evidence": "本地固定資料及模型可交接，先審查歷史Ward限制及本單元；4.6執行授權仍為False。"
+    }
+  ],
+  "pass": 50,
+  "qualified": 2,
+  "all_unconditional_pass": false
+}

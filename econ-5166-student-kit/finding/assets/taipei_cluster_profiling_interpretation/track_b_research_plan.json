@@ -1,0 +1,50 @@
+{
+  "track": "B",
+  "objective": "都市環境特徵與交通事故組成及事故負擔之間具有哪些直接統計關聯？這些關聯是否對不同年度、空間配對規格及統計模型具有穩健性？",
+  "candidate_question_id": "RQ7",
+  "status": "planning_only",
+  "chapter_6_execution_authorized": false,
+  "units": {
+    "6.1": "Association Research Design",
+    "6.2": "Correlation & Exploratory Association",
+    "6.3": "Accident Composition Modeling",
+    "6.4": "Accident Burden Modeling",
+    "6.5": "Spatial & Temporal Robustness"
+  },
+  "core_explanatory": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "outcome_candidates": {
+    "dataset_A": "A1/A2 feature-specific numerators and valid denominators",
+    "dataset_C": "observed crash counts, burden counts and descriptive area densities, subject to definitions and coverage"
+  },
+  "supplementary": [
+    "B2 identified zoning, quality bounds and coverage as supplements",
+    "Other quality-verified B3 infrastructure"
+  ],
+  "hypotheses_candidate_after_data_access": [
+    "Road density and major road share may relate to the composition of observed collision and location patterns.",
+    "Resident age-group composition may show associations with some recorded accident patterns, with no resident attribution.",
+    "Associations may differ by year, matched sample specification and weighting policy."
+  ],
+  "models_for_unit61": {
+    "proportions_equal_village": "Consider fractional logit/quasibinomial on valid village proportions with equal village contributions.",
+    "proportions_denominator_weighted": "Consider grouped binomial/quasibinomial or beta-binomial using successes / feature-specific valid denominators. Evaluate overdispersion.",
+    "burden_counts": "Consider Poisson and negative binomial, compare dispersion and fitted zeros. Only documented observation time or area may offset a relevant descriptive count estimand. Never use residence as traffic exposure.",
+    "dependencies": "Village-year repeat observations, season/period choices and defensible spatial residual diagnostics. Evaluate spatially robust uncertainty or dependence models if justified.",
+    "robustness": "Compare 2024, 2025 and pooled estimands, S0/S1 and authorized supplementary specifications; inspect time coverage and stable definitions.",
+    "multiplicity": "Predefine outcome families, confirmatory/exploratory distinctions, FDR or other adjustments in 6.1. Avoid significance-driven unlimited search."
+  },
+  "limits": [
+    "Candidate hypotheses drafted after data access; no preregistration claim",
+    "No causality or personal risk",
+    "Household registration is not traffic exposure",
+    "No B2 coverage requirement for primary model",
+    "Preserve selection independence of Track A; no cluster labels as necessary inputs",
+    "Outcome counts by place do not identify residents; do not treat density as personal risk"
+  ]
+}

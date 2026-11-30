@@ -1,0 +1,41 @@
+{
+  "version": "1.0-4.5",
+  "accepted_unit44_technical_report": true,
+  "scheme_c_revision": "2.0",
+  "parent_protocol": {
+    "path": "finding/assets/taipei_cluster_profiling_interpretation/clustering_analysis_protocol_approved_v1_0_4_4.json",
+    "sha256": "2ea38f4de144627f6db4c80b0a00621d97ecff89d0ff046161f474fe92867942"
+  },
+  "research_revision": {
+    "path": "finding/assets/taipei_cluster_profiling_interpretation/research_framework_revision_v2.json",
+    "sha256": "dab3d2b69b5c65f7e8492773e2a727eb22cca017d5a22fdaffe285eff6938d0d"
+  },
+  "experiment_plan": {
+    "path": "finding/assets/taipei_preprocessing_spatial_sensitivity/sensitivity_experiment_plan.json",
+    "sha256": "c15577c2963054b48005fb9fec14003719c390f2f4b221388c6fab4602fab697"
+  },
+  "authorized_units": [
+    "4.5"
+  ],
+  "forbidden_units": [
+    "4.6",
+    "4.7",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "allowed": "Fixed-K sensitivity with pinned matrices, scoped controlled weights, annual 2024 S1, leave-location-out and historical label correction.",
+  "max_total_kmeans_fit_calls": 120,
+  "final_model_selection": false,
+  "year_2025_assignment": false,
+  "route_order": [
+    "B",
+    "A"
+  ],
+  "B_fit_period": "2024",
+  "A_fit_period": "Pooled",
+  "sample_weight": null,
+  "track_b_actual_analysis": false,
+  "finding02_adoption": false
+}

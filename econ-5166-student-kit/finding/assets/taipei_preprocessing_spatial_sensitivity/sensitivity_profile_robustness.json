@@ -1,0 +1,3891 @@
+{
+  "M03_K3": {
+    "A-M03-K3__A2": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2577328868228342,
+              "signed_gap_to_nearest_other_pp": 10.521048159407917,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06348725531319187,
+              "signed_gap_to_nearest_other_pp": -3.2771612516343236,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1892310503753758,
+              "signed_gap_to_nearest_other_pp": 7.7877945079795605,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5406378773300462,
+              "signed_gap_to_nearest_other_pp": -7.999588705881145,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.0867915221536335,
+              "signed_gap_to_nearest_other_pp": -2.456158314194669,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2601361761560966,
+              "signed_gap_to_nearest_other_pp": 4.313173420701527,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.852722617018472,
+      "agreement": 0.9495614035087719,
+      "cluster_jaccard": [
+        0.8971428571428571,
+        0.9197080291970803,
+        0.8982035928143712
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__M01": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.28565614951916746,
+              "signed_gap_to_nearest_other_pp": 13.60636055960405,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.07426325459660964,
+              "signed_gap_to_nearest_other_pp": -1.9154010809628224,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.14239812620350198,
+              "signed_gap_to_nearest_other_pp": 1.9871345782766046,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.45632966587223434,
+              "signed_gap_to_nearest_other_pp": -20.677393460931903,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.11690125075827613,
+              "signed_gap_to_nearest_other_pp": -0.56255296624598,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.23162673859077673,
+              "signed_gap_to_nearest_other_pp": -0.5766828918274708,
+              "direction_expected": 1,
+              "preserved": false
+            }
+          ],
+          "both_preserved": false
+        }
+      },
+      "ari": 0.27004573522766384,
+      "agreement": 0.6644736842105263,
+      "cluster_jaccard": [
+        0.6344086021505376,
+        0.39779005524861877,
+        0.4669421487603306
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__M05": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2560523001396829,
+              "signed_gap_to_nearest_other_pp": 10.040709138871447,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06098716858520892,
+              "signed_gap_to_nearest_other_pp": -4.019215025428427,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1847465624898479,
+              "signed_gap_to_nearest_other_pp": 7.320423773360783,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5299958479092147,
+              "signed_gap_to_nearest_other_pp": -10.429170595394854,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08723002002980966,
+              "signed_gap_to_nearest_other_pp": -2.4312304726430396,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2594205814616298,
+              "signed_gap_to_nearest_other_pp": 3.9513027870481943,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8649629419527939,
+      "agreement": 0.9539473684210527,
+      "cluster_jaccard": [
+        0.9190751445086706,
+        0.9280575539568345,
+        0.8909090909090909
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__M10": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.20205551392958568,
+              "signed_gap_to_nearest_other_pp": -0.45819172765756144,
+              "direction_expected": 1,
+              "preserved": false
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.0798544529532093,
+              "signed_gap_to_nearest_other_pp": -1.3443506532151719,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": false
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.13219354113720258,
+              "signed_gap_to_nearest_other_pp": -1.9294742087730383,
+              "direction_expected": 1,
+              "preserved": false
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.42339947029837377,
+              "signed_gap_to_nearest_other_pp": -16.447855366477604,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": false
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.09792074557118684,
+              "signed_gap_to_nearest_other_pp": -3.427279556601574,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.23729935684889303,
+              "signed_gap_to_nearest_other_pp": -1.922504105096745,
+              "direction_expected": 1,
+              "preserved": false
+            }
+          ],
+          "both_preserved": false
+        }
+      },
+      "ari": 0.11644071445123062,
+      "agreement": 0.47368421052631576,
+      "cluster_jaccard": [
+        0.2740740740740741,
+        0.2694610778443114,
+        0.3745173745173745
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__S1_assignment": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.26164455431046046,
+              "signed_gap_to_nearest_other_pp": 10.464183383649909,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06198668176744492,
+              "signed_gap_to_nearest_other_pp": -3.9944543574059,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.18987952871377103,
+              "signed_gap_to_nearest_other_pp": 7.555003566249119,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5389556480243456,
+              "signed_gap_to_nearest_other_pp": -9.146677755025422,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08439375238795961,
+              "signed_gap_to_nearest_other_pp": -2.9935740663320236,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2598353952888509,
+              "signed_gap_to_nearest_other_pp": 4.108874851070363,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.9608627721585425,
+      "agreement": 0.9868421052631579,
+      "cluster_jaccard": [
+        0.9813664596273292,
+        0.9705882352941176,
+        0.9696969696969697
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__S1_fixed_refit": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2592524076814251,
+              "signed_gap_to_nearest_other_pp": 10.010643884451378,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06289049758112886,
+              "signed_gap_to_nearest_other_pp": -4.1368228361245265,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1847693753339338,
+              "signed_gap_to_nearest_other_pp": 6.917837568366035,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5279419092535991,
+              "signed_gap_to_nearest_other_pp": -11.276802757116256,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08618266907299621,
+              "signed_gap_to_nearest_other_pp": -2.940833057727725,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.25898782638302775,
+              "signed_gap_to_nearest_other_pp": 3.738532477301118,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.872579501244169,
+      "agreement": 0.956140350877193,
+      "cluster_jaccard": [
+        0.9289940828402367,
+        0.9142857142857143,
+        0.9041916167664671
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__S1_full": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.25908350084498505,
+              "signed_gap_to_nearest_other_pp": 9.890411662601586,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06296431692504084,
+              "signed_gap_to_nearest_other_pp": -4.184481704181477,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.18444210569775565,
+              "signed_gap_to_nearest_other_pp": 6.867690321091617,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5289683458397942,
+              "signed_gap_to_nearest_other_pp": -11.233061654876463,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08609294614489878,
+              "signed_gap_to_nearest_other_pp": -2.9672256341940706,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.25937086421668376,
+              "signed_gap_to_nearest_other_pp": 3.7657855976269388,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8608748701193415,
+      "agreement": 0.9517543859649122,
+      "cluster_jaccard": [
+        0.9235294117647059,
+        0.900709219858156,
+        0.8982035928143712
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__S2_assignment": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2634355077704845,
+              "signed_gap_to_nearest_other_pp": 10.744025500139614,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06183637867929609,
+              "signed_gap_to_nearest_other_pp": -3.8171374599945644,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1886576312520431,
+              "signed_gap_to_nearest_other_pp": 7.530216089632555,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.539026015399283,
+              "signed_gap_to_nearest_other_pp": -9.11408586481034,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.0851517552125848,
+              "signed_gap_to_nearest_other_pp": -2.8203715143132744,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2579211998796501,
+              "signed_gap_to_nearest_other_pp": 3.7687482168214603,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8964870863268403,
+      "agreement": 0.9649122807017544,
+      "cluster_jaccard": [
+        0.9337349397590361,
+        0.9347826086956522,
+        0.9285714285714286
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__S2_full": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2634355077704845,
+              "signed_gap_to_nearest_other_pp": 10.707228777779736,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06183637867929609,
+              "signed_gap_to_nearest_other_pp": -3.974230095869476,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.18341014568612451,
+              "signed_gap_to_nearest_other_pp": 7.005467533040696,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.535876029820817,
+              "signed_gap_to_nearest_other_pp": -10.068434821658446,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08591859526779622,
+              "signed_gap_to_nearest_other_pp": -2.7436875087921337,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2569198709169653,
+              "signed_gap_to_nearest_other_pp": 3.398167886350534,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8724699845812879,
+      "agreement": 0.956140350877193,
+      "cluster_jaccard": [
+        0.9337349397590361,
+        0.9090909090909091,
+        0.9041916167664671
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__S3_assignment": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.26228296351665203,
+              "signed_gap_to_nearest_other_pp": 10.457343081238276,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06212948218237633,
+              "signed_gap_to_nearest_other_pp": -3.9302730139097997,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.18766476686522973,
+              "signed_gap_to_nearest_other_pp": 7.42637598299919,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5380007035878698,
+              "signed_gap_to_nearest_other_pp": -9.307949706888596,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.0853589078645575,
+              "signed_gap_to_nearest_other_pp": -2.8042099170680332,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2579089208190174,
+              "signed_gap_to_nearest_other_pp": 3.768189401591232,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8709593632610657,
+      "agreement": 0.956140350877193,
+      "cluster_jaccard": [
+        0.9156626506024096,
+        0.9285714285714286,
+        0.9058823529411765
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__S3_full": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.26172750809600165,
+              "signed_gap_to_nearest_other_pp": 10.088400853639316,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06257487266892998,
+              "signed_gap_to_nearest_other_pp": -4.055295100498713,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.18158455735575704,
+              "signed_gap_to_nearest_other_pp": 6.5361929574204165,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5299708472477718,
+              "signed_gap_to_nearest_other_pp": -11.061214943532772,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08565166470319971,
+              "signed_gap_to_nearest_other_pp": -3.0570963078353164,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2577344946066037,
+              "signed_gap_to_nearest_other_pp": 3.4490228073268376,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8191033305097906,
+      "agreement": 0.9364035087719298,
+      "cluster_jaccard": [
+        0.9047619047619048,
+        0.8698630136986302,
+        0.8654970760233918
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__T10_fixed": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.26193306467236027,
+              "signed_gap_to_nearest_other_pp": 10.570625138728929,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.062404703401460954,
+              "signed_gap_to_nearest_other_pp": -3.7860094602591294,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1904827802832094,
+              "signed_gap_to_nearest_other_pp": 7.5758178497247695,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5454112537691703,
+              "signed_gap_to_nearest_other_pp": -8.108205112294653,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.0842993514622462,
+              "signed_gap_to_nearest_other_pp": -3.04252503237155,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2591662603648442,
+              "signed_gap_to_nearest_other_pp": 3.9622399679720006,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.9858667342781519,
+      "agreement": 0.9955555555555555,
+      "cluster_jaccard": [
+        0.9875776397515528,
+        1.0,
+        0.9875776397515528
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__T10_refit": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.25875861018337476,
+              "signed_gap_to_nearest_other_pp": 10.403018122667145,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06256740008601468,
+              "signed_gap_to_nearest_other_pp": -3.4357131378842567,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.19223054677221185,
+              "signed_gap_to_nearest_other_pp": 8.121642907199018,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5483690683091159,
+              "signed_gap_to_nearest_other_pp": -7.398316888700052,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08667916187629676,
+              "signed_gap_to_nearest_other_pp": -2.433495582392492,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2603442413470503,
+              "signed_gap_to_nearest_other_pp": 4.274706820668895,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8949279581114608,
+      "agreement": 0.9644444444444444,
+      "cluster_jaccard": [
+        0.9285714285714286,
+        0.9473684210526315,
+        0.9212121212121213
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__T5_fixed": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2599459962406961,
+              "signed_gap_to_nearest_other_pp": 10.449164929713382,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06117936583704901,
+              "signed_gap_to_nearest_other_pp": -3.490889726292096,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.19277627465062472,
+              "signed_gap_to_nearest_other_pp": 8.220332759234806,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5459179576897539,
+              "signed_gap_to_nearest_other_pp": -7.500175558153577,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08744188989510249,
+              "signed_gap_to_nearest_other_pp": -2.313105716317418,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.26071420557179653,
+              "signed_gap_to_nearest_other_pp": 4.283962415365583,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8914778905096062,
+      "agreement": 0.9624724061810155,
+      "cluster_jaccard": [
+        0.9341317365269461,
+        0.9185185185185185,
+        0.9285714285714286
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__T5_refit": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2599459962406961,
+              "signed_gap_to_nearest_other_pp": 10.446602090728941,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06117936583704901,
+              "signed_gap_to_nearest_other_pp": -3.4640565079259042,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1932633175572023,
+              "signed_gap_to_nearest_other_pp": 8.269037049892564,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5449179960820313,
+              "signed_gap_to_nearest_other_pp": -7.6326829644515986,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08770564997309999,
+              "signed_gap_to_nearest_other_pp": -2.286729708517668,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2606484742492702,
+              "signed_gap_to_nearest_other_pp": 4.302487266380026,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.885632828503874,
+      "agreement": 0.9602649006622517,
+      "cluster_jaccard": [
+        0.9341317365269461,
+        0.9111111111111111,
+        0.9230769230769231
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__eb": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.27110947267344815,
+              "signed_gap_to_nearest_other_pp": 11.132825330338173,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06401701395706866,
+              "signed_gap_to_nearest_other_pp": -3.6176463923759035,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1919382028925739,
+              "signed_gap_to_nearest_other_pp": 7.096497335943674,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5241594046551609,
+              "signed_gap_to_nearest_other_pp": -10.711910931907308,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08685193240753218,
+              "signed_gap_to_nearest_other_pp": -3.412129712560498,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2504688979762529,
+              "signed_gap_to_nearest_other_pp": 2.8803189629523525,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.7826088834045409,
+      "agreement": 0.9254385964912281,
+      "cluster_jaccard": [
+        0.8719512195121951,
+        0.8805970149253731,
+        0.8385416666666666
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__fixed10": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2622374808939739,
+              "signed_gap_to_nearest_other_pp": 10.625778885913443,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.061435759335764326,
+              "signed_gap_to_nearest_other_pp": -3.8348074853542027,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1902519353978145,
+              "signed_gap_to_nearest_other_pp": 7.675810285248945,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5353274318743635,
+              "signed_gap_to_nearest_other_pp": -9.369634953918847,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08490411180862496,
+              "signed_gap_to_nearest_other_pp": -2.8589720736700075,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2601519737181074,
+              "signed_gap_to_nearest_other_pp": 4.152751749984981,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.9555690826092781,
+      "agreement": 0.9846491228070176,
+      "cluster_jaccard": [
+        0.9693251533742331,
+        0.9555555555555556,
+        0.9818181818181818
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__fixed20": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2627334232535135,
+              "signed_gap_to_nearest_other_pp": 10.621530707064714,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.06160206592883298,
+              "signed_gap_to_nearest_other_pp": -3.898455552230262,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.19048889094824006,
+              "signed_gap_to_nearest_other_pp": 7.56119445537424,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5360126084482284,
+              "signed_gap_to_nearest_other_pp": -9.370647145791654,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08511016695506576,
+              "signed_gap_to_nearest_other_pp": -2.97667794394319,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2593681518698429,
+              "signed_gap_to_nearest_other_pp": 4.102216714880563,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.9740480382411404,
+      "agreement": 0.9912280701754386,
+      "cluster_jaccard": [
+        0.9876543209876543,
+        0.9772727272727273,
+        0.9819277108433735
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__fixed5": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2608985982499834,
+              "signed_gap_to_nearest_other_pp": 10.734546522184427,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.061390138376891515,
+              "signed_gap_to_nearest_other_pp": -3.529449064417875,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.190076901151714,
+              "signed_gap_to_nearest_other_pp": 7.956606360781529,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5408799669596184,
+              "signed_gap_to_nearest_other_pp": -8.3503693165777,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08589947822705582,
+              "signed_gap_to_nearest_other_pp": -2.4611359316842885,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.26192832858974213,
+              "signed_gap_to_nearest_other_pp": 4.5788710121592215,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8856593756915725,
+      "agreement": 0.9605263157894737,
+      "cluster_jaccard": [
+        0.9166666666666666,
+        0.920863309352518,
+        0.9341317365269461
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__leave_location_out": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.26367952129425165,
+              "signed_gap_to_nearest_other_pp": 10.523765407705884,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.0585444055377655,
+              "signed_gap_to_nearest_other_pp": -3.761364349473729,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1820973970995377,
+              "signed_gap_to_nearest_other_pp": 7.3639425183191305,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5787611901333748,
+              "signed_gap_to_nearest_other_pp": -4.02673983478008,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08507638973655807,
+              "signed_gap_to_nearest_other_pp": -2.3381582179788336,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.26570013954430244,
+              "signed_gap_to_nearest_other_pp": 5.1559445278437,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.7274131156157152,
+      "agreement": 0.8991228070175439,
+      "cluster_jaccard": [
+        0.8176470588235294,
+        0.7439024390243902,
+        0.8869047619047619
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__raw": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.260194203413493,
+              "signed_gap_to_nearest_other_pp": 10.657204408534835,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.061963024909593226,
+              "signed_gap_to_nearest_other_pp": -3.802336342038927,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.18678397312711198,
+              "signed_gap_to_nearest_other_pp": 7.305856422231388,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5397975356924616,
+              "signed_gap_to_nearest_other_pp": -8.90878267660412,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08278986756263296,
+              "signed_gap_to_nearest_other_pp": -3.093554134216514,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.26318271421734735,
+              "signed_gap_to_nearest_other_pp": 4.623503603614779,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.9025240349771145,
+      "agreement": 0.9671052631578947,
+      "cluster_jaccard": [
+        0.9467455621301775,
+        0.9492753623188406,
+        0.9146341463414634
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__strict": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.2676884413281444,
+              "signed_gap_to_nearest_other_pp": 11.336281479472971,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.05986431235525778,
+              "signed_gap_to_nearest_other_pp": -3.7173174194640564,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.18180021773316626,
+              "signed_gap_to_nearest_other_pp": 7.003583764427066,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.5564481107583696,
+              "signed_gap_to_nearest_other_pp": -6.709263869069771,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.08419412234180541,
+              "signed_gap_to_nearest_other_pp": -2.7570257747090183,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.26019082672595195,
+              "signed_gap_to_nearest_other_pp": 4.286062077617828,
+              "direction_expected": 1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        }
+      },
+      "ari": 0.8379471566449744,
+      "agreement": 0.9429824561403509,
+      "cluster_jaccard": [
+        0.8909090909090909,
+        0.8552631578947368,
+        0.9272727272727272
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    },
+    "A-M03-K3__weight": {
+      "aligned_cluster_evidence": {
+        "0": {
+          "evidence": [
+            {
+              "feature": "side_collision_ratio",
+              "value": 0.22422146776470772,
+              "signed_gap_to_nearest_other_pp": 3.379863326089383,
+              "direction_expected": 1,
+              "preserved": true
+            },
+            {
+              "feature": "late_night_ratio",
+              "value": 0.08143136082599416,
+              "signed_gap_to_nearest_other_pp": -1.035498679688776,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": true
+        },
+        "1": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.1313293661166218,
+              "signed_gap_to_nearest_other_pp": -4.032918700938354,
+              "direction_expected": 1,
+              "preserved": false
+            },
+            {
+              "feature": "intersection_ratio",
+              "value": 0.44278222665032674,
+              "signed_gap_to_nearest_other_pp": -16.64478047623158,
+              "direction_expected": -1,
+              "preserved": true
+            }
+          ],
+          "both_preserved": false
+        },
+        "2": {
+          "evidence": [
+            {
+              "feature": "rear_end_ratio",
+              "value": 0.0878979271693805,
+              "signed_gap_to_nearest_other_pp": -4.34314389472413,
+              "direction_expected": -1,
+              "preserved": true
+            },
+            {
+              "feature": "weekend_ratio",
+              "value": 0.2385844170242175,
+              "signed_gap_to_nearest_other_pp": -0.9686852975616028,
+              "direction_expected": 1,
+              "preserved": false
+            }
+          ],
+          "both_preserved": false
+        }
+      },
+      "ari": 0.21811565134121097,
+      "agreement": 0.5526315789473685,
+      "cluster_jaccard": [
+        0.3305084745762712,
+        0.2905027932960894,
+        0.49795918367346936
+      ],
+      "limitation": "Profile directions are descriptive inputs to the clustering; no independent validation or universal names."
+    }
+  },
+  "M04_K2_location": {
+    "B-M04-K2__A2": {
+      "route": "B",
+      "name": "A2",
+      "ari": 0.052017858822271515,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.40691503881786817,
+      "location_share_native_unweighted_bss": 0.09454519377144291,
+      "broad_aligned0": 0.5742285617185446,
+      "broad_aligned1": 0.6454101408983265,
+      "broad_signed_gap_pp": 7.118157917978185,
+      "strict_aligned0": 0.4008440948687699,
+      "strict_aligned1": 0.4599000814891155,
+      "strict_signed_gap_pp": 5.905598662034562,
+      "weighted_broad_signed_gap_pp": 6.2226681759329106,
+      "s0_broad_signed_gap_pp": 7.118157917978185
+    },
+    "B-M04-K2__S1_assignment": {
+      "route": "B",
+      "name": "S1_assignment",
+      "ari": 0.9737746819663528,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7522724773503368,
+      "location_share_native_unweighted_bss": 0.7555440362860377,
+      "broad_aligned0": 0.488954985213092,
+      "broad_aligned1": 0.6929448186245653,
+      "broad_signed_gap_pp": 20.398983341147325,
+      "strict_aligned0": 0.3435911820165653,
+      "strict_aligned1": 0.4915903796444372,
+      "strict_signed_gap_pp": 14.799919762787189,
+      "weighted_broad_signed_gap_pp": 17.386750869954536,
+      "s0_broad_signed_gap_pp": 20.34423676976187
+    },
+    "B-M04-K2__S1_fixed_refit": {
+      "route": "B",
+      "name": "S1_fixed_refit",
+      "ari": 0.9737746819663528,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7522724773503368,
+      "location_share_native_unweighted_bss": 0.7555440362860377,
+      "broad_aligned0": 0.488954985213092,
+      "broad_aligned1": 0.6929448186245653,
+      "broad_signed_gap_pp": 20.398983341147325,
+      "strict_aligned0": 0.3435911820165653,
+      "strict_aligned1": 0.4915903796444372,
+      "strict_signed_gap_pp": 14.799919762787189,
+      "weighted_broad_signed_gap_pp": 17.386750869954536,
+      "s0_broad_signed_gap_pp": 20.34423676976187
+    },
+    "B-M04-K2__S1_full": {
+      "route": "B",
+      "name": "S1_full",
+      "ari": 0.9737746819663528,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7522724773503368,
+      "location_share_native_unweighted_bss": 0.7560654999254472,
+      "broad_aligned0": 0.488954985213092,
+      "broad_aligned1": 0.6929448186245653,
+      "broad_signed_gap_pp": 20.398983341147325,
+      "strict_aligned0": 0.3435911820165653,
+      "strict_aligned1": 0.4915903796444372,
+      "strict_signed_gap_pp": 14.799919762787189,
+      "weighted_broad_signed_gap_pp": 17.386750869954536,
+      "s0_broad_signed_gap_pp": 20.34423676976187
+    },
+    "B-M04-K2__T10_fixed": {
+      "route": "B",
+      "name": "T10_fixed",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7456914285512365,
+      "location_share_native_unweighted_bss": 0.7456914285512365,
+      "broad_aligned0": 0.49810752225964045,
+      "broad_aligned1": 0.6900836402369244,
+      "broad_signed_gap_pp": 19.197611797728392,
+      "strict_aligned0": 0.3483277623097754,
+      "strict_aligned1": 0.48869073048119577,
+      "strict_signed_gap_pp": 14.036296817142036,
+      "weighted_broad_signed_gap_pp": 17.57393373644892,
+      "s0_broad_signed_gap_pp": 19.197611797728392
+    },
+    "B-M04-K2__T10_refit": {
+      "route": "B",
+      "name": "T10_refit",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7456914285512365,
+      "location_share_native_unweighted_bss": 0.7479705324588952,
+      "broad_aligned0": 0.49810752225964045,
+      "broad_aligned1": 0.6900836402369244,
+      "broad_signed_gap_pp": 19.197611797728392,
+      "strict_aligned0": 0.3483277623097754,
+      "strict_aligned1": 0.48869073048119577,
+      "strict_signed_gap_pp": 14.036296817142036,
+      "weighted_broad_signed_gap_pp": 17.57393373644892,
+      "s0_broad_signed_gap_pp": 19.197611797728392
+    },
+    "B-M04-K2__T5_fixed": {
+      "route": "B",
+      "name": "T5_fixed",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7516392695427299,
+      "location_share_native_unweighted_bss": 0.7516392695427299,
+      "broad_aligned0": 0.4959318865928723,
+      "broad_aligned1": 0.691488826694468,
+      "broad_signed_gap_pp": 19.55569401015957,
+      "strict_aligned0": 0.3490777051888128,
+      "strict_aligned1": 0.4900699158170231,
+      "strict_signed_gap_pp": 14.099221062821027,
+      "weighted_broad_signed_gap_pp": 17.642039753694828,
+      "s0_broad_signed_gap_pp": 19.55569401015957
+    },
+    "B-M04-K2__T5_refit": {
+      "route": "B",
+      "name": "T5_refit",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7516392695427299,
+      "location_share_native_unweighted_bss": 0.7521065559038131,
+      "broad_aligned0": 0.4959318865928723,
+      "broad_aligned1": 0.691488826694468,
+      "broad_signed_gap_pp": 19.55569401015957,
+      "strict_aligned0": 0.3490777051888128,
+      "strict_aligned1": 0.4900699158170231,
+      "strict_signed_gap_pp": 14.099221062821027,
+      "weighted_broad_signed_gap_pp": 17.642039753694828,
+      "s0_broad_signed_gap_pp": 19.55569401015957
+    },
+    "B-M04-K2__eb": {
+      "route": "B",
+      "name": "eb",
+      "ari": 0.9824769668168578,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7553423419709918,
+      "location_share_native_unweighted_bss": 0.7490407820181766,
+      "broad_aligned0": 0.4893695915575922,
+      "broad_aligned1": 0.6935867589054584,
+      "broad_signed_gap_pp": 20.42171673478662,
+      "strict_aligned0": 0.34367264234402417,
+      "strict_aligned1": 0.49075455071655727,
+      "strict_signed_gap_pp": 14.70819083725331,
+      "weighted_broad_signed_gap_pp": 17.675985288754713,
+      "s0_broad_signed_gap_pp": 20.42171673478662
+    },
+    "B-M04-K2__leave_location_out": {
+      "route": "B",
+      "name": "leave_location_out",
+      "ari": 0.005544277935079683,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 4.554756265343832e-05,
+      "location_share_native_unweighted_bss": null,
+      "broad_aligned0": 0.6104022486329088,
+      "broad_aligned1": 0.6101808230294324,
+      "broad_signed_gap_pp": -0.02214256034763773,
+      "strict_aligned0": 0.43679994292297303,
+      "strict_aligned1": 0.42513073189154577,
+      "strict_signed_gap_pp": -1.1669211031427262,
+      "weighted_broad_signed_gap_pp": 0.8487222860516286,
+      "s0_broad_signed_gap_pp": -0.02214256034763773
+    },
+    "B-M04-K2__raw": {
+      "route": "B",
+      "name": "raw",
+      "ari": 0.9138790169127408,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7772366777155749,
+      "location_share_native_unweighted_bss": 0.7734855382465442,
+      "broad_aligned0": 0.4824597504529549,
+      "broad_aligned1": 0.6906366173373781,
+      "broad_signed_gap_pp": 20.817686688442322,
+      "strict_aligned0": 0.34155363273839723,
+      "strict_aligned1": 0.4868335743125036,
+      "strict_signed_gap_pp": 14.527994157410639,
+      "weighted_broad_signed_gap_pp": 17.999588014638878,
+      "s0_broad_signed_gap_pp": 20.817686688442322
+    },
+    "B-M04-K2__strict": {
+      "route": "B",
+      "name": "strict",
+      "ari": 0.2658328087879957,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.6634355261061252,
+      "location_share_native_unweighted_bss": 0.782137134183093,
+      "broad_aligned0": 0.5466052522115429,
+      "broad_aligned1": 0.6947643028529843,
+      "broad_signed_gap_pp": 14.815905064144141,
+      "strict_aligned0": 0.34831634257392513,
+      "strict_aligned1": 0.5401254647971345,
+      "strict_signed_gap_pp": 19.180912222320938,
+      "weighted_broad_signed_gap_pp": 13.319643190264774,
+      "s0_broad_signed_gap_pp": 14.815905064144141
+    },
+    "B-M04-K2__weight": {
+      "route": "B",
+      "name": "weight",
+      "ari": 0.030263069943763505,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.03711131229605152,
+      "location_share_native_unweighted_bss": 0.037111312296051524,
+      "broad_aligned0": 0.5834148142619581,
+      "broad_aligned1": 0.6360071474410705,
+      "broad_signed_gap_pp": 5.259233317911239,
+      "strict_aligned0": 0.40812274092726375,
+      "strict_aligned1": 0.4524269053333867,
+      "strict_signed_gap_pp": 4.430416440612294,
+      "weighted_broad_signed_gap_pp": 3.0851444815005458,
+      "s0_broad_signed_gap_pp": 5.259233317911239
+    },
+    "A-M04-K2__A2": {
+      "route": "A",
+      "name": "A2",
+      "ari": 0.19444459776610012,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7271342588153089,
+      "location_share_native_unweighted_bss": 0.3675925071335992,
+      "broad_aligned0": 0.5544898981492808,
+      "broad_aligned1": 0.6744614088258662,
+      "broad_signed_gap_pp": 11.99715106765854,
+      "strict_aligned0": 0.3897521805807059,
+      "strict_aligned1": 0.47841772863464593,
+      "strict_signed_gap_pp": 8.866554805394006,
+      "weighted_broad_signed_gap_pp": 11.222418367308007,
+      "s0_broad_signed_gap_pp": 11.99715106765854
+    },
+    "A-M04-K2__S1_assignment": {
+      "route": "A",
+      "name": "S1_assignment",
+      "ari": 0.9824543627120184,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7489804336513782,
+      "location_share_native_unweighted_bss": 0.7473201656847863,
+      "broad_aligned0": 0.4947250044103566,
+      "broad_aligned1": 0.6836469770229202,
+      "broad_signed_gap_pp": 18.89219726125636,
+      "strict_aligned0": 0.3445793620221489,
+      "strict_aligned1": 0.4865315147266091,
+      "strict_signed_gap_pp": 14.19521527044602,
+      "weighted_broad_signed_gap_pp": 15.887760813201924,
+      "s0_broad_signed_gap_pp": 18.907592598151552
+    },
+    "A-M04-K2__S1_fixed_refit": {
+      "route": "A",
+      "name": "S1_fixed_refit",
+      "ari": 0.9737370079860157,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7436754946864095,
+      "location_share_native_unweighted_bss": 0.7418131394140959,
+      "broad_aligned0": 0.4942994632242532,
+      "broad_aligned1": 0.683239738723426,
+      "broad_signed_gap_pp": 18.89402754991728,
+      "strict_aligned0": 0.3439480163374358,
+      "strict_aligned1": 0.4864213886116271,
+      "strict_signed_gap_pp": 14.247337227419127,
+      "weighted_broad_signed_gap_pp": 15.875648317919422,
+      "s0_broad_signed_gap_pp": 18.908526883778414
+    },
+    "A-M04-K2__S1_full": {
+      "route": "A",
+      "name": "S1_full",
+      "ari": 0.9737370079860157,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7436754946864095,
+      "location_share_native_unweighted_bss": 0.742006997041947,
+      "broad_aligned0": 0.4942994632242532,
+      "broad_aligned1": 0.683239738723426,
+      "broad_signed_gap_pp": 18.89402754991728,
+      "strict_aligned0": 0.3439480163374358,
+      "strict_aligned1": 0.4864213886116271,
+      "strict_signed_gap_pp": 14.247337227419127,
+      "weighted_broad_signed_gap_pp": 15.875648317919422,
+      "s0_broad_signed_gap_pp": 18.908526883778414
+    },
+    "A-M04-K2__S2_assignment": {
+      "route": "A",
+      "name": "S2_assignment",
+      "ari": 0.8395729125541024,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7588793475676764,
+      "location_share_native_unweighted_bss": 0.7532565079932039,
+      "broad_aligned0": 0.49515220824958145,
+      "broad_aligned1": 0.685305328422687,
+      "broad_signed_gap_pp": 19.015312017310553,
+      "strict_aligned0": 0.34229283502310054,
+      "strict_aligned1": 0.48885938689497327,
+      "strict_signed_gap_pp": 14.656655187187273,
+      "weighted_broad_signed_gap_pp": 16.23061918297155,
+      "s0_broad_signed_gap_pp": 18.82170967530386
+    },
+    "A-M04-K2__S2_full": {
+      "route": "A",
+      "name": "S2_full",
+      "ari": 0.8396020369629044,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7621463387560871,
+      "location_share_native_unweighted_bss": 0.7611167839088475,
+      "broad_aligned0": 0.49620413461786766,
+      "broad_aligned1": 0.6859972106475228,
+      "broad_signed_gap_pp": 18.979307602965516,
+      "strict_aligned0": 0.343449206623619,
+      "strict_aligned1": 0.4891673079661704,
+      "strict_signed_gap_pp": 14.571810134255141,
+      "weighted_broad_signed_gap_pp": 16.223448164280185,
+      "s0_broad_signed_gap_pp": 18.77961495008003
+    },
+    "A-M04-K2__S3_assignment": {
+      "route": "A",
+      "name": "S3_assignment",
+      "ari": 0.8396020369629044,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7550776503235389,
+      "location_share_native_unweighted_bss": 0.7550696737051676,
+      "broad_aligned0": 0.4950459496282034,
+      "broad_aligned1": 0.6848554790235374,
+      "broad_signed_gap_pp": 18.980952939533395,
+      "strict_aligned0": 0.3422965105000285,
+      "strict_aligned1": 0.48933961965661266,
+      "strict_signed_gap_pp": 14.704310915658414,
+      "weighted_broad_signed_gap_pp": 16.031259788995598,
+      "s0_broad_signed_gap_pp": 18.70985771961419
+    },
+    "A-M04-K2__S3_full": {
+      "route": "A",
+      "name": "S3_full",
+      "ari": 0.7998553695072751,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7489011125067646,
+      "location_share_native_unweighted_bss": 0.752654226507839,
+      "broad_aligned0": 0.49988495342947253,
+      "broad_aligned1": 0.6878281908067512,
+      "broad_signed_gap_pp": 18.794323737727865,
+      "strict_aligned0": 0.34602579518864235,
+      "strict_aligned1": 0.49165629821938894,
+      "strict_signed_gap_pp": 14.56305030307466,
+      "weighted_broad_signed_gap_pp": 15.979207235611714,
+      "s0_broad_signed_gap_pp": 18.424669215827947
+    },
+    "A-M04-K2__T10_fixed": {
+      "route": "A",
+      "name": "T10_fixed",
+      "ari": 0.9910866997245251,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7437706326721671,
+      "location_share_native_unweighted_bss": 0.7437706326721671,
+      "broad_aligned0": 0.5034775450236977,
+      "broad_aligned1": 0.6839267863220577,
+      "broad_signed_gap_pp": 18.044924129836005,
+      "strict_aligned0": 0.3533759999169112,
+      "strict_aligned1": 0.4868297747146935,
+      "strict_signed_gap_pp": 13.34537747977823,
+      "weighted_broad_signed_gap_pp": 16.054876036524178,
+      "s0_broad_signed_gap_pp": 18.044924129836005
+    },
+    "A-M04-K2__T10_refit": {
+      "route": "A",
+      "name": "T10_refit",
+      "ari": 1.0,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7427861417861908,
+      "location_share_native_unweighted_bss": 0.7451650405464852,
+      "broad_aligned0": 0.5029692220825035,
+      "broad_aligned1": 0.6835921902953924,
+      "broad_signed_gap_pp": 18.062296821288893,
+      "strict_aligned0": 0.3531275819158241,
+      "strict_aligned1": 0.48650342263335966,
+      "strict_signed_gap_pp": 13.337584071753556,
+      "weighted_broad_signed_gap_pp": 16.058924468638214,
+      "s0_broad_signed_gap_pp": 18.062296821288893
+    },
+    "A-M04-K2__T5_fixed": {
+      "route": "A",
+      "name": "T5_fixed",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7472653620350527,
+      "location_share_native_unweighted_bss": 0.7472653620350527,
+      "broad_aligned0": 0.49984349120054494,
+      "broad_aligned1": 0.6835921902953924,
+      "broad_signed_gap_pp": 18.374869909484747,
+      "strict_aligned0": 0.34789029275645084,
+      "strict_aligned1": 0.48650342263335966,
+      "strict_signed_gap_pp": 13.861312987690882,
+      "weighted_broad_signed_gap_pp": 16.07623730117571,
+      "s0_broad_signed_gap_pp": 18.374869909484747
+    },
+    "A-M04-K2__T5_refit": {
+      "route": "A",
+      "name": "T5_refit",
+      "ari": 0.9823319645237388,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7597163470140681,
+      "location_share_native_unweighted_bss": 0.7606071437287216,
+      "broad_aligned0": 0.49839027600871955,
+      "broad_aligned1": 0.6831775789739498,
+      "broad_signed_gap_pp": 18.478730296523025,
+      "strict_aligned0": 0.34715350360149033,
+      "strict_aligned1": 0.48596855929069666,
+      "strict_signed_gap_pp": 13.881505568920632,
+      "weighted_broad_signed_gap_pp": 16.125601823597002,
+      "s0_broad_signed_gap_pp": 18.478730296523025
+    },
+    "A-M04-K2__eb": {
+      "route": "A",
+      "name": "eb",
+      "ari": 0.9912086806229214,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.750017262628462,
+      "location_share_native_unweighted_bss": 0.7349459694721187,
+      "broad_aligned0": 0.4961433710730588,
+      "broad_aligned1": 0.6850637403280935,
+      "broad_signed_gap_pp": 18.89203692550347,
+      "strict_aligned0": 0.3442522760027123,
+      "strict_aligned1": 0.48777643020133127,
+      "strict_signed_gap_pp": 14.352415419861897,
+      "weighted_broad_signed_gap_pp": 16.085498815374933,
+      "s0_broad_signed_gap_pp": 18.89203692550347
+    },
+    "A-M04-K2__leave_location_out": {
+      "route": "A",
+      "name": "leave_location_out",
+      "ari": 0.025670746610469936,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.008521194829759875,
+      "location_share_native_unweighted_bss": null,
+      "broad_aligned0": 0.6005548340322935,
+      "broad_aligned1": 0.6229668684774471,
+      "broad_signed_gap_pp": 2.2412034445153606,
+      "strict_aligned0": 0.4170661781713351,
+      "strict_aligned1": 0.44764414839199335,
+      "strict_signed_gap_pp": 3.0577970220658224,
+      "weighted_broad_signed_gap_pp": 3.6070113454309882,
+      "s0_broad_signed_gap_pp": 2.2412034445153606
+    },
+    "A-M04-K2__raw": {
+      "route": "A",
+      "name": "raw",
+      "ari": 0.6122572689833264,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7909390881042855,
+      "location_share_native_unweighted_bss": 0.7919382695012513,
+      "broad_aligned0": 0.4647367279535154,
+      "broad_aligned1": 0.6710370116430568,
+      "broad_signed_gap_pp": 20.630028368954147,
+      "strict_aligned0": 0.3205511050682248,
+      "strict_aligned1": 0.47705557671434357,
+      "strict_signed_gap_pp": 15.650447164611874,
+      "weighted_broad_signed_gap_pp": 17.59795266551575,
+      "s0_broad_signed_gap_pp": 20.630028368954147
+    },
+    "A-M04-K2__strict": {
+      "route": "A",
+      "name": "strict",
+      "ari": 0.34888330137826357,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7505594899194873,
+      "location_share_native_unweighted_bss": 0.8176121581617021,
+      "broad_aligned0": 0.5253714090746724,
+      "broad_aligned1": 0.680894731789608,
+      "broad_signed_gap_pp": 15.552332271493563,
+      "strict_aligned0": 0.3353451434172619,
+      "strict_aligned1": 0.5097950137592524,
+      "strict_signed_gap_pp": 17.44498703419905,
+      "weighted_broad_signed_gap_pp": 13.170274949530047,
+      "s0_broad_signed_gap_pp": 15.552332271493563
+    },
+    "A-M04-K2__weight": {
+      "route": "A",
+      "name": "weight",
+      "ari": 0.019930143423198623,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.0031438177174938913,
+      "location_share_native_unweighted_bss": 0.0031438177174938904,
+      "broad_aligned0": 0.6048232054849098,
+      "broad_aligned1": 0.6188604479545575,
+      "broad_signed_gap_pp": 1.403724246964777,
+      "strict_aligned0": 0.4228739162363497,
+      "strict_aligned1": 0.4420599205997502,
+      "strict_signed_gap_pp": 1.918600436340051,
+      "weighted_broad_signed_gap_pp": 2.6605962466969224,
+      "s0_broad_signed_gap_pp": 1.403724246964777
+    }
+  },
+  "common_seven_evaluation": {
+    "B-M04-K2__leave_location_out": {
+      "space": "common seven-dimensional frozen unweighted S0 StandardScaler",
+      "reference": {
+        "tss": 3192.0,
+        "wss": 3102.8014830827697,
+        "bss": 89.19851691723048,
+        "partition_share": 0.027944397530460675,
+        "effective_k": 2,
+        "valid_n": 456,
+        "sizes": [
+          186,
+          270
+        ],
+        "ch": 13.051472000776526,
+        "db": 5.5384601846369765,
+        "db_components": {
+          "scatter": [
+            2.5110875325197757,
+            2.473301386714868
+          ],
+          "center_distances": [
+            [
+              0.0,
+              0.8999593304039163
+            ],
+            [
+              0.8999593304039163,
+              0.0
+            ]
+          ],
+          "worst_other_label": [
+            1,
+            0
+          ],
+          "max_ratio": [
+            5.538460184636976,
+            5.538460184636976
+          ]
+        },
+        "silhouette": {
+          "min": -0.11884770496056751,
+          "p25": -0.01497519045612503,
+          "median": 0.03155540918654787,
+          "p75": 0.07518740730555154,
+          "p95": 0.11594331728091847,
+          "max": 0.14310905444792793,
+          "mean": 0.027761550745296883,
+          "sd": 0.05928397253078597,
+          "p5": -0.0748120706158263,
+          "n": 456,
+          "negative_n": 147,
+          "negative_share": 0.3223684210526316
+        },
+        "undefined_reason": null
+      },
+      "alternative": {
+        "tss": 3192.0,
+        "wss": 2760.347785313068,
+        "bss": 431.6522146869315,
+        "partition_share": 0.1352293905660813,
+        "effective_k": 2,
+        "valid_n": 456,
+        "sizes": [
+          220,
+          236
+        ],
+        "ch": 70.99471541613758,
+        "db": 2.413179158923082,
+        "db_components": {
+          "scatter": [
+            2.3317470790496873,
+            2.36688708477249
+          ],
+          "center_distances": [
+            [
+              0.0,
+              1.9470722455265257
+            ],
+            [
+              1.9470722455265257,
+              0.0
+            ]
+          ],
+          "worst_other_label": [
+            1,
+            0
+          ],
+          "max_ratio": [
+            2.4131791589230818,
+            2.4131791589230818
+          ]
+        },
+        "silhouette": {
+          "min": -0.023869652840727756,
+          "p25": 0.06588429731385206,
+          "median": 0.11597465001511498,
+          "p75": 0.18135175757664485,
+          "p95": 0.2608787724055267,
+          "max": 0.3150930483947042,
+          "mean": 0.12474825218072758,
+          "sd": 0.07551979805758885,
+          "p5": 0.01530627617748703,
+          "n": 456,
+          "negative_n": 11,
+          "negative_share": 0.02412280701754386
+        },
+        "undefined_reason": null
+      },
+      "not_model_selection": "No direct ranking against different-dimensional native scores."
+    },
+    "A-M03-K3__leave_location_out": {
+      "space": "common seven-dimensional frozen unweighted S0 StandardScaler",
+      "reference": {
+        "tss": 3192.0,
+        "wss": 2439.992732095221,
+        "bss": 752.0072679047792,
+        "partition_share": 0.23559124934360248,
+        "effective_k": 3,
+        "valid_n": 456,
+        "sizes": [
+          161,
+          132,
+          163
+        ],
+        "ch": 69.80743997305699,
+        "db": 1.9901997730329877,
+        "db_components": {
+          "scatter": [
+            2.175269565359622,
+            2.106939489782505,
+            2.283502662916491
+          ],
+          "center_distances": [
+            [
+              0.0,
+              2.1526493409369327,
+              2.3078540973152437
+            ],
+            [
+              2.1526493409369327,
+              0.0,
+              2.2055178324069518
+            ],
+            [
+              2.3078540973152437,
+              2.2055178324069518,
+              0.0
+            ]
+          ],
+          "worst_other_label": [
+            1,
+            2,
+            1
+          ],
+          "max_ratio": [
+            1.9892738560374685,
+            1.9906627315307475,
+            1.9906627315307475
+          ]
+        },
+        "silhouette": {
+          "min": -0.18854878282692233,
+          "p25": 0.06130594269156322,
+          "median": 0.1217537151498846,
+          "p75": 0.18633236363212297,
+          "p95": 0.2718748259947222,
+          "max": 0.3322311421382521,
+          "mean": 0.12463728671796191,
+          "sd": 0.08998495026291116,
+          "p5": -0.02001617043900101,
+          "n": 456,
+          "negative_n": 38,
+          "negative_share": 0.08333333333333333
+        },
+        "undefined_reason": null
+      },
+      "alternative": {
+        "tss": 3192.0,
+        "wss": 2411.5678389726536,
+        "bss": 780.4321610273469,
+        "partition_share": 0.24449629104866757,
+        "effective_k": 3,
+        "valid_n": 456,
+        "sizes": [
+          154,
+          154,
+          148
+        ],
+        "ch": 73.29998419119678,
+        "db": 1.9739055022902985,
+        "db_components": {
+          "scatter": [
+            2.327977531606879,
+            2.047168143240223,
+            2.1777372424542545
+          ],
+          "center_distances": [
+            [
+              0.0,
+              2.2223588836722996,
+              2.430198994619358
+            ],
+            [
+              2.2223588836722996,
+              0.0,
+              2.137557221191474
+            ],
+            [
+              2.430198994619358,
+              2.137557221191474,
+              0.0
+            ]
+          ],
+          "worst_other_label": [
+            1,
+            2,
+            1
+          ],
+          "max_ratio": [
+            1.968694483591897,
+            1.976511011639499,
+            1.976511011639499
+          ]
+        },
+        "silhouette": {
+          "min": -0.08092083138620024,
+          "p25": 0.06530319528301974,
+          "median": 0.12598541247386696,
+          "p75": 0.1836564752868518,
+          "p95": 0.2838691977442303,
+          "max": 0.33841069157701653,
+          "mean": 0.12878454552261176,
+          "sd": 0.08791916291134727,
+          "p5": -0.004355588279500893,
+          "n": 456,
+          "negative_n": 25,
+          "negative_share": 0.05482456140350877
+        },
+        "undefined_reason": null
+      },
+      "not_model_selection": "No direct ranking against different-dimensional native scores."
+    },
+    "A-M04-K2__leave_location_out": {
+      "space": "common seven-dimensional frozen unweighted S0 StandardScaler",
+      "reference": {
+        "tss": 3192.0,
+        "wss": 3101.191883898822,
+        "bss": 90.8081161011782,
+        "partition_share": 0.028448657926434272,
+        "effective_k": 2,
+        "valid_n": 456,
+        "sizes": [
+          177,
+          279
+        ],
+        "ch": 13.293883852844479,
+        "db": 5.418778148525043,
+        "db_components": {
+          "scatter": [
+            2.510711788111201,
+            2.4512954140856786
+          ],
+          "center_distances": [
+            [
+              0.0,
+              0.9157059149113729
+            ],
+            [
+              0.9157059149113729,
+              0.0
+            ]
+          ],
+          "worst_other_label": [
+            1,
+            0
+          ],
+          "max_ratio": [
+            5.418778148525043,
+            5.418778148525043
+          ]
+        },
+        "silhouette": {
+          "min": -0.1344124252812679,
+          "p25": -0.01298257502468683,
+          "median": 0.03409152900027698,
+          "p75": 0.07663194228508692,
+          "p95": 0.12410380737676464,
+          "max": 0.1543945180960747,
+          "mean": 0.029986898902258422,
+          "sd": 0.0621658338013959,
+          "p5": -0.08060666037751134,
+          "n": 456,
+          "negative_n": 140,
+          "negative_share": 0.30701754385964913
+        },
+        "undefined_reason": null
+      },
+      "alternative": {
+        "tss": 3192.0,
+        "wss": 2725.503081068666,
+        "bss": 466.49691893133365,
+        "partition_share": 0.14614565129427745,
+        "effective_k": 2,
+        "valid_n": 456,
+        "sizes": [
+          237,
+          219
+        ],
+        "ch": 77.70660861325574,
+        "db": 2.2959959070660867,
+        "db_components": {
+          "scatter": [
+            2.26934963943773,
+            2.3788170099631394
+          ],
+          "center_distances": [
+            [
+              0.0,
+              2.0244664352823163
+            ],
+            [
+              2.0244664352823163,
+              0.0
+            ]
+          ],
+          "worst_other_label": [
+            1,
+            0
+          ],
+          "max_ratio": [
+            2.2959959070660867,
+            2.2959959070660867
+          ]
+        },
+        "silhouette": {
+          "min": -0.04138798289756945,
+          "p25": 0.07735574310865917,
+          "median": 0.13200110903557988,
+          "p75": 0.1943747678242706,
+          "p95": 0.28049854911116723,
+          "max": 0.3182841208243069,
+          "mean": 0.1355779374819923,
+          "sd": 0.08257494039606883,
+          "p5": 0.002189123668888396,
+          "n": 456,
+          "negative_n": 21,
+          "negative_share": 0.046052631578947366
+        },
+        "undefined_reason": null
+      },
+      "not_model_selection": "No direct ranking against different-dimensional native scores."
+    }
+  },
+  "scaling_pair_comparisons": {
+    "raw_scale_vs_standard": {
+      "ari": 0.2500214007371995,
+      "nmi": 0.23457858949722105,
+      "n": 456,
+      "effective_left": 3,
+      "effective_right": 3,
+      "status": "valid",
+      "table": [
+        [
+          73,
+          34,
+          14
+        ],
+        [
+          53,
+          104,
+          35
+        ],
+        [
+          11,
+          13,
+          119
+        ]
+      ],
+      "map_original_to_reference": {
+        "0": 0,
+        "1": 1,
+        "2": 2
+      },
+      "matched_n": 296,
+      "aligned_agreement": 0.6491228070175439,
+      "unmatched_reference": [],
+      "unmatched_original": [],
+      "absent_reference": [],
+      "groups": [
+        {
+          "reference_label": 0,
+          "original_label": 0,
+          "sampled_reference_n": 121,
+          "matched_n": 137,
+          "overlap": 73,
+          "absent_reference": false,
+          "jaccard": 0.3945945945945946,
+          "precision": 0.5328467153284672,
+          "recall": 0.6033057851239669
+        },
+        {
+          "reference_label": 1,
+          "original_label": 1,
+          "sampled_reference_n": 192,
+          "matched_n": 151,
+          "overlap": 104,
+          "absent_reference": false,
+          "jaccard": 0.4351464435146444,
+          "precision": 0.6887417218543046,
+          "recall": 0.5416666666666666
+        },
+        {
+          "reference_label": 2,
+          "original_label": 2,
+          "sampled_reference_n": 143,
+          "matched_n": 168,
+          "overlap": 119,
+          "absent_reference": false,
+          "jaccard": 0.6197916666666666,
+          "precision": 0.7083333333333334,
+          "recall": 0.8321678321678322
+        }
+      ],
+      "alignment_objective": "maximize common assigned villages; only positive-overlap pairs are mapped"
+    },
+    "compatible_standard_vs_no_scale": {
+      "ari": 0.11644071445123062,
+      "nmi": 0.13989856136193635,
+      "n": 456,
+      "effective_left": 3,
+      "effective_right": 3,
+      "status": "valid",
+      "table": [
+        [
+          4,
+          83,
+          74
+        ],
+        [
+          45,
+          13,
+          74
+        ],
+        [
+          31,
+          97,
+          35
+        ]
+      ],
+      "map_original_to_reference": {
+        "2": 0,
+        "0": 1,
+        "1": 2
+      },
+      "matched_n": 216,
+      "aligned_agreement": 0.47368421052631576,
+      "unmatched_reference": [],
+      "unmatched_original": [],
+      "absent_reference": [],
+      "groups": [
+        {
+          "reference_label": 0,
+          "original_label": 2,
+          "sampled_reference_n": 161,
+          "matched_n": 183,
+          "overlap": 74,
+          "absent_reference": false,
+          "jaccard": 0.2740740740740741,
+          "precision": 0.40437158469945356,
+          "recall": 0.45962732919254656
+        },
+        {
+          "reference_label": 1,
+          "original_label": 0,
+          "sampled_reference_n": 132,
+          "matched_n": 80,
+          "overlap": 45,
+          "absent_reference": false,
+          "jaccard": 0.2694610778443114,
+          "precision": 0.5625,
+          "recall": 0.3409090909090909
+        },
+        {
+          "reference_label": 2,
+          "original_label": 1,
+          "sampled_reference_n": 163,
+          "matched_n": 193,
+          "overlap": 97,
+          "absent_reference": false,
+          "jaccard": 0.3745173745173745,
+          "precision": 0.5025906735751295,
+          "recall": 0.5950920245398773
+        }
+      ],
+      "alignment_objective": "maximize common assigned villages; only positive-overlap pairs are mapped"
+    },
+    "compatible_standard_vs_robust": {
+      "ari": 0.8649629419527939,
+      "nmi": 0.82109040953838,
+      "n": 456,
+      "effective_left": 3,
+      "effective_right": 3,
+      "status": "valid",
+      "table": [
+        [
+          2,
+          0,
+          159
+        ],
+        [
+          129,
+          2,
+          1
+        ],
+        [
+          5,
+          147,
+          11
+        ]
+      ],
+      "map_original_to_reference": {
+        "2": 0,
+        "0": 1,
+        "1": 2
+      },
+      "matched_n": 435,
+      "aligned_agreement": 0.9539473684210527,
+      "unmatched_reference": [],
+      "unmatched_original": [],
+      "absent_reference": [],
+      "groups": [
+        {
+          "reference_label": 0,
+          "original_label": 2,
+          "sampled_reference_n": 161,
+          "matched_n": 171,
+          "overlap": 159,
+          "absent_reference": false,
+          "jaccard": 0.9190751445086706,
+          "precision": 0.9298245614035088,
+          "recall": 0.9875776397515528
+        },
+        {
+          "reference_label": 1,
+          "original_label": 0,
+          "sampled_reference_n": 132,
+          "matched_n": 136,
+          "overlap": 129,
+          "absent_reference": false,
+          "jaccard": 0.9280575539568345,
+          "precision": 0.9485294117647058,
+          "recall": 0.9772727272727273
+        },
+        {
+          "reference_label": 2,
+          "original_label": 1,
+          "sampled_reference_n": 163,
+          "matched_n": 149,
+          "overlap": 147,
+          "absent_reference": false,
+          "jaccard": 0.8909090909090909,
+          "precision": 0.9865771812080537,
+          "recall": 0.901840490797546
+        }
+      ],
+      "alignment_objective": "maximize common assigned villages; only positive-overlap pairs are mapped"
+    }
+  },
+  "integrated_candidates": {
+    "B-M04-K2": {
+      "unit44_interpretability": {
+        "model_id": "B-M04-K2",
+        "route": "B",
+        "purpose": "2024 主要高穩定性候選",
+        "silhouette": 0.19319764240447132,
+        "ch": 127.65306744935754,
+        "db": 1.7799987581103551,
+        "fixed_subsample_ari": {
+          "min": 0.8722036087124806,
+          "p25": 0.9672723818479483,
+          "median": 0.9781263530662845,
+          "p75": 0.9890274547800276,
+          "p95": 1.0,
+          "max": 1.0,
+          "mean": 0.975636943380842,
+          "sd": 0.02253989061708301,
+          "p5": 0.950559912710915,
+          "n": 50
+        },
+        "weakest_group_jaccard": 0.9868421052631579,
+        "location_bss_share": 0.7525732188924777,
+        "block_bss_shares": {
+          "Temporal": 0.026946977324137724,
+          "Location": 0.7525732188924777,
+          "Collision": 0.22047980378338428
+        },
+        "raw_feature_span_pp": [
+          0.808489680978075,
+          0.6466755943270758,
+          1.2870843772280551,
+          1.3944414245356778,
+          20.498233991441612,
+          4.57125152024357,
+          5.655536032018754,
+          0.564721649414543
+        ],
+        "smoothed_span_pp": [
+          0.29139458124718687,
+          0.6866257587535424,
+          0.9256517115637533,
+          0.9394432748626419,
+          14.515497215186157,
+          3.0296002133452267,
+          3.0530057957301766,
+          0.1098849786103015
+        ],
+        "ward_ari": 0.5670247664838605,
+        "ward_nmi": 0.4599662117204373,
+        "min_cluster_n": 186,
+        "negative_silhouette_n": 4,
+        "stability_lt075_n": 4,
+        "same_label_edge_share": 0.5601965601965602,
+        "size_matched_baseline_edge_share": 0.5159051474840949,
+        "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+        "naming_status": "provisional",
+        "names_with_feature_evidence": 2,
+        "limitations": [
+          "Clustering inputs are also profiling features. Group separations are descriptive.",
+          "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+          "Counts provide sample context and feature-specific denominators."
+        ]
+      },
+      "method_families": {
+        "feature_set": [
+          {
+            "name": "A2",
+            "ari": 0.052017858822271515,
+            "nmi": 0.040408489142867654,
+            "agreement": 0.6162280701754386,
+            "min_jaccard": 0.40273037542662116
+          }
+        ],
+        "spatial": [
+          {
+            "name": "S1_assignment",
+            "ari": 0.9737746819663528,
+            "nmi": 0.9421608356378899,
+            "agreement": 0.993421052631579,
+            "min_jaccard": 0.9840425531914894
+          },
+          {
+            "name": "S1_fixed_refit",
+            "ari": 0.9737746819663528,
+            "nmi": 0.9421608356378899,
+            "agreement": 0.993421052631579,
+            "min_jaccard": 0.9840425531914894
+          },
+          {
+            "name": "S1_full",
+            "ari": 0.9737746819663528,
+            "nmi": 0.9421608356378899,
+            "agreement": 0.993421052631579,
+            "min_jaccard": 0.9840425531914894
+          }
+        ],
+        "threshold": [
+          {
+            "name": "T10_fixed",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          },
+          {
+            "name": "T10_refit",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          },
+          {
+            "name": "T5_fixed",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          },
+          {
+            "name": "T5_refit",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          }
+        ],
+        "proportion": [
+          {
+            "name": "eb",
+            "ari": 0.9824769668168578,
+            "nmi": 0.9584175326380062,
+            "agreement": 0.9956140350877193,
+            "min_jaccard": 0.9893048128342246
+          },
+          {
+            "name": "raw",
+            "ari": 0.9138790169127408,
+            "nmi": 0.8659396280607274,
+            "agreement": 0.9780701754385965,
+            "min_jaccard": 0.946236559139785
+          }
+        ],
+        "leave_location_out": [
+          {
+            "name": "leave_location_out",
+            "ari": 0.005544277935079683,
+            "nmi": 0.005002727625386978,
+            "agreement": 0.543859649122807,
+            "min_jaccard": 0.32247557003257327
+          }
+        ],
+        "intersection_definition": [
+          {
+            "name": "strict",
+            "ari": 0.2658328087879957,
+            "nmi": 0.25560771714059055,
+            "agreement": 0.7587719298245614,
+            "min_jaccard": 0.60431654676259
+          }
+        ],
+        "weighting": [
+          {
+            "name": "weight",
+            "ari": 0.030263069943763505,
+            "nmi": 0.023496630503478628,
+            "agreement": 0.5899122807017544,
+            "min_jaccard": 0.3724832214765101
+          }
+        ]
+      },
+      "membership_assessment": "方法敏感；須依家族條件解讀",
+      "profile_assessment": "M03 K3 standard-scaled seven/eight-dimensional temporal/collision profiles require explicit examination; M04 K2 location contrast persists under S1 and thresholds but depends on feature definition/weighting.",
+      "not_final_selection": true,
+      "counter_evidence_preserved": true
+    },
+    "A-M03-K3": {
+      "unit44_interpretability": {
+        "model_id": "A-M03-K3",
+        "route": "A",
+        "purpose": "主要多面向候選",
+        "silhouette": 0.1241157245050724,
+        "ch": 66.34594402437916,
+        "db": 2.060113761093945,
+        "fixed_subsample_ari": {
+          "min": 0.7421693911146116,
+          "p25": 0.8565076140114968,
+          "median": 0.8900918543239984,
+          "p75": 0.908432379834434,
+          "p95": 0.9401237542759066,
+          "max": 0.9600837374944292,
+          "mean": 0.8797514046250846,
+          "sd": 0.04664326802702605,
+          "p5": 0.8027784200638879,
+          "n": 50
+        },
+        "weakest_group_jaccard": 0.9095004095004096,
+        "location_bss_share": 0.09010339699908597,
+        "block_bss_shares": {
+          "Temporal": 0.30033239870052425,
+          "Location": 0.09010339699908597,
+          "Collision": 0.6095642043003897
+        },
+        "raw_feature_span_pp": [
+          3.630073098170933,
+          3.7254167392625144,
+          4.673248903198324,
+          6.221265467646192,
+          11.384668409848842,
+          10.490069812928422,
+          11.428607392076861,
+          6.681076608598794
+        ],
+        "smoothed_span_pp": [
+          2.880355206331325,
+          3.065672413487708,
+          3.814717050834314,
+          5.53918979807341,
+          9.515388318500905,
+          7.8739006552297095,
+          8.527132762514425,
+          4.814453670228061
+        ],
+        "ward_ari": 0.320910895864959,
+        "ward_nmi": 0.32717357139355463,
+        "min_cluster_n": 132,
+        "negative_silhouette_n": 19,
+        "stability_lt075_n": 34,
+        "same_label_edge_share": 0.4774774774774775,
+        "size_matched_baseline_edge_share": 0.3347696163485637,
+        "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+        "naming_status": "provisional",
+        "names_with_feature_evidence": 3,
+        "limitations": [
+          "Clustering inputs are also profiling features. Group separations are descriptive.",
+          "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+          "Counts provide sample context and feature-specific denominators."
+        ]
+      },
+      "method_families": {
+        "feature_set": [
+          {
+            "name": "A2",
+            "ari": 0.852722617018472,
+            "nmi": 0.8071685045858987,
+            "agreement": 0.9495614035087719,
+            "min_jaccard": 0.8971428571428571
+          }
+        ],
+        "scaling": [
+          {
+            "name": "M01",
+            "ari": 0.27004573522766384,
+            "nmi": 0.24811542528410876,
+            "agreement": 0.6644736842105263,
+            "min_jaccard": 0.39779005524861877
+          },
+          {
+            "name": "M05",
+            "ari": 0.8649629419527939,
+            "nmi": 0.82109040953838,
+            "agreement": 0.9539473684210527,
+            "min_jaccard": 0.8909090909090909
+          },
+          {
+            "name": "M10",
+            "ari": 0.11644071445123062,
+            "nmi": 0.13989856136193635,
+            "agreement": 0.47368421052631576,
+            "min_jaccard": 0.2694610778443114
+          }
+        ],
+        "spatial": [
+          {
+            "name": "S1_assignment",
+            "ari": 0.9608627721585425,
+            "nmi": 0.9370522240389726,
+            "agreement": 0.9868421052631579,
+            "min_jaccard": 0.9696969696969697
+          },
+          {
+            "name": "S1_fixed_refit",
+            "ari": 0.872579501244169,
+            "nmi": 0.8260240114901563,
+            "agreement": 0.956140350877193,
+            "min_jaccard": 0.9041916167664671
+          },
+          {
+            "name": "S1_full",
+            "ari": 0.8608748701193415,
+            "nmi": 0.8134819837673144,
+            "agreement": 0.9517543859649122,
+            "min_jaccard": 0.8982035928143712
+          }
+        ],
+        "historical_boundary": [
+          {
+            "name": "S2_assignment",
+            "ari": 0.8964870863268403,
+            "nmi": 0.8409767229592835,
+            "agreement": 0.9649122807017544,
+            "min_jaccard": 0.9285714285714286
+          },
+          {
+            "name": "S2_full",
+            "ari": 0.8724699845812879,
+            "nmi": 0.8171980907898864,
+            "agreement": 0.956140350877193,
+            "min_jaccard": 0.9041916167664671
+          },
+          {
+            "name": "S3_assignment",
+            "ari": 0.8709593632610657,
+            "nmi": 0.8144582421455919,
+            "agreement": 0.956140350877193,
+            "min_jaccard": 0.9058823529411765
+          },
+          {
+            "name": "S3_full",
+            "ari": 0.8191033305097906,
+            "nmi": 0.7595962344352809,
+            "agreement": 0.9364035087719298,
+            "min_jaccard": 0.8654970760233918
+          }
+        ],
+        "threshold": [
+          {
+            "name": "T10_fixed",
+            "ari": 0.9858667342781519,
+            "nmi": 0.978136092630847,
+            "agreement": 0.9955555555555555,
+            "min_jaccard": 0.9875776397515528
+          },
+          {
+            "name": "T10_refit",
+            "ari": 0.8949279581114608,
+            "nmi": 0.8626182610541349,
+            "agreement": 0.9644444444444444,
+            "min_jaccard": 0.9212121212121213
+          },
+          {
+            "name": "T5_fixed",
+            "ari": 0.8914778905096062,
+            "nmi": 0.8538936452341949,
+            "agreement": 0.9624724061810155,
+            "min_jaccard": 0.9185185185185185
+          },
+          {
+            "name": "T5_refit",
+            "ari": 0.885632828503874,
+            "nmi": 0.8476739792968493,
+            "agreement": 0.9602649006622517,
+            "min_jaccard": 0.9111111111111111
+          }
+        ],
+        "proportion": [
+          {
+            "name": "eb",
+            "ari": 0.7826088834045409,
+            "nmi": 0.7536504010626089,
+            "agreement": 0.9254385964912281,
+            "min_jaccard": 0.8385416666666666
+          },
+          {
+            "name": "raw",
+            "ari": 0.9025240349771145,
+            "nmi": 0.8683027458993875,
+            "agreement": 0.9671052631578947,
+            "min_jaccard": 0.9146341463414634
+          }
+        ],
+        "fixed_smoothing": [
+          {
+            "name": "fixed10",
+            "ari": 0.9555690826092781,
+            "nmi": 0.9253443783369942,
+            "agreement": 0.9846491228070176,
+            "min_jaccard": 0.9555555555555556
+          },
+          {
+            "name": "fixed20",
+            "ari": 0.9740480382411404,
+            "nmi": 0.9545653311568254,
+            "agreement": 0.9912280701754386,
+            "min_jaccard": 0.9772727272727273
+          },
+          {
+            "name": "fixed5",
+            "ari": 0.8856593756915725,
+            "nmi": 0.8491350034974223,
+            "agreement": 0.9605263157894737,
+            "min_jaccard": 0.9166666666666666
+          }
+        ],
+        "leave_location_out": [
+          {
+            "name": "leave_location_out",
+            "ari": 0.7274131156157152,
+            "nmi": 0.6765356782934923,
+            "agreement": 0.8991228070175439,
+            "min_jaccard": 0.7439024390243902
+          }
+        ],
+        "intersection_definition": [
+          {
+            "name": "strict",
+            "ari": 0.8379471566449744,
+            "nmi": 0.7887011376510307,
+            "agreement": 0.9429824561403509,
+            "min_jaccard": 0.8552631578947368
+          }
+        ],
+        "weighting": [
+          {
+            "name": "weight",
+            "ari": 0.21811565134121097,
+            "nmi": 0.24181873378569943,
+            "agreement": 0.5526315789473685,
+            "min_jaccard": 0.2905027932960894
+          }
+        ]
+      },
+      "membership_assessment": "方法敏感；須依家族條件解讀",
+      "profile_assessment": "M03 K3 standard-scaled seven/eight-dimensional temporal/collision profiles require explicit examination; M04 K2 location contrast persists under S1 and thresholds but depends on feature definition/weighting.",
+      "not_final_selection": true,
+      "counter_evidence_preserved": true
+    },
+    "A-M04-K2": {
+      "unit44_interpretability": {
+        "model_id": "A-M04-K2",
+        "route": "A",
+        "purpose": "主要高穩定性候選",
+        "silhouette": 0.19914315646971964,
+        "ch": 127.92672967517768,
+        "db": 1.7625445372791233,
+        "fixed_subsample_ari": {
+          "min": 0.6770217741680624,
+          "p25": 0.8393717650784426,
+          "median": 0.935023656420163,
+          "p75": 0.9672524821870869,
+          "p95": 0.9890023273356174,
+          "max": 1.0,
+          "mean": 0.8977544867150341,
+          "sd": 0.09614435187823961,
+          "p5": 0.7045191624572722,
+          "n": 50
+        },
+        "weakest_group_jaccard": 0.958904109589041,
+        "location_bss_share": 0.7489859973661146,
+        "block_bss_shares": {
+          "Temporal": 0.01641220976292327,
+          "Location": 0.7489859973661146,
+          "Collision": 0.23460179287096158
+        },
+        "raw_feature_span_pp": [
+          1.0742207408072053,
+          0.24117927218130497,
+          0.4292703302033171,
+          0.20799594577457503,
+          18.91182969404141,
+          3.8902885789003276,
+          4.625167097235308,
+          1.287041797174908
+        ],
+        "smoothed_span_pp": [
+          0.9894122996330385,
+          0.12241915776237955,
+          0.2687637816156149,
+          0.2613701399102164,
+          15.417626118866412,
+          3.1962010576517734,
+          3.3276133040841787,
+          0.8772346510005178
+        ],
+        "ward_ari": 0.376098441306866,
+        "ward_nmi": 0.3791989179891399,
+        "min_cluster_n": 177,
+        "negative_silhouette_n": 11,
+        "stability_lt075_n": 15,
+        "same_label_edge_share": 0.5986895986895987,
+        "size_matched_baseline_edge_share": 0.5239733950260266,
+        "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+        "naming_status": "provisional",
+        "names_with_feature_evidence": 2,
+        "limitations": [
+          "Clustering inputs are also profiling features. Group separations are descriptive.",
+          "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+          "Counts provide sample context and feature-specific denominators."
+        ]
+      },
+      "method_families": {
+        "feature_set": [
+          {
+            "name": "A2",
+            "ari": 0.19444459776610012,
+            "nmi": 0.17049012641337413,
+            "agreement": 0.7214912280701754,
+            "min_jaccard": 0.5330882352941176
+          }
+        ],
+        "spatial": [
+          {
+            "name": "S1_assignment",
+            "ari": 0.9824543627120184,
+            "nmi": 0.9579645679486481,
+            "agreement": 0.9956140350877193,
+            "min_jaccard": 0.9887640449438202
+          },
+          {
+            "name": "S1_fixed_refit",
+            "ari": 0.9737370079860157,
+            "nmi": 0.9414670943290147,
+            "agreement": 0.993421052631579,
+            "min_jaccard": 0.9831460674157303
+          },
+          {
+            "name": "S1_full",
+            "ari": 0.9737370079860157,
+            "nmi": 0.9414670943290147,
+            "agreement": 0.993421052631579,
+            "min_jaccard": 0.9831460674157303
+          }
+        ],
+        "historical_boundary": [
+          {
+            "name": "S2_assignment",
+            "ari": 0.8395729125541024,
+            "nmi": 0.7425906186196762,
+            "agreement": 0.9583333333333334,
+            "min_jaccard": 0.8983957219251337
+          },
+          {
+            "name": "S2_full",
+            "ari": 0.8396020369629044,
+            "nmi": 0.7435558541441658,
+            "agreement": 0.9583333333333334,
+            "min_jaccard": 0.898936170212766
+          },
+          {
+            "name": "S3_assignment",
+            "ari": 0.8396020369629044,
+            "nmi": 0.7435558541441658,
+            "agreement": 0.9583333333333334,
+            "min_jaccard": 0.898936170212766
+          },
+          {
+            "name": "S3_full",
+            "ari": 0.7998553695072751,
+            "nmi": 0.7050384312124099,
+            "agreement": 0.9473684210526315,
+            "min_jaccard": 0.8769230769230769
+          }
+        ],
+        "threshold": [
+          {
+            "name": "T10_fixed",
+            "ari": 0.9910866997245251,
+            "nmi": 0.9786744177808135,
+            "agreement": 0.9977777777777778,
+            "min_jaccard": 0.9942196531791907
+          },
+          {
+            "name": "T10_refit",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          },
+          {
+            "name": "T5_fixed",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          },
+          {
+            "name": "T5_refit",
+            "ari": 0.9823319645237388,
+            "nmi": 0.9622023253292937,
+            "agreement": 0.9955849889624724,
+            "min_jaccard": 0.9885714285714285
+          }
+        ],
+        "proportion": [
+          {
+            "name": "eb",
+            "ari": 0.9912086806229214,
+            "nmi": 0.9789885466116385,
+            "agreement": 0.9978070175438597,
+            "min_jaccard": 0.9943820224719101
+          },
+          {
+            "name": "raw",
+            "ari": 0.6122572689833264,
+            "nmi": 0.5529278204485194,
+            "agreement": 0.8925438596491229,
+            "min_jaccard": 0.7262569832402235
+          }
+        ],
+        "leave_location_out": [
+          {
+            "name": "leave_location_out",
+            "ari": 0.025670746610469936,
+            "nmi": 0.024085941901395926,
+            "agreement": 0.5833333333333334,
+            "min_jaccard": 0.3708609271523179
+          }
+        ],
+        "intersection_definition": [
+          {
+            "name": "strict",
+            "ari": 0.34888330137826357,
+            "nmi": 0.2690854340525995,
+            "agreement": 0.7960526315789473,
+            "min_jaccard": 0.6075949367088608
+          }
+        ],
+        "weighting": [
+          {
+            "name": "weight",
+            "ari": 0.019930143423198623,
+            "nmi": 0.02164169956829907,
+            "agreement": 0.5745614035087719,
+            "min_jaccard": 0.37012987012987014
+          }
+        ]
+      },
+      "membership_assessment": "方法敏感；須依家族條件解讀",
+      "profile_assessment": "M03 K3 standard-scaled seven/eight-dimensional temporal/collision profiles require explicit examination; M04 K2 location contrast persists under S1 and thresholds but depends on feature definition/weighting.",
+      "not_final_selection": true,
+      "counter_evidence_preserved": true
+    },
+    "B-M03-K2": {
+      "unit44_interpretability": {
+        "model_id": "B-M03-K2",
+        "route": "B",
+        "purpose": "2024 多面向對照",
+        "silhouette": 0.1110442013861442,
+        "ch": 61.762026283463996,
+        "db": 2.602798688495093,
+        "fixed_subsample_ari": {
+          "min": 0.011212238113832833,
+          "p25": 0.2762191283821117,
+          "median": 0.48715607409013123,
+          "p75": 0.8094836688625952,
+          "p95": 0.898849719400186,
+          "max": 0.9565254282970629,
+          "mean": 0.52801950590732,
+          "sd": 0.29511293219734847,
+          "p5": 0.015953871550418434,
+          "n": 50
+        },
+        "weakest_group_jaccard": 0.7380952380952381,
+        "location_bss_share": 0.037111312296051704,
+        "block_bss_shares": {
+          "Temporal": 0.6090514714165179,
+          "Location": 0.037111312296051704,
+          "Collision": 0.35383721628743026
+        },
+        "raw_feature_span_pp": [
+          5.536811788042614,
+          1.4748207499829857,
+          5.4606277398609855,
+          7.927545224158064,
+          5.259233317911239,
+          0.8266563513137162,
+          9.164586729821089,
+          3.882386707940011
+        ],
+        "smoothed_span_pp": [
+          4.0640267968315715,
+          1.209359916512795,
+          4.023112914601633,
+          6.159365580393797,
+          3.488403326747469,
+          0.5812556645066219,
+          5.7577759626005225,
+          2.1896202322607126
+        ],
+        "ward_ari": 0.39203839010463026,
+        "ward_nmi": 0.3097541949488285,
+        "min_cluster_n": 223,
+        "negative_silhouette_n": 20,
+        "stability_lt075_n": 110,
+        "same_label_edge_share": 0.5798525798525799,
+        "size_matched_baseline_edge_share": 0.49914208598419124,
+        "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+        "naming_status": "provisional",
+        "names_with_feature_evidence": 2,
+        "limitations": [
+          "Clustering inputs are also profiling features. Group separations are descriptive.",
+          "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+          "Counts provide sample context and feature-specific denominators."
+        ]
+      },
+      "method_families": {
+        "feature_set": [
+          {
+            "name": "A2",
+            "ari": 0.6719796889368679,
+            "nmi": 0.5939764556414261,
+            "agreement": 0.9100877192982456,
+            "min_jaccard": 0.8209606986899564
+          }
+        ],
+        "spatial": [
+          {
+            "name": "S1_fixed_refit",
+            "ari": 0.2754219780391789,
+            "nmi": 0.21349742741446562,
+            "agreement": 0.7631578947368421,
+            "min_jaccard": 0.6101083032490975
+          }
+        ],
+        "threshold": [
+          {
+            "name": "T10_fixed",
+            "ari": 0.38343085388976117,
+            "nmi": 0.30023553974861894,
+            "agreement": 0.8101851851851852,
+            "min_jaccard": 0.6771653543307087
+          }
+        ],
+        "proportion": [
+          {
+            "name": "eb",
+            "ari": 0.2187152860352863,
+            "nmi": 0.2247670073708101,
+            "agreement": 0.7346491228070176,
+            "min_jaccard": 0.5120967741935484
+          },
+          {
+            "name": "raw",
+            "ari": 0.22686997350476978,
+            "nmi": 0.1779152585977037,
+            "agreement": 0.7390350877192983,
+            "min_jaccard": 0.5703971119133574
+          }
+        ],
+        "intersection_definition": [
+          {
+            "name": "strict",
+            "ari": 0.7460003033974081,
+            "nmi": 0.6596902077582228,
+            "agreement": 0.9320175438596491,
+            "min_jaccard": 0.8702928870292888
+          }
+        ],
+        "weighting": [
+          {
+            "name": "weight",
+            "ari": 0.030263069943763505,
+            "nmi": 0.023496630503478628,
+            "agreement": 0.5899122807017544,
+            "min_jaccard": 0.3724832214765101
+          }
+        ]
+      },
+      "membership_assessment": "方法敏感；須依家族條件解讀",
+      "profile_assessment": "M03 K3 standard-scaled seven/eight-dimensional temporal/collision profiles require explicit examination; M04 K2 location contrast persists under S1 and thresholds but depends on feature definition/weighting.",
+      "not_final_selection": true,
+      "counter_evidence_preserved": true
+    },
+    "B-M04-K3": {
+      "unit44_interpretability": {
+        "model_id": "B-M04-K3",
+        "route": "B",
+        "purpose": "2024 三群區塊等權對照",
+        "silhouette": 0.1264625635135435,
+        "ch": 93.61214035478685,
+        "db": 2.0571951860272417,
+        "fixed_subsample_ari": {
+          "min": 0.279603654250576,
+          "p25": 0.7724053546886189,
+          "median": 0.9001454021763935,
+          "p75": 0.9522909586428883,
+          "p95": 0.9754969285440941,
+          "max": 0.9785025893848706,
+          "mean": 0.8001784256706883,
+          "sd": 0.22327846584883648,
+          "p5": 0.3757800069558661,
+          "n": 50
+        },
+        "weakest_group_jaccard": 0.9139622387959416,
+        "location_bss_share": 0.45335955128121186,
+        "block_bss_shares": {
+          "Temporal": 0.06989487391578193,
+          "Location": 0.45335955128121186,
+          "Collision": 0.4767455748030063
+        },
+        "raw_feature_span_pp": [
+          4.023625310608886,
+          0.8602582879528115,
+          1.6684236014037193,
+          2.789708014688577,
+          24.88238273485387,
+          8.56917783304427,
+          7.634465114075059,
+          8.808824621652072
+        ],
+        "smoothed_span_pp": [
+          2.926665801237818,
+          0.8442643117951065,
+          1.2838965858783733,
+          2.0733897042908342,
+          17.91179707065368,
+          5.301748031524955,
+          4.623867601950188,
+          4.6962003976434215
+        ],
+        "ward_ari": 0.3474538391609751,
+        "ward_nmi": 0.32691200887768473,
+        "min_cluster_n": 135,
+        "negative_silhouette_n": 28,
+        "stability_lt075_n": 63,
+        "same_label_edge_share": 0.3857493857493858,
+        "size_matched_baseline_edge_share": 0.33690958164642376,
+        "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+        "naming_status": "provisional",
+        "names_with_feature_evidence": 3,
+        "limitations": [
+          "Clustering inputs are also profiling features. Group separations are descriptive.",
+          "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+          "Counts provide sample context and feature-specific denominators."
+        ]
+      },
+      "method_families": {
+        "feature_set": [
+          {
+            "name": "A2",
+            "ari": 0.24331649633759353,
+            "nmi": 0.28053493086062425,
+            "agreement": 0.5635964912280702,
+            "min_jaccard": 0.23333333333333334
+          }
+        ],
+        "spatial": [
+          {
+            "name": "S1_fixed_refit",
+            "ari": 0.9181141537375966,
+            "nmi": 0.8707534331416924,
+            "agreement": 0.9714912280701754,
+            "min_jaccard": 0.927536231884058
+          }
+        ],
+        "threshold": [
+          {
+            "name": "T10_fixed",
+            "ari": 0.9601618961415767,
+            "nmi": 0.9342665579670258,
+            "agreement": 0.9861111111111112,
+            "min_jaccard": 0.96
+          }
+        ],
+        "proportion": [
+          {
+            "name": "eb",
+            "ari": 0.7310723574822199,
+            "nmi": 0.7287851442947905,
+            "agreement": 0.8969298245614035,
+            "min_jaccard": 0.7333333333333333
+          },
+          {
+            "name": "raw",
+            "ari": 0.3130741443954376,
+            "nmi": 0.348050263080902,
+            "agreement": 0.6008771929824561,
+            "min_jaccard": 0.24822695035460993
+          }
+        ],
+        "intersection_definition": [
+          {
+            "name": "strict",
+            "ari": 0.3660382202537564,
+            "nmi": 0.3375573742804414,
+            "agreement": 0.7390350877192983,
+            "min_jaccard": 0.5576923076923077
+          }
+        ],
+        "weighting": [
+          {
+            "name": "weight",
+            "ari": 0.29336858500617335,
+            "nmi": 0.2634366160737213,
+            "agreement": 0.6907894736842105,
+            "min_jaccard": 0.4827586206896552
+          }
+        ]
+      },
+      "membership_assessment": "方法敏感；須依家族條件解讀",
+      "profile_assessment": "M03 K3 standard-scaled seven/eight-dimensional temporal/collision profiles require explicit examination; M04 K2 location contrast persists under S1 and thresholds but depends on feature definition/weighting.",
+      "not_final_selection": true,
+      "counter_evidence_preserved": true
+    },
+    "A-M03-K2": {
+      "unit44_interpretability": {
+        "model_id": "A-M03-K2",
+        "route": "A",
+        "purpose": "兩群多面向對照",
+        "silhouette": 0.12513561206767354,
+        "ch": 69.2988305943928,
+        "db": 2.441415640844004,
+        "fixed_subsample_ari": {
+          "min": 0.07398677000496043,
+          "p25": 0.5873450230854428,
+          "median": 0.9087720522569708,
+          "p75": 0.9565255515800212,
+          "p95": 1.0,
+          "max": 1.0,
+          "mean": 0.7629117537317263,
+          "sd": 0.2630088209694382,
+          "p5": 0.1444021345297597,
+          "n": 50
+        },
+        "weakest_group_jaccard": 0.9503354326396495,
+        "location_bss_share": 0.003143817717493454,
+        "block_bss_shares": {
+          "Temporal": 0.42867878298695083,
+          "Location": 0.003143817717493454,
+          "Collision": 0.5681773992955559
+        },
+        "raw_feature_span_pp": [
+          2.4881353959350596,
+          3.418547780258373,
+          2.9392787191459604,
+          5.651188499941548,
+          1.403724246964777,
+          6.87927464086301,
+          4.367247726439313,
+          5.407543394169953
+        ],
+        "smoothed_span_pp": [
+          1.9404732220215353,
+          2.839820160761078,
+          2.35599124695951,
+          4.987838472902951,
+          1.128173596289539,
+          5.1108652246552895,
+          3.162636539974864,
+          4.028638062035962
+        ],
+        "ward_ari": 0.3388299890765886,
+        "ward_nmi": 0.2683564651059882,
+        "min_cluster_n": 211,
+        "negative_silhouette_n": 17,
+        "stability_lt075_n": 23,
+        "same_label_edge_share": 0.6060606060606061,
+        "size_matched_baseline_edge_share": 0.5016869095816464,
+        "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+        "naming_status": "provisional",
+        "names_with_feature_evidence": 2,
+        "limitations": [
+          "Clustering inputs are also profiling features. Group separations are descriptive.",
+          "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+          "Counts provide sample context and feature-specific denominators."
+        ]
+      },
+      "method_families": {
+        "feature_set": [
+          {
+            "name": "A2",
+            "ari": 0.897281886181362,
+            "nmi": 0.8330567414234444,
+            "agreement": 0.9736842105263158,
+            "min_jaccard": 0.9457013574660633
+          }
+        ],
+        "spatial": [
+          {
+            "name": "S1_fixed_refit",
+            "ari": 0.6505034590675222,
+            "nmi": 0.54095602028358,
+            "agreement": 0.9035087719298246,
+            "min_jaccard": 0.8095238095238095
+          }
+        ],
+        "threshold": [
+          {
+            "name": "T10_fixed",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          }
+        ],
+        "proportion": [
+          {
+            "name": "eb",
+            "ari": 0.42570987048340087,
+            "nmi": 0.42859152517500276,
+            "agreement": 0.8267543859649122,
+            "min_jaccard": 0.6827309236947792
+          },
+          {
+            "name": "raw",
+            "ari": 0.905626622321109,
+            "nmi": 0.8426478640281111,
+            "agreement": 0.9758771929824561,
+            "min_jaccard": 0.9483568075117371
+          }
+        ],
+        "intersection_definition": [
+          {
+            "name": "strict",
+            "ari": 0.7612687733970276,
+            "nmi": 0.6602239759932409,
+            "agreement": 0.9364035087719298,
+            "min_jaccard": 0.8733624454148472
+          }
+        ],
+        "weighting": [
+          {
+            "name": "weight",
+            "ari": 0.019930143423198623,
+            "nmi": 0.02164169956829907,
+            "agreement": 0.5745614035087719,
+            "min_jaccard": 0.37012987012987014
+          }
+        ]
+      },
+      "membership_assessment": "方法敏感；須依家族條件解讀",
+      "profile_assessment": "M03 K3 standard-scaled seven/eight-dimensional temporal/collision profiles require explicit examination; M04 K2 location contrast persists under S1 and thresholds but depends on feature definition/weighting.",
+      "not_final_selection": true,
+      "counter_evidence_preserved": true
+    },
+    "A-M04-K3": {
+      "unit44_interpretability": {
+        "model_id": "A-M04-K3",
+        "route": "A",
+        "purpose": "三群區塊等權對照",
+        "silhouette": 0.13761013364174743,
+        "ch": 97.16184762970205,
+        "db": 2.0089806344699777,
+        "fixed_subsample_ari": {
+          "min": 0.24071525808910033,
+          "p25": 0.7644576594583198,
+          "median": 0.8528845364376128,
+          "p75": 0.9352888898453826,
+          "p95": 0.9686207024862563,
+          "max": 0.9919973877460886,
+          "mean": 0.8337293532256244,
+          "sd": 0.13862692328539075,
+          "p5": 0.6780890132711506,
+          "n": 50
+        },
+        "weakest_group_jaccard": 0.879746835443038,
+        "location_bss_share": 0.45506558276542997,
+        "block_bss_shares": {
+          "Temporal": 0.1368211132247241,
+          "Location": 0.45506558276542997,
+          "Collision": 0.4081133040098456
+        },
+        "raw_feature_span_pp": [
+          1.6827337613281674,
+          1.7880867624811614,
+          1.6326463764980619,
+          5.413279908050306,
+          25.18923057893685,
+          8.376062595662484,
+          8.172177529310456,
+          4.379695169523227
+        ],
+        "smoothed_span_pp": [
+          1.4120684332609879,
+          1.4551170183258244,
+          1.3138474210812947,
+          4.728368367780744,
+          20.639156402239895,
+          6.300597700521592,
+          6.053009267627319,
+          3.193386368384718
+        ],
+        "ward_ari": 0.5037405406580113,
+        "ward_nmi": 0.4544357678545827,
+        "min_cluster_n": 99,
+        "negative_silhouette_n": 23,
+        "stability_lt075_n": 43,
+        "same_label_edge_share": 0.46355446355446356,
+        "size_matched_baseline_edge_share": 0.3584441873915558,
+        "geographic_note": "Exact-touch concentration and district diversity are descriptive. Static 456-village boundary and topology assumptions retained.",
+        "naming_status": "provisional",
+        "names_with_feature_evidence": 3,
+        "limitations": [
+          "Clustering inputs are also profiling features. Group separations are descriptive.",
+          "Weak Silhouette and Ward agreement allow continuous heterogeneity and model-specific borders.",
+          "Counts provide sample context and feature-specific denominators."
+        ]
+      },
+      "method_families": {
+        "feature_set": [
+          {
+            "name": "A2",
+            "ari": 0.2508838884507886,
+            "nmi": 0.3213775620425033,
+            "agreement": 0.6052631578947368,
+            "min_jaccard": 0.32567049808429116
+          }
+        ],
+        "spatial": [
+          {
+            "name": "S1_fixed_refit",
+            "ari": 0.6950677626428141,
+            "nmi": 0.6613306879341693,
+            "agreement": 0.8859649122807017,
+            "min_jaccard": 0.7248677248677249
+          }
+        ],
+        "threshold": [
+          {
+            "name": "T10_fixed",
+            "ari": 1.0,
+            "nmi": 1.0,
+            "agreement": 1.0,
+            "min_jaccard": 1.0
+          }
+        ],
+        "proportion": [
+          {
+            "name": "eb",
+            "ari": 0.685055298790662,
+            "nmi": 0.6315914381195736,
+            "agreement": 0.8793859649122807,
+            "min_jaccard": 0.7165775401069518
+          },
+          {
+            "name": "raw",
+            "ari": 0.802692829687496,
+            "nmi": 0.739533630730134,
+            "agreement": 0.9232456140350878,
+            "min_jaccard": 0.7623762376237624
+          }
+        ],
+        "intersection_definition": [
+          {
+            "name": "strict",
+            "ari": 0.3612784327290386,
+            "nmi": 0.3489090579344375,
+            "agreement": 0.7346491228070176,
+            "min_jaccard": 0.5308641975308642
+          }
+        ],
+        "weighting": [
+          {
+            "name": "weight",
+            "ari": 0.21811565134121097,
+            "nmi": 0.24181873378569937,
+            "agreement": 0.5526315789473685,
+            "min_jaccard": 0.2905027932960894
+          }
+        ]
+      },
+      "membership_assessment": "方法敏感；須依家族條件解讀",
+      "profile_assessment": "M03 K3 standard-scaled seven/eight-dimensional temporal/collision profiles require explicit examination; M04 K2 location contrast persists under S1 and thresholds but depends on feature definition/weighting.",
+      "not_final_selection": true,
+      "counter_evidence_preserved": true
+    }
+  },
+  "threshold_refit_contract": "Use pinned Unit3.6 refit matrices: T0 smoothing priors retained, scaler refitted to retained sample. This is not a prior-plus-scaler refit.",
+  "location_out_M04_weight_global_ratio_to_original_remainder": 1.3125
+}

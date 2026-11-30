@@ -1,0 +1,95 @@
+{
+  "version": "2.0",
+  "date": "2026-11-30",
+  "student_decision": "好，改採方案C",
+  "plan_status": "student_adopted_team_and_instructor_pending",
+  "existing_work_protection": "Retain Chapter 0–4.3 fixed deliverables, all original RQs and titles, all historical project records and Finding 01.",
+  "old_framework": {
+    "core": "D original, accident clustering then group external comparison",
+    "former_chapters_6_7": "Independent urban environment clustering and dual-clustering association retained as optional non-core history"
+  },
+  "original_title": {
+    "zh": "都市空間異質性與交通事故型態之關聯：以臺北市行政里的分群分析為例",
+    "en": "Urban Spatial Heterogeneity and Traffic Accident Patterns: A Clustering-Based Analysis of Taipei City"
+  },
+  "revised_title_proposal": {
+    "zh": "都市空間異質性與交通事故型態之關聯：以臺北市行政里的分群與關聯分析為例",
+    "en": "Urban Spatial Heterogeneity and Traffic Accident Patterns: A Clustering and Association Analysis of Taipei City",
+    "status": "pending team and instructor review"
+  },
+  "supporting_unit43": {
+    "results": {
+      "path": "finding/assets/taipei_cluster_stability_algorithm_comparison/stability_summary_tables.json",
+      "sha256": "c9bbec2fdd1ef5bca2a0ccd29bd1af86452e7e12a15140ab2b120048f0ffa980"
+    },
+    "evidence": {
+      "B-M04-K2": {
+        "silhouette": 0.19319764240447132,
+        "fixed_subsample_ari_median": 0.9781263530662845,
+        "ward_subsample_ari_median": 0.37803073160923034,
+        "location_share_common_bss_median": 0.7536664936978595
+      },
+      "A-M04-K2": {
+        "silhouette": 0.19914315646971964,
+        "fixed_subsample_ari_median": 0.935023656420163,
+        "ward_subsample_ari_median": 0.38506097644415477,
+        "location_share_common_bss_median": 0.7375276662204644
+      },
+      "A-M03-K3": {
+        "silhouette": 0.1241157245050724,
+        "fixed_subsample_ari_median": 0.8900918543239984,
+        "ward_subsample_ari_median": 0.21385387918462612,
+        "location_share_common_bss_median": null
+      }
+    },
+    "interpretation": "Stable accident descriptions have clear weighting and algorithm limits; independent direct analysis complements the typology."
+  },
+  "tracks": {
+    "A": {
+      "name": "Clustering Analysis",
+      "chapters": [
+        4,
+        5
+      ],
+      "position": "Data-driven descriptive typology",
+      "routes": {
+        "A": "2024–2025 pooled",
+        "B": "2024-only fitting, future 2025 frozen-model assignment"
+      }
+    },
+    "B": {
+      "name": "Direct Association Analysis",
+      "chapter": 6,
+      "candidate_rq_id": "RQ7",
+      "candidate_rq": "都市環境特徵與交通事故組成及事故負擔之間具有哪些直接統計關聯？這些關聯是否對不同年度、空間配對規格及統計模型具有穩健性？",
+      "analysis_authorized": false
+    }
+  },
+  "integration_chapter": 7,
+  "chapters": {
+    "0": "Project Setup",
+    "1": "Data Validation",
+    "2": "Data Engineering",
+    "3": "Exploratory Data Analysis",
+    "4": "Accident Pattern Clustering",
+    "5": "Cluster-based External Comparison",
+    "6": "Direct Association Analysis",
+    "7": "Integrated Research Findings",
+    "8": "Prediction（暫緩）",
+    "9": "Research Delivery"
+  },
+  "chapter6_units": {
+    "6.1": "Association Research Design",
+    "6.2": "Correlation & Exploratory Association",
+    "6.3": "Accident Composition Modeling",
+    "6.4": "Accident Burden Modeling",
+    "6.5": "Spatial & Temporal Robustness"
+  },
+  "chapter7_units": {
+    "7.1": "Cross-track Evidence Integration",
+    "7.2": "Integrated Findings & Implications"
+  },
+  "frozen_selection": "Finalize Track A in authorized Unit 4.7 independently of Track B. Subsequent changes require a new version and student authorization.",
+  "execution_scope": "Unit 4.4 only; no Chapter 5–8 analysis and no Unit 4.5–4.7.",
+  "pending": "Team and instructor approval of research change and title; formal hypotheses/models/multiplicity at Unit 6.1; student review of Unit 4.4."
+}

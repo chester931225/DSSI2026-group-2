@@ -1,0 +1,106 @@
+{
+  "finding_id": "02",
+  "status": "Pending student review",
+  "recommended_status": "retain draft; adoption after further sensitivity and student review",
+  "research_question": "RQ2 — Can observed accident composition support a stable and interpretable descriptive local typology?",
+  "statement_zh": "在固定行政里與 M04 區塊等權規格下，路口附近事故比例是可重現的事故組成區隔面向。兩條路線均呈現較穩定的路口高低差，群組邊界仍受演算法與權重影響。",
+  "data_methods": "456 Taipei villages, S0/T0/A1; frozen M04 K=2; raw feature-specific compositions, fixed Ward, Queen topology and saved fixed-preprocessing subsamples",
+  "numeric_and_geographic_evidence": {
+    "B-M04-K2": {
+      "raw_location_shares": [
+        0.4889165288537139,
+        0.69389886876813
+      ],
+      "smoothed_location_shares": [
+        0.5261530338424497,
+        0.6713080059943113
+      ],
+      "weighted_location_shares": [
+        0.5079845527606721,
+        0.6847482364388227
+      ],
+      "raw_location_gap_pp": 20.498233991441612,
+      "location_common_bss_share": 0.7525732188924777,
+      "ward_location_shares_matched": [
+        0.48472107926422886,
+        0.6794773948754452
+      ],
+      "ward_ari": 0.5670247664838605,
+      "silhouette": 0.19319764240447132,
+      "fixed_ari": {
+        "min": 0.8722036087124806,
+        "p25": 0.9672723818479483,
+        "median": 0.9781263530662845,
+        "p75": 0.9890274547800276,
+        "p95": 1.0,
+        "max": 1.0,
+        "mean": 0.975636943380842,
+        "sd": 0.02253989061708301,
+        "p5": 0.950559912710915,
+        "n": 50
+      },
+      "same_label_neighbor_share": 0.5601965601965602,
+      "size_implied_neighbor_share": 0.5159051474840949,
+      "districts_with_both_groups": 12,
+      "same_direction_share_in_saved_draws": 1.0
+    },
+    "A-M04-K2": {
+      "raw_location_shares": [
+        0.49560797152596253,
+        0.6847262684663766
+      ],
+      "smoothed_location_shares": [
+        0.519178198609362,
+        0.6733544597980261
+      ],
+      "weighted_location_shares": [
+        0.5175648910664026,
+        0.6784614769501419
+      ],
+      "raw_location_gap_pp": 18.91182969404141,
+      "location_common_bss_share": 0.7489859973661146,
+      "ward_location_shares_matched": [
+        0.44509730539856335,
+        0.6539041059508212
+      ],
+      "ward_ari": 0.376098441306866,
+      "silhouette": 0.19914315646971964,
+      "fixed_ari": {
+        "min": 0.6770217741680624,
+        "p25": 0.8393717650784426,
+        "median": 0.935023656420163,
+        "p75": 0.9672524821870869,
+        "p95": 0.9890023273356174,
+        "max": 1.0,
+        "mean": 0.8977544867150341,
+        "sd": 0.09614435187823961,
+        "p5": 0.7045191624572722,
+        "n": 50
+      },
+      "same_label_neighbor_share": 0.5986895986895987,
+      "size_implied_neighbor_share": 0.5239733950260266,
+      "districts_with_both_groups": 12,
+      "same_direction_share_in_saved_draws": 1.0
+    }
+  },
+  "counter_evidence": [
+    "Modest Silhouette; algorithm agreement is limited and both groups occur in many districts.",
+    "M03 and M04 yield different profiles; M04 weights the one-feature location block.",
+    "Annual 2024 and pooled 2024–2025 overlap and are not independent temporal replication."
+  ],
+  "limits": [
+    "Observed accident cases, not traffic exposure or natural group evidence.",
+    "Ratio differences arise from input features used for clustering; descriptive comparisons.",
+    "Fixed geography has topology/historical mismatch limits."
+  ],
+  "pending_sensitivity": [
+    "raw vs compatible vs EB",
+    "A1 vs A2",
+    "broad vs strict intersection",
+    "T0/T5/T10",
+    "S0/S1 and warranted S2/S3",
+    "M03/M04",
+    "location-dominance diagnostics; feature ablation only if separately approved"
+  ],
+  "final_model_selected": false
+}

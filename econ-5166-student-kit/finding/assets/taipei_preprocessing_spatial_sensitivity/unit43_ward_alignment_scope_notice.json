@@ -1,0 +1,7510 @@
+{
+  "status": "Affected Ward-subsample interpretation stopped; pending student review",
+  "fixed_Kmeans_known_233_preserved": true,
+  "all_family_unmapped_rows": 2853,
+  "all_family_model_audit": {
+    "B-M03-K6/init1": {
+      "unmapped_rows": 153,
+      "affected_experiments": [
+        {
+          "experiment_id": "B-M03-K6-init1-06",
+          "sample_id": "",
+          "reference_id": "B-M03-K6",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 43,
+          "map_original_to_reference": {
+            "3": 0,
+            "2": 1,
+            "0": 3,
+            "4": 4,
+            "5": 5
+          },
+          "contingency": [
+            [
+              0,
+              19,
+              0,
+              56,
+              5,
+              5
+            ],
+            [
+              7,
+              11,
+              23,
+              22,
+              0,
+              0
+            ],
+            [
+              24,
+              0,
+              3,
+              4,
+              13,
+              19
+            ],
+            [
+              51,
+              6,
+              19,
+              14,
+              6,
+              7
+            ],
+            [
+              0,
+              5,
+              5,
+              2,
+              49,
+              1
+            ],
+            [
+              0,
+              2,
+              27,
+              5,
+              0,
+              46
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-init1-15",
+          "sample_id": "",
+          "reference_id": "B-M03-K6",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 30,
+          "map_original_to_reference": {
+            "5": 0,
+            "0": 1,
+            "4": 2,
+            "2": 4,
+            "3": 5
+          },
+          "contingency": [
+            [
+              1,
+              30,
+              0,
+              1,
+              0,
+              53
+            ],
+            [
+              60,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              5,
+              48,
+              7
+            ],
+            [
+              28,
+              0,
+              31,
+              15,
+              14,
+              15
+            ],
+            [
+              0,
+              0,
+              55,
+              0,
+              0,
+              7
+            ],
+            [
+              2,
+              0,
+              0,
+              76,
+              0,
+              2
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            3
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-init1-30",
+          "sample_id": "",
+          "reference_id": "B-M03-K6",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 45,
+          "map_original_to_reference": {
+            "5": 0,
+            "3": 1,
+            "4": 3,
+            "0": 4,
+            "2": 5
+          },
+          "contingency": [
+            [
+              0,
+              33,
+              3,
+              0,
+              0,
+              49
+            ],
+            [
+              0,
+              1,
+              0,
+              51,
+              4,
+              7
+            ],
+            [
+              14,
+              0,
+              26,
+              0,
+              11,
+              12
+            ],
+            [
+              3,
+              5,
+              0,
+              6,
+              88,
+              1
+            ],
+            [
+              51,
+              4,
+              0,
+              5,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              51,
+              19,
+              5,
+              3
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-init1-48",
+          "sample_id": "",
+          "reference_id": "B-M03-K6",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 35,
+          "map_original_to_reference": {
+            "3": 0,
+            "5": 1,
+            "1": 3,
+            "0": 4,
+            "4": 5
+          },
+          "contingency": [
+            [
+              4,
+              0,
+              19,
+              61,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              5,
+              8,
+              0,
+              50
+            ],
+            [
+              27,
+              6,
+              0,
+              7,
+              23,
+              0
+            ],
+            [
+              1,
+              92,
+              4,
+              5,
+              0,
+              1
+            ],
+            [
+              48,
+              4,
+              5,
+              3,
+              0,
+              2
+            ],
+            [
+              0,
+              6,
+              2,
+              7,
+              58,
+              7
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 50,
+        "1": 50,
+        "2": 47,
+        "3": 49,
+        "4": 50,
+        "5": 50
+      },
+      "reference_kind": "Unit4.2 K-means reference",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "B-M03-K6/fixed": {
+      "unmapped_rows": 58,
+      "affected_experiments": [
+        {
+          "experiment_id": "B-M03-K6-fixed-25",
+          "sample_id": "B-S25",
+          "reference_id": "B-M03-K6",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 58,
+          "map_original_to_reference": {
+            "0": 0,
+            "5": 1,
+            "2": 3,
+            "4": 4,
+            "3": 5
+          },
+          "contingency": [
+            [
+              62,
+              0,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              0,
+              11,
+              0,
+              0,
+              0,
+              39
+            ],
+            [
+              0,
+              0,
+              17,
+              10,
+              14,
+              1
+            ],
+            [
+              3,
+              14,
+              65,
+              0,
+              0,
+              6
+            ],
+            [
+              1,
+              9,
+              0,
+              0,
+              41,
+              1
+            ],
+            [
+              0,
+              24,
+              3,
+              38,
+              0,
+              2
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 50,
+        "1": 50,
+        "2": 49,
+        "3": 50,
+        "4": 50,
+        "5": 50
+      },
+      "reference_kind": "Unit4.2 K-means reference",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "B-M03-K6/ward_sub": {
+      "unmapped_rows": 170,
+      "affected_experiments": [
+        {
+          "experiment_id": "B-M03-K6-ward_sub-02",
+          "sample_id": "B-S02",
+          "reference_id": "B-M03-K6-ward_full-00",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 16,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 1,
+            "3": 2,
+            "1": 3,
+            "4": 5
+          },
+          "contingency": [
+            [
+              31,
+              21,
+              19,
+              18,
+              1,
+              16
+            ],
+            [
+              0,
+              2,
+              29,
+              37,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              29,
+              6,
+              0
+            ],
+            [
+              2,
+              74,
+              7,
+              11,
+              5,
+              0
+            ],
+            [
+              12,
+              1,
+              0,
+              0,
+              18,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              2,
+              21,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            4
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-ward_sub-12",
+          "sample_id": "B-S12",
+          "reference_id": "B-M03-K6-ward_full-00",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 31,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "4": 3,
+            "3": 4
+          },
+          "contingency": [
+            [
+              37,
+              17,
+              1,
+              12,
+              15,
+              30
+            ],
+            [
+              0,
+              54,
+              12,
+              3,
+              1,
+              1
+            ],
+            [
+              1,
+              2,
+              29,
+              0,
+              2,
+              0
+            ],
+            [
+              6,
+              3,
+              4,
+              37,
+              37,
+              0
+            ],
+            [
+              10,
+              0,
+              0,
+              21,
+              5,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              1,
+              16,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-ward_sub-14",
+          "sample_id": "B-S14",
+          "reference_id": "B-M03-K6-ward_full-00",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 28,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 5
+          },
+          "contingency": [
+            [
+              50,
+              5,
+              7,
+              18,
+              2,
+              23
+            ],
+            [
+              0,
+              38,
+              11,
+              12,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              17,
+              8,
+              13,
+              0
+            ],
+            [
+              8,
+              0,
+              2,
+              74,
+              16,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              22,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              23,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            4
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-ward_sub-18",
+          "sample_id": "B-S18",
+          "reference_id": "B-M03-K6-ward_full-00",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 50,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 5
+          },
+          "contingency": [
+            [
+              48,
+              22,
+              0,
+              9,
+              0,
+              23
+            ],
+            [
+              14,
+              26,
+              0,
+              2,
+              0,
+              25
+            ],
+            [
+              4,
+              0,
+              24,
+              4,
+              4,
+              2
+            ],
+            [
+              12,
+              10,
+              8,
+              58,
+              7,
+              0
+            ],
+            [
+              19,
+              1,
+              0,
+              11,
+              6,
+              0
+            ],
+            [
+              3,
+              0,
+              0,
+              5,
+              18,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            4
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-ward_sub-40",
+          "sample_id": "B-S40",
+          "reference_id": "B-M03-K6-ward_full-00",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 17,
+          "map_original_to_reference": {
+            "1": 0,
+            "2": 1,
+            "3": 2,
+            "4": 3,
+            "0": 4
+          },
+          "contingency": [
+            [
+              19,
+              60,
+              16,
+              5,
+              3,
+              2
+            ],
+            [
+              0,
+              3,
+              54,
+              14,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              26,
+              8,
+              0
+            ],
+            [
+              0,
+              27,
+              21,
+              5,
+              33,
+              6
+            ],
+            [
+              11,
+              0,
+              0,
+              9,
+              9,
+              9
+            ],
+            [
+              0,
+              0,
+              1,
+              5,
+              16,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K6-ward_sub-43",
+          "sample_id": "B-S43",
+          "reference_id": "B-M03-K6-ward_full-00",
+          "requested_k": 6,
+          "effective_k": 6,
+          "unmapped_rows": 28,
+          "map_original_to_reference": {
+            "5": 0,
+            "2": 1,
+            "3": 3,
+            "0": 4,
+            "4": 5
+          },
+          "contingency": [
+            [
+              29,
+              4,
+              11,
+              26,
+              0,
+              32
+            ],
+            [
+              0,
+              15,
+              47,
+              6,
+              3,
+              0
+            ],
+            [
+              3,
+              0,
+              23,
+              4,
+              2,
+              1
+            ],
+            [
+              33,
+              9,
+              2,
+              41,
+              14,
+              0
+            ],
+            [
+              29,
+              0,
+              0,
+              0,
+              6,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              3,
+              21,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 50,
+        "1": 50,
+        "2": 49,
+        "3": 50,
+        "4": 47,
+        "5": 48
+      },
+      "reference_kind": "Full-sample Ward partition",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "B-M03-K8/init1": {
+      "unmapped_rows": 173,
+      "affected_experiments": [
+        {
+          "experiment_id": "B-M03-K8-init1-06",
+          "sample_id": "",
+          "reference_id": "B-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 39,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 1,
+            "4": 2,
+            "2": 3,
+            "3": 4,
+            "6": 5,
+            "7": 6
+          },
+          "contingency": [
+            [
+              0,
+              32,
+              0,
+              0,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              58,
+              2,
+              0,
+              4,
+              0,
+              13,
+              2,
+              8
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              39,
+              8,
+              2,
+              3
+            ],
+            [
+              0,
+              0,
+              56,
+              2,
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              5,
+              0,
+              1,
+              34,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              10,
+              61,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              8,
+              0,
+              3,
+              4,
+              35
+            ],
+            [
+              4,
+              10,
+              1,
+              4,
+              10,
+              0,
+              0,
+              23
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-init1-20",
+          "sample_id": "",
+          "reference_id": "B-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 21,
+          "map_original_to_reference": {
+            "4": 0,
+            "6": 1,
+            "7": 2,
+            "2": 3,
+            "1": 4,
+            "3": 5,
+            "5": 7
+          },
+          "contingency": [
+            [
+              1,
+              0,
+              1,
+              1,
+              23,
+              2,
+              2,
+              6
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              15,
+              10,
+              57,
+              0
+            ],
+            [
+              11,
+              1,
+              0,
+              0,
+              1,
+              0,
+              6,
+              36
+            ],
+            [
+              0,
+              2,
+              54,
+              0,
+              0,
+              1,
+              4,
+              0
+            ],
+            [
+              0,
+              38,
+              1,
+              0,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              47,
+              1,
+              1,
+              10,
+              12
+            ],
+            [
+              0,
+              15,
+              0,
+              6,
+              0,
+              25,
+              3,
+              1
+            ],
+            [
+              9,
+              2,
+              1,
+              0,
+              0,
+              38,
+              2,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            0
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-init1-23",
+          "sample_id": "",
+          "reference_id": "B-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 44,
+          "map_original_to_reference": {
+            "4": 0,
+            "0": 1,
+            "1": 2,
+            "5": 3,
+            "6": 4,
+            "3": 5,
+            "2": 7
+          },
+          "contingency": [
+            [
+              0,
+              0,
+              1,
+              1,
+              27,
+              0,
+              0,
+              7
+            ],
+            [
+              60,
+              12,
+              0,
+              0,
+              12,
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              29,
+              0,
+              1,
+              0,
+              0,
+              1,
+              23
+            ],
+            [
+              5,
+              0,
+              0,
+              2,
+              1,
+              53,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              1,
+              0,
+              41,
+              0
+            ],
+            [
+              3,
+              0,
+              1,
+              51,
+              1,
+              3,
+              0,
+              12
+            ],
+            [
+              9,
+              0,
+              16,
+              16,
+              0,
+              0,
+              9,
+              0
+            ],
+            [
+              9,
+              4,
+              31,
+              0,
+              4,
+              1,
+              1,
+              2
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-init1-34",
+          "sample_id": "",
+          "reference_id": "B-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 69,
+          "map_original_to_reference": {
+            "3": 1,
+            "1": 2,
+            "6": 3,
+            "0": 4,
+            "4": 5,
+            "2": 6,
+            "7": 7
+          },
+          "contingency": [
+            [
+              0,
+              3,
+              0,
+              13,
+              1,
+              0,
+              8,
+              11
+            ],
+            [
+              1,
+              0,
+              0,
+              51,
+              0,
+              31,
+              3,
+              1
+            ],
+            [
+              1,
+              48,
+              1,
+              0,
+              0,
+              4,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              0,
+              22,
+              37,
+              0
+            ],
+            [
+              39,
+              0,
+              0,
+              2,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              2,
+              0,
+              0,
+              1,
+              58,
+              3,
+              7,
+              0
+            ],
+            [
+              0,
+              0,
+              46,
+              3,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              1,
+              2,
+              2,
+              0,
+              7,
+              0,
+              40
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 49,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 48,
+        "7": 49
+      },
+      "reference_kind": "Unit4.2 K-means reference",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "B-M03-K8/fixed": {
+      "unmapped_rows": 104,
+      "affected_experiments": [
+        {
+          "experiment_id": "B-M03-K8-fixed-07",
+          "sample_id": "B-S07",
+          "reference_id": "B-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 55,
+          "map_original_to_reference": {
+            "7": 1,
+            "6": 2,
+            "5": 3,
+            "4": 4,
+            "0": 5,
+            "3": 6,
+            "1": 7
+          },
+          "contingency": [
+            [
+              0,
+              9,
+              0,
+              0,
+              0,
+              0,
+              4,
+              12
+            ],
+            [
+              0,
+              9,
+              9,
+              21,
+              1,
+              5,
+              2,
+              29
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              1,
+              0,
+              38,
+              3
+            ],
+            [
+              0,
+              0,
+              5,
+              1,
+              0,
+              36,
+              0,
+              3
+            ],
+            [
+              1,
+              1,
+              0,
+              2,
+              28,
+              1,
+              0,
+              4
+            ],
+            [
+              30,
+              0,
+              30,
+              0,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              6,
+              29,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              29,
+              3,
+              3,
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-fixed-09",
+          "sample_id": "B-S09",
+          "reference_id": "B-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 26,
+          "map_original_to_reference": {
+            "7": 0,
+            "0": 1,
+            "4": 2,
+            "2": 3,
+            "1": 4,
+            "3": 5,
+            "6": 7
+          },
+          "contingency": [
+            [
+              2,
+              0,
+              0,
+              0,
+              1,
+              10,
+              1,
+              19
+            ],
+            [
+              33,
+              2,
+              1,
+              3,
+              0,
+              0,
+              0,
+              20
+            ],
+            [
+              3,
+              0,
+              0,
+              2,
+              38,
+              1,
+              0,
+              1
+            ],
+            [
+              4,
+              1,
+              45,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              35,
+              0,
+              0,
+              0,
+              0,
+              0,
+              5
+            ],
+            [
+              3,
+              0,
+              5,
+              38,
+              0,
+              15,
+              0,
+              1
+            ],
+            [
+              1,
+              7,
+              1,
+              19,
+              2,
+              0,
+              3,
+              0
+            ],
+            [
+              19,
+              0,
+              0,
+              0,
+              0,
+              0,
+              24,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-fixed-31",
+          "sample_id": "B-S31",
+          "reference_id": "B-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 23,
+          "map_original_to_reference": {
+            "1": 0,
+            "3": 1,
+            "2": 2,
+            "6": 3,
+            "5": 4,
+            "0": 5,
+            "4": 6
+          },
+          "contingency": [
+            [
+              0,
+              24,
+              0,
+              1,
+              1,
+              0,
+              0,
+              2
+            ],
+            [
+              8,
+              1,
+              0,
+              64,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              2,
+              22,
+              2,
+              0,
+              2,
+              0,
+              2
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              2,
+              0,
+              39,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              36,
+              1,
+              0
+            ],
+            [
+              37,
+              0,
+              0,
+              0,
+              0,
+              0,
+              1,
+              19
+            ],
+            [
+              2,
+              0,
+              0,
+              1,
+              31,
+              4,
+              0,
+              0
+            ],
+            [
+              4,
+              0,
+              11,
+              7,
+              21,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 49,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 49,
+        "7": 49
+      },
+      "reference_kind": "Unit4.2 K-means reference",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "B-M03-K8/ward_sub": {
+      "unmapped_rows": 411,
+      "affected_experiments": [
+        {
+          "experiment_id": "B-M03-K8-ward_sub-04",
+          "sample_id": "B-S04",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 15,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 1,
+            "2": 2,
+            "5": 3,
+            "3": 4,
+            "6": 5,
+            "4": 7
+          },
+          "contingency": [
+            [
+              9,
+              22,
+              1,
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              14,
+              20,
+              0,
+              4,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              45,
+              14,
+              0,
+              9,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              2,
+              28,
+              0,
+              4
+            ],
+            [
+              6,
+              2,
+              1,
+              28,
+              27,
+              20,
+              0,
+              8
+            ],
+            [
+              23,
+              0,
+              0,
+              0,
+              1,
+              0,
+              10,
+              3
+            ],
+            [
+              0,
+              17,
+              8,
+              2,
+              2,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              5,
+              16,
+              1,
+              2,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-05",
+          "sample_id": "B-S05",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 13,
+          "map_original_to_reference": {
+            "2": 1,
+            "4": 2,
+            "3": 3,
+            "1": 4,
+            "0": 5,
+            "7": 6,
+            "5": 7
+          },
+          "contingency": [
+            [
+              16,
+              1,
+              0,
+              0,
+              7,
+              0,
+              0,
+              10
+            ],
+            [
+              1,
+              15,
+              24,
+              0,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              26,
+              0,
+              37,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              20,
+              5,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              73,
+              0,
+              5,
+              2,
+              0,
+              8,
+              0
+            ],
+            [
+              24,
+              3,
+              1,
+              0,
+              0,
+              8,
+              5,
+              0
+            ],
+            [
+              0,
+              20,
+              0,
+              0,
+              0,
+              0,
+              0,
+              13
+            ],
+            [
+              3,
+              2,
+              0,
+              0,
+              1,
+              22,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-07",
+          "sample_id": "B-S07",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 11,
+          "map_original_to_reference": {
+            "0": 0,
+            "3": 1,
+            "4": 2,
+            "1": 3,
+            "5": 4,
+            "6": 6,
+            "2": 7
+          },
+          "contingency": [
+            [
+              26,
+              0,
+              1,
+              3,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              16,
+              0,
+              0,
+              4,
+              11,
+              7,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              28,
+              36,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              25,
+              3,
+              3,
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              13,
+              1,
+              26,
+              6,
+              12,
+              20,
+              3,
+              11
+            ],
+            [
+              23,
+              0,
+              11,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              31,
+              0
+            ],
+            [
+              0,
+              0,
+              25,
+              2,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-08",
+          "sample_id": "B-S08",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 48,
+          "map_original_to_reference": {
+            "0": 1,
+            "3": 2,
+            "2": 3,
+            "5": 4,
+            "6": 5,
+            "7": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              25,
+              0,
+              3,
+              3,
+              0,
+              0,
+              1,
+              3
+            ],
+            [
+              33,
+              4,
+              0,
+              2,
+              0,
+              2,
+              0,
+              1
+            ],
+            [
+              0,
+              29,
+              2,
+              32,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              14,
+              9,
+              3,
+              8,
+              0,
+              0
+            ],
+            [
+              23,
+              13,
+              0,
+              0,
+              3,
+              48,
+              10,
+              0
+            ],
+            [
+              11,
+              0,
+              0,
+              0,
+              2,
+              1,
+              23,
+              0
+            ],
+            [
+              4,
+              2,
+              0,
+              0,
+              0,
+              7,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              18,
+              1,
+              3,
+              2
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-09",
+          "sample_id": "B-S09",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 30,
+          "map_original_to_reference": {
+            "1": 1,
+            "5": 2,
+            "2": 3,
+            "7": 4,
+            "0": 5,
+            "4": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              11,
+              2,
+              6,
+              0,
+              15,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              23,
+              0,
+              0,
+              1,
+              2,
+              6,
+              1
+            ],
+            [
+              0,
+              29,
+              0,
+              0,
+              2,
+              35,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              26,
+              0,
+              0,
+              1,
+              11,
+              2
+            ],
+            [
+              15,
+              25,
+              0,
+              6,
+              1,
+              0,
+              9,
+              37
+            ],
+            [
+              19,
+              0,
+              2,
+              10,
+              0,
+              0,
+              3,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              25,
+              1,
+              1,
+              6
+            ],
+            [
+              0,
+              2,
+              10,
+              13,
+              0,
+              1,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-14",
+          "sample_id": "B-S14",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 20,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2,
+            "2": 3,
+            "3": 4,
+            "6": 5,
+            "7": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              31,
+              0,
+              6,
+              0,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              18,
+              5,
+              1,
+              10,
+              2,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              38,
+              11,
+              11,
+              0,
+              1,
+              0,
+              5
+            ],
+            [
+              0,
+              0,
+              17,
+              4,
+              13,
+              4,
+              0,
+              0
+            ],
+            [
+              8,
+              0,
+              2,
+              57,
+              16,
+              15,
+              2,
+              0
+            ],
+            [
+              9,
+              0,
+              0,
+              7,
+              2,
+              0,
+              15,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              23
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              23,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-16",
+          "sample_id": "B-S16",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 28,
+          "map_original_to_reference": {
+            "2": 0,
+            "4": 2,
+            "5": 3,
+            "1": 4,
+            "0": 5,
+            "7": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              8,
+              9,
+              12,
+              0,
+              3,
+              0,
+              0,
+              4
+            ],
+            [
+              21,
+              8,
+              1,
+              0,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              24,
+              0,
+              37,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              9,
+              0,
+              15,
+              0,
+              0
+            ],
+            [
+              2,
+              48,
+              5,
+              16,
+              0,
+              0,
+              24,
+              0
+            ],
+            [
+              23,
+              3,
+              1,
+              10,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              9,
+              0,
+              3,
+              3,
+              0,
+              1,
+              15
+            ],
+            [
+              0,
+              0,
+              5,
+              11,
+              0,
+              11,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-18",
+          "sample_id": "B-S18",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 33,
+          "map_original_to_reference": {
+            "7": 0,
+            "1": 1,
+            "6": 2,
+            "2": 3,
+            "4": 4,
+            "0": 5,
+            "5": 7
+          },
+          "contingency": [
+            [
+              19,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              19
+            ],
+            [
+              1,
+              22,
+              0,
+              1,
+              0,
+              0,
+              6,
+              6
+            ],
+            [
+              14,
+              26,
+              0,
+              1,
+              1,
+              0,
+              25,
+              0
+            ],
+            [
+              4,
+              0,
+              24,
+              0,
+              4,
+              4,
+              2,
+              0
+            ],
+            [
+              11,
+              10,
+              8,
+              21,
+              37,
+              7,
+              0,
+              1
+            ],
+            [
+              18,
+              1,
+              0,
+              10,
+              1,
+              6,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              8,
+              0,
+              17,
+              3
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              5,
+              18,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            3
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-20",
+          "sample_id": "B-S20",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 15,
+          "map_original_to_reference": {
+            "3": 0,
+            "4": 2,
+            "1": 3,
+            "0": 4,
+            "6": 5,
+            "5": 6,
+            "2": 7
+          },
+          "contingency": [
+            [
+              0,
+              0,
+              2,
+              26,
+              0,
+              0,
+              4,
+              0
+            ],
+            [
+              3,
+              0,
+              2,
+              3,
+              29,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              9,
+              13,
+              1,
+              44,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              19,
+              0,
+              2,
+              2,
+              6,
+              0,
+              4
+            ],
+            [
+              47,
+              0,
+              6,
+              0,
+              8,
+              32,
+              0,
+              11
+            ],
+            [
+              0,
+              0,
+              13,
+              1,
+              1,
+              0,
+              19,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              24,
+              4,
+              2,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              25,
+              1,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-22",
+          "sample_id": "B-S22",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 23,
+          "map_original_to_reference": {
+            "3": 1,
+            "2": 2,
+            "4": 3,
+            "5": 4,
+            "0": 5,
+            "1": 6,
+            "6": 7
+          },
+          "contingency": [
+            [
+              18,
+              8,
+              0,
+              0,
+              11,
+              0,
+              0,
+              0
+            ],
+            [
+              3,
+              8,
+              1,
+              18,
+              5,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              8,
+              38,
+              0,
+              19,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              23,
+              0,
+              13,
+              0
+            ],
+            [
+              1,
+              4,
+              0,
+              33,
+              8,
+              27,
+              0,
+              22
+            ],
+            [
+              26,
+              0,
+              0,
+              3,
+              0,
+              8,
+              0,
+              0
+            ],
+            [
+              0,
+              28,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              10,
+              13,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-23",
+          "sample_id": "B-S23",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 20,
+          "map_original_to_reference": {
+            "6": 1,
+            "5": 2,
+            "2": 3,
+            "3": 4,
+            "0": 5,
+            "4": 6,
+            "7": 7
+          },
+          "contingency": [
+            [
+              5,
+              0,
+              1,
+              8,
+              12,
+              7,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              7,
+              1,
+              4,
+              26,
+              0
+            ],
+            [
+              1,
+              15,
+              0,
+              1,
+              0,
+              36,
+              17,
+              0
+            ],
+            [
+              0,
+              1,
+              15,
+              0,
+              0,
+              11,
+              3,
+              6
+            ],
+            [
+              11,
+              4,
+              0,
+              34,
+              2,
+              1,
+              29,
+              13
+            ],
+            [
+              24,
+              0,
+              2,
+              5,
+              0,
+              0,
+              2,
+              4
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              16,
+              7,
+              6,
+              2
+            ],
+            [
+              2,
+              0,
+              11,
+              1,
+              0,
+              1,
+              1,
+              8
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-26",
+          "sample_id": "B-S26",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 30,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1,
+            "4": 2,
+            "2": 3,
+            "3": 4,
+            "5": 6,
+            "6": 7
+          },
+          "contingency": [
+            [
+              24,
+              8,
+              0,
+              0,
+              1,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              27,
+              1,
+              0,
+              4,
+              6,
+              0,
+              0
+            ],
+            [
+              1,
+              3,
+              1,
+              3,
+              32,
+              3,
+              0,
+              22
+            ],
+            [
+              0,
+              0,
+              19,
+              2,
+              0,
+              13,
+              4,
+              0
+            ],
+            [
+              2,
+              38,
+              0,
+              19,
+              13,
+              15,
+              7,
+              0
+            ],
+            [
+              22,
+              5,
+              0,
+              2,
+              0,
+              0,
+              9,
+              0
+            ],
+            [
+              1,
+              5,
+              0,
+              0,
+              0,
+              15,
+              0,
+              8
+            ],
+            [
+              2,
+              0,
+              0,
+              0,
+              0,
+              1,
+              25,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-28",
+          "sample_id": "B-S28",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 15,
+          "map_original_to_reference": {
+            "4": 0,
+            "0": 1,
+            "1": 2,
+            "2": 3,
+            "3": 4,
+            "6": 5,
+            "5": 7
+          },
+          "contingency": [
+            [
+              10,
+              0,
+              0,
+              0,
+              18,
+              5,
+              3,
+              0
+            ],
+            [
+              30,
+              0,
+              0,
+              0,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              31,
+              18,
+              1,
+              0,
+              2,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              25,
+              6,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              7,
+              0,
+              0,
+              40,
+              3,
+              29,
+              1,
+              13
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              8,
+              10,
+              20,
+              0
+            ],
+            [
+              26,
+              0,
+              0,
+              1,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              27,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-34",
+          "sample_id": "B-S34",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 12,
+          "map_original_to_reference": {
+            "0": 0,
+            "3": 1,
+            "1": 2,
+            "2": 3,
+            "4": 4,
+            "6": 5,
+            "5": 7
+          },
+          "contingency": [
+            [
+              29,
+              0,
+              1,
+              1,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              7,
+              1,
+              0,
+              5,
+              19,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              30,
+              6,
+              0,
+              36,
+              0,
+              1,
+              0
+            ],
+            [
+              1,
+              0,
+              19,
+              0,
+              8,
+              9,
+              0,
+              5
+            ],
+            [
+              4,
+              0,
+              0,
+              20,
+              52,
+              0,
+              10,
+              7
+            ],
+            [
+              5,
+              0,
+              0,
+              11,
+              0,
+              2,
+              20,
+              0
+            ],
+            [
+              17,
+              2,
+              0,
+              0,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              15,
+              4,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-44",
+          "sample_id": "B-S44",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 37,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "6": 6,
+            "5": 7
+          },
+          "contingency": [
+            [
+              22,
+              2,
+              0,
+              12,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              25,
+              0,
+              2,
+              0,
+              0,
+              5,
+              3
+            ],
+            [
+              0,
+              20,
+              21,
+              23,
+              1,
+              0,
+              6,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              26,
+              3,
+              1,
+              1,
+              7
+            ],
+            [
+              1,
+              29,
+              0,
+              0,
+              39,
+              1,
+              4,
+              24
+            ],
+            [
+              14,
+              0,
+              0,
+              0,
+              15,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              0,
+              17,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3,
+              20,
+              1,
+              1
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-45",
+          "sample_id": "B-S45",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 23,
+          "map_original_to_reference": {
+            "1": 1,
+            "4": 2,
+            "2": 3,
+            "3": 4,
+            "0": 5,
+            "6": 6,
+            "5": 7
+          },
+          "contingency": [
+            [
+              12,
+              6,
+              3,
+              0,
+              0,
+              0,
+              18,
+              0
+            ],
+            [
+              0,
+              11,
+              0,
+              2,
+              3,
+              3,
+              17,
+              0
+            ],
+            [
+              1,
+              10,
+              0,
+              0,
+              34,
+              0,
+              5,
+              19
+            ],
+            [
+              0,
+              0,
+              30,
+              4,
+              3,
+              4,
+              0,
+              0
+            ],
+            [
+              13,
+              24,
+              1,
+              36,
+              5,
+              21,
+              0,
+              0
+            ],
+            [
+              19,
+              0,
+              0,
+              0,
+              1,
+              10,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              22,
+              4
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              1,
+              19,
+              2,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-47",
+          "sample_id": "B-S47",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 24,
+          "map_original_to_reference": {
+            "4": 0,
+            "0": 1,
+            "3": 2,
+            "2": 3,
+            "7": 4,
+            "6": 6,
+            "5": 7
+          },
+          "contingency": [
+            [
+              0,
+              8,
+              0,
+              3,
+              26,
+              0,
+              1,
+              0
+            ],
+            [
+              26,
+              0,
+              0,
+              6,
+              2,
+              0,
+              2,
+              0
+            ],
+            [
+              3,
+              16,
+              0,
+              29,
+              0,
+              3,
+              18,
+              0
+            ],
+            [
+              9,
+              0,
+              17,
+              2,
+              3,
+              4,
+              0,
+              3
+            ],
+            [
+              30,
+              0,
+              0,
+              16,
+              0,
+              12,
+              0,
+              28
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              15,
+              14,
+              0,
+              8
+            ],
+            [
+              2,
+              0,
+              0,
+              5,
+              1,
+              0,
+              23,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              25,
+              0,
+              1
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "B-M03-K8-ward_sub-49",
+          "sample_id": "B-S49",
+          "reference_id": "B-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 14,
+          "map_original_to_reference": {
+            "3": 1,
+            "1": 2,
+            "2": 3,
+            "4": 4,
+            "0": 5,
+            "7": 6,
+            "5": 7
+          },
+          "contingency": [
+            [
+              8,
+              0,
+              10,
+              16,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              7,
+              27,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              51,
+              19,
+              1,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              13,
+              0,
+              6,
+              14,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              4,
+              19,
+              51,
+              0,
+              13,
+              0
+            ],
+            [
+              24,
+              0,
+              0,
+              3,
+              8,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              0,
+              1,
+              7,
+              0,
+              1,
+              15
+            ],
+            [
+              3,
+              0,
+              0,
+              0,
+              12,
+              12,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 43,
+        "1": 47,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 46,
+        "6": 46,
+        "7": 50
+      },
+      "reference_kind": "Full-sample Ward partition",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "B-M04-K3/ward_sub": {
+      "unmapped_rows": 348,
+      "affected_experiments": [
+        {
+          "experiment_id": "B-M04-K3-ward_sub-01",
+          "sample_id": "B-S01",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 24,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1
+          },
+          "contingency": [
+            [
+              89,
+              18,
+              24
+            ],
+            [
+              20,
+              111,
+              0
+            ],
+            [
+              36,
+              67,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-02",
+          "sample_id": "B-S02",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 25,
+          "map_original_to_reference": {
+            "2": 0,
+            "1": 1
+          },
+          "contingency": [
+            [
+              25,
+              9,
+              94
+            ],
+            [
+              0,
+              128,
+              9
+            ],
+            [
+              0,
+              74,
+              26
+            ]
+          ],
+          "unmatched_original": [
+            0
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-08",
+          "sample_id": "B-S08",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 15,
+          "map_original_to_reference": {
+            "2": 0,
+            "0": 1
+          },
+          "contingency": [
+            [
+              10,
+              15,
+              106
+            ],
+            [
+              121,
+              0,
+              11
+            ],
+            [
+              84,
+              0,
+              18
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-15",
+          "sample_id": "B-S15",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 22,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1
+          },
+          "contingency": [
+            [
+              94,
+              11,
+              22
+            ],
+            [
+              25,
+              113,
+              0
+            ],
+            [
+              36,
+              64,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-18",
+          "sample_id": "B-S18",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 35,
+          "map_original_to_reference": {
+            "1": 0,
+            "2": 1
+          },
+          "contingency": [
+            [
+              35,
+              99,
+              1
+            ],
+            [
+              0,
+              24,
+              108
+            ],
+            [
+              0,
+              31,
+              67
+            ]
+          ],
+          "unmatched_original": [
+            0
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-21",
+          "sample_id": "B-S21",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 35,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 1
+          },
+          "contingency": [
+            [
+              2,
+              85,
+              35
+            ],
+            [
+              84,
+              48,
+              0
+            ],
+            [
+              62,
+              49,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-24",
+          "sample_id": "B-S24",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 41,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 1
+          },
+          "contingency": [
+            [
+              7,
+              82,
+              41
+            ],
+            [
+              123,
+              4,
+              0
+            ],
+            [
+              86,
+              22,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-38",
+          "sample_id": "B-S38",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 26,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1
+          },
+          "contingency": [
+            [
+              97,
+              2,
+              26
+            ],
+            [
+              30,
+              106,
+              0
+            ],
+            [
+              57,
+              47,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-39",
+          "sample_id": "B-S39",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 35,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 1
+          },
+          "contingency": [
+            [
+              1,
+              97,
+              35
+            ],
+            [
+              101,
+              32,
+              0
+            ],
+            [
+              52,
+              47,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-40",
+          "sample_id": "B-S40",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 33,
+          "map_original_to_reference": {
+            "2": 0,
+            "1": 1
+          },
+          "contingency": [
+            [
+              33,
+              0,
+              98
+            ],
+            [
+              0,
+              79,
+              56
+            ],
+            [
+              0,
+              42,
+              57
+            ]
+          ],
+          "unmatched_original": [
+            0
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-46",
+          "sample_id": "B-S46",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 19,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 1
+          },
+          "contingency": [
+            [
+              11,
+              97,
+              19
+            ],
+            [
+              129,
+              4,
+              0
+            ],
+            [
+              83,
+              22,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        },
+        {
+          "experiment_id": "B-M04-K3-ward_sub-47",
+          "sample_id": "B-S47",
+          "reference_id": "B-M04-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 38,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 1
+          },
+          "contingency": [
+            [
+              5,
+              81,
+              38
+            ],
+            [
+              103,
+              34,
+              0
+            ],
+            [
+              62,
+              42,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            2
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 50,
+        "1": 50,
+        "2": 38
+      },
+      "reference_kind": "Full-sample Ward partition",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "A-M03-K3/ward_sub": {
+      "unmapped_rows": 697,
+      "affected_experiments": [
+        {
+          "experiment_id": "A-M03-K3-ward_sub-03",
+          "sample_id": "A-S03",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 44,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              87,
+              27,
+              3
+            ],
+            [
+              36,
+              35,
+              0
+            ],
+            [
+              15,
+              121,
+              41
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-05",
+          "sample_id": "A-S05",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 66,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 2
+          },
+          "contingency": [
+            [
+              39,
+              62,
+              9
+            ],
+            [
+              68,
+              1,
+              0
+            ],
+            [
+              126,
+              3,
+              57
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-08",
+          "sample_id": "A-S08",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 32,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              106,
+              3,
+              3
+            ],
+            [
+              56,
+              8,
+              0
+            ],
+            [
+              24,
+              136,
+              29
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-22",
+          "sample_id": "A-S22",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 37,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 2
+          },
+          "contingency": [
+            [
+              37,
+              70,
+              1
+            ],
+            [
+              50,
+              19,
+              0
+            ],
+            [
+              107,
+              45,
+              36
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-25",
+          "sample_id": "A-S25",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 70,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              94,
+              2,
+              17
+            ],
+            [
+              53,
+              14,
+              0
+            ],
+            [
+              16,
+              116,
+              53
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-26",
+          "sample_id": "A-S26",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 41,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              75,
+              28,
+              6
+            ],
+            [
+              7,
+              65,
+              0
+            ],
+            [
+              5,
+              144,
+              35
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-39",
+          "sample_id": "A-S39",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 48,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 2
+          },
+          "contingency": [
+            [
+              34,
+              62,
+              11
+            ],
+            [
+              14,
+              47,
+              0
+            ],
+            [
+              140,
+              20,
+              37
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-40",
+          "sample_id": "A-S40",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 54,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              97,
+              6,
+              2
+            ],
+            [
+              21,
+              51,
+              0
+            ],
+            [
+              24,
+              112,
+              52
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-43",
+          "sample_id": "A-S43",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 42,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 2
+          },
+          "contingency": [
+            [
+              64,
+              35,
+              9
+            ],
+            [
+              64,
+              6,
+              0
+            ],
+            [
+              135,
+              19,
+              33
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-45",
+          "sample_id": "A-S45",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 90,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              72,
+              20,
+              17
+            ],
+            [
+              47,
+              22,
+              0
+            ],
+            [
+              7,
+              107,
+              73
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-47",
+          "sample_id": "A-S47",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 63,
+          "map_original_to_reference": {
+            "1": 0,
+            "0": 2
+          },
+          "contingency": [
+            [
+              7,
+              90,
+              5
+            ],
+            [
+              38,
+              31,
+              0
+            ],
+            [
+              127,
+              9,
+              58
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-48",
+          "sample_id": "A-S48",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 52,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              84,
+              12,
+              10
+            ],
+            [
+              63,
+              6,
+              0
+            ],
+            [
+              24,
+              124,
+              42
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K3-ward_sub-49",
+          "sample_id": "A-S49",
+          "reference_id": "A-M03-K3-ward_full-00",
+          "requested_k": 3,
+          "effective_k": 3,
+          "unmapped_rows": 58,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 2
+          },
+          "contingency": [
+            [
+              81,
+              15,
+              9
+            ],
+            [
+              64,
+              4,
+              0
+            ],
+            [
+              12,
+              131,
+              49
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 50,
+        "1": 37,
+        "2": 50
+      },
+      "reference_kind": "Full-sample Ward partition",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "A-M03-K8/init1": {
+      "unmapped_rows": 332,
+      "affected_experiments": [
+        {
+          "experiment_id": "A-M03-K8-init1-04",
+          "sample_id": "",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 58,
+          "map_original_to_reference": {
+            "0": 0,
+            "7": 1,
+            "3": 2,
+            "4": 3,
+            "2": 4,
+            "6": 5,
+            "5": 6
+          },
+          "contingency": [
+            [
+              26,
+              17,
+              7,
+              0,
+              0,
+              12,
+              0,
+              0
+            ],
+            [
+              0,
+              6,
+              0,
+              0,
+              3,
+              0,
+              0,
+              27
+            ],
+            [
+              4,
+              3,
+              6,
+              45,
+              0,
+              0,
+              3,
+              2
+            ],
+            [
+              0,
+              5,
+              3,
+              0,
+              13,
+              28,
+              7,
+              0
+            ],
+            [
+              0,
+              19,
+              55,
+              1,
+              8,
+              0,
+              0,
+              3
+            ],
+            [
+              11,
+              0,
+              0,
+              0,
+              3,
+              0,
+              55,
+              0
+            ],
+            [
+              0,
+              8,
+              12,
+              0,
+              4,
+              31,
+              0,
+              1
+            ],
+            [
+              4,
+              0,
+              1,
+              7,
+              7,
+              0,
+              2,
+              7
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-init1-08",
+          "sample_id": "",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 30,
+          "map_original_to_reference": {
+            "5": 0,
+            "0": 2,
+            "3": 3,
+            "1": 4,
+            "6": 5,
+            "7": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              0,
+              0,
+              1,
+              8,
+              0,
+              33,
+              0,
+              20
+            ],
+            [
+              7,
+              14,
+              0,
+              0,
+              2,
+              1,
+              0,
+              12
+            ],
+            [
+              44,
+              0,
+              4,
+              0,
+              0,
+              11,
+              2,
+              2
+            ],
+            [
+              0,
+              10,
+              0,
+              31,
+              0,
+              4,
+              11,
+              0
+            ],
+            [
+              10,
+              51,
+              0,
+              1,
+              1,
+              18,
+              3,
+              2
+            ],
+            [
+              0,
+              0,
+              19,
+              2,
+              0,
+              8,
+              40,
+              0
+            ],
+            [
+              0,
+              12,
+              0,
+              29,
+              0,
+              2,
+              0,
+              13
+            ],
+            [
+              1,
+              0,
+              6,
+              0,
+              21,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-init1-16",
+          "sample_id": "",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 73,
+          "map_original_to_reference": {
+            "6": 0,
+            "2": 1,
+            "0": 2,
+            "1": 3,
+            "7": 4,
+            "5": 5,
+            "3": 6
+          },
+          "contingency": [
+            [
+              0,
+              0,
+              0,
+              6,
+              21,
+              0,
+              32,
+              3
+            ],
+            [
+              1,
+              0,
+              12,
+              0,
+              1,
+              0,
+              0,
+              22
+            ],
+            [
+              48,
+              0,
+              0,
+              3,
+              1,
+              4,
+              3,
+              4
+            ],
+            [
+              0,
+              31,
+              2,
+              12,
+              8,
+              3,
+              0,
+              0
+            ],
+            [
+              5,
+              3,
+              7,
+              2,
+              20,
+              1,
+              0,
+              48
+            ],
+            [
+              0,
+              0,
+              2,
+              3,
+              1,
+              54,
+              9,
+              0
+            ],
+            [
+              0,
+              7,
+              2,
+              22,
+              21,
+              0,
+              0,
+              4
+            ],
+            [
+              7,
+              0,
+              11,
+              0,
+              0,
+              5,
+              3,
+              2
+            ]
+          ],
+          "unmatched_original": [
+            4
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-init1-25",
+          "sample_id": "",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 72,
+          "map_original_to_reference": {
+            "3": 0,
+            "7": 1,
+            "0": 2,
+            "6": 3,
+            "5": 4,
+            "2": 5,
+            "1": 6
+          },
+          "contingency": [
+            [
+              0,
+              1,
+              1,
+              41,
+              19,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              30
+            ],
+            [
+              38,
+              0,
+              3,
+              0,
+              17,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              9,
+              0,
+              2,
+              6,
+              1,
+              38,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              2,
+              8,
+              61,
+              2,
+              10
+            ],
+            [
+              0,
+              0,
+              36,
+              1,
+              22,
+              3,
+              7,
+              0
+            ],
+            [
+              0,
+              48,
+              0,
+              2,
+              0,
+              1,
+              1,
+              4
+            ],
+            [
+              2,
+              0,
+              13,
+              0,
+              0,
+              13,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            4
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-init1-27",
+          "sample_id": "",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 4,
+          "map_original_to_reference": {
+            "0": 0,
+            "6": 1,
+            "7": 2,
+            "1": 3,
+            "4": 4,
+            "3": 5,
+            "2": 7
+          },
+          "contingency": [
+            [
+              44,
+              8,
+              4,
+              4,
+              0,
+              0,
+              0,
+              2
+            ],
+            [
+              2,
+              0,
+              3,
+              0,
+              0,
+              0,
+              31,
+              0
+            ],
+            [
+              1,
+              0,
+              1,
+              4,
+              0,
+              2,
+              0,
+              55
+            ],
+            [
+              1,
+              33,
+              12,
+              0,
+              10,
+              0,
+              0,
+              0
+            ],
+            [
+              21,
+              1,
+              21,
+              0,
+              28,
+              0,
+              7,
+              8
+            ],
+            [
+              0,
+              1,
+              12,
+              56,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              6,
+              27,
+              1,
+              0,
+              9,
+              0,
+              12,
+              1
+            ],
+            [
+              0,
+              0,
+              10,
+              6,
+              2,
+              2,
+              4,
+              4
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-init1-36",
+          "sample_id": "",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 50,
+          "map_original_to_reference": {
+            "7": 0,
+            "4": 1,
+            "0": 2,
+            "1": 3,
+            "2": 4,
+            "3": 5,
+            "6": 6
+          },
+          "contingency": [
+            [
+              0,
+              0,
+              6,
+              0,
+              0,
+              2,
+              1,
+              53
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              24,
+              7,
+              0,
+              1
+            ],
+            [
+              47,
+              0,
+              8,
+              4,
+              0,
+              0,
+              0,
+              4
+            ],
+            [
+              0,
+              37,
+              0,
+              1,
+              0,
+              8,
+              8,
+              2
+            ],
+            [
+              2,
+              1,
+              49,
+              0,
+              5,
+              29,
+              0,
+              0
+            ],
+            [
+              0,
+              3,
+              0,
+              61,
+              0,
+              1,
+              1,
+              3
+            ],
+            [
+              0,
+              7,
+              2,
+              0,
+              1,
+              3,
+              43,
+              0
+            ],
+            [
+              5,
+              0,
+              1,
+              11,
+              11,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-init1-45",
+          "sample_id": "",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 45,
+          "map_original_to_reference": {
+            "3": 0,
+            "5": 1,
+            "1": 2,
+            "0": 3,
+            "2": 4,
+            "6": 5,
+            "7": 6
+          },
+          "contingency": [
+            [
+              6,
+              0,
+              4,
+              47,
+              4,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              5,
+              3,
+              2,
+              0,
+              17,
+              0,
+              9
+            ],
+            [
+              0,
+              40,
+              1,
+              3,
+              14,
+              0,
+              1,
+              4
+            ],
+            [
+              33,
+              0,
+              18,
+              0,
+              3,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              2,
+              62,
+              2,
+              1,
+              3,
+              0,
+              16
+            ],
+            [
+              0,
+              0,
+              1,
+              1,
+              20,
+              0,
+              47,
+              0
+            ],
+            [
+              20,
+              0,
+              10,
+              0,
+              3,
+              0,
+              0,
+              23
+            ],
+            [
+              0,
+              5,
+              0,
+              1,
+              0,
+              13,
+              7,
+              2
+            ]
+          ],
+          "unmatched_original": [
+            4
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 50,
+        "1": 49,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 49,
+        "7": 45
+      },
+      "reference_kind": "Unit4.2 K-means reference",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "A-M03-K8/fixed": {
+      "unmapped_rows": 71,
+      "affected_experiments": [
+        {
+          "experiment_id": "A-M03-K8-fixed-20",
+          "sample_id": "A-S20",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 33,
+          "map_original_to_reference": {
+            "7": 0,
+            "3": 1,
+            "1": 2,
+            "5": 3,
+            "0": 4,
+            "2": 5,
+            "6": 7
+          },
+          "contingency": [
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              7,
+              0,
+              41
+            ],
+            [
+              0,
+              0,
+              0,
+              20,
+              8,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              24,
+              0,
+              0,
+              21,
+              0,
+              1,
+              3
+            ],
+            [
+              13,
+              4,
+              0,
+              0,
+              0,
+              28,
+              0,
+              0
+            ],
+            [
+              23,
+              15,
+              0,
+              6,
+              4,
+              0,
+              1,
+              19
+            ],
+            [
+              0,
+              8,
+              47,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              3,
+              0,
+              12,
+              0,
+              16,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              22,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            4
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-fixed-37",
+          "sample_id": "A-S37",
+          "reference_id": "A-M03-K8",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 38,
+          "map_original_to_reference": {
+            "0": 0,
+            "6": 1,
+            "5": 2,
+            "4": 3,
+            "1": 4,
+            "7": 5,
+            "2": 6
+          },
+          "contingency": [
+            [
+              40,
+              4,
+              1,
+              10,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              2,
+              1,
+              0,
+              0,
+              4,
+              23,
+              0
+            ],
+            [
+              0,
+              5,
+              1,
+              16,
+              0,
+              30,
+              0,
+              0
+            ],
+            [
+              2,
+              2,
+              1,
+              0,
+              32,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              59,
+              0,
+              0,
+              0,
+              0,
+              9,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              11,
+              0,
+              0,
+              0,
+              48
+            ],
+            [
+              2,
+              2,
+              37,
+              1,
+              1,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              0,
+              0,
+              0,
+              3,
+              7,
+              6
+            ]
+          ],
+          "unmatched_original": [
+            3
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 49,
+        "7": 49
+      },
+      "reference_kind": "Unit4.2 K-means reference",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    },
+    "A-M03-K8/ward_sub": {
+      "unmapped_rows": 336,
+      "affected_experiments": [
+        {
+          "experiment_id": "A-M03-K8-ward_sub-01",
+          "sample_id": "A-S01",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 6,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 2,
+            "1": 3,
+            "5": 4,
+            "3": 5,
+            "7": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              32,
+              0,
+              3,
+              2,
+              1,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              13,
+              3,
+              0,
+              16,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              4,
+              62,
+              0,
+              3,
+              0,
+              2,
+              3
+            ],
+            [
+              3,
+              20,
+              1,
+              0,
+              0,
+              12,
+              0,
+              7
+            ],
+            [
+              1,
+              20,
+              13,
+              21,
+              0,
+              42,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              15,
+              0,
+              0,
+              4,
+              2
+            ],
+            [
+              0,
+              1,
+              1,
+              3,
+              0,
+              0,
+              0,
+              17
+            ],
+            [
+              0,
+              2,
+              2,
+              3,
+              30,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-02",
+          "sample_id": "A-S02",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 18,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 2,
+            "1": 3,
+            "3": 4,
+            "5": 5,
+            "6": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              14,
+              7,
+              0,
+              16,
+              2,
+              5,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              9,
+              0,
+              15,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              0,
+              29,
+              0,
+              6,
+              14,
+              6,
+              0
+            ],
+            [
+              1,
+              31,
+              4,
+              9,
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              8,
+              50,
+              1,
+              14,
+              0,
+              17
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              21,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              4,
+              18,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              2,
+              31,
+              3,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-04",
+          "sample_id": "A-S04",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 42,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 1,
+            "3": 2,
+            "6": 3,
+            "5": 4,
+            "7": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              23,
+              1,
+              5,
+              6,
+              0,
+              4,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              12,
+              0,
+              16,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              8,
+              26,
+              9,
+              19,
+              0,
+              5
+            ],
+            [
+              1,
+              11,
+              18,
+              0,
+              3,
+              0,
+              16,
+              0
+            ],
+            [
+              3,
+              21,
+              23,
+              0,
+              0,
+              45,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              17,
+              2,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              8,
+              2,
+              15
+            ],
+            [
+              5,
+              7,
+              0,
+              0,
+              22,
+              8,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            1
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-06",
+          "sample_id": "A-S06",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 17,
+          "map_original_to_reference": {
+            "0": 0,
+            "4": 1,
+            "2": 2,
+            "3": 4,
+            "7": 5,
+            "6": 6,
+            "1": 7
+          },
+          "contingency": [
+            [
+              19,
+              3,
+              0,
+              16,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              8,
+              6,
+              0,
+              16,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              5,
+              36,
+              8,
+              4,
+              9,
+              0,
+              1
+            ],
+            [
+              0,
+              5,
+              0,
+              23,
+              6,
+              0,
+              11,
+              0
+            ],
+            [
+              0,
+              1,
+              3,
+              61,
+              23,
+              0,
+              4,
+              7
+            ],
+            [
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              0,
+              20
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              8,
+              19,
+              0
+            ],
+            [
+              0,
+              39,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            3
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-09",
+          "sample_id": "A-S09",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 23,
+          "map_original_to_reference": {
+            "6": 0,
+            "1": 2,
+            "0": 3,
+            "2": 4,
+            "5": 5,
+            "7": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              0,
+              1,
+              2,
+              3,
+              2,
+              7,
+              23,
+              0
+            ],
+            [
+              9,
+              8,
+              0,
+              9,
+              0,
+              0,
+              5,
+              0
+            ],
+            [
+              0,
+              36,
+              5,
+              3,
+              16,
+              0,
+              2,
+              0
+            ],
+            [
+              23,
+              0,
+              1,
+              10,
+              0,
+              0,
+              8,
+              9
+            ],
+            [
+              10,
+              4,
+              49,
+              14,
+              0,
+              15,
+              3,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              22,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              3,
+              3,
+              0,
+              17
+            ],
+            [
+              0,
+              0,
+              1,
+              32,
+              0,
+              0,
+              4,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            4
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-11",
+          "sample_id": "A-S11",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 17,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 2,
+            "4": 3,
+            "1": 4,
+            "3": 5,
+            "5": 6,
+            "6": 7
+          },
+          "contingency": [
+            [
+              29,
+              0,
+              0,
+              3,
+              5,
+              0,
+              3,
+              2
+            ],
+            [
+              10,
+              9,
+              7,
+              0,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              9,
+              10,
+              35,
+              5,
+              0,
+              4,
+              5,
+              0
+            ],
+            [
+              0,
+              12,
+              1,
+              0,
+              17,
+              8,
+              0,
+              2
+            ],
+            [
+              0,
+              39,
+              2,
+              14,
+              38,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              3,
+              12,
+              4,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              1,
+              0,
+              15,
+              0,
+              7
+            ],
+            [
+              0,
+              2,
+              0,
+              1,
+              0,
+              0,
+              33,
+              6
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-13",
+          "sample_id": "A-S13",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 4,
+          "map_original_to_reference": {
+            "0": 0,
+            "3": 2,
+            "4": 3,
+            "2": 4,
+            "5": 5,
+            "6": 6,
+            "1": 7
+          },
+          "contingency": [
+            [
+              19,
+              1,
+              1,
+              10,
+              0,
+              6,
+              0,
+              0
+            ],
+            [
+              0,
+              9,
+              12,
+              7,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              22,
+              39,
+              0,
+              0,
+              2,
+              2
+            ],
+            [
+              14,
+              12,
+              4,
+              0,
+              12,
+              0,
+              0,
+              0
+            ],
+            [
+              25,
+              13,
+              45,
+              5,
+              0,
+              11,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              4,
+              17,
+              0,
+              2
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3,
+              9,
+              16,
+              0
+            ],
+            [
+              0,
+              31,
+              4,
+              5,
+              0,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-15",
+          "sample_id": "A-S15",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 25,
+          "map_original_to_reference": {
+            "0": 0,
+            "4": 1,
+            "2": 2,
+            "3": 3,
+            "6": 4,
+            "7": 5,
+            "1": 6
+          },
+          "contingency": [
+            [
+              33,
+              5,
+              1,
+              0,
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              1,
+              6,
+              6,
+              0,
+              14,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              2,
+              47,
+              0,
+              0,
+              23,
+              0,
+              0
+            ],
+            [
+              4,
+              1,
+              0,
+              26,
+              0,
+              0,
+              13,
+              5
+            ],
+            [
+              0,
+              17,
+              9,
+              27,
+              4,
+              1,
+              22,
+              13
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              24
+            ],
+            [
+              0,
+              19,
+              0,
+              0,
+              0,
+              0,
+              1,
+              2
+            ],
+            [
+              4,
+              0,
+              5,
+              0,
+              7,
+              0,
+              19,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            7
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-16",
+          "sample_id": "A-S16",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 6,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 2,
+            "1": 3,
+            "5": 4,
+            "4": 5,
+            "6": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              24,
+              0,
+              2,
+              7,
+              1,
+              5,
+              3,
+              0
+            ],
+            [
+              0,
+              3,
+              9,
+              11,
+              0,
+              3,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              34,
+              3,
+              7,
+              19,
+              3,
+              5
+            ],
+            [
+              2,
+              26,
+              0,
+              8,
+              0,
+              1,
+              5,
+              0
+            ],
+            [
+              19,
+              29,
+              0,
+              3,
+              10,
+              29,
+              8,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              19,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              0,
+              3,
+              0,
+              18,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              29,
+              0,
+              12,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-21",
+          "sample_id": "A-S21",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 15,
+          "map_original_to_reference": {
+            "2": 0,
+            "5": 2,
+            "0": 3,
+            "1": 4,
+            "4": 5,
+            "7": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              9,
+              0,
+              18,
+              2,
+              7,
+              4,
+              0,
+              0
+            ],
+            [
+              8,
+              7,
+              0,
+              15,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              13,
+              0,
+              0,
+              7,
+              4,
+              39,
+              0,
+              2
+            ],
+            [
+              20,
+              1,
+              13,
+              0,
+              0,
+              0,
+              12,
+              0
+            ],
+            [
+              26,
+              28,
+              18,
+              0,
+              17,
+              4,
+              0,
+              9
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              19,
+              0,
+              3,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              3,
+              0,
+              0,
+              20
+            ],
+            [
+              0,
+              0,
+              1,
+              34,
+              1,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-22",
+          "sample_id": "A-S22",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 3,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 2,
+            "1": 3,
+            "3": 4,
+            "5": 5,
+            "6": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              28,
+              5,
+              2,
+              0,
+              2,
+              9,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              15,
+              0,
+              11,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              38,
+              0,
+              1,
+              19,
+              1,
+              2
+            ],
+            [
+              1,
+              26,
+              3,
+              1,
+              0,
+              1,
+              12,
+              0
+            ],
+            [
+              4,
+              43,
+              9,
+              30,
+              0,
+              11,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              17,
+              3,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              0,
+              3,
+              19,
+              0
+            ],
+            [
+              5,
+              6,
+              0,
+              0,
+              26,
+              3,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-24",
+          "sample_id": "A-S24",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 7,
+          "map_original_to_reference": {
+            "2": 0,
+            "1": 1,
+            "3": 2,
+            "0": 3,
+            "5": 4,
+            "6": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              6,
+              0,
+              22,
+              8,
+              2,
+              0,
+              3,
+              0
+            ],
+            [
+              0,
+              14,
+              8,
+              0,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              15,
+              26,
+              26,
+              1,
+              0,
+              0,
+              4
+            ],
+            [
+              25,
+              3,
+              3,
+              8,
+              0,
+              10,
+              0,
+              0
+            ],
+            [
+              3,
+              8,
+              1,
+              42,
+              0,
+              33,
+              6,
+              0
+            ],
+            [
+              4,
+              0,
+              0,
+              18,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              3,
+              9,
+              0,
+              1,
+              0,
+              1,
+              6,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              4,
+              21,
+              3,
+              5,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-25",
+          "sample_id": "A-S25",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 10,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 2,
+            "1": 3,
+            "5": 4,
+            "4": 5,
+            "7": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              33,
+              0,
+              4,
+              6,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              8,
+              8,
+              12,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              49,
+              0,
+              14,
+              2,
+              0,
+              3
+            ],
+            [
+              0,
+              32,
+              0,
+              0,
+              1,
+              12,
+              3,
+              0
+            ],
+            [
+              5,
+              12,
+              7,
+              2,
+              8,
+              53,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              21,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              7,
+              2,
+              0,
+              0,
+              0,
+              3,
+              12
+            ],
+            [
+              0,
+              0,
+              0,
+              33,
+              0,
+              6,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-26",
+          "sample_id": "A-S26",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 35,
+          "map_original_to_reference": {
+            "4": 0,
+            "0": 2,
+            "5": 3,
+            "1": 4,
+            "6": 5,
+            "7": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              1,
+              2,
+              12,
+              2,
+              22,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              16,
+              0,
+              10,
+              5,
+              0,
+              0,
+              0
+            ],
+            [
+              38,
+              10,
+              0,
+              2,
+              14,
+              0,
+              0,
+              6
+            ],
+            [
+              0,
+              18,
+              3,
+              9,
+              3,
+              11,
+              1,
+              0
+            ],
+            [
+              2,
+              61,
+              20,
+              2,
+              0,
+              0,
+              13,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              4,
+              15,
+              0
+            ],
+            [
+              0,
+              2,
+              0,
+              0,
+              0,
+              7,
+              0,
+              13
+            ],
+            [
+              0,
+              6,
+              0,
+              33,
+              2,
+              0,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            2
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-27",
+          "sample_id": "A-S27",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 24,
+          "map_original_to_reference": {
+            "0": 1,
+            "1": 2,
+            "4": 3,
+            "2": 4,
+            "5": 5,
+            "6": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              0,
+              5,
+              31,
+              2,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              14,
+              2,
+              0,
+              10,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              16,
+              42,
+              0,
+              6,
+              0,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              10,
+              0,
+              26,
+              0,
+              0,
+              14
+            ],
+            [
+              7,
+              2,
+              53,
+              2,
+              24,
+              5,
+              0,
+              2
+            ],
+            [
+              0,
+              5,
+              0,
+              0,
+              1,
+              13,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              8,
+              3,
+              10,
+              2
+            ],
+            [
+              0,
+              0,
+              4,
+              28,
+              1,
+              1,
+              0,
+              6
+            ]
+          ],
+          "unmatched_original": [
+            7
+          ],
+          "unmatched_reference": [
+            0
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-29",
+          "sample_id": "A-S29",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 5,
+          "map_original_to_reference": {
+            "0": 0,
+            "2": 1,
+            "4": 2,
+            "7": 3,
+            "1": 4,
+            "3": 5,
+            "6": 7
+          },
+          "contingency": [
+            [
+              17,
+              0,
+              6,
+              9,
+              9,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              8,
+              23,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              29,
+              0,
+              31,
+              2,
+              7,
+              0
+            ],
+            [
+              5,
+              13,
+              5,
+              0,
+              0,
+              0,
+              5,
+              18
+            ],
+            [
+              3,
+              51,
+              24,
+              8,
+              1,
+              0,
+              4,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              17,
+              0,
+              3,
+              1,
+              0
+            ],
+            [
+              0,
+              2,
+              2,
+              1,
+              5,
+              0,
+              3,
+              9
+            ],
+            [
+              8,
+              8,
+              5,
+              0,
+              1,
+              0,
+              21,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            5
+          ],
+          "unmatched_reference": [
+            6
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-30",
+          "sample_id": "A-S30",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 27,
+          "map_original_to_reference": {
+            "0": 0,
+            "1": 1,
+            "6": 2,
+            "2": 3,
+            "4": 4,
+            "7": 6,
+            "5": 7
+          },
+          "contingency": [
+            [
+              24,
+              0,
+              0,
+              6,
+              5,
+              0,
+              7,
+              0
+            ],
+            [
+              6,
+              13,
+              0,
+              0,
+              0,
+              10,
+              2,
+              0
+            ],
+            [
+              22,
+              6,
+              0,
+              0,
+              0,
+              4,
+              28,
+              2
+            ],
+            [
+              3,
+              2,
+              27,
+              16,
+              1,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              1,
+              3,
+              63,
+              0,
+              5,
+              12
+            ],
+            [
+              0,
+              0,
+              6,
+              0,
+              0,
+              0,
+              19,
+              1
+            ],
+            [
+              0,
+              9,
+              0,
+              2,
+              0,
+              0,
+              0,
+              15
+            ],
+            [
+              4,
+              0,
+              0,
+              0,
+              1,
+              21,
+              6,
+              2
+            ]
+          ],
+          "unmatched_original": [
+            3
+          ],
+          "unmatched_reference": [
+            5
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-36",
+          "sample_id": "A-S36",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 12,
+          "map_original_to_reference": {
+            "2": 0,
+            "1": 2,
+            "0": 3,
+            "3": 4,
+            "5": 5,
+            "7": 6,
+            "4": 7
+          },
+          "contingency": [
+            [
+              0,
+              12,
+              25,
+              4,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              5,
+              5,
+              0,
+              1,
+              17,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              42,
+              0,
+              2,
+              3,
+              12,
+              0,
+              6
+            ],
+            [
+              19,
+              0,
+              4,
+              13,
+              7,
+              0,
+              3,
+              0
+            ],
+            [
+              7,
+              2,
+              0,
+              62,
+              19,
+              7,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              5,
+              0,
+              13,
+              6,
+              0
+            ],
+            [
+              8,
+              0,
+              0,
+              7,
+              0,
+              0,
+              3,
+              6
+            ],
+            [
+              0,
+              0,
+              5,
+              7,
+              27,
+              1,
+              0,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            6
+          ],
+          "unmatched_reference": [
+            1
+          ]
+        },
+        {
+          "experiment_id": "A-M03-K8-ward_sub-37",
+          "sample_id": "A-S37",
+          "reference_id": "A-M03-K8-ward_full-00",
+          "requested_k": 8,
+          "effective_k": 8,
+          "unmapped_rows": 40,
+          "map_original_to_reference": {
+            "6": 0,
+            "0": 1,
+            "1": 2,
+            "2": 4,
+            "5": 5,
+            "7": 6,
+            "3": 7
+          },
+          "contingency": [
+            [
+              3,
+              0,
+              17,
+              4,
+              8,
+              0,
+              12,
+              0
+            ],
+            [
+              7,
+              9,
+              0,
+              15,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              38,
+              0,
+              5,
+              22,
+              1,
+              0,
+              2
+            ],
+            [
+              1,
+              0,
+              29,
+              3,
+              0,
+              3,
+              0,
+              10
+            ],
+            [
+              19,
+              2,
+              60,
+              0,
+              7,
+              4,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0,
+              24,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              2,
+              4,
+              0,
+              14
+            ],
+            [
+              2,
+              0,
+              1,
+              30,
+              1,
+              0,
+              3,
+              0
+            ]
+          ],
+          "unmatched_original": [
+            4
+          ],
+          "unmatched_reference": [
+            3
+          ]
+        }
+      ],
+      "reference_group_included_attempts": {
+        "0": 50,
+        "1": 50,
+        "2": 50,
+        "3": 50,
+        "4": 50,
+        "5": 50,
+        "6": 50,
+        "7": 50
+      },
+      "reference_group_positive_matches": {
+        "0": 49,
+        "1": 39,
+        "2": 50,
+        "3": 48,
+        "4": 50,
+        "5": 47,
+        "6": 49,
+        "7": 49
+      },
+      "reference_kind": "Full-sample Ward partition",
+      "reason": "Positive-overlap-only Hungarian mapping; zero-overlap optimal pairs are not forced. Effective K remains requested K."
+    }
+  },
+  "additional_families_beyond_fixed_233": 2620,
+  "detailed_candidates_affected_in_Ward_subsamples": {
+    "B-M04-K3/ward_sub": 348,
+    "A-M03-K3/ward_sub": 697
+  },
+  "seven_detailed_candidates_fixed_Kmeans_omissions": 0,
+  "unit45_81_comparisons_unmapped_rows": 0,
+  "action": "Do not use affected Ward-subsample matched-only profiles, Jaccard summaries or complete-alignment claims to support research robustness. No new corrected Ward research inference is made in this unit.",
+  "unaffected_scope": [
+    "Frozen Unit4.2 K-means references",
+    "The seven candidates fixed-Kmeans subsampling alignment",
+    "Unit4.5 81 comparisons",
+    "Full-sample Ward comparisons retained with their existing algorithmic limits"
+  ],
+  "no_upstream_overwrite": true,
+  "no_ward_refit": true,
+  "next_review": "Student must review the scope of the historical correction; a separate authorized review would be needed for any new affected Ward-subsample interpretation."
+}

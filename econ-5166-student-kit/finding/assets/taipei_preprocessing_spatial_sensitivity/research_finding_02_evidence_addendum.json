@@ -1,0 +1,903 @@
+{
+  "finding_id": "02",
+  "status": "Pending student review",
+  "assessment": "Supported with qualification; membership is method-dependent",
+  "scope": "Location-oriented M04 K2 under explicitly specified feature weighting; no universal natural cluster claim.",
+  "supported_evidence": {
+    "B-M04-K2": [
+      {
+        "experiment_id": "B-M04-K2__A2",
+        "broad_gap_pp": 7.118157917978185,
+        "strict_gap_pp": 5.905598662034562,
+        "weighted_broad_gap_pp": 6.2226681759329106,
+        "location_share_common_bss": 0.40691503881786817,
+        "ari": 0.052017858822271515
+      },
+      {
+        "experiment_id": "B-M04-K2__S1_assignment",
+        "broad_gap_pp": 20.398983341147325,
+        "strict_gap_pp": 14.799919762787189,
+        "weighted_broad_gap_pp": 17.386750869954536,
+        "location_share_common_bss": 0.7522724773503368,
+        "ari": 0.9737746819663528
+      },
+      {
+        "experiment_id": "B-M04-K2__S1_fixed_refit",
+        "broad_gap_pp": 20.398983341147325,
+        "strict_gap_pp": 14.799919762787189,
+        "weighted_broad_gap_pp": 17.386750869954536,
+        "location_share_common_bss": 0.7522724773503368,
+        "ari": 0.9737746819663528
+      },
+      {
+        "experiment_id": "B-M04-K2__S1_full",
+        "broad_gap_pp": 20.398983341147325,
+        "strict_gap_pp": 14.799919762787189,
+        "weighted_broad_gap_pp": 17.386750869954536,
+        "location_share_common_bss": 0.7522724773503368,
+        "ari": 0.9737746819663528
+      },
+      {
+        "experiment_id": "B-M04-K2__T10_fixed",
+        "broad_gap_pp": 19.197611797728392,
+        "strict_gap_pp": 14.036296817142036,
+        "weighted_broad_gap_pp": 17.57393373644892,
+        "location_share_common_bss": 0.7456914285512365,
+        "ari": 1.0
+      },
+      {
+        "experiment_id": "B-M04-K2__T10_refit",
+        "broad_gap_pp": 19.197611797728392,
+        "strict_gap_pp": 14.036296817142036,
+        "weighted_broad_gap_pp": 17.57393373644892,
+        "location_share_common_bss": 0.7456914285512365,
+        "ari": 1.0
+      },
+      {
+        "experiment_id": "B-M04-K2__T5_fixed",
+        "broad_gap_pp": 19.55569401015957,
+        "strict_gap_pp": 14.099221062821027,
+        "weighted_broad_gap_pp": 17.642039753694828,
+        "location_share_common_bss": 0.7516392695427299,
+        "ari": 1.0
+      },
+      {
+        "experiment_id": "B-M04-K2__T5_refit",
+        "broad_gap_pp": 19.55569401015957,
+        "strict_gap_pp": 14.099221062821027,
+        "weighted_broad_gap_pp": 17.642039753694828,
+        "location_share_common_bss": 0.7516392695427299,
+        "ari": 1.0
+      },
+      {
+        "experiment_id": "B-M04-K2__eb",
+        "broad_gap_pp": 20.42171673478662,
+        "strict_gap_pp": 14.70819083725331,
+        "weighted_broad_gap_pp": 17.675985288754713,
+        "location_share_common_bss": 0.7553423419709918,
+        "ari": 0.9824769668168578
+      },
+      {
+        "experiment_id": "B-M04-K2__leave_location_out",
+        "broad_gap_pp": 0.02214256034763773,
+        "strict_gap_pp": 1.1669211031427262,
+        "weighted_broad_gap_pp": 0.8487222860516286,
+        "location_share_common_bss": 4.554756265343832e-05,
+        "ari": 0.005544277935079683
+      },
+      {
+        "experiment_id": "B-M04-K2__raw",
+        "broad_gap_pp": 20.817686688442322,
+        "strict_gap_pp": 14.527994157410639,
+        "weighted_broad_gap_pp": 17.999588014638878,
+        "location_share_common_bss": 0.7772366777155749,
+        "ari": 0.9138790169127408
+      },
+      {
+        "experiment_id": "B-M04-K2__strict",
+        "broad_gap_pp": 14.815905064144141,
+        "strict_gap_pp": 19.180912222320938,
+        "weighted_broad_gap_pp": 13.319643190264774,
+        "location_share_common_bss": 0.6634355261061252,
+        "ari": 0.2658328087879957
+      },
+      {
+        "experiment_id": "B-M04-K2__weight",
+        "broad_gap_pp": 5.259233317911239,
+        "strict_gap_pp": 4.430416440612294,
+        "weighted_broad_gap_pp": 3.0851444815005458,
+        "location_share_common_bss": 0.03711131229605152,
+        "ari": 0.030263069943763505
+      }
+    ],
+    "A-M04-K2": [
+      {
+        "experiment_id": "A-M04-K2__A2",
+        "broad_gap_pp": 11.99715106765854,
+        "strict_gap_pp": 8.866554805394006,
+        "weighted_broad_gap_pp": 11.222418367308007,
+        "location_share_common_bss": 0.7271342588153089,
+        "ari": 0.19444459776610012
+      },
+      {
+        "experiment_id": "A-M04-K2__S1_assignment",
+        "broad_gap_pp": 18.89219726125636,
+        "strict_gap_pp": 14.19521527044602,
+        "weighted_broad_gap_pp": 15.887760813201924,
+        "location_share_common_bss": 0.7489804336513782,
+        "ari": 0.9824543627120184
+      },
+      {
+        "experiment_id": "A-M04-K2__S1_fixed_refit",
+        "broad_gap_pp": 18.89402754991728,
+        "strict_gap_pp": 14.247337227419127,
+        "weighted_broad_gap_pp": 15.875648317919422,
+        "location_share_common_bss": 0.7436754946864095,
+        "ari": 0.9737370079860157
+      },
+      {
+        "experiment_id": "A-M04-K2__S1_full",
+        "broad_gap_pp": 18.89402754991728,
+        "strict_gap_pp": 14.247337227419127,
+        "weighted_broad_gap_pp": 15.875648317919422,
+        "location_share_common_bss": 0.7436754946864095,
+        "ari": 0.9737370079860157
+      },
+      {
+        "experiment_id": "A-M04-K2__S2_assignment",
+        "broad_gap_pp": 19.015312017310553,
+        "strict_gap_pp": 14.656655187187273,
+        "weighted_broad_gap_pp": 16.23061918297155,
+        "location_share_common_bss": 0.7588793475676764,
+        "ari": 0.8395729125541024
+      },
+      {
+        "experiment_id": "A-M04-K2__S2_full",
+        "broad_gap_pp": 18.979307602965516,
+        "strict_gap_pp": 14.571810134255141,
+        "weighted_broad_gap_pp": 16.223448164280185,
+        "location_share_common_bss": 0.7621463387560871,
+        "ari": 0.8396020369629044
+      },
+      {
+        "experiment_id": "A-M04-K2__S3_assignment",
+        "broad_gap_pp": 18.980952939533395,
+        "strict_gap_pp": 14.704310915658414,
+        "weighted_broad_gap_pp": 16.031259788995598,
+        "location_share_common_bss": 0.7550776503235389,
+        "ari": 0.8396020369629044
+      },
+      {
+        "experiment_id": "A-M04-K2__S3_full",
+        "broad_gap_pp": 18.794323737727865,
+        "strict_gap_pp": 14.56305030307466,
+        "weighted_broad_gap_pp": 15.979207235611714,
+        "location_share_common_bss": 0.7489011125067646,
+        "ari": 0.7998553695072751
+      },
+      {
+        "experiment_id": "A-M04-K2__T10_fixed",
+        "broad_gap_pp": 18.044924129836005,
+        "strict_gap_pp": 13.34537747977823,
+        "weighted_broad_gap_pp": 16.054876036524178,
+        "location_share_common_bss": 0.7437706326721671,
+        "ari": 0.9910866997245251
+      },
+      {
+        "experiment_id": "A-M04-K2__T10_refit",
+        "broad_gap_pp": 18.062296821288893,
+        "strict_gap_pp": 13.337584071753556,
+        "weighted_broad_gap_pp": 16.058924468638214,
+        "location_share_common_bss": 0.7427861417861908,
+        "ari": 1.0
+      },
+      {
+        "experiment_id": "A-M04-K2__T5_fixed",
+        "broad_gap_pp": 18.374869909484747,
+        "strict_gap_pp": 13.861312987690882,
+        "weighted_broad_gap_pp": 16.07623730117571,
+        "location_share_common_bss": 0.7472653620350527,
+        "ari": 1.0
+      },
+      {
+        "experiment_id": "A-M04-K2__T5_refit",
+        "broad_gap_pp": 18.478730296523025,
+        "strict_gap_pp": 13.881505568920632,
+        "weighted_broad_gap_pp": 16.125601823597002,
+        "location_share_common_bss": 0.7597163470140681,
+        "ari": 0.9823319645237388
+      },
+      {
+        "experiment_id": "A-M04-K2__eb",
+        "broad_gap_pp": 18.89203692550347,
+        "strict_gap_pp": 14.352415419861897,
+        "weighted_broad_gap_pp": 16.085498815374933,
+        "location_share_common_bss": 0.750017262628462,
+        "ari": 0.9912086806229214
+      },
+      {
+        "experiment_id": "A-M04-K2__leave_location_out",
+        "broad_gap_pp": 2.2412034445153606,
+        "strict_gap_pp": 3.0577970220658224,
+        "weighted_broad_gap_pp": 3.6070113454309882,
+        "location_share_common_bss": 0.008521194829759875,
+        "ari": 0.025670746610469936
+      },
+      {
+        "experiment_id": "A-M04-K2__raw",
+        "broad_gap_pp": 20.630028368954147,
+        "strict_gap_pp": 15.650447164611874,
+        "weighted_broad_gap_pp": 17.59795266551575,
+        "location_share_common_bss": 0.7909390881042855,
+        "ari": 0.6122572689833264
+      },
+      {
+        "experiment_id": "A-M04-K2__strict",
+        "broad_gap_pp": 15.552332271493563,
+        "strict_gap_pp": 17.44498703419905,
+        "weighted_broad_gap_pp": 13.170274949530047,
+        "location_share_common_bss": 0.7505594899194873,
+        "ari": 0.34888330137826357
+      },
+      {
+        "experiment_id": "A-M04-K2__weight",
+        "broad_gap_pp": 1.403724246964777,
+        "strict_gap_pp": 1.918600436340051,
+        "weighted_broad_gap_pp": 2.6605962466969224,
+        "location_share_common_bss": 0.0031438177174938913,
+        "ari": 0.019930143423198623
+      }
+    ]
+  },
+  "counter_evidence": {
+    "B-M04-K2": [
+      {
+        "experiment_id": "B-M04-K2__A2",
+        "broad_gap_pp": 7.118157917978185,
+        "strict_gap_pp": 5.905598662034562,
+        "weighted_broad_gap_pp": 6.2226681759329106,
+        "location_share_common_bss": 0.40691503881786817,
+        "ari": 0.052017858822271515
+      },
+      {
+        "experiment_id": "B-M04-K2__leave_location_out",
+        "broad_gap_pp": 0.02214256034763773,
+        "strict_gap_pp": 1.1669211031427262,
+        "weighted_broad_gap_pp": 0.8487222860516286,
+        "location_share_common_bss": 4.554756265343832e-05,
+        "ari": 0.005544277935079683
+      },
+      {
+        "experiment_id": "B-M04-K2__strict",
+        "broad_gap_pp": 14.815905064144141,
+        "strict_gap_pp": 19.180912222320938,
+        "weighted_broad_gap_pp": 13.319643190264774,
+        "location_share_common_bss": 0.6634355261061252,
+        "ari": 0.2658328087879957
+      },
+      {
+        "experiment_id": "B-M04-K2__weight",
+        "broad_gap_pp": 5.259233317911239,
+        "strict_gap_pp": 4.430416440612294,
+        "weighted_broad_gap_pp": 3.0851444815005458,
+        "location_share_common_bss": 0.03711131229605152,
+        "ari": 0.030263069943763505
+      }
+    ],
+    "A-M04-K2": [
+      {
+        "experiment_id": "A-M04-K2__A2",
+        "broad_gap_pp": 11.99715106765854,
+        "strict_gap_pp": 8.866554805394006,
+        "weighted_broad_gap_pp": 11.222418367308007,
+        "location_share_common_bss": 0.7271342588153089,
+        "ari": 0.19444459776610012
+      },
+      {
+        "experiment_id": "A-M04-K2__leave_location_out",
+        "broad_gap_pp": 2.2412034445153606,
+        "strict_gap_pp": 3.0577970220658224,
+        "weighted_broad_gap_pp": 3.6070113454309882,
+        "location_share_common_bss": 0.008521194829759875,
+        "ari": 0.025670746610469936
+      },
+      {
+        "experiment_id": "A-M04-K2__strict",
+        "broad_gap_pp": 15.552332271493563,
+        "strict_gap_pp": 17.44498703419905,
+        "weighted_broad_gap_pp": 13.170274949530047,
+        "location_share_common_bss": 0.7505594899194873,
+        "ari": 0.34888330137826357
+      },
+      {
+        "experiment_id": "A-M04-K2__weight",
+        "broad_gap_pp": 1.403724246964777,
+        "strict_gap_pp": 1.918600436340051,
+        "weighted_broad_gap_pp": 2.6605962466969224,
+        "location_share_common_bss": 0.0031438177174938913,
+        "ari": 0.019930143423198623
+      }
+    ]
+  },
+  "proposed_statement_zh": "在明定的區塊等權事故組成分類下，路口及附近事故比例是可辨識的里級區隔面向；逐里分類及其區隔強度依特徵權重、路口定義及是否保留位置特徵而變，不能推論為自然群組或個人風險。",
+  "limits": [
+    "Not independent validation: Dataset A constructed the clusters.",
+    "No 2025 assignment or temporal transfer has yet been evaluated.",
+    "Future Unit4.6 required, methods are not random independent draws, no causal interpretation."
+  ],
+  "original_unit44_draft_preserved": true,
+  "student_adoption": false,
+  "signed_aligned_location_evidence": {
+    "B-M04-K2__A2": {
+      "route": "B",
+      "name": "A2",
+      "ari": 0.052017858822271515,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.40691503881786817,
+      "location_share_native_unweighted_bss": 0.09454519377144291,
+      "broad_aligned0": 0.5742285617185446,
+      "broad_aligned1": 0.6454101408983265,
+      "broad_signed_gap_pp": 7.118157917978185,
+      "strict_aligned0": 0.4008440948687699,
+      "strict_aligned1": 0.4599000814891155,
+      "strict_signed_gap_pp": 5.905598662034562,
+      "weighted_broad_signed_gap_pp": 6.2226681759329106,
+      "s0_broad_signed_gap_pp": 7.118157917978185
+    },
+    "B-M04-K2__S1_assignment": {
+      "route": "B",
+      "name": "S1_assignment",
+      "ari": 0.9737746819663528,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7522724773503368,
+      "location_share_native_unweighted_bss": 0.7555440362860377,
+      "broad_aligned0": 0.488954985213092,
+      "broad_aligned1": 0.6929448186245653,
+      "broad_signed_gap_pp": 20.398983341147325,
+      "strict_aligned0": 0.3435911820165653,
+      "strict_aligned1": 0.4915903796444372,
+      "strict_signed_gap_pp": 14.799919762787189,
+      "weighted_broad_signed_gap_pp": 17.386750869954536,
+      "s0_broad_signed_gap_pp": 20.34423676976187
+    },
+    "B-M04-K2__S1_fixed_refit": {
+      "route": "B",
+      "name": "S1_fixed_refit",
+      "ari": 0.9737746819663528,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7522724773503368,
+      "location_share_native_unweighted_bss": 0.7555440362860377,
+      "broad_aligned0": 0.488954985213092,
+      "broad_aligned1": 0.6929448186245653,
+      "broad_signed_gap_pp": 20.398983341147325,
+      "strict_aligned0": 0.3435911820165653,
+      "strict_aligned1": 0.4915903796444372,
+      "strict_signed_gap_pp": 14.799919762787189,
+      "weighted_broad_signed_gap_pp": 17.386750869954536,
+      "s0_broad_signed_gap_pp": 20.34423676976187
+    },
+    "B-M04-K2__S1_full": {
+      "route": "B",
+      "name": "S1_full",
+      "ari": 0.9737746819663528,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7522724773503368,
+      "location_share_native_unweighted_bss": 0.7560654999254472,
+      "broad_aligned0": 0.488954985213092,
+      "broad_aligned1": 0.6929448186245653,
+      "broad_signed_gap_pp": 20.398983341147325,
+      "strict_aligned0": 0.3435911820165653,
+      "strict_aligned1": 0.4915903796444372,
+      "strict_signed_gap_pp": 14.799919762787189,
+      "weighted_broad_signed_gap_pp": 17.386750869954536,
+      "s0_broad_signed_gap_pp": 20.34423676976187
+    },
+    "B-M04-K2__T10_fixed": {
+      "route": "B",
+      "name": "T10_fixed",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7456914285512365,
+      "location_share_native_unweighted_bss": 0.7456914285512365,
+      "broad_aligned0": 0.49810752225964045,
+      "broad_aligned1": 0.6900836402369244,
+      "broad_signed_gap_pp": 19.197611797728392,
+      "strict_aligned0": 0.3483277623097754,
+      "strict_aligned1": 0.48869073048119577,
+      "strict_signed_gap_pp": 14.036296817142036,
+      "weighted_broad_signed_gap_pp": 17.57393373644892,
+      "s0_broad_signed_gap_pp": 19.197611797728392
+    },
+    "B-M04-K2__T10_refit": {
+      "route": "B",
+      "name": "T10_refit",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7456914285512365,
+      "location_share_native_unweighted_bss": 0.7479705324588952,
+      "broad_aligned0": 0.49810752225964045,
+      "broad_aligned1": 0.6900836402369244,
+      "broad_signed_gap_pp": 19.197611797728392,
+      "strict_aligned0": 0.3483277623097754,
+      "strict_aligned1": 0.48869073048119577,
+      "strict_signed_gap_pp": 14.036296817142036,
+      "weighted_broad_signed_gap_pp": 17.57393373644892,
+      "s0_broad_signed_gap_pp": 19.197611797728392
+    },
+    "B-M04-K2__T5_fixed": {
+      "route": "B",
+      "name": "T5_fixed",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7516392695427299,
+      "location_share_native_unweighted_bss": 0.7516392695427299,
+      "broad_aligned0": 0.4959318865928723,
+      "broad_aligned1": 0.691488826694468,
+      "broad_signed_gap_pp": 19.55569401015957,
+      "strict_aligned0": 0.3490777051888128,
+      "strict_aligned1": 0.4900699158170231,
+      "strict_signed_gap_pp": 14.099221062821027,
+      "weighted_broad_signed_gap_pp": 17.642039753694828,
+      "s0_broad_signed_gap_pp": 19.55569401015957
+    },
+    "B-M04-K2__T5_refit": {
+      "route": "B",
+      "name": "T5_refit",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7516392695427299,
+      "location_share_native_unweighted_bss": 0.7521065559038131,
+      "broad_aligned0": 0.4959318865928723,
+      "broad_aligned1": 0.691488826694468,
+      "broad_signed_gap_pp": 19.55569401015957,
+      "strict_aligned0": 0.3490777051888128,
+      "strict_aligned1": 0.4900699158170231,
+      "strict_signed_gap_pp": 14.099221062821027,
+      "weighted_broad_signed_gap_pp": 17.642039753694828,
+      "s0_broad_signed_gap_pp": 19.55569401015957
+    },
+    "B-M04-K2__eb": {
+      "route": "B",
+      "name": "eb",
+      "ari": 0.9824769668168578,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7553423419709918,
+      "location_share_native_unweighted_bss": 0.7490407820181766,
+      "broad_aligned0": 0.4893695915575922,
+      "broad_aligned1": 0.6935867589054584,
+      "broad_signed_gap_pp": 20.42171673478662,
+      "strict_aligned0": 0.34367264234402417,
+      "strict_aligned1": 0.49075455071655727,
+      "strict_signed_gap_pp": 14.70819083725331,
+      "weighted_broad_signed_gap_pp": 17.675985288754713,
+      "s0_broad_signed_gap_pp": 20.42171673478662
+    },
+    "B-M04-K2__leave_location_out": {
+      "route": "B",
+      "name": "leave_location_out",
+      "ari": 0.005544277935079683,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 4.554756265343832e-05,
+      "location_share_native_unweighted_bss": null,
+      "broad_aligned0": 0.6104022486329088,
+      "broad_aligned1": 0.6101808230294324,
+      "broad_signed_gap_pp": -0.02214256034763773,
+      "strict_aligned0": 0.43679994292297303,
+      "strict_aligned1": 0.42513073189154577,
+      "strict_signed_gap_pp": -1.1669211031427262,
+      "weighted_broad_signed_gap_pp": 0.8487222860516286,
+      "s0_broad_signed_gap_pp": -0.02214256034763773
+    },
+    "B-M04-K2__raw": {
+      "route": "B",
+      "name": "raw",
+      "ari": 0.9138790169127408,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7772366777155749,
+      "location_share_native_unweighted_bss": 0.7734855382465442,
+      "broad_aligned0": 0.4824597504529549,
+      "broad_aligned1": 0.6906366173373781,
+      "broad_signed_gap_pp": 20.817686688442322,
+      "strict_aligned0": 0.34155363273839723,
+      "strict_aligned1": 0.4868335743125036,
+      "strict_signed_gap_pp": 14.527994157410639,
+      "weighted_broad_signed_gap_pp": 17.999588014638878,
+      "s0_broad_signed_gap_pp": 20.817686688442322
+    },
+    "B-M04-K2__strict": {
+      "route": "B",
+      "name": "strict",
+      "ari": 0.2658328087879957,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.6634355261061252,
+      "location_share_native_unweighted_bss": 0.782137134183093,
+      "broad_aligned0": 0.5466052522115429,
+      "broad_aligned1": 0.6947643028529843,
+      "broad_signed_gap_pp": 14.815905064144141,
+      "strict_aligned0": 0.34831634257392513,
+      "strict_aligned1": 0.5401254647971345,
+      "strict_signed_gap_pp": 19.180912222320938,
+      "weighted_broad_signed_gap_pp": 13.319643190264774,
+      "s0_broad_signed_gap_pp": 14.815905064144141
+    },
+    "B-M04-K2__weight": {
+      "route": "B",
+      "name": "weight",
+      "ari": 0.030263069943763505,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.03711131229605152,
+      "location_share_native_unweighted_bss": 0.037111312296051524,
+      "broad_aligned0": 0.5834148142619581,
+      "broad_aligned1": 0.6360071474410705,
+      "broad_signed_gap_pp": 5.259233317911239,
+      "strict_aligned0": 0.40812274092726375,
+      "strict_aligned1": 0.4524269053333867,
+      "strict_signed_gap_pp": 4.430416440612294,
+      "weighted_broad_signed_gap_pp": 3.0851444815005458,
+      "s0_broad_signed_gap_pp": 5.259233317911239
+    },
+    "A-M04-K2__A2": {
+      "route": "A",
+      "name": "A2",
+      "ari": 0.19444459776610012,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7271342588153089,
+      "location_share_native_unweighted_bss": 0.3675925071335992,
+      "broad_aligned0": 0.5544898981492808,
+      "broad_aligned1": 0.6744614088258662,
+      "broad_signed_gap_pp": 11.99715106765854,
+      "strict_aligned0": 0.3897521805807059,
+      "strict_aligned1": 0.47841772863464593,
+      "strict_signed_gap_pp": 8.866554805394006,
+      "weighted_broad_signed_gap_pp": 11.222418367308007,
+      "s0_broad_signed_gap_pp": 11.99715106765854
+    },
+    "A-M04-K2__S1_assignment": {
+      "route": "A",
+      "name": "S1_assignment",
+      "ari": 0.9824543627120184,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7489804336513782,
+      "location_share_native_unweighted_bss": 0.7473201656847863,
+      "broad_aligned0": 0.4947250044103566,
+      "broad_aligned1": 0.6836469770229202,
+      "broad_signed_gap_pp": 18.89219726125636,
+      "strict_aligned0": 0.3445793620221489,
+      "strict_aligned1": 0.4865315147266091,
+      "strict_signed_gap_pp": 14.19521527044602,
+      "weighted_broad_signed_gap_pp": 15.887760813201924,
+      "s0_broad_signed_gap_pp": 18.907592598151552
+    },
+    "A-M04-K2__S1_fixed_refit": {
+      "route": "A",
+      "name": "S1_fixed_refit",
+      "ari": 0.9737370079860157,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7436754946864095,
+      "location_share_native_unweighted_bss": 0.7418131394140959,
+      "broad_aligned0": 0.4942994632242532,
+      "broad_aligned1": 0.683239738723426,
+      "broad_signed_gap_pp": 18.89402754991728,
+      "strict_aligned0": 0.3439480163374358,
+      "strict_aligned1": 0.4864213886116271,
+      "strict_signed_gap_pp": 14.247337227419127,
+      "weighted_broad_signed_gap_pp": 15.875648317919422,
+      "s0_broad_signed_gap_pp": 18.908526883778414
+    },
+    "A-M04-K2__S1_full": {
+      "route": "A",
+      "name": "S1_full",
+      "ari": 0.9737370079860157,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7436754946864095,
+      "location_share_native_unweighted_bss": 0.742006997041947,
+      "broad_aligned0": 0.4942994632242532,
+      "broad_aligned1": 0.683239738723426,
+      "broad_signed_gap_pp": 18.89402754991728,
+      "strict_aligned0": 0.3439480163374358,
+      "strict_aligned1": 0.4864213886116271,
+      "strict_signed_gap_pp": 14.247337227419127,
+      "weighted_broad_signed_gap_pp": 15.875648317919422,
+      "s0_broad_signed_gap_pp": 18.908526883778414
+    },
+    "A-M04-K2__S2_assignment": {
+      "route": "A",
+      "name": "S2_assignment",
+      "ari": 0.8395729125541024,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7588793475676764,
+      "location_share_native_unweighted_bss": 0.7532565079932039,
+      "broad_aligned0": 0.49515220824958145,
+      "broad_aligned1": 0.685305328422687,
+      "broad_signed_gap_pp": 19.015312017310553,
+      "strict_aligned0": 0.34229283502310054,
+      "strict_aligned1": 0.48885938689497327,
+      "strict_signed_gap_pp": 14.656655187187273,
+      "weighted_broad_signed_gap_pp": 16.23061918297155,
+      "s0_broad_signed_gap_pp": 18.82170967530386
+    },
+    "A-M04-K2__S2_full": {
+      "route": "A",
+      "name": "S2_full",
+      "ari": 0.8396020369629044,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7621463387560871,
+      "location_share_native_unweighted_bss": 0.7611167839088475,
+      "broad_aligned0": 0.49620413461786766,
+      "broad_aligned1": 0.6859972106475228,
+      "broad_signed_gap_pp": 18.979307602965516,
+      "strict_aligned0": 0.343449206623619,
+      "strict_aligned1": 0.4891673079661704,
+      "strict_signed_gap_pp": 14.571810134255141,
+      "weighted_broad_signed_gap_pp": 16.223448164280185,
+      "s0_broad_signed_gap_pp": 18.77961495008003
+    },
+    "A-M04-K2__S3_assignment": {
+      "route": "A",
+      "name": "S3_assignment",
+      "ari": 0.8396020369629044,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7550776503235389,
+      "location_share_native_unweighted_bss": 0.7550696737051676,
+      "broad_aligned0": 0.4950459496282034,
+      "broad_aligned1": 0.6848554790235374,
+      "broad_signed_gap_pp": 18.980952939533395,
+      "strict_aligned0": 0.3422965105000285,
+      "strict_aligned1": 0.48933961965661266,
+      "strict_signed_gap_pp": 14.704310915658414,
+      "weighted_broad_signed_gap_pp": 16.031259788995598,
+      "s0_broad_signed_gap_pp": 18.70985771961419
+    },
+    "A-M04-K2__S3_full": {
+      "route": "A",
+      "name": "S3_full",
+      "ari": 0.7998553695072751,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7489011125067646,
+      "location_share_native_unweighted_bss": 0.752654226507839,
+      "broad_aligned0": 0.49988495342947253,
+      "broad_aligned1": 0.6878281908067512,
+      "broad_signed_gap_pp": 18.794323737727865,
+      "strict_aligned0": 0.34602579518864235,
+      "strict_aligned1": 0.49165629821938894,
+      "strict_signed_gap_pp": 14.56305030307466,
+      "weighted_broad_signed_gap_pp": 15.979207235611714,
+      "s0_broad_signed_gap_pp": 18.424669215827947
+    },
+    "A-M04-K2__T10_fixed": {
+      "route": "A",
+      "name": "T10_fixed",
+      "ari": 0.9910866997245251,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7437706326721671,
+      "location_share_native_unweighted_bss": 0.7437706326721671,
+      "broad_aligned0": 0.5034775450236977,
+      "broad_aligned1": 0.6839267863220577,
+      "broad_signed_gap_pp": 18.044924129836005,
+      "strict_aligned0": 0.3533759999169112,
+      "strict_aligned1": 0.4868297747146935,
+      "strict_signed_gap_pp": 13.34537747977823,
+      "weighted_broad_signed_gap_pp": 16.054876036524178,
+      "s0_broad_signed_gap_pp": 18.044924129836005
+    },
+    "A-M04-K2__T10_refit": {
+      "route": "A",
+      "name": "T10_refit",
+      "ari": 1.0,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7427861417861908,
+      "location_share_native_unweighted_bss": 0.7451650405464852,
+      "broad_aligned0": 0.5029692220825035,
+      "broad_aligned1": 0.6835921902953924,
+      "broad_signed_gap_pp": 18.062296821288893,
+      "strict_aligned0": 0.3531275819158241,
+      "strict_aligned1": 0.48650342263335966,
+      "strict_signed_gap_pp": 13.337584071753556,
+      "weighted_broad_signed_gap_pp": 16.058924468638214,
+      "s0_broad_signed_gap_pp": 18.062296821288893
+    },
+    "A-M04-K2__T5_fixed": {
+      "route": "A",
+      "name": "T5_fixed",
+      "ari": 1.0,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.7472653620350527,
+      "location_share_native_unweighted_bss": 0.7472653620350527,
+      "broad_aligned0": 0.49984349120054494,
+      "broad_aligned1": 0.6835921902953924,
+      "broad_signed_gap_pp": 18.374869909484747,
+      "strict_aligned0": 0.34789029275645084,
+      "strict_aligned1": 0.48650342263335966,
+      "strict_signed_gap_pp": 13.861312987690882,
+      "weighted_broad_signed_gap_pp": 16.07623730117571,
+      "s0_broad_signed_gap_pp": 18.374869909484747
+    },
+    "A-M04-K2__T5_refit": {
+      "route": "A",
+      "name": "T5_refit",
+      "ari": 0.9823319645237388,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7597163470140681,
+      "location_share_native_unweighted_bss": 0.7606071437287216,
+      "broad_aligned0": 0.49839027600871955,
+      "broad_aligned1": 0.6831775789739498,
+      "broad_signed_gap_pp": 18.478730296523025,
+      "strict_aligned0": 0.34715350360149033,
+      "strict_aligned1": 0.48596855929069666,
+      "strict_signed_gap_pp": 13.881505568920632,
+      "weighted_broad_signed_gap_pp": 16.125601823597002,
+      "s0_broad_signed_gap_pp": 18.478730296523025
+    },
+    "A-M04-K2__eb": {
+      "route": "A",
+      "name": "eb",
+      "ari": 0.9912086806229214,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.750017262628462,
+      "location_share_native_unweighted_bss": 0.7349459694721187,
+      "broad_aligned0": 0.4961433710730588,
+      "broad_aligned1": 0.6850637403280935,
+      "broad_signed_gap_pp": 18.89203692550347,
+      "strict_aligned0": 0.3442522760027123,
+      "strict_aligned1": 0.48777643020133127,
+      "strict_signed_gap_pp": 14.352415419861897,
+      "weighted_broad_signed_gap_pp": 16.085498815374933,
+      "s0_broad_signed_gap_pp": 18.89203692550347
+    },
+    "A-M04-K2__leave_location_out": {
+      "route": "A",
+      "name": "leave_location_out",
+      "ari": 0.025670746610469936,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.008521194829759875,
+      "location_share_native_unweighted_bss": null,
+      "broad_aligned0": 0.6005548340322935,
+      "broad_aligned1": 0.6229668684774471,
+      "broad_signed_gap_pp": 2.2412034445153606,
+      "strict_aligned0": 0.4170661781713351,
+      "strict_aligned1": 0.44764414839199335,
+      "strict_signed_gap_pp": 3.0577970220658224,
+      "weighted_broad_signed_gap_pp": 3.6070113454309882,
+      "s0_broad_signed_gap_pp": 2.2412034445153606
+    },
+    "A-M04-K2__raw": {
+      "route": "A",
+      "name": "raw",
+      "ari": 0.6122572689833264,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7909390881042855,
+      "location_share_native_unweighted_bss": 0.7919382695012513,
+      "broad_aligned0": 0.4647367279535154,
+      "broad_aligned1": 0.6710370116430568,
+      "broad_signed_gap_pp": 20.630028368954147,
+      "strict_aligned0": 0.3205511050682248,
+      "strict_aligned1": 0.47705557671434357,
+      "strict_signed_gap_pp": 15.650447164611874,
+      "weighted_broad_signed_gap_pp": 17.59795266551575,
+      "s0_broad_signed_gap_pp": 20.630028368954147
+    },
+    "A-M04-K2__strict": {
+      "route": "A",
+      "name": "strict",
+      "ari": 0.34888330137826357,
+      "mapping": {
+        "0": 0,
+        "1": 1
+      },
+      "location_share_common_A1_bss": 0.7505594899194873,
+      "location_share_native_unweighted_bss": 0.8176121581617021,
+      "broad_aligned0": 0.5253714090746724,
+      "broad_aligned1": 0.680894731789608,
+      "broad_signed_gap_pp": 15.552332271493563,
+      "strict_aligned0": 0.3353451434172619,
+      "strict_aligned1": 0.5097950137592524,
+      "strict_signed_gap_pp": 17.44498703419905,
+      "weighted_broad_signed_gap_pp": 13.170274949530047,
+      "s0_broad_signed_gap_pp": 15.552332271493563
+    },
+    "A-M04-K2__weight": {
+      "route": "A",
+      "name": "weight",
+      "ari": 0.019930143423198623,
+      "mapping": {
+        "1": 0,
+        "0": 1
+      },
+      "location_share_common_A1_bss": 0.0031438177174938913,
+      "location_share_native_unweighted_bss": 0.0031438177174938904,
+      "broad_aligned0": 0.6048232054849098,
+      "broad_aligned1": 0.6188604479545575,
+      "broad_signed_gap_pp": 1.403724246964777,
+      "strict_aligned0": 0.4228739162363497,
+      "strict_aligned1": 0.4420599205997502,
+      "strict_signed_gap_pp": 1.918600436340051,
+      "weighted_broad_signed_gap_pp": 2.6605962466969224,
+      "s0_broad_signed_gap_pp": 1.403724246964777
+    }
+  },
+  "counter_evidence_summary_zh": "改為 A2、特徵等權或移除路口後，兩群成員顯著改變；嚴格路口定義亦改變成員，不能將原分類宣稱為跨定義通用。"
+}

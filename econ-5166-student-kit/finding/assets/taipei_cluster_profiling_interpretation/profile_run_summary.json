@@ -1,0 +1,44 @@
+{
+  "models": 10,
+  "detailed": 7,
+  "village_model_rows": 4560,
+  "features": [
+    "morning_peak_ratio",
+    "evening_peak_ratio",
+    "late_night_ratio",
+    "weekend_ratio",
+    "intersection_ratio",
+    "rear_end_ratio",
+    "side_collision_ratio",
+    "pedestrian_collision_ratio"
+  ],
+  "files": [
+    "cluster_profile_tables.json",
+    "cluster_feature_contrasts.json",
+    "cluster_block_diagnostics.json",
+    "cluster_profile_stability.json",
+    "cluster_geographic_distribution.json",
+    "cluster_village_reliability.json",
+    "ward_profile_comparison.json",
+    "cluster_naming_proposals.json",
+    "candidate_interpretation_summary.json",
+    "cluster_profile_registry.json",
+    "cluster_village_profiles.csv.gz"
+  ],
+  "route_b_file_sha256": "c0c01dfd2fd34bd2c4f938a7e7d095c717ad8c35da2834046e265cab580fc6cc",
+  "route_b_canonical_sha256": "53417ee8a998aea965c330f54f2151ce9d86a6ee4d58d43d5a852b6d4e5a47b0",
+  "software": {
+    "Python": "3.12.2",
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1"
+  },
+  "final_k": null,
+  "final_pipeline": null,
+  "scope": "All original labels retained. Mode A; no model fitting or county boundary repairs."
+}

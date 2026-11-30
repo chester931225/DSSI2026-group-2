@@ -1,0 +1,1246 @@
+{
+  "B-M03-K2": [
+    {
+      "model_id": "B-M03-K2",
+      "original_label": 0,
+      "zh": "側撞比例偏高、深夜比例偏低型",
+      "en": "Higher side collision share, Lower late night share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 6,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.23887360159162577,
+          "city_mean": 0.19405555683833395,
+          "contrast_pp": 4.481804475329182,
+          "smoothed_mean": 0.22711725012568806,
+          "weighted_ratio": 0.24088858035404373,
+          "sample_p5": 0.2131221335742515,
+          "sample_p95": 0.24737155343290787
+        },
+        {
+          "feature_index": 2,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.05994706401987463,
+          "city_mean": 0.08665144967752818,
+          "contrast_pp": -2.670438565765355,
+          "smoothed_mean": 0.07055918984440591,
+          "weighted_ratio": 0.06870229007633588,
+          "sample_p5": 0.05788678162514519,
+          "sample_p95": 0.07494619158932594
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 3,
+        "other_feature_pp": -3.8768477740948324,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.73836312494329,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K2",
+      "original_label": 1,
+      "zh": "側撞比例偏低、深夜比例偏高型",
+      "en": "Lower side collision share, Higher late night share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 6,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.14722773429341487,
+          "city_mean": 0.19405555683833395,
+          "contrast_pp": -4.682782254491907,
+          "smoothed_mean": 0.16953949049968284,
+          "weighted_ratio": 0.15765158806544755,
+          "sample_p5": 0.14066855893269475,
+          "sample_p95": 0.1796181685063429
+        },
+        {
+          "feature_index": 2,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.11455334141848449,
+          "city_mean": 0.08665144967752818,
+          "contrast_pp": 2.790189174095631,
+          "smoothed_mean": 0.11079031899042224,
+          "weighted_ratio": 0.12124711316397228,
+          "sample_p5": 0.09594025294881181,
+          "sample_p95": 0.12186790842633499
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 3,
+        "other_feature_pp": 4.050697450063232,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.7380952380952381,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "B-M03-K6": [
+    {
+      "model_id": "B-M03-K6",
+      "original_label": 0,
+      "zh": "群組 0（暫無描述名）",
+      "en": "Cluster 0 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.20786959635784402,
+          "city_mean": 0.12283760353182538,
+          "contrast_pp": 8.503199282601864,
+          "smoothed_mean": 0.18786359859710383,
+          "weighted_ratio": 0.2127229270086413,
+          "sample_p5": 0.19283096796796526,
+          "sample_p95": 0.23283996921996675
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": 8.503199282601864,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.8214941824862216,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K6",
+      "original_label": 1,
+      "zh": "群組 1（暫無描述名）",
+      "en": "Cluster 1 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 2,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.18925933284718244,
+          "city_mean": 0.08665144967752818,
+          "contrast_pp": 10.260788316965426,
+          "smoothed_mean": 0.16333594364312948,
+          "weighted_ratio": 0.17519379844961241,
+          "sample_p5": 0.16409269776852192,
+          "sample_p95": 0.19680644821779256
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 2,
+        "other_feature_pp": 10.260788316965426,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.7242921013412817,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K6",
+      "original_label": 2,
+      "zh": "群組 2（暫無描述名）",
+      "en": "Cluster 2 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 6,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.3345264741822107,
+          "city_mean": 0.19405555683833395,
+          "contrast_pp": 14.047091734387676,
+          "smoothed_mean": 0.2880300260913379,
+          "weighted_ratio": 0.32172967092738647,
+          "sample_p5": 0.2751008454817714,
+          "sample_p95": 0.35935753615804883
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 6,
+        "other_feature_pp": 14.047091734387676,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.6216216216216216,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K6",
+      "original_label": 3,
+      "zh": "群組 3（暫無描述名）",
+      "en": "Cluster 3 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 3,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.2876482041778416,
+          "city_mean": 0.22980094187192138,
+          "contrast_pp": 5.784726230592022,
+          "smoothed_mean": 0.27360098440138625,
+          "weighted_ratio": 0.26748166259168704,
+          "sample_p5": 0.243959707048087,
+          "sample_p95": 0.3699078861231627
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 3,
+        "other_feature_pp": 5.784726230592022,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.6104497354497355,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K6",
+      "original_label": 4,
+      "zh": "群組 4（暫無描述名）",
+      "en": "Cluster 4 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 0,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.2716793258032793,
+          "city_mean": 0.14766338275398627,
+          "contrast_pp": 12.401594304929302,
+          "smoothed_mean": 0.23319484012268377,
+          "weighted_ratio": 0.25257519571487436,
+          "sample_p5": 0.21985406451811637,
+          "sample_p95": 0.2737387767564081
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 0,
+        "other_feature_pp": 12.401594304929302,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.6504494976203067,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K6",
+      "original_label": 5,
+      "zh": "群組 5（暫無描述名）",
+      "en": "Cluster 5 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 1,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.2147465757078042,
+          "city_mean": 0.14009709401614642,
+          "contrast_pp": 7.464948169165778,
+          "smoothed_mean": 0.19647643535421094,
+          "weighted_ratio": 0.2052958483164433,
+          "sample_p5": 0.13658880649812158,
+          "sample_p95": 0.23351244160821935
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 1,
+        "other_feature_pp": 7.464948169165778,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.6269611003653557,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "B-M03-K8": [
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 0,
+      "zh": "群組 0（暫無描述名）",
+      "en": "Cluster 0 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 3,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.3646618648933953,
+          "city_mean": 0.22980094187192138,
+          "contrast_pp": 13.486092302147393,
+          "smoothed_mean": 0.32340841674718307,
+          "weighted_ratio": 0.3174030658250676,
+          "sample_p5": 0.28097428871044733,
+          "sample_p95": 0.3809138339654768
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 3,
+        "other_feature_pp": 13.486092302147393,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.5526315789473685,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 1,
+      "zh": "群組 1（暫無描述名）",
+      "en": "Cluster 1 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.7112159318539125,
+          "city_mean": 0.6102876511714604,
+          "contrast_pp": 10.092828068245208,
+          "smoothed_mean": 0.683259761305514,
+          "weighted_ratio": 0.7018398268398268,
+          "sample_p5": 0.6470048008021398,
+          "sample_p95": 0.7300763092434768
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 4,
+        "other_feature_pp": 10.092828068245208,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.5897727272727273,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 2,
+      "zh": "群組 2（暫無描述名）",
+      "en": "Cluster 2 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 2,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.18738119874058445,
+          "city_mean": 0.08665144967752818,
+          "contrast_pp": 10.072974906305628,
+          "smoothed_mean": 0.16354765692783593,
+          "weighted_ratio": 0.1738530527768196,
+          "sample_p5": 0.17541818148103652,
+          "sample_p95": 0.2131619113231351
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 2,
+        "other_feature_pp": 10.072974906305628,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.7523584905660378,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 3,
+      "zh": "群組 3（暫無描述名）",
+      "en": "Cluster 3 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 0,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.25621848437465955,
+          "city_mean": 0.14766338275398627,
+          "contrast_pp": 10.855510162067327,
+          "smoothed_mean": 0.22427864022343502,
+          "weighted_ratio": 0.24394250513347024,
+          "sample_p5": 0.24423436373872376,
+          "sample_p95": 0.27823550866625835
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 0,
+        "other_feature_pp": 10.855510162067327,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.8125,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 4,
+      "zh": "群組 4（暫無描述名）",
+      "en": "Cluster 4 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 6,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.3639747898238466,
+          "city_mean": 0.19405555683833395,
+          "contrast_pp": 16.991923298551267,
+          "smoothed_mean": 0.3055425116981179,
+          "weighted_ratio": 0.3454918032786885,
+          "sample_p5": 0.33325836324916347,
+          "sample_p95": 0.3730013990809322
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 6,
+        "other_feature_pp": 16.991923298551267,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.725,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 5,
+      "zh": "群組 5（暫無描述名）",
+      "en": "Cluster 5 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.22757285344828135,
+          "city_mean": 0.12283760353182538,
+          "contrast_pp": 10.473524991645597,
+          "smoothed_mean": 0.199277440760577,
+          "weighted_ratio": 0.22185837085550553,
+          "sample_p5": 0.1910726026246048,
+          "sample_p95": 0.24665499580174347
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": 10.473524991645597,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.7154761904761905,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 6,
+      "zh": "群組 6（暫無描述名）",
+      "en": "Cluster 6 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 1,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.25063312614808964,
+          "city_mean": 0.14009709401614642,
+          "contrast_pp": 11.053603213194322,
+          "smoothed_mean": 0.22192710306587915,
+          "weighted_ratio": 0.24082865774708676,
+          "sample_p5": 0.18700474722408816,
+          "sample_p95": 0.2627616746023891
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 1,
+        "other_feature_pp": 11.053603213194322,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.64,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M03-K8",
+      "original_label": 7,
+      "zh": "群組 7（暫無描述名）",
+      "en": "Cluster 7 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 7,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.21173875940654036,
+          "city_mean": 0.09947717983702274,
+          "contrast_pp": 11.226157956951761,
+          "smoothed_mean": 0.1528721078490204,
+          "weighted_ratio": 0.18416119962511715,
+          "sample_p5": 0.07006132727504433,
+          "sample_p95": 0.23450965105340274
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": 11.226157956951761,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.5223880597014925,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "B-M04-K2": [
+    {
+      "model_id": "B-M04-K2",
+      "original_label": 0,
+      "zh": "路口附近比例偏低型",
+      "en": "Lower intersection vicinity share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.4889165288537139,
+          "city_mean": 0.6102876511714604,
+          "contrast_pp": -12.137112231774655,
+          "smoothed_mean": 0.5261530338424497,
+          "weighted_ratio": 0.5079845527606721,
+          "sample_p5": 0.4811665803148126,
+          "sample_p95": 0.4935259343813839
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": 2.706662084354747,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9868421052631579,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M04-K2",
+      "original_label": 1,
+      "zh": "路口附近比例偏高型",
+      "en": "Higher intersection vicinity share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.69389886876813,
+          "city_mean": 0.6102876511714604,
+          "contrast_pp": 8.361121759666956,
+          "smoothed_mean": 0.6713080059943113,
+          "weighted_ratio": 0.6847482364388227,
+          "sample_p5": 0.688264869469563,
+          "sample_p95": 0.6981260321163503
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": -1.8645894358888235,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9907407407407407,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "B-M04-K3": [
+    {
+      "model_id": "B-M04-K3",
+      "original_label": 0,
+      "zh": "路口附近比例偏高、側撞比例偏高型",
+      "en": "Higher intersection vicinity share, Higher side collision share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.7185735334192803,
+          "city_mean": 0.6102876511714604,
+          "contrast_pp": 10.828588224781988,
+          "smoothed_mean": 0.689692866008308,
+          "weighted_ratio": 0.7037986483337217,
+          "sample_p5": 0.7110781621034336,
+          "sample_p95": 0.734051685611177
+        },
+        {
+          "feature_index": 6,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.23655127915470398,
+          "city_mean": 0.19405555683833395,
+          "contrast_pp": 4.249572231637003,
+          "smoothed_mean": 0.22462007480193252,
+          "weighted_ratio": 0.23607550687485435,
+          "sample_p5": 0.2222797161954759,
+          "sample_p95": 0.24504406232606074
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": -2.9852100360588136,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9584770114942529,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M04-K3",
+      "original_label": 1,
+      "zh": "路口附近比例偏低、追撞比例偏高型",
+      "en": "Lower intersection vicinity share, Higher rear-end share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.4697497060707416,
+          "city_mean": 0.6102876511714604,
+          "contrast_pp": -14.053794510071882,
+          "smoothed_mean": 0.5105748953017712,
+          "weighted_ratio": 0.49481150663339024,
+          "sample_p5": 0.3958902934419565,
+          "sample_p95": 0.4782336705023028
+        },
+        {
+          "feature_index": 5,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.16967983589472324,
+          "city_mean": 0.12283760353182538,
+          "contrast_pp": 4.684223236289786,
+          "smoothed_mean": 0.16242156103849817,
+          "weighted_ratio": 0.18323919611191383,
+          "sample_p5": 0.15296002708274617,
+          "sample_p95": 0.17713280747455368
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": -2.23266295793606,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9407126168224299,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "B-M04-K3",
+      "original_label": 2,
+      "zh": "人車碰撞代理比例偏高型",
+      "en": "Higher pedestrian collision proxy share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 7,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.15771332569295532,
+          "city_mean": 0.09947717983702274,
+          "contrast_pp": 5.8236145855932575,
+          "smoothed_mean": 0.12278564244590189,
+          "weighted_ratio": 0.13656233607274,
+          "sample_p5": 0.11805391851478725,
+          "sample_p95": 0.16764259053688788
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": -3.8849545967544836,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9139622387959416,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "A-M03-K2": [
+    {
+      "model_id": "A-M03-K2",
+      "original_label": 0,
+      "zh": "追撞比例偏低、週末比例偏高型",
+      "en": "Lower rear-end share, Higher weekend share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.08847000032075365,
+          "city_mean": 0.12543101538679394,
+          "contrast_pp": -3.6961015066040286,
+          "smoothed_mean": 0.10593480004194719,
+          "weighted_ratio": 0.101541663956287,
+          "sample_p5": 0.08090367013116963,
+          "sample_p95": 0.11900511933840652
+        },
+        {
+          "feature_index": 3,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.25613744447025927,
+          "city_mean": 0.22577469924031016,
+          "contrast_pp": 3.036274522994911,
+          "smoothed_mean": 0.25192890773700777,
+          "weighted_ratio": 0.2518369204759737,
+          "sample_p5": 0.24331647570954418,
+          "sample_p95": 0.25964945518605453
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": 2.905368709586928,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9503354326396495,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K2",
+      "original_label": 1,
+      "zh": "追撞比例偏高、週末比例偏低型",
+      "en": "Higher rear-end share, Lower weekend share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.15726274672938376,
+          "city_mean": 0.12543101538679394,
+          "contrast_pp": 3.1831731342589817,
+          "smoothed_mean": 0.15704345228850008,
+          "weighted_ratio": 0.16729114626699973,
+          "sample_p5": 0.12921253385916306,
+          "sample_p95": 0.1720558517823271
+        },
+        {
+          "feature_index": 3,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.1996255594708438,
+          "city_mean": 0.22577469924031016,
+          "contrast_pp": -2.614913976946637,
+          "smoothed_mean": 0.20205052300797827,
+          "weighted_ratio": 0.20292720147053722,
+          "sample_p5": 0.19592911950598385,
+          "sample_p95": 0.2093500139774255
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": -2.502174684583025,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9579490557751428,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "A-M03-K3": [
+    {
+      "model_id": "A-M03-K3",
+      "original_label": 0,
+      "zh": "側撞比例偏高、深夜比例偏低型",
+      "en": "Higher side collision share, Lower late night share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 6,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.2627402003185699,
+          "city_mean": 0.19135879903830483,
+          "contrast_pp": 7.13814012802651,
+          "smoothed_mean": 0.2470768580039917,
+          "weighted_ratio": 0.2622550594282043,
+          "sample_p5": 0.25472987481288845,
+          "sample_p95": 0.2711210515683243
+        },
+        {
+          "feature_index": 2,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.061603760195097085,
+          "city_mean": 0.08960841613147263,
+          "contrast_pp": -2.800465593637555,
+          "smoothed_mean": 0.06747119856244939,
+          "weighted_ratio": 0.0667779632721202,
+          "sample_p5": 0.05875557249231481,
+          "sample_p95": 0.06396828924371423
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 3,
+        "other_feature_pp": -2.817624784447073,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.948338779956427,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K3",
+      "original_label": 1,
+      "zh": "追撞比例偏高、路口附近比例偏低型",
+      "en": "Higher rear-end share, Lower intersection vicinity share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.189490616945585,
+          "city_mean": 0.12543101538679394,
+          "contrast_pp": 6.405960155879106,
+          "smoothed_mean": 0.18202322643146773,
+          "weighted_ratio": 0.1928023598820059,
+          "sample_p5": 0.17621714860482943,
+          "sample_p95": 0.19620192860615487
+        },
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.5390413862878192,
+          "city_mean": 0.6113185084697687,
+          "contrast_pp": -7.227712218194949,
+          "smoothed_mean": 0.5533545135833896,
+          "weighted_ratio": 0.5493805309734513,
+          "sample_p5": 0.5222202487785609,
+          "sample_p95": 0.5520460863237112
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": -3.284028817052373,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9095004095004096,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K3",
+      "original_label": 2,
+      "zh": "追撞比例偏低、週末比例偏高型",
+      "en": "Lower rear-end share, Higher weekend share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.08458991881630079,
+          "city_mean": 0.12543101538679394,
+          "contrast_pp": -4.084109657049314,
+          "smoothed_mean": 0.10328421987917064,
+          "weighted_ratio": 0.09518917993494265,
+          "sample_p5": 0.0817278542458968,
+          "sample_p95": 0.08997231037956792
+        },
+        {
+          "feature_index": 3,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.25981110607230135,
+          "city_mean": 0.22577469924031016,
+          "contrast_pp": 3.403640683199119,
+          "smoothed_mean": 0.25500131692240885,
+          "weighted_ratio": 0.25263157894736843,
+          "sample_p5": 0.2537636173476743,
+          "sample_p95": 0.266519501792458
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": 3.39704779154642,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9245014245014245,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "A-M03-K8": [
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 0,
+      "zh": "群組 0（暫無描述名）",
+      "en": "Cluster 0 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 1,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.22098820943444306,
+          "city_mean": 0.1431323429451198,
+          "contrast_pp": 7.785586648932324,
+          "smoothed_mean": 0.2081165386729814,
+          "weighted_ratio": 0.2097902097902098,
+          "sample_p5": 0.19702038154924467,
+          "sample_p95": 0.231305756935552
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 1,
+        "other_feature_pp": 7.785586648932324,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.6418690958164642,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 1,
+      "zh": "群組 1（暫無描述名）",
+      "en": "Cluster 1 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 7,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.22023670661328068,
+          "city_mean": 0.10090146019270083,
+          "contrast_pp": 11.933524642057986,
+          "smoothed_mean": 0.17707280107476128,
+          "weighted_ratio": 0.20397111913357402,
+          "sample_p5": 0.18043832615058353,
+          "sample_p95": 0.23793174035937156
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": 11.933524642057986,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.5618686868686869,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 2,
+      "zh": "群組 2（暫無描述名）",
+      "en": "Cluster 2 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 2,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.15415861655481983,
+          "city_mean": 0.08960841613147263,
+          "contrast_pp": 6.455020042334719,
+          "smoothed_mean": 0.14363011099697545,
+          "weighted_ratio": 0.14902020355461035,
+          "sample_p5": 0.14650776479678382,
+          "sample_p95": 0.1844767517058365
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 2,
+        "other_feature_pp": 6.455020042334719,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.6720430107526881,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 3,
+      "zh": "群組 3（暫無描述名）",
+      "en": "Cluster 3 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 3,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.15751205746000405,
+          "city_mean": 0.22577469924031016,
+          "contrast_pp": -6.826264178030611,
+          "smoothed_mean": 0.16331018211974307,
+          "weighted_ratio": 0.16368638239339753,
+          "sample_p5": 0.15470694744515326,
+          "sample_p95": 0.1977284643507143
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 3,
+        "other_feature_pp": -6.826264178030611,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.46136363636363636,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 4,
+      "zh": "群組 4（暫無描述名）",
+      "en": "Cluster 4 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.6853332592508576,
+          "city_mean": 0.6113185084697687,
+          "contrast_pp": 7.4014750781088985,
+          "smoothed_mean": 0.6735895650226739,
+          "weighted_ratio": 0.6804061221397182,
+          "sample_p5": 0.6360102598513445,
+          "sample_p95": 0.7145216788386768
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 4,
+        "other_feature_pp": 7.4014750781088985,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.5666666666666667,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 5,
+      "zh": "群組 5（暫無描述名）",
+      "en": "Cluster 5 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.2118824694501537,
+          "city_mean": 0.12543101538679394,
+          "contrast_pp": 8.645145406335978,
+          "smoothed_mean": 0.2018905355049704,
+          "weighted_ratio": 0.21230239156870692,
+          "sample_p5": 0.19959363379121686,
+          "sample_p95": 0.22936058450256094
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": 8.645145406335978,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.7068093963722866,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 6,
+      "zh": "群組 6（暫無描述名）",
+      "en": "Cluster 6 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 6,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.3192973654655226,
+          "city_mean": 0.19135879903830483,
+          "contrast_pp": 12.79385664272178,
+          "smoothed_mean": 0.2883908488834677,
+          "weighted_ratio": 0.3105963105963106,
+          "sample_p5": 0.2545840944274976,
+          "sample_p95": 0.33086276595027625
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 6,
+        "other_feature_pp": 12.79385664272178,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.5,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M03-K8",
+      "original_label": 7,
+      "zh": "群組 7（暫無描述名）",
+      "en": "Cluster 7 (neutral ID)",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": false,
+          "raw_equal_village_mean": 0.38732863279815116,
+          "city_mean": 0.6113185084697687,
+          "contrast_pp": -22.39898756716175,
+          "smoothed_mean": 0.4333674848235924,
+          "weighted_ratio": 0.4224376731301939,
+          "sample_p5": 0.36692336910274814,
+          "sample_p95": 0.5534958504878518
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 4,
+        "other_feature_pp": -22.39898756716175,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.7391304347826086,
+        "neutral_label_reason": "Supplementary high K or insufficient broad/robust deviation"
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "A-M04-K2": [
+    {
+      "model_id": "A-M04-K2",
+      "original_label": 0,
+      "zh": "路口附近比例偏低型",
+      "en": "Lower intersection vicinity share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.49560797152596253,
+          "city_mean": 0.6113185084697687,
+          "contrast_pp": -11.571053694380613,
+          "smoothed_mean": 0.519178198609362,
+          "weighted_ratio": 0.5175648910664026,
+          "sample_p5": 0.4698449222415029,
+          "sample_p95": 0.5172651635432771
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": 2.3802423541955915,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.958904109589041,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M04-K2",
+      "original_label": 1,
+      "zh": "路口附近比例偏高型",
+      "en": "Higher intersection vicinity share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.6847262684663766,
+          "city_mean": 0.6113185084697687,
+          "contrast_pp": 7.3407759996607975,
+          "smoothed_mean": 0.6733544597980261,
+          "weighted_ratio": 0.6784614769501419,
+          "sample_p5": 0.6729323775005356,
+          "sample_p95": 0.6955948925734747
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 5,
+        "other_feature_pp": -1.5100462247047364,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9733333333333334,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ],
+  "A-M04-K3": [
+    {
+      "model_id": "A-M04-K3",
+      "original_label": 0,
+      "zh": "路口附近比例偏高、追撞比例偏低型",
+      "en": "Higher intersection vicinity share, Lower rear-end share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.6946745324396952,
+          "city_mean": 0.6113185084697687,
+          "contrast_pp": 8.335602396992659,
+          "smoothed_mean": 0.6812207622007936,
+          "weighted_ratio": 0.6955321285140562,
+          "sample_p5": 0.6864913266995484,
+          "sample_p95": 0.7062309715483365
+        },
+        {
+          "feature_index": 5,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.0878979271693805,
+          "city_mean": 0.12543101538679394,
+          "contrast_pp": -3.753308821741344,
+          "smoothed_mean": 0.10441728136501162,
+          "weighted_ratio": 0.09927208835341365,
+          "sample_p5": 0.08460008888137735,
+          "sample_p95": 0.09515387392254579
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": 1.7881725786054639,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.9384461877236443,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M04-K3",
+      "original_label": 1,
+      "zh": "追撞比例偏高、週末比例偏低型",
+      "en": "Higher rear-end share, Lower weekend share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 5,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.17165855312600534,
+          "city_mean": 0.12543101538679394,
+          "contrast_pp": 4.62275377392114,
+          "smoothed_mean": 0.16742325837022753,
+          "weighted_ratio": 0.17353171495693032,
+          "sample_p5": 0.15898447496674978,
+          "sample_p95": 0.17712420949163607
+        },
+        {
+          "feature_index": 3,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.19413847091933048,
+          "city_mean": 0.22577469924031016,
+          "contrast_pp": -3.1636228320979676,
+          "smoothed_mean": 0.19738215879045196,
+          "weighted_ratio": 0.1971507592756875,
+          "sample_p5": 0.19090184551320344,
+          "sample_p95": 0.2012562593946741
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 7,
+        "other_feature_pp": -2.5915225909177635,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.891609022556391,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    },
+    {
+      "model_id": "A-M04-K3",
+      "original_label": 2,
+      "zh": "路口附近比例偏低、側撞比例偏低型",
+      "en": "Lower intersection vicinity share, Lower side collision share",
+      "status": "provisional_pending_student_review",
+      "support": [
+        {
+          "feature_index": 4,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.44278222665032674,
+          "city_mean": 0.6113185084697687,
+          "contrast_pp": -16.85362818194419,
+          "smoothed_mean": 0.4748291981783947,
+          "weighted_ratio": 0.4593674500329453,
+          "sample_p5": 0.42173370929485376,
+          "sample_p95": 0.4690149915770258
+        },
+        {
+          "feature_index": 6,
+          "named_feature": true,
+          "raw_equal_village_mean": 0.14249969247160316,
+          "city_mean": 0.19135879903830483,
+          "contrast_pp": -4.885910656670167,
+          "smoothed_mean": 0.15925206876412193,
+          "weighted_ratio": 0.15088952339117065,
+          "sample_p5": 0.12921033939111443,
+          "sample_p95": 0.1494719145625378
+        }
+      ],
+      "counter_evidence": {
+        "other_feature_index": 3,
+        "other_feature_pp": 2.249657075952338,
+        "ward_ari_model_scope": "check candidate interpretation summary",
+        "jaccard_median": 0.879746835443038,
+        "neutral_label_reason": null
+      },
+      "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+    }
+  ]
+}

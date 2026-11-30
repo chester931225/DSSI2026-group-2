@@ -1,0 +1,439 @@
+{
+  "routes": {
+    "B": {
+      "B-M04-K2": {
+        "status": "retain candidate; final model undecided",
+        "evidence_by_family": {
+          "raw": {
+            "ari": 0.9138790169127408,
+            "nmi": 0.8659396280607274,
+            "aligned_agreement": 0.9780701754385965,
+            "changed_n": 10,
+            "common_n": 456
+          },
+          "eb": {
+            "ari": 0.9824769668168578,
+            "nmi": 0.9584175326380062,
+            "aligned_agreement": 0.9956140350877193,
+            "changed_n": 2,
+            "common_n": 456
+          },
+          "weight": {
+            "ari": 0.030263069943763505,
+            "nmi": 0.023496630503478628,
+            "aligned_agreement": 0.5899122807017544,
+            "changed_n": 187,
+            "common_n": 456
+          },
+          "A2": {
+            "ari": 0.052017858822271515,
+            "nmi": 0.040408489142867654,
+            "aligned_agreement": 0.6162280701754386,
+            "changed_n": 175,
+            "common_n": 456
+          },
+          "strict": {
+            "ari": 0.2658328087879957,
+            "nmi": 0.25560771714059055,
+            "aligned_agreement": 0.7587719298245614,
+            "changed_n": 110,
+            "common_n": 456
+          },
+          "T10_fixed": {
+            "ari": 1.0,
+            "nmi": 1.0,
+            "aligned_agreement": 1.0,
+            "changed_n": 0,
+            "common_n": 432
+          },
+          "S1_fixed_refit": {
+            "ari": 0.9737746819663528,
+            "nmi": 0.9421608356378899,
+            "aligned_agreement": 0.993421052631579,
+            "changed_n": 3,
+            "common_n": 456
+          },
+          "leave_location_out": {
+            "ari": 0.005544277935079683,
+            "nmi": 0.005002727625386978,
+            "aligned_agreement": 0.543859649122807,
+            "changed_n": 208,
+            "common_n": 456
+          }
+        },
+        "minimum_descriptive_ari": 0.005544277935079683,
+        "assessment": "方法敏感",
+        "criterion": "Minimum ARI <0.5 marks membership sensitivity in this selected method family; no weighted score and no rejection threshold.",
+        "next_unit_role": "M04 K2 primary cross-year candidate, M04 K3 and M03 K2 necessary comparisons"
+      },
+      "B-M03-K2": {
+        "status": "retain candidate; final model undecided",
+        "evidence_by_family": {
+          "raw": {
+            "ari": 0.22686997350476978,
+            "nmi": 0.1779152585977037,
+            "aligned_agreement": 0.7390350877192983,
+            "changed_n": 119,
+            "common_n": 456
+          },
+          "eb": {
+            "ari": 0.2187152860352863,
+            "nmi": 0.2247670073708101,
+            "aligned_agreement": 0.7346491228070176,
+            "changed_n": 121,
+            "common_n": 456
+          },
+          "weight": {
+            "ari": 0.030263069943763505,
+            "nmi": 0.023496630503478628,
+            "aligned_agreement": 0.5899122807017544,
+            "changed_n": 187,
+            "common_n": 456
+          },
+          "A2": {
+            "ari": 0.6719796889368679,
+            "nmi": 0.5939764556414261,
+            "aligned_agreement": 0.9100877192982456,
+            "changed_n": 41,
+            "common_n": 456
+          },
+          "strict": {
+            "ari": 0.7460003033974081,
+            "nmi": 0.6596902077582228,
+            "aligned_agreement": 0.9320175438596491,
+            "changed_n": 31,
+            "common_n": 456
+          },
+          "T10_fixed": {
+            "ari": 0.38343085388976117,
+            "nmi": 0.30023553974861894,
+            "aligned_agreement": 0.8101851851851852,
+            "changed_n": 82,
+            "common_n": 432
+          },
+          "S1_fixed_refit": {
+            "ari": 0.2754219780391789,
+            "nmi": 0.21349742741446562,
+            "aligned_agreement": 0.7631578947368421,
+            "changed_n": 108,
+            "common_n": 456
+          }
+        },
+        "minimum_descriptive_ari": 0.030263069943763505,
+        "assessment": "方法敏感",
+        "criterion": "Minimum ARI <0.5 marks membership sensitivity in this selected method family; no weighted score and no rejection threshold.",
+        "next_unit_role": "M04 K2 primary cross-year candidate, M04 K3 and M03 K2 necessary comparisons"
+      },
+      "B-M04-K3": {
+        "status": "retain candidate; final model undecided",
+        "evidence_by_family": {
+          "raw": {
+            "ari": 0.3130741443954376,
+            "nmi": 0.348050263080902,
+            "aligned_agreement": 0.6008771929824561,
+            "changed_n": 182,
+            "common_n": 456
+          },
+          "eb": {
+            "ari": 0.7310723574822199,
+            "nmi": 0.7287851442947905,
+            "aligned_agreement": 0.8969298245614035,
+            "changed_n": 47,
+            "common_n": 456
+          },
+          "weight": {
+            "ari": 0.29336858500617335,
+            "nmi": 0.2634366160737213,
+            "aligned_agreement": 0.6907894736842105,
+            "changed_n": 141,
+            "common_n": 456
+          },
+          "A2": {
+            "ari": 0.24331649633759353,
+            "nmi": 0.28053493086062425,
+            "aligned_agreement": 0.5635964912280702,
+            "changed_n": 199,
+            "common_n": 456
+          },
+          "strict": {
+            "ari": 0.3660382202537564,
+            "nmi": 0.3375573742804414,
+            "aligned_agreement": 0.7390350877192983,
+            "changed_n": 119,
+            "common_n": 456
+          },
+          "T10_fixed": {
+            "ari": 0.9601618961415767,
+            "nmi": 0.9342665579670258,
+            "aligned_agreement": 0.9861111111111112,
+            "changed_n": 6,
+            "common_n": 432
+          },
+          "S1_fixed_refit": {
+            "ari": 0.9181141537375966,
+            "nmi": 0.8707534331416924,
+            "aligned_agreement": 0.9714912280701754,
+            "changed_n": 13,
+            "common_n": 456
+          }
+        },
+        "minimum_descriptive_ari": 0.24331649633759353,
+        "assessment": "方法敏感",
+        "criterion": "Minimum ARI <0.5 marks membership sensitivity in this selected method family; no weighted score and no rejection threshold.",
+        "next_unit_role": "M04 K2 primary cross-year candidate, M04 K3 and M03 K2 necessary comparisons"
+      }
+    },
+    "A": {
+      "A-M03-K3": {
+        "status": "retain candidate; final model undecided",
+        "evidence_by_family": {
+          "raw": {
+            "ari": 0.9025240349771145,
+            "nmi": 0.8683027458993875,
+            "aligned_agreement": 0.9671052631578947,
+            "changed_n": 15,
+            "common_n": 456
+          },
+          "eb": {
+            "ari": 0.7826088834045409,
+            "nmi": 0.7536504010626089,
+            "aligned_agreement": 0.9254385964912281,
+            "changed_n": 34,
+            "common_n": 456
+          },
+          "weight": {
+            "ari": 0.21811565134121097,
+            "nmi": 0.24181873378569943,
+            "aligned_agreement": 0.5526315789473685,
+            "changed_n": 204,
+            "common_n": 456
+          },
+          "A2": {
+            "ari": 0.852722617018472,
+            "nmi": 0.8071685045858987,
+            "aligned_agreement": 0.9495614035087719,
+            "changed_n": 23,
+            "common_n": 456
+          },
+          "strict": {
+            "ari": 0.8379471566449744,
+            "nmi": 0.7887011376510307,
+            "aligned_agreement": 0.9429824561403509,
+            "changed_n": 26,
+            "common_n": 456
+          },
+          "T10_fixed": {
+            "ari": 0.9858667342781519,
+            "nmi": 0.978136092630847,
+            "aligned_agreement": 0.9955555555555555,
+            "changed_n": 2,
+            "common_n": 450
+          },
+          "S1_fixed_refit": {
+            "ari": 0.872579501244169,
+            "nmi": 0.8260240114901563,
+            "aligned_agreement": 0.956140350877193,
+            "changed_n": 20,
+            "common_n": 456
+          },
+          "leave_location_out": {
+            "ari": 0.7274131156157152,
+            "nmi": 0.6765356782934923,
+            "aligned_agreement": 0.8991228070175439,
+            "changed_n": 46,
+            "common_n": 456
+          }
+        },
+        "minimum_descriptive_ari": 0.21811565134121097,
+        "assessment": "方法敏感",
+        "criterion": "Minimum ARI <0.5 marks membership sensitivity in this selected method family; no weighted score and no rejection threshold.",
+        "next_unit_role": "M03 K3 multidimensional candidate and M04 K2 location-oriented comparison; K2/K3 complementary controls"
+      },
+      "A-M04-K2": {
+        "status": "retain candidate; final model undecided",
+        "evidence_by_family": {
+          "raw": {
+            "ari": 0.6122572689833264,
+            "nmi": 0.5529278204485194,
+            "aligned_agreement": 0.8925438596491229,
+            "changed_n": 49,
+            "common_n": 456
+          },
+          "eb": {
+            "ari": 0.9912086806229214,
+            "nmi": 0.9789885466116385,
+            "aligned_agreement": 0.9978070175438597,
+            "changed_n": 1,
+            "common_n": 456
+          },
+          "weight": {
+            "ari": 0.019930143423198623,
+            "nmi": 0.02164169956829907,
+            "aligned_agreement": 0.5745614035087719,
+            "changed_n": 194,
+            "common_n": 456
+          },
+          "A2": {
+            "ari": 0.19444459776610012,
+            "nmi": 0.17049012641337413,
+            "aligned_agreement": 0.7214912280701754,
+            "changed_n": 127,
+            "common_n": 456
+          },
+          "strict": {
+            "ari": 0.34888330137826357,
+            "nmi": 0.2690854340525995,
+            "aligned_agreement": 0.7960526315789473,
+            "changed_n": 93,
+            "common_n": 456
+          },
+          "T10_fixed": {
+            "ari": 0.9910866997245251,
+            "nmi": 0.9786744177808135,
+            "aligned_agreement": 0.9977777777777778,
+            "changed_n": 1,
+            "common_n": 450
+          },
+          "S1_fixed_refit": {
+            "ari": 0.9737370079860157,
+            "nmi": 0.9414670943290147,
+            "aligned_agreement": 0.993421052631579,
+            "changed_n": 3,
+            "common_n": 456
+          },
+          "leave_location_out": {
+            "ari": 0.025670746610469936,
+            "nmi": 0.024085941901395926,
+            "aligned_agreement": 0.5833333333333334,
+            "changed_n": 190,
+            "common_n": 456
+          }
+        },
+        "minimum_descriptive_ari": 0.019930143423198623,
+        "assessment": "方法敏感",
+        "criterion": "Minimum ARI <0.5 marks membership sensitivity in this selected method family; no weighted score and no rejection threshold.",
+        "next_unit_role": "M03 K3 multidimensional candidate and M04 K2 location-oriented comparison; K2/K3 complementary controls"
+      },
+      "A-M03-K2": {
+        "status": "retain candidate; final model undecided",
+        "evidence_by_family": {
+          "raw": {
+            "ari": 0.905626622321109,
+            "nmi": 0.8426478640281111,
+            "aligned_agreement": 0.9758771929824561,
+            "changed_n": 11,
+            "common_n": 456
+          },
+          "eb": {
+            "ari": 0.42570987048340087,
+            "nmi": 0.42859152517500276,
+            "aligned_agreement": 0.8267543859649122,
+            "changed_n": 79,
+            "common_n": 456
+          },
+          "weight": {
+            "ari": 0.019930143423198623,
+            "nmi": 0.02164169956829907,
+            "aligned_agreement": 0.5745614035087719,
+            "changed_n": 194,
+            "common_n": 456
+          },
+          "A2": {
+            "ari": 0.897281886181362,
+            "nmi": 0.8330567414234444,
+            "aligned_agreement": 0.9736842105263158,
+            "changed_n": 12,
+            "common_n": 456
+          },
+          "strict": {
+            "ari": 0.7612687733970276,
+            "nmi": 0.6602239759932409,
+            "aligned_agreement": 0.9364035087719298,
+            "changed_n": 29,
+            "common_n": 456
+          },
+          "T10_fixed": {
+            "ari": 1.0,
+            "nmi": 1.0,
+            "aligned_agreement": 1.0,
+            "changed_n": 0,
+            "common_n": 450
+          },
+          "S1_fixed_refit": {
+            "ari": 0.6505034590675222,
+            "nmi": 0.54095602028358,
+            "aligned_agreement": 0.9035087719298246,
+            "changed_n": 44,
+            "common_n": 456
+          }
+        },
+        "minimum_descriptive_ari": 0.019930143423198623,
+        "assessment": "方法敏感",
+        "criterion": "Minimum ARI <0.5 marks membership sensitivity in this selected method family; no weighted score and no rejection threshold.",
+        "next_unit_role": "M03 K3 multidimensional candidate and M04 K2 location-oriented comparison; K2/K3 complementary controls"
+      },
+      "A-M04-K3": {
+        "status": "retain candidate; final model undecided",
+        "evidence_by_family": {
+          "raw": {
+            "ari": 0.802692829687496,
+            "nmi": 0.739533630730134,
+            "aligned_agreement": 0.9232456140350878,
+            "changed_n": 35,
+            "common_n": 456
+          },
+          "eb": {
+            "ari": 0.685055298790662,
+            "nmi": 0.6315914381195736,
+            "aligned_agreement": 0.8793859649122807,
+            "changed_n": 55,
+            "common_n": 456
+          },
+          "weight": {
+            "ari": 0.21811565134121097,
+            "nmi": 0.24181873378569937,
+            "aligned_agreement": 0.5526315789473685,
+            "changed_n": 204,
+            "common_n": 456
+          },
+          "A2": {
+            "ari": 0.2508838884507886,
+            "nmi": 0.3213775620425033,
+            "aligned_agreement": 0.6052631578947368,
+            "changed_n": 180,
+            "common_n": 456
+          },
+          "strict": {
+            "ari": 0.3612784327290386,
+            "nmi": 0.3489090579344375,
+            "aligned_agreement": 0.7346491228070176,
+            "changed_n": 121,
+            "common_n": 456
+          },
+          "T10_fixed": {
+            "ari": 1.0,
+            "nmi": 1.0,
+            "aligned_agreement": 1.0,
+            "changed_n": 0,
+            "common_n": 450
+          },
+          "S1_fixed_refit": {
+            "ari": 0.6950677626428141,
+            "nmi": 0.6613306879341693,
+            "aligned_agreement": 0.8859649122807017,
+            "changed_n": 52,
+            "common_n": 456
+          }
+        },
+        "minimum_descriptive_ari": 0.21811565134121097,
+        "assessment": "方法敏感",
+        "criterion": "Minimum ARI <0.5 marks membership sensitivity in this selected method family; no weighted score and no rejection threshold.",
+        "next_unit_role": "M03 K3 multidimensional candidate and M04 K2 location-oriented comparison; K2/K3 complementary controls"
+      }
+    }
+  },
+  "final_selection": false,
+  "B_record_sha256": "eb8bcb6b932eeebc7c4419a3b51f3bfb8a6d6b5141a023bedada0d1a9507bc4e",
+  "scope": "Tier3 historical correction only; no new high-K fitting",
+  "families_separate": true
+}
