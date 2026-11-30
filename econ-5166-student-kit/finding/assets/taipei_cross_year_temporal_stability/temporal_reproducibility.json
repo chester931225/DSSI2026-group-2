@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "models_and_specs": [
+    {
+      "model_id": "B-M04-K2",
+      "specification": "S0",
+      "valid2024": 456,
+      "valid2025": 455,
+      "common": 455,
+      "passed": true
+    },
+    {
+      "model_id": "B-M04-K3",
+      "specification": "S0",
+      "valid2024": 456,
+      "valid2025": 455,
+      "common": 455,
+      "passed": true
+    },
+    {
+      "model_id": "B-M03-K2",
+      "specification": "S0",
+      "valid2024": 456,
+      "valid2025": 455,
+      "common": 455,
+      "passed": true
+    },
+    {
+      "model_id": "B-M04-K2",
+      "specification": "S1",
+      "valid2024": 456,
+      "valid2025": 455,
+      "common": 455,
+      "passed": true
+    }
+  ],
+  "profile_group_checks": 50,
+  "primary_skeleton": 1368,
+  "valid_assignments": 1365,
+  "invalid_assignments": 3,
+  "manual_cases": [
+    "identical groups",
+    "fully swapped groups",
+    "partial missing villages",
+    "zero denominator",
+    "lowest original ID for exact tie",
+    "fixed scaler",
+    "transition row and column normalization",
+    "fixed versus member WSS"
+  ],
+  "protected_prior_files": 620,
+  "fit_calls": 0,
+  "frozen_decision_canonical": "cfe24b4399e4679af22edc52d71db70196a326acd4a47921fc40aa4c86074328",
+  "frozen_decision_file_sha256": "487c25a2ef14a039666fde8e57b23965c3fe3275bcc95db181935f9d6c84ada6",
+  "no_Hungarian_temporal_relabeling": true,
+  "historical_Ward_scope_enforced": true,
+  "full_mode_B_reproduction": false,
+  "historical_raw_label_ARI_NMI_checks": 450
+}

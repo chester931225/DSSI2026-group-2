@@ -1,0 +1,51 @@
+{
+  "unit": "5.1",
+  "local_technical_ready": true,
+  "execution_authorized": false,
+  "models": {
+    "A-M03-K3": "primary_descriptive",
+    "A-M04-K2": "location_comparison",
+    "B-M04-K2": "temporal_priority",
+    "B-M04-K3": "temporal_comparison",
+    "B-M03-K2": "temporal_comparison"
+  },
+  "final_model_approved": false,
+  "naming_approved": false,
+  "findings_approved": {
+    "01": true,
+    "02": false,
+    "03": false
+  },
+  "required_assets": {
+    "finding/assets/taipei_final_cluster_selection_delivery/final_cluster_selection_decision.json": "0b185c5a8d4e91e836af94b738cdbe5e8ecec4c8bf73682e022e302661888ae6",
+    "finding/assets/taipei_final_cluster_selection_delivery/final_cluster_model_registry.json": "f0630dab4cf90dcf961d0a576a7d4de0bd550e7d7f24bb95e48281f606f05432",
+    "finding/assets/taipei_final_cluster_selection_delivery/final_pooled_cluster_assignments.csv": "3ee2ecf2871e72f00659ccc61494fea0276e221c6a31710e6a95f8b3362184cf",
+    "finding/assets/taipei_final_cluster_selection_delivery/final_temporal_cluster_assignments.csv.gz": "9cefaf86286fc4b87acfad539cde3ea4020af88e4079b35abaec2172607b09d5",
+    "finding/assets/taipei_final_cluster_selection_delivery/final_cluster_assignment_schema.json": "3b499995ff00478160eebeb4f8eb280d1dae0679846e5e8bb98369d2b3e95385",
+    "finding/assets/taipei_final_cluster_selection_delivery/final_cluster_profiles.json": "b229185826071cb54a0b6209dcd03c7a699c3d9835a2cf1636e887723bb8c74f",
+    "finding/assets/taipei_final_cluster_selection_delivery/final_cluster_naming_proposals.json": "5987099549f30db6f9717187be50d17e2a5584426d2b6046b101ade0602fed0e",
+    "finding/assets/taipei_final_cluster_selection_delivery/final_model_reliability.json": "3a80096a506702a20b7d933b7481de8ba7d54fc718c13ee301273260505d456e",
+    "finding/assets/taipei_final_cluster_selection_delivery/research_finding_02_final_candidate.json": "5206748cae83c7f89e349f2b33c0c56004d8c85b9963118152adf71a2d5e2f40",
+    "finding/assets/taipei_final_cluster_selection_delivery/research_finding_03_candidate.json": "bf9e373b8c9f3f547ab41b2cc1c11fb984420eec93fafb9d80dc05692d0b2c1c",
+    "finding/assets/taipei_final_cluster_selection_delivery/research_question_evidence_mapping.json": "a4e420e10a1806647d1c77878eedc7b1a01dfd7f3aeec22dfaf38f03b85d17bc",
+    "finding/assets/taipei_final_cluster_selection_delivery/chapter5_external_comparison_contract.json": "607a80dfa58a9e43f8bae4222d13f2890641ab943847cf60d4473f651e312d7e"
+  },
+  "remaining_gates": [
+    "Student final model and naming decision",
+    "Findings acceptance decided separately",
+    "Chapter5 contract approval",
+    "New Unit5.1 authorization"
+  ],
+  "methodological_limits": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。 同模型RouteA時間未評估；Ward_sub限制；固定hash ZIP依賴與來源授權保留。",
+  "new_fits": 0,
+  "new_external_results": false,
+  "full_mode_B_verified": false,
+  "technical_verification": {
+    "path": "finding/assets/taipei_final_cluster_selection_delivery/chapter4_reproducibility.json",
+    "sha256": "2fbad8e2889f2c8762fb25cbbbb5b93dc2ba4dafd4ff0ffa19e3a024db1cf437"
+  },
+  "notebook_verification": {
+    "path": "finding/assets/taipei_final_cluster_selection_delivery/notebook_execution_validation.json",
+    "sha256": "5c0c86973fdbd3ec6cc2ad875dba1a777683a8e98254b02b3ae0ebead11b277e"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "primary_models": 3,
+  "primary_assignment_skeleton": 1368,
+  "actual_valid_assignments": 1365,
+  "actual_invalid_assignments": 3,
+  "S1_models": 1,
+  "S1_assignment_skeleton": 456,
+  "threshold_comparisons": 9,
+  "fit_calls": 0,
+  "year2025_parameter_estimation": false,
+  "S0_assignment_input": "Exact official Unit3.6 fit/frozen_2024 matrices, after independent count-based formula verification.",
+  "decision_canonical": "cfe24b4399e4679af22edc52d71db70196a326acd4a47921fc40aa4c86074328",
+  "decision_sha256": "487c25a2ef14a039666fde8e57b23965c3fe3275bcc95db181935f9d6c84ada6",
+  "historical_Ward_restriction": "maintained",
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "pyproj": "3.8.0",
+    "matplotlib": "3.11.2",
+    "nbclient": "0.11.0"
+  },
+  "python": "3.12.2",
+  "thread_policy": "All quality diagnostics under single-thread library context; no fitting.",
+  "full_mode_B_reproduction": false
+}

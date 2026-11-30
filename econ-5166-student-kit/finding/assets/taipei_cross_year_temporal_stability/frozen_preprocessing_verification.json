@@ -1,0 +1,39 @@
+{
+  "models": {
+    "B-M04-K2": {
+      "matrix_key": "B:S0:2025:M04:frozen_2024",
+      "existing_matrix_sha256": "b78eca41773e65a03c01d76f16b1914ff35594b5b9619f3d4ce1f2f7113344e5",
+      "reconstructed_sha256": "800c9a883f5976d7fea700557c3f0d6f2299acf7963bb8c0461e0a2c8b08568d",
+      "matrix_formula_allclose": true,
+      "byte_canonical_equality": false,
+      "parameter_id": "6b59a6b16847c28187e6f8f14a938f1cc48a549926868c34d32673ee6a5dcef9",
+      "n2025": 455,
+      "max_abs_difference": 1.7763568394002505e-15
+    },
+    "B-M04-K3": {
+      "matrix_key": "B:S0:2025:M04:frozen_2024",
+      "existing_matrix_sha256": "b78eca41773e65a03c01d76f16b1914ff35594b5b9619f3d4ce1f2f7113344e5",
+      "reconstructed_sha256": "800c9a883f5976d7fea700557c3f0d6f2299acf7963bb8c0461e0a2c8b08568d",
+      "matrix_formula_allclose": true,
+      "byte_canonical_equality": false,
+      "parameter_id": "6b59a6b16847c28187e6f8f14a938f1cc48a549926868c34d32673ee6a5dcef9",
+      "n2025": 455,
+      "max_abs_difference": 1.7763568394002505e-15
+    },
+    "B-M03-K2": {
+      "matrix_key": "B:S0:2025:M03:frozen_2024",
+      "existing_matrix_sha256": "7081c4e067d10fe1766cf6057785fc3eabda62a2ec822b3e008fa7c023331aad",
+      "reconstructed_sha256": "5fc600cf92affd3cc9aa71b05ea9b49217d6da9f20447fd73206d0988b1c4602",
+      "matrix_formula_allclose": true,
+      "byte_canonical_equality": false,
+      "parameter_id": "29d7cf0a9129e175ae23e5bcd1fd50f8fd9bdd98e3ae4e8314d9a50f35ad7f03",
+      "n2025": 455,
+      "max_abs_difference": 1.5543122344752192e-15
+    }
+  },
+  "tolerance": {
+    "rtol": 1e-08,
+    "atol": 5e-10
+  },
+  "parameters_estimated_with_2025": false
+}

@@ -1,0 +1,4115 @@
+{
+  "numeric": [
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "area_km2",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5889256224365094,
+      "min": 0.03174393639119512,
+      "25%": 0.1345408162330236,
+      "50%": 0.2079456339366501,
+      "75%": 0.4247976353541897,
+      "max": 16.32443378793546,
+      "std": 1.3517492812489416
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_minimum_valid_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.92324561403508,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.03485152071747
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_reference_silhouette",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.1241157245050724,
+      "min": -0.036591044656513715,
+      "25%": 0.06608959176766227,
+      "50%": 0.11823061788638542,
+      "75%": 0.17352990686640107,
+      "max": 0.3211734457812563,
+      "std": 0.07882607370235178
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_reference_margin",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.6995671857901753,
+      "min": 0.0018732638699048287,
+      "25%": 0.3550156991010606,
+      "50%": 0.6312271444985009,
+      "75%": 0.9867027927516248,
+      "max": 1.9066400887866797,
+      "std": 0.4450221999803592
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_assignment_stability",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9578343964629485,
+      "min": 0.358974358974359,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.11099658746169185
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_max_wilson_width",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.22610053795682583,
+      "min": 0.07221809633165632,
+      "25%": 0.16800233999382222,
+      "50%": 0.2048253677442331,
+      "75%": 0.26089293943618486,
+      "max": 0.7934506856227626,
+      "std": 0.09206724016413836
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_minimum_valid_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.92324561403508,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.03485152071747
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_reference_silhouette",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.19914315646971964,
+      "min": -0.025185660792183706,
+      "25%": 0.10390538344994844,
+      "50%": 0.20844551359929336,
+      "75%": 0.29122170154779825,
+      "max": 0.4075406877120468,
+      "std": 0.11018462067360374
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_reference_margin",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.183177553498761,
+      "min": 0.018824913454252634,
+      "25%": 0.5498429209967729,
+      "50%": 1.1577026765229799,
+      "75%": 1.7552683700033453,
+      "max": 2.542637464434422,
+      "std": 0.7056640707998384
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_assignment_stability",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9730694478511188,
+      "min": 0.5,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.07936672751846391
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_max_wilson_width",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.22610053795682583,
+      "min": 0.07221809633165632,
+      "25%": 0.16800233999382222,
+      "50%": 0.2048253677442331,
+      "75%": 0.26089293943618486,
+      "max": 0.7934506856227626,
+      "std": 0.09206724016413836
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_morning_peak_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_morning_peak_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_evening_peak_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_evening_peak_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_late_night_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_late_night_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_weekend_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_weekend_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_intersection_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.03289473684210526,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "std": 0.17855696876100188
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_intersection_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9996966673690391,
+      "min": 0.9818181818181818,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0018807308084443505
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_rear_end_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.03289473684210526,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "std": 0.17855696876100188
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_rear_end_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9996966673690391,
+      "min": 0.9818181818181818,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0018807308084443505
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_side_collision_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.03289473684210526,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "std": 0.17855696876100188
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_side_collision_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9996966673690391,
+      "min": 0.9818181818181818,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0018807308084443505
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_pedestrian_collision_missing_count",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.03289473684210526,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 1.0,
+      "std": 0.17855696876100188
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_pedestrian_collision_coverage",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9996966673690391,
+      "min": 0.9818181818181818,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0018807308084443505
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_feature_set_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_feature_set_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_feature_set_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9495614035087719,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.21908858302141973
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_feature_set_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9495614035087719,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.21908858302141973
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_feature_set_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9495614035087719,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.21908858302141973
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_fixed_smoothing_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_fixed_smoothing_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_fixed_smoothing_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.93640350877193,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.32868603461403534
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_fixed_smoothing_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9788011695906432,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.10956201153801177
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_fixed_smoothing_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9788011695906432,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.10956201153801177
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_historical_boundary_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 4.0,
+      "min": 4.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_historical_boundary_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 4.0,
+      "min": 4.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_historical_boundary_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.81359649122807,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.7459129692544211
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_historical_boundary_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9533991228070176,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.18647824231360527
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_historical_boundary_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9533991228070176,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.18647824231360527
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_intersection_definition_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_intersection_definition_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_intersection_definition_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9429824561403509,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.23213080747597598
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_intersection_definition_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9429824561403509,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.23213080747597598
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_intersection_definition_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9429824561403509,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.23213080747597598
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_leave_location_out_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_leave_location_out_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_leave_location_out_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.8991228070175439,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.30149681215965285
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_leave_location_out_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.8991228070175439,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.30149681215965285
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_leave_location_out_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.8991228070175439,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.30149681215965285
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_proportion_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.0,
+      "min": 2.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 2.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_proportion_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.0,
+      "min": 2.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 2.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_proportion_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.8925438596491229,
+      "min": 0.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 2.0,
+      "std": 0.32390016479375555
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_proportion_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9462719298245614,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.16195008239687778
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_proportion_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9462719298245614,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.16195008239687778
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_scaling_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_scaling_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_scaling_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.0921052631578947,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 2.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.841416360782234
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_scaling_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.6973684210526315,
+      "min": 0.0,
+      "25%": 0.3333333333333333,
+      "50%": 0.6666666666666666,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.2804721202607447
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_scaling_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.6973684210526315,
+      "min": 0.0,
+      "25%": 0.3333333333333333,
+      "50%": 0.6666666666666666,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.2804721202607447
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_spatial_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_spatial_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_spatial_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.8947368421052633,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.4848186891663222
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_spatial_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9649122807017544,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.16160622972210736
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_spatial_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9649122807017544,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.16160622972210736
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_threshold_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.960526315789474,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.3609799656070867
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_threshold_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.960526315789474,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.3609799656070867
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_threshold_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.844298245614035,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.6629026670778249
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_threshold_agreement_all_eligible",
+      "n": 453,
+      "missing": 3,
+      "mean": 0.9707505518763797,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.1414991229558018
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_threshold_agreement_valid_alignment",
+      "n": 453,
+      "missing": 3,
+      "mean": 0.9707505518763797,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.1414991229558018
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_weighting_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_weighting_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_weighting_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5526315789473685,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.49776829886225854
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_weighting_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5526315789473685,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.49776829886225854
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_method_weighting_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5526315789473685,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.49776829886225854
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_feature_set_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_feature_set_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_feature_set_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.7214912280701754,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.44875746885923806
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_feature_set_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.7214912280701754,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.44875746885923806
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_feature_set_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.7214912280701754,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.44875746885923806
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_historical_boundary_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 4.0,
+      "min": 4.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_historical_boundary_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 4.0,
+      "min": 4.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_historical_boundary_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.8223684210526314,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.7626037556578353
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_historical_boundary_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9555921052631579,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.19065093891445883
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_historical_boundary_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9555921052631579,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.19065093891445883
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_intersection_definition_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_intersection_definition_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_intersection_definition_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.7960526315789473,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.40337285327881245
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_intersection_definition_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.7960526315789473,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.40337285327881245
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_intersection_definition_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.7960526315789473,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.40337285327881245
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_leave_location_out_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_leave_location_out_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_leave_location_out_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5833333333333334,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.49354811679282456
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_leave_location_out_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5833333333333334,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.49354811679282456
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_leave_location_out_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5833333333333334,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.49354811679282456
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_proportion_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.0,
+      "min": 2.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 2.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_proportion_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.0,
+      "min": 2.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 2.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_proportion_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.8903508771929824,
+      "min": 1.0,
+      "25%": 2.0,
+      "50%": 2.0,
+      "75%": 2.0,
+      "max": 2.0,
+      "std": 0.31279506987082234
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_proportion_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9451754385964912,
+      "min": 0.5,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.15639753493541117
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_proportion_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9451754385964912,
+      "min": 0.5,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.15639753493541117
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_spatial_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_spatial_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.0,
+      "min": 3.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_spatial_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 2.982456140350877,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 3.0,
+      "75%": 3.0,
+      "max": 3.0,
+      "std": 0.21918755641069174
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_spatial_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9941520467836257,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.07306251880356389
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_spatial_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.9941520467836257,
+      "min": 0.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.07306251880356389
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_threshold_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.960526315789474,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.3609799656070867
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_threshold_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.960526315789474,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.3609799656070867
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_threshold_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 3.9539473684210527,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 4.0,
+      "75%": 4.0,
+      "max": 4.0,
+      "std": 0.36923709508751146
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_threshold_agreement_all_eligible",
+      "n": 453,
+      "missing": 3,
+      "mean": 0.9983443708609272,
+      "min": 0.75,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.020299651144921698
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_threshold_agreement_valid_alignment",
+      "n": 453,
+      "missing": 3,
+      "mean": 0.9983443708609272,
+      "min": 0.75,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.020299651144921698
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_weighting_eligible_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_weighting_valid_specs",
+      "n": 456,
+      "missing": 0,
+      "mean": 1.0,
+      "min": 1.0,
+      "25%": 1.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.0
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_weighting_agreements",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5745614035087719,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.4949523504220942
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_weighting_agreement_all_eligible",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5745614035087719,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.4949523504220942
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_method_weighting_agreement_valid_alignment",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.5745614035087719,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.4949523504220942
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "morning_peak_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 14.491228070175438,
+      "min": 0.0,
+      "25%": 6.0,
+      "50%": 11.0,
+      "75%": 18.0,
+      "max": 114.0,
+      "std": 12.563330988296697
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "morning_peak_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.95614035087719,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.05784165304539
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "morning_peak_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.14944521177525455,
+      "min": 0.0,
+      "25%": 0.1111111111111111,
+      "50%": 0.1493641213558226,
+      "75%": 0.18099671412924426,
+      "max": 0.4,
+      "std": 0.05822862131027136
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "evening_peak_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 14.603070175438596,
+      "min": 0.0,
+      "25%": 6.0,
+      "50%": 11.0,
+      "75%": 18.0,
+      "max": 182.0,
+      "std": 14.623866966667908
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "evening_peak_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.95614035087719,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.05784165304539
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "evening_peak_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.1431323429451198,
+      "min": 0.0,
+      "25%": 0.1111111111111111,
+      "50%": 0.14371772805507743,
+      "75%": 0.17587440381558028,
+      "max": 0.3333333333333333,
+      "std": 0.053999340041252404
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "late_night_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 9.021929824561404,
+      "min": 0.0,
+      "25%": 3.0,
+      "50%": 6.0,
+      "75%": 12.0,
+      "max": 60.0,
+      "std": 8.725582029990752
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "late_night_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.95614035087719,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.05784165304539
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "late_night_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.08960841613147263,
+      "min": 0.0,
+      "25%": 0.05870098039215686,
+      "50%": 0.0851063829787234,
+      "75%": 0.11317963752665246,
+      "max": 0.4,
+      "std": 0.05069539431355056
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "weekend_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 21.32456140350877,
+      "min": 0.0,
+      "25%": 11.0,
+      "50%": 17.5,
+      "75%": 27.25,
+      "max": 108.0,
+      "std": 16.82292816055286
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "weekend_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.95614035087719,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.05784165304539
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "weekend_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.22577469924031016,
+      "min": 0.0,
+      "25%": 0.18602611179110567,
+      "50%": 0.22104203935599284,
+      "75%": 0.2614630467571644,
+      "max": 0.43333333333333335,
+      "std": 0.061901290036608776
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "intersection_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 58.9890350877193,
+      "min": 0.0,
+      "25%": 29.0,
+      "50%": 50.0,
+      "75%": 75.0,
+      "max": 411.0,
+      "std": 46.29183454390768
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "intersection_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.92324561403508,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.03485152071747
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "intersection_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.6113185084697687,
+      "min": 0.0,
+      "25%": 0.55,
+      "50%": 0.6251684636118598,
+      "75%": 0.6923076923076923,
+      "max": 1.0,
+      "std": 0.12349335296961163
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "rear_end_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 13.99780701754386,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 10.0,
+      "75%": 18.0,
+      "max": 114.0,
+      "std": 15.407504793816132
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "rear_end_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.92324561403508,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.03485152071747
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "rear_end_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.12543101538679394,
+      "min": 0.0,
+      "25%": 0.08,
+      "50%": 0.12389380530973451,
+      "75%": 0.16675588865096358,
+      "max": 0.3620689655172414,
+      "std": 0.0663450309660584
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "side_collision_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 19.149122807017545,
+      "min": 0.0,
+      "25%": 7.0,
+      "50%": 15.0,
+      "75%": 24.0,
+      "max": 199.0,
+      "std": 18.895075214476112
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "side_collision_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.92324561403508,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.03485152071747
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "side_collision_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.19135879903830483,
+      "min": 0.0,
+      "25%": 0.13313253012048193,
+      "50%": 0.17796934865900382,
+      "75%": 0.2419319186560566,
+      "max": 0.4722222222222222,
+      "std": 0.08457311612419569
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "pedestrian_collision_numerator",
+      "n": 456,
+      "missing": 0,
+      "mean": 8.631578947368421,
+      "min": 0.0,
+      "25%": 4.0,
+      "50%": 7.0,
+      "75%": 12.0,
+      "max": 60.0,
+      "std": 6.670602269983053
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "pedestrian_collision_denominator",
+      "n": 456,
+      "missing": 0,
+      "mean": 96.92324561403508,
+      "min": 1.0,
+      "25%": 47.0,
+      "50%": 78.0,
+      "75%": 120.25,
+      "max": 717.0,
+      "std": 78.03485152071747
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "pedestrian_collision_ratio",
+      "n": 456,
+      "missing": 0,
+      "mean": 0.10090146019270083,
+      "min": 0.0,
+      "25%": 0.06192409451692364,
+      "50%": 0.09090909090909091,
+      "75%": 0.12962962962962962,
+      "max": 0.46153846153846156,
+      "std": 0.058893368683053955
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "area_km2",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.5889256224365093,
+      "min": 0.03174393639119512,
+      "25%": 0.1345408162330236,
+      "50%": 0.2079456339366501,
+      "75%": 0.4247976353541897,
+      "max": 16.32443378793546,
+      "std": 1.3507600756417044
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "distance_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 2.4080974607948615,
+      "min": 0.8039270211831816,
+      "25%": 1.907377610262021,
+      "50%": 2.343557483915855,
+      "75%": 2.7788567821662813,
+      "max": 5.604091305504405,
+      "std": 0.7190571405078647
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "second_distance_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 3.2562961697644717,
+      "min": 1.3626688361772683,
+      "25%": 2.627420529502107,
+      "50%": 3.1237544861943958,
+      "75%": 3.748874939859281,
+      "max": 7.958171340573049,
+      "std": 0.9047867986557061
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "absolute_margin_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.8481987089696107,
+      "min": 0.005834194169945794,
+      "25%": 0.37016462850285686,
+      "50%": 0.720199191557572,
+      "75%": 1.229877062880244,
+      "max": 2.6768535534995705,
+      "std": 0.5888301013730084
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "relative_margin_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.25018970634877363,
+      "min": 0.003638884078913824,
+      "25%": 0.1300933945227296,
+      "50%": 0.2371880802116642,
+      "75%": 0.35656259778539245,
+      "max": 0.7114046701386495,
+      "std": 0.146222025595338
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "tie_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "near_tie_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "minimum_denominator_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 48.05701754385965,
+      "min": 1.0,
+      "25%": 23.0,
+      "50%": 38.0,
+      "75%": 60.25,
+      "max": 377.0,
+      "std": 39.61795932738965
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "max_wilson_width_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.31259364619140667,
+      "min": 0.09958959951643431,
+      "25%": 0.23453196086586406,
+      "50%": 0.2886525274372659,
+      "75%": 0.3617364563525607,
+      "max": 0.8109375885315385,
+      "std": 0.11753716827642181
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "observed_accidents_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 48.07017543859649,
+      "min": 1.0,
+      "25%": 23.0,
+      "50%": 38.0,
+      "75%": 60.25,
+      "max": 377.0,
+      "std": 39.617661220517334
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "silhouette_2024",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.143568135768053,
+      "min": -0.05692263828833849,
+      "25%": 0.06958165247338055,
+      "50%": 0.13172474324284272,
+      "75%": 0.20966681529116568,
+      "max": 0.3995044056165467,
+      "std": 0.09388549720535838
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "distance_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 2.4490093008076936,
+      "min": 0.6782631944123306,
+      "25%": 1.9135870482749442,
+      "50%": 2.34360356862261,
+      "75%": 2.9170008163539483,
+      "max": 6.5330481511573995,
+      "std": 0.7566778192179668
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "second_distance_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 3.3147777350545105,
+      "min": 1.4652918531044188,
+      "25%": 2.6530413696279433,
+      "50%": 3.1588759522673433,
+      "75%": 3.8362322346083944,
+      "max": 8.726835293228069,
+      "std": 0.9054330822416713
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "absolute_margin_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 0.8657684342468168,
+      "min": 0.00022879287661781156,
+      "25%": 0.3682541237583048,
+      "50%": 0.7598583687243967,
+      "75%": 1.2675376047766034,
+      "max": 2.5993841418713304,
+      "std": 0.5996996381464437
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "relative_margin_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 0.25349429385384364,
+      "min": 0.0001294372572953788,
+      "25%": 0.12708397418056697,
+      "50%": 0.2471970406336467,
+      "75%": 0.36027730173510614,
+      "max": 0.7723682668638958,
+      "std": 0.15234215571532464
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "tie_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "near_tie_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 0.0,
+      "min": 0.0,
+      "25%": 0.0,
+      "50%": 0.0,
+      "75%": 0.0,
+      "max": 0.0,
+      "std": 0.0
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "minimum_denominator_2025",
+      "n": 1368,
+      "missing": 0,
+      "mean": 48.86622807017544,
+      "min": 0.0,
+      "25%": 23.0,
+      "50%": 39.0,
+      "75%": 62.0,
+      "max": 340.0,
+      "std": 39.12679405439465
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "max_wilson_width_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 0.3063753057823383,
+      "min": 0.10427121978516128,
+      "25%": 0.23143310492154845,
+      "50%": 0.2790627977477872,
+      "75%": 0.35683917621107836,
+      "max": 0.8109375885315385,
+      "std": 0.11082211451280456
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "observed_accidents_2025",
+      "n": 1368,
+      "missing": 0,
+      "mean": 48.8859649122807,
+      "min": 0.0,
+      "25%": 23.0,
+      "50%": 39.0,
+      "75%": 62.0,
+      "max": 340.0,
+      "std": 39.148248710796715
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "silhouette_2025",
+      "n": 1365,
+      "missing": 3,
+      "mean": 0.1526486446607886,
+      "min": -0.08420014075662045,
+      "25%": 0.07403235932459715,
+      "50%": 0.14637247672021236,
+      "75%": 0.22768577363528986,
+      "max": 0.4184398508101009,
+      "std": 0.10262514199559314
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "both_year_minimum_denominator",
+      "n": 1368,
+      "missing": 0,
+      "mean": 44.41885964912281,
+      "min": 0.0,
+      "25%": 21.0,
+      "50%": 35.0,
+      "75%": 56.25,
+      "max": 340.0,
+      "std": 37.32765804564598
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "minimum_denominator_change",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.8092105263157895,
+      "min": -37.0,
+      "25%": -5.0,
+      "50%": 1.0,
+      "75%": 6.0,
+      "max": 39.0,
+      "std": 10.974906669592595
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "model_space_annual_distance",
+      "n": 1365,
+      "missing": 3,
+      "mean": 3.0037298351715296,
+      "min": 0.5878838733242688,
+      "25%": 2.3291479659009586,
+      "50%": 2.927014399457453,
+      "75%": 3.591174978415694,
+      "max": 6.303021531380477,
+      "std": 0.9392591369073049
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "reference_fixed_subsample_stability",
+      "n": 1368,
+      "missing": 0,
+      "mean": 0.9175811668261328,
+      "min": 0.28205128205128205,
+      "25%": 0.8609496124031009,
+      "50%": 1.0,
+      "75%": 1.0,
+      "max": 1.0,
+      "std": 0.13300983003788358
+    }
+  ],
+  "categorical": [
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "village_id",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "6300100002",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100003",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100004",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100005",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100006",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100007",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100008",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100009",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100010",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100011",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "district_id",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "6300300",
+          "count": 53,
+          "share_nonmissing": 0.1162280701754386
+        },
+        {
+          "value": "6301100",
+          "count": 51,
+          "share_nonmissing": 0.1118421052631579
+        },
+        {
+          "value": "6300800",
+          "count": 43,
+          "share_nonmissing": 0.09429824561403509
+        },
+        {
+          "value": "6300400",
+          "count": 42,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "6301200",
+          "count": 42,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "6300200",
+          "count": 41,
+          "share_nonmissing": 0.08991228070175439
+        },
+        {
+          "value": "6301000",
+          "count": 39,
+          "share_nonmissing": 0.08552631578947369
+        },
+        {
+          "value": "6300700",
+          "count": 36,
+          "share_nonmissing": 0.07894736842105263
+        },
+        {
+          "value": "6300100",
+          "count": 33,
+          "share_nonmissing": 0.07236842105263158
+        },
+        {
+          "value": "6300500",
+          "count": 31,
+          "share_nonmissing": 0.06798245614035088
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "district_name",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "大安區",
+          "count": 53,
+          "share_nonmissing": 0.1162280701754386
+        },
+        {
+          "value": "士林區",
+          "count": 51,
+          "share_nonmissing": 0.1118421052631579
+        },
+        {
+          "value": "文山區",
+          "count": 43,
+          "share_nonmissing": 0.09429824561403509
+        },
+        {
+          "value": "中山區",
+          "count": 42,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "北投區",
+          "count": 42,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "信義區",
+          "count": 41,
+          "share_nonmissing": 0.08991228070175439
+        },
+        {
+          "value": "內湖區",
+          "count": 39,
+          "share_nonmissing": 0.08552631578947369
+        },
+        {
+          "value": "萬華區",
+          "count": 36,
+          "share_nonmissing": 0.07894736842105263
+        },
+        {
+          "value": "松山區",
+          "count": 33,
+          "share_nonmissing": 0.07236842105263158
+        },
+        {
+          "value": "中正區",
+          "count": 31,
+          "share_nonmissing": 0.06798245614035088
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "village_name",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "中央里",
+          "count": 2,
+          "share_nonmissing": 0.0043859649122807015
+        },
+        {
+          "value": "新安里",
+          "count": 2,
+          "share_nonmissing": 0.0043859649122807015
+        },
+        {
+          "value": "莊敬里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "東榮里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "三民里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "新益里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "富錦里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "新東里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "富泰里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "介壽里",
+          "count": 1,
+          "share_nonmissing": 0.0021929824561403508
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_model_id",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "A-M03-K3",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_label",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "2",
+          "count": 163,
+          "share_nonmissing": 0.3574561403508772
+        },
+        {
+          "value": "0",
+          "count": 161,
+          "share_nonmissing": 0.3530701754385965
+        },
+        {
+          "value": "1",
+          "count": 132,
+          "share_nonmissing": 0.2894736842105263
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_eligible",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "True",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_stability_lt075",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 422,
+          "share_nonmissing": 0.9254385964912281
+        },
+        {
+          "value": "True",
+          "count": 34,
+          "share_nonmissing": 0.07456140350877193
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_stability_lt090",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 403,
+          "share_nonmissing": 0.8837719298245614
+        },
+        {
+          "value": "True",
+          "count": 53,
+          "share_nonmissing": 0.1162280701754386
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_margin_bottom_decile",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 410,
+          "share_nonmissing": 0.8991228070175439
+        },
+        {
+          "value": "True",
+          "count": 46,
+          "share_nonmissing": 0.10087719298245613
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_silhouette_negative",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 437,
+          "share_nonmissing": 0.9583333333333334
+        },
+        {
+          "value": "True",
+          "count": 19,
+          "share_nonmissing": 0.041666666666666664
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_denominator_lt5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_denominator_lt10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "primary_proposed_name",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "追撞偏低、週末偏高型",
+          "count": 163,
+          "share_nonmissing": 0.3574561403508772
+        },
+        {
+          "value": "側撞偏高、深夜偏低型",
+          "count": 161,
+          "share_nonmissing": 0.3530701754385965
+        },
+        {
+          "value": "追撞偏高、路口比例偏低型",
+          "count": 132,
+          "share_nonmissing": 0.2894736842105263
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_model_id",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "A-M04-K2",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_label",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "1",
+          "count": 279,
+          "share_nonmissing": 0.6118421052631579
+        },
+        {
+          "value": "0",
+          "count": 177,
+          "share_nonmissing": 0.3881578947368421
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_eligible",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "True",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_stability_lt075",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 441,
+          "share_nonmissing": 0.9671052631578947
+        },
+        {
+          "value": "True",
+          "count": 15,
+          "share_nonmissing": 0.03289473684210526
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_stability_lt090",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 406,
+          "share_nonmissing": 0.8903508771929824
+        },
+        {
+          "value": "True",
+          "count": 50,
+          "share_nonmissing": 0.10964912280701754
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_margin_bottom_decile",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 410,
+          "share_nonmissing": 0.8991228070175439
+        },
+        {
+          "value": "True",
+          "count": 46,
+          "share_nonmissing": 0.10087719298245613
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_silhouette_negative",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 445,
+          "share_nonmissing": 0.9758771929824561
+        },
+        {
+          "value": "True",
+          "count": 11,
+          "share_nonmissing": 0.02412280701754386
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_denominator_lt5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_denominator_lt10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "comparison_proposed_name",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "高路口附近事故比例群",
+          "count": 279,
+          "share_nonmissing": 0.6118421052631579
+        },
+        {
+          "value": "低路口附近事故比例群",
+          "count": 177,
+          "share_nonmissing": 0.3881578947368421
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "name_approval_status",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "pending_student_approval",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "period",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "pooled2024-2025",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "spatial_specification",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "S0",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "population_linkage_policy",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "糖廍里provisional_match已接受；正常納入；不作人口數值分析",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_morning_peak_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_morning_peak_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_morning_peak_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_morning_peak_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_morning_peak_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_evening_peak_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_evening_peak_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_evening_peak_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_evening_peak_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_evening_peak_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_late_night_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_late_night_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_late_night_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_late_night_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_late_night_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_weekend_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_weekend_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_weekend_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_weekend_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_weekend_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_intersection_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_intersection_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_intersection_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_intersection_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_intersection_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_rear_end_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_rear_end_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_rear_end_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_rear_end_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_rear_end_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_side_collision_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_side_collision_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_side_collision_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_side_collision_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_side_collision_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_pedestrian_collision_denominator_lt_5",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 453,
+          "share_nonmissing": 0.993421052631579
+        },
+        {
+          "value": "True",
+          "count": 3,
+          "share_nonmissing": 0.006578947368421052
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_pedestrian_collision_denominator_lt_10",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 450,
+          "share_nonmissing": 0.9868421052631579
+        },
+        {
+          "value": "True",
+          "count": 6,
+          "share_nonmissing": 0.013157894736842105
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_pedestrian_collision_denominator_lt_20",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 434,
+          "share_nonmissing": 0.9517543859649122
+        },
+        {
+          "value": "True",
+          "count": 22,
+          "share_nonmissing": 0.04824561403508772
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_pedestrian_collision_denominator_lt_30",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 404,
+          "share_nonmissing": 0.8859649122807017
+        },
+        {
+          "value": "True",
+          "count": 52,
+          "share_nonmissing": 0.11403508771929824
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "source_pedestrian_collision_denominator_lt_50",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 333,
+          "share_nonmissing": 0.7302631578947368
+        },
+        {
+          "value": "True",
+          "count": 123,
+          "share_nonmissing": 0.26973684210526316
+        }
+      ]
+    },
+    {
+      "table": "pooled_A_and_delivery",
+      "variable": "specification",
+      "n": 456,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "S0",
+          "count": 456,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "village_id",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "6300100002",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100003",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100004",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100005",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100006",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100007",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100008",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100009",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100010",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "6300100011",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "district_id",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "6300300",
+          "count": 159,
+          "share_nonmissing": 0.1162280701754386
+        },
+        {
+          "value": "6301100",
+          "count": 153,
+          "share_nonmissing": 0.1118421052631579
+        },
+        {
+          "value": "6300800",
+          "count": 129,
+          "share_nonmissing": 0.09429824561403509
+        },
+        {
+          "value": "6300400",
+          "count": 126,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "6301200",
+          "count": 126,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "6300200",
+          "count": 123,
+          "share_nonmissing": 0.08991228070175439
+        },
+        {
+          "value": "6301000",
+          "count": 117,
+          "share_nonmissing": 0.08552631578947369
+        },
+        {
+          "value": "6300700",
+          "count": 108,
+          "share_nonmissing": 0.07894736842105263
+        },
+        {
+          "value": "6300100",
+          "count": 99,
+          "share_nonmissing": 0.07236842105263158
+        },
+        {
+          "value": "6300500",
+          "count": 93,
+          "share_nonmissing": 0.06798245614035088
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "district_name",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "大安區",
+          "count": 159,
+          "share_nonmissing": 0.1162280701754386
+        },
+        {
+          "value": "士林區",
+          "count": 153,
+          "share_nonmissing": 0.1118421052631579
+        },
+        {
+          "value": "文山區",
+          "count": 129,
+          "share_nonmissing": 0.09429824561403509
+        },
+        {
+          "value": "中山區",
+          "count": 126,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "北投區",
+          "count": 126,
+          "share_nonmissing": 0.09210526315789473
+        },
+        {
+          "value": "信義區",
+          "count": 123,
+          "share_nonmissing": 0.08991228070175439
+        },
+        {
+          "value": "內湖區",
+          "count": 117,
+          "share_nonmissing": 0.08552631578947369
+        },
+        {
+          "value": "萬華區",
+          "count": 108,
+          "share_nonmissing": 0.07894736842105263
+        },
+        {
+          "value": "松山區",
+          "count": 99,
+          "share_nonmissing": 0.07236842105263158
+        },
+        {
+          "value": "中正區",
+          "count": 93,
+          "share_nonmissing": 0.06798245614035088
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "village_name",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "中央里",
+          "count": 6,
+          "share_nonmissing": 0.0043859649122807015
+        },
+        {
+          "value": "新安里",
+          "count": 6,
+          "share_nonmissing": 0.0043859649122807015
+        },
+        {
+          "value": "莊敬里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "東榮里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "三民里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "新益里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "富錦里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "新東里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "富泰里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        },
+        {
+          "value": "介壽里",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "model_id",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "B-M04-K2",
+          "count": 456,
+          "share_nonmissing": 0.3333333333333333
+        },
+        {
+          "value": "B-M04-K3",
+          "count": 456,
+          "share_nonmissing": 0.3333333333333333
+        },
+        {
+          "value": "B-M03-K2",
+          "count": 456,
+          "share_nonmissing": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "specification",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "S0",
+          "count": 1368,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "eligible_2024",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "True",
+          "count": 1368,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "label_2024",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "1",
+          "count": 628,
+          "share_nonmissing": 0.4590643274853801
+        },
+        {
+          "value": "0",
+          "count": 597,
+          "share_nonmissing": 0.43640350877192985
+        },
+        {
+          "value": "2",
+          "count": 143,
+          "share_nonmissing": 0.10453216374269006
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "second_label_2024",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "0",
+          "count": 600,
+          "share_nonmissing": 0.43859649122807015
+        },
+        {
+          "value": "1",
+          "count": 486,
+          "share_nonmissing": 0.35526315789473684
+        },
+        {
+          "value": "2",
+          "count": 282,
+          "share_nonmissing": 0.20614035087719298
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "eligible_2025",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "True",
+          "count": 1365,
+          "share_nonmissing": 0.9978070175438597
+        },
+        {
+          "value": "False",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "label_2025",
+      "n": 1365,
+      "missing": 3,
+      "top10": [
+        {
+          "value": "1.0",
+          "count": 630,
+          "share_nonmissing": 0.46153846153846156
+        },
+        {
+          "value": "0.0",
+          "count": 600,
+          "share_nonmissing": 0.43956043956043955
+        },
+        {
+          "value": "2.0",
+          "count": 135,
+          "share_nonmissing": 0.0989010989010989
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "second_label_2025",
+      "n": 1365,
+      "missing": 3,
+      "top10": [
+        {
+          "value": "0.0",
+          "count": 598,
+          "share_nonmissing": 0.4380952380952381
+        },
+        {
+          "value": "1.0",
+          "count": 479,
+          "share_nonmissing": 0.3509157509157509
+        },
+        {
+          "value": "2.0",
+          "count": 288,
+          "share_nonmissing": 0.210989010989011
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "common_eligible",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "True",
+          "count": 1365,
+          "share_nonmissing": 0.9978070175438597
+        },
+        {
+          "value": "False",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "same_cluster",
+      "n": 1365,
+      "missing": 3,
+      "top10": [
+        {
+          "value": "True",
+          "count": 883,
+          "share_nonmissing": 0.6468864468864469
+        },
+        {
+          "value": "False",
+          "count": 482,
+          "share_nonmissing": 0.35311355311355314
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "invalid_reason_2025",
+      "n": 3,
+      "missing": 1365,
+      "top10": [
+        {
+          "value": "zero_or_missing_feature_denominator",
+          "count": 3,
+          "share_nonmissing": 1.0
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "distance_over_2024_p90_2025",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 1190,
+          "share_nonmissing": 0.8698830409356725
+        },
+        {
+          "value": "True",
+          "count": 178,
+          "share_nonmissing": 0.1301169590643275
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "distance_over_2024_p95_2025",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 1290,
+          "share_nonmissing": 0.9429824561403509
+        },
+        {
+          "value": "True",
+          "count": 78,
+          "share_nonmissing": 0.05701754385964912
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "low_margin_2025",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "False",
+          "count": 1200,
+          "share_nonmissing": 0.8771929824561403
+        },
+        {
+          "value": "True",
+          "count": 168,
+          "share_nonmissing": 0.12280701754385964
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "transition_direction",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "1→1",
+          "count": 430,
+          "share_nonmissing": 0.31432748538011696
+        },
+        {
+          "value": "0→0",
+          "count": 382,
+          "share_nonmissing": 0.27923976608187134
+        },
+        {
+          "value": "1→0",
+          "count": 177,
+          "share_nonmissing": 0.12938596491228072
+        },
+        {
+          "value": "0→1",
+          "count": 169,
+          "share_nonmissing": 0.12353801169590643
+        },
+        {
+          "value": "2→2",
+          "count": 71,
+          "share_nonmissing": 0.051900584795321635
+        },
+        {
+          "value": "0→2",
+          "count": 44,
+          "share_nonmissing": 0.03216374269005848
+        },
+        {
+          "value": "2→0",
+          "count": 41,
+          "share_nonmissing": 0.029970760233918127
+        },
+        {
+          "value": "2→1",
+          "count": 31,
+          "share_nonmissing": 0.02266081871345029
+        },
+        {
+          "value": "1→2",
+          "count": 20,
+          "share_nonmissing": 0.014619883040935672
+        },
+        {
+          "value": "unassignable_2025",
+          "count": 3,
+          "share_nonmissing": 0.0021929824561403508
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "model_role",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "temporal_comparison",
+          "count": 912,
+          "share_nonmissing": 0.6666666666666666
+        },
+        {
+          "value": "temporal_priority",
+          "count": 456,
+          "share_nonmissing": 0.3333333333333333
+        }
+      ]
+    },
+    {
+      "table": "temporal_delivery",
+      "variable": "approval_status",
+      "n": 1368,
+      "missing": 0,
+      "top10": [
+        {
+          "value": "pending_student_approval",
+          "count": 1368,
+          "share_nonmissing": 1.0
+        }
+      ]
+    }
+  ],
+  "categorical_denominator": "all nonmissing observations, never top10 subtotal"
+}

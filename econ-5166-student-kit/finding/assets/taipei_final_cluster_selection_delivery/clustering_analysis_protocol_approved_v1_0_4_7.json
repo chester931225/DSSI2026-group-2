@@ -1,0 +1,27 @@
+{
+  "version": "1.0-4.7",
+  "authorized_units": [
+    "4.7"
+  ],
+  "parent_protocol": {
+    "path": "finding/assets/taipei_cross_year_temporal_stability/clustering_analysis_protocol_approved_v1_0_4_6.json",
+    "sha256": "8a88c53d108eac336496aa82ca62624d369bfaf270da9139702a9e88e1f99752"
+  },
+  "research_framework": "2.0 scheme C",
+  "accepted_unit46_technical_review": true,
+  "accepted_limited_temporal_membership_stability": true,
+  "historical_Ward_restrictions": "maintained; affected aligned summaries prohibited; original-label ARI/NMI separately verified",
+  "allowed": "Evidence synthesis, existing-model recommendation freeze pending human approval, A-only assignment delivery, findings drafts, Chapter5 planning",
+  "fit_calls_allowed": 0,
+  "B_C_values_for_analysis": false,
+  "final_model_approval_granted": false,
+  "chapter5_execution_authorized": false,
+  "prohibited_units": [
+    "5.1",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "model_selection_basis": "Accident features, quality and robustness; no arbitrary weighted score or external outcomes"
+}

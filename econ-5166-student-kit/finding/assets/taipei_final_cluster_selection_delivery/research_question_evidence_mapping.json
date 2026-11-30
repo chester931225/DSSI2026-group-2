@@ -1,0 +1,76 @@
+{
+  "questions": [
+    {
+      "id": "RQ1",
+      "original_research_question": "臺北市各行政里的交通事故組成具有哪些空間異質性？",
+      "relevant_dataset": "A",
+      "completed_analysis": "Chapter3 spatial heterogeneity + pooled profiles",
+      "supported_conclusion": "空間及多面向事故組成存在描述差異；Finding01原核准內容保持",
+      "counter_evidence": "低分離／方法／時間限制及未執行環境關聯不得外推。",
+      "remaining_analysis": "完成Chapter5/6後再討論環境意涵",
+      "research_status": "partially_answered"
+    },
+    {
+      "id": "RQ2",
+      "original_research_question": "能否透過非監督式學習辨識穩定且具有可解釋性的地區事故型態？",
+      "relevant_dataset": "A",
+      "completed_analysis": "Unit4.1–4.7 evidence synthesis",
+      "supported_conclusion": "可建立有條件且可解釋的描述分類；低分離與方法敏感，不證明自然群",
+      "counter_evidence": "低分離／方法／時間限制及未執行環境關聯不得外推。",
+      "remaining_analysis": "人工最終模型／命名／Findings核准",
+      "research_status": "answered_with_qualification"
+    },
+    {
+      "id": "RQ3",
+      "original_research_question": "不同事故型態的地區在人口結構及都市環境特徵上有何差異？",
+      "relevant_dataset": "A / B / C",
+      "completed_analysis": "No B/C comparisons executed",
+      "supported_conclusion": "尚無都市環境群間差異結論",
+      "counter_evidence": "低分離／方法／時間限制及未執行環境關聯不得外推。",
+      "remaining_analysis": "Chapter5群組外部比較；Chapter6直接關聯",
+      "research_status": "not_yet_analyzed"
+    },
+    {
+      "id": "RQ4",
+      "original_research_question": "事故型態是否具有跨年度穩定性？",
+      "relevant_dataset": "A",
+      "completed_analysis": "Unit4.6 three original2024models",
+      "supported_conclusion": "共同455里M04K2 ARI0.2003；輪廓與成員穩健性分開；A-M03K3同模型未評估",
+      "counter_evidence": "低分離／方法／時間限制及未執行環境關聯不得外推。",
+      "remaining_analysis": "如需新模型年度分析須另行授權，不能填補成已驗證",
+      "research_status": "answered_for_RouteB_only"
+    },
+    {
+      "id": "RQ5",
+      "original_research_question": "獨立建立的都市環境分群與事故分群是否具有系統性關聯？",
+      "relevant_dataset": "A / B / C",
+      "completed_analysis": "Historical non-core dual-clustering plan retained",
+      "supported_conclusion": "未執行都市環境獨立分群；方案C非核心",
+      "counter_evidence": "低分離／方法／時間限制及未執行環境關聯不得外推。",
+      "remaining_analysis": "僅另行授權才執行歷史選用分析",
+      "research_status": "historical_noncore"
+    },
+    {
+      "id": "RQ6",
+      "original_research_question": "不同類型的都市環境特徵是否具有辨識事故型態的預測能力？",
+      "relevant_dataset": "A / B / C",
+      "completed_analysis": "Prediction deferred, not executed",
+      "supported_conclusion": "尚未驗證預測能力",
+      "counter_evidence": "低分離／方法／時間限制及未執行環境關聯不得外推。",
+      "remaining_analysis": "Chapter8暫緩；另行定義預測時點與防洩漏",
+      "research_status": "deferred"
+    },
+    {
+      "id": "RQ7",
+      "original_research_question": "都市環境特徵與交通事故組成及事故負擔之間具有哪些直接統計關聯？這些關聯是否對不同年度、空間配對規格及統計模型具有穩健性？正式假說、模型及多重比較設計待 6.1。",
+      "relevant_dataset": "A / B / C",
+      "completed_analysis": "TrackB planning only",
+      "supported_conclusion": "沒有直接關聯數值結論",
+      "counter_evidence": "低分離／方法／時間限制及未執行環境關聯不得外推。",
+      "remaining_analysis": "Unit6.1假說／模型／空間年度與多重比較設計",
+      "research_status": "planned_not_executed"
+    }
+  ],
+  "renumbered": false,
+  "RQ7": "TrackB provisional; formal design pending6.1"
+}

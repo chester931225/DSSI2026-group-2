@@ -1,0 +1,45 @@
+{
+  "version": "1.0-4.6",
+  "parent": {
+    "path": "finding/assets/taipei_preprocessing_spatial_sensitivity/clustering_analysis_protocol_approved_v1_0_4_5.json",
+    "sha256": "e34b6c303b62a8958c420476c3eff26ceef1f2c4fb3aefd080fc1bb00be6e2e0"
+  },
+  "frozen_2024_decision": {
+    "path": "finding/assets/taipei_cross_year_temporal_stability/route_b_2024_frozen_model_decision.json",
+    "sha256": "487c25a2ef14a039666fde8e57b23965c3fe3275bcc95db181935f9d6c84ada6"
+  },
+  "accepted_unit45_qualified_report": true,
+  "accepted_historical_alignment_correction": true,
+  "affected_Ward_subsample_summaries": "prohibited",
+  "scheme_c": "maintained",
+  "authorized_units": [
+    "4.6"
+  ],
+  "models": [
+    "B-M04-K2",
+    "B-M04-K3",
+    "B-M03-K2"
+  ],
+  "method": "Frozen 2024 S0 priors, scaler, weights and centers; nearest-center assignment. No fitting.",
+  "thresholds": [
+    0,
+    5,
+    10
+  ],
+  "S1_models": [
+    "B-M04-K2"
+  ],
+  "S1_policy": "2024 S0 frozen parameters and centers in both years",
+  "unauthorized_units": [
+    "4.7",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "final_selection": false,
+  "finding02_adoption": false,
+  "year2025_fit_allowed": false,
+  "Hungarian_relabeling_allowed": false,
+  "new_K_search_allowed": false
+}

@@ -1,0 +1,311 @@
+{
+  "unit": "4.6",
+  "technical_checks_passed": 50,
+  "criteria": [
+    {
+      "criterion": 1,
+      "requirement": "Unit 4.6 學生授權完整。",
+      "status": "通過（本地技術）",
+      "evidence": "unit46_student_approval.json：明示接受4.5附限制結果及本次三候選固定指派。"
+    },
+    {
+      "criterion": 2,
+      "requirement": "授權閘門及負向測試通過。",
+      "status": "通過（本地技術）",
+      "evidence": "execution_readiness：5項拒絕測試；缺授權／篡改Protocol／4.7／Chapter5／Chapter6。"
+    },
+    {
+      "criterion": 3,
+      "requirement": "方案 C 研究架構維持。",
+      "status": "通過（本地技術）",
+      "evidence": "237固定來源含研究架構2.0；原檔雜湊一致。"
+    },
+    {
+      "criterion": 4,
+      "requirement": "歷史 Ward 證據限制正確執行。",
+      "status": "通過（本地技術）",
+      "evidence": "Ward scope notice沿用；450次歷史ARI/NMI只核對原標籤init1/init50/fixed，不用受限制Ward摘要。"
+    },
+    {
+      "criterion": 5,
+      "requirement": "前序固定資料及成果版本一致。",
+      "status": "通過（本地技術）",
+      "evidence": "237項前序檔案及五項Chapter2輸出；舊4.5 manifest的全部必要資產一致。PROJECT初始雜湊另在preflight核對。"
+    },
+    {
+      "criterion": 6,
+      "requirement": "三組 2024 Reference Models 正確。",
+      "status": "通過（本地技術）",
+      "evidence": "temporal_model_registry：固定三個Unit4.2模型／center／parameter ID／fit IDs。"
+    },
+    {
+      "criterion": 7,
+      "requirement": "2024-only 候選決策於 2025 分析前凍結。",
+      "status": "通過（本地技術）",
+      "evidence": "獨立2024 decision canonical及bytes SHA已在2025實際研究分析前保存，原檔未改。"
+    },
+    {
+      "criterion": 8,
+      "requirement": "2024 與 2025 樣本資格正確。",
+      "status": "通過（本地技術）",
+      "evidence": "annual_sample_eligibility及原始分子分母：S0 456／455、共同455。"
+    },
+    {
+      "criterion": 9,
+      "requirement": "完整 456 里骨架保留。",
+      "status": "通過（本地技術）",
+      "evidence": "三主模型1368列，另S1 456列；無刪除行政里。"
+    },
+    {
+      "criterion": 10,
+      "requirement": "零分母及無法指派狀態正確。",
+      "status": "通過（本地技術）",
+      "evidence": "公館里最低分母2025=0；3個主模型label及距離NA，invalid reason保存。"
+    },
+    {
+      "criterion": 11,
+      "requirement": "2024 比例先驗正確凍結。",
+      "status": "通過（本地技術）",
+      "evidence": "正式2024 alpha/beta、prior IDs逐項與Unit3.5原檔相同。"
+    },
+    {
+      "criterion": 12,
+      "requirement": "2024 Scaler 正確凍結。",
+      "status": "通過（本地技術）",
+      "evidence": "2024 center/scale及parameter canonical一致；沒有fit。"
+    },
+    {
+      "criterion": 13,
+      "requirement": "Feature weights 正確。",
+      "status": "通過（本地技術）",
+      "evidence": "M03特徵等權；M04原三區塊權重及平方根，無改權。"
+    },
+    {
+      "criterion": 14,
+      "requirement": "2025 frozen matrix 驗證通過。",
+      "status": "通過（本地技術）",
+      "evidence": "frozen_preprocessing_verification：官方矩陣SHA精確一致，獨立重算最大差1.8e-15在既定容忍內；未取代expected hash。"
+    },
+    {
+      "criterion": 15,
+      "requirement": "2024 固定中心可重現原標籤。",
+      "status": "通過（本地技術）",
+      "evidence": "三模型2024標籤逐里完全重現，官方矩陣來源與fit IDs核對。"
+    },
+    {
+      "criterion": 16,
+      "requirement": "三組 2025 固定指派完成。",
+      "status": "通過（本地技術）",
+      "evidence": "主模型1365有效2025指派／3 NA。"
+    },
+    {
+      "criterion": 17,
+      "requirement": "最近及次近群中心距離正確。",
+      "status": "通過（本地技術）",
+      "evidence": "獨立cdist及原中心，逐里最近／次近label與距離核對。"
+    },
+    {
+      "criterion": 18,
+      "requirement": "Margin 與 tie 處理正確。",
+      "status": "通過（本地技術）",
+      "evidence": "absolute及relative margin與exact/near tie逐列核對；人工距離並列取原ID較小者。"
+    },
+    {
+      "criterion": 19,
+      "requirement": "年度比較使用共同有效行政里。",
+      "status": "通過（本地技術）",
+      "evidence": "S0共同455里，S1及四種年度×規格共同455，門檻另定子集合。"
+    },
+    {
+      "criterion": 20,
+      "requirement": "ARI／NMI 正確。",
+      "status": "通過（本地技術）",
+      "evidence": "獨立sklearn ARI/NMI核對S0三模型、9門檻及S1／跨規格。"
+    },
+    {
+      "criterion": 21,
+      "requirement": "Exact label agreement 正確。",
+      "status": "通過（本地技術）",
+      "evidence": "直接比較原2024群ID，非對齊後最佳一致率。"
+    },
+    {
+      "criterion": 22,
+      "requirement": "未以事後標籤對齊提高一致率。",
+      "status": "通過（本地技術）",
+      "evidence": "未呼叫年度Hungarian；人工全交換ARI1但exact agreement0。"
+    },
+    {
+      "criterion": 23,
+      "requirement": "群組轉移矩陣正確。",
+      "status": "通過（本地技術）",
+      "evidence": "原始計數、列／欄及全樣本比例矩陣逐項核對。"
+    },
+    {
+      "criterion": 24,
+      "requirement": "群組保留率及流入流出正確。",
+      "status": "通過（本地技術）",
+      "evidence": "每群對角線／row保留、column來源、淨流量及流入流出獨立公式。"
+    },
+    {
+      "criterion": 25,
+      "requirement": "Cluster-level Jaccard 正確。",
+      "status": "通過（本地技術）",
+      "evidence": "以交集／聯集計算各群Jaccard，非對齊其他群。"
+    },
+    {
+      "criterion": 26,
+      "requirement": "年度原始事故輪廓正確。",
+      "status": "通過（本地技術）",
+      "evidence": "動態2024 full／common及2025 full／common原始均數、中位數、分位數與有效N。"
+    },
+    {
+      "criterion": 27,
+      "requirement": "等里及事故加權比例明確區分。",
+      "status": "通過（本地技術）",
+      "evidence": "逐特徵分子／有效分母總和核對；等里、分母加權與固定先驗平滑分開。"
+    },
+    {
+      "criterion": 28,
+      "requirement": "固定 2024 成員輪廓正確。",
+      "status": "通過（本地技術）",
+      "evidence": "固定2024原群在共同里上，兩年同成員集合逐項核對。"
+    },
+    {
+      "criterion": 29,
+      "requirement": "逐里年度特徵差異正確。",
+      "status": "通過（本地技術）",
+      "evidence": "delta_raw、delta_model及八維變動距離獨立計算。"
+    },
+    {
+      "criterion": 30,
+      "requirement": "年度特徵分布診斷正確。",
+      "status": "通過（本地技術）",
+      "evidence": "各特徵分位數、20共用bins重疊、KS/Wasserstein描述性距離與超界名單／旗標；不採獨立樣本p值。"
+    },
+    {
+      "criterion": 31,
+      "requirement": "固定群中心平方距離正確。",
+      "status": "通過（本地技術）",
+      "evidence": "W frozen及逐里mean squared/RMS由原中心獨立核對。"
+    },
+    {
+      "criterion": 32,
+      "requirement": "成員平均 WSS／BSS 及代數分解正確。",
+      "status": "通過（本地技術）",
+      "evidence": "TSS=WSS+BSS；W frozen=W member+center offset；群平均僅描述。"
+    },
+    {
+      "criterion": 33,
+      "requirement": "2025 描述性內部評估正確。",
+      "status": "通過（本地技術）",
+      "evidence": "獨立silhouette、CH、DB及逐群負silhouette、共同空間區塊BSS，無重擬。"
+    },
+    {
+      "criterion": 34,
+      "requirement": "低分母診斷完整。",
+      "status": "通過（本地技術）",
+      "evidence": "六分母組、Wilson width、原silhouette／margin與特殊里逐列診斷。"
+    },
+    {
+      "criterion": 35,
+      "requirement": "T0／T5／T10 共同樣本正確。",
+      "status": "通過（本地技術）",
+      "evidence": "T0 456／455／455，T5 445／451／445，T10 432／433／422，僅限制比較集合。"
+    },
+    {
+      "criterion": 36,
+      "requirement": "S1 敏感度使用相同凍結模型。",
+      "status": "通過（本地技術）",
+      "evidence": "S1限定M04 K2；兩年均用原2024 S0先驗／Scaler／權重／中心。"
+    },
+    {
+      "criterion": 37,
+      "requirement": "未重新擬合 2025 模型。",
+      "status": "通過（本地技術）",
+      "evidence": "fit_calls=0；程序內KMeans／Scaler等fit、fit_predict、partial_fit均被阻擋。"
+    },
+    {
+      "criterion": 38,
+      "requirement": "年度地理資料連接正確。",
+      "status": "通過（本地技術）",
+      "evidence": "village_id一對一；456里、12區、EPSG3826及固定面積逐群核對。"
+    },
+    {
+      "criterion": 39,
+      "requirement": "年度群組地圖與原標籤一致。",
+      "status": "通過（本地技術）",
+      "evidence": "六幅主要年度／轉移可靠性地圖直接用原ID欄；同模型跨年配色一致，NA保留。"
+    },
+    {
+      "criterion": 40,
+      "requirement": "主要候選及比較候選定位正確。",
+      "status": "通過（本地技術）",
+      "evidence": "B-M04 K2優先及兩比較候選由2024封存；沒有2025事後改選。"
+    },
+    {
+      "criterion": 41,
+      "requirement": "Route A／B 結論限制清楚。",
+      "status": "通過（本地技術）",
+      "evidence": "RouteA Pooled M03 K3同模型年度證據仍不足，不借用不同B Pipeline／K結果。"
+    },
+    {
+      "criterion": 42,
+      "requirement": "Finding 02 年度支持及反對證據完整。",
+      "status": "通過（本地技術）",
+      "evidence": "Finding02 temporal addendum同列動態輪廓、固定成員差縮小、125轉組及方法／分母反證。"
+    },
+    {
+      "criterion": 43,
+      "requirement": "未使用外部變數選模。",
+      "status": "通過（本地技術）",
+      "evidence": "僅DatasetA及識別／資格／品質／必要固定地理；B/C僅整表結構驗證，無研究比較或選模。"
+    },
+    {
+      "criterion": 44,
+      "requirement": "未依 2025 結果修改 2024-only 決策。",
+      "status": "通過（本地技術）",
+      "evidence": "2024 decision bytes與canonical保持原值，2025結果不回寫其優先次序。"
+    },
+    {
+      "criterion": 45,
+      "requirement": "Notebook 從乾淨 kernel 完整執行。",
+      "status": "通過（本地技術）",
+      "evidence": "DSSI Urban Crash乾淨kernel 8個code cells、19圖、0 error。"
+    },
+    {
+      "criterion": 46,
+      "requirement": "獨立驗證及人工案例通過。",
+      "status": "通過（本地技術）",
+      "evidence": "獨立程序50個群輪廓／4模型規格、450歷史原標籤比較及8人工案例通過，零fit。"
+    },
+    {
+      "criterion": 47,
+      "requirement": "正式資料及模型成果受保護。",
+      "status": "通過（本地技術）",
+      "evidence": "620個既有檔案（PROJECT授權更新除外）bytes SHA保持一致。"
+    },
+    {
+      "criterion": 48,
+      "requirement": "PROJECT.md 正確更新。",
+      "status": "通過（本地技術）",
+      "evidence": "更新現行焦點／責任／4.5接受／4.6結果／資料索引／交接與待審查。"
+    },
+    {
+      "criterion": 49,
+      "requirement": "未執行 Git 寫入。",
+      "status": "通過（本地技術）",
+      "evidence": "main及快取origin/main起迄0bf430a不變，暫存區空，僅Git讀取。"
+    },
+    {
+      "criterion": 50,
+      "requirement": "Unit 4.7 交接完整，等待學生授權。",
+      "status": "通過（本地技術）",
+      "evidence": "unit47_handoff完整保存候選／hash／暫稱／證據限制；execution_authorized=False。"
+    }
+  ],
+  "research_claim": "Temporal member stability is limited; technical success is not confirmation of high temporal stability.",
+  "human_review": "pending",
+  "professor_and_whole_team_approval": "pending",
+  "finding02_adopted": false,
+  "unit47_authorized": false
+}

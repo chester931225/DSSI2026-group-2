@@ -1,0 +1,2005 @@
+{
+  "A-M03-K3": [
+    {
+      "model_id": "A-M03-K3",
+      "original_label": 0,
+      "zh": "側撞偏高、深夜偏低型",
+      "en": "Higher Side-collision, Lower Late-night Profile",
+      "support": [
+        {
+          "feature": "side_collision_ratio",
+          "raw_equal_village_mean": 0.2627402003185699,
+          "city_equal_village_mean": 0.19135879903830483,
+          "difference_pp": 7.13814012802651,
+          "denominator_weighted_ratio": 0.2622550594282043,
+          "smoothed_mean": 0.2470768580039917
+        },
+        {
+          "feature": "late_night_ratio",
+          "raw_equal_village_mean": 0.061603760195097085,
+          "city_equal_village_mean": 0.08960841613147263,
+          "difference_pp": -2.800465593637555,
+          "denominator_weighted_ratio": 0.0667779632721202,
+          "smoothed_mean": 0.06747119856244939
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.1388888888888889,
+            "median": 0.16216216216216217,
+            "p75": 0.20454545454545456,
+            "p95": 0.2753623188405797,
+            "max": 0.4,
+            "mean": 0.17094635161442437,
+            "sd": 0.05805976772047733,
+            "p5": 0.08974358974358974,
+            "n": 161,
+            "iqr": 0.06565656565656566
+          },
+          {
+            "min": 0.0,
+            "p25": 0.12844036697247707,
+            "median": 0.15853658536585366,
+            "p75": 0.18831168831168832,
+            "p95": 0.25383542538354253,
+            "max": 0.3333333333333333,
+            "mean": 0.1601373671971362,
+            "sd": 0.052696855902632976,
+            "p5": 0.07575757575757576,
+            "n": 161,
+            "iqr": 0.05987132133921125
+          },
+          {
+            "min": 0.0,
+            "p25": 0.0425531914893617,
+            "median": 0.06172839506172839,
+            "p75": 0.08045977011494253,
+            "p95": 0.11377245508982035,
+            "max": 0.136986301369863,
+            "mean": 0.061603760195097126,
+            "sd": 0.031027127764367314,
+            "p5": 0.0,
+            "n": 161,
+            "iqr": 0.037906578625580827
+          },
+          {
+            "min": 0.0,
+            "p25": 0.16216216216216217,
+            "median": 0.2,
+            "p75": 0.22727272727272727,
+            "p95": 0.2840909090909091,
+            "max": 0.3611111111111111,
+            "mean": 0.19759845139583943,
+            "sd": 0.055128706000744224,
+            "p5": 0.11764705882352941,
+            "n": 161,
+            "iqr": 0.0651105651105651
+          },
+          {
+            "min": 0.2,
+            "p25": 0.5962732919254659,
+            "median": 0.6666666666666666,
+            "p75": 0.7169811320754716,
+            "p95": 0.7833333333333333,
+            "max": 0.8571428571428571,
+            "mean": 0.6528880703863077,
+            "sd": 0.09522905777905205,
+            "p5": 0.5,
+            "n": 161,
+            "iqr": 0.1207078401500058
+          },
+          {
+            "min": 0.0,
+            "p25": 0.08,
+            "median": 0.11940298507462686,
+            "p75": 0.1509433962264151,
+            "p95": 0.2,
+            "max": 0.24107142857142858,
+            "mean": 0.1142585392080979,
+            "sd": 0.052481811699568316,
+            "p5": 0.019230769230769232,
+            "n": 161,
+            "iqr": 0.07094339622641509
+          },
+          {
+            "min": 0.08333333333333333,
+            "p25": 0.21739130434782608,
+            "median": 0.26256983240223464,
+            "p75": 0.3116883116883117,
+            "p95": 0.3829787234042553,
+            "max": 0.4722222222222222,
+            "mean": 0.26274020031856976,
+            "sd": 0.07318660893303248,
+            "p5": 0.14516129032258066,
+            "n": 161,
+            "iqr": 0.0942970073404856
+          },
+          {
+            "min": 0.0,
+            "p25": 0.06043956043956044,
+            "median": 0.08641975308641975,
+            "p75": 0.11940298507462686,
+            "p95": 0.18181818181818182,
+            "max": 0.3333333333333333,
+            "mean": 0.09343394552368511,
+            "sd": 0.050250205091894366,
+            "p5": 0.025974025974025976,
+            "n": 161,
+            "iqr": 0.05896342463506642
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "A-M03-K3",
+        "original_label": 0,
+        "zh": "側撞比例偏高、深夜比例偏低型",
+        "en": "Higher side collision share, Lower late night share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 6,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.2627402003185699,
+            "city_mean": 0.19135879903830483,
+            "contrast_pp": 7.13814012802651,
+            "smoothed_mean": 0.2470768580039917,
+            "weighted_ratio": 0.2622550594282043,
+            "sample_p5": 0.25472987481288845,
+            "sample_p95": 0.2711210515683243
+          },
+          {
+            "feature_index": 2,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.061603760195097085,
+            "city_mean": 0.08960841613147263,
+            "contrast_pp": -2.800465593637555,
+            "smoothed_mean": 0.06747119856244939,
+            "weighted_ratio": 0.0667779632721202,
+            "sample_p5": 0.05875557249231481,
+            "sample_p95": 0.06396828924371423
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 3,
+          "other_feature_pp": -2.817624784447073,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.948338779956427,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    },
+    {
+      "model_id": "A-M03-K3",
+      "original_label": 1,
+      "zh": "追撞偏高、路口比例偏低型",
+      "en": "Higher Rear-end, Lower Intersection-related Profile",
+      "support": [
+        {
+          "feature": "rear_end_ratio",
+          "raw_equal_village_mean": 0.189490616945585,
+          "city_equal_village_mean": 0.12543101538679394,
+          "difference_pp": 6.405960155879106,
+          "denominator_weighted_ratio": 0.1928023598820059,
+          "smoothed_mean": 0.18202322643146773
+        },
+        {
+          "feature": "intersection_ratio",
+          "raw_equal_village_mean": 0.5390413862878192,
+          "city_equal_village_mean": 0.6113185084697687,
+          "difference_pp": -7.227712218194949,
+          "denominator_weighted_ratio": 0.5493805309734513,
+          "smoothed_mean": 0.5533545135833896
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.11000595592614651,
+            "median": 0.14415584415584415,
+            "p75": 0.1730603448275862,
+            "p95": 0.2298373432734666,
+            "max": 0.2777777777777778,
+            "mean": 0.14149558936713053,
+            "sd": 0.0538826574139392,
+            "p5": 0.04619047619047619,
+            "n": 132,
+            "iqr": 0.06305438890143969
+          },
+          {
+            "min": 0.0,
+            "p25": 0.11730506155950753,
+            "median": 0.14799749687108887,
+            "p75": 0.17660072878709007,
+            "p95": 0.2399999999999999,
+            "max": 0.30952380952380953,
+            "mean": 0.14739599012197294,
+            "sd": 0.05427231242473372,
+            "p5": 0.06111888111888112,
+            "n": 132,
+            "iqr": 0.059295667227582546
+          },
+          {
+            "min": 0.0,
+            "p25": 0.07411254164781375,
+            "median": 0.09788162657015116,
+            "p75": 0.126284735439665,
+            "p95": 0.16013740458015266,
+            "max": 0.4,
+            "mean": 0.10063957379186965,
+            "sd": 0.04925429295709414,
+            "p5": 0.03225806451612903,
+            "n": 132,
+            "iqr": 0.05217219379185126
+          },
+          {
+            "min": 0.0,
+            "p25": 0.183820260400127,
+            "median": 0.2154372252076209,
+            "p75": 0.2435267857142857,
+            "p95": 0.3080158159597412,
+            "max": 0.4,
+            "mean": 0.21811137794747087,
+            "sd": 0.052591521397922274,
+            "p5": 0.14982283464566928,
+            "n": 132,
+            "iqr": 0.05970652531415871
+          },
+          {
+            "min": 0.0,
+            "p25": 0.47151360544217685,
+            "median": 0.5594117647058824,
+            "p75": 0.6155119714722364,
+            "p95": 0.7010984342760044,
+            "max": 0.8036529680365296,
+            "mean": 0.5390413862878194,
+            "sd": 0.1272045116704075,
+            "p5": 0.34319148936170213,
+            "n": 132,
+            "iqr": 0.1439983660300595
+          },
+          {
+            "min": 0.0,
+            "p25": 0.15113636363636362,
+            "median": 0.1821953979630328,
+            "p75": 0.2197860962566845,
+            "p95": 0.2854327240695882,
+            "max": 0.3620689655172414,
+            "mean": 0.18949061694558506,
+            "sd": 0.05656770467568157,
+            "p5": 0.11395348837209303,
+            "n": 132,
+            "iqr": 0.06864973262032087
+          },
+          {
+            "min": 0.0,
+            "p25": 0.11388329979879275,
+            "median": 0.15108695652173915,
+            "p75": 0.18056753906624484,
+            "p95": 0.2396901408450704,
+            "max": 0.2756756756756757,
+            "mean": 0.14845412639780142,
+            "sd": 0.05472650603978742,
+            "p5": 0.06539007092198582,
+            "n": 132,
+            "iqr": 0.0666842392674521
+          },
+          {
+            "min": 0.0,
+            "p25": 0.04532686414708886,
+            "median": 0.06560501721593703,
+            "p75": 0.08714071214071213,
+            "p95": 0.11858655043586545,
+            "max": 0.1590909090909091,
+            "mean": 0.06806117202217712,
+            "sd": 0.03384322213592216,
+            "p5": 0.0045833333333333386,
+            "n": 132,
+            "iqr": 0.04181384799362327
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "A-M03-K3",
+        "original_label": 1,
+        "zh": "追撞比例偏高、路口附近比例偏低型",
+        "en": "Higher rear-end share, Lower intersection vicinity share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 5,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.189490616945585,
+            "city_mean": 0.12543101538679394,
+            "contrast_pp": 6.405960155879106,
+            "smoothed_mean": 0.18202322643146773,
+            "weighted_ratio": 0.1928023598820059,
+            "sample_p5": 0.17621714860482943,
+            "sample_p95": 0.19620192860615487
+          },
+          {
+            "feature_index": 4,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.5390413862878192,
+            "city_mean": 0.6113185084697687,
+            "contrast_pp": -7.227712218194949,
+            "smoothed_mean": 0.5533545135833896,
+            "weighted_ratio": 0.5493805309734513,
+            "sample_p5": 0.5222202487785609,
+            "sample_p95": 0.5520460863237112
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 7,
+          "other_feature_pp": -3.284028817052373,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9095004095004096,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    },
+    {
+      "model_id": "A-M03-K3",
+      "original_label": 2,
+      "zh": "追撞偏低、週末偏高型",
+      "en": "Lower Rear-end, Higher Weekend Profile",
+      "support": [
+        {
+          "feature": "rear_end_ratio",
+          "raw_equal_village_mean": 0.08458991881630079,
+          "city_equal_village_mean": 0.12543101538679394,
+          "difference_pp": -4.084109657049314,
+          "denominator_weighted_ratio": 0.09518917993494265,
+          "smoothed_mean": 0.10328421987917064
+        },
+        {
+          "feature": "weekend_ratio",
+          "raw_equal_village_mean": 0.25981110607230135,
+          "city_equal_village_mean": 0.22577469924031016,
+          "difference_pp": 3.403640683199119,
+          "denominator_weighted_ratio": 0.25263157894736843,
+          "smoothed_mean": 0.25500131692240885
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.09569597069597069,
+            "median": 0.13114754098360656,
+            "p75": 0.16904761904761906,
+            "p95": 0.22567478604344965,
+            "max": 0.32,
+            "mean": 0.13464562063271482,
+            "sd": 0.05580772143550762,
+            "p5": 0.05026315789473684,
+            "n": 163,
+            "iqr": 0.07335164835164837
+          },
+          {
+            "min": 0.0,
+            "p25": 0.09375,
+            "median": 0.12258064516129032,
+            "p75": 0.1542426645519429,
+            "p95": 0.19960784313725494,
+            "max": 0.2916666666666667,
+            "mean": 0.12288319980451101,
+            "sd": 0.048482221212318655,
+            "p5": 0.040918032786885244,
+            "n": 163,
+            "iqr": 0.06049266455194291
+          },
+          {
+            "min": 0.0,
+            "p25": 0.07317073170731707,
+            "median": 0.09836065573770492,
+            "p75": 0.14285714285714285,
+            "p95": 0.21416861826697892,
+            "max": 0.30833333333333335,
+            "mean": 0.1083362492270803,
+            "sd": 0.05544596379828891,
+            "p5": 0.03236559139784946,
+            "n": 163,
+            "iqr": 0.06968641114982578
+          },
+          {
+            "min": 0.13333333333333333,
+            "p25": 0.21902412280701755,
+            "median": 0.25833333333333336,
+            "p75": 0.2898981324278438,
+            "p95": 0.3682456140350877,
+            "max": 0.43333333333333335,
+            "mean": 0.25981110607230146,
+            "sd": 0.059340871287317416,
+            "p5": 0.1709918699186992,
+            "n": 163,
+            "iqr": 0.07087400962082624
+          },
+          {
+            "min": 0.1875,
+            "p25": 0.5748709122203097,
+            "median": 0.6428571428571429,
+            "p75": 0.7020976200080677,
+            "p95": 0.7948979591836736,
+            "max": 1.0,
+            "mean": 0.6287901689572195,
+            "sd": 0.12046233280903532,
+            "p5": 0.4195246179966044,
+            "n": 163,
+            "iqr": 0.12722670778775802
+          },
+          {
+            "min": 0.0,
+            "p25": 0.05779220779220779,
+            "median": 0.08928571428571429,
+            "p75": 0.11433907449678357,
+            "p95": 0.14992537313432835,
+            "max": 0.176056338028169,
+            "mean": 0.08458991881630083,
+            "sd": 0.0436890841638579,
+            "p5": 0.0,
+            "n": 163,
+            "iqr": 0.05654686670457578
+          },
+          {
+            "min": 0.0,
+            "p25": 0.11686390532544379,
+            "median": 0.14705882352941177,
+            "p75": 0.19672131147540983,
+            "p95": 0.2835572139303483,
+            "max": 0.34782608695652173,
+            "mean": 0.15559813144581278,
+            "sd": 0.06728006458450031,
+            "p5": 0.03932126696832579,
+            "n": 163,
+            "iqr": 0.07985740614996605
+          },
+          {
+            "min": 0.0,
+            "p25": 0.0917899269799663,
+            "median": 0.125,
+            "p75": 0.16568627450980392,
+            "p95": 0.24948979591836737,
+            "max": 0.46153846153846156,
+            "mean": 0.13487193810816503,
+            "sd": 0.06500903796639038,
+            "p5": 0.057213695395513575,
+            "n": 163,
+            "iqr": 0.07389634752983762
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "A-M03-K3",
+        "original_label": 2,
+        "zh": "追撞比例偏低、週末比例偏高型",
+        "en": "Lower rear-end share, Higher weekend share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 5,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.08458991881630079,
+            "city_mean": 0.12543101538679394,
+            "contrast_pp": -4.084109657049314,
+            "smoothed_mean": 0.10328421987917064,
+            "weighted_ratio": 0.09518917993494265,
+            "sample_p5": 0.0817278542458968,
+            "sample_p95": 0.08997231037956792
+          },
+          {
+            "feature_index": 3,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.25981110607230135,
+            "city_mean": 0.22577469924031016,
+            "contrast_pp": 3.403640683199119,
+            "smoothed_mean": 0.25500131692240885,
+            "weighted_ratio": 0.25263157894736843,
+            "sample_p5": 0.2537636173476743,
+            "sample_p95": 0.266519501792458
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 7,
+          "other_feature_pp": 3.39704779154642,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9245014245014245,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    }
+  ],
+  "A-M04-K2": [
+    {
+      "model_id": "A-M04-K2",
+      "original_label": 0,
+      "zh": "低路口附近事故比例群",
+      "en": "Lower Intersection-related Accident Share",
+      "support": [
+        {
+          "feature": "intersection_ratio",
+          "raw_equal_village_mean": 0.49560797152596253,
+          "city_equal_village_mean": 0.6113185084697687,
+          "difference_pp": -11.571053694380613,
+          "denominator_weighted_ratio": 0.5175648910664026,
+          "smoothed_mean": 0.519178198609362
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.11864406779661017,
+            "median": 0.1553398058252427,
+            "p75": 0.19101123595505617,
+            "p95": 0.2550493881763231,
+            "max": 0.4,
+            "mean": 0.15601774657098283,
+            "sd": 0.06020648267564462,
+            "p5": 0.07073455110765643,
+            "n": 177,
+            "iqr": 0.072367168158446
+          },
+          {
+            "min": 0.0,
+            "p25": 0.10526315789473684,
+            "median": 0.14285714285714285,
+            "p75": 0.17987152034261242,
+            "p95": 0.24119658119658116,
+            "max": 0.30952380952380953,
+            "mean": 0.14165670660874743,
+            "sd": 0.060726535058674765,
+            "p5": 0.03608124253285544,
+            "n": 177,
+            "iqr": 0.07460836244787558
+          },
+          {
+            "min": 0.0,
+            "p25": 0.058823529411764705,
+            "median": 0.08421052631578947,
+            "p75": 0.10975609756097561,
+            "p95": 0.16006106870229006,
+            "max": 0.4,
+            "mean": 0.08698195950588652,
+            "sd": 0.05199995079820705,
+            "p5": 0.0,
+            "n": 177,
+            "iqr": 0.050932568149210905
+          },
+          {
+            "min": 0.0,
+            "p25": 0.1875,
+            "median": 0.21621621621621623,
+            "p75": 0.26171875,
+            "p95": 0.3433081674673986,
+            "max": 0.4230769230769231,
+            "mean": 0.22704730601379947,
+            "sd": 0.06388535368551451,
+            "p5": 0.1499212598425197,
+            "n": 177,
+            "iqr": 0.07421875
+          },
+          {
+            "min": 0.0,
+            "p25": 0.4444444444444444,
+            "median": 0.5263157894736842,
+            "p75": 0.5652173913043478,
+            "p95": 0.6031028368794326,
+            "max": 0.6329113924050633,
+            "mean": 0.4956079715259624,
+            "sd": 0.10425463397075274,
+            "p5": 0.2961538461538462,
+            "n": 177,
+            "iqr": 0.12077294685990336
+          },
+          {
+            "min": 0.0,
+            "p25": 0.10204081632653061,
+            "median": 0.14814814814814814,
+            "p75": 0.1875,
+            "p95": 0.277991452991453,
+            "max": 0.3620689655172414,
+            "mean": 0.14923343892874985,
+            "sd": 0.07399892576800413,
+            "p5": 0.0,
+            "n": 177,
+            "iqr": 0.08545918367346939
+          },
+          {
+            "min": 0.0,
+            "p25": 0.11864406779661017,
+            "median": 0.15853658536585366,
+            "p75": 0.20869565217391303,
+            "p95": 0.2878847884788478,
+            "max": 0.4722222222222222,
+            "mean": 0.1630600792986415,
+            "sd": 0.07895449748156001,
+            "p5": 0.0376657824933687,
+            "n": 177,
+            "iqr": 0.09005158437730286
+          },
+          {
+            "min": 0.0,
+            "p25": 0.05454545454545454,
+            "median": 0.085,
+            "p75": 0.11940298507462686,
+            "p95": 0.20406779661016927,
+            "max": 0.3103448275862069,
+            "mean": 0.09302679656524909,
+            "sd": 0.058281798014207,
+            "p5": 0.018809523809523818,
+            "n": 177,
+            "iqr": 0.06485753052917231
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "A-M04-K2",
+        "original_label": 0,
+        "zh": "路口附近比例偏低型",
+        "en": "Lower intersection vicinity share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 4,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.49560797152596253,
+            "city_mean": 0.6113185084697687,
+            "contrast_pp": -11.571053694380613,
+            "smoothed_mean": 0.519178198609362,
+            "weighted_ratio": 0.5175648910664026,
+            "sample_p5": 0.4698449222415029,
+            "sample_p95": 0.5172651635432771
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 5,
+          "other_feature_pp": 2.3802423541955915,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.958904109589041,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    },
+    {
+      "model_id": "A-M04-K2",
+      "original_label": 1,
+      "zh": "高路口附近事故比例群",
+      "en": "Higher Intersection-related Accident Share",
+      "support": [
+        {
+          "feature": "intersection_ratio",
+          "raw_equal_village_mean": 0.6847262684663766,
+          "city_equal_village_mean": 0.6113185084697687,
+          "difference_pp": 7.3407759996607975,
+          "denominator_weighted_ratio": 0.6784614769501419,
+          "smoothed_mean": 0.6733544597980261
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.10889328063241106,
+            "median": 0.14432989690721648,
+            "p75": 0.17677696078431374,
+            "p95": 0.24048979591836717,
+            "max": 0.3333333333333333,
+            "mean": 0.14527553916291078,
+            "sd": 0.05665258163095606,
+            "p5": 0.06666666666666667,
+            "n": 279,
+            "iqr": 0.06788368015190267
+          },
+          {
+            "min": 0.0,
+            "p25": 0.11263138818412469,
+            "median": 0.14473684210526316,
+            "p75": 0.17391304347826086,
+            "p95": 0.21604948453608244,
+            "max": 0.3333333333333333,
+            "mean": 0.1440684993305604,
+            "sd": 0.049351197633876756,
+            "p5": 0.06812039312039311,
+            "n": 279,
+            "iqr": 0.06128165529413618
+          },
+          {
+            "min": 0.0,
+            "p25": 0.05758178603006189,
+            "median": 0.08571428571428572,
+            "p75": 0.11452063086390692,
+            "p95": 0.17545178028269762,
+            "max": 0.30833333333333335,
+            "mean": 0.09127466280791974,
+            "sd": 0.04987256290927859,
+            "p5": 0.02278208440999139,
+            "n": 279,
+            "iqr": 0.05693884483384502
+          },
+          {
+            "min": 0.0,
+            "p25": 0.18577749683944375,
+            "median": 0.2236842105263158,
+            "p75": 0.2603049124788255,
+            "p95": 0.3250436131033145,
+            "max": 0.43333333333333335,
+            "mean": 0.22496734655605352,
+            "sd": 0.06071134505523867,
+            "p5": 0.13315789473684211,
+            "n": 279,
+            "iqr": 0.07452741563938173
+          },
+          {
+            "min": 0.5384615384615384,
+            "p25": 0.6358288770053475,
+            "median": 0.6808510638297872,
+            "p75": 0.7259552042160737,
+            "p95": 0.7960140306122448,
+            "max": 1.0,
+            "mean": 0.6847262684663767,
+            "sd": 0.06439509028271688,
+            "p5": 0.5962613473483039,
+            "n": 279,
+            "iqr": 0.09012632721072622
+          },
+          {
+            "min": 0.0,
+            "p25": 0.0706923477355544,
+            "median": 0.10606060606060606,
+            "p75": 0.14760348583877997,
+            "p95": 0.21507956554685523,
+            "max": 0.2773109243697479,
+            "mean": 0.11033055313974663,
+            "sd": 0.05610594175258419,
+            "p5": 0.019093406593406595,
+            "n": 279,
+            "iqr": 0.07691113810322557
+          },
+          {
+            "min": 0.0,
+            "p25": 0.14519475304510776,
+            "median": 0.2,
+            "p75": 0.2687617260787992,
+            "p95": 0.35411741134041275,
+            "max": 0.4423076923076923,
+            "mean": 0.20931175027099452,
+            "sd": 0.08322671325651311,
+            "p5": 0.08833333333333333,
+            "n": 279,
+            "iqr": 0.12356697303369146
+          },
+          {
+            "min": 0.0,
+            "p25": 0.06742424242424241,
+            "median": 0.0958904109589041,
+            "p75": 0.13333333333333333,
+            "p95": 0.21052631578947367,
+            "max": 0.46153846153846156,
+            "mean": 0.10589721453699817,
+            "sd": 0.058836591965376155,
+            "p5": 0.034482758620689655,
+            "n": 279,
+            "iqr": 0.06590909090909092
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "A-M04-K2",
+        "original_label": 1,
+        "zh": "路口附近比例偏高型",
+        "en": "Higher intersection vicinity share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 4,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.6847262684663766,
+            "city_mean": 0.6113185084697687,
+            "contrast_pp": 7.3407759996607975,
+            "smoothed_mean": 0.6733544597980261,
+            "weighted_ratio": 0.6784614769501419,
+            "sample_p5": 0.6729323775005356,
+            "sample_p95": 0.6955948925734747
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 5,
+          "other_feature_pp": -1.5100462247047364,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9733333333333334,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    }
+  ],
+  "B-M04-K2": [
+    {
+      "model_id": "B-M04-K2",
+      "original_label": 0,
+      "zh": "低路口附近事故比例群",
+      "en": "Lower Intersection-related Accident Share",
+      "support": [
+        {
+          "feature": "intersection_ratio",
+          "raw_equal_village_mean": 0.4889165288537139,
+          "city_equal_village_mean": 0.6102876511714604,
+          "difference_pp": -12.137112231774655,
+          "denominator_weighted_ratio": 0.5079845527606721,
+          "smoothed_mean": 0.5261530338424497
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.09233476132190942,
+            "median": 0.14125386996904024,
+            "p75": 0.18325596816976125,
+            "p95": 0.2885338345864662,
+            "max": 0.4444444444444444,
+            "mean": 0.14287627280082663,
+            "sd": 0.08204677968754245,
+            "p5": 0.0,
+            "n": 186,
+            "iqr": 0.09092120684785183
+          },
+          {
+            "min": 0.0,
+            "p25": 0.10344827586206896,
+            "median": 0.14285714285714285,
+            "p75": 0.190742397137746,
+            "p95": 0.2727272727272727,
+            "max": 0.4,
+            "mean": 0.14392609424571456,
+            "sd": 0.0771696204196989,
+            "p5": 0.0,
+            "n": 186,
+            "iqr": 0.08729412127567703
+          },
+          {
+            "min": 0.0,
+            "p25": 0.046511627906976744,
+            "median": 0.08722826086956521,
+            "p75": 0.12833506583506582,
+            "p95": 0.20441176470588235,
+            "max": 0.42857142857142855,
+            "mean": 0.09427234401637848,
+            "sd": 0.06785192181098211,
+            "p5": 0.0,
+            "n": 186,
+            "iqr": 0.08182343792808908
+          },
+          {
+            "min": 0.0,
+            "p25": 0.16710463449593885,
+            "median": 0.21428571428571427,
+            "p75": 0.2727272727272727,
+            "p95": 0.383289124668435,
+            "max": 0.5454545454545454,
+            "mean": 0.22154438080559177,
+            "sd": 0.09427827241560767,
+            "p5": 0.08794466403162055,
+            "n": 186,
+            "iqr": 0.10562263823133386
+          },
+          {
+            "min": 0.0,
+            "p25": 0.45454545454545453,
+            "median": 0.5161290322580645,
+            "p75": 0.56,
+            "p95": 0.6,
+            "max": 0.6363636363636364,
+            "mean": 0.4889165288537139,
+            "sd": 0.1082466584351558,
+            "p5": 0.2736024844720497,
+            "n": 186,
+            "iqr": 0.10545454545454552
+          },
+          {
+            "min": 0.0,
+            "p25": 0.0967741935483871,
+            "median": 0.15,
+            "p75": 0.1948160535117057,
+            "p95": 0.2963209219858156,
+            "max": 0.4,
+            "mean": 0.14990422437537287,
+            "sd": 0.08314236285059504,
+            "p5": 0.0,
+            "n": 186,
+            "iqr": 0.0980418599633186
+          },
+          {
+            "min": 0.0,
+            "p25": 0.10274621212121213,
+            "median": 0.16172624237140365,
+            "p75": 0.2234660033167496,
+            "p95": 0.2935325323763458,
+            "max": 0.4,
+            "mean": 0.16056883033295985,
+            "sd": 0.08598751922850927,
+            "p5": 0.0,
+            "n": 186,
+            "iqr": 0.12071979119553747
+          },
+          {
+            "min": 0.0,
+            "p25": 0.05150501672240802,
+            "median": 0.08695652173913043,
+            "p75": 0.13053392658509455,
+            "p95": 0.22309782608695652,
+            "max": 1.0,
+            "mean": 0.1028209264453983,
+            "sd": 0.09843888826303221,
+            "p5": 0.0,
+            "n": 186,
+            "iqr": 0.07902890986268653
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "B-M04-K2",
+        "original_label": 0,
+        "zh": "路口附近比例偏低型",
+        "en": "Lower intersection vicinity share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 4,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.4889165288537139,
+            "city_mean": 0.6102876511714604,
+            "contrast_pp": -12.137112231774655,
+            "smoothed_mean": 0.5261530338424497,
+            "weighted_ratio": 0.5079845527606721,
+            "sample_p5": 0.4811665803148126,
+            "sample_p95": 0.4935259343813839
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 5,
+          "other_feature_pp": 2.706662084354747,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9868421052631579,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    },
+    {
+      "model_id": "B-M04-K2",
+      "original_label": 1,
+      "zh": "高路口附近事故比例群",
+      "en": "Higher Intersection-related Accident Share",
+      "support": [
+        {
+          "feature": "intersection_ratio",
+          "raw_equal_village_mean": 0.69389886876813,
+          "city_equal_village_mean": 0.6102876511714604,
+          "difference_pp": 8.361121759666956,
+          "denominator_weighted_ratio": 0.6847482364388227,
+          "smoothed_mean": 0.6713080059943113
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.0955249569707401,
+            "median": 0.14285714285714285,
+            "p75": 0.19100140056022408,
+            "p95": 0.2882488479262672,
+            "max": 0.5,
+            "mean": 0.15096116961060727,
+            "sd": 0.0776957623205551,
+            "p5": 0.04245454545454546,
+            "n": 270,
+            "iqr": 0.09547644358948398
+          },
+          {
+            "min": 0.0,
+            "p25": 0.09523809523809523,
+            "median": 0.1359784283513097,
+            "p75": 0.17472826086956522,
+            "p95": 0.25,
+            "max": 0.3333333333333333,
+            "mean": 0.1374593383024439,
+            "sd": 0.06482679297243366,
+            "p5": 0.0,
+            "n": 270,
+            "iqr": 0.07949016563146999
+          },
+          {
+            "min": 0.0,
+            "p25": 0.043478260869565216,
+            "median": 0.07779599041734964,
+            "p75": 0.11204744069912609,
+            "p95": 0.1754991905018888,
+            "max": 0.3333333333333333,
+            "mean": 0.081401500244098,
+            "sd": 0.05915802494247707,
+            "p5": 0.0,
+            "n": 270,
+            "iqr": 0.06856917982956087
+          },
+          {
+            "min": 0.0,
+            "p25": 0.1879222972972973,
+            "median": 0.22871376811594202,
+            "p75": 0.2783812729498164,
+            "p95": 0.36485587583148554,
+            "max": 0.6666666666666666,
+            "mean": 0.2354887950509485,
+            "sd": 0.0874794694516036,
+            "p5": 0.1111111111111111,
+            "n": 270,
+            "iqr": 0.09045897565251909
+          },
+          {
+            "min": 0.5454545454545454,
+            "p25": 0.6363636363636364,
+            "median": 0.6835686777920411,
+            "p75": 0.7253103076092822,
+            "p95": 0.8513524590163933,
+            "max": 1.0,
+            "mean": 0.6938988687681301,
+            "sd": 0.07601533153206635,
+            "p5": 0.6,
+            "n": 270,
+            "iqr": 0.08894667124564581
+          },
+          {
+            "min": 0.0,
+            "p25": 0.05555555555555555,
+            "median": 0.1,
+            "p75": 0.14285714285714285,
+            "p95": 0.215693112467306,
+            "max": 0.38461538461538464,
+            "mean": 0.10419170917293709,
+            "sd": 0.06717633162458615,
+            "p5": 0.0,
+            "n": 270,
+            "iqr": 0.0873015873015873
+          },
+          {
+            "min": 0.0,
+            "p25": 0.13578582434514638,
+            "median": 0.2,
+            "p75": 0.29043778801843323,
+            "p95": 0.39867647058823524,
+            "max": 0.52,
+            "mean": 0.2171241906531472,
+            "sd": 0.10384792108105945,
+            "p5": 0.07535612535612536,
+            "n": 270,
+            "iqr": 0.15465196367328685
+          },
+          {
+            "min": 0.0,
+            "p25": 0.05,
+            "median": 0.08571428571428572,
+            "p75": 0.13023349436392914,
+            "p95": 0.22999999999999976,
+            "max": 0.3333333333333333,
+            "mean": 0.09717370995125292,
+            "sd": 0.06512252813655328,
+            "p5": 0.0,
+            "n": 270,
+            "iqr": 0.08023349436392914
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "B-M04-K2",
+        "original_label": 1,
+        "zh": "路口附近比例偏高型",
+        "en": "Higher intersection vicinity share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 4,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.69389886876813,
+            "city_mean": 0.6102876511714604,
+            "contrast_pp": 8.361121759666956,
+            "smoothed_mean": 0.6713080059943113,
+            "weighted_ratio": 0.6847482364388227,
+            "sample_p5": 0.688264869469563,
+            "sample_p95": 0.6981260321163503
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 5,
+          "other_feature_pp": -1.8645894358888235,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9907407407407407,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    }
+  ],
+  "B-M04-K3": [
+    {
+      "model_id": "B-M04-K3",
+      "original_label": 0,
+      "zh": "路口附近比例偏高、側撞比例偏高型",
+      "en": "Higher intersection vicinity share, Higher side collision share",
+      "support": [
+        {
+          "feature": "intersection_ratio",
+          "raw_equal_village_mean": 0.7185735334192803,
+          "city_equal_village_mean": 0.6102876511714604,
+          "difference_pp": 10.828588224781988,
+          "denominator_weighted_ratio": 0.7037986483337217,
+          "smoothed_mean": 0.689692866008308
+        },
+        {
+          "feature": "side_collision_ratio",
+          "raw_equal_village_mean": 0.23655127915470398,
+          "city_equal_village_mean": 0.19405555683833395,
+          "difference_pp": 4.249572231637003,
+          "denominator_weighted_ratio": 0.23607550687485435,
+          "smoothed_mean": 0.22462007480193252
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.11646533613445378,
+            "median": 0.1543878656554713,
+            "p75": 0.21374458874458874,
+            "p95": 0.31218918918918925,
+            "max": 0.5,
+            "mean": 0.1627924524802226,
+            "sd": 0.08073628347576052,
+            "p5": 0.04931818181818182,
+            "n": 178,
+            "iqr": 0.09727925261013495
+          },
+          {
+            "min": 0.0,
+            "p25": 0.09090909090909091,
+            "median": 0.13333333333333333,
+            "p75": 0.17472826086956522,
+            "p95": 0.24457023060796645,
+            "max": 0.3333333333333333,
+            "mean": 0.13544572058722165,
+            "sd": 0.06164954986734811,
+            "p5": 0.04195652173913043,
+            "n": 178,
+            "iqr": 0.08381916996047431
+          },
+          {
+            "min": 0.0,
+            "p25": 0.0437694099378882,
+            "median": 0.07643622200584227,
+            "p75": 0.1111111111111111,
+            "p95": 0.1518648018648019,
+            "max": 0.24242424242424243,
+            "mean": 0.07673942262144294,
+            "sd": 0.04962746977455296,
+            "p5": 0.0,
+            "n": 178,
+            "iqr": 0.06734170117322291
+          },
+          {
+            "min": 0.0,
+            "p25": 0.18181818181818182,
+            "median": 0.22514812376563528,
+            "p75": 0.27564655172413793,
+            "p95": 0.35811688311688317,
+            "max": 0.5555555555555556,
+            "mean": 0.2290492542618194,
+            "sd": 0.08594349168792256,
+            "p5": 0.1,
+            "n": 178,
+            "iqr": 0.09382836990595611
+          },
+          {
+            "min": 0.5714285714285714,
+            "p25": 0.6666666666666666,
+            "median": 0.7075911208550287,
+            "p75": 0.7593939393939394,
+            "p95": 0.8668269230769231,
+            "max": 1.0,
+            "mean": 0.7185735334192801,
+            "sd": 0.07775502265701087,
+            "p5": 0.6175,
+            "n": 178,
+            "iqr": 0.09272727272727277
+          },
+          {
+            "min": 0.0,
+            "p25": 0.06666666666666667,
+            "median": 0.11594473487677372,
+            "p75": 0.16666666666666666,
+            "p95": 0.22137096774193551,
+            "max": 0.38461538461538464,
+            "mean": 0.11852178164625064,
+            "sd": 0.06889143923639868,
+            "p5": 0.0,
+            "n": 178,
+            "iqr": 0.09999999999999999
+          },
+          {
+            "min": 0.0,
+            "p25": 0.15697247706422018,
+            "median": 0.2222222222222222,
+            "p75": 0.3068561872909699,
+            "p95": 0.4142241379310345,
+            "max": 0.52,
+            "mean": 0.23655127915470406,
+            "sd": 0.10382074605406307,
+            "p5": 0.09775641025641026,
+            "n": 178,
+            "iqr": 0.14988371022674973
+          },
+          {
+            "min": 0.0,
+            "p25": 0.038461538461538464,
+            "median": 0.06666666666666667,
+            "p75": 0.09486607142857142,
+            "p95": 0.1413319238900635,
+            "max": 0.2857142857142857,
+            "mean": 0.06962507947643465,
+            "sd": 0.04595517735030948,
+            "p5": 0.0,
+            "n": 178,
+            "iqr": 0.05640453296703296
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "B-M04-K3",
+        "original_label": 0,
+        "zh": "路口附近比例偏高、側撞比例偏高型",
+        "en": "Higher intersection vicinity share, Higher side collision share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 4,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.7185735334192803,
+            "city_mean": 0.6102876511714604,
+            "contrast_pp": 10.828588224781988,
+            "smoothed_mean": 0.689692866008308,
+            "weighted_ratio": 0.7037986483337217,
+            "sample_p5": 0.7110781621034336,
+            "sample_p95": 0.734051685611177
+          },
+          {
+            "feature_index": 6,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.23655127915470398,
+            "city_mean": 0.19405555683833395,
+            "contrast_pp": 4.249572231637003,
+            "smoothed_mean": 0.22462007480193252,
+            "weighted_ratio": 0.23607550687485435,
+            "sample_p5": 0.2222797161954759,
+            "sample_p95": 0.24504406232606074
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 7,
+          "other_feature_pp": -2.9852100360588136,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9584770114942529,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    },
+    {
+      "model_id": "B-M04-K3",
+      "original_label": 1,
+      "zh": "路口附近比例偏低、追撞比例偏高型",
+      "en": "Lower intersection vicinity share, Higher rear-end share",
+      "support": [
+        {
+          "feature": "intersection_ratio",
+          "raw_equal_village_mean": 0.4697497060707416,
+          "city_equal_village_mean": 0.6102876511714604,
+          "difference_pp": -14.053794510071882,
+          "denominator_weighted_ratio": 0.49481150663339024,
+          "smoothed_mean": 0.5105748953017712
+        },
+        {
+          "feature": "rear_end_ratio",
+          "raw_equal_village_mean": 0.16967983589472324,
+          "city_equal_village_mean": 0.12283760353182538,
+          "difference_pp": 4.684223236289786,
+          "denominator_weighted_ratio": 0.18323919611191383,
+          "smoothed_mean": 0.16242156103849817
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.10380747126436782,
+            "median": 0.14893617021276595,
+            "p75": 0.19332591768631813,
+            "p95": 0.30130434782608695,
+            "max": 0.4444444444444444,
+            "mean": 0.1543104406210148,
+            "sd": 0.08257863217265132,
+            "p5": 0.0,
+            "n": 135,
+            "iqr": 0.08951844642195031
+          },
+          {
+            "min": 0.0,
+            "p25": 0.10380747126436782,
+            "median": 0.14215686274509803,
+            "p75": 0.18917710196779963,
+            "p95": 0.2755244755244755,
+            "max": 0.4,
+            "mean": 0.14404830346674968,
+            "sd": 0.07567909479383977,
+            "p5": 0.0,
+            "n": 135,
+            "iqr": 0.08536963070343181
+          },
+          {
+            "min": 0.0,
+            "p25": 0.0476460578559274,
+            "median": 0.08620689655172414,
+            "p75": 0.1228664550990651,
+            "p95": 0.20873655913978495,
+            "max": 0.42857142857142855,
+            "mean": 0.09254711586268406,
+            "sd": 0.06872202731415378,
+            "p5": 0.0,
+            "n": 135,
+            "iqr": 0.0752203972431377
+          },
+          {
+            "min": 0.0,
+            "p25": 0.1637482900136799,
+            "median": 0.21212121212121213,
+            "p75": 0.26807054488023163,
+            "p95": 0.375,
+            "max": 0.5,
+            "mean": 0.21593230134527935,
+            "sd": 0.0860709497588329,
+            "p5": 0.08972332015810276,
+            "n": 135,
+            "iqr": 0.10432225486655172
+          },
+          {
+            "min": 0.0,
+            "p25": 0.42604166666666665,
+            "median": 0.5,
+            "p75": 0.5400641025641025,
+            "p95": 0.5931253696037847,
+            "max": 0.6363636363636364,
+            "mean": 0.46974970607074135,
+            "sd": 0.10930415481822808,
+            "p5": 0.2392857142857143,
+            "n": 135,
+            "iqr": 0.11402243589743588
+          },
+          {
+            "min": 0.0,
+            "p25": 0.11583184257602863,
+            "median": 0.16666666666666666,
+            "p75": 0.2191310975609756,
+            "p95": 0.3084880636604775,
+            "max": 0.4,
+            "mean": 0.16967983589472327,
+            "sd": 0.08260725668307525,
+            "p5": 0.0,
+            "n": 135,
+            "iqr": 0.10329925498494696
+          },
+          {
+            "min": 0.0,
+            "p25": 0.12632978723404253,
+            "median": 0.17391304347826086,
+            "p75": 0.2305531547104581,
+            "p95": 0.3091346153846154,
+            "max": 0.4,
+            "mean": 0.17387895127961195,
+            "sd": 0.08475905512449025,
+            "p5": 0.0,
+            "n": 135,
+            "iqr": 0.10422336747641556
+          },
+          {
+            "min": 0.0,
+            "p25": 0.04316770186335404,
+            "median": 0.07407407407407407,
+            "p75": 0.10222918843608499,
+            "p95": 0.17628458498023714,
+            "max": 0.2727272727272727,
+            "mean": 0.07715055025766218,
+            "sd": 0.05425370314257014,
+            "p5": 0.0,
+            "n": 135,
+            "iqr": 0.05906148657273095
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "B-M04-K3",
+        "original_label": 1,
+        "zh": "路口附近比例偏低、追撞比例偏高型",
+        "en": "Lower intersection vicinity share, Higher rear-end share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 4,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.4697497060707416,
+            "city_mean": 0.6102876511714604,
+            "contrast_pp": -14.053794510071882,
+            "smoothed_mean": 0.5105748953017712,
+            "weighted_ratio": 0.49481150663339024,
+            "sample_p5": 0.3958902934419565,
+            "sample_p95": 0.4782336705023028
+          },
+          {
+            "feature_index": 5,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.16967983589472324,
+            "city_mean": 0.12283760353182538,
+            "contrast_pp": 4.684223236289786,
+            "smoothed_mean": 0.16242156103849817,
+            "weighted_ratio": 0.18323919611191383,
+            "sample_p5": 0.15296002708274617,
+            "sample_p95": 0.17713280747455368
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 7,
+          "other_feature_pp": -2.23266295793606,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9407126168224299,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    },
+    {
+      "model_id": "B-M04-K3",
+      "original_label": 2,
+      "zh": "人車碰撞代理比例偏高型",
+      "en": "Higher pedestrian collision proxy share",
+      "support": [
+        {
+          "feature": "pedestrian_collision_ratio",
+          "raw_equal_village_mean": 0.15771332569295532,
+          "city_equal_village_mean": 0.09947717983702274,
+          "difference_pp": 5.8236145855932575,
+          "denominator_weighted_ratio": 0.13656233607274,
+          "smoothed_mean": 0.12278564244590189
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.07767722473604827,
+            "median": 0.10810810810810811,
+            "p75": 0.1630280018984338,
+            "p95": 0.25,
+            "max": 0.3333333333333333,
+            "mean": 0.12255619937413366,
+            "sd": 0.06879434731812513,
+            "p5": 0.025441176470588238,
+            "n": 143,
+            "iqr": 0.08535077716238554
+          },
+          {
+            "min": 0.0,
+            "p25": 0.1,
+            "median": 0.14285714285714285,
+            "p75": 0.1846978557504873,
+            "p95": 0.25,
+            "max": 0.35714285714285715,
+            "mean": 0.1421567527190637,
+            "sd": 0.07458993120003123,
+            "p5": 0.0,
+            "n": 143,
+            "iqr": 0.0846978557504873
+          },
+          {
+            "min": 0.0,
+            "p25": 0.04257246376811594,
+            "median": 0.08771929824561403,
+            "p75": 0.12904717853839037,
+            "p95": 0.2119617224880383,
+            "max": 0.3333333333333333,
+            "mean": 0.09342365863548015,
+            "sd": 0.07090265657354118,
+            "p5": 0.0,
+            "n": 143,
+            "iqr": 0.08647471477027444
+          },
+          {
+            "min": 0.0,
+            "p25": 0.18933962264150944,
+            "median": 0.22807017543859648,
+            "p75": 0.28,
+            "p95": 0.4,
+            "max": 0.6666666666666666,
+            "mean": 0.24382938149216493,
+            "sd": 0.0982255145804321,
+            "p5": 0.11153846153846153,
+            "n": 143,
+            "iqr": 0.09066037735849058
+          },
+          {
+            "min": 0.0,
+            "p25": 0.5714285714285714,
+            "median": 0.6111111111111112,
+            "p75": 0.6545092838196287,
+            "p95": 0.7142857142857143,
+            "max": 0.75,
+            "mean": 0.6081739137482798,
+            "sd": 0.08067866882553602,
+            "p5": 0.5,
+            "n": 143,
+            "iqr": 0.0830807123910573
+          },
+          {
+            "min": 0.0,
+            "p25": 0.044466403162055336,
+            "median": 0.08450704225352113,
+            "p75": 0.12096118675066043,
+            "p95": 0.17061403508771933,
+            "max": 0.25,
+            "mean": 0.08398805756428056,
+            "sd": 0.05648526601148927,
+            "p5": 0.0,
+            "n": 143,
+            "iqr": 0.07649478358860509
+          },
+          {
+            "min": 0.0,
+            "p25": 0.09600614439324116,
+            "median": 0.14285714285714285,
+            "p75": 0.21908315565031983,
+            "p95": 0.3326530612244898,
+            "max": 0.4827586206896552,
+            "mean": 0.16020662801395347,
+            "sd": 0.09232389309799519,
+            "p5": 0.0,
+            "n": 143,
+            "iqr": 0.12307701125707866
+          },
+          {
+            "min": 0.0,
+            "p25": 0.10325921413341456,
+            "median": 0.14285714285714285,
+            "p75": 0.19112850619699934,
+            "p95": 0.2780923994038748,
+            "max": 1.0,
+            "mean": 0.15771332569295532,
+            "sd": 0.10132547727967961,
+            "p5": 0.06834038054968287,
+            "n": 143,
+            "iqr": 0.08786929206358478
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "B-M04-K3",
+        "original_label": 2,
+        "zh": "人車碰撞代理比例偏高型",
+        "en": "Higher pedestrian collision proxy share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 7,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.15771332569295532,
+            "city_mean": 0.09947717983702274,
+            "contrast_pp": 5.8236145855932575,
+            "smoothed_mean": 0.12278564244590189,
+            "weighted_ratio": 0.13656233607274,
+            "sample_p5": 0.11805391851478725,
+            "sample_p95": 0.16764259053688788
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 5,
+          "other_feature_pp": -3.8849545967544836,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.9139622387959416,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    }
+  ],
+  "B-M03-K2": [
+    {
+      "model_id": "B-M03-K2",
+      "original_label": 0,
+      "zh": "側撞比例偏高、深夜比例偏低型",
+      "en": "Higher side collision share, Lower late night share",
+      "support": [
+        {
+          "feature": "side_collision_ratio",
+          "raw_equal_village_mean": 0.23887360159162577,
+          "city_equal_village_mean": 0.19405555683833395,
+          "difference_pp": 4.481804475329182,
+          "denominator_weighted_ratio": 0.24088858035404373,
+          "smoothed_mean": 0.22711725012568806
+        },
+        {
+          "feature": "late_night_ratio",
+          "raw_equal_village_mean": 0.05994706401987463,
+          "city_equal_village_mean": 0.08665144967752818,
+          "difference_pp": -2.670438565765355,
+          "denominator_weighted_ratio": 0.06870229007633588,
+          "smoothed_mean": 0.07055918984440591
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.12857142857142856,
+            "median": 0.17,
+            "p75": 0.21951219512195122,
+            "p95": 0.3069330199764981,
+            "max": 0.5,
+            "mean": 0.17474033513849285,
+            "sd": 0.07831167016326862,
+            "p5": 0.05157894736842106,
+            "n": 233,
+            "iqr": 0.09094076655052266
+          },
+          {
+            "min": 0.0,
+            "p25": 0.10869565217391304,
+            "median": 0.14893617021276595,
+            "p75": 0.189873417721519,
+            "p95": 0.25291777188328896,
+            "max": 0.4,
+            "mean": 0.14730948496452814,
+            "sd": 0.06749877966599942,
+            "p5": 0.018750000000000044,
+            "n": 233,
+            "iqr": 0.08117776554760596
+          },
+          {
+            "min": 0.0,
+            "p25": 0.02702702702702703,
+            "median": 0.06060606060606061,
+            "p75": 0.09090909090909091,
+            "p95": 0.12787779596290233,
+            "max": 0.16666666666666666,
+            "mean": 0.05994706401987464,
+            "sd": 0.04216337685582806,
+            "p5": 0.0,
+            "n": 233,
+            "iqr": 0.06388206388206388
+          },
+          {
+            "min": 0.0,
+            "p25": 0.14814814814814814,
+            "median": 0.19230769230769232,
+            "p75": 0.23333333333333334,
+            "p95": 0.3161616161616161,
+            "max": 0.4166666666666667,
+            "mean": 0.19103246413097297,
+            "sd": 0.07363400173954926,
+            "p5": 0.08695652173913043,
+            "n": 233,
+            "iqr": 0.0851851851851852
+          },
+          {
+            "min": 0.0,
+            "p25": 0.5675675675675675,
+            "median": 0.6415094339622641,
+            "p75": 0.7142857142857143,
+            "p95": 0.8528571428571426,
+            "max": 1.0,
+            "mean": 0.6360071474410701,
+            "sd": 0.13302258134897707,
+            "p5": 0.44313725490196076,
+            "n": 233,
+            "iqr": 0.14671814671814676
+          },
+          {
+            "min": 0.0,
+            "p25": 0.06451612903225806,
+            "median": 0.12727272727272726,
+            "p75": 0.17647058823529413,
+            "p95": 0.25,
+            "max": 0.4,
+            "mean": 0.1268802431446095,
+            "sd": 0.07829897217197408,
+            "p5": 0.0,
+            "n": 233,
+            "iqr": 0.11195445920303607
+          },
+          {
+            "min": 0.0,
+            "p25": 0.1724137931034483,
+            "median": 0.23684210526315788,
+            "p75": 0.30303030303030304,
+            "p95": 0.4,
+            "max": 0.52,
+            "mean": 0.23887360159162568,
+            "sd": 0.09858719151644992,
+            "p5": 0.09350649350649351,
+            "n": 233,
+            "iqr": 0.13061650992685475
+          },
+          {
+            "min": 0.0,
+            "p25": 0.041666666666666664,
+            "median": 0.07627118644067797,
+            "p75": 0.10714285714285714,
+            "p95": 0.1953846153846152,
+            "max": 0.3333333333333333,
+            "mean": 0.08049094659424595,
+            "sd": 0.05908160076790074,
+            "p5": 0.0,
+            "n": 233,
+            "iqr": 0.06547619047619047
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "B-M03-K2",
+        "original_label": 0,
+        "zh": "側撞比例偏高、深夜比例偏低型",
+        "en": "Higher side collision share, Lower late night share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 6,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.23887360159162577,
+            "city_mean": 0.19405555683833395,
+            "contrast_pp": 4.481804475329182,
+            "smoothed_mean": 0.22711725012568806,
+            "weighted_ratio": 0.24088858035404373,
+            "sample_p5": 0.2131221335742515,
+            "sample_p95": 0.24737155343290787
+          },
+          {
+            "feature_index": 2,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.05994706401987463,
+            "city_mean": 0.08665144967752818,
+            "contrast_pp": -2.670438565765355,
+            "smoothed_mean": 0.07055918984440591,
+            "weighted_ratio": 0.06870229007633588,
+            "sample_p5": 0.05788678162514519,
+            "sample_p95": 0.07494619158932594
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 3,
+          "other_feature_pp": -3.8768477740948324,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.73836312494329,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    },
+    {
+      "model_id": "B-M03-K2",
+      "original_label": 1,
+      "zh": "側撞比例偏低、深夜比例偏高型",
+      "en": "Lower side collision share, Higher late night share",
+      "support": [
+        {
+          "feature": "side_collision_ratio",
+          "raw_equal_village_mean": 0.14722773429341487,
+          "city_equal_village_mean": 0.19405555683833395,
+          "difference_pp": -4.682782254491907,
+          "denominator_weighted_ratio": 0.15765158806544755,
+          "smoothed_mean": 0.16953949049968284
+        },
+        {
+          "feature": "late_night_ratio",
+          "raw_equal_village_mean": 0.11455334141848449,
+          "city_equal_village_mean": 0.08665144967752818,
+          "difference_pp": 2.790189174095631,
+          "denominator_weighted_ratio": 0.12124711316397228,
+          "smoothed_mean": 0.11079031899042224
+        }
+      ],
+      "counter_evidence": {
+        "raw_within_group_distributions": [
+          {
+            "min": 0.0,
+            "p25": 0.07619738751814223,
+            "median": 0.10666666666666667,
+            "p75": 0.15752710592160135,
+            "p95": 0.23991304347826084,
+            "max": 0.4117647058823529,
+            "mean": 0.11937221725806678,
+            "sd": 0.07052915517419532,
+            "p5": 0.0,
+            "n": 223,
+            "iqr": 0.08132971840345912
+          },
+          {
+            "min": 0.0,
+            "p25": 0.08819370802403675,
+            "median": 0.13095238095238096,
+            "p75": 0.17022132796780684,
+            "p95": 0.25,
+            "max": 0.38461538461538464,
+            "mean": 0.13256127746469826,
+            "sd": 0.07212940267422001,
+            "p5": 0.0,
+            "n": 223,
+            "iqr": 0.08202761994377009
+          },
+          {
+            "min": 0.0,
+            "p25": 0.07453703703703704,
+            "median": 0.10810810810810811,
+            "p75": 0.15151515151515152,
+            "p95": 0.2391304347826087,
+            "max": 0.42857142857142855,
+            "mean": 0.11455334141848457,
+            "sd": 0.06907266727323762,
+            "p5": 0.0,
+            "n": 223,
+            "iqr": 0.07697811447811448
+          },
+          {
+            "min": 0.0,
+            "p25": 0.21739130434782608,
+            "median": 0.25925925925925924,
+            "p75": 0.3076923076923077,
+            "p95": 0.41058823529411737,
+            "max": 0.6666666666666666,
+            "mean": 0.2703079163725536,
+            "sd": 0.08879413741989338,
+            "p5": 0.16155473294553147,
+            "n": 223,
+            "iqr": 0.09030100334448163
+          },
+          {
+            "min": 0.0,
+            "p25": 0.51027445460943,
+            "median": 0.6,
+            "p75": 0.6767378464334393,
+            "p95": 0.7705010585744531,
+            "max": 0.8571428571428571,
+            "mean": 0.583414814261958,
+            "sd": 0.13303715131930496,
+            "p5": 0.3540106951871658,
+            "n": 223,
+            "iqr": 0.16646339182400927
+          },
+          {
+            "min": 0.0,
+            "p25": 0.07142857142857142,
+            "median": 0.11016949152542373,
+            "p75": 0.16019061583577712,
+            "p95": 0.26058906030855533,
+            "max": 0.38461538461538464,
+            "mean": 0.11861367963147243,
+            "sd": 0.07631032894555666,
+            "p5": 0.0,
+            "n": 223,
+            "iqr": 0.0887620444072057
+          },
+          {
+            "min": 0.0,
+            "p25": 0.1,
+            "median": 0.14285714285714285,
+            "p75": 0.18922305764411027,
+            "p95": 0.28247282608695645,
+            "max": 0.42857142857142855,
+            "mean": 0.1472277342934148,
+            "sd": 0.07967248584958934,
+            "p5": 0.0,
+            "n": 223,
+            "iqr": 0.08922305764411026
+          },
+          {
+            "min": 0.0,
+            "p25": 0.06976744186046512,
+            "median": 0.10526315789473684,
+            "p75": 0.15713507625272333,
+            "p95": 0.24255528255528241,
+            "max": 1.0,
+            "mean": 0.11931481367364603,
+            "sd": 0.09385247216104241,
+            "p5": 0.0,
+            "n": 223,
+            "iqr": 0.08736763439225821
+          }
+        ],
+        "limitations": "Feature directions are relative summaries with overlapping villages; weighting/scaling sensitivity and source count uncertainty remain."
+      },
+      "limitations": "自然離散群組未證明；非個人風險／因果；輪廓與成員穩健性分開，原始群標籤保持。",
+      "status": "pending_student_approval",
+      "source_original_naming": {
+        "model_id": "B-M03-K2",
+        "original_label": 1,
+        "zh": "側撞比例偏低、深夜比例偏高型",
+        "en": "Lower side collision share, Higher late night share",
+        "status": "provisional_pending_student_review",
+        "support": [
+          {
+            "feature_index": 6,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.14722773429341487,
+            "city_mean": 0.19405555683833395,
+            "contrast_pp": -4.682782254491907,
+            "smoothed_mean": 0.16953949049968284,
+            "weighted_ratio": 0.15765158806544755,
+            "sample_p5": 0.14066855893269475,
+            "sample_p95": 0.1796181685063429
+          },
+          {
+            "feature_index": 2,
+            "named_feature": true,
+            "raw_equal_village_mean": 0.11455334141848449,
+            "city_mean": 0.08665144967752818,
+            "contrast_pp": 2.790189174095631,
+            "smoothed_mean": 0.11079031899042224,
+            "weighted_ratio": 0.12124711316397228,
+            "sample_p5": 0.09594025294881181,
+            "sample_p95": 0.12186790842633499
+          }
+        ],
+        "counter_evidence": {
+          "other_feature_index": 3,
+          "other_feature_pp": 4.050697450063232,
+          "ward_ari_model_scope": "check candidate interpretation summary",
+          "jaccard_median": 0.7380952380952381,
+          "neutral_label_reason": null
+        },
+        "limitations": "Names summarize Dataset A observations only. They describe relative proportions and preserve original IDs."
+      }
+    }
+  ]
+}

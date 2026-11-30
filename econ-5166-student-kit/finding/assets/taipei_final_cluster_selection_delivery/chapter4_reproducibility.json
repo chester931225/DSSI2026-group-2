@@ -1,0 +1,78 @@
+{
+  "status": "passed",
+  "models": [
+    {
+      "model_id": "A-M03-K3",
+      "verified": true,
+      "sizes": [
+        161,
+        132,
+        163
+      ],
+      "feature_order": true,
+      "immutable_centers_labels": true,
+      "fit_calls": 0
+    },
+    {
+      "model_id": "A-M04-K2",
+      "verified": true,
+      "sizes": [
+        177,
+        279
+      ],
+      "feature_order": true,
+      "immutable_centers_labels": true,
+      "fit_calls": 0
+    },
+    {
+      "model_id": "B-M04-K2",
+      "verified": true,
+      "sizes": [
+        186,
+        270
+      ],
+      "feature_order": true,
+      "immutable_centers_labels": true,
+      "fit_calls": 0
+    },
+    {
+      "model_id": "B-M04-K3",
+      "verified": true,
+      "sizes": [
+        178,
+        135,
+        143
+      ],
+      "feature_order": true,
+      "immutable_centers_labels": true,
+      "fit_calls": 0
+    },
+    {
+      "model_id": "B-M03-K2",
+      "verified": true,
+      "sizes": [
+        233,
+        223
+      ],
+      "feature_order": true,
+      "immutable_centers_labels": true,
+      "fit_calls": 0
+    }
+  ],
+  "profile_groups_verified": 12,
+  "pooled_rows": 456,
+  "annual_rows": 1368,
+  "invalid_2025": 3,
+  "source_quality_columns_verified": 56,
+  "method_family_columns_verified": true,
+  "model_centers_and_labels_unchanged": true,
+  "external_registry_metadata_exact": true,
+  "names_and_findings_pending": true,
+  "protected_prior_files": 680,
+  "fixed_sources": 312,
+  "negative_permission_tests": 5,
+  "fit_calls": 0,
+  "independently_verified_historical_original_label_comparisons": 1510,
+  "fixed_geography_456_and_area": true,
+  "scope": "Independent numerators/denominators, fixed transformations, centers, labels, profiles, margins, block variance, annual source/metrics, registry metadata; no external-value analysis."
+}

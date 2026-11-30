@@ -1,0 +1,227 @@
+{
+  "unit": "4.7",
+  "execution_authorized": false,
+  "local_technical_ready": true,
+  "validation_pending": false,
+  "route_A_main_candidate": "A-M03-K3",
+  "route_A_comparison": "A-M04-K2",
+  "route_B_frozen_priority": "B-M04-K2",
+  "route_B_comparators": [
+    "B-M04-K3",
+    "B-M03-K2"
+  ],
+  "frozen_decision_sha256": "487c25a2ef14a039666fde8e57b23965c3fe3275bcc95db181935f9d6c84ada6",
+  "candidate_suggestions": "Recommend retaining Pooled M03 K3 as conditional descriptive primary candidate, M04 K2 as explicit location-oriented comparison; formal model choice awaits 4.7.",
+  "limitations": [
+    "No same-model temporal validation of Pooled M03 K3; do not borrow B-M04 K2 result.",
+    "Stop using affected Ward_sub aligned summaries.",
+    "No Chapter5 external comparison until separate authorization.",
+    "Finding02 still pending student adoption; names provisional; no professor or whole-team approval inferred."
+  ],
+  "chapter5_suggestion": "Use eventually frozen TrackA labels with quality flags; M03 K3/M04 K2 candidates serve different research purposes. DatasetB/C unused in Unit4.6.",
+  "models": {
+    "B-M04-K2": {
+      "matrix_key": "B:S0:2024:M04:fit",
+      "matrix_sha256": "8572aaef078400ed56d50dcad910ea9692200642cf0296dfb09db972d52155ce",
+      "parameter_id": "6b59a6b16847c28187e6f8f14a938f1cc48a549926868c34d32673ee6a5dcef9",
+      "k": 2,
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ]
+    },
+    "B-M04-K3": {
+      "matrix_key": "B:S0:2024:M04:fit",
+      "matrix_sha256": "8572aaef078400ed56d50dcad910ea9692200642cf0296dfb09db972d52155ce",
+      "parameter_id": "6b59a6b16847c28187e6f8f14a938f1cc48a549926868c34d32673ee6a5dcef9",
+      "k": 3,
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ]
+    },
+    "B-M03-K2": {
+      "matrix_key": "B:S0:2024:M03:fit",
+      "matrix_sha256": "423c344c5f541e6d841d73a9d9b200ca59a944200331407f9acf253e8578b8b8",
+      "parameter_id": "29d7cf0a9129e175ae23e5bcd1fd50f8fd9bdd98e3ae4e8314d9a50f35ad7f03",
+      "k": 2,
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ]
+    }
+  },
+  "required_evidence": [
+    "Unit4.2 internal",
+    "Unit4.3 unrestricted fixed Kmeans stability",
+    "Unit4.4 profiles and provisional names",
+    "Unit4.5 sensitivity and historical scope notice",
+    "Unit4.6 paired annual membership, dynamic/fixed profiles, thresholds and S1"
+  ],
+  "human_unit46_review": "pending",
+  "qualified_research_conclusion": "Location-oriented dynamic profiles persist, while annual village membership is temporally sensitive. This is not time validation of Pooled M03 K3.",
+  "route_A_model_fingerprints": {
+    "A-M03-K3": {
+      "matrix_key": "A:S0:Pooled:M03:fit",
+      "matrix_sha256": "21af862e0b186353895025b79a2a4bcbe50d5714792c05ad66916a1e90e59589",
+      "parameter_id": "669961ee657d6d217767825473449ebf3d1dbc7b9ed4ebd7a9e51932ba0ab7f1",
+      "k": 3,
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ]
+    },
+    "A-M04-K2": {
+      "matrix_key": "A:S0:Pooled:M04:fit",
+      "matrix_sha256": "7163eb212012cf4e55c02a00d742ef0df7c976136544f1344eba14a9ef42e5c5",
+      "parameter_id": "21f0d54d0a88adbf52934d1df15191e7777384618e2a082f95fc9e02eb6076d3",
+      "k": 2,
+      "feature_order": [
+        "morning_peak_ratio",
+        "evening_peak_ratio",
+        "late_night_ratio",
+        "weekend_ratio",
+        "intersection_ratio",
+        "rear_end_ratio",
+        "side_collision_ratio",
+        "pedestrian_collision_ratio"
+      ]
+    }
+  },
+  "provisional_names": {
+    "A-M03-K3": [
+      {
+        "original_label": 0,
+        "zh": "側撞比例偏高、深夜比例偏低型",
+        "en": "Higher side collision share, Lower late night share",
+        "status": "provisional_pending_student_review"
+      },
+      {
+        "original_label": 1,
+        "zh": "追撞比例偏高、路口附近比例偏低型",
+        "en": "Higher rear-end share, Lower intersection vicinity share",
+        "status": "provisional_pending_student_review"
+      },
+      {
+        "original_label": 2,
+        "zh": "追撞比例偏低、週末比例偏高型",
+        "en": "Lower rear-end share, Higher weekend share",
+        "status": "provisional_pending_student_review"
+      }
+    ],
+    "A-M04-K2": [
+      {
+        "original_label": 0,
+        "zh": "路口附近比例偏低型",
+        "en": "Lower intersection vicinity share",
+        "status": "provisional_pending_student_review"
+      },
+      {
+        "original_label": 1,
+        "zh": "路口附近比例偏高型",
+        "en": "Higher intersection vicinity share",
+        "status": "provisional_pending_student_review"
+      }
+    ],
+    "B-M04-K2": [
+      {
+        "original_label": 0,
+        "zh": "路口附近比例偏低型",
+        "en": "Lower intersection vicinity share",
+        "status": "provisional_pending_student_review"
+      },
+      {
+        "original_label": 1,
+        "zh": "路口附近比例偏高型",
+        "en": "Higher intersection vicinity share",
+        "status": "provisional_pending_student_review"
+      }
+    ],
+    "B-M04-K3": [
+      {
+        "original_label": 0,
+        "zh": "路口附近比例偏高、側撞比例偏高型",
+        "en": "Higher intersection vicinity share, Higher side collision share",
+        "status": "provisional_pending_student_review"
+      },
+      {
+        "original_label": 1,
+        "zh": "路口附近比例偏低、追撞比例偏高型",
+        "en": "Lower intersection vicinity share, Higher rear-end share",
+        "status": "provisional_pending_student_review"
+      },
+      {
+        "original_label": 2,
+        "zh": "人車碰撞代理比例偏高型",
+        "en": "Higher pedestrian collision proxy share",
+        "status": "provisional_pending_student_review"
+      }
+    ],
+    "B-M03-K2": [
+      {
+        "original_label": 0,
+        "zh": "側撞比例偏高、深夜比例偏低型",
+        "en": "Higher side collision share, Lower late night share",
+        "status": "provisional_pending_student_review"
+      },
+      {
+        "original_label": 1,
+        "zh": "側撞比例偏低、深夜比例偏高型",
+        "en": "Lower side collision share, Higher late night share",
+        "status": "provisional_pending_student_review"
+      }
+    ]
+  },
+  "provisional_names_source": {
+    "path": "finding/assets/taipei_cluster_profiling_interpretation/cluster_naming_proposals.json",
+    "sha256": "948689d646dbb2164771e91973fe9e0bf4d99fea1a83b6218e77e35031fdfa8b"
+  },
+  "finding02_temporal_evidence": {
+    "path": "finding/assets/taipei_cross_year_temporal_stability/research_finding_02_temporal_addendum.json",
+    "sha256": "0aaedb5074a01e92357ab3986a3b8a0b231813ab3ddef7966c6074d15690f446"
+  },
+  "historical_Ward_notice": {
+    "path": "finding/assets/taipei_preprocessing_spatial_sensitivity/unit43_ward_alignment_scope_notice.json",
+    "sha256": "14e9b673707d46682d79e9835aa2cff2134ec16e70b1b4f0fea7f8de281237e6",
+    "restriction": "maintained"
+  },
+  "verified_versions": {
+    "frozen_2024_decision_sha256": "487c25a2ef14a039666fde8e57b23965c3fe3275bcc95db181935f9d6c84ada6",
+    "frozen_2024_decision_canonical": "cfe24b4399e4679af22edc52d71db70196a326acd4a47921fc40aa4c86074328",
+    "unit45_manifest_sha256": "3781fa880c84ab098cd2f16e41a00442e02130633dee3b1868994094a686aea1"
+  },
+  "unit46_evidence": {
+    "temporal_membership_metrics.json": "ed142d7df3f45ddccf3fb40093be49f51142b9600fc530ee7fecb5cabed34e6e",
+    "cluster_transition_matrices.json": "3929560d0eab419393f6269795d7aab3d34b6600621d34ccf22cb58da08fe36a",
+    "annual_cluster_profiles.json": "c6beb8ce02870be3b06ea888cf6b04d97c84ed841a9d605f16cf63772a876f75",
+    "fixed_cohort_profiles.json": "5c8c225844432c330d46743b9733fa8ee22fe37b1afbe34e3072ca947dd3f824",
+    "temporal_distance_diagnostics.json": "32b5e5d08851df00183e0e60ece68734dd1fa5b32befb7dac4f4a5c2fc077a2c",
+    "temporal_threshold_sensitivity.json": "9088f2a39730ebbb03a33bf39e1209fe7ce25f088bfe590e313ac98c185bb6b4",
+    "temporal_spatial_sensitivity.json": "2f935f8390a00bbc2a3d050296b389f93a24013f35e8c45f94072314b7dbf751",
+    "temporal_reproducibility.json": "33f6286d5defb512b4a5a7f5c1adb879a3573fad8a56a6c2c7d37a494b2995eb"
+  }
+}

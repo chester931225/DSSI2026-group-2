@@ -1,0 +1,320 @@
+{
+  "unit": "4.7",
+  "criteria": [
+    {
+      "criterion": 1,
+      "requirement": "Unit 4.7 學生授權完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "unit47_student_approval、Protocol1.0-4.7、5項負向拒絕；外部模型核准另存False。"
+    },
+    {
+      "criterion": 2,
+      "requirement": "執行閘門及負向測試通過。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "unit47_student_approval、Protocol1.0-4.7、5項負向拒絕；外部模型核准另存False。"
+    },
+    {
+      "criterion": 3,
+      "requirement": "方案 C 研究架構維持。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "312固定來源逐項hash及Chapter2既有validator五項；原架構2.0、Chapter3與4.1–4.6版本保持。"
+    },
+    {
+      "criterion": 4,
+      "requirement": "Chapter 2 正式資料版本一致。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "312固定來源逐項hash及Chapter2既有validator五項；原架構2.0、Chapter3與4.1–4.6版本保持。"
+    },
+    {
+      "criterion": 5,
+      "requirement": "Chapter 3 固定成果版本一致。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "312固定來源逐項hash及Chapter2既有validator五項；原架構2.0、Chapter3與4.1–4.6版本保持。"
+    },
+    {
+      "criterion": 6,
+      "requirement": "Unit 4.1–4.6 固定成果版本一致。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "312固定來源逐項hash及Chapter2既有validator五項；原架構2.0、Chapter3與4.1–4.6版本保持。"
+    },
+    {
+      "criterion": 7,
+      "requirement": "Chapter 4 完整研究證據索引完成。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "chapter4_evidence_inventory與1510原標籤比較；歷史受影響對齊摘要排除，Ward full單獨核驗。"
+    },
+    {
+      "criterion": 8,
+      "requirement": "歷史 Ward 使用限制正確。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "chapter4_evidence_inventory與1510原標籤比較；歷史受影響對齊摘要排除，Ward full單獨核驗。"
+    },
+    {
+      "criterion": 9,
+      "requirement": "研究定位為特定期間描述性分類。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "final_cluster_selection_decision明定特定期間描述目的、十候選階層及五交付模型。"
+    },
+    {
+      "criterion": 10,
+      "requirement": "最終候選模型階層完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "final_cluster_selection_decision明定特定期間描述目的、十候選階層及五交付模型。"
+    },
+    {
+      "criterion": 11,
+      "requirement": "內部品質證據完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 12,
+      "requirement": "初始化及重抽樣證據完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 13,
+      "requirement": "跨演算法限制完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 14,
+      "requirement": "事故輪廓及解釋性完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 15,
+      "requirement": "方法敏感度完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 16,
+      "requirement": "年度穩健性證據完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 17,
+      "requirement": "成員與輪廓穩健性明確區分。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 18,
+      "requirement": "Route A／B 研究目的正確區分。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "candidate_model_evidence逐模型含內部／init／fixed／Ward full／輪廓／方法／年度；RouteA時間未評估，禁止替代數值。"
+    },
+    {
+      "criterion": 19,
+      "requirement": "最終選模建議具有透明依據。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "九項M03選模理由／反證、M04對照定位；原2024決策hash未改，B/C僅metadata。"
+    },
+    {
+      "criterion": 20,
+      "requirement": "M03 K=3 支持及反對證據完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "九項M03選模理由／反證、M04對照定位；原2024決策hash未改，B/C僅metadata。"
+    },
+    {
+      "criterion": 21,
+      "requirement": "M04 K=2 對照研究定位正確。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "九項M03選模理由／反證、M04對照定位；原2024決策hash未改，B/C僅metadata。"
+    },
+    {
+      "criterion": 22,
+      "requirement": "2024-only 優先決策未修改。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "九項M03選模理由／反證、M04對照定位；原2024決策hash未改，B/C僅metadata。"
+    },
+    {
+      "criterion": 23,
+      "requirement": "未借用其他模型年度證據。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "九項M03選模理由／反證、M04對照定位；原2024決策hash未改，B/C僅metadata。"
+    },
+    {
+      "criterion": 24,
+      "requirement": "未使用 B、C 數值選模。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "九項M03選模理由／反證、M04對照定位；原2024決策hash未改，B/C僅metadata。"
+    },
+    {
+      "criterion": 25,
+      "requirement": "凍結模型 Registry 完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "五模型Registry原參數／center／labels及456 Pooled、1368年度；公館里三NA由獨立程序核對。"
+    },
+    {
+      "criterion": 26,
+      "requirement": "群中心及原始標籤未修改。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "五模型Registry原參數／center／labels及456 Pooled、1368年度；公館里三NA由獨立程序核對。"
+    },
+    {
+      "criterion": 27,
+      "requirement": "Pooled 完整 456 里資料交付。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "五模型Registry原參數／center／labels及456 Pooled、1368年度；公館里三NA由獨立程序核對。"
+    },
+    {
+      "criterion": 28,
+      "requirement": "年度群組資料交付完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "五模型Registry原參數／center／labels及456 Pooled、1368年度；公館里三NA由獨立程序核對。"
+    },
+    {
+      "criterion": 29,
+      "requirement": "2025 公館里 NA 保留。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "五模型Registry原參數／center／labels及456 Pooled、1368年度；公館里三NA由獨立程序核對。"
+    },
+    {
+      "criterion": 30,
+      "requirement": "群組命名具有數值依據。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "12群raw／分子分母／weighted／smooth／inverse及名稱支持逐項核對；56來源品質、逐家族方法診斷與可靠性保留。"
+    },
+    {
+      "criterion": 31,
+      "requirement": "主要事故輪廓正確。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "12群raw／分子分母／weighted／smooth／inverse及名稱支持逐項核對；56來源品質、逐家族方法診斷與可靠性保留。"
+    },
+    {
+      "criterion": 32,
+      "requirement": "等里及事故加權摘要明確區分。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "12群raw／分子分母／weighted／smooth／inverse及名稱支持逐項核對；56來源品質、逐家族方法診斷與可靠性保留。"
+    },
+    {
+      "criterion": 33,
+      "requirement": "群組可靠性資訊完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "12群raw／分子分母／weighted／smooth／inverse及名稱支持逐項核對；56來源品質、逐家族方法診斷與可靠性保留。"
+    },
+    {
+      "criterion": 34,
+      "requirement": "正式地圖使用原標籤。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "六新圖及五既有圖固定hash；GIS一對一456／12區／3826，原標籤及面積核對。"
+    },
+    {
+      "criterion": 35,
+      "requirement": "Research Finding 01 維持原核准版本。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Finding01原hash與核准保留；Finding02新修訂及Finding03候選並列反證，RQ1–RQ7不重編號。"
+    },
+    {
+      "criterion": 36,
+      "requirement": "Research Finding 02 修訂草案完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Finding01原hash與核准保留；Finding02新修訂及Finding03候選並列反證，RQ1–RQ7不重編號。"
+    },
+    {
+      "criterion": 37,
+      "requirement": "Research Finding 03 具證據，或說明不建立原因。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Finding01原hash與核准保留；Finding02新修訂及Finding03候選並列反證，RQ1–RQ7不重編號。"
+    },
+    {
+      "criterion": 38,
+      "requirement": "RQ 證據對照完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Finding01原hash與核准保留；Finding02新修訂及Finding03候選並列反證，RQ1–RQ7不重編號。"
+    },
+    {
+      "criterion": 39,
+      "requirement": "Chapter 5 Dataset B 契約完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "chapter5_external_comparison_contract逐欄與Registry定義／角色／單位相同；無B/C數值統計，TrackB未執行。"
+    },
+    {
+      "criterion": 40,
+      "requirement": "Chapter 5 Dataset C 契約完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "chapter5_external_comparison_contract逐欄與Registry定義／角色／單位相同；無B/C數值統計，TrackB未執行。"
+    },
+    {
+      "criterion": 41,
+      "requirement": "Chapter 5 統計研究規劃完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "chapter5_external_comparison_contract逐欄與Registry定義／角色／單位相同；無B/C數值統計，TrackB未執行。"
+    },
+    {
+      "criterion": 42,
+      "requirement": "Track A／B 研究隔離正確。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "chapter5_external_comparison_contract逐欄與Registry定義／角色／單位相同；無B/C數值統計，TrackB未執行。"
+    },
+    {
+      "criterion": 43,
+      "requirement": "Chapter 4 Final Review 完整。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Final Review、獨立五模型／12群／1510歷史比較、乾淨kernel8格11圖零錯誤；model fit calls=0。"
+    },
+    {
+      "criterion": 44,
+      "requirement": "獨立驗證通過。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Final Review、獨立五模型／12群／1510歷史比較、乾淨kernel8格11圖零錯誤；model fit calls=0。"
+    },
+    {
+      "criterion": 45,
+      "requirement": "Notebook 乾淨 kernel 執行完成。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Final Review、獨立五模型／12群／1510歷史比較、乾淨kernel8格11圖零錯誤；model fit calls=0。"
+    },
+    {
+      "criterion": 46,
+      "requirement": "本單元 model fit calls 為 0。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "Final Review、獨立五模型／12群／1510歷史比較、乾淨kernel8格11圖零錯誤；model fit calls=0。"
+    },
+    {
+      "criterion": 47,
+      "requirement": "PROJECT.md 正確更新。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "PROJECT最小更新，680舊檔（除PROJECT）hash保持；HEAD／快取不變，暫存區空。"
+    },
+    {
+      "criterion": 48,
+      "requirement": "前序成果受保護。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "PROJECT最小更新，680舊檔（除PROJECT）hash保持；HEAD／快取不變，暫存區空。"
+    },
+    {
+      "criterion": 49,
+      "requirement": "未執行 Git 寫入。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "PROJECT最小更新，680舊檔（除PROJECT）hash保持；HEAD／快取不變，暫存區空。"
+    },
+    {
+      "criterion": 50,
+      "requirement": "Chapter 4 最終人工核准仍待確認。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "最終模型／命名／Finding02、03核准False；Chapter5執行False，九項決策Pending；停止Final Review。"
+    },
+    {
+      "criterion": 51,
+      "requirement": "Chapter 5 執行授權為 False。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "最終模型／命名／Finding02、03核准False；Chapter5執行False，九項決策Pending；停止Final Review。"
+    },
+    {
+      "criterion": 52,
+      "requirement": "本單元完成後正確停止。",
+      "status": "通過（本地技術／範圍）",
+      "evidence": "最終模型／命名／Finding02、03核准False；Chapter5執行False，九項決策Pending；停止Final Review。"
+    }
+  ],
+  "technical_passed": 52,
+  "human_final_approval": false,
+  "interpretation": "不代表研究假說證實、自然群存在或取得人工核准；技術就緒與實際研究限制分開。"
+}
