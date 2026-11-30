@@ -1,0 +1,2562 @@
+{
+  "protocol_version": "1.0",
+  "approval_status": "pending_student_approval",
+  "approval_evidence": null,
+  "execution_authorization": null,
+  "research_question": "臺北市行政里交通事故組成分群，D 原版描述性／關聯設計",
+  "scope": "future plan, no fitted model",
+  "inputs": {
+    "data/processed/taipei_final_analytical_annual.csv": "b2a6e14d945555b1fa3c4f01d7eadbe38cda4b537cd4327fb16e368fa29d74e6",
+    "data/processed/taipei_final_analytical_pooled.csv": "ce31390a3af8d941e93b0f150f377f01772b7d748aa75756ef66c8d55a4022e2",
+    "data/processed/taipei_final_analytical_annual_schema.json": "06c3979a676d6124a4fa2db8d7e0cea8129ccec1211947d15750408ee952d8ca",
+    "data/processed/taipei_final_analytical_pooled_schema.json": "471c04ca171adc5d49e2a2647460b9d3e896acb1a5088ccccb86bfe5ea95227e",
+    "data/processed/taipei_feature_registry.json": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c",
+    "finding/taipei_analytical_dataset_audit.ipynb": "0ae8afb2a3dc248d0b5eeea4fb417cce9033a4a99b5069e40a942ae07993aaad",
+    "finding/taipei_analytical_dataset_audit_support.py": "bf44251d292b54dcbcf462c481b556a9b9eb7741fdf0b1e294a80eaac215a1d9",
+    "finding/assets/taipei_analytical_dataset_audit/audit_tables.json": "14a5e2a99e1a6c436665c00c1095cd098da1aa98573fee6e3ff2bc74044eaedb",
+    "finding/taipei_univariate_distribution_analysis.ipynb": "a30117809094b2e03209fe834a08b21f30d5c60edf0ddf7be9969162a635ff22",
+    "finding/taipei_univariate_distribution_support.py": "b4b3dfd0d8407427183f88b8d0008d02c28d60169c87c1d626138bde5f627f71",
+    "finding/assets/taipei_univariate_distribution_analysis/distribution_tables.json": "c31f8dd0cd57362032ca1ca0663bdcfb697dc58152339d43c8453c91a592f225",
+    "finding/taipei_feature_dependence_analysis.ipynb": "42f9cc803ef8d733070b95d7f29abe6b2524d5f19592cb777d9d186bcbda75fd",
+    "finding/taipei_feature_dependence_support.py": "daafeae3c46621a18dfb11661e0d244ba2225c55d8414ae4ff93c9bf72a66319",
+    "finding/assets/taipei_feature_dependence_analysis/dependence_tables.json": "97045714928036a165ccf3bee60e6e627dafed403c6c3be746759e5f60f41dd4",
+    "finding/taipei_spatial_heterogeneity_analysis.ipynb": "18cee91349a2a956f235368030f04266be1d106139b9d14d385cb9cd04c3bdda",
+    "finding/taipei_spatial_heterogeneity_support.py": "1158f77290f3306043a5fdac017ee4e16746462779789b537f3d95f830383141",
+    "finding/taipei_spatial_heterogeneity_plots.py": "d00358caadbce2b62cee5baf36e8329f15d48e48131e928a6bb394615a96c312",
+    "finding/assets/taipei_spatial_heterogeneity_analysis/spatial_tables.json": "1823bddf9ef96e38cd98bd5461434750a6b63622ccbbaa5cd87de1fa602a8825",
+    "finding/assets/taipei_spatial_heterogeneity_analysis/spatial_weights.json": "67423c50a985ab476ae11331f46ffe21a7c468ee7788c0d6c55fef9dacbbf927",
+    "finding/taipei_low_count_proportion_estimation.ipynb": "c1f9ed6e8c84d4a3c03a22c11863d8b187b10ba957201eab58e98497f340c694",
+    "finding/taipei_low_count_proportion_support.py": "3d63861a7dd1d353c6cdfe044c5782cc5ab94fa901663d74df4e7f7de6649cd5",
+    "finding/taipei_low_count_proportion_plots.py": "444523adc146fd5924e0a863c5e447caf52a011e3888c052068defac71265f39",
+    "finding/assets/taipei_low_count_proportion_estimation/candidate_proportion_estimates.csv.gz": "95d427e5ec7683eedc00e0d89f13eee288683304b4166b6e0c5d1a2aed349dcf",
+    "finding/assets/taipei_low_count_proportion_estimation/candidate_prior_parameters.json": "367e046d8c5a4cf5ec7a8af76518cff73f505f8d593bf0536d396b9adb413182",
+    "finding/assets/taipei_low_count_proportion_estimation/proportion_estimation_tables.json": "a821a82fd8970fd890116a4e13902c85afe9084a376a602a5b797ae513bdad76",
+    "finding/taipei_preprocessing_candidate_selection.ipynb": "7210322d98c85277d5868321b040802fe9ce22e65ef0edf0650384d8fb5aa41a",
+    "finding/taipei_preprocessing_candidate_support.py": "e8ab91313eef34c2600c0e4530de9e2a3f38c01d3d10d92588af4f66224f9e70",
+    "finding/taipei_preprocessing_candidate_plots.py": "afd6b1ec2b8a700734c41e17cc25a1d1cbedb580531d8dd2a2284649f6a3273b",
+    "finding/assets/taipei_preprocessing_candidate_selection/candidate_feature_matrices.csv.gz": "064c61d309f1f21fc7642017885114aa4b6ba54dadfd76b5ca5d64e7a2ec880a",
+    "finding/assets/taipei_preprocessing_candidate_selection/candidate_sample_eligibility.csv": "329e0def610e077e9814877e812488ac465824e6e29d8422db0185a39a0aad56",
+    "finding/assets/taipei_preprocessing_candidate_selection/candidate_preprocessing_parameters.json": "39f64a9e641522d6c5a23b7c6b62b6cb2d3f992f51b23f184b0d7947de70fb53",
+    "finding/assets/taipei_preprocessing_candidate_selection/candidate_pipeline_registry.json": "ce90ffe0db8c92c1795ad40dbfe37614b11849279afff7efbe1eefda2c1a0298",
+    "finding/assets/taipei_preprocessing_candidate_selection/preprocessing_diagnostics.json": "cb2dec73909b563ee97f2e3fd4bcbf390c22ccca4eedd6269029d2f1fe270d07",
+    "finding/assets/taipei_preprocessing_candidate_selection/route_b_2024_frozen_pipeline.json": "255776ea972b4bd1ec1285813ee4a6c196b56deaf53d4fc0ef616073237da3f5",
+    "data/raw/G97_A_CAVLGE_P.shp": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+    "data/raw/G97_A_CAVLGE_P.shx": "ab7bc5e63229f676d3580b68e98db59b91a2d327c74ca23b0000ca1c568d414e",
+    "data/raw/G97_A_CAVLGE_P.dbf": "2f43f92e84279a45b2512cf453e9b72f706d1ad1402665c946b1a354f75d8577",
+    "data/raw/G97_A_CAVLGE_P.prj": "8dac7d82ea889063f9eaa7df408fcaeb7307d32831ea973b6534d0139a4523c5",
+    "data/raw/G97_A_CAVLGE_P.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "data/processed/taipei_village_base.csv": "db0a225df3568ddb2a47eab1e1d28843e1594dec37956c57eea926e444968209",
+    "data/processed/village_crosswalk.csv": "dd9e762419c302cf5b4bb19daad2673d7d54d0bb750204e7e33ecbf1a9983f69"
+  },
+  "feature_sets": {
+    "A1": [
+      "morning_peak_ratio",
+      "evening_peak_ratio",
+      "late_night_ratio",
+      "weekend_ratio",
+      "intersection_ratio",
+      "rear_end_ratio",
+      "side_collision_ratio",
+      "pedestrian_collision_ratio"
+    ],
+    "A2": [
+      "morning_peak_ratio",
+      "evening_peak_ratio",
+      "late_night_ratio",
+      "weekend_ratio",
+      "intersection_ratio",
+      "rear_end_ratio",
+      "side_collision_ratio",
+      "pedestrian_collision_ratio",
+      "multi_injury_ratio"
+    ],
+    "A1-strict": [
+      "morning_peak_ratio",
+      "evening_peak_ratio",
+      "late_night_ratio",
+      "weekend_ratio",
+      "strict_intersection_ratio",
+      "rear_end_ratio",
+      "side_collision_ratio",
+      "pedestrian_collision_ratio"
+    ],
+    "A2-strict": [
+      "morning_peak_ratio",
+      "evening_peak_ratio",
+      "late_night_ratio",
+      "weekend_ratio",
+      "strict_intersection_ratio",
+      "rear_end_ratio",
+      "side_collision_ratio",
+      "pedestrian_collision_ratio",
+      "multi_injury_ratio"
+    ]
+  },
+  "primary_features": "A1；A2 必要敏感度，嚴格路口可替代。",
+  "estimate_candidates": [
+    "compatible",
+    "raw",
+    "eb",
+    "city5",
+    "city10",
+    "city20"
+  ],
+  "threshold_candidates": [
+    0,
+    5,
+    10
+  ],
+  "scale_candidates": [
+    "standard",
+    "none",
+    "robust"
+  ],
+  "weights": [
+    "feature",
+    "block"
+  ],
+  "pca": "診斷；8–9 維主候選；二維圖示可另規劃",
+  "hierarchy": [
+    {
+      "matrix_key": "A:S0:Pooled:M01:fit",
+      "route": "A",
+      "candidate_id": "M01",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 2,
+      "role": "必要比較",
+      "purpose": "原比例原尺度基準",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "9866d60c000c66adb32dd123c1830b8a8e9b5930e288b301968df04b08527a4e"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M02:fit",
+      "route": "A",
+      "candidate_id": "M02",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 2,
+      "role": "必要比較",
+      "purpose": "原比例標準化基準",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "bd2711f88defd780f53ca70014aafb85e6cce2870ab01f83fb8aba630d323ec8"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03:fit",
+      "route": "A",
+      "candidate_id": "M03",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 1,
+      "role": "主要",
+      "purpose": "主候選：相容平滑與特徵等權",
+      "requires_full_K_search": true,
+      "only_after_primary_K": false,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "21af862e0b186353895025b79a2a4bcbe50d5714792c05ad66916a1e90e59589"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M04:fit",
+      "route": "A",
+      "candidate_id": "M04",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 1,
+      "role": "主要",
+      "purpose": "主候選：相容平滑與區塊等權",
+      "requires_full_K_search": true,
+      "only_after_primary_K": false,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "7163eb212012cf4e55c02a00d742ef0df7c976136544f1344eba14a9ef42e5c5"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M05:fit",
+      "route": "A",
+      "candidate_id": "M05",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "Robust／Standard 尺度敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "334a0e5a93132deb37192d7476b5f01ed3b79b4dc64eefda1c6a002a91767662"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M06:fit",
+      "route": "A",
+      "candidate_id": "M06",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "EB 比例估計敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "fa8cb8bc0c483714c834f0497d89418719aff6eb7479f17e3d9f10d5c8302420"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M07:fit",
+      "route": "A",
+      "candidate_id": "M07",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "多人受傷特徵敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "00ff8379fffbb8bd8325abe7e69137a89dcc0df3b5ed9736ffd433e02aca57f6"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M08:fit",
+      "route": "A",
+      "candidate_id": "M08",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "A2 區塊等權敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "400530063c0cdc6bd0a8753f994c10c260ec648ca33a0d804c453703b6e15609"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M09:fit",
+      "route": "A",
+      "candidate_id": "M09",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "點位較窄的路口定義",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "4ced0a1867c2ed875714a9dd5337db54b08cad6c91b9d04b316961a830387fdf"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M10:fit",
+      "route": "A",
+      "candidate_id": "M10",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "平滑比例的原尺度基準",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "58ee6f0892a93ae5582cbf683a96479ae1f2d5379d1e04b3a88d9830c503af65"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03-T5:fit",
+      "route": "A",
+      "candidate_id": "M03-T5",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "191f3d18f1d69d9a073e2b28d2d63d6451e67cccb62fe8f280aeec8fee4caead"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03-T10:fit",
+      "route": "A",
+      "candidate_id": "M03-T10",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "48e95d6c4fb946d4fe9916bee70dc7b74db5039065886d2bca95a302982c6288"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M04-T5:fit",
+      "route": "A",
+      "candidate_id": "M04-T5",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "5a790a0ef09a84911a0c6537bd24dfa00776c9a8a88cd944dd602fd4fbf550c1"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M04-T10:fit",
+      "route": "A",
+      "candidate_id": "M04-T10",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "00114d37d28290de43396fea8d16d25040e5275a9ffabece000df7462b320dbd"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03-Fixed5:fit",
+      "route": "A",
+      "candidate_id": "M03-Fixed5",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "固定全市中心強度的單因素比較",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "4fd5211348039602eecb58a6e1cdedd1e78b2dd810ac48298452ab85f4d89c62"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03-Fixed10:fit",
+      "route": "A",
+      "candidate_id": "M03-Fixed10",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "固定全市中心強度的單因素比較",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "2cd95bee91d6347e6c131977d4de949270647968763389c6fcf9a6d936e1acb8"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03-Fixed20:fit",
+      "route": "A",
+      "candidate_id": "M03-Fixed20",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "固定全市中心強度的單因素比較",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "7235db31bb9dfa8c333c19f7a0ebbdecd8c572652031d03dedc25012a9bbda1e"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M07-Strict:fit",
+      "route": "A",
+      "candidate_id": "M07-Strict",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "在保留多人受傷下替代路口定義",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "09ddb4b78003467930d8b59c4385de502c6aeaaa8ca4883d862d0cd358528509"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03-T5:fixed_T0",
+      "route": "A",
+      "candidate_id": "M03-T5",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "22ad9fb11a90a75090f2892e8e057b061232c30d8cedafae807655771eb1d202"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M03-T10:fixed_T0",
+      "route": "A",
+      "candidate_id": "M03-T10",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "28186e1a1d44bcf939d70c9aa2c4dd33ba0099753fb1782b7d8426e804c799ff"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M04-T5:fixed_T0",
+      "route": "A",
+      "candidate_id": "M04-T5",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "ee57dff84055c5d7e4a1670c6d096a8f0a248faed8f682accdc9ba65eb4ba147"
+    },
+    {
+      "matrix_key": "A:S0:Pooled:M04-T10:fixed_T0",
+      "route": "A",
+      "candidate_id": "M04-T10",
+      "specification": "S0",
+      "period": "Pooled",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "6e7eb714e494b373c21b62e33a1429ac21940bf28ac666e79a570243e5865203"
+    },
+    {
+      "matrix_key": "B:S0:2024:M01:fit",
+      "route": "B",
+      "candidate_id": "M01",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 2,
+      "role": "必要比較",
+      "purpose": "原比例原尺度基準",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "1e020749676c0b11414722011401fe2d6afc1e0984c2d01b41d5d075842b97b2"
+    },
+    {
+      "matrix_key": "B:S0:2024:M02:fit",
+      "route": "B",
+      "candidate_id": "M02",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 2,
+      "role": "必要比較",
+      "purpose": "原比例標準化基準",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "b10fe2f13c24228daecb3f4e12cf1d56775dd111623fed3aabfe6d76b7cc6e8c"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03:fit",
+      "route": "B",
+      "candidate_id": "M03",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 1,
+      "role": "主要",
+      "purpose": "主候選：相容平滑與特徵等權",
+      "requires_full_K_search": true,
+      "only_after_primary_K": false,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "423c344c5f541e6d841d73a9d9b200ca59a944200331407f9acf253e8578b8b8"
+    },
+    {
+      "matrix_key": "B:S0:2024:M04:fit",
+      "route": "B",
+      "candidate_id": "M04",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 1,
+      "role": "主要",
+      "purpose": "主候選：相容平滑與區塊等權",
+      "requires_full_K_search": true,
+      "only_after_primary_K": false,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "8572aaef078400ed56d50dcad910ea9692200642cf0296dfb09db972d52155ce"
+    },
+    {
+      "matrix_key": "B:S0:2024:M05:fit",
+      "route": "B",
+      "candidate_id": "M05",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "Robust／Standard 尺度敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "443839eb11a598120a3a497cc991e8c9fa82d481835f95562f290eb05ded570f"
+    },
+    {
+      "matrix_key": "B:S0:2024:M06:fit",
+      "route": "B",
+      "candidate_id": "M06",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "EB 比例估計敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "308f5688ee252de3f8187314a34bd68a9190fd13825f11df37a25e89d9786afc"
+    },
+    {
+      "matrix_key": "B:S0:2024:M07:fit",
+      "route": "B",
+      "candidate_id": "M07",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "多人受傷特徵敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "1454339c4470d4f2ac70f12e74c8ae70ce1217cdd035e20f7390483ac9963ce2"
+    },
+    {
+      "matrix_key": "B:S0:2024:M08:fit",
+      "route": "B",
+      "candidate_id": "M08",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "A2 區塊等權敏感度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "f94971b6e5d5a482a0af541fad943dbb9d8c1a288ef12cfbb0ec4a9beb8d00ca"
+    },
+    {
+      "matrix_key": "B:S0:2024:M09:fit",
+      "route": "B",
+      "candidate_id": "M09",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "點位較窄的路口定義",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "bbd9d5c3a1c596754ed36d71509522207424ab073bddc7a49519248b8c6e4671"
+    },
+    {
+      "matrix_key": "B:S0:2024:M10:fit",
+      "route": "B",
+      "candidate_id": "M10",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "平滑比例的原尺度基準",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "59a53a9e6fbf458f0bd6db62e28970d75fac8460f5ea6099470ad8bf85de62b4"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03-T5:fit",
+      "route": "B",
+      "candidate_id": "M03-T5",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "8849f639992e33c581a561796ee2cfb5731ec8d9343c0696c021721c72429b35"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03-T10:fit",
+      "route": "B",
+      "candidate_id": "M03-T10",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "b565262827ea4519010aec3310edb7e0548b2beb82f54134bb4ed9f37cd3faeb"
+    },
+    {
+      "matrix_key": "B:S0:2024:M04-T5:fit",
+      "route": "B",
+      "candidate_id": "M04-T5",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "ba860e0d4ed0d7b497d4b7f3f26dec898a09ef4951fb0112bc2c0f5279089047"
+    },
+    {
+      "matrix_key": "B:S0:2024:M04-T10:fit",
+      "route": "B",
+      "candidate_id": "M04-T10",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始分母資格與對應樣本重新擬合尺度",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "a9c9c30aabe96b2400f355ef22b9a6f0769f191d91bba96c1b419209394a5e4d"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03-Fixed5:fit",
+      "route": "B",
+      "candidate_id": "M03-Fixed5",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "固定全市中心強度的單因素比較",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "fc8c9ffefc43af5c450b4a542c5890a9fa4e24e02325a0b0e02ef554ced3d820"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03-Fixed10:fit",
+      "route": "B",
+      "candidate_id": "M03-Fixed10",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "固定全市中心強度的單因素比較",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "97b818902e70db6d334995c1863267f4242ce4701760e1c6c1a31d1ac8404cbf"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03-Fixed20:fit",
+      "route": "B",
+      "candidate_id": "M03-Fixed20",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "固定全市中心強度的單因素比較",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "ad23d4e9b86f2faa96c50174f4c71a5b1a2fb96152d17b941bf346608423d258"
+    },
+    {
+      "matrix_key": "B:S0:2024:M07-Strict:fit",
+      "route": "B",
+      "candidate_id": "M07-Strict",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fit",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "在保留多人受傷下替代路口定義",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "cc9eb263cf1a507259cf0abc3a15a9728224f1e76e1ce7ed03d20417fb2f8320"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03-T5:fixed_T0",
+      "route": "B",
+      "candidate_id": "M03-T5",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "2c10111b597cc82a743c721cdbcfdb20eb95e5448f5fb8dd2a6ba0d5d98705d8"
+    },
+    {
+      "matrix_key": "B:S0:2024:M03-T10:fixed_T0",
+      "route": "B",
+      "candidate_id": "M03-T10",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "c12bbe253f18f6ec07cec6da83b510db53a314c9ad6fe75a1532117a18637def"
+    },
+    {
+      "matrix_key": "B:S0:2024:M04-T5:fixed_T0",
+      "route": "B",
+      "candidate_id": "M04-T5",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "f0a797377b1e1bdd7693e489ec12197a3ba1e3483b0c06624e8a5a75a9c89041"
+    },
+    {
+      "matrix_key": "B:S0:2024:M04-T10:fixed_T0",
+      "route": "B",
+      "candidate_id": "M04-T10",
+      "specification": "S0",
+      "period": "2024",
+      "variant": "fixed_T0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "原始 T0 前處理參數保持固定，限制至保留里；對照重擬",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": false,
+      "sha256": "201d877de63dd097e650c4d45315d79a6ae7c5603f61e58851a96ddef372adac"
+    },
+    {
+      "matrix_key": "B:S0:2025:M01:frozen_2024",
+      "route": "B",
+      "candidate_id": "M01",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 2,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "fcff3ac3da80175a3ed64489a6aabb588be674fc2933a78d944c6d876277ee2a"
+    },
+    {
+      "matrix_key": "B:S0:2025:M02:frozen_2024",
+      "route": "B",
+      "candidate_id": "M02",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 2,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "2aeb6d21419560cd3b745d9f5b64425e80412c33b976249d3e789a5099dd112d"
+    },
+    {
+      "matrix_key": "B:S0:2025:M03:frozen_2024",
+      "route": "B",
+      "candidate_id": "M03",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 1,
+      "role": "固定模型應用",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "7081c4e067d10fe1766cf6057785fc3eabda62a2ec822b3e008fa7c023331aad"
+    },
+    {
+      "matrix_key": "B:S0:2025:M04:frozen_2024",
+      "route": "B",
+      "candidate_id": "M04",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 1,
+      "role": "固定模型應用",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "b78eca41773e65a03c01d76f16b1914ff35594b5b9619f3d4ce1f2f7113344e5"
+    },
+    {
+      "matrix_key": "B:S0:2025:M05:frozen_2024",
+      "route": "B",
+      "candidate_id": "M05",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "8335b1c550f950b0bc7b07d5ea552f5687660cf3e947c1cdc03850c914145b43"
+    },
+    {
+      "matrix_key": "B:S0:2025:M06:frozen_2024",
+      "route": "B",
+      "candidate_id": "M06",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "111c8cdbedbb10a7d4ffdc1797b22431c966ccb5d2fa907d881bce5336fcb67f"
+    },
+    {
+      "matrix_key": "B:S0:2025:M07:frozen_2024",
+      "route": "B",
+      "candidate_id": "M07",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "76b166a08d1bcd79980003abf5a6c9939ba1336d5bd06a8583066952bf487911"
+    },
+    {
+      "matrix_key": "B:S0:2025:M08:frozen_2024",
+      "route": "B",
+      "candidate_id": "M08",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "031e2bb87f2ce13b5f962dd61a08f4aba87eb11663bf24dd10f127f94a251fab"
+    },
+    {
+      "matrix_key": "B:S0:2025:M09:frozen_2024",
+      "route": "B",
+      "candidate_id": "M09",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 3,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "0b8d808d1b7b97a7c0d830ae2bb7a19135a53a24ee87ff68e58ade497f30fd78"
+    },
+    {
+      "matrix_key": "B:S0:2025:M10:frozen_2024",
+      "route": "B",
+      "candidate_id": "M10",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "1973f7f0d2271c455ad3c4826dcb81243e4f86fa080274b003f6e6f75525147b"
+    },
+    {
+      "matrix_key": "B:S0:2025:M03-T5:frozen_2024",
+      "route": "B",
+      "candidate_id": "M03-T5",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "8da948fe5e66964b9d84551ea8655278be53a7a632d059ac1b8c750850fe3895"
+    },
+    {
+      "matrix_key": "B:S0:2025:M03-T10:frozen_2024",
+      "route": "B",
+      "candidate_id": "M03-T10",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "7f750e3b329698507273bcfc0dd060920e87ae15509005ec829080a1a704df0c"
+    },
+    {
+      "matrix_key": "B:S0:2025:M04-T5:frozen_2024",
+      "route": "B",
+      "candidate_id": "M04-T5",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "2734a8599bc2fb7e8b8f6bee9a46ede28833a7f93de6c82ccff216b27e99d825"
+    },
+    {
+      "matrix_key": "B:S0:2025:M04-T10:frozen_2024",
+      "route": "B",
+      "candidate_id": "M04-T10",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "f176fd95fae111409177d459b9f37bde983aa7f9a371bf2d651779fcd81d75f4"
+    },
+    {
+      "matrix_key": "B:S0:2025:M03-Fixed5:frozen_2024",
+      "route": "B",
+      "candidate_id": "M03-Fixed5",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "573064d1fe4af9376d5b6b336a437d849cd23a77b857f3c979de70ad17fda179"
+    },
+    {
+      "matrix_key": "B:S0:2025:M03-Fixed10:frozen_2024",
+      "route": "B",
+      "candidate_id": "M03-Fixed10",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "9970362d7a27eb4602c63d29d7bed02b5a5841d6427f0c41d4618734e8572463"
+    },
+    {
+      "matrix_key": "B:S0:2025:M03-Fixed20:frozen_2024",
+      "route": "B",
+      "candidate_id": "M03-Fixed20",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "7ff0fb405a42fcd87dbfad3c25cc83b7cf616fdd4db3d55b972453b9ab104bef"
+    },
+    {
+      "matrix_key": "B:S0:2025:M07-Strict:frozen_2024",
+      "route": "B",
+      "candidate_id": "M07-Strict",
+      "specification": "S0",
+      "period": "2025",
+      "variant": "frozen_2024",
+      "tier": 5,
+      "role": "補充情境",
+      "purpose": "僅適用獲選 2024 模型的對應年度轉換",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "ae05f9135f92b440aff35da9c35f517d0baa885710176d56d23b7e1edc386152"
+    },
+    {
+      "matrix_key": "A:S1:Pooled:M02:fixed_S0",
+      "route": "A",
+      "candidate_id": "M02",
+      "specification": "S1",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "cd83b9fc714eacdd42bee4c59dd4d32b66cae5ef358087d649c1a349108cac71"
+    },
+    {
+      "matrix_key": "A:S1:Pooled:M02:refit_spec",
+      "route": "A",
+      "candidate_id": "M02",
+      "specification": "S1",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "d7fee2cb13b642837983ac548234b13f20197cfb25d67ba06b048dd936770bea"
+    },
+    {
+      "matrix_key": "A:S1:Pooled:M03:fixed_S0",
+      "route": "A",
+      "candidate_id": "M03",
+      "specification": "S1",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "588c7f847db39b4d7b8434310f970d7aee4d9a1c4ebc0aed1a96fa4d066b99aa"
+    },
+    {
+      "matrix_key": "A:S1:Pooled:M03:refit_spec",
+      "route": "A",
+      "candidate_id": "M03",
+      "specification": "S1",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "b81da1eadb138de5ce71cbdb2f16aa8ece8dd2312388deddae19e8515744cb1f"
+    },
+    {
+      "matrix_key": "A:S1:Pooled:M04:fixed_S0",
+      "route": "A",
+      "candidate_id": "M04",
+      "specification": "S1",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "b90ff3237f38de348beb4a921ba2150d91a76115dc79dca24ce61e02c94ddae4"
+    },
+    {
+      "matrix_key": "A:S1:Pooled:M04:refit_spec",
+      "route": "A",
+      "candidate_id": "M04",
+      "specification": "S1",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "必要比較",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "2e11e59494de282e6e602d689bf00a02bd517be8c1728bbca1f6feae115c3c25"
+    },
+    {
+      "matrix_key": "A:S2:Pooled:M02:fixed_S0",
+      "route": "A",
+      "candidate_id": "M02",
+      "specification": "S2",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "d81a1907c0103d356ea6095a87baa03582cf6a4ceabefa7653c2ab2dd7584c98"
+    },
+    {
+      "matrix_key": "A:S2:Pooled:M02:refit_spec",
+      "route": "A",
+      "candidate_id": "M02",
+      "specification": "S2",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "2f931a360217e48674d7f2bbb1b200b1fda53c337e36300d83fd906be6e43659"
+    },
+    {
+      "matrix_key": "A:S2:Pooled:M03:fixed_S0",
+      "route": "A",
+      "candidate_id": "M03",
+      "specification": "S2",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "0d79342e7a0c33003292a96d97748558ded8777bfb14d10deed4cafbcd9b06e1"
+    },
+    {
+      "matrix_key": "A:S2:Pooled:M03:refit_spec",
+      "route": "A",
+      "candidate_id": "M03",
+      "specification": "S2",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "4b078bde5fe3579fad9fe1d6398bb371b0f9a3406a0515226faa1fcdf97c85c9"
+    },
+    {
+      "matrix_key": "A:S2:Pooled:M04:fixed_S0",
+      "route": "A",
+      "candidate_id": "M04",
+      "specification": "S2",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "7a7d9a4ad064e14d28fe3b86c33d1909c64c57a9340422b7575268405f120253"
+    },
+    {
+      "matrix_key": "A:S2:Pooled:M04:refit_spec",
+      "route": "A",
+      "candidate_id": "M04",
+      "specification": "S2",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "36073175b311d2a6bbf7d1f62fc4e84e845f9cca2432bdbe1b8ff4f1be9c2d56"
+    },
+    {
+      "matrix_key": "A:S3:Pooled:M02:fixed_S0",
+      "route": "A",
+      "candidate_id": "M02",
+      "specification": "S3",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "32b4ed0f9ee2a52692c7f92c1a4ad1848444404dd73470bf7d06ef83c23a123c"
+    },
+    {
+      "matrix_key": "A:S3:Pooled:M02:refit_spec",
+      "route": "A",
+      "candidate_id": "M02",
+      "specification": "S3",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "ff46945a72638fe48609b1dfdc2b68af16540e213ec26719490888651f4b7314"
+    },
+    {
+      "matrix_key": "A:S3:Pooled:M03:fixed_S0",
+      "route": "A",
+      "candidate_id": "M03",
+      "specification": "S3",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "3d57246eef47bb2ed6ae8b99419e3a8ae46046cf7740459d267ca852be56c00e"
+    },
+    {
+      "matrix_key": "A:S3:Pooled:M03:refit_spec",
+      "route": "A",
+      "candidate_id": "M03",
+      "specification": "S3",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "4ae0bc2d3f7e870830e5551b41bfa4d951012bd03c291fbcbb9dab8b7c93d437"
+    },
+    {
+      "matrix_key": "A:S3:Pooled:M04:fixed_S0",
+      "route": "A",
+      "candidate_id": "M04",
+      "specification": "S3",
+      "period": "Pooled",
+      "variant": "fixed_S0",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料套用固定 S0 先驗、尺度、權重及後續群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": true,
+      "refit_sensitivity": false,
+      "sha256": "320c15d0e395785b1b14a5462ec4ed1508706308984559632310a6c9026e7139"
+    },
+    {
+      "matrix_key": "A:S3:Pooled:M04:refit_spec",
+      "route": "A",
+      "candidate_id": "M04",
+      "specification": "S3",
+      "period": "Pooled",
+      "variant": "refit_spec",
+      "tier": 4,
+      "role": "補充情境",
+      "purpose": "替代配對資料以其原估計、Scaler 及日後重擬群中心",
+      "requires_full_K_search": false,
+      "only_after_primary_K": true,
+      "fixed_model_application": false,
+      "refit_sensitivity": true,
+      "sha256": "e17bd256409cd115b862ba91146051cf55c83dd6c8517031d2cb0355335dc70d"
+    }
+  ],
+  "routes": {
+    "A": {
+      "period": "Pooled",
+      "fit_specification": "S0",
+      "candidate_primary": [
+        "A:S0:Pooled:M03:fit",
+        "A:S0:Pooled:M04:fit"
+      ],
+      "basis": [
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M01:fit",
+          "after": "A:S0:Pooled:M02:fit",
+          "spearman": 0.9109116201529132,
+          "pearson": 0.9098785539662805,
+          "common_n": 456,
+          "reason": "標準化",
+          "nn5": 0.6412280701754386
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M02:fit",
+          "after": "A:S0:Pooled:M03:fit",
+          "spearman": 0.8869354772620033,
+          "pearson": 0.8260457287005062,
+          "common_n": 456,
+          "reason": "比例平滑",
+          "nn5": 0.805701754385965
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M03:fit",
+          "after": "A:S0:Pooled:M04:fit",
+          "spearman": 0.913150408560836,
+          "pearson": 0.9047001044605448,
+          "common_n": 456,
+          "reason": "區塊權重",
+          "nn5": 0.7219298245614035
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M03:fit",
+          "after": "A:S0:Pooled:M05:fit",
+          "spearman": 0.9974692661174491,
+          "pearson": 0.997471994102428,
+          "common_n": 456,
+          "reason": "尺度估計",
+          "nn5": 0.9342105263157895
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M03:fit",
+          "after": "A:S0:Pooled:M06:fit",
+          "spearman": 0.766668359676241,
+          "pearson": 0.7680431764551121,
+          "common_n": 456,
+          "reason": "EB",
+          "nn5": 0.6271929824561403
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M03:fit",
+          "after": "A:S0:Pooled:M07:fit",
+          "spearman": 0.9436181043859002,
+          "pearson": 0.9512119802750701,
+          "common_n": 456,
+          "reason": "加入多人受傷",
+          "nn5": 0.619298245614035
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M07:fit",
+          "after": "A:S0:Pooled:M08:fit",
+          "spearman": 0.8821549015807431,
+          "pearson": 0.8820663872910952,
+          "common_n": 456,
+          "reason": "A2 區塊權重",
+          "nn5": 0.625438596491228
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M03:fit",
+          "after": "A:S0:Pooled:M09:fit",
+          "spearman": 0.9629033197692067,
+          "pearson": 0.9685500723089175,
+          "common_n": 456,
+          "reason": "路口定義",
+          "nn5": 0.6517543859649124
+        },
+        {
+          "route": "A",
+          "before": "A:S0:Pooled:M03:fit",
+          "after": "A:S0:Pooled:M10:fit",
+          "spearman": 0.8735279088254145,
+          "pearson": 0.8631346233685253,
+          "common_n": 456,
+          "reason": "平滑比例的標準化",
+          "nn5": 0.6447368421052632
+        }
+      ],
+      "workflow": [
+        "載入固定 A 矩陣",
+        "限量 K 搜尋",
+        "並列內部評估、穩定性及輪廓",
+        "必要基準與敏感度",
+        "保存群組或無穩定群組證據",
+        "確定 A 之後才給 Chapter 5"
+      ],
+      "population": "S0 Pooled T0 456 里，M03/M04 八欄"
+    },
+    "B": {
+      "period": "2024",
+      "fit_specification": "S0",
+      "candidate_primary": [
+        "B:S0:2024:M03:fit",
+        "B:S0:2024:M04:fit"
+      ],
+      "basis": [
+        {
+          "route": "B",
+          "before": "B:S0:2024:M01:fit",
+          "after": "B:S0:2024:M02:fit",
+          "spearman": 0.9476026765810234,
+          "pearson": 0.9558945684468987,
+          "common_n": 456,
+          "reason": "標準化",
+          "nn5": 0.6885964912280702
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M02:fit",
+          "after": "B:S0:2024:M03:fit",
+          "spearman": 0.7591422286944861,
+          "pearson": 0.6283015762607814,
+          "common_n": 456,
+          "reason": "比例平滑",
+          "nn5": 0.7021929824561404
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M03:fit",
+          "after": "B:S0:2024:M04:fit",
+          "spearman": 0.9098902209649563,
+          "pearson": 0.8953236231960987,
+          "common_n": 456,
+          "reason": "區塊權重",
+          "nn5": 0.7105263157894737
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M03:fit",
+          "after": "B:S0:2024:M05:fit",
+          "spearman": 0.9991113388862558,
+          "pearson": 0.9990595512994751,
+          "common_n": 456,
+          "reason": "尺度估計",
+          "nn5": 0.9644736842105264
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M03:fit",
+          "after": "B:S0:2024:M06:fit",
+          "spearman": 0.7488915322733196,
+          "pearson": 0.7341207530584467,
+          "common_n": 456,
+          "reason": "EB",
+          "nn5": 0.5929824561403508
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M03:fit",
+          "after": "B:S0:2024:M07:fit",
+          "spearman": 0.9476610050382588,
+          "pearson": 0.9542983894226096,
+          "common_n": 456,
+          "reason": "加入多人受傷",
+          "nn5": 0.630701754385965
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M07:fit",
+          "after": "B:S0:2024:M08:fit",
+          "spearman": 0.8791738357773442,
+          "pearson": 0.8764606037659783,
+          "common_n": 456,
+          "reason": "A2 區塊權重",
+          "nn5": 0.6311403508771929
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M03:fit",
+          "after": "B:S0:2024:M09:fit",
+          "spearman": 0.9522012469289329,
+          "pearson": 0.9578874084234642,
+          "common_n": 456,
+          "reason": "路口定義",
+          "nn5": 0.6175438596491228
+        },
+        {
+          "route": "B",
+          "before": "B:S0:2024:M03:fit",
+          "after": "B:S0:2024:M10:fit",
+          "spearman": 0.8966946580739538,
+          "pearson": 0.8886698232458812,
+          "common_n": 456,
+          "reason": "平滑比例的標準化",
+          "nn5": 0.6605263157894736
+        }
+      ],
+      "method_evidence_sha256": "b61587f74f8b4edb42d05d8ec7b8dbccf3333eb9184712060077329efeacbf70",
+      "frozen_path": "finding/assets/taipei_preprocessing_candidate_selection/route_b_2024_frozen_pipeline.json",
+      "frozen_sha256": "255776ea972b4bd1ec1285813ee4a6c196b56deaf53d4fc0ef616073237da3f5",
+      "workflow": [
+        "唯讀核對 2024 凍結契約及候選",
+        "僅 2024 搜尋和決定 K、參數及候選",
+        "固定群中心、模型決策、前處理與 SHA",
+        "才讀 2025 對應候選",
+        "固定 K-means 中心最近距離指派，原標籤",
+        "只對共同里比較轉移；另報資格變動"
+      ],
+      "forbidden": [
+        "使用 Pooled 的 K 或排序回饋",
+        "2025 改先驗、尺度、特徵、權重、K、模型與中心",
+        "把 2025 當作完全盲測"
+      ],
+      "held_out": "觀測後的時間外群組指派",
+      "qualification": [
+        {
+          "candidate_id": "M03",
+          "n2024": 456,
+          "n2025": 455,
+          "common": 455,
+          "only2024": [
+            "6301100044"
+          ],
+          "only2025": [],
+          "neither": []
+        },
+        {
+          "candidate_id": "M03-T5",
+          "n2024": 445,
+          "n2025": 451,
+          "common": 445,
+          "only2024": [],
+          "only2025": [
+            "6300100031",
+            "6300700035",
+            "6300900019",
+            "6301100011",
+            "6301200031",
+            "6301200032"
+          ],
+          "neither": [
+            "6300300037",
+            "6301100044",
+            "6301100048",
+            "6301100050",
+            "6301200041"
+          ]
+        },
+        {
+          "candidate_id": "M03-T10",
+          "n2024": 432,
+          "n2025": 433,
+          "common": 422,
+          "only2024": [
+            "6300300023",
+            "6300700029",
+            "6300700034",
+            "6300800002",
+            "6300800011",
+            "6300800015",
+            "6300800020",
+            "6301000015",
+            "6301000025",
+            "6301000035"
+          ],
+          "only2025": [
+            "6300100013",
+            "6300200021",
+            "6300700013",
+            "6300900013",
+            "6301100039",
+            "6301100047",
+            "6301200026",
+            "6301200028",
+            "6301200030",
+            "6301200031",
+            "6301200039"
+          ],
+          "neither": [
+            "6300100031",
+            "6300300037",
+            "6300700023",
+            "6300700035",
+            "6300900014",
+            "6300900019",
+            "6301000033",
+            "6301100011",
+            "6301100044",
+            "6301100048",
+            "6301100050",
+            "6301200032",
+            "6301200041"
+          ]
+        }
+      ]
+    }
+  },
+  "units": [
+    {
+      "unit": "4.1",
+      "title": "Clustering Model Design & Baseline",
+      "objective": "固定主候選模型與基準",
+      "inputs": "簽核 protocol、Unit 3.6 主矩陣",
+      "methods": "等里權 K-means++ 及既定搜尋規劃",
+      "outputs": "執行契約、版本、種子與基準",
+      "acceptance": "矩陣/權重/輸入指紋吻合",
+      "dependency": "Chapter 3 核准；另行授權開始",
+      "restrictions": "先處理主候選與基準"
+    },
+    {
+      "unit": "4.2",
+      "title": "K Selection & Cluster Validation",
+      "objective": "比較有限 K 品質與規模",
+      "inputs": "4.1 成果；各路線自己的訓練資料",
+      "methods": "inertia/elbow、silhouette、CH、DB、規模",
+      "outputs": "指標與分群輪廓比較表",
+      "acceptance": "多標準、列出失敗及無穩定分群的可能",
+      "dependency": "4.1",
+      "restrictions": "B 限 2024；K1 不算多群指標"
+    },
+    {
+      "unit": "4.3",
+      "title": "Cluster Stability & Algorithm Comparison",
+      "objective": "檢查起點、子樣本及算法",
+      "inputs": "4.1–4.2 的短名單",
+      "methods": "多起點、固定矩陣子抽樣、Ward 同 K",
+      "outputs": "穩定性、dendrogram 與共識限制",
+      "acceptance": "共同 ID、種子、對齊與規模核對",
+      "dependency": "4.2",
+      "restrictions": "Ward 同年度；不稱原生時間外指派"
+    },
+    {
+      "unit": "4.4",
+      "title": "Cluster Profiling & Interpretation",
+      "objective": "建立事故組成輪廓",
+      "inputs": "有效群組、A 原/平滑比例與分母",
+      "methods": "等里與事故分母加權、群內及地理描述",
+      "outputs": "群組輪廓、低分母與命名依據",
+      "acceptance": "可解讀、有 N 與保留缺失",
+      "dependency": "4.2–4.3",
+      "restrictions": "僅 A 命名；B/C 於 Chapter 5"
+    },
+    {
+      "unit": "4.5",
+      "title": "Preprocessing & Spatial Specification Sensitivity",
+      "objective": "分辨估計、門檻及配對影響",
+      "inputs": "3.6 限量矩陣、4.2–4.4 模型",
+      "methods": "固定應用、對應重擬、共同里比較",
+      "outputs": "S1 必要與 T5/10／特徵敏感度",
+      "acceptance": "拆解資料、前處理、中心變化",
+      "dependency": "4.2–4.4",
+      "restrictions": "不重跑上游；S2/3 限量"
+    },
+    {
+      "unit": "4.6",
+      "title": "Cross-year Temporal Stability",
+      "objective": "用固定 2024 模型指派 2025",
+      "inputs": "已凍結 2024 模型及對應年度矩陣",
+      "methods": "最近中心、共同里轉移、四種資格",
+      "outputs": "轉移表、覆蓋、不適用里",
+      "acceptance": "先前凍結記錄與 hash；相同參數 ID",
+      "dependency": "B 4.2–4.5 模型決策",
+      "restrictions": "2025 只應用；公館里 NA"
+    },
+    {
+      "unit": "4.7",
+      "title": "Final Cluster Selection & Delivery",
+      "objective": "綜合可解釋性與穩健性",
+      "inputs": "各單元結果、人工審查",
+      "methods": "多準則比較並列；有條件交付",
+      "outputs": "選擇紀錄或無穩定群組、群組資料與契約",
+      "acceptance": "人員審查、版本固定、外部隔離",
+      "dependency": "4.1–4.6",
+      "restrictions": "Chapter 5 另行核准"
+    }
+  ],
+  "algorithms": {
+    "kmeans": {
+      "role": "primary",
+      "objective": "min Σ_g Σ_{i∈g} ||z_i−μ_g||²",
+      "sample_weight": "village equal",
+      "initialization": "k-means++",
+      "candidate_n_init": 50,
+      "candidate_max_iter": 300,
+      "candidate_seed_A": 37401,
+      "candidate_seed_B": 37402,
+      "record": [
+        "matrix SHA / parameter ID",
+        "seed/n_init/max_iter/tol/version",
+        "inertia / n_iter / convergence",
+        "centers / labels / group sizes"
+      ],
+      "status": "proposed; no fit"
+    },
+    "ward": {
+      "role": "alternative",
+      "distance": "Euclidean",
+      "linkage": "Ward; minimize within group SSE expansion",
+      "scope": "同主要矩陣、同 K、同年度；保存 dendrogram、規模、內部指標、K-means ARI/NMI 及輪廓",
+      "application": "無原生 predict；最近訓練群中心規則若另訂，須獨立標示與核准。B 以固定 K-means 中心。"
+    }
+  },
+  "k": {
+    "candidate_range": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "inertia_only_baseline": 1,
+    "extensions": "9/10 需明確研究/樣本理由及學生同意",
+    "final": null
+  },
+  "validation": [
+    {
+      "metric": "Inertia",
+      "formula": "W_K=Σ_g Σ_{i∈g} ||z_i−μ_g||²",
+      "applicability": "同矩陣，同尺度；K=1 可做基準",
+      "limitation": "全局最小值隨 K 不增；多起點有限解可能波動。跨尺度／維度不直接比較。"
+    },
+    {
+      "metric": "Elbow",
+      "formula": "W_(K−1)−W_K；可並列相對下降率",
+      "applicability": "同資料／同尺度",
+      "limitation": "下降率與曲線僅輔助；若無明顯拐點據實報告。"
+    },
+    {
+      "metric": "Silhouette",
+      "formula": "s_i=(b_i−a_i)/max(a_i,b_i)；a 同群平均距離，b 最近其他群平均距離",
+      "applicability": "2 ≤有效群數<N；singleton 按 sklearn 為 0",
+      "limitation": "範圍 −1 到 1；距離、尺度、樣本皆影響。"
+    },
+    {
+      "metric": "Calinski–Harabasz",
+      "formula": "[B_K/(K−1)]/[W_K/(N−K)]，B_K=Σ_g n_g||μ_g−μ||²",
+      "applicability": "2 ≤有效群數<N；標記 W=0 退化",
+      "limitation": "大值偏好組間分離，多個 K 不可無條件比較。"
+    },
+    {
+      "metric": "Davies–Bouldin",
+      "formula": "K⁻¹ Σ_i max_(j≠i) [(s_i+s_j)/d(μ_i,μ_j)]，s 群內至中心平均距離",
+      "applicability": "2 ≤有效群數<N 且中心距離可定義；重合中心明示",
+      "limitation": "較小通常較集中／分離；與特徵度量綁定。"
+    },
+    {
+      "metric": "Cluster size",
+      "formula": "n_g、n_g/N、min_g n_g",
+      "applicability": "有效 N 及共同樣本分母",
+      "limitation": "小群須結合穩定與輪廓，另報失敗／空群；無任意最小群門檻。"
+    },
+    {
+      "metric": "Per-cluster silhouette",
+      "formula": "按群列 s_i 均值、中位數、分布與負值比例",
+      "applicability": "同 silhouette；保留有效樣本",
+      "limitation": "總平均可掩蓋小群或邊界；並列分布。"
+    }
+  ],
+  "stability": {
+    "initialization": "固定矩陣及 K；用預設種子列重擬並比較 ARI/NMI、共同里與每群規模。保存 objective／收斂狀態；初始值的重啟數待核准。",
+    "subsampling": {
+      "fraction": 0.8,
+      "repeats": 50,
+      "replacement": false,
+      "proposed_seed_A": 37501,
+      "proposed_seed_B": 37502,
+      "comparison": "固定完整前處理參數；取固定 80% 里，重擬分群，在每輪與全樣本的交集評估並保存 ID。可另報兩輪交集。",
+      "full_preprocessing_refit": "另訂研究設計並核准；目前不涵蓋比例估計與 Scaler 重擬抽樣不確定性。"
+    },
+    "preprocessing": "固定主要 K；相同比較里，檢視估計、尺度、權重和特徵組。不同維度以可比較標籤／輪廓為主。",
+    "specification": "S1 為必要，S2/S3 補充；對應固定及重擬。",
+    "temporal": "依固定 2024 中心與相同參數轉換，分開共同里與資格。",
+    "metrics": {
+      "ARI": "pair agreement corrected for chance；不依標籤排列",
+      "NMI": "2I(U;V)/(H(U)+H(V))，算術常態化；不依標籤排列",
+      "transition": "共同有效里的原始成員列聯表；縱橫保留群規模",
+      "agreement": "同 K 對齊後相同標籤數/共同 N",
+      "jaccard": "|C∩D|/|C∪D| 於共同 N，未配對群另記"
+    }
+  },
+  "label_alignment": [
+    "列聯表，以 Hungarian 最大化同 K 共同樣本重疊；固定字串群序處理並列。",
+    "群數不同保留 unmatched/split/merged，不強制虛構一對一。",
+    "2025 固定中心使用原 2024 labels，不最佳化年度對齊。"
+  ],
+  "interpretation": [
+    "群行政里數、觀測事故數、原比例等里／Σ分子除Σ分母、候選比例摘要、標準尺度群中心、群內變異與分布。",
+    "記低分母里、地理分布與未指派；只按 Dataset A 的實際組成定名；避免高風險、環境或人口先驗命名。"
+  ],
+  "selection": [
+    "比較凝聚分離、跨起點與重抽樣穩定、群規模、事故輪廓可讀性及敏感度。",
+    "比較各自有效樣本並補共同里對照。",
+    "不建立任意加權總分，保留沒有穩定可解釋群組的結論。",
+    "完整 K 搜尋只給兩路線 M03/M04；基準／敏感度以主要 K 固定後有限比較。"
+  ],
+  "confidence": [
+    "距離最近與次近中心、差值、樣本個別 silhouette（適用時）、原最小及逐欄分母、Wilson 最大寬及其欄位、T5/T10 命中、估計方法指派一致。",
+    "旗標不校準成機率；T0 合格但較高門檻排除的里仍保留 T0 標籤及品質。公館里 2025 以零分母留在骨架。"
+  ],
+  "spatial_sensitivity": {
+    "S0": "保守空間配對",
+    "S1": "幾何唯一必要敏感度",
+    "S2": "歷史保守補充",
+    "S3": "歷史幾何唯一補充",
+    "fixed": "固定 S0 先驗、Scaler、權重與群中心，僅替代配對資料改變",
+    "refit": "替代規格原估計、對應 Scaler 與重擬中心；可在同樣本另以固定參數重擬中心識別其影響",
+    "scope": "S1 必要（M02/03/04 已有資料），S2/3 限量；不重跑 GIS。"
+  },
+  "external": {
+    "groups": {
+      "B1": [
+        {
+          "column_name": "population_density",
+          "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+          "unit": "registered person / km²",
+          "temporal_reference": {
+            "b1_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "總人口月資料不完整則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "core_external"
+        },
+        {
+          "column_name": "elderly_ratio",
+          "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b1_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "相關月資料不完整或總人口分母0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "core_external"
+        },
+        {
+          "column_name": "children_ratio",
+          "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b1_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "相關月資料不完整或總人口分母0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "core_external"
+        }
+      ],
+      "B2": [
+        {
+          "column_name": "residential_observed_share",
+          "definition": "residential已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          },
+          "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "commercial_observed_share",
+          "definition": "commercial已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          },
+          "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "industrial_observed_share",
+          "definition": "industrial已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          },
+          "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "educational_observed_share",
+          "definition": "educational已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          },
+          "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "park_green_observed_share",
+          "definition": "park_green已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          },
+          "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "identified_zoning_coverage_share",
+          "definition": "identified_zoning交集／完整里面積，非各來源可相加的互斥分類",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          },
+          "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+          "analytical_role": "quality_indicator"
+        },
+        {
+          "column_name": "uncertain_union_share",
+          "definition": "uncertain_union交集／完整里面積，非各來源可相加的互斥分類",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          },
+          "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+          "analytical_role": "numerator_denominator"
+        }
+      ],
+      "B3_primary": [
+        {
+          "column_name": "osm_road_density",
+          "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+          "unit": "km/km²",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          },
+          "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "priority_external"
+        },
+        {
+          "column_name": "osm_major_road_ratio",
+          "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          },
+          "missing_policy": "zero road denominator => NA; processing failure => NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "priority_external"
+        }
+      ],
+      "B3_conditional": [
+        {
+          "column_name": "observed_signal_location_density",
+          "definition": "主要A口徑，全部非測試有效成員區名皆已識別且吻合；唯一觀測位置／完整里面積，不認證實體路口",
+          "unit": "locations/km²",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          },
+          "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "crosswalk_area_ratio",
+          "definition": "標線聯集面積／完整里面積，非完整性／安全評分",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          },
+          "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "median_annotated_road_width",
+          "definition": "中點唯一歸里標註樣本中位數，非實測通行路寬",
+          "unit": "m",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          },
+          "missing_policy": "no valid samples => count 0, summary NA; never length-weight or impute; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        }
+      ],
+      "B3_2026_snapshot": [
+        {
+          "column_name": "mrt_entrance_buffer_500m_ratio",
+          "definition": "500m直線覆蓋／完整里面積，非步行路網或流量",
+          "unit": "fraction",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          },
+          "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        },
+        {
+          "column_name": "mrt_entrance_density",
+          "definition": "入口紀錄／完整里面積；零入口不等於無可及性",
+          "unit": "entrances/km²",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          },
+          "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "supplementary_external"
+        }
+      ],
+      "C": [
+        {
+          "column_name": "observed_accident_count",
+          "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+          "unit": "accident",
+          "temporal_reference": {
+            "a_annual": "2024/2025 separately; 12 months for B1",
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "無觀測配對事故為0; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "injuries_observed_sum",
+          "definition": "主要原有效值口徑；受傷人數；已知有效值加總，部分缺失非完整總數",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "無觀測事故=0（空集合）；有事故但全缺失=NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "fatalities_source_observed_sum",
+          "definition": "主要原有效值口徑；原死亡欄人數，時間窗未認證，不稱24h；已知有效值加總，部分缺失非完整總數",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "無觀測事故=0（空集合）；有事故但全缺失=NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "fatalities_2_30d_observed_sum",
+          "definition": "主要原有效值口徑；2–30日死亡欄，獨立保存、不與原死亡相加；已知有效值加總，部分缺失非完整總數",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "無觀測事故=0（空集合）；有事故但全缺失=NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "mean_injuries_per_accident",
+          "definition": "有效受傷人數和／受傷欄有效事故數",
+          "unit": "person / valid accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "受傷欄有效分母0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "source_positive_fatality_ratio",
+          "definition": "原死亡欄有效且>0事故數／原死亡欄有效事故數，非已認證死亡事故率",
+          "unit": "fraction",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "原死亡欄有效分母0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "observed_accidents_per_fixed_km2",
+          "definition": "觀測事故數／固定面積；年度為當年、pooled為兩年累計",
+          "unit": "accident / km² / observation period",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "mean_annual_observed_accidents_per_fixed_km2",
+          "definition": "觀測事故數／（固定面積×期間年數），pooled平均每年",
+          "unit": "accident / km² / year",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        },
+        {
+          "column_name": "historical_mean_annual_accidents_per_km2",
+          "definition": "觀測事故數／歷史面積年總和；pooled為面積年加權平均年度密度，不是累計密度",
+          "unit": "accident / km² / year",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "S0/S1不適用為NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "burden_outcome"
+        }
+      ],
+      "C_R20": [
+        {
+          "column_name": "r20_true_count",
+          "definition": "明確R20=True數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "三態分開計數; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_false_count",
+          "definition": "明確R20=False數，未知不混入",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "三態分開計數; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_unknown_count",
+          "definition": "R20=NA數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "三態分開計數; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_accident_count",
+          "definition": "敏感度僅排除明確True數，不改主事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "三態分開計數; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_retained_accident_count",
+          "definition": "敏感度保留False及未知之事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "三態分開計數; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_injuries_observed_sum",
+          "definition": "排除明確R20=True後；受傷人數；已知有效值加總，部分缺失非完整總數",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "無觀測事故=0（空集合）；有事故但全缺失=NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_injuries_valid_accident_count",
+          "definition": "排除明確R20=True後；受傷人數；獨立有效事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_injuries_missing_accident_count",
+          "definition": "排除明確R20=True後；受傷人數；獨立缺失事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_injuries_positive_accident_count",
+          "definition": "排除明確R20=True後；受傷人數；有效且人數>0事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_injuries_coverage",
+          "definition": "排除明確R20=True後；受傷人數；有效事故數／本口徑保留事故數",
+          "unit": "fraction",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "本口徑保留事故數0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_injuries_all_missing_flag",
+          "definition": "排除明確R20=True後；受傷人數；有觀測事故但本欄全缺失",
+          "unit": "not applicable",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_injuries_partial_missing_flag",
+          "definition": "排除明確R20=True後；受傷人數；本欄部分缺失，總量僅已知部分",
+          "unit": "not applicable",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_source_observed_sum",
+          "definition": "排除明確R20=True後；原死亡欄人數，時間窗未認證，不稱24h；已知有效值加總，部分缺失非完整總數",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "無觀測事故=0（空集合）；有事故但全缺失=NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_source_valid_accident_count",
+          "definition": "排除明確R20=True後；原死亡欄人數，時間窗未認證，不稱24h；獨立有效事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_source_missing_accident_count",
+          "definition": "排除明確R20=True後；原死亡欄人數，時間窗未認證，不稱24h；獨立缺失事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_source_positive_accident_count",
+          "definition": "排除明確R20=True後；原死亡欄人數，時間窗未認證，不稱24h；有效且人數>0事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_source_coverage",
+          "definition": "排除明確R20=True後；原死亡欄人數，時間窗未認證，不稱24h；有效事故數／本口徑保留事故數",
+          "unit": "fraction",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "本口徑保留事故數0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_source_all_missing_flag",
+          "definition": "排除明確R20=True後；原死亡欄人數，時間窗未認證，不稱24h；有觀測事故但本欄全缺失",
+          "unit": "not applicable",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_source_partial_missing_flag",
+          "definition": "排除明確R20=True後；原死亡欄人數，時間窗未認證，不稱24h；本欄部分缺失，總量僅已知部分",
+          "unit": "not applicable",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_2_30d_observed_sum",
+          "definition": "排除明確R20=True後；2–30日死亡欄，獨立保存、不與原死亡相加；已知有效值加總，部分缺失非完整總數",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "無觀測事故=0（空集合）；有事故但全缺失=NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_2_30d_valid_accident_count",
+          "definition": "排除明確R20=True後；2–30日死亡欄，獨立保存、不與原死亡相加；獨立有效事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_2_30d_missing_accident_count",
+          "definition": "排除明確R20=True後；2–30日死亡欄，獨立保存、不與原死亡相加；獨立缺失事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_2_30d_positive_accident_count",
+          "definition": "排除明確R20=True後；2–30日死亡欄，獨立保存、不與原死亡相加；有效且人數>0事故數",
+          "unit": "accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "0為計數，不補原傷亡值; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_2_30d_coverage",
+          "definition": "排除明確R20=True後；2–30日死亡欄，獨立保存、不與原死亡相加；有效事故數／本口徑保留事故數",
+          "unit": "fraction",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "本口徑保留事故數0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_2_30d_all_missing_flag",
+          "definition": "排除明確R20=True後；2–30日死亡欄，獨立保存、不與原死亡相加；有觀測事故但本欄全缺失",
+          "unit": "not applicable",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_fatalities_2_30d_partial_missing_flag",
+          "definition": "排除明確R20=True後；2–30日死亡欄，獨立保存、不與原死亡相加；本欄部分缺失，總量僅已知部分",
+          "unit": "not applicable",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_mean_injuries_per_accident",
+          "definition": "有效受傷人數和／受傷欄有效事故數",
+          "unit": "person / valid accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "受傷欄有效分母0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "r20_excluded_source_positive_fatality_ratio",
+          "definition": "原死亡欄有效且>0事故數／原死亡欄有效事故數，非已認證死亡事故率",
+          "unit": "fraction",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "原死亡欄有效分母0則NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "injuries_sum_removed_by_r20",
+          "definition": "主要已知人數和減R20敏感度已知人數和；任一未知則NA",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "fatalities_source_sum_removed_by_r20",
+          "definition": "主要已知人數和減R20敏感度已知人數和；任一未知則NA",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "fatalities_2_30d_sum_removed_by_r20",
+          "definition": "主要已知人數和減R20敏感度已知人數和；任一未知則NA",
+          "unit": "person",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "mean_injuries_r20_difference",
+          "definition": "主要平均受傷減R20敏感度平均受傷；分母各自重算",
+          "unit": "person / valid accident",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        },
+        {
+          "column_name": "source_fatality_ratio_r20_difference",
+          "definition": "主要原死亡正值比例減R20敏感度比例",
+          "unit": "fraction difference",
+          "temporal_reference": {
+            "c_annual": "2024/2025 separately; 12 months for B1"
+          },
+          "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+          "analytical_role": "sensitivity"
+        }
+      ]
+    },
+    "join": [
+      "specification",
+      "village_id",
+      "year for annual"
+    ],
+    "policy": "先固定 A 群組；按同期間、口徑一對一對應 B/C；B/C 排除於模型特徵、權重、K、選擇與定名。",
+    "limitations": [
+      "設籍人口非交通暴露；事故地點非居住地。",
+      "B2 分區是可靠辨識比例，品質欄與不確定性需並列。",
+      "B3 道路及 2026 設施快照時效有別，補充欄依 Registry。",
+      "原死亡欄與 2–30 日欄分列，R20 供敏感度。",
+      "群間比較時考量相依、缺失、來源重疊與多重比較；不推論因果。"
+    ]
+  },
+  "failure_handling": [
+    "必要版本／schema／凍結不符即停；標記具體檔案與原因。",
+    "常數、非有限、失敗候選、零分母、群重合、少於 K 個 unique profile 或模型未收斂必須明示，保留骨架。",
+    "無穩定或可解讀分群時報描述性連續差異並交學生審查。"
+  ],
+  "planned_deliverables": [
+    "矩陣／模型契約與指紋",
+    "評估及穩定性 JSON/Notebook",
+    "群組原比例輪廓、品質與地圖",
+    "敏感度及跨年報告",
+    "Chapter 5 交接資料"
+  ],
+  "stop_conditions": [
+    "本單元停在學生審查。",
+    "未獨立核准 protocol 或未明確授權 Chapter 4，不進入運算。",
+    "未保存 2024 模型凍結，不讀入 2025 做模型指派。"
+  ]
+}

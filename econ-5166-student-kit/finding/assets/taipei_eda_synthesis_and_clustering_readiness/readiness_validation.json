@@ -1,0 +1,43 @@
+{
+  "validator": {
+    "technical_ready": true,
+    "protocol_approved": false,
+    "chapter4_execution_authorized": false,
+    "full_upstream_reproduction_verified": false,
+    "mode": "Mode A + fixed spatial research inputs",
+    "protocol_approval_status": "pending_student_approval",
+    "verified_chapter2_files": 5,
+    "verified_handoff_files": 29,
+    "matrices": 80,
+    "parameters": 45,
+    "frozen_transforms": 18,
+    "protocol_sha256": "87be1d5f0205a21d722a9dd39ea44ee00998f3c621736fc4959830ac504abd6b",
+    "route_b_2024_frozen_sha256": "255776ea972b4bd1ec1285813ee4a6c196b56deaf53d4fc0ef616073237da3f5"
+  },
+  "failure_cases": [
+    {
+      "name": "missing_input",
+      "passed": true,
+      "expected_rejection": "Missing necessary input",
+      "execution_authorized": false
+    },
+    {
+      "name": "hash_mismatch",
+      "passed": true,
+      "expected_rejection": "SHA-256 mismatch",
+      "execution_authorized": false
+    },
+    {
+      "name": "feature_order",
+      "passed": true,
+      "expected_rejection": "Feature order",
+      "execution_authorized": false
+    },
+    {
+      "name": "frozen_parameter",
+      "passed": true,
+      "expected_rejection": "Frozen 2024 parameter mismatch",
+      "execution_authorized": false
+    }
+  ]
+}
