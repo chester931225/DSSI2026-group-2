@@ -1,0 +1,794 @@
+{
+  "selection_protocol_sha256": "61ffa6f50b3784037e49447627450a979b2c76b83598c8ef6910b4c0685e2c5d",
+  "feature_order": [
+    "morning_peak_ratio",
+    "evening_peak_ratio",
+    "late_night_ratio",
+    "weekend_ratio",
+    "intersection_ratio",
+    "rear_end_ratio",
+    "side_collision_ratio",
+    "pedestrian_collision_ratio"
+  ],
+  "selection_slots": 9,
+  "distinct_villages": 7,
+  "cases": [
+    {
+      "case_type": "typical",
+      "cluster": 0,
+      "village_id": "6300500029",
+      "clear_fallback": false,
+      "district": "中正區",
+      "village": "文北里",
+      "raw_proportions": [
+        0.1527777777777778,
+        0.1527777777777778,
+        0.06944444444444445,
+        0.19444444444444445,
+        0.6666666666666666,
+        0.16666666666666666,
+        0.2638888888888889,
+        0.06944444444444445
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.17094635161442417,
+        0.16013736719713623,
+        0.061603760195097085,
+        0.19759845139583943,
+        0.6528880703863076,
+        0.11425853920809788,
+        0.2627402003185699,
+        0.0934339455236851
+      ],
+      "valid_denominators": [
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0,
+        72.0
+      ],
+      "distance_squared_to_all_centroids": [
+        0.9287802091957229,
+        4.108222172701936,
+        7.031932186538226
+      ],
+      "distance_to_all_centroids": [
+        0.9637324365173785,
+        2.026874977077258,
+        2.6517790606568687
+      ],
+      "second_cluster": 1,
+      "positive_support_features": [
+        "side_collision_ratio",
+        "intersection_ratio",
+        "late_night_ratio"
+      ],
+      "opposing_features": [
+        "rear_end_ratio",
+        "pedestrian_collision_ratio",
+        "morning_peak_ratio"
+      ],
+      "signed_contributions": [
+        -0.06109714926982208,
+        -0.02369332850721703,
+        0.4443641942202118,
+        0.1805146445013205,
+        1.1749534860545887,
+        -0.43777610762234886,
+        2.062336864135523,
+        -0.16016064000604208
+      ],
+      "squared_margin": 3.179441963506213,
+      "absolute_margin": 1.0631425405598796,
+      "relative_margin": 0.5245229984993574,
+      "silhouette": 0.17917157618996696,
+      "assignment_stability": 1.0,
+      "minimum_denominator": 72,
+      "max_wilson_width": 0.21285752200241,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "clear",
+      "cluster": 0,
+      "village_id": "6301000039",
+      "clear_fallback": false,
+      "district": "內湖區",
+      "village": "寶湖里",
+      "raw_proportions": [
+        0.1780821917808219,
+        0.182648401826484,
+        0.0593607305936073,
+        0.182648401826484,
+        0.6529680365296804,
+        0.0821917808219178,
+        0.2694063926940639,
+        0.0958904109589041
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.17094635161442417,
+        0.16013736719713623,
+        0.061603760195097085,
+        0.19759845139583943,
+        0.6528880703863076,
+        0.11425853920809788,
+        0.2627402003185699,
+        0.0934339455236851
+      ],
+      "valid_denominators": [
+        219.0,
+        219.0,
+        219.0,
+        219.0,
+        219.0,
+        219.0,
+        219.0,
+        219.0
+      ],
+      "distance_squared_to_all_centroids": [
+        1.1054305191317437,
+        10.378624562550526,
+        8.26357340549206
+      ],
+      "distance_to_all_centroids": [
+        1.0513945592077902,
+        3.221587273775231,
+        2.874643178812296
+      ],
+      "second_cluster": 2,
+      "positive_support_features": [
+        "side_collision_ratio",
+        "weekend_ratio",
+        "evening_peak_ratio"
+      ],
+      "opposing_features": [
+        "rear_end_ratio"
+      ],
+      "signed_contributions": [
+        0.6917596829249877,
+        1.30383596928597,
+        1.1777019442400656,
+        1.6559461274229634,
+        0.05684726250761491,
+        -0.46569779992942234,
+        2.335236624317339,
+        0.4025130755907985
+      ],
+      "squared_margin": 7.1581428863603165,
+      "absolute_margin": 1.8232486196045057,
+      "relative_margin": 0.6342521510296835,
+      "silhouette": 0.3196916907446138,
+      "assignment_stability": 1.0,
+      "minimum_denominator": 219,
+      "max_wilson_width": 0.1251114296149676,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "boundary",
+      "cluster": 0,
+      "village_id": "6301200022",
+      "clear_fallback": false,
+      "district": "北投區",
+      "village": "中央里",
+      "raw_proportions": [
+        0.16666666666666666,
+        0.08974358974358974,
+        0.0641025641025641,
+        0.23076923076923078,
+        0.6923076923076923,
+        0.10256410256410256,
+        0.2564102564102564,
+        0.14102564102564102
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.17094635161442417,
+        0.16013736719713623,
+        0.061603760195097085,
+        0.19759845139583943,
+        0.6528880703863076,
+        0.11425853920809788,
+        0.2627402003185699,
+        0.0934339455236851
+      ],
+      "valid_denominators": [
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0
+      ],
+      "distance_squared_to_all_centroids": [
+        3.8492297104267856,
+        10.349520483792324,
+        3.9799564672425647
+      ],
+      "distance_to_all_centroids": [
+        1.961945389256996,
+        3.217067062370992,
+        1.9949828237963767
+      ],
+      "second_cluster": 2,
+      "positive_support_features": [
+        "side_collision_ratio",
+        "late_night_ratio",
+        "morning_peak_ratio"
+      ],
+      "opposing_features": [
+        "evening_peak_ratio",
+        "pedestrian_collision_ratio",
+        "weekend_ratio"
+      ],
+      "signed_contributions": [
+        0.3543948343699416,
+        -1.6740492201026131,
+        0.8772271226138431,
+        -0.10623542349617332,
+        0.19629749788286985,
+        -0.045071673722473754,
+        1.535986663937429,
+        -1.0078230446670444
+      ],
+      "squared_margin": 0.13072675681577905,
+      "absolute_margin": 0.03303743453938068,
+      "relative_margin": 0.016560260141243573,
+      "silhouette": 0.04401405300496212,
+      "assignment_stability": 0.525,
+      "minimum_denominator": 78,
+      "max_wilson_width": 0.2007990480079278,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "typical",
+      "cluster": 1,
+      "village_id": "6300100018",
+      "clear_fallback": false,
+      "district": "松山區",
+      "village": "慈祐里",
+      "raw_proportions": [
+        0.14705882352941177,
+        0.15546218487394958,
+        0.1134453781512605,
+        0.23949579831932774,
+        0.5168067226890757,
+        0.17647058823529413,
+        0.19327731092436976,
+        0.09243697478991597
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.14149558936713044,
+        0.1473959901219728,
+        0.10063957379186964,
+        0.2181113779474708,
+        0.5390413862878192,
+        0.189490616945585,
+        0.1484541263978013,
+        0.0680611720221771
+      ],
+      "valid_denominators": [
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0
+      ],
+      "distance_squared_to_all_centroids": [
+        5.510347558498923,
+        0.9001154094455376,
+        4.607221990676138
+      ],
+      "distance_to_all_centroids": [
+        2.3474129501429704,
+        0.9487441222192302,
+        2.1464440339026165
+      ],
+      "second_cluster": 2,
+      "positive_support_features": [
+        "rear_end_ratio",
+        "intersection_ratio",
+        "evening_peak_ratio"
+      ],
+      "opposing_features": [
+        "side_collision_ratio",
+        "late_night_ratio",
+        "weekend_ratio"
+      ],
+      "signed_contributions": [
+        0.03958433255495678,
+        0.3816001148086339,
+        -0.06682192687707447,
+        -0.04634912116587893,
+        1.0948363135233876,
+        2.1120551029999515,
+        -0.10536074011444863,
+        0.29756250550107227
+      ],
+      "squared_margin": 3.7071065812306,
+      "absolute_margin": 1.1976999116833862,
+      "relative_margin": 0.5579926113916677,
+      "silhouette": 0.22263372968631548,
+      "assignment_stability": 1.0,
+      "minimum_denominator": 238,
+      "max_wilson_width": 0.1259624589639108,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "clear",
+      "cluster": 1,
+      "village_id": "6300100018",
+      "clear_fallback": false,
+      "district": "松山區",
+      "village": "慈祐里",
+      "raw_proportions": [
+        0.14705882352941177,
+        0.15546218487394958,
+        0.1134453781512605,
+        0.23949579831932774,
+        0.5168067226890757,
+        0.17647058823529413,
+        0.19327731092436976,
+        0.09243697478991597
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.14149558936713044,
+        0.1473959901219728,
+        0.10063957379186964,
+        0.2181113779474708,
+        0.5390413862878192,
+        0.189490616945585,
+        0.1484541263978013,
+        0.0680611720221771
+      ],
+      "valid_denominators": [
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0,
+        238.0
+      ],
+      "distance_squared_to_all_centroids": [
+        5.510347558498923,
+        0.9001154094455376,
+        4.607221990676138
+      ],
+      "distance_to_all_centroids": [
+        2.3474129501429704,
+        0.9487441222192302,
+        2.1464440339026165
+      ],
+      "second_cluster": 2,
+      "positive_support_features": [
+        "rear_end_ratio",
+        "intersection_ratio",
+        "evening_peak_ratio"
+      ],
+      "opposing_features": [
+        "side_collision_ratio",
+        "late_night_ratio",
+        "weekend_ratio"
+      ],
+      "signed_contributions": [
+        0.03958433255495678,
+        0.3816001148086339,
+        -0.06682192687707447,
+        -0.04634912116587893,
+        1.0948363135233876,
+        2.1120551029999515,
+        -0.10536074011444863,
+        0.29756250550107227
+      ],
+      "squared_margin": 3.7071065812306,
+      "absolute_margin": 1.1976999116833862,
+      "relative_margin": 0.5579926113916677,
+      "silhouette": 0.22263372968631548,
+      "assignment_stability": 1.0,
+      "minimum_denominator": 238,
+      "max_wilson_width": 0.1259624589639108,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "boundary",
+      "cluster": 1,
+      "village_id": "6300300054",
+      "clear_fallback": false,
+      "district": "大安區",
+      "village": "華聲里",
+      "raw_proportions": [
+        0.09090909090909091,
+        0.10909090909090909,
+        0.12727272727272726,
+        0.2545454545454545,
+        0.5909090909090909,
+        0.12727272727272726,
+        0.24545454545454545,
+        0.045454545454545456
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.14149558936713044,
+        0.1473959901219728,
+        0.10063957379186964,
+        0.2181113779474708,
+        0.5390413862878192,
+        0.189490616945585,
+        0.1484541263978013,
+        0.0680611720221771
+      ],
+      "valid_denominators": [
+        110.0,
+        110.0,
+        110.0,
+        110.0,
+        110.0,
+        110.0,
+        110.0,
+        110.0
+      ],
+      "distance_squared_to_all_centroids": [
+        7.8567692302712295,
+        5.8216754626979,
+        5.9656369999828565
+      ],
+      "distance_to_all_centroids": [
+        2.8029929058546026,
+        2.4128148421911493,
+        2.4424653528725555
+      ],
+      "second_cluster": 2,
+      "positive_support_features": [
+        "pedestrian_collision_ratio"
+      ],
+      "opposing_features": [
+        "rear_end_ratio",
+        "evening_peak_ratio",
+        "weekend_ratio"
+      ],
+      "signed_contributions": [
+        -0.28030822566879543,
+        -0.6376629672758909,
+        -0.14698645366507285,
+        -0.38534182767905,
+        -0.029403264163338966,
+        -0.8589598358309312,
+        -0.270693255078182,
+        2.7533173666462174
+      ],
+      "squared_margin": 0.1439615372849561,
+      "absolute_margin": 0.029650510681406228,
+      "relative_margin": 0.012139582920402372,
+      "silhouette": 0.02374391614782431,
+      "assignment_stability": 0.625,
+      "minimum_denominator": 110,
+      "max_wilson_width": 0.1807375852774522,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "typical",
+      "cluster": 2,
+      "village_id": "6300600006",
+      "clear_fallback": false,
+      "district": "大同區",
+      "village": "朝陽里",
+      "raw_proportions": [
+        0.14102564102564102,
+        0.1282051282051282,
+        0.08974358974358974,
+        0.2692307692307692,
+        0.5897435897435898,
+        0.1282051282051282,
+        0.19230769230769232,
+        0.14102564102564102
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.13464562063271485,
+        0.12288319980451108,
+        0.10833624922708032,
+        0.25981110607230135,
+        0.6287901689572198,
+        0.08458991881630079,
+        0.15559813144581283,
+        0.13487193810816503
+      ],
+      "valid_denominators": [
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0
+      ],
+      "distance_squared_to_all_centroids": [
+        4.785701913195334,
+        4.636568996349732,
+        0.8932851130637196
+      ],
+      "distance_to_all_centroids": [
+        2.1876247194606604,
+        2.1532693738475297,
+        0.9451376159394566
+      ],
+      "second_cluster": 1,
+      "positive_support_features": [
+        "pedestrian_collision_ratio",
+        "rear_end_ratio",
+        "weekend_ratio"
+      ],
+      "opposing_features": [
+        "late_night_ratio",
+        "morning_peak_ratio"
+      ],
+      "signed_contributions": [
+        -0.007378937996430825,
+        0.20336934587257716,
+        -0.08608518056759004,
+        0.7066677452800042,
+        0.021637538430656245,
+        0.7508648098482804,
+        0.10451154941268023,
+        2.049697013005836
+      ],
+      "squared_margin": 3.7432838832860122,
+      "absolute_margin": 1.208131757908073,
+      "relative_margin": 0.5610685651230645,
+      "silhouette": 0.15718899069773298,
+      "assignment_stability": 1.0,
+      "minimum_denominator": 78,
+      "max_wilson_width": 0.2132994466389635,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "clear",
+      "cluster": 2,
+      "village_id": "6300600006",
+      "clear_fallback": false,
+      "district": "大同區",
+      "village": "朝陽里",
+      "raw_proportions": [
+        0.14102564102564102,
+        0.1282051282051282,
+        0.08974358974358974,
+        0.2692307692307692,
+        0.5897435897435898,
+        0.1282051282051282,
+        0.19230769230769232,
+        0.14102564102564102
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.13464562063271485,
+        0.12288319980451108,
+        0.10833624922708032,
+        0.25981110607230135,
+        0.6287901689572198,
+        0.08458991881630079,
+        0.15559813144581283,
+        0.13487193810816503
+      ],
+      "valid_denominators": [
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0,
+        78.0
+      ],
+      "distance_squared_to_all_centroids": [
+        4.785701913195334,
+        4.636568996349732,
+        0.8932851130637196
+      ],
+      "distance_to_all_centroids": [
+        2.1876247194606604,
+        2.1532693738475297,
+        0.9451376159394566
+      ],
+      "second_cluster": 1,
+      "positive_support_features": [
+        "pedestrian_collision_ratio",
+        "rear_end_ratio",
+        "weekend_ratio"
+      ],
+      "opposing_features": [
+        "late_night_ratio",
+        "morning_peak_ratio"
+      ],
+      "signed_contributions": [
+        -0.007378937996430825,
+        0.20336934587257716,
+        -0.08608518056759004,
+        0.7066677452800042,
+        0.021637538430656245,
+        0.7508648098482804,
+        0.10451154941268023,
+        2.049697013005836
+      ],
+      "squared_margin": 3.7432838832860122,
+      "absolute_margin": 1.208131757908073,
+      "relative_margin": 0.5610685651230645,
+      "silhouette": 0.15718899069773298,
+      "assignment_stability": 1.0,
+      "minimum_denominator": 78,
+      "max_wilson_width": 0.2132994466389635,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    },
+    {
+      "case_type": "boundary",
+      "cluster": 2,
+      "village_id": "6301100033",
+      "clear_fallback": false,
+      "district": "士林區",
+      "village": "三玉里",
+      "raw_proportions": [
+        0.17355371900826447,
+        0.11570247933884298,
+        0.049586776859504134,
+        0.2727272727272727,
+        0.7851239669421488,
+        0.09090909090909091,
+        0.1652892561983471,
+        0.05785123966942149
+      ],
+      "city_mean_raw": [
+        0.14944521177525455,
+        0.1431323429451198,
+        0.08960841613147263,
+        0.22577469924031016,
+        0.6113185084697687,
+        0.12543101538679394,
+        0.19135879903830483,
+        0.10090146019270083
+      ],
+      "group_mean_raw": [
+        0.13464562063271485,
+        0.12288319980451108,
+        0.10833624922708032,
+        0.25981110607230135,
+        0.6287901689572198,
+        0.08458991881630079,
+        0.15559813144581283,
+        0.13487193810816503
+      ],
+      "valid_denominators": [
+        121.0,
+        121.0,
+        121.0,
+        121.0,
+        121.0,
+        121.0,
+        121.0,
+        121.0
+      ],
+      "distance_squared_to_all_centroids": [
+        6.785573364111045,
+        11.250422886176445,
+        6.775817493244591
+      ],
+      "distance_to_all_centroids": [
+        2.604913312206578,
+        3.3541650058064296,
+        2.6030400483366734
+      ],
+      "second_cluster": 0,
+      "positive_support_features": [
+        "weekend_ratio",
+        "side_collision_ratio",
+        "evening_peak_ratio"
+      ],
+      "opposing_features": [
+        "pedestrian_collision_ratio",
+        "late_night_ratio",
+        "intersection_ratio"
+      ],
+      "signed_contributions": [
+        -0.5493147830233689,
+        0.9098788277084675,
+        -1.5407863885786315,
+        1.6371524221325107,
+        -0.5863542533261994,
+        0.26875120721954215,
+        1.6005079557286048,
+        -1.7300791169944714
+      ],
+      "squared_margin": 0.009755870866453797,
+      "absolute_margin": 0.0018732638699048287,
+      "relative_margin": 0.0007191271437428443,
+      "silhouette": -0.02542778382983163,
+      "assignment_stability": 0.4594594594594595,
+      "minimum_denominator": 121,
+      "max_wilson_width": 0.1568717405051331,
+      "interpretation_limit": "Distances explain this frozen classifier only; stability is not a belonging probability and no environment/cause is inferred."
+    }
+  ]
+}

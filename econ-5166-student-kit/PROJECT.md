@@ -11,7 +11,7 @@
 | Remote repository | `origin`：https://github.com/chester931225/DSSI2026-group-2.git （2026-11-25 本機設定唯讀核對；不等於已核對遠端提交狀態）。 |
 | Target branch | 本機目前為 `main`，追蹤 `origin/main`；本次不變更分支或同步。 |
 | Setup status | Git 根目錄為 `DSSI2026-group-2/`；研究工作包根目錄為其下 `econ-5166-student-kit/`，含 `AGENTS.md` 與 `templates/`。依學生 Unit 0.3 指示維持現有結構；下列研究路徑均相對於工作包根目錄。 |
-| Last push verification | 2026-11-30本機main與快取origin/main皆`0bf430a23c8275a091fe1660a8d941bf660045af`；4.4／4.5本機提交已核對。4.6／4.7待學生提交，快取不證明即時遠端推送，Codex無Git寫入。 |
+| Last push verification | 2026-11-30本機main及cached origin/main皆`14578ccccef16bb04698bb5cd3daa71128d94ed8`；實際核對該提交含4.6／4.7共104新增成果及PROJECT。快取不證明即時遠端推送；本次5.1待學生提交，Codex無Git寫入。 |
 
 ## Research Question
 
@@ -58,7 +58,7 @@
 - 候選主分析：合併兩年各項事故分子與有效分母後重算比例，不直接平均兩年比例；保留 village-year 基礎資料以支援分年比較。兩年合併規格的觀察單位是里，不將同里兩年當作獨立社區。
 - 候選跨年驗證：所有前處理參數及分群中心僅以 2024 擬合，再指派 2025 群組；Ward 的跨年比較方式須另行規劃，不能假定與 K-means 相同。
 - Unit3.1現行路線區分：Route A可依2024–2025 S0 Pooled規劃描述性分群，不宣稱樣本外預測；Route B的特徵／低樣本政策資料驅動選擇、平滑／缺失參數、Scaler、PCA、群數／超參數及中心只能用2024擬合，再固定套用2025。前期及本次已接觸兩年，2025不是完全未見測試集；不能把2025或Pooled診斷回饋Route B規格後仍稱未受影響驗證。本次未擬合。
-- 群數、低樣本門檻、比例平滑、尺度與特徵權重、最終特徵及模型均待 EDA 後審查。零事故里不把所有組成比例設為 0；低樣本里不自行刪除。
+- 上述原候選設定已由Chapter3–4及本次5.1明示核准確立：主A-M03-K3、A1、既有block-compatible／StandardScaler／特徵等權，對照A-M04-K2；原探索歷史保留。零事故里不將組成比例設0，低分母里主分析不自行刪除。
 - 若群組不穩定或難以解釋，據實呈現，不強行建立分群結論。RQ6 的預測目標、時點及防洩漏設計尚未決定。
 
 ### Feature Definitions and Environment Planning
@@ -145,6 +145,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | Unit 4.5 Preprocessing & Spatial Specification Sensitivity | 詹明翰（DA）敏感度及輪廓解讀 | 謝子詮（DE）矩陣、分母及GIS契約 | 曾翊涵（PM）範圍及成果審查 | [Notebook](finding/taipei_preprocessing_spatial_sensitivity.ipynb)、[報告](report/taipei-preprocessing-spatial-sensitivity-completion.md) | 預定分工、三人共同作者保留；Codex協助運算及核驗，人工貢獻與審查待確認。 |
 | Unit 4.6 Cross-year Temporal Stability | 詹明翰（DA）年度固定分類與輪廓解讀 | 謝子詮（DE）年度分子分母、凍結契約及版本 | 曾翊涵（PM）規範、研究主張及交付審查 | [Notebook](finding/taipei_cross_year_temporal_stability.ipynb)、[完整報告](report/taipei-cross-year-temporal-stability-completion.md) | 預定分工及三人共同作者；Codex協助指派、統計、圖表及核驗；人工工作／審查待確認。 |
 | Unit 4.7 Final Cluster Selection & Delivery | 詹明翰（DA）選模判斷／解讀／Findings | 謝子詮（DE）固定契約／ID／資料完整性 | 曾翊涵（PM）範圍／規範／交付審查 | [Notebook](finding/taipei_final_cluster_selection_delivery.ipynb)、[Final Review](finding/assets/taipei_final_cluster_selection_delivery/chapter4_final_review.md)、[完整報告](report/taipei-final-cluster-selection-delivery-completion.md) | 預定責任、三位共同作者；Codex協助證據整合／繪圖／交付及核驗，人工工作與審查待據實登錄。 |
+| Unit 5.1 External Comparison Design & Cluster Explainability | 詹明翰（DA）形成解釋／研究假說／方法規劃 | 謝子詮（DE）固定契約／ID／來源metadata | 曾翊涵（PM）範圍／規範／人工審查 | [Notebook](finding/taipei_external_comparison_design_explainability.ipynb)、[完成報告](report/taipei-external-comparison-design-explainability-completion.md) | 預定分工、三共同作者保留；本次Codex協助編寫／運算／繪圖／驗證；成員實際工作與5.1驗收待確認。 |
+| Unit 5.1A Probabilistic Clustering & Soft Membership | 詹明翰（DA）GMM／EM／研究解讀 | 謝子詮（DE）矩陣／參數／固定地理 | 曾翊涵（PM）範圍／規範／方法審查 | [Notebook](finding/taipei_gmm_probabilistic_clustering.ipynb)、[報告](report/taipei-gmm-probabilistic-clustering-completion.md) | 預定責任及三共同作者保留；Codex實際協助擬合／統計／圖表／驗證；本單元人工工作與驗收待確認。 |
 
 ## Student Preferences
 
@@ -169,8 +171,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | 學生接受4.6有限年度成員穩健性結果，授權4.7。Chapter4本地技術整合完成，建議A-M03-K3主要、A-M04-K2對照；維持B-M04-K2原2024優先。最終模型／名稱／Finding02、03與人工審查仍待核准。 |
-| Assignment constraints | 方案C維持，Period-specific Descriptive Accident Typology；4.7零fit，B/C僅metadata規劃。RouteA同Pipeline/K年度未評估，歷史Ward受影響對齊摘要停用。Chapter5契約與資料本地就緒，執行授權False；不開始5.1／Chapter6–7，最終人工核准分開保存。 |
+| Current task / target variables | Unit5.1A GMM本地技術完成、待Final Review。Framework2.1；GMM最低BIC為Diagonal K3，另diagK4補充。168fit／1600EM起點，soft／hard／entropy／穩定與敏感度完整；推薦OptionC僅不確定性診斷。原KMeans主模型與Finding01–03不變。 |
+| Assignment constraints | 本次只授權GMM有限K1–5／四covariance及限定擾動。正式KMeans refit=0；無B/C外部數值分析／GMM年度／TrackB／Chapter6–7。GMM採用、Finding04、5.1詳細統計方法待審查，5.2授權False；保留Ward／原年度／ModeA/B及固定ZIP授權限制。 |
 
 ### Known Data Issues and Verification Status
 
@@ -225,15 +227,15 @@ PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter0–2
 | Chapter 3 / Unit 3.5 Low-Count & Proportion Estimation | 本地技術完成，報告層級已審查，已本機提交 | 十項 Wilson、固定先驗與 EB、30 次訓練期分割、模擬與比例候選，c0c20e7。 |
 | Chapter 3 / Unit 3.6 Preprocessing & Candidate Selection | 本地技術完成，報告層級已審查，提交待辦 | 兩路線各十核心與八敏感度，18 組 2025 固定轉換。 |
 | Chapter 3 / Unit 3.7 EDA Synthesis & Clustering Readiness | 本地技術完成，人工審查待確認 | RQ1 候選 Finding、綜整、候選矩陣驗證、分群計畫與學生核准門檻。 |
-| Chapter 4 Accident Pattern Segmentation | Track A，4.1–4.7已分別授權；Mode A本地技術整合完成 | 特定期間描述分類，附方法／歷史Ward／年度限制；最終模型及Finding02、03待人工核准。 |
+| Chapter 4 Accident Pattern Segmentation | TrackA，4.1–4.7本地技術完成；學生於5.1明示最終核准 | 主A-M03-K3、對照A-M04-K2、原B-M04-K2優先及名稱／附限制Findings02／03採用；教授與全組確認仍待記錄。歷史pending由新附錄取代現行狀態，不改舊檔。 |
 | Chapter 4 / Unit 4.1 Clustering Model Design & Baseline | 本地技術完成，學生接受技術報告 | 八組 K=1 與八組 K=2、原標籤及群中心、固定重擬與低分母檢查。全組與教師人工紀錄待確認。 |
 | Chapter 4 / Unit 4.2 K Selection & Cluster Validation | Mode A 本地技術完成，學生接受技術報告 | 28 組主模型及四組補充基準、內部及共同空間評估、候選短名單與交接。 |
 | Chapter 4 / Unit 4.3 Cluster Stability & Algorithm Comparison | Mode A 本地技術完成，學生接受技術報告 | 十候選穩定性及 Ward 原成果保留。4.4 發現高 K 原始對齊有 233 筆未映射，依逐列證據保留實際分母。 |
 | Chapter 4 / Unit 4.4 Cluster Profiling & Interpretation | Mode A本地完成；學生於4.5指令接受技術報告 | 原十候選、七深入解讀及Finding02草案保持原檔；非教授／全組驗收。 |
 | Chapter 4 / Unit 4.5 Preprocessing & Spatial Specification Sensitivity | 學生於4.6接受附限制技術結果與歷史更正 | 81比較與Ward scope notice保留；受影響Ward_sub摘要持續停用，非全組／教授驗收。 |
 | Chapter 4 / Unit 4.6 Cross-year Temporal Stability | 學生於4.7接受有限年度成員穩健性的技術結果 | 原3模型、455共同里及125／191／166轉組結果保留，不回改原2024優先模型。 |
-| Chapter 4 / Unit 4.7 Final Cluster Selection & Delivery | 本次授權，Mode A本地技術完成，人工最終審查待確認 | 建議A-M03-K3／A-M04-K2、五模型契約、Findings草案與Chapter5交接；零fit、未開始5.1。 |
-| Chapter 5 Cluster-based External Comparison | Track A 規劃；尚未執行 | 依獲授權的凍結分群比較人口、都市環境及事故負擔。 |
+| Chapter 4 / Unit 4.7 Final Cluster Selection & Delivery | 本地技術完成，學生於5.1接受附限制技術與最終建議 | 原4.7資產／pending紀錄保留；新5.1核准附錄使模型、名稱、Finding02／03決策生效。4.6／4.7本機14578cc已核對，遠端待核對。 |
+| Chapter 5 Cluster-based External Comparison | TrackA框架已核准；5.1學生接受技術，5.1A技術完成，外部比較尚未執行 | 新Framework2.1加入GMM／Soft；推薦先作不確定性診斷，GMM角色及詳細方法待學生審查，5.2–5.6未授權。 |
 | Chapter 6 Direct Association Analysis | Track B 規劃；尚未執行 | RQ7 暫定，直接關聯比例及負擔；正式方法由 6.1 決定。 |
 | Chapter 7 Integrated Research Findings | 跨 Track 整合規劃；尚未執行 | 7.1 Cross-track Evidence Integration，7.2 Integrated Findings & Implications。 |
 | Chapter 8 Prediction | 暫緩 | 保留歷史選用規劃，須另行確認目標、時點與防洩漏設計。 |
@@ -826,7 +828,7 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 - 237前序固定來源、五項Chapter2驗證通過，官方凍結矩陣精確hash與獨立重算容忍核對；三模型與S1、50群輪廓、450歷史原標籤ARI/NMI及8人工案例獨立驗證。乾淨DSSI Urban Crash 8 code cells、19內嵌圖、0 error、0 fit。620舊檔案未變（PROJECT另授權更新），Ward限制及Mode A／B與固定ZIP依賴保留。
 - [4.7交接](finding/assets/taipei_cross_year_temporal_stability/unit47_handoff.json)本地技術就緒，execution_authorized=False；Chapter5–7與TrackB實際分析未做。DA／DE／PM為預定分工，Codex協助本地編寫、指派、摘要及核驗；個別人工貢獻、Unit4.6審查、教授與全組核准待確認。main／快取origin/main仍`0bf430a23c8275a091fe1660a8d941bf660045af`，起始乾淨、暫存區空，4.6待學生自行提交，未查即時遠端。
 
-### Unit 4.7 Final Cluster Selection and Delivery — 2026-11-30
+### Unit 4.7 Final Cluster Selection and Delivery — 2026-11-30（交接當時狀態）
 
 - 學生接受4.6技術結果及有限年度成員穩健性、維持歷史Ward限制與方案C，授權4.7證據整合及待核准交付；非最終人工核准。[Notebook](finding/taipei_final_cluster_selection_delivery.ipynb)、[完整報告](report/taipei-final-cluster-selection-delivery-completion.md)、[Final Review](finding/assets/taipei_final_cluster_selection_delivery/chapter4_final_review.md)。
 - [決策建議](finding/assets/taipei_final_cluster_selection_delivery/final_cluster_selection_decision.json)：A-M03-K3為主要描述性建議，161／132／163里；A-M04-K2為路口對照177／279里。原K／中心／標籤／平滑／Scaler／權重未改；定位Period-specific Descriptive Accident Typology，不證明自然群或永久型態。原題目及新版題目提案、教授／全組待確認皆保持。
@@ -837,6 +839,36 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 - [Chapter5契約](finding/assets/taipei_final_cluster_selection_delivery/chapter5_external_comparison_contract.json)依正式Registry核對B1三核心／B3兩道路優先、B2及其他B3補充、C傷亡負擔及不同死亡口徑分開；只讀metadata，不用B/C數值選模或外部比較。等里目標、NA／涵蓋、空間相依、多重比較及方法待5.1；TrackB仍待6.1，不可外部結果回改模型。
 - 312項必要固定來源及五項Chapter2驗證通過，另有680舊檔保護（PROJECT授權更新除外）。獨立核對五模型、12群輪廓／原始分子分母／加權／中心／標籤、1510歷史原標籤ARI/NMI、年度／地理／契約；乾淨kernel8程式格、11內嵌圖、0錯誤、0fit。受影響Ward_sub對齊摘要持續停用，完整樣本Ward依獨立原標籤驗證保留；固定ZIP與來源授權及ModeA/B限制保持。
 - [最終人工核准狀態](finding/assets/taipei_final_cluster_selection_delivery/chapter4_final_approval_status.json)、[九項待學生決策](finding/assets/taipei_final_cluster_selection_delivery/student_final_review_decisions.json)及[Chapter5交接](finding/assets/taipei_final_cluster_selection_delivery/chapter5_handoff.json)：本地技術完成，但模型／名稱／Finding及契約人工待確認，Chapter5執行授權False。停止Chapter4 Final Review，未開始5.1／Chapter6–7。DA／DE／PM為預定責任；Codex協助，人工貢獻／教授及全組審查待紀錄。main／快取origin/main仍0bf430a23c8275a091fe1660a8d941bf660045af，4.6原60成果與4.7待學生自行提交，暫存區空、無Git寫入，即時遠端未核對。
+
+### Unit 5.1 External Comparison Design and Cluster Explainability — 2026-11-30
+
+- 學生本次明示核准Chapter4九項最終決策：接受技術與全部限制、採用A-M03-K3主／A-M04-K2路口對照、保留B-M04-K2原2024優先、採用正式名稱、附限制Finding02／03、核准Chapter5框架並授權5.1。[新核准附錄](finding/assets/taipei_external_comparison_design_explainability/chapter4_final_student_approval.json)以新版本生效；原4.7 pending資產及全部歷史不改。
+- Finding01維持原核准；[Finding01–03 Registry](finding/assets/taipei_external_comparison_design_explainability/approved_finding_registry.json)與新Notebook的02／03正式章節及證據wrapper銜接。教師規則未要求每個Finding各一本Notebook，故重用原已執行證據、不重算舊結果。教授／全組確認及5.1人工驗收仍待紀錄。
+- 回應學生轉述老師「無法理解為何如此分群以及群間有何不同」：本次完成A形成原因、B內部事故輪廓；C外部差異只規劃。此回饋不當成教師研究核准或驗收證據。[Notebook](finding/taipei_external_comparison_design_explainability.ipynb)、[完整報告](report/taipei-external-comparison-design-explainability-completion.md)、[三說明卡](finding/assets/taipei_external_comparison_design_explainability/07-explainable-cluster-cards.png)。
+- 固定八維中心完整重現456里原標籤。追撞、側撞、人車代理的BSS貢獻24.55%／22.56%／13.84%；時間／位置／碰撞30.03%／9.01%／60.96%。群0–1以側撞／追撞／路口、0–2以側撞／週末／深夜、1–2以追撞／人車代理／路口區分；不是因果重要性。M04另列native與共同空間，位置導向不作完整多面向分類替代。
+- 逐里保留3中心距離、raw／smooth／standard／model8欄、正負距離差貢獻及可靠性。典型文北／慈祐／朝陽，高明確寶湖／慈祐／朝陽，邊界中央／華聲／三玉；九選取位置／七不同里，不以B/C選例。三邊界既有一致程度0.525／0.625／0.459，不作歸屬機率、錯分或剔除依據。
+- [外部假說](finding/assets/taipei_external_comparison_design_explainability/chapter5_hypothesis_registry.json)H5-1至6皆非方向性；根據Chapter4、於本輪外部比較前固定，不稱接觸資料前預註冊。核心B5項、主要C4項，B2／其他B3及C補充；C同事故來源及平滑／分母依賴不作完全獨立驗證。
+- [統計計畫](finding/assets/taipei_external_comparison_design_explainability/external_comparison_analysis_protocol.json)、[多重比較](finding/assets/taipei_external_comparison_design_explainability/multiple_comparison_plan.json)、[空間計畫](finding/assets/taipei_external_comparison_design_explainability/spatial_inference_plan.json)、[敏感度](finding/assets/taipei_external_comparison_design_explainability/external_sensitivity_plan.json)均為pending方法提案。等里有限母體差異優先；Welch／KW不解決空間相依，Holm／探索BH不能修復無效p值。有限單因子規格，不全排列搜尋；外部弱差異亦不回改模型。
+- Chapter5單元版本1.0：5.1本次；5.2 Population & Road Network Comparison；5.3 Land Use & Transportation Facilities；5.4 Accident Burden Comparison；5.5 External Comparison Robustness；5.6 External Profiles & Research Findings。[正式路線表](finding/assets/taipei_external_comparison_design_explainability/chapter5_roadmap.json)保留原歷史規劃。除5.1外尚未授權。
+- 驗證355固定來源、五模型指紋、724前序檔案（PROJECT授權更新除外）；Chapter2五項validator通過。乾淨DSSI Urban Crash八code cells／11內嵌PNG／0error，9新圖＋2固定舊圖；7負向授權與7人工公式案例通過，fit=0。Windows Jupyter ACL需沙箱外既有kernel，無安裝套件。B/C僅metadata／schema／ID及完整契約驗證，沒有群差、檢定、相關或迴歸。
+- [5.2交接](finding/assets/taipei_external_comparison_design_explainability/unit52_handoff.json)本地技術條件具備；正式方法審查與5.2明示授權仍待完成。TrackB未執行，無Chapter6／7；FullModeB／跨機器未驗證，原ZIP固定hash與來源授權依賴不省略。糖廍正常保留，2025公館里既有NA未改，歷史Ward停用與年度限制維持。
+- Git起始乾淨，main／HEAD及cached origin/main=`14578ccccef16bb04698bb5cd3daa71128d94ed8`，實際該提交含4.6／4.7共104成果及PROJECT。當前5.1待提交，暫存區空、無Git寫入；遠端待即時核對。Codex協助本地技術工作，不推定三人實際人工貢獻或教授／全組核准。至5.1停止。
+
+### Unit 5.1A Probabilistic Clustering and Soft Membership — 2026-11-30
+
+- 學生接受Unit5.1技術結果，明示授權GMM有限擬合／初始化／重抽樣／敏感度與Framework2.1。[新版架構](finding/assets/taipei_gmm_probabilistic_clustering/research_framework_revision_v2_1.json)引用2.0原SHA，RQ1–RQ7保持；GMM屬RQ2延伸，TrackB的Chapter6保持獨立，Chapter7未來整合Hard／Soft／Direct，8暫緩、9交付。原題目保留，新版仍proposal；教授／全組尚未核准。
+- [正式Notebook](finding/taipei_gmm_probabilistic_clustering.ipynb)、[Completion Report](report/taipei-gmm-probabilistic-clustering-completion.md)。[授權](finding/assets/taipei_gmm_probabilistic_clustering/unit51a_student_approval.json)及[事前Protocol](finding/assets/taipei_gmm_probabilistic_clustering/gmm_analysis_protocol.json)只含5.1A；8負向測試通過。原KMeans主／對照與B原2024優先、正式名稱及Finding01–03原核准不改。
+- 同原A:S0:Pooled:M03:fit、456里、八項A1、固定平滑／StandardScaler／等權，無額外人口／道路／地理／權重。20名目GMM（K1–5×4covariance）全部保留，K1不算多群entropy／ARI／silhouette。K1 Full與Tied等價，但實際各擬合一次，不假稱重用。
+- Diagonal K3 BIC10269.213最低、K4為10278.380；K1 Full／Tied為10316.523，K3 Full為10513.697。BIC僅相同矩陣iid工作似然診斷，不證明自然真K，不和KM inertia比較。K3／K4在穩定性前凍結深入候選；全部20基準收斂、無警告，完整參數／covariance eigenvalues／condition及逐EM起點紀錄可追溯。
+- diagK3 MAP為227／134／95里，soft mass215.240／140.162／100.598；平均H0.387、median maxP0.865。與KM ARI0.464871／NMI0.472307、silhouette0.107713（原KM0.124116）。KM0→GMM0、KM1→GMM2、KM2→GMM1只是比較映射，原labels不變。diagK4含18MAP里小成分，保持中性ID，不強稱第四自然型態。
+- 全部5.1七歷史案例／九角色保留，另依最高posterior／近後驗加權中心／最高H選例。三玉里6301100033：最低分母121、原KM距離2.604913／3.354165／2.603040、原穩定性0.459459；GMM posterior0.388883／0.475362／0.135754、H0.902863。log mixing、logdet、Mahalanobis共同決定，不由KM距離反推機率。
+- 每深入候選20單起點與50個365里子樣本，重用4.3原A-S01至50、10EM起點，固定完整Pooled前處理；不是無洩漏預測。diagK3 init／sub ARI中位0.756／0.621、平均TV0.133；diagK4約0.570／0.563、TV0.179。posterior成本對齊完整50／50，子樣本歧義2／5次另存，不等於語意一致。原Ward歷史對齊停用範圍保持。
+- 主要K3 Raw／EB ARI0.208／0.200、平均TV0.396／0.394；Strict ARI0.619，S1凍結指派／規格重擬ARI0.958／0.830，兩正則化補充ARI皆1但posterior仍有微差。原／平滑／MAP／soft與各特徵事故分母共同加權分開，M09嚴格第五欄與commonS0輪廓不混用；不同尺度不比較BIC絕對值。
+- [建議](finding/assets/taipei_gmm_probabilistic_clustering/gmm_model_recommendation.json)OptionC：只作分類重疊／不確定性診斷。Gaussian／Diagonal與前處理依賴、擾動穩定較弱等反證並列。OptionA僅作學生接受限制後的可選補充，B不因低BIC成立，D可不納後續。GMM最終採用False；[Finding04候選](finding/assets/taipei_gmm_probabilistic_clustering/research_finding_04_candidate.json)Pending，未修改Finding01–03。
+- [Soft外部契約](finding/assets/taipei_gmm_probabilistic_clustering/chapter5_soft_comparison_contract.json)只提案：KM hard／GMM MAP／gamma加權mean、NA／weighted median／variance／Kish集中度、共享觀測與空間／模型不確定性。不得直接把soft成分當iid普通樣本做Welch／KW；無B/C實際比較。核心B5與主要C4不變，5.1詳細方法仍未核准。
+- 單執行緒、既有.venv／DSSI Urban Crash／Microsoft JhengHei，無安裝。實際168GMMfit=20baseline+40init+100sub+6sensitivity+2verify，1600EM／內部KMeans初始化；正式KMrefit0。20研究圖涵蓋24類型，固定456／12／3826地圖、統一0–1機率色階，不作風險解讀。乾淨kernel10code cells／20內嵌圖／0error；Notebook由參數重算而不再fit。14人工公式案例、8負向授權及獨立SciPy密度／posteriors／profiles／140穩定比較均通過；兩事前固定seed重擬密度／posterior差0。
+- 406固定必要來源與775既有檔案（PROJECT授權更新除外）SHA一致；包含尚未提交的5.1全部51成果。[新版5.2交接](finding/assets/taipei_gmm_probabilistic_clustering/unit52_handoff_after_gmm.json)另存不改舊handoff。GMM／Finding04／統計方法待學生審查，5.2授權False；無GMM年度、TrackB／Chapter6–7。FullModeB／跨機器未驗證，原ZIP固定hash與來源授權依賴不省略。
+- Git起始main、HEAD／cached origin/main=`14578ccccef16bb04698bb5cd3daa71128d94ed8`；1個PROJECT修改＋51個5.1 untracked，stage空。本次5.1A亦待學生自行提交。唯讀ls-remote因GitHub連線失敗無法核對即時remote；無fetch或任何Git寫入。三共同作者／預定DA／DE／PM保留，實際本次Codex協助技術，人工工作及驗收待確認。停止Unit5.1A Final Review。
 
 ## Historical Research Context
 
@@ -964,8 +996,11 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 | Unit4.6 固定年度指派 | frozen_model_assignment | [temporal_cluster_assignments.csv.gz](finding/assets/taipei_cross_year_temporal_stability/temporal_cluster_assignments.csv.gz) | [模型契約](finding/assets/taipei_cross_year_temporal_stability/temporal_model_registry.json)、[獨立核對](finding/assets/taipei_cross_year_temporal_stability/temporal_reproducibility.json) | [Notebook](finding/taipei_cross_year_temporal_stability.ipynb) | 2026-11-30：1,368列，序列化重開、主鍵／年度分母與資格核對；零fit，僅固定分類及配對描述 | `10a99f79d4a27384c84bb3e3d71920028d89b247c79352f379197c1760c87a35` |
 | Unit4.6 年度資格 | annual_village_eligibility | [annual_sample_eligibility.csv](finding/assets/taipei_cross_year_temporal_stability/annual_sample_eligibility.csv) | [模型契約](finding/assets/taipei_cross_year_temporal_stability/temporal_model_registry.json)、[獨立核對](finding/assets/taipei_cross_year_temporal_stability/temporal_reproducibility.json) | [Notebook](finding/taipei_cross_year_temporal_stability.ipynb) | 2026-11-30：1,824列，序列化重開、主鍵／年度分母與資格核對；零fit，僅固定分類及配對描述 | `f515333c2f7b6a4a248773c4a7767f24e11acaf5881f53f18108d23d71615640` |
 | Unit4.6 逐里年度特徵變動 | paired_descriptive_changes | [village_temporal_feature_changes.csv.gz](finding/assets/taipei_cross_year_temporal_stability/village_temporal_feature_changes.csv.gz) | [模型契約](finding/assets/taipei_cross_year_temporal_stability/temporal_model_registry.json)、[獨立核對](finding/assets/taipei_cross_year_temporal_stability/temporal_reproducibility.json) | [Notebook](finding/taipei_cross_year_temporal_stability.ipynb) | 2026-11-30：1,368列，序列化重開、主鍵／年度分母與資格核對；零fit，僅固定分類及配對描述 | `93f9d65feffe32be6cc199431fc2bb28425aef158ae089ffdc66c384fe2f62cc` |
-| Unit4.7 Pooled建議群組 | pending_approval_fixed_cluster_labels | [final_pooled_cluster_assignments.csv](finding/assets/taipei_final_cluster_selection_delivery/final_pooled_cluster_assignments.csv) | [schema](finding/assets/taipei_final_cluster_selection_delivery/final_cluster_assignment_schema.json)、[驗證](finding/assets/taipei_final_cluster_selection_delivery/chapter4_reproducibility.json) | [Notebook](finding/taipei_final_cluster_selection_delivery.ipynb) | 2026-11-30：456列，主鍵／原標籤／輪廓／品質／地理獨立核對；零fit，待模型人工核准；無B/C數值 | `3ee2ecf2871e72f00659ccc61494fea0276e221c6a31710e6a95f8b3362184cf` |
-| Unit4.7 年度固定群組 | frozen_temporal_assignment_delivery | [final_temporal_cluster_assignments.csv.gz](finding/assets/taipei_final_cluster_selection_delivery/final_temporal_cluster_assignments.csv.gz) | [schema](finding/assets/taipei_final_cluster_selection_delivery/final_cluster_assignment_schema.json)、[驗證](finding/assets/taipei_final_cluster_selection_delivery/chapter4_reproducibility.json) | [Notebook](finding/taipei_final_cluster_selection_delivery.ipynb) | 2026-11-30：1368列，主鍵／原標籤／輪廓／品質／地理獨立核對；零fit，待模型人工核准；無B/C數值 | `9cefaf86286fc4b87acfad539cde3ea4020af88e4079b35abaec2172607b09d5` |
+| Unit4.7 Pooled建議群組 | pending_approval_fixed_cluster_labels | [final_pooled_cluster_assignments.csv](finding/assets/taipei_final_cluster_selection_delivery/final_pooled_cluster_assignments.csv) | [schema](finding/assets/taipei_final_cluster_selection_delivery/final_cluster_assignment_schema.json)、[驗證](finding/assets/taipei_final_cluster_selection_delivery/chapter4_reproducibility.json) | [Notebook](finding/taipei_final_cluster_selection_delivery.ipynb) | 2026-11-30：456列，主鍵／原標籤／輪廓／品質／地理獨立核對；零fit；學生於5.1以新附錄核准（舊pending檔保留）；無B/C數值 | `3ee2ecf2871e72f00659ccc61494fea0276e221c6a31710e6a95f8b3362184cf` |
+| Unit4.7 年度固定群組 | frozen_temporal_assignment_delivery | [final_temporal_cluster_assignments.csv.gz](finding/assets/taipei_final_cluster_selection_delivery/final_temporal_cluster_assignments.csv.gz) | [schema](finding/assets/taipei_final_cluster_selection_delivery/final_cluster_assignment_schema.json)、[驗證](finding/assets/taipei_final_cluster_selection_delivery/chapter4_reproducibility.json) | [Notebook](finding/taipei_final_cluster_selection_delivery.ipynb) | 2026-11-30：1368列，主鍵／原標籤／輪廓／品質／地理獨立核對；零fit；學生於5.1以新附錄核准（舊pending檔保留）；無B/C數值 | `9cefaf86286fc4b87acfad539cde3ea4020af88e4079b35abaec2172607b09d5` |
+| Unit5.1 逐里分群形成解釋 | fixed_model_assignment_explanations | [village_assignment_explanations.csv.gz](finding/assets/taipei_external_comparison_design_explainability/village_assignment_explanations.csv.gz) | [schema](finding/assets/taipei_external_comparison_design_explainability/village_assignment_explanation_schema.json)、[獨立驗證](finding/assets/taipei_external_comparison_design_explainability/unit51_reproducibility.json) | [Notebook](finding/taipei_external_comparison_design_explainability.ipynb) | 2026-11-30：456列、76欄、village_id唯一，3中心距離與8有符號貢獻核對；原標籤完全重現、0fit、無B/C數值 | `532c04278cf9fc71c00720f5f3f789aaee820141221fc4f7708771d2a2f0c27e` |
+| Unit5.1A GMM後驗歸屬 | conditional_gaussian_responsibilities | [gmm_posterior_memberships.csv.gz](finding/assets/taipei_gmm_probabilistic_clustering/gmm_posterior_memberships.csv.gz) | [schema](finding/assets/taipei_gmm_probabilistic_clustering/gmm_membership_schema.json)、[驗證](finding/assets/taipei_gmm_probabilistic_clustering/unit51a_reproducibility.json) | [Notebook](finding/taipei_gmm_probabilistic_clustering.ipynb) | 2026-11-30：27360列，主鍵model_id＋village_id＋original_component_id、row sum／MAP／entropy核對；固定456里／20規格，K1NA；非真實標籤機率／事故比例，GMM待採用 | `20accff4248ef1e1bb91c39ccc2ec707607a2e04d933f232521124e8a3dd899f` |
+| Unit5.1A GMM分類不確定性 | model_conditional_entropy_probability_margin | [gmm_classification_uncertainty.csv](finding/assets/taipei_gmm_probabilistic_clustering/gmm_classification_uncertainty.csv) | [schema](finding/assets/taipei_gmm_probabilistic_clustering/gmm_membership_schema.json)、[驗證](finding/assets/taipei_gmm_probabilistic_clustering/unit51a_reproducibility.json) | [Notebook](finding/taipei_gmm_probabilistic_clustering.ipynb) | 2026-11-30：9120列，主鍵model_id＋village_id、row sum／MAP／entropy核對；固定456里／20規格，K1NA；非真實標籤機率／事故比例，GMM待採用 | `a26a9c379e154704865fb75b93c9b9f9631ffbcd76eaf6166f513554347733a8` |
 
 ## Key Contributions
 
@@ -1013,5 +1048,7 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 | 待人工驗收後記錄 | 2026-11-30 Codex 協助 [Unit 4.3](finding/taipei_cluster_stability_algorithm_comparison.ipynb) 擬合、執行、驗證與製圖。[完成報告](report/taipei-cluster-stability-algorithm-comparison-completion.md)。人工成果及審查待登錄。 | 待學生提交與實際貢獻核對 |
 | 待人工驗收後記錄 | 2026-11-30 Codex 協助 [Unit 4.4](finding/taipei_cluster_profiling_interpretation.ipynb) 的輪廓、研究架構、地圖與核驗。[完成報告](report/taipei-cluster-profiling-interpretation-completion.md)。人工工作待據實確認。 | `0bf430a23c8275a091fe1660a8d941bf660045af`（本機成果已核對；即時遠端、人工貢獻及審查待確認） |
 | 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.5](finding/taipei_preprocessing_spatial_sensitivity.ipynb)固定K敏感度、矩陣、地圖、歷史對齊補充及獨立驗證。[完成報告](report/taipei-preprocessing-spatial-sensitivity-completion.md)。成員人工貢獻／審查待據實確認。 | `0bf430a23c8275a091fe1660a8d941bf660045af`（本機成果已核對；即時遠端、人工貢獻及審查待確認） |
-| 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.6](finding/taipei_cross_year_temporal_stability.ipynb)固定年度指派、轉移／輪廓／距離、門檻與S1、19圖及獨立驗證。[完成報告](report/taipei-cross-year-temporal-stability-completion.md)。人工實際工作與審查待確認。 | 待學生提交及實際貢獻核對 |
-| 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.7](finding/taipei_final_cluster_selection_delivery.ipynb)證據整合、待核准模型／標籤／Findings、Chapter5規劃與獨立驗證、PROJECT紀錄。[報告](report/taipei-final-cluster-selection-delivery-completion.md)。成員人工實際工作與審查待確認。 | 待提交（貢獻紀錄未完成） |
+| 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.6](finding/taipei_cross_year_temporal_stability.ipynb)固定年度指派、轉移／輪廓／距離、門檻與S1、19圖及獨立驗證。[完成報告](report/taipei-cross-year-temporal-stability-completion.md)。人工實際工作與審查待確認。 | `14578ccccef16bb04698bb5cd3daa71128d94ed8`（本機提交內容已核對，遠端待核對；人工歸屬待確認） |
+| 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.7](finding/taipei_final_cluster_selection_delivery.ipynb)證據整合、待核准模型／標籤／Findings、Chapter5規劃與獨立驗證、PROJECT紀錄。[報告](report/taipei-final-cluster-selection-delivery-completion.md)。成員人工實際工作與審查待確認。 | `14578ccccef16bb04698bb5cd3daa71128d94ed8`（本機提交內容已核對，遠端待核對；人工歸屬待確認） |
+| 待人工驗收後據實登錄（DA／DE／PM為預定職務） | 2026-11-30 Codex協助[Unit5.1](finding/taipei_external_comparison_design_explainability.ipynb)最終核准登錄、Finding02／03正式交付、456里距離／有符號解釋、代表／邊界案例、圖表、外部方法規劃及獨立驗證。[報告](report/taipei-external-comparison-design-explainability-completion.md)。實際成員修改與本單元人工驗收待確認。 | 待提交（貢獻紀錄未完成） |
+| 待人工驗收後據實登錄 | 2026-11-30 Codex協助[Unit5.1A](finding/taipei_gmm_probabilistic_clustering.ipynb)Framework2.1／GMM有限擬合／HardSoft／案例／穩定／敏感度／地圖／獨立驗證及方法交接。[報告](report/taipei-gmm-probabilistic-clustering-completion.md)。DA／DE／PM為預定職務，成員實際工作與本單元驗收待確認。 | 待提交（貢獻紀錄未完成） |

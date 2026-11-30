@@ -1,0 +1,29 @@
+{
+  "status": "proposed_pending_student_method_review",
+  "statistical_protocol_approved": false,
+  "external_B_C_analysis_executed": false,
+  "unit52_execution_authorized": false,
+  "source": "finding/assets/taipei_spatial_heterogeneity_analysis/spatial_weights.json",
+  "graph_contract": "Use original Chapter3 fixed Queen graph / vertex IDs and row-standardization convention; no rebuilding neighbors or geometry.",
+  "isolated_ids": [
+    "6300300008",
+    "6301100034",
+    "6301100037"
+  ],
+  "isolates": "Retain isolates; separately report statistic convention and effective denominator, no fabricated neighbors.",
+  "future_diagnostics": [
+    "External-variable spatial autocorrelation with documented NA/weights policy",
+    "Residual spatial autocorrelation only if a model is authorized",
+    "12 leave-one-district-out descriptive contrasts"
+  ],
+  "possible_inference": "Spatial robust covariance or defensible block resampling must specify target, effective sample information and block/small-sample assumptions.",
+  "district_limit": "Only12 administrative districts: generic cluster-robust asymptotics may be poor; do not claim ordinary robust SE automatically solves dependence.",
+  "permutation": "No automatic ordinary label permutation: justify what is exchangeable and whether group sizes/local spatial structure are preserved. Constrained permutations change the null and do not by themselves prove validity.",
+  "limitations": [
+    "Existing geometry holes/minor overlap and snapshot versions retained",
+    "No direct adjacency is not independence",
+    "Cluster0/1/2 are nominal IDs, never continuous Moran I values"
+  ],
+  "B_C_spatial_diagnostics_executed": false,
+  "source_sha256": "67423c50a985ab476ae11331f46ffe21a7c468ee7788c0d6c55fef9dacbbf927"
+}

@@ -1,0 +1,216 @@
+{
+  "status": "passed",
+  "baseline_models_verified": [
+    "GMM-spherical-K1",
+    "GMM-spherical-K2",
+    "GMM-spherical-K3",
+    "GMM-spherical-K4",
+    "GMM-spherical-K5",
+    "GMM-diag-K1",
+    "GMM-diag-K2",
+    "GMM-diag-K3",
+    "GMM-diag-K4",
+    "GMM-diag-K5",
+    "GMM-tied-K1",
+    "GMM-tied-K2",
+    "GMM-tied-K3",
+    "GMM-tied-K4",
+    "GMM-tied-K5",
+    "GMM-full-K1",
+    "GMM-full-K2",
+    "GMM-full-K3",
+    "GMM-full-K4",
+    "GMM-full-K5"
+  ],
+  "maximum_posterior_absolute_error": 7.827072323607354e-15,
+  "stability_models_checked": 140,
+  "valid_experiment_denominators": {
+    "GMM-diag-K3": {
+      "init": {
+        "planned": 20,
+        "valid": 20,
+        "aligned": 20
+      },
+      "sub": {
+        "planned": 50,
+        "valid": 50,
+        "aligned": 50
+      }
+    },
+    "GMM-diag-K4": {
+      "init": {
+        "planned": 20,
+        "valid": 20,
+        "aligned": 20
+      },
+      "sub": {
+        "planned": 50,
+        "valid": 50,
+        "aligned": 50
+      }
+    }
+  },
+  "manual_cases": [
+    {
+      "case": "K1",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "complete_separation",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "high_overlap",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "uniform_entropy",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "no_MAP_member",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "component_label_permutation",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "partial_alignment",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "near_singular_covariance",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "logsumexp_normalization",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "entropy_boundaries",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "soft_mass",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "weighted_missingness",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "posterior_TV",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "same_entropy_different_probabilities",
+      "passed": true,
+      "research_evidence": false
+    }
+  ],
+  "negative_tests": [
+    {
+      "case": "approval_path:C:\\Users\\user\\OneDrive\\桌面\\大學\\課程\\院學士\\資料科學與社會研究\\DSSI2026-group",
+      "passed": true,
+      "reason": "Missing Unit5.1A approval"
+    },
+    {
+      "case": "matrix_fp:bad",
+      "passed": true,
+      "reason": "M03 matrix mismatch"
+    },
+    {
+      "case": "models:{'A-M03-K3': {'model_id': 'A-M03-K3', 'model_role': 'primary",
+      "passed": true,
+      "reason": "Model fingerprint mismatch A-M03-K3"
+    },
+    {
+      "case": "action:formal_KMeans_refit",
+      "passed": true,
+      "reason": "Unauthorized action formal_KMeans_refit"
+    },
+    {
+      "case": "action:B_C_model_selection",
+      "passed": true,
+      "reason": "Unauthorized action B_C_model_selection"
+    },
+    {
+      "case": "unit:5.2",
+      "passed": true,
+      "reason": "Unauthorized unit 5.2"
+    },
+    {
+      "case": "unit:6",
+      "passed": true,
+      "reason": "Unauthorized unit 6"
+    },
+    {
+      "case": "action:GMM_temporal",
+      "passed": true,
+      "reason": "Unauthorized action GMM_temporal"
+    }
+  ],
+  "fixed_source_count": 406,
+  "protected_existing_files": 775,
+  "geography": {
+    "village_n": 456,
+    "district_n": 12,
+    "EPSG": 3826
+  },
+  "GMM_fit_calls": 168,
+  "EM_initialization_attempts": 1600,
+  "internal_KMeans_initializations": 1600,
+  "formal_KMeans_refit_calls": 0,
+  "GMM_temporal_analysis": false,
+  "B_C_group_analysis": false,
+  "GMM_final_approval": false,
+  "unit52_authorized": false,
+  "Full_ModeB": false,
+  "refits": {
+    "prespecified": true,
+    "records": [
+      {
+        "reference": "GMM-spherical-K3",
+        "reference_fingerprint": "c58b3a1eafe0265968f977adf38b816b12d2f349b4500c680c98a36779fa9c26",
+        "refit_fingerprint": "6b743e2725fe3a910457c3ddef81563c495344b0e44277bc113b435784562b71",
+        "comparison_mapping": [
+          0,
+          1,
+          2
+        ],
+        "loglik_absolute_difference": 0.0,
+        "max_posterior_absolute_difference": 0.0,
+        "tolerance": 1e-06,
+        "passed": true
+      },
+      {
+        "reference": "GMM-full-K3",
+        "reference_fingerprint": "751b04777a0deaf8c0c8e87eaaac261dc7eca260e38b8dfe3a47cb46f5349277",
+        "refit_fingerprint": "0e11cb7d2c995e3acbe5c76880c2652ea579971f4c5ae0e1d97f775bb642830f",
+        "comparison_mapping": [
+          0,
+          1,
+          2
+        ],
+        "loglik_absolute_difference": 0.0,
+        "max_posterior_absolute_difference": 0.0,
+        "tolerance": 1e-06,
+        "passed": true
+      }
+    ]
+  }
+}

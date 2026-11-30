@@ -1,0 +1,55 @@
+{
+  "authorization": {
+    "chapter4_final_approval": true,
+    "unit51_technical_complete": true,
+    "framework2_1_authorized": true,
+    "unit51a_authorized": true,
+    "GMM_final_approved": false,
+    "unit52_authorized": false,
+    "TrackB_authorized": false,
+    "GMM_temporal_authorized": false
+  },
+  "negative_tests": [
+    {
+      "case": "approval_path:C:\\Users\\user\\OneDrive\\桌面\\大學\\課程\\院學士\\資料科學與社會研究\\DSSI2026-group",
+      "passed": true,
+      "reason": "Missing Unit5.1A approval"
+    },
+    {
+      "case": "matrix_fp:bad",
+      "passed": true,
+      "reason": "M03 matrix mismatch"
+    },
+    {
+      "case": "models:{'A-M03-K3': {'model_id': 'A-M03-K3', 'model_role': 'primary",
+      "passed": true,
+      "reason": "Model fingerprint mismatch A-M03-K3"
+    },
+    {
+      "case": "action:formal_KMeans_refit",
+      "passed": true,
+      "reason": "Unauthorized action formal_KMeans_refit"
+    },
+    {
+      "case": "action:B_C_model_selection",
+      "passed": true,
+      "reason": "Unauthorized action B_C_model_selection"
+    },
+    {
+      "case": "unit:5.2",
+      "passed": true,
+      "reason": "Unauthorized unit 5.2"
+    },
+    {
+      "case": "unit:6",
+      "passed": true,
+      "reason": "Unauthorized unit 6"
+    },
+    {
+      "case": "action:GMM_temporal",
+      "passed": true,
+      "reason": "Unauthorized action GMM_temporal"
+    }
+  ],
+  "fixed_sources_count": 406
+}

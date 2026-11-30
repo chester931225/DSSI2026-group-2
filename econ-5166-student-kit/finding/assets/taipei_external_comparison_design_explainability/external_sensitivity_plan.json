@@ -1,0 +1,52 @@
+{
+  "status": "proposed_pending_student_method_review",
+  "statistical_protocol_approved": false,
+  "external_B_C_analysis_executed": false,
+  "unit52_execution_authorized": false,
+  "main": "All456 fixed primary labels; per-variable eligible subsets only.",
+  "one_at_a_time": [
+    {
+      "id": "stable075",
+      "rule": "Exclude original fixed-subsample assignment_stability <0.75; no relabeling."
+    },
+    {
+      "id": "stable090",
+      "rule": "Supplementary exclusion <0.90."
+    },
+    {
+      "id": "low_margin",
+      "rule": "Original bottom-decile reference Euclidean margin flag; threshold not external-result-tuned."
+    },
+    {
+      "id": "negative_silhouette",
+      "rule": "Original silhouette<0 diagnostic."
+    },
+    {
+      "id": "T5",
+      "rule": "Original minimum valid A denominator>=5."
+    },
+    {
+      "id": "T10",
+      "rule": "Original minimum valid A denominator>=10."
+    },
+    {
+      "id": "M04",
+      "rule": "Fixed approved A-M04-K2 dependent comparison."
+    },
+    {
+      "id": "S1_fixed_labels",
+      "rule": "Same primary labels, alternate external-data spatial specification if its variable contract exists."
+    },
+    {
+      "id": "S1_existing_labels",
+      "rule": "Existing4.5 S1 classification, same external variable; explicitly distinct from changing external-data assignment."
+    },
+    {
+      "id": "historical_boundary",
+      "rule": "Only needed existing verified historical sensitivity, report availability; no new GIS or refits."
+    }
+  ],
+  "no_cartesian_search": true,
+  "thresholds_are_not_probability_calibration": true,
+  "all_villages_retained_in_primary": true
+}

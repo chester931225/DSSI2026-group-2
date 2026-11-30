@@ -1,0 +1,69 @@
+{
+  "version": "1.0_after_GMM",
+  "status": "proposed_pending_student_method_and_GMM_review",
+  "source_unit51_contract": "finding\\assets\\taipei_external_comparison_design_explainability\\external_comparison_analysis_protocol.json",
+  "source_sha256": "dde2c9772b00203b24e23f7a1080843b873984cd713bd4c887d9f78deea7d123",
+  "original_KMeans_primary": true,
+  "estimands": {
+    "KMeans_hard": "mean of valid X among fixed KMeans group members",
+    "GMM_MAP": "mean of valid X among GMM MAP members",
+    "GMM_soft": "sum_valid(gamma_ik X_i)/sum_valid(gamma_ik) conditional model-weighted observed-village mean; not unbiased latent-class mean without further assumptions/correction"
+  },
+  "weight_contract": {
+    "missing": "Exclude missing X from numerator and weight denominator only; preserve full village skeleton, no zero-fill.",
+    "weight_sum": "sum_valid gamma",
+    "weighted_median": "Smallest observed X with cumulative normalized gamma>=0.5; tie by village_id.",
+    "weighted_variance": "sum_valid gamma*(X-weighted_mean)^2 / sum_valid gamma, descriptive population-weight variance; not an automatic independent-sample estimator.",
+    "effective_size": "(sum gamma)^2/sum gamma^2 concentration diagnostic, not independent N",
+    "effect_size": "Primary original-unit weighted mean difference; optional divide by sqrt((weighted_variance_g+weighted_variance_h)/2), NA if zero/inadequate. No iid SE implied."
+  },
+  "inference_policy": "Shared villages contribute to multiple soft groups. Do not apply ordinary Welch/KW to replicated weighted classes; model estimation, shared observations and spatial dependence require new approved uncertainty design.",
+  "core_B_variables": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "main_C_variables": [
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "mean_injuries_per_accident",
+    "mean_annual_observed_accidents_per_fixed_km2"
+  ],
+  "unit51_statistical_protocol_approved": false,
+  "GMM_adoption_approved": false,
+  "unit52_authorized": false,
+  "B_C_numeric_analysis": false,
+  "roadmap": [
+    {
+      "unit": "5.1",
+      "authorized": false
+    },
+    {
+      "unit": "5.1A",
+      "authorized": true
+    },
+    {
+      "unit": "5.2",
+      "authorized": false
+    },
+    {
+      "unit": "5.3",
+      "authorized": false
+    },
+    {
+      "unit": "5.4",
+      "authorized": false
+    },
+    {
+      "unit": "5.5",
+      "authorized": false
+    },
+    {
+      "unit": "5.6",
+      "authorized": false
+    }
+  ],
+  "TrackB": "Independent Chapter6 continuous association, unexecuted; not used for retuning hard or soft models."
+}

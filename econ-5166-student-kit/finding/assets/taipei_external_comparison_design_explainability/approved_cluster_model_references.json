@@ -1,0 +1,46 @@
+{
+  "approval_source": "finding\\assets\\taipei_external_comparison_design_explainability\\chapter4_final_student_approval.json",
+  "approval_sha256": "75fc1dd6f6b189e94bd4a250ea4db78a8a2087be9bc75a4de1015f2ef3958e29",
+  "models": {
+    "A-M03-K3": {
+      "model_fingerprint": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+      "source": "finding\\assets\\taipei_final_cluster_selection_delivery\\final_cluster_model_registry.json",
+      "source_sha256": "f0630dab4cf90dcf961d0a576a7d4de0bd550e7d7f24bb95e48281f606f05432",
+      "student_approved": true,
+      "original_labels_retained": true,
+      "role": "primary_descriptive"
+    },
+    "A-M04-K2": {
+      "model_fingerprint": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8",
+      "source": "finding\\assets\\taipei_final_cluster_selection_delivery\\final_cluster_model_registry.json",
+      "source_sha256": "f0630dab4cf90dcf961d0a576a7d4de0bd550e7d7f24bb95e48281f606f05432",
+      "student_approved": true,
+      "original_labels_retained": true,
+      "role": "location_comparison"
+    },
+    "B-M04-K2": {
+      "model_fingerprint": "f6259ef70904e66cbf46811d73768f6d664a54029d2003256f22e3d3e1f83c04",
+      "source": "finding\\assets\\taipei_final_cluster_selection_delivery\\final_cluster_model_registry.json",
+      "source_sha256": "f0630dab4cf90dcf961d0a576a7d4de0bd550e7d7f24bb95e48281f606f05432",
+      "student_approved": true,
+      "original_labels_retained": true,
+      "role": "temporal_priority"
+    },
+    "B-M04-K3": {
+      "model_fingerprint": "9ca375d9a34f8e39d3f223cc975b77fbf1acfa591028e3fb1b0541965443c100",
+      "source": "finding\\assets\\taipei_final_cluster_selection_delivery\\final_cluster_model_registry.json",
+      "source_sha256": "f0630dab4cf90dcf961d0a576a7d4de0bd550e7d7f24bb95e48281f606f05432",
+      "student_approved": true,
+      "original_labels_retained": true,
+      "role": "temporal_comparison"
+    },
+    "B-M03-K2": {
+      "model_fingerprint": "b49981a304c07c787c5fb73813bfce401819e00b9c4f06117d2b14514603ebc3",
+      "source": "finding\\assets\\taipei_final_cluster_selection_delivery\\final_cluster_model_registry.json",
+      "source_sha256": "f0630dab4cf90dcf961d0a576a7d4de0bd550e7d7f24bb95e48281f606f05432",
+      "student_approved": true,
+      "original_labels_retained": true,
+      "role": "temporal_comparison"
+    }
+  }
+}

@@ -1,0 +1,178 @@
+{
+  "clusters": {
+    "0": {
+      "approved_name": "側撞偏高、深夜偏低型",
+      "Accident profile": {
+        "status": "evaluated",
+        "raw_equal_village_mean": [
+          0.17094635161442417,
+          0.16013736719713623,
+          0.061603760195097085,
+          0.19759845139583943,
+          0.6528880703863076,
+          0.11425853920809788,
+          0.2627402003185699,
+          0.0934339455236851
+        ],
+        "feature_order": [
+          "morning_peak_ratio",
+          "evening_peak_ratio",
+          "late_night_ratio",
+          "weekend_ratio",
+          "intersection_ratio",
+          "rear_end_ratio",
+          "side_collision_ratio",
+          "pedestrian_collision_ratio"
+        ]
+      },
+      "Population density": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Elderly ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Children ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Road density": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Major road ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Land use": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Transport facilities": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Accident burden": {
+        "status": "not_evaluated",
+        "value": null
+      }
+    },
+    "1": {
+      "approved_name": "追撞偏高、路口比例偏低型",
+      "Accident profile": {
+        "status": "evaluated",
+        "raw_equal_village_mean": [
+          0.14149558936713044,
+          0.1473959901219728,
+          0.10063957379186964,
+          0.2181113779474708,
+          0.5390413862878192,
+          0.189490616945585,
+          0.1484541263978013,
+          0.0680611720221771
+        ],
+        "feature_order": [
+          "morning_peak_ratio",
+          "evening_peak_ratio",
+          "late_night_ratio",
+          "weekend_ratio",
+          "intersection_ratio",
+          "rear_end_ratio",
+          "side_collision_ratio",
+          "pedestrian_collision_ratio"
+        ]
+      },
+      "Population density": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Elderly ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Children ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Road density": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Major road ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Land use": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Transport facilities": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Accident burden": {
+        "status": "not_evaluated",
+        "value": null
+      }
+    },
+    "2": {
+      "approved_name": "追撞偏低、週末偏高型",
+      "Accident profile": {
+        "status": "evaluated",
+        "raw_equal_village_mean": [
+          0.13464562063271485,
+          0.12288319980451108,
+          0.10833624922708032,
+          0.25981110607230135,
+          0.6287901689572198,
+          0.08458991881630079,
+          0.15559813144581283,
+          0.13487193810816503
+        ],
+        "feature_order": [
+          "morning_peak_ratio",
+          "evening_peak_ratio",
+          "late_night_ratio",
+          "weekend_ratio",
+          "intersection_ratio",
+          "rear_end_ratio",
+          "side_collision_ratio",
+          "pedestrian_collision_ratio"
+        ]
+      },
+      "Population density": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Elderly ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Children ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Road density": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Major road ratio": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Land use": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Transport facilities": {
+        "status": "not_evaluated",
+        "value": null
+      },
+      "Accident burden": {
+        "status": "not_evaluated",
+        "value": null
+      }
+    }
+  }
+}

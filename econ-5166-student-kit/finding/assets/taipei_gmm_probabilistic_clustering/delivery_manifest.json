@@ -1,0 +1,428 @@
+{
+  "unit": "5.1A",
+  "date": "2026-11-30",
+  "self_excluded": true,
+  "narrative_report_excluded": true,
+  "files": [
+    {
+      "path": "PROJECT.md",
+      "bytes": 329931,
+      "sha256": "7a143cbbac94ca9beb7f203f7c9ef2d6486e1849595ac7b55acaeee47a0c6ba2",
+      "mutable_context": true
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/01-GMM-workflow.png",
+      "bytes": 183663,
+      "sha256": "bd22f5b90cd78a6d38d19de7bb83e336ed1edbf880142f332be9026eed475b35",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/02-covariance-teaching.png",
+      "bytes": 117724,
+      "sha256": "25b983f555aa59b2d72df89d6295dbd40db8fd42d950534103af1e201825ae14",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/03-information-criteria.png",
+      "bytes": 159806,
+      "sha256": "df279d01c71dbea6a4285130333b7a7f7c46b5cf50fba3c9222d94fcb0bab78f",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/04-density-and-diagnostics.png",
+      "bytes": 207944,
+      "sha256": "0c6137cfb2ab1b2634d3aea4fcdc377ade8c5bc5474165716ae78024e44af745",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/05-hard-soft-sizes.png",
+      "bytes": 89336,
+      "sha256": "47e367d58d2ac1dca8dbc69a7fb0d616effb41dcb15e21abd1ec1b05459607d2",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/06-posterior-and-entropy-distributions.png",
+      "bytes": 121395,
+      "sha256": "9de9780baf7a99c32f3dadee77bf4227e0f0a01b7c3e158f731f040f0e184772",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/07-hard-soft-accident-profiles.png",
+      "bytes": 263302,
+      "sha256": "809b908e174013b264a374f928f635eb8b6b3dfeb7fc48366766a50d8d778bda",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/08-KMeans-GMM-profile-comparison.png",
+      "bytes": 234187,
+      "sha256": "acfeabd325b6413a19b46f6e26fc8ff7c141fc89c6ede1c88e99ad4398898f74",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/09-overlap-contingency.png",
+      "bytes": 70986,
+      "sha256": "a640e1b9693b0d870b41fd3ec0ef77ebb57a3c1013e5a664dd01a4187320c38c",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/10-covariance-and-correlations.png",
+      "bytes": 768182,
+      "sha256": "c2ab060c8e932fdca1c3a607e4c88926668654c3e418fd8164e4069e71fca089",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/11-uncertainty-model-comparison.png",
+      "bytes": 133636,
+      "sha256": "ed5ba0e898922a644ecae1fbe3086a32decf6c147c134c40d88b1726b1757909",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/12-representative-posteriors.png",
+      "bytes": 86532,
+      "sha256": "c66fa38b846f4eb7e377251d10019ab5ab46d6b369a52b7c70e0efc0043b4ad5",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/13-SanYu-complete-comparison.png",
+      "bytes": 122738,
+      "sha256": "7856ceb8c5086d10f99d8b15c3a8a820c8424f9bf9a34dd30ec290718c6acc20",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/14-initialization-stability.png",
+      "bytes": 244231,
+      "sha256": "0dad2e83dd419e9e70a4393cf40cb99c8e4e6fc252caa2bf64bb0d7f0414921d",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/15-subsampling-hard-soft-stability.png",
+      "bytes": 341410,
+      "sha256": "5a920d6e3eae231e2c5bd2f7274b2c1b10bc9194d2697b0da6f8797c1e5f96bf",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/16-method-sensitivity.png",
+      "bytes": 86187,
+      "sha256": "30b03351dae86bf682f1f327058fcb6500234b7eee0d6ebcea1dc9513ac960ae",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/17-MAP-and-disagreement-maps.png",
+      "bytes": 632987,
+      "sha256": "659676438f775b6a42f671874472537f10fd7ad36ed3e7cda8dd3a73e8695a4b",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/18-component-probability-maps.png",
+      "bytes": 561537,
+      "sha256": "65a3fff7d49e3ecd5996b5d30933454bf07a25fa839b2f9fa10446bf96a90e90",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/19-classification-uncertainty-maps.png",
+      "bytes": 562758,
+      "sha256": "7fa048005bef24854a0741315de2a28a9a375b64f613b886fc098a28116a2d25",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/20-integrated-GMM-evidence.png",
+      "bytes": 166909,
+      "sha256": "a2d9fb706be6b4143902826b9ea88a6ae1b6010afb473929a4859974a3894dee",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/analysis_ready_validation.json",
+      "bytes": 23977,
+      "sha256": "d945ba9a1d11a98b0edc8c739cea59a26c940b4a709289c9ffa4a40aecbe6b8d",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/analysis_variable_summary.json",
+      "bytes": 71222,
+      "sha256": "7dffcb5f085daee8049b529fd6642c65dfb37663d7422254f899ec944b42429c",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/chapter5_soft_comparison_contract.json",
+      "bytes": 2695,
+      "sha256": "a44cf0d9e2dac56e4567f13fd43a0ac183cd3ac6573ea553f0c5c77dde5bf652",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/environment_versions.json",
+      "bytes": 293,
+      "sha256": "05e7a1ac007d34ac9d34d83ab2116dc70becc4d6c4a47a67f7b9619c29a87550",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/execution_readiness.json",
+      "bytes": 1453,
+      "sha256": "7429f26565b030cddcc4b8800693878b269841bc517acda7ea79b0ce042e67d8",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/figure_manifest.json",
+      "bytes": 7050,
+      "sha256": "3579d9f68da55216d72102d4ff47adf3ef53c2c4cfc0bd5d751b2e5188f4edea",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_all_fitted_parameters.json",
+      "bytes": 3050593,
+      "sha256": "58ba4e32491866e2a5de6c8898be4fdf80374937e48cc6fec5cb117675a9e16a",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_analysis_protocol.json",
+      "bytes": 3980,
+      "sha256": "737dfc83973bca67cfaab69992b8eb45413da80f0d3b94ff83abdb1ff8fa260f",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_candidate_screening.json",
+      "bytes": 445,
+      "sha256": "c7bd7c2f655430dcca2742c05773136a2bbbff389c253c0eb080dc29c8daae46",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_classification_uncertainty.csv",
+      "bytes": 932407,
+      "sha256": "a26a9c379e154704865fb75b93c9b9f9631ffbcd76eaf6166f513554347733a8",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_cluster_profiles.json",
+      "bytes": 94955,
+      "sha256": "2b4be8c753c7fa7f4852f17b8906b9f7c567578fa94681091afa50d7234e4106",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_component_alignment.json",
+      "bytes": 542,
+      "sha256": "4ccdf895fadc6213ad4f7f3864c9dfee00bd52cf8a9fb3efee21c5343bcb3218",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_component_naming_proposals.json",
+      "bytes": 31646,
+      "sha256": "a1deab399e96498d2498c3de08deb45286e29215b5903e6eb03343d175fe07aa",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_execution_ledger.json",
+      "bytes": 40205,
+      "sha256": "000383d27d5f2862226b908587165e4c9e68cd0962bc197dfaad77155fe70c73",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_experiment_registry.json",
+      "bytes": 756166,
+      "sha256": "caf83d9f8e2a97f4fbbbb72d7c18fd5a6caf07d4963351ecfd940e06cb78b8f4",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_geographic_diagnostics.json",
+      "bytes": 9091,
+      "sha256": "ef1a435c26e8f541048f2508b1e48d2af8167993bcfc85027d9f1d5a12def7c8",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_independent_refit_verification.json",
+      "bytes": 947,
+      "sha256": "38cd85d899c64a1fb2b814f667bcc9be73d9f2b72288fae1848c58471510a724",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_kmeans_village_comparison.csv",
+      "bytes": 54462,
+      "sha256": "444b5d10b4c1c003c6ef5ceb693bf3cd12e9ddc81844da4b7a116b3ee63c7c60",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_membership_schema.json",
+      "bytes": 1364,
+      "sha256": "b69bd9a8a873e2e08c60cb1ec0964bab1823cfd52ce65ce1b56974746d6a01ae",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_method_sensitivity.json",
+      "bytes": 1381132,
+      "sha256": "4229f7661419d561f41ae7d2038361d9ffb05f5e4e218ab502dd2fe43b919b92",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_model_parameters.json",
+      "bytes": 500309,
+      "sha256": "549b413a01ee877368583c887431a5896c6936f8ee9e0ed30f926a94e97659ad",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_model_recommendation.json",
+      "bytes": 715315,
+      "sha256": "a08d23c9090939f45ea49d5e7f7b9fba1cc01d759453824ab0f40adcb632657d",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_model_registry.json",
+      "bytes": 4719,
+      "sha256": "16c265a07f3671fdea12dc64f9125280326e6a55ed32f7c8025d18936e84f210",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_model_selection_metrics.json",
+      "bytes": 43266,
+      "sha256": "c01bdd251b34e3344349cf9c1a5aacfe0831e1d6f94374944da4d3d8adbca239",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_posterior_memberships.csv.gz",
+      "bytes": 333785,
+      "sha256": "20accff4248ef1e1bb91c39ccc2ec707607a2e04d933f232521124e8a3dd899f",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_representative_village_cases.json",
+      "bytes": 54372,
+      "sha256": "0f5ddf807cb5a4fc860092ed6de46e5426f2d5d0dd4528a4f57f6814b76a6324",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_stability_results.json",
+      "bytes": 22480120,
+      "sha256": "d50ffe78a7c0ba475b2c2885967b8828ecd297f7f980429314b34d08729b1aa6",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_stability_summary.json",
+      "bytes": 1612475,
+      "sha256": "056b28158edebca99b57c28e11f5fd54485372bfd865c41f8dfe90707a25b43a",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_subsample_memberships.csv.gz",
+      "bytes": 1765740,
+      "sha256": "be79576e42a38450ccbac6b16ac33794d2c68d9ecf68768d8760d951e59f5893",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_uncertainty_comparison.json",
+      "bytes": 2186,
+      "sha256": "4555928ba557f7997cdbccf6fb2ebaec3bf2af359bcad520e060c38ce3d065e7",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_uncertainty_summary.json",
+      "bytes": 21926,
+      "sha256": "5f5a96219c214e50b7e1bb9233c63de309032134d927e8df0c1266c70928520d",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/kmeans_gmm_comparison.json",
+      "bytes": 8770,
+      "sha256": "7accb9ab531b178c8028f6958765f5a25b16b1b25df5b214a4c73cf1db85990a",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/notebook_execution_validation.json",
+      "bytes": 333,
+      "sha256": "e78c6dc217cd55f0fbddc6cf0791667281cf09d395d7c197e98a6fbba5c1fa14",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/notebook_input_bindings.json",
+      "bytes": 70171,
+      "sha256": "964d904ae2bf9d14e9eec402fc5b36ee9c3730026d35a921c33c60efb057af0a",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/research_finding_04_candidate.json",
+      "bytes": 7739,
+      "sha256": "a04e74a6b494f2a7b152a9d45cf24b3cb9339aaeb05117c336275bfcd09b83a6",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/research_framework_revision_v2_1.json",
+      "bytes": 1189,
+      "sha256": "96e9d49f774213a0522473b9bc37a3ada6088e36f982e7ee9c81f8396b59ed68",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/san_yu_complete_case.json",
+      "bytes": 3006,
+      "sha256": "3a94e1e6b9586c3d95c2fe4b4b2023f6771d458fbdcb7ced4847e703413aff34",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/unit51a_acceptance_review.json",
+      "bytes": 16771,
+      "sha256": "93fe767d554e0d4d80993de13c7de3f8cc821b518fb8b27dcd30e779765d2a13",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/unit51a_delivery_scope.json",
+      "bytes": 15225,
+      "sha256": "37a853b86e0c130a7e497ce530a19e6017d07f5dfeed2a20afe41dc7c641888c",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/unit51a_reproducibility.json",
+      "bytes": 5068,
+      "sha256": "3d024cab3b886335318810989e8d9371b9dd7e91070979f2369d038e642f4929",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/unit51a_student_approval.json",
+      "bytes": 655,
+      "sha256": "9ef150c00d4bc1be0cbf75eb705eeb90f0be244ae405c45e2071829607460c67",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/unit52_handoff_after_gmm.json",
+      "bytes": 1146,
+      "sha256": "5573c4e4110bc2d3ab2229d09817b5062ed1156ffc28c09d9b13fcc225b8ebab",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/workspace_preflight.json",
+      "bytes": 117399,
+      "sha256": "f4a1c2b73f7a08d22e0db7ace5328c69c9f56c83e60a6df697f0129ce84058e2",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/taipei_gmm_probabilistic_clustering.ipynb",
+      "bytes": 7299135,
+      "sha256": "9a22c3b7b996cbabc18c99afb3b3b657c53f9ae7d7e3b64348dda0938dc3f73c",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/taipei_gmm_probabilistic_clustering_evidence.py",
+      "bytes": 18205,
+      "sha256": "2780d7091e3c5d1a6907cae5bf48402e01f4807a0a6ba331b74644132649c587",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/taipei_gmm_probabilistic_clustering_plots.py",
+      "bytes": 15937,
+      "sha256": "d6828715dd51de07835af8da9e29b35b5385a93fda4ea955ac46c2b37ee72344",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/taipei_gmm_probabilistic_clustering_support.py",
+      "bytes": 26456,
+      "sha256": "d30c6125f0067c679d7f7f4234b94f61535eebb998cf2efc048cb77555510899",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/validate_taipei_gmm_execution.py",
+      "bytes": 67237,
+      "sha256": "10a074cc93d7dc553632710733598a3d72988ddb54f12addc69a8435dd82e75e",
+      "mutable_context": false
+    },
+    {
+      "path": "finding/verify_taipei_gmm_probabilistic_clustering.py",
+      "bytes": 16051,
+      "sha256": "223bda0cb55aec503f07b09aec6afd99b042b25259d8d8b5277d75e3287894ff",
+      "mutable_context": false
+    }
+  ]
+}

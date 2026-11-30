@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "model": "A-M03-K3",
+  "fixed_before_case_calculation": true,
+  "external_values_used": false,
+  "typical": "Minimum squared distance to own original centroid, then ascending village_id.",
+  "clear": "Among assignment_stability >= 0.90, maximize relative Euclidean margin; ties higher stability then village_id. If none, maximize stability then relative margin then ID; record fallback.",
+  "boundary": "Minimum squared-distance margin d_second^2-d_assigned^2, then ascending village_id.",
+  "duplicates": "Retain duplicate selection slots and report distinct village count; never substitute an external-context example.",
+  "types": [
+    "typical",
+    "clear",
+    "boundary"
+  ],
+  "tie_break": "Exact numeric ordering, then village_id; no rounding for selection."
+}

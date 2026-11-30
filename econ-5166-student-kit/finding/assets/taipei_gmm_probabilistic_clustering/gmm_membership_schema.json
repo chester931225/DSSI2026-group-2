@@ -1,0 +1,32 @@
+{
+  "posterior_file": "finding\\assets\\taipei_gmm_probabilistic_clustering\\gmm_posterior_memberships.csv.gz",
+  "posterior_sha256": "20accff4248ef1e1bb91c39ccc2ec707607a2e04d933f232521124e8a3dd899f",
+  "posterior_rows": 27360,
+  "posterior_primary_key": [
+    "model_id",
+    "village_id",
+    "original_component_id"
+  ],
+  "classification_file": "finding\\assets\\taipei_gmm_probabilistic_clustering\\gmm_classification_uncertainty.csv",
+  "classification_rows": 9120,
+  "classification_primary_key": [
+    "model_id",
+    "village_id"
+  ],
+  "feature_order": [
+    "morning_peak_ratio",
+    "evening_peak_ratio",
+    "late_night_ratio",
+    "weekend_ratio",
+    "intersection_ratio",
+    "rear_end_ratio",
+    "side_collision_ratio",
+    "pedestrian_collision_ratio"
+  ],
+  "village_skeleton": 456,
+  "posterior_definition": "Conditional Gaussian-mixture responsibilities; not accident fractions or calibrated truth probabilities.",
+  "NA_rules": "K1 second probability, probability margin and normalized entropy NA; no MAP component -> hard profile NA; incomplete alignment -> required posterior differences NA.",
+  "source_model_parameters": "finding\\assets\\taipei_gmm_probabilistic_clustering\\gmm_model_parameters.json",
+  "source_sha256": "549b413a01ee877368583c887431a5896c6936f8ee9e0ed30f926a94e97659ad",
+  "original_KMeans_labels_unchanged": true
+}

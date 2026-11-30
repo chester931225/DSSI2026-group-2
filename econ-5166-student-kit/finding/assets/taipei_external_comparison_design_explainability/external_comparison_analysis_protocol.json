@@ -1,0 +1,118 @@
+{
+  "status": "proposed_pending_student_method_review",
+  "statistical_protocol_approved": false,
+  "external_B_C_analysis_executed": false,
+  "unit52_execution_authorized": false,
+  "research_question": "在固定事故組成分類的情況下，不同事故群組是否具有不同人口結構、都市環境及事故負擔特徵？",
+  "model": "A-M03-K3",
+  "comparison_model": "A-M04-K2",
+  "sample": "S0 pooled2024–2025 fixed456 village IDs",
+  "pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "estimand": {
+    "primary": "Finite-population, equal-village external-variable mean difference Delta_gh=mean_g(X)-mean_h(X), conditional on this fixed classification and observed coverage.",
+    "missing_target": "For a partially observed variable, describe its valid observed village subset and coverage, not an automatically identified full456 mean.",
+    "alternatives": {
+      "population_weighted": "Resident-context weighted average, not exposure-adjusted traffic risk.",
+      "accident_weighted": "Accident-composition target only with feature-specific valid denominator; not a universal external-variable weighting.",
+      "area_weighted": "Territorial coverage average; large villages count more."
+    }
+  },
+  "descriptive": {
+    "group_summary": [
+      "eligible_N",
+      "valid_N",
+      "missing_N",
+      "group_N",
+      "mean",
+      "sd_ddof1",
+      "median",
+      "q1",
+      "q3",
+      "iqr",
+      "p5",
+      "p95",
+      "minimum",
+      "maximum",
+      "measurement_coverage"
+    ],
+    "pairwise": [
+      "raw_mean_difference_g_minus_h",
+      "raw_median_difference_g_minus_h",
+      "percentage_point_difference_for_proportions",
+      "SMD",
+      "ECDF",
+      "histogram_overlap"
+    ],
+    "smd": "(mean_g-mean_h)/sqrt(((n_g-1)*s_g^2+(n_h-1)*s_h^2)/(n_g+n_h-2)); n<2 or zero pooled SD -> NA with reason, no silent division.",
+    "distribution": "ECDF and bins fixed from the same unlabeled pooled variable distribution; compare identical support/binning for all groups, disclose histogram sensitivity.",
+    "uncertainty": "For the fixed observed administrative-village population, show actual distributions and coverage; no fabricated iid mean confidence intervals. Any model-based CI needs a separately approved target/dependence design."
+  },
+  "inference": {
+    "recommended_primary": "Descriptive raw-scale differences and effect sizes. No significance threshold decides substantive worth.",
+    "optional_candidates": [
+      {
+        "method": "Welch ANOVA",
+        "purpose": "Unequal-variance mean omnibus",
+        "assumptions": "Independent observations under a defensible model; unequal variance allowed; not a spatial correction."
+      },
+      {
+        "method": "Kruskal-Wallis",
+        "purpose": "Rank/distribution omnibus",
+        "assumptions": "Independent samples; median-only reading requires appropriate common-shape assumptions; not a spatial correction."
+      },
+      {
+        "method": "Games-Howell or preplanned Welch two-sample",
+        "purpose": "Pairwise mean contrasts",
+        "assumptions": "Unequal variance and group sizes allowed; still requires a defensible dependence model; do not run both as significance search."
+      },
+      {
+        "method": "Rank-based effect size (e.g. Cliff delta)",
+        "purpose": "Descriptive ordinal separation",
+        "assumptions": "Interpret actual paired spatial population; inferential uncertainty needs its own model."
+      },
+      {
+        "method": "Spatial robust uncertainty or justified spatial block resampling",
+        "purpose": "Dependence-aware optional model inference",
+        "assumptions": "Predefine target, correlation structure, valid block/exchangeability assumptions and interval construction before execution."
+      }
+    ],
+    "approval_required": "Student must select exact methods, inferential target, model assumptions, CI construction and spatial/multiplicity choices; this document does not approve or execute them."
+  },
+  "no_independent_external_validation_claim": "A features built the groups; B may add external context; C shares accident source/denominators and is not wholly independent validation.",
+  "failure_policy": "Preserve fixed centers, labels, K, scales and weights regardless of external result; substantive revision needs a new authorized version.",
+  "official_method_sources": [
+    {
+      "title": "SciPy Welch ANOVA",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.f_oneway.html",
+      "use": "equal_var=False; independent-observation assumption is not removed by allowing unequal variance."
+    },
+    {
+      "title": "SciPy Kruskal-Wallis",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.kruskal.html",
+      "use": "Independent samples; rank testing does not remove spatial dependence; not generally a median-only test."
+    },
+    {
+      "title": "SciPy Games-Howell",
+      "url": "https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.tukey_hsd.html",
+      "use": "equal_var=False; unequal-variance pairwise mean comparisons still require defensible dependence assumptions."
+    },
+    {
+      "title": "Statsmodels multiplicity methods",
+      "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html",
+      "use": "Holm step-down family-wise correction and BH/BY options; adjustment does not repair invalid underlying p-values."
+    }
+  ]
+}

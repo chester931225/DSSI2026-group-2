@@ -1,0 +1,76 @@
+{
+  "status": "proposed_pending_student_method_review",
+  "statistical_protocol_approved": false,
+  "external_B_C_analysis_executed": false,
+  "unit52_execution_authorized": false,
+  "recommended_primary_reporting": "Descriptive full tables without manufacturing p-values; adjustment only if a formal inferential stage is separately approved.",
+  "proposed_alpha": 0.05,
+  "families": {
+    "B_core": {
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio"
+      ],
+      "omnibus_hypotheses": 5,
+      "pairwise_hypotheses": 15
+    },
+    "C_primary": {
+      "variables": [
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "omnibus_hypotheses": 4,
+      "pairwise_hypotheses": 12
+    },
+    "B_supplementary": {
+      "variables": [
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density"
+      ],
+      "omnibus_hypotheses": 10,
+      "pairwise_hypotheses": 30
+    },
+    "C_supplementary": {
+      "variables": [
+        "fatalities_source_observed_sum",
+        "fatalities_2_30d_observed_sum",
+        "source_positive_fatality_ratio",
+        "r20_excluded_injuries_observed_sum",
+        "r20_excluded_fatalities_source_observed_sum",
+        "r20_excluded_fatalities_2_30d_observed_sum",
+        "mean_injuries_r20_difference",
+        "historical_mean_annual_accidents_per_km2"
+      ],
+      "duplicate_density_excluded_from_separate_test": true,
+      "pairwise_multiplier": 3,
+      "omnibus_hypotheses": 8,
+      "pairwise_hypotheses": 24
+    },
+    "sensitivity": {
+      "policy": "Finite prespecified one-at-a-time descriptive contrasts; no automatic additional p-value family or Cartesian combinations."
+    }
+  },
+  "proposed_primary_control": "Holm family-wise correction across all planned p-values within each declared primary family; omnibus and all3pairs are separate named families. Do not choose pairs only after significance.",
+  "exploratory_control": "BH-FDR only for explicitly exploratory families with valid p-values and defensible dependence conditions; BY may be considered under arbitrary dependence. Exact choice pending review.",
+  "model_comparison_policy": "A-M04-K2 is a dependent sensitivity comparison on the same villages, not a second independent confirmatory sample. If testing it, declare its additional family before execution.",
+  "display": "All planned variables/contrasts, raw and adjusted p-values, effective N, missingness, effect sizes and assumptions; no significance-only selection.",
+  "no_model_feedback": true,
+  "official_source": {
+    "title": "Statsmodels multiplicity methods",
+    "url": "https://www.statsmodels.org/stable/generated/statsmodels.stats.multitest.multipletests.html",
+    "use": "Holm step-down family-wise correction and BH/BY options; adjustment does not repair invalid underlying p-values."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "model": "GMM-diag-K3",
+  "KMeans_original_to_GMM_original": {
+    "0": 0,
+    "1": 2,
+    "2": 1
+  },
+  "contingency": [
+    [
+      153,
+      8,
+      0
+    ],
+    [
+      48,
+      2,
+      82
+    ],
+    [
+      26,
+      124,
+      13
+    ]
+  ],
+  "positive_overlap_counts": [
+    153,
+    82,
+    124
+  ],
+  "status": "complete",
+  "unmatched_GMM_components": [],
+  "comparison_only": true,
+  "original_labels_unchanged": true,
+  "interpretation_limit": "Formal Hungarian correspondence is not proof of identical accident types."
+}

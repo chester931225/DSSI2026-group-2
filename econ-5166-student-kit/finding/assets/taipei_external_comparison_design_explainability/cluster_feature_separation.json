@@ -1,0 +1,509 @@
+{
+  "models": {
+    "A-M03-K3": {
+      "common_unweighted_standardized_A1": {
+        "features": [
+          {
+            "feature": "morning_peak_ratio",
+            "label_zh": "早尖峰",
+            "tss": 455.9999999999997,
+            "wss": 420.72681599830173,
+            "bss": 35.273184001698226,
+            "bss_tss": 0.07735347368793476,
+            "bss_contribution": 0.042679042703394905,
+            "rank": 8
+          },
+          {
+            "feature": "evening_peak_ratio",
+            "label_zh": "晚尖峰",
+            "tss": 456.00000000000017,
+            "wss": 410.6360326609024,
+            "bss": 45.36396733909748,
+            "bss_tss": 0.09948238451556461,
+            "bss_contribution": 0.05488845858563661,
+            "rank": 7
+          },
+          {
+            "feature": "late_night_ratio",
+            "label_zh": "深夜",
+            "tss": 456.0000000000004,
+            "wss": 375.285451288976,
+            "bss": 80.71454871102392,
+            "bss_tss": 0.17700558927856108,
+            "bss_contribution": 0.09766114879385959,
+            "rank": 5
+          },
+          {
+            "feature": "weekend_ratio",
+            "label_zh": "週末",
+            "tss": 455.9999999999999,
+            "wss": 369.1343247311611,
+            "bss": 86.86567526883888,
+            "bss_tss": 0.19049490190534848,
+            "bss_contribution": 0.10510374861763314,
+            "rank": 4
+          },
+          {
+            "feature": "intersection_ratio",
+            "label_zh": "路口附近",
+            "tss": 456.0000000000002,
+            "wss": 381.5317481318764,
+            "bss": 74.46825186812383,
+            "bss_tss": 0.16330756988623638,
+            "bss_contribution": 0.090103396999086,
+            "rank": 6
+          },
+          {
+            "feature": "rear_end_ratio",
+            "label_zh": "追撞",
+            "tss": 456.0000000000004,
+            "wss": 253.05919150400976,
+            "bss": 202.94080849599044,
+            "bss_tss": 0.4450456326666453,
+            "bss_contribution": 0.2455496909959947,
+            "rank": 1
+          },
+          {
+            "feature": "side_collision_ratio",
+            "label_zh": "側撞",
+            "tss": 456.00000000000017,
+            "wss": 269.5144539833441,
+            "bss": 186.4855460166559,
+            "bss_tss": 0.4089595307382803,
+            "bss_contribution": 0.22563952779617472,
+            "rank": 2
+          },
+          {
+            "feature": "pedestrian_collision_ratio",
+            "label_zh": "人車碰撞代理",
+            "tss": 456.00000000000006,
+            "wss": 341.6364619285258,
+            "bss": 114.36353807147428,
+            "bss_tss": 0.25079723261288217,
+            "bss_contribution": 0.13837498550822028,
+            "rank": 3
+          }
+        ],
+        "blocks": {
+          "Temporal": {
+            "tss": 1824.0,
+            "wss": 1575.782624679341,
+            "bss": 248.2173753206585,
+            "bss_tss": 0.13608408734685226,
+            "share_of_total_bss": 0.30033239870052425
+          },
+          "Location": {
+            "tss": 456.0000000000002,
+            "wss": 381.5317481318764,
+            "bss": 74.46825186812383,
+            "bss_tss": 0.16330756988623638,
+            "share_of_total_bss": 0.090103396999086
+          },
+          "Collision": {
+            "tss": 1368.0000000000007,
+            "wss": 864.2101074158796,
+            "bss": 503.7898925841206,
+            "bss_tss": 0.36826746533926924,
+            "share_of_total_bss": 0.6095642043003897
+          }
+        },
+        "total": {
+          "tss": 3648.000000000001,
+          "wss": 2821.5244802270972,
+          "bss": 826.475519772903
+        },
+        "ranking": [
+          "rear_end_ratio",
+          "side_collision_ratio",
+          "pedestrian_collision_ratio",
+          "weekend_ratio",
+          "late_night_ratio",
+          "intersection_ratio",
+          "evening_peak_ratio",
+          "morning_peak_ratio"
+        ]
+      },
+      "native_model_space": {
+        "features": [
+          {
+            "feature": "morning_peak_ratio",
+            "label_zh": "早尖峰",
+            "tss": 455.9999999999997,
+            "wss": 420.72681599830173,
+            "bss": 35.273184001698226,
+            "bss_tss": 0.07735347368793476,
+            "bss_contribution": 0.042679042703394905,
+            "rank": 8
+          },
+          {
+            "feature": "evening_peak_ratio",
+            "label_zh": "晚尖峰",
+            "tss": 456.00000000000017,
+            "wss": 410.6360326609024,
+            "bss": 45.36396733909748,
+            "bss_tss": 0.09948238451556461,
+            "bss_contribution": 0.05488845858563661,
+            "rank": 7
+          },
+          {
+            "feature": "late_night_ratio",
+            "label_zh": "深夜",
+            "tss": 456.0000000000004,
+            "wss": 375.285451288976,
+            "bss": 80.71454871102392,
+            "bss_tss": 0.17700558927856108,
+            "bss_contribution": 0.09766114879385959,
+            "rank": 5
+          },
+          {
+            "feature": "weekend_ratio",
+            "label_zh": "週末",
+            "tss": 455.9999999999999,
+            "wss": 369.1343247311611,
+            "bss": 86.86567526883888,
+            "bss_tss": 0.19049490190534848,
+            "bss_contribution": 0.10510374861763314,
+            "rank": 4
+          },
+          {
+            "feature": "intersection_ratio",
+            "label_zh": "路口附近",
+            "tss": 456.0000000000002,
+            "wss": 381.5317481318764,
+            "bss": 74.46825186812383,
+            "bss_tss": 0.16330756988623638,
+            "bss_contribution": 0.090103396999086,
+            "rank": 6
+          },
+          {
+            "feature": "rear_end_ratio",
+            "label_zh": "追撞",
+            "tss": 456.0000000000004,
+            "wss": 253.05919150400976,
+            "bss": 202.94080849599044,
+            "bss_tss": 0.4450456326666453,
+            "bss_contribution": 0.2455496909959947,
+            "rank": 1
+          },
+          {
+            "feature": "side_collision_ratio",
+            "label_zh": "側撞",
+            "tss": 456.00000000000017,
+            "wss": 269.5144539833441,
+            "bss": 186.4855460166559,
+            "bss_tss": 0.4089595307382803,
+            "bss_contribution": 0.22563952779617472,
+            "rank": 2
+          },
+          {
+            "feature": "pedestrian_collision_ratio",
+            "label_zh": "人車碰撞代理",
+            "tss": 456.00000000000006,
+            "wss": 341.6364619285258,
+            "bss": 114.36353807147428,
+            "bss_tss": 0.25079723261288217,
+            "bss_contribution": 0.13837498550822028,
+            "rank": 3
+          }
+        ],
+        "blocks": {
+          "Temporal": {
+            "tss": 1824.0,
+            "wss": 1575.782624679341,
+            "bss": 248.2173753206585,
+            "bss_tss": 0.13608408734685226,
+            "share_of_total_bss": 0.30033239870052425
+          },
+          "Location": {
+            "tss": 456.0000000000002,
+            "wss": 381.5317481318764,
+            "bss": 74.46825186812383,
+            "bss_tss": 0.16330756988623638,
+            "share_of_total_bss": 0.090103396999086
+          },
+          "Collision": {
+            "tss": 1368.0000000000007,
+            "wss": 864.2101074158796,
+            "bss": 503.7898925841206,
+            "bss_tss": 0.36826746533926924,
+            "share_of_total_bss": 0.6095642043003897
+          }
+        },
+        "total": {
+          "tss": 3648.000000000001,
+          "wss": 2821.5244802270972,
+          "bss": 826.475519772903
+        },
+        "ranking": [
+          "rear_end_ratio",
+          "side_collision_ratio",
+          "pedestrian_collision_ratio",
+          "weekend_ratio",
+          "late_night_ratio",
+          "intersection_ratio",
+          "evening_peak_ratio",
+          "morning_peak_ratio"
+        ]
+      },
+      "original_center_vs_member_mean_max_difference": 2.220446049250313e-16
+    },
+    "A-M04-K2": {
+      "common_unweighted_standardized_A1": {
+        "features": [
+          {
+            "feature": "morning_peak_ratio",
+            "label_zh": "早尖峰",
+            "tss": 455.9999999999997,
+            "wss": 450.8777761004891,
+            "bss": 5.122223899511011,
+            "bss_tss": 0.011232947148050471,
+            "bss_contribution": 0.014158975855975538,
+            "rank": 5
+          },
+          {
+            "feature": "evening_peak_ratio",
+            "label_zh": "晚尖峰",
+            "tss": 456.00000000000017,
+            "wss": 455.9068139315992,
+            "bss": 0.09318606840071353,
+            "bss_tss": 0.00020435541315945942,
+            "bss_contribution": 0.0002575871962029901,
+            "rank": 8
+          },
+          {
+            "feature": "late_night_ratio",
+            "label_zh": "深夜",
+            "tss": 456.0000000000004,
+            "wss": 455.53037929089794,
+            "bss": 0.46962070910218134,
+            "bss_tss": 0.001029869976101274,
+            "bss_contribution": 0.0012981369834845899,
+            "rank": 6
+          },
+          {
+            "feature": "weekend_ratio",
+            "label_zh": "週末",
+            "tss": 455.9999999999999,
+            "wss": 455.7476652950427,
+            "bss": 0.2523347049571797,
+            "bss_tss": 0.0005533655810464468,
+            "bss_contribution": 0.0006975097272601638,
+            "rank": 7
+          },
+          {
+            "feature": "intersection_ratio",
+            "label_zh": "路口附近",
+            "tss": 456.0000000000002,
+            "wss": 185.04297492048545,
+            "bss": 270.95702507951466,
+            "bss_tss": 0.5942040023673564,
+            "bss_contribution": 0.7489859973661152,
+            "rank": 1
+          },
+          {
+            "feature": "rear_end_ratio",
+            "label_zh": "追撞",
+            "tss": 456.0000000000004,
+            "wss": 408.64434553838635,
+            "bss": 47.35565446161371,
+            "bss_tss": 0.10385011943336331,
+            "bss_contribution": 0.13090165157167732,
+            "rank": 2
+          },
+          {
+            "feature": "side_collision_ratio",
+            "label_zh": "側撞",
+            "tss": 456.00000000000006,
+            "wss": 423.79689308443324,
+            "bss": 32.2031069155666,
+            "bss_tss": 0.07062084849904955,
+            "bss_contribution": 0.08901661119273495,
+            "rank": 3
+          },
+          {
+            "feature": "pedestrian_collision_ratio",
+            "label_zh": "人車碰撞代理",
+            "tss": 456.00000000000006,
+            "wss": 450.6880106579734,
+            "bss": 5.311989342026789,
+            "bss_tss": 0.011649099434269273,
+            "bss_contribution": 0.014683530106549377,
+            "rank": 4
+          }
+        ],
+        "blocks": {
+          "Temporal": {
+            "tss": 1824.0,
+            "wss": 1818.0626346180288,
+            "bss": 5.9373653819710865,
+            "bss_tss": 0.0032551345295894116,
+            "share_of_total_bss": 0.016412209762923284
+          },
+          "Location": {
+            "tss": 456.0000000000002,
+            "wss": 185.04297492048545,
+            "bss": 270.95702507951466,
+            "bss_tss": 0.5942040023673564,
+            "share_of_total_bss": 0.7489859973661152
+          },
+          "Collision": {
+            "tss": 1368.0000000000005,
+            "wss": 1283.129249280793,
+            "bss": 84.8707507192071,
+            "bss_tss": 0.06204002245556072,
+            "share_of_total_bss": 0.23460179287096167
+          }
+        },
+        "total": {
+          "tss": 3648.000000000001,
+          "wss": 3286.234858819307,
+          "bss": 361.7651411806928
+        },
+        "ranking": [
+          "intersection_ratio",
+          "rear_end_ratio",
+          "side_collision_ratio",
+          "pedestrian_collision_ratio",
+          "morning_peak_ratio",
+          "late_night_ratio",
+          "weekend_ratio",
+          "evening_peak_ratio"
+        ]
+      },
+      "native_model_space": {
+        "features": [
+          {
+            "feature": "morning_peak_ratio",
+            "label_zh": "早尖峰",
+            "tss": 304.00000000000006,
+            "wss": 300.58518406699284,
+            "bss": 3.414815933007336,
+            "bss_tss": 0.011232947148050445,
+            "bss_contribution": 0.004258135506601292,
+            "rank": 5
+          },
+          {
+            "feature": "evening_peak_ratio",
+            "label_zh": "晚尖峰",
+            "tss": 304.0000000000001,
+            "wss": 303.9378759543996,
+            "bss": 0.062124045600475936,
+            "bss_tss": 0.00020435541315946023,
+            "bss_contribution": 7.746613860740002e-05,
+            "rank": 8
+          },
+          {
+            "feature": "late_night_ratio",
+            "label_zh": "深夜",
+            "tss": 304.0,
+            "wss": 303.686919527265,
+            "bss": 0.3130804727347899,
+            "bss_tss": 0.0010298699761012826,
+            "bss_contribution": 0.00039039851738113064,
+            "rank": 6
+          },
+          {
+            "feature": "weekend_ratio",
+            "label_zh": "週末",
+            "tss": 303.9999999999999,
+            "wss": 303.8317768633619,
+            "bss": 0.16822313663811939,
+            "bss_tss": 0.0005533655810464455,
+            "bss_contribution": 0.00020976735648523692,
+            "rank": 7
+          },
+          {
+            "feature": "intersection_ratio",
+            "label_zh": "路口附近",
+            "tss": 1216.0000000000002,
+            "wss": 493.44793312129445,
+            "bss": 722.5520668787055,
+            "bss_tss": 0.5942040023673564,
+            "bss_contribution": 0.9009928124104712,
+            "rank": 1
+          },
+          {
+            "feature": "rear_end_ratio",
+            "label_zh": "追撞",
+            "tss": 405.33333333333394,
+            "wss": 363.23941825634347,
+            "bss": 42.093915076989894,
+            "bss_tss": 0.10385011943336307,
+            "bss_contribution": 0.052489386812523416,
+            "rank": 2
+          },
+          {
+            "feature": "side_collision_ratio",
+            "label_zh": "側撞",
+            "tss": 405.3333333333329,
+            "wss": 376.7083494083851,
+            "bss": 28.624983924948065,
+            "bss_tss": 0.07062084849904958,
+            "bss_contribution": 0.03569418171226821,
+            "rank": 3
+          },
+          {
+            "feature": "pedestrian_collision_ratio",
+            "label_zh": "人車碰撞代理",
+            "tss": 405.33333333333354,
+            "wss": 400.6115650293096,
+            "bss": 4.7217683040238105,
+            "bss_tss": 0.011649099434269264,
+            "bss_contribution": 0.005887851545661966,
+            "rank": 4
+          }
+        ],
+        "blocks": {
+          "Temporal": {
+            "tss": 1216.0,
+            "wss": 1212.0417564120194,
+            "bss": 3.9582435879807214,
+            "bss_tss": 0.003255134529589409,
+            "share_of_total_bss": 0.00493576751907506
+          },
+          "Location": {
+            "tss": 1216.0000000000002,
+            "wss": 493.44793312129445,
+            "bss": 722.5520668787055,
+            "bss_tss": 0.5942040023673564,
+            "share_of_total_bss": 0.9009928124104712
+          },
+          "Collision": {
+            "tss": 1216.0000000000005,
+            "wss": 1140.5593326940382,
+            "bss": 75.44066730596177,
+            "bss_tss": 0.06204002245556064,
+            "share_of_total_bss": 0.09407142007045359
+          }
+        },
+        "total": {
+          "tss": 3648.000000000001,
+          "wss": 2846.049022227352,
+          "bss": 801.9509777726481
+        },
+        "ranking": [
+          "intersection_ratio",
+          "rear_end_ratio",
+          "side_collision_ratio",
+          "pedestrian_collision_ratio",
+          "morning_peak_ratio",
+          "late_night_ratio",
+          "weekend_ratio",
+          "evening_peak_ratio"
+        ]
+      },
+      "original_center_vs_member_mean_max_difference": 2.220446049250313e-16
+    }
+  },
+  "feature_order": [
+    "morning_peak_ratio",
+    "evening_peak_ratio",
+    "late_night_ratio",
+    "weekend_ratio",
+    "intersection_ratio",
+    "rear_end_ratio",
+    "side_collision_ratio",
+    "pedestrian_collision_ratio"
+  ],
+  "interpretation": "R=BSS/TSS; Q=BSS/sum(BSS). Both are descriptive within model-input geometry, not causal or independent predictive importance."
+}

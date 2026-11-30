@@ -1,0 +1,1702 @@
+{
+  "main_model": "GMM-diag-K3",
+  "roles": 18,
+  "distinct_villages": 14,
+  "cases": [
+    {
+      "village_id": "6300500029",
+      "role": "Unit5.1 typical",
+      "reference_cluster": 0,
+      "district": "中正區",
+      "village": "文北里",
+      "raw_proportions": [
+        0.1527777777777778,
+        0.1527777777777778,
+        0.06944444444444445,
+        0.19444444444444445,
+        0.6666666666666666,
+        0.16666666666666666,
+        0.2638888888888889,
+        0.06944444444444445
+      ],
+      "KMeans_original_label": 0,
+      "KMeans_distance_to_all": [
+        0.9637324365173785,
+        2.026874977077258,
+        2.6517790606568687
+      ],
+      "KMeans_absolute_margin": 1.0631425405598796,
+      "KMeans_relative_margin": 0.5245229984993574,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 72.0,
+      "GMM_original_component": 0,
+      "posterior": [
+        0.9939290099093417,
+        0.0034120296443175815,
+        0.002658960446341089
+      ],
+      "max_posterior": 0.9939290099093417,
+      "probability_margin": 0.9905169802650242,
+      "normalized_entropy": 0.03750325609068401,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 0.9488927796548914,
+          "unnormalized_log_posterior_score": -7.2427394600094495
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 10.285116841710343,
+          "unnormalized_log_posterior_score": -12.917097927669117
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 10.332943904513899,
+          "unnormalized_log_posterior_score": -13.166470008751913
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.0578095724272929,
+            0.9406135889115202,
+            0.0015768386611867571
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.9939290099093417,
+            0.0034120296443175815,
+            0.002658960446341089
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.46663506350883377,
+            4.612242453708558e-07,
+            0.5333644752669217
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.9711054359289072,
+            0.007860916540666611,
+            0.021033647530426393
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6301000039",
+      "role": "Unit5.1 clear",
+      "reference_cluster": 0,
+      "district": "內湖區",
+      "village": "寶湖里",
+      "raw_proportions": [
+        0.1780821917808219,
+        0.182648401826484,
+        0.0593607305936073,
+        0.182648401826484,
+        0.6529680365296804,
+        0.0821917808219178,
+        0.2694063926940639,
+        0.0958904109589041
+      ],
+      "KMeans_original_label": 0,
+      "KMeans_distance_to_all": [
+        1.0513945592077902,
+        3.221587273775231,
+        2.874643178812296
+      ],
+      "KMeans_absolute_margin": 1.8232486196045057,
+      "KMeans_relative_margin": 0.6342521510296835,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 219.0,
+      "GMM_original_component": 0,
+      "posterior": [
+        0.9710177606669893,
+        0.028860609078189166,
+        0.00012163025482098284
+      ],
+      "max_posterior": 0.9710177606669893,
+      "probability_margin": 0.9421571515888001,
+      "normalized_entropy": 0.12012740876781075,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 2.9865913667109814,
+          "unnormalized_log_posterior_score": -8.261588753537495
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 8.00583269650673,
+          "unnormalized_log_posterior_score": -11.77745585506731
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 18.493409981158596,
+          "unnormalized_log_posterior_score": -17.24670304707426
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.000849472376335239,
+            0.9971370058298269,
+            0.002013521793838196
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.9710177606669893,
+            0.028860609078189166,
+            0.00012163025482098284
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.04867804394319552,
+            3.802887580679516e-07,
+            0.951321575768047
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.9850493217113386,
+            0.013305949238818601,
+            0.0016447290498423882
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6301200022",
+      "role": "Unit5.1 boundary",
+      "reference_cluster": 0,
+      "district": "北投區",
+      "village": "中央里",
+      "raw_proportions": [
+        0.16666666666666666,
+        0.08974358974358974,
+        0.0641025641025641,
+        0.23076923076923078,
+        0.6923076923076923,
+        0.10256410256410256,
+        0.2564102564102564,
+        0.14102564102564102
+      ],
+      "KMeans_original_label": 0,
+      "KMeans_distance_to_all": [
+        1.961945389256996,
+        3.217067062370992,
+        1.9949828237963767
+      ],
+      "KMeans_absolute_margin": 0.03303743453938068,
+      "KMeans_relative_margin": 0.016560260141243573,
+      "KMeans_subsample_stability": 0.525,
+      "minimum_denominator": 78.0,
+      "GMM_original_component": 0,
+      "posterior": [
+        0.6070142442758916,
+        0.3928155651560829,
+        0.00017019056802495237
+      ],
+      "max_posterior": 0.6070142442758916,
+      "probability_margin": 0.21419867911980867,
+      "normalized_entropy": 0.6112740161798941,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 5.1688417374231355,
+          "unnormalized_log_posterior_score": -9.352713938893572
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 4.026772975378657,
+          "unnormalized_log_posterior_score": -9.787925994503274
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 19.064209242505516,
+          "unnormalized_log_posterior_score": -17.53210267774772
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.000742346841427729,
+            0.9804471887595371,
+            0.018810464399035567
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.6070142442758916,
+            0.3928155651560829,
+            0.000170190568024953
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.624317895128077,
+            3.3115400489432216e-06,
+            0.375678793331874
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.861366540912428,
+            0.1339895682136122,
+            0.00464389087395912
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300100018",
+      "role": "Unit5.1 typical",
+      "reference_cluster": 1,
+      "district": "松山區",
+      "village": "慈祐里",
+      "raw_proportions": [
+        0.14705882352941177,
+        0.15546218487394958,
+        0.1134453781512605,
+        0.23949579831932774,
+        0.5168067226890757,
+        0.17647058823529413,
+        0.19327731092436976,
+        0.09243697478991597
+      ],
+      "KMeans_original_label": 1,
+      "KMeans_distance_to_all": [
+        2.3474129501429704,
+        0.9487441222192302,
+        2.1464440339026165
+      ],
+      "KMeans_absolute_margin": 1.1976999116833862,
+      "KMeans_relative_margin": 0.5579926113916677,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 238.0,
+      "GMM_original_component": 2,
+      "posterior": [
+        0.3125522324131921,
+        0.015847640794615807,
+        0.6716001267921917
+      ],
+      "max_posterior": 0.6716001267921917,
+      "probability_margin": 0.35904789437899964,
+      "normalized_entropy": 0.6340145352619071,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 6.398072807805677,
+          "unnormalized_log_posterior_score": -9.967329474084842
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 10.349081845447033,
+          "unnormalized_log_posterior_score": -12.949080429537462
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 2.4048798050539864,
+          "unnormalized_log_posterior_score": -9.202437959021957
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.6518006114023435,
+            0.32676350010057587,
+            0.021435888497080353
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3125522324131921,
+            0.015847640794615866,
+            0.6716001267921929
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9274603279353255,
+            0.000235745409227743,
+            0.07230392665544638
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.6173651329700268,
+            0.023798809022974307,
+            0.35883605800699847
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300100018",
+      "role": "Unit5.1 clear",
+      "reference_cluster": 1,
+      "district": "松山區",
+      "village": "慈祐里",
+      "raw_proportions": [
+        0.14705882352941177,
+        0.15546218487394958,
+        0.1134453781512605,
+        0.23949579831932774,
+        0.5168067226890757,
+        0.17647058823529413,
+        0.19327731092436976,
+        0.09243697478991597
+      ],
+      "KMeans_original_label": 1,
+      "KMeans_distance_to_all": [
+        2.3474129501429704,
+        0.9487441222192302,
+        2.1464440339026165
+      ],
+      "KMeans_absolute_margin": 1.1976999116833862,
+      "KMeans_relative_margin": 0.5579926113916677,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 238.0,
+      "GMM_original_component": 2,
+      "posterior": [
+        0.3125522324131921,
+        0.015847640794615807,
+        0.6716001267921917
+      ],
+      "max_posterior": 0.6716001267921917,
+      "probability_margin": 0.35904789437899964,
+      "normalized_entropy": 0.6340145352619071,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 6.398072807805677,
+          "unnormalized_log_posterior_score": -9.967329474084842
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 10.349081845447033,
+          "unnormalized_log_posterior_score": -12.949080429537462
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 2.4048798050539864,
+          "unnormalized_log_posterior_score": -9.202437959021957
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.6518006114023435,
+            0.32676350010057587,
+            0.021435888497080353
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3125522324131921,
+            0.015847640794615866,
+            0.6716001267921929
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9274603279353255,
+            0.000235745409227743,
+            0.07230392665544638
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.6173651329700268,
+            0.023798809022974307,
+            0.35883605800699847
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300300054",
+      "role": "Unit5.1 boundary",
+      "reference_cluster": 1,
+      "district": "大安區",
+      "village": "華聲里",
+      "raw_proportions": [
+        0.09090909090909091,
+        0.10909090909090909,
+        0.12727272727272726,
+        0.2545454545454545,
+        0.5909090909090909,
+        0.12727272727272726,
+        0.24545454545454545,
+        0.045454545454545456
+      ],
+      "KMeans_original_label": 1,
+      "KMeans_distance_to_all": [
+        2.8029929058546026,
+        2.4128148421911493,
+        2.4424653528725555
+      ],
+      "KMeans_absolute_margin": 0.029650510681406228,
+      "KMeans_relative_margin": 0.012139582920402372,
+      "KMeans_subsample_stability": 0.625,
+      "minimum_denominator": 110.0,
+      "GMM_original_component": 1,
+      "posterior": [
+        0.3322950684333897,
+        0.5261957071611933,
+        0.14150922440541633
+      ],
+      "max_posterior": 0.5261957071611933,
+      "probability_margin": 0.19390063872780366,
+      "normalized_entropy": 0.8926412942457522,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 10.241354979104091,
+          "unnormalized_log_posterior_score": -11.88897055973405
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 7.30956235416026,
+          "unnormalized_log_posterior_score": -11.429320683894074
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 9.485261865361394,
+          "unnormalized_log_posterior_score": -12.742628989175662
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.07226165548633022,
+            0.8590354266648147,
+            0.06870291784885459
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3322950684333897,
+            0.5261957071611942,
+            0.14150922440541658
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.8323511939328225,
+            0.002676615810026174,
+            0.1649721902571506
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.07188331936836591,
+            0.6029902268060263,
+            0.3251264538256071
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300600006",
+      "role": "Unit5.1 typical",
+      "reference_cluster": 2,
+      "district": "大同區",
+      "village": "朝陽里",
+      "raw_proportions": [
+        0.14102564102564102,
+        0.1282051282051282,
+        0.08974358974358974,
+        0.2692307692307692,
+        0.5897435897435898,
+        0.1282051282051282,
+        0.19230769230769232,
+        0.14102564102564102
+      ],
+      "KMeans_original_label": 2,
+      "KMeans_distance_to_all": [
+        2.1876247194606604,
+        2.1532693738475297,
+        0.9451376159394566
+      ],
+      "KMeans_absolute_margin": 1.208131757908073,
+      "KMeans_relative_margin": 0.5610685651230645,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 78.0,
+      "GMM_original_component": 1,
+      "posterior": [
+        0.3449799336706623,
+        0.6457688690247985,
+        0.009251197304538406
+      ],
+      "max_posterior": 0.6457688690247985,
+      "probability_margin": 0.30078893535413614,
+      "normalized_entropy": 0.6306850652214836,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 5.013276510871554,
+          "unnormalized_log_posterior_score": -9.274931325617782
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 1.7468728379925398,
+          "unnormalized_log_posterior_score": -8.647975925810215
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 9.787333079425586,
+          "unnormalized_log_posterior_score": -12.893664596207758
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.029364196514154506,
+            0.888455146557276,
+            0.08218065692857002
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3449799336706623,
+            0.6457688690247985,
+            0.009251197304538406
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9679265076838452,
+            6.0105731304423724e-05,
+            0.03201338658485058
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.31258026809242834,
+            0.6764427467728046,
+            0.010976985134766653
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300600006",
+      "role": "Unit5.1 clear",
+      "reference_cluster": 2,
+      "district": "大同區",
+      "village": "朝陽里",
+      "raw_proportions": [
+        0.14102564102564102,
+        0.1282051282051282,
+        0.08974358974358974,
+        0.2692307692307692,
+        0.5897435897435898,
+        0.1282051282051282,
+        0.19230769230769232,
+        0.14102564102564102
+      ],
+      "KMeans_original_label": 2,
+      "KMeans_distance_to_all": [
+        2.1876247194606604,
+        2.1532693738475297,
+        0.9451376159394566
+      ],
+      "KMeans_absolute_margin": 1.208131757908073,
+      "KMeans_relative_margin": 0.5610685651230645,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 78.0,
+      "GMM_original_component": 1,
+      "posterior": [
+        0.3449799336706623,
+        0.6457688690247985,
+        0.009251197304538406
+      ],
+      "max_posterior": 0.6457688690247985,
+      "probability_margin": 0.30078893535413614,
+      "normalized_entropy": 0.6306850652214836,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 5.013276510871554,
+          "unnormalized_log_posterior_score": -9.274931325617782
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 1.7468728379925398,
+          "unnormalized_log_posterior_score": -8.647975925810215
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 9.787333079425586,
+          "unnormalized_log_posterior_score": -12.893664596207758
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.029364196514154506,
+            0.888455146557276,
+            0.08218065692857002
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3449799336706623,
+            0.6457688690247985,
+            0.009251197304538406
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9679265076838452,
+            6.0105731304423724e-05,
+            0.03201338658485058
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.31258026809242834,
+            0.6764427467728046,
+            0.010976985134766653
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6301100033",
+      "role": "Unit5.1 boundary",
+      "reference_cluster": 2,
+      "district": "士林區",
+      "village": "三玉里",
+      "raw_proportions": [
+        0.17355371900826447,
+        0.11570247933884298,
+        0.049586776859504134,
+        0.2727272727272727,
+        0.7851239669421488,
+        0.09090909090909091,
+        0.1652892561983471,
+        0.05785123966942149
+      ],
+      "KMeans_original_label": 2,
+      "KMeans_distance_to_all": [
+        2.604913312206578,
+        3.3541650058064296,
+        2.6030400483366734
+      ],
+      "KMeans_absolute_margin": 0.0018732638699048287,
+      "KMeans_relative_margin": 0.0007191271437428443,
+      "KMeans_subsample_stability": 0.4594594594594595,
+      "minimum_denominator": 121.0,
+      "GMM_original_component": 1,
+      "posterior": [
+        0.3888833605916182,
+        0.4753624467583879,
+        0.1357541926499937
+      ],
+      "max_posterior": 0.4753624467583879,
+      "probability_margin": 0.08647908616676969,
+      "normalized_entropy": 0.9028628495574514,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 9.217286967016118,
+          "unnormalized_log_posterior_score": -11.376936553690063
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 6.803197884848958,
+          "unnormalized_log_posterior_score": -11.176138449238424
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 8.858744216387704,
+          "unnormalized_log_posterior_score": -12.429370164688816
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.0013701661886750028,
+            0.9818237529492296,
+            0.01680608086209587
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3888833605916182,
+            0.4753624467583879,
+            0.13575419264999394
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9921978787221568,
+            1.1313429184373375e-05,
+            0.007790807848659251
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.550832173178551,
+            0.35894201061110886,
+            0.09022581621033944
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6301200001",
+      "role": "maximum_component_posterior",
+      "GMM_component": 0,
+      "MAP_absent_fallback": false,
+      "district": "北投區",
+      "village": "建民里",
+      "raw_proportions": [
+        0.24861878453038674,
+        0.1712707182320442,
+        0.06629834254143646,
+        0.1270718232044199,
+        0.6574585635359116,
+        0.22099447513812154,
+        0.292817679558011,
+        0.03867403314917127
+      ],
+      "KMeans_original_label": 0,
+      "KMeans_distance_to_all": [
+        3.118455156148811,
+        3.796085621662272,
+        5.0235118363823945
+      ],
+      "KMeans_absolute_margin": 0.6776304655134608,
+      "KMeans_relative_margin": 0.1785076874047779,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 181.0,
+      "GMM_original_component": 0,
+      "posterior": [
+        0.9999483365222693,
+        2.509060270662718e-06,
+        4.91544174606514e-05
+      ],
+      "max_posterior": 0.9999483365222693,
+      "probability_margin": 0.9998991821048087,
+      "normalized_entropy": 0.0005203442066233105,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 12.70154987457978,
+          "unnormalized_log_posterior_score": -13.119068007471894
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 36.48015820985493,
+          "unnormalized_log_posterior_score": -26.01461861174141
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 30.07912424890053,
+          "unnormalized_log_posterior_score": -23.039560180945227
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.11910521923300174,
+            0.8790778846195029,
+            0.0018168961474959067
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.9999483365222693,
+            2.509060270662731e-06,
+            4.9154417460651656e-05
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.006243446298312198,
+            8.519617944226379e-10,
+            0.9937565528497256
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.9996124281768919,
+            5.235917837743017e-09,
+            0.0003875665871908394
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300500029",
+      "role": "nearest_posterior_weighted_center",
+      "GMM_component": 0,
+      "MAP_absent_fallback": false,
+      "district": "中正區",
+      "village": "文北里",
+      "raw_proportions": [
+        0.1527777777777778,
+        0.1527777777777778,
+        0.06944444444444445,
+        0.19444444444444445,
+        0.6666666666666666,
+        0.16666666666666666,
+        0.2638888888888889,
+        0.06944444444444445
+      ],
+      "KMeans_original_label": 0,
+      "KMeans_distance_to_all": [
+        0.9637324365173785,
+        2.026874977077258,
+        2.6517790606568687
+      ],
+      "KMeans_absolute_margin": 1.0631425405598796,
+      "KMeans_relative_margin": 0.5245229984993574,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 72.0,
+      "GMM_original_component": 0,
+      "posterior": [
+        0.9939290099093417,
+        0.0034120296443175815,
+        0.002658960446341089
+      ],
+      "max_posterior": 0.9939290099093417,
+      "probability_margin": 0.9905169802650242,
+      "normalized_entropy": 0.03750325609068401,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 0.9488927796548914,
+          "unnormalized_log_posterior_score": -7.2427394600094495
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 10.285116841710343,
+          "unnormalized_log_posterior_score": -12.917097927669117
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 10.332943904513899,
+          "unnormalized_log_posterior_score": -13.166470008751913
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.0578095724272929,
+            0.9406135889115202,
+            0.0015768386611867571
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.9939290099093417,
+            0.0034120296443175815,
+            0.002658960446341089
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.46663506350883377,
+            4.612242453708558e-07,
+            0.5333644752669217
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.9711054359289072,
+            0.007860916540666611,
+            0.021033647530426393
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300700007",
+      "role": "maximum_component_posterior",
+      "GMM_component": 1,
+      "MAP_absent_fallback": false,
+      "district": "萬華區",
+      "village": "富民里",
+      "raw_proportions": [
+        0.08928571428571429,
+        0.10714285714285714,
+        0.23214285714285715,
+        0.3125,
+        0.7321428571428571,
+        0.09821428571428571,
+        0.1875,
+        0.22321428571428573
+      ],
+      "KMeans_original_label": 2,
+      "KMeans_distance_to_all": [
+        5.6430921323411845,
+        5.47905451919945,
+        3.9174031368490576
+      ],
+      "KMeans_absolute_margin": 1.5616513823503926,
+      "KMeans_relative_margin": 0.28502205569923167,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 112.0,
+      "GMM_original_component": 1,
+      "posterior": [
+        1.428626225787372e-10,
+        0.9999999907463373,
+        9.110799227158724e-09
+      ],
+      "max_posterior": 0.9999999907463373,
+      "probability_margin": 0.999999981635538,
+      "normalized_entropy": 1.64906037300844e-07,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 60.59296578205642,
+          "unnormalized_log_posterior_score": -37.064775961210216
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 13.242197669927434,
+          "unnormalized_log_posterior_score": -14.395638341777662
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 49.81889134959764,
+          "unnormalized_log_posterior_score": -32.909443731293784
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            4.076521733395039e-08,
+            0.0008937183221269254,
+            0.9991062409126555
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            1.428626225787372e-10,
+            0.9999999907463373,
+            9.110799227158724e-09
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9930638176237582,
+            9.81008418845349e-07,
+            0.006935201367823596
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            2.5404271690510775e-09,
+            0.9999974286970659,
+            2.568762507326019e-06
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300600022",
+      "role": "nearest_posterior_weighted_center",
+      "GMM_component": 1,
+      "MAP_absent_fallback": false,
+      "district": "大同區",
+      "village": "至聖里",
+      "raw_proportions": [
+        0.15,
+        0.14285714285714285,
+        0.09285714285714286,
+        0.24285714285714285,
+        0.6928571428571428,
+        0.1,
+        0.17857142857142858,
+        0.10714285714285714
+      ],
+      "KMeans_original_label": 2,
+      "KMeans_distance_to_all": [
+        1.7058282469628638,
+        2.32030502945017,
+        0.9658572492885981
+      ],
+      "KMeans_absolute_margin": 0.7399709976742658,
+      "KMeans_relative_margin": 0.4337898607270366,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 140.0,
+      "GMM_original_component": 1,
+      "posterior": [
+        0.449339918258725,
+        0.5190440939060192,
+        0.03161598783525548
+      ],
+      "max_posterior": 0.5190440939060192,
+      "probability_margin": 0.06970417564729425,
+      "normalized_entropy": 0.7364174129932982,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 3.1321813918113,
+          "unnormalized_log_posterior_score": -8.334383766087655
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 0.8312701558707989,
+          "unnormalized_log_posterior_score": -8.190174584749345
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 5.977004860735978,
+          "unnormalized_log_posterior_score": -10.988500486862952
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.006279859665517772,
+            0.9760087015353344,
+            0.01771143879914762
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.449339918258725,
+            0.5190440939060192,
+            0.03161598783525548
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9810897667262722,
+            7.184571404000305e-06,
+            0.018903048702323434
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.5544417381942361,
+            0.40531042587250554,
+            0.04024783593325807
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300700032",
+      "role": "maximum_component_posterior",
+      "GMM_component": 2,
+      "MAP_absent_fallback": false,
+      "district": "萬華區",
+      "village": "華中里",
+      "raw_proportions": [
+        0.19230769230769232,
+        0.08653846153846154,
+        0.2692307692307692,
+        0.22115384615384615,
+        0.375,
+        0.27884615384615385,
+        0.0673076923076923,
+        0.09615384615384616
+      ],
+      "KMeans_original_label": 1,
+      "KMeans_distance_to_all": [
+        6.70480079444563,
+        4.8848478670400075,
+        5.7947226105388285
+      ],
+      "KMeans_absolute_margin": 0.909874743498821,
+      "KMeans_relative_margin": 0.15701782546830406,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 104.0,
+      "GMM_original_component": 2,
+      "posterior": [
+        3.1711550620159393e-13,
+        9.487838267302952e-09,
+        0.9999999905118457
+      ],
+      "max_posterior": 0.9999999905118457,
+      "probability_margin": 0.9999999810240074,
+      "normalized_entropy": 1.6818356999136227e-07,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 81.40538856856443,
+          "unnormalized_log_posterior_score": -47.470987354464214
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 58.78038514797491,
+          "unnormalized_log_posterior_score": -37.1647320808014
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 21.382957985864035,
+          "unnormalized_log_posterior_score": -18.69147704942698
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.005547412798162565,
+            4.675236861441462e-05,
+            0.9944058348332231
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            3.1711550620159393e-13,
+            9.487838267302952e-09,
+            0.9999999905118457
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9774022446294311,
+            0.022294976558303814,
+            0.00030277881226338743
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            1.8234515872640955e-10,
+            8.705364014214237e-14,
+            0.9999999998175682
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6300100018",
+      "role": "nearest_posterior_weighted_center",
+      "GMM_component": 2,
+      "MAP_absent_fallback": false,
+      "district": "松山區",
+      "village": "慈祐里",
+      "raw_proportions": [
+        0.14705882352941177,
+        0.15546218487394958,
+        0.1134453781512605,
+        0.23949579831932774,
+        0.5168067226890757,
+        0.17647058823529413,
+        0.19327731092436976,
+        0.09243697478991597
+      ],
+      "KMeans_original_label": 1,
+      "KMeans_distance_to_all": [
+        2.3474129501429704,
+        0.9487441222192302,
+        2.1464440339026165
+      ],
+      "KMeans_absolute_margin": 1.1976999116833862,
+      "KMeans_relative_margin": 0.5579926113916677,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 238.0,
+      "GMM_original_component": 2,
+      "posterior": [
+        0.3125522324131921,
+        0.015847640794615807,
+        0.6716001267921917
+      ],
+      "max_posterior": 0.6716001267921917,
+      "probability_margin": 0.35904789437899964,
+      "normalized_entropy": 0.6340145352619071,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 6.398072807805677,
+          "unnormalized_log_posterior_score": -9.967329474084842
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 10.349081845447033,
+          "unnormalized_log_posterior_score": -12.949080429537462
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 2.4048798050539864,
+          "unnormalized_log_posterior_score": -9.202437959021957
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.6518006114023435,
+            0.32676350010057587,
+            0.021435888497080353
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3125522324131921,
+            0.015847640794615866,
+            0.6716001267921929
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9274603279353255,
+            0.000235745409227743,
+            0.07230392665544638
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.6173651329700268,
+            0.023798809022974307,
+            0.35883605800699847
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6301100050",
+      "role": "top3_entropy",
+      "district": "士林區",
+      "village": "翠山里",
+      "raw_proportions": [
+        0.0,
+        0.0,
+        0.0,
+        0.3333333333333333,
+        0.3333333333333333,
+        0.16666666666666666,
+        0.16666666666666666,
+        0.16666666666666666
+      ],
+      "KMeans_original_label": 2,
+      "KMeans_distance_to_all": [
+        3.297590328842951,
+        2.6527284445807093,
+        2.4447259999221918
+      ],
+      "KMeans_absolute_margin": 0.20800244465851758,
+      "KMeans_relative_margin": 0.07841075669974748,
+      "KMeans_subsample_stability": 0.8108108108108109,
+      "minimum_denominator": 6.0,
+      "GMM_original_component": 2,
+      "posterior": [
+        0.29429732312906237,
+        0.3314327881214341,
+        0.3742698887495029
+      ],
+      "max_posterior": 0.3742698887495029,
+      "probability_margin": 0.04283710062806878,
+      "normalized_entropy": 0.9956284124065816,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 11.409346246160462,
+          "unnormalized_log_posterior_score": -12.472966193262234
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 9.159184415240423,
+          "unnormalized_log_posterior_score": -12.354131714434157
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 8.465163062809092,
+          "unnormalized_log_posterior_score": -12.23257958789951
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.109436157904311,
+            0.6007107216470445,
+            0.2898531204486444
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.29429732312906237,
+            0.3314327881214347,
+            0.3742698887495029
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9938856939192436,
+            0.0029190171737792964,
+            0.0031952889069772304
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.05127548757356933,
+            0.8599136797262623,
+            0.08881083270016918
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6301100002",
+      "role": "top3_entropy",
+      "district": "士林區",
+      "village": "義信里",
+      "raw_proportions": [
+        0.13333333333333333,
+        0.1,
+        0.1,
+        0.2222222222222222,
+        0.6333333333333333,
+        0.1111111111111111,
+        0.15555555555555556,
+        0.07777777777777778
+      ],
+      "KMeans_original_label": 2,
+      "KMeans_distance_to_all": [
+        2.2283392544310723,
+        1.9100542009808614,
+        1.3782571613778916
+      ],
+      "KMeans_absolute_margin": 0.5317970396029699,
+      "KMeans_relative_margin": 0.2784198685722523,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 90.0,
+      "GMM_original_component": 0,
+      "posterior": [
+        0.3846485109645834,
+        0.3587542791430464,
+        0.2565972098923704
+      ],
+      "max_posterior": 0.3846485109645834,
+      "probability_margin": 0.025894231821536995,
+      "normalized_entropy": 0.9869760446835634,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 4.253974618161611,
+          "unnormalized_log_posterior_score": -8.89528037926281
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 2.380866272550146,
+          "unnormalized_log_posterior_score": -8.964972643089018
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 2.600209405545311,
+          "unnormalized_log_posterior_score": -9.300102759267618
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.0486759292139991,
+            0.9204761845710413,
+            0.030847886214959805
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3846485109645834,
+            0.3587542791430464,
+            0.2565972098923704
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9973597607167496,
+            0.00017441758887553368,
+            0.0024658216943746797
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.27304272273486363,
+            0.636846970438571,
+            0.09011030682656547
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    },
+    {
+      "village_id": "6301100022",
+      "role": "top3_entropy",
+      "district": "士林區",
+      "village": "永倫里",
+      "raw_proportions": [
+        0.09090909090909091,
+        0.15584415584415584,
+        0.012987012987012988,
+        0.22077922077922077,
+        0.6623376623376623,
+        0.09090909090909091,
+        0.15584415584415584,
+        0.025974025974025976
+      ],
+      "KMeans_original_label": 0,
+      "KMeans_distance_to_all": [
+        2.7123188760317287,
+        3.0469277311116194,
+        3.1840001361459365
+      ],
+      "KMeans_absolute_margin": 0.3346088550798907,
+      "KMeans_relative_margin": 0.10981844159389181,
+      "KMeans_subsample_stability": 1.0,
+      "minimum_denominator": 77.0,
+      "GMM_original_component": 1,
+      "posterior": [
+        0.3465722980254107,
+        0.41407044411590427,
+        0.23935725785868556
+      ],
+      "max_posterior": 0.41407044411590427,
+      "probability_margin": 0.0674981460904936,
+      "normalized_entropy": 0.9781216941546114,
+      "score_decomposition": [
+        {
+          "component": 0,
+          "log_mixing_weight": -0.7515765999763179,
+          "log_determinant": -2.6695835908633896,
+          "mahalanobis_squared": 11.001772707960741,
+          "unnormalized_log_posterior_score": -12.269179424162374
+        },
+        {
+          "component": 1,
+          "log_mixing_weight": -1.1799850741770952,
+          "log_determinant": -1.5139076660010629,
+          "mahalanobis_squared": 8.633390504607117,
+          "unnormalized_log_posterior_score": -12.091234759117503
+        },
+        {
+          "component": 2,
+          "log_mixing_weight": -1.509166113812165,
+          "log_determinant": -1.7213526459091661,
+          "mahalanobis_squared": 9.278631156521026,
+          "unnormalized_log_posterior_score": -12.639313634755476
+        }
+      ],
+      "K3_covariance_comparison": {
+        "GMM-spherical-K3": {
+          "posterior": [
+            0.014290373366662276,
+            0.9786681538122952,
+            0.007041472821042736
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-diag-K3": {
+          "posterior": [
+            0.3465722980254107,
+            0.41407044411590427,
+            0.23935725785868556
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-tied-K3": {
+          "posterior": [
+            0.9989511717025564,
+            3.564069502601836e-05,
+            0.0010131876024177717
+          ],
+          "component_ids_are_original": true
+        },
+        "GMM-full-K3": {
+          "posterior": [
+            0.07053243911002684,
+            0.8343502033128012,
+            0.09511735757717224
+          ],
+          "component_ids_are_original": true
+        }
+      },
+      "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+    }
+  ]
+}

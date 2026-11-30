@@ -1,0 +1,173 @@
+{
+  "version": "1.0",
+  "unit": "5.1A",
+  "baseline": {
+    "K": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "covariance": [
+      "spherical",
+      "diag",
+      "tied",
+      "full"
+    ],
+    "configuration": {
+      "init_params": "kmeans",
+      "n_init": 20,
+      "max_iter": 500,
+      "tol": 1e-05,
+      "reg_covar": 1e-06,
+      "random_state": 51001,
+      "warm_start": false
+    },
+    "matrix_key": "A:S0:Pooled:M03:fit",
+    "matrix_fingerprint": "21af862e0b186353895025b79a2a4bcbe50d5714792c05ad66916a1e90e59589",
+    "sample": 456,
+    "features": 8,
+    "threads": 1
+  },
+  "selection": "Best BIC technically valid K3; plus best BIC different technically valid K>=2 model. At most2. K1 retained in all rankings; if superior report it explicitly, never claim multi-groups proven.",
+  "validity": "Converged, finite likelihood, normalized positive weights/posteriors, positive covariance eigenvalues. Small components are warnings, not automatic invalidity.",
+  "warnings": {
+    "mixing_weight_below": 0.02,
+    "soft_mass_below": 10,
+    "hard_count_below": 10,
+    "cov_condition_above": 100000000.0,
+    "min_eigenvalue_below": 1e-05,
+    "mean_distance_below": 0.001
+  },
+  "initialization": {
+    "seeds": [
+      52001,
+      52002,
+      52003,
+      52004,
+      52005,
+      52006,
+      52007,
+      52008,
+      52009,
+      52010,
+      52011,
+      52012,
+      52013,
+      52014,
+      52015,
+      52016,
+      52017,
+      52018,
+      52019,
+      52020
+    ],
+    "n_init": 1,
+    "max_candidates": 2
+  },
+  "subsampling": {
+    "source": "finding/assets/taipei_cluster_stability_algorithm_comparison/subsampling_registry.json",
+    "route": "A",
+    "replicates": 50,
+    "sample_n": 365,
+    "fit_seeds": [
+      53001,
+      53002,
+      53003,
+      53004,
+      53005,
+      53006,
+      53007,
+      53008,
+      53009,
+      53010,
+      53011,
+      53012,
+      53013,
+      53014,
+      53015,
+      53016,
+      53017,
+      53018,
+      53019,
+      53020,
+      53021,
+      53022,
+      53023,
+      53024,
+      53025,
+      53026,
+      53027,
+      53028,
+      53029,
+      53030,
+      53031,
+      53032,
+      53033,
+      53034,
+      53035,
+      53036,
+      53037,
+      53038,
+      53039,
+      53040,
+      53041,
+      53042,
+      53043,
+      53044,
+      53045,
+      53046,
+      53047,
+      53048,
+      53049,
+      53050
+    ],
+    "n_init": 10,
+    "max_candidates": 2,
+    "evaluate_all456": true
+  },
+  "alignment": "Hungarian minimize common-fit-ID mean absolute posterior difference. Reject mappings with pairwise cost>0.5, nonfinite probabilities or invalid covariance. Mark ambiguity if matched-vs-next cost difference<0.01; do not hide ambiguous or failed cases. Hard-absent components flagged separately.",
+  "sensitivity": [
+    "M02",
+    "M06",
+    "M09",
+    "S1_refit_spec",
+    "reg_1e-5",
+    "reg_1e-4"
+  ],
+  "S1_frozen_assignment": true,
+  "sensitivity_candidate": "first selected K3 only",
+  "sensitivity_seed": 51001,
+  "independent_refits": [
+    {
+      "K": 3,
+      "covariance": "spherical",
+      "seed": 51001
+    },
+    {
+      "K": 3,
+      "covariance": "full",
+      "seed": 51001
+    }
+  ],
+  "budget": {
+    "planned_GMM_fit_calls_max": 168,
+    "planned_EM_initializations_max": 1600,
+    "absolute_fit_limit": 200,
+    "absolute_EM_limit": 1800,
+    "includes_failures_retries_verification": true
+  },
+  "representatives": "Keep all7 established villages/9 roles. Extra per component: maximum own posterior among MAP members (or all villages if absent), nearest Euclidean original component mean among MAP members (or all if absent); top3 city entropy. Numeric ties by village_id. No B/C selection.",
+  "authorized_actions": [
+    "gmm_fit",
+    "A_profiles",
+    "maps",
+    "method_planning"
+  ],
+  "GMM_final_approved": false,
+  "unit52_authorized": false,
+  "TrackB_authorized": false,
+  "GMM_temporal_authorized": false,
+  "formal_KMeans_refits": 0
+}

@@ -1,0 +1,49 @@
+{
+  "version": "1.0",
+  "framework": "Research Framework Revision2.0 / TrackA",
+  "prior_history_preserved": true,
+  "units": [
+    {
+      "unit": "5.1",
+      "title": "External Comparison Design & Cluster Explainability",
+      "variables": "DatasetA +B/C metadata",
+      "required_outputs": "Explainability, hypotheses, method proposals",
+      "execution_authorized": true
+    },
+    {
+      "unit": "5.2",
+      "title": "Population & Road Network Comparison",
+      "variables": "B1 core + B3 roads",
+      "required_outputs": "Coverage, full raw-scale contrasts/effect sizes",
+      "execution_authorized": false
+    },
+    {
+      "unit": "5.3",
+      "title": "Land Use & Transportation Facilities",
+      "variables": "B2 and supplementary B3",
+      "required_outputs": "Partial-coverage profiles and limitations",
+      "execution_authorized": false
+    },
+    {
+      "unit": "5.4",
+      "title": "Accident Burden Comparison",
+      "variables": "Primary4C + bounded supplementaryC",
+      "required_outputs": "Observed burden profiles; separate fatality windows",
+      "execution_authorized": false
+    },
+    {
+      "unit": "5.5",
+      "title": "External Comparison Robustness",
+      "variables": "Fixed finite sensitivity plan",
+      "required_outputs": "Uncertainty/spatial/measurement sensitivity",
+      "execution_authorized": false
+    },
+    {
+      "unit": "5.6",
+      "title": "External Profiles & Research Findings",
+      "variables": "Verified5.2–5.5 evidence",
+      "required_outputs": "Qualified external profiles and findings for review",
+      "execution_authorized": false
+    }
+  ]
+}

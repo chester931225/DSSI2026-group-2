@@ -1,0 +1,250 @@
+{
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Chapter 4 九項最終核准正確登錄",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "chapter4_final_student_approval：九決策True；原4.7pending檔原封保留。"
+    },
+    {
+      "number": 2,
+      "criterion": "Research Finding 02、03 正式採用程序完成",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "approved_finding_registry與02／03核准wrapper；本單元Notebook各列正式章節，保留全部原數值／反證。"
+    },
+    {
+      "number": 3,
+      "criterion": "前序固定成果及歷史紀錄完整保留",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "355必要來源hash、724前序檔案逐檔一致；PROJECT是唯一授權更新的舊檔。"
+    },
+    {
+      "number": 4,
+      "criterion": "Unit 5.1 授權閘門及負向測試通過",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "execution_readiness：7個負向案例全拒絕；5.2、B/C比較、6及fit仍拒絕。"
+    },
+    {
+      "number": 5,
+      "criterion": "最終主模型及對照模型指紋一致",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "五模型canonical核對；明列主／對照及B優先三項expected model fingerprints。"
+    },
+    {
+      "number": 6,
+      "criterion": "正式群組名稱維持不變",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "正式名稱逐字對4.7原提案；採用狀態由新核准附錄生效。"
+    },
+    {
+      "number": 7,
+      "criterion": "456 里原始群組標籤完整保留",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "456列村里唯一ID，最近原中心逐里完全重現原主標籤。"
+    },
+    {
+      "number": 8,
+      "criterion": "無模型重新擬合",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "fit guard啟用；只讀原中心／先驗／Scaler／權重，model_fit_calls=0。"
+    },
+    {
+      "number": 9,
+      "criterion": "八項事故特徵變異拆解正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "八特徵及M04 native／共同未加權空間逐項獨立公式核對。"
+    },
+    {
+      "number": 10,
+      "criterion": "TSS/WSS/BSS 恆等式成立",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "TSS=WSS+BSS，原中心與成員均值差在既定容忍內；無重新擬合。"
+    },
+    {
+      "number": 11,
+      "criterion": "BSS/TSS 與 BSS contribution 明確區分",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "R的分母為各特徵TSS；Q為全部特徵BSS總和，圖01及數值表分列。"
+    },
+    {
+      "number": 12,
+      "criterion": "三組群間中心距離拆解正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "3對平方距離、逐欄貢獻及原始pp差獨立核驗。"
+    },
+    {
+      "number": 13,
+      "criterion": "逐里群中心距離正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "456×3原中心距離與scipy cdist逐項一致。"
+    },
+    {
+      "number": 14,
+      "criterion": "逐里 feature-wise margin decomposition 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "456×8有符號貢獻及加總等於平方margin；未正規化為機率。"
+    },
+    {
+      "number": 15,
+      "criterion": "原始標籤可由固定中心重現",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "固定官方矩陣與原中心重現原labels／inertia，0fit。"
+    },
+    {
+      "number": 16,
+      "criterion": "代表性行政里選取規則可重現",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "事先固定protocol；獨立Python tuple排序重現9選取位置／7不同里。"
+    },
+    {
+      "number": 17,
+      "criterion": "邊界行政里解釋完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "中央／華聲／三玉完整8比例、3中心距離、正負貢獻與可靠性並列；不重指派。"
+    },
+    {
+      "number": 18,
+      "criterion": "三群具有直觀且具數值依據的說明",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "三說明卡、原始比例／全市差／成對差／分布重疊／實例／限制。"
+    },
+    {
+      "number": 19,
+      "criterion": "M03 與 M04 研究意義明確區分",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "M03多面向、M04位置導向；M04原加權與共同空間分開。"
+    },
+    {
+      "number": 20,
+      "criterion": "已回應老師對分群意義的要求中可由既有資料回答的部分",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "以固定幾何、原始比例及典型／邊界實例回應可回答部分；學生是否更易理解及教師驗收仍待實際審閱。"
+    },
+    {
+      "number": 21,
+      "criterion": "內部輪廓與外部研究價值明確區分",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "形成解釋／內部輪廓已做；外部差異只規劃，profile模板全部外部格not_evaluated。"
+    },
+    {
+      "number": 22,
+      "criterion": "外部研究假說及適用限制完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "H5-1至H5-6，非方向性；Chapter4後形成、此次外部比較前固定，非接觸資料前註冊。"
+    },
+    {
+      "number": 23,
+      "criterion": "核心五項 B 變數契約正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "三B1＋兩道路核心逐欄與正式Registry metadata完全相同。"
+    },
+    {
+      "number": 24,
+      "criterion": "建議四項主要 C 指標契約完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "四主要C；累計／年均密度倍數不作兩個主要獨立檢驗，兩死亡口徑分開。"
+    },
+    {
+      "number": 25,
+      "criterion": "補充變數及來源品質限制完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "28候選metadata及品質／敏感度附表；B2部分識別、B3快照及戶籍非暴露限制。"
+    },
+    {
+      "number": 26,
+      "criterion": "行政里等權及其他加權目標明確區分",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "等里主要estimand，人口／事故／面積加權目標分別說明。"
+    },
+    {
+      "number": 27,
+      "criterion": "描述性統計及效果量契約完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "有效／缺失N、raw差、SD／IQR、ECDF／重疊；SMD分母與零SD／不足N規則。"
+    },
+    {
+      "number": 28,
+      "criterion": "推論目標及統計方法假設完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "有限母體／模型推論／空間穩健分開；正式方法仍pending，沒有執行外部檢定。"
+    },
+    {
+      "number": 29,
+      "criterion": "多重比較家族及政策提案完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "核心B5／15、主要C4／12、補充及敏感度分家族；Holm／探索BH提案，alpha待核准。"
+    },
+    {
+      "number": 30,
+      "criterion": "空間相依方法提案完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "原Queen圖及孤立里、12區限制、LODO及交換性／置換限制；無B/C空間診斷。"
+    },
+    {
+      "number": 31,
+      "criterion": "缺失及資料涵蓋政策完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "逐變數有效子集、NA≠0、部分涵蓋與來源年；無全域complete-case刪里／補零。"
+    },
+    {
+      "number": 32,
+      "criterion": "分類不確定性敏感度規劃完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "固定有限單因子計畫；0.75／0.90、margin／silhouette／T5T10／M04／S1分開。"
+    },
+    {
+      "number": 33,
+      "criterion": "三種可能外部研究結果的解讀規則完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "A強且穩健、B部分條件、C弱／不穩健三情境；所有情境禁止回頭改模。"
+    },
+    {
+      "number": 34,
+      "criterion": "未計算實際外部群組差異",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "分析loader只取A與ID；B/C只metadata、欄存在、ID與既有完整契約validator，無群平均或檢定。"
+    },
+    {
+      "number": 35,
+      "criterion": "未執行 Track B",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "TrackB execution_authorized=False，無相關／迴歸。"
+    },
+    {
+      "number": 36,
+      "criterion": "Notebook 乾淨 kernel 執行完成",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "乾淨DSSI Urban Crash：8 code cells、11內嵌PNG、0error。Windows ACL需沙箱外既有kernel啟動，無安裝。"
+    },
+    {
+      "number": 37,
+      "criterion": "獨立數值驗證通過",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "獨立cdist／variance／原始比例／排序／metadata／地理／724舊檔，7人工案例及7閘門負向案例通過。"
+    },
+    {
+      "number": 38,
+      "criterion": "正式成果及 manifest 完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "逐檔bytes／SHA manifest；Notebook、機器契約、圖、schema及報告齊備，無HTML要求。"
+    },
+    {
+      "number": 39,
+      "criterion": "PROJECT.md 正確更新",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "現行焦點、核准附錄、Findings、5.1證據、Data Artifacts與有限計畫更新；歷史保留。"
+    },
+    {
+      "number": 40,
+      "criterion": "Unit 5.2 交接完整且執行授權為 False",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "unit52_handoff具備本地固定資料／模型條件，正式方法待學生核准；5.2execution=False。"
+    }
+  ],
+  "count": 40,
+  "passed_local_technical_scope": 40,
+  "student_method_approval": false,
+  "unit51_human_review": "pending",
+  "teacher_and_whole_team_approval": "pending",
+  "no_research_hypothesis_proven_claim": true
+}

@@ -1,0 +1,145 @@
+{
+  "models": {
+    "GMM-spherical-K1": {
+      "role": "density_diagnostic",
+      "k": 1,
+      "covariance": "spherical",
+      "model_fingerprint": "df8ad935a47a80c18a2546ebd6f996488a0ae5cc75ab3058313299fc18272252",
+      "technical_valid": true
+    },
+    "GMM-spherical-K2": {
+      "role": "density_diagnostic",
+      "k": 2,
+      "covariance": "spherical",
+      "model_fingerprint": "b25d779cdc6153ef68c4bcb194118e563b7441fe4459d9027663c179eb1a3ede",
+      "technical_valid": true
+    },
+    "GMM-spherical-K3": {
+      "role": "density_diagnostic",
+      "k": 3,
+      "covariance": "spherical",
+      "model_fingerprint": "c58b3a1eafe0265968f977adf38b816b12d2f349b4500c680c98a36779fa9c26",
+      "technical_valid": true
+    },
+    "GMM-spherical-K4": {
+      "role": "density_diagnostic",
+      "k": 4,
+      "covariance": "spherical",
+      "model_fingerprint": "44deea97c619613d239f728b33e3200abe7469220652be6a7bc5c0b2d739b4a0",
+      "technical_valid": true
+    },
+    "GMM-spherical-K5": {
+      "role": "density_diagnostic",
+      "k": 5,
+      "covariance": "spherical",
+      "model_fingerprint": "218d24b3bd76eee2a1205658e19ad79dbbd14b25272960d851f38ebfcbc09a9b",
+      "technical_valid": true
+    },
+    "GMM-diag-K1": {
+      "role": "density_diagnostic",
+      "k": 1,
+      "covariance": "diag",
+      "model_fingerprint": "338041e66db2648e9bc80201b020d7f04297c66833e5e6920bfd03c8d9ad33da",
+      "technical_valid": true
+    },
+    "GMM-diag-K2": {
+      "role": "density_diagnostic",
+      "k": 2,
+      "covariance": "diag",
+      "model_fingerprint": "25acef911e5afe59b99737f3692bbb4a7a6df4953eda583884f574b023f25bab",
+      "technical_valid": true
+    },
+    "GMM-diag-K3": {
+      "role": "deep_candidate",
+      "k": 3,
+      "covariance": "diag",
+      "model_fingerprint": "4b2b3756b1a6455b2e09f1f80dc06d8308f24a15ab7bcb1da5832e0c1b727556",
+      "technical_valid": true
+    },
+    "GMM-diag-K4": {
+      "role": "deep_candidate",
+      "k": 4,
+      "covariance": "diag",
+      "model_fingerprint": "6e650fab2dcc3e0c4a1dbc0df7237d40051c9b974dd837fe20af0592a3dc6792",
+      "technical_valid": true
+    },
+    "GMM-diag-K5": {
+      "role": "density_diagnostic",
+      "k": 5,
+      "covariance": "diag",
+      "model_fingerprint": "ff3b73c0008a1f980951473a8375f27f3c24be392284600c992ae94f4d561101",
+      "technical_valid": true
+    },
+    "GMM-tied-K1": {
+      "role": "density_diagnostic",
+      "k": 1,
+      "covariance": "tied",
+      "model_fingerprint": "a4c636de4603b0d7e32f8d2ba00faf1984f15295a5462d11edc9b8ece21982fd",
+      "technical_valid": true
+    },
+    "GMM-tied-K2": {
+      "role": "density_diagnostic",
+      "k": 2,
+      "covariance": "tied",
+      "model_fingerprint": "727189a4a2dbc0bb3cd009deef09dab7777d53d5b8db7ea895c08794efd33da7",
+      "technical_valid": true
+    },
+    "GMM-tied-K3": {
+      "role": "density_diagnostic",
+      "k": 3,
+      "covariance": "tied",
+      "model_fingerprint": "996d763e2d40163756f6961a26de0a6317781ba7ed6edda696e377c7b0957fb7",
+      "technical_valid": true
+    },
+    "GMM-tied-K4": {
+      "role": "density_diagnostic",
+      "k": 4,
+      "covariance": "tied",
+      "model_fingerprint": "1998b8b7dbdef2587a9186ceaecbd5f8f111b8fc6c9300b4bd7d1a31b723745d",
+      "technical_valid": true
+    },
+    "GMM-tied-K5": {
+      "role": "density_diagnostic",
+      "k": 5,
+      "covariance": "tied",
+      "model_fingerprint": "12ef288c36793054870c9cc0ce2f052dbd9546a7e94b7d242a51d7f223dcfc5e",
+      "technical_valid": true
+    },
+    "GMM-full-K1": {
+      "role": "density_diagnostic",
+      "k": 1,
+      "covariance": "full",
+      "model_fingerprint": "d9d6040e9ffc5d3d5639c57bb66ae09ece2e10069d7ba1d1f44d2fb1c00b8785",
+      "technical_valid": true
+    },
+    "GMM-full-K2": {
+      "role": "density_diagnostic",
+      "k": 2,
+      "covariance": "full",
+      "model_fingerprint": "b1605364f64e79c8332d7de40718a386c85b0c83c8b993b4ac9735da30b043b6",
+      "technical_valid": true
+    },
+    "GMM-full-K3": {
+      "role": "density_diagnostic",
+      "k": 3,
+      "covariance": "full",
+      "model_fingerprint": "751b04777a0deaf8c0c8e87eaaac261dc7eca260e38b8dfe3a47cb46f5349277",
+      "technical_valid": true
+    },
+    "GMM-full-K4": {
+      "role": "density_diagnostic",
+      "k": 4,
+      "covariance": "full",
+      "model_fingerprint": "d5249aee4d4d7d9ac7f395180168a747ab8ec3b4d472f6ac9a8f6d9163c06183",
+      "technical_valid": true
+    },
+    "GMM-full-K5": {
+      "role": "density_diagnostic",
+      "k": 5,
+      "covariance": "full",
+      "model_fingerprint": "2d44b6597b7bec1bd1edfea5039d55b486bf995ce8d672db7368e09c770a6de4",
+      "technical_valid": true
+    }
+  },
+  "final_adoption_approved": false
+}

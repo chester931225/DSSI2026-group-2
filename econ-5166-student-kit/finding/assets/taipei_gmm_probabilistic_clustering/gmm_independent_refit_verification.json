@@ -1,0 +1,33 @@
+{
+  "prespecified": true,
+  "records": [
+    {
+      "reference": "GMM-spherical-K3",
+      "reference_fingerprint": "c58b3a1eafe0265968f977adf38b816b12d2f349b4500c680c98a36779fa9c26",
+      "refit_fingerprint": "6b743e2725fe3a910457c3ddef81563c495344b0e44277bc113b435784562b71",
+      "comparison_mapping": [
+        0,
+        1,
+        2
+      ],
+      "loglik_absolute_difference": 0.0,
+      "max_posterior_absolute_difference": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    },
+    {
+      "reference": "GMM-full-K3",
+      "reference_fingerprint": "751b04777a0deaf8c0c8e87eaaac261dc7eca260e38b8dfe3a47cb46f5349277",
+      "refit_fingerprint": "0e11cb7d2c995e3acbe5c76880c2652ea579971f4c5ae0e1d97f775bb642830f",
+      "comparison_mapping": [
+        0,
+        1,
+        2
+      ],
+      "loglik_absolute_difference": 0.0,
+      "max_posterior_absolute_difference": 0.0,
+      "tolerance": 1e-06,
+      "passed": true
+    }
+  ]
+}

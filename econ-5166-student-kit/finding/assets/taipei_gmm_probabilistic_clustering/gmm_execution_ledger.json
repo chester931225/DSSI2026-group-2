@@ -1,0 +1,1684 @@
+{
+  "attempts": [
+    {
+      "experiment_id": "GMM-spherical-K1",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 1,
+      "covariance": "spherical",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 40
+    },
+    {
+      "experiment_id": "GMM-spherical-K2",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 2,
+      "covariance": "spherical",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1164
+    },
+    {
+      "experiment_id": "GMM-spherical-K3",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "spherical",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1258
+    },
+    {
+      "experiment_id": "GMM-spherical-K4",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 4,
+      "covariance": "spherical",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1363
+    },
+    {
+      "experiment_id": "GMM-spherical-K5",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 5,
+      "covariance": "spherical",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1311
+    },
+    {
+      "experiment_id": "GMM-diag-K1",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 1,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 40
+    },
+    {
+      "experiment_id": "GMM-diag-K2",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 2,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1144
+    },
+    {
+      "experiment_id": "GMM-diag-K3",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 654
+    },
+    {
+      "experiment_id": "GMM-diag-K4",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1468
+    },
+    {
+      "experiment_id": "GMM-diag-K5",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 5,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1699
+    },
+    {
+      "experiment_id": "GMM-tied-K1",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 1,
+      "covariance": "tied",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 40
+    },
+    {
+      "experiment_id": "GMM-tied-K2",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 2,
+      "covariance": "tied",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1384
+    },
+    {
+      "experiment_id": "GMM-tied-K3",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "tied",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1385
+    },
+    {
+      "experiment_id": "GMM-tied-K4",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 4,
+      "covariance": "tied",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1306
+    },
+    {
+      "experiment_id": "GMM-tied-K5",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 5,
+      "covariance": "tied",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1990
+    },
+    {
+      "experiment_id": "GMM-full-K1",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 1,
+      "covariance": "full",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 40
+    },
+    {
+      "experiment_id": "GMM-full-K2",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 2,
+      "covariance": "full",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1351
+    },
+    {
+      "experiment_id": "GMM-full-K3",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "full",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1117
+    },
+    {
+      "experiment_id": "GMM-full-K4",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 4,
+      "covariance": "full",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1742
+    },
+    {
+      "experiment_id": "GMM-full-K5",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 5,
+      "covariance": "full",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1597
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-01",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52001,
+      "actual_initializations": 1,
+      "iterations": 55
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-02",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52002,
+      "actual_initializations": 1,
+      "iterations": 28
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-03",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52003,
+      "actual_initializations": 1,
+      "iterations": 33
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-04",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52004,
+      "actual_initializations": 1,
+      "iterations": 34
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-05",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52005,
+      "actual_initializations": 1,
+      "iterations": 23
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-06",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52006,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-07",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52007,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-08",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52008,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-09",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52009,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-10",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52010,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-11",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52011,
+      "actual_initializations": 1,
+      "iterations": 22
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-12",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52012,
+      "actual_initializations": 1,
+      "iterations": 63
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-13",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52013,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-14",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52014,
+      "actual_initializations": 1,
+      "iterations": 23
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-15",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52015,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-16",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52016,
+      "actual_initializations": 1,
+      "iterations": 54
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-17",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52017,
+      "actual_initializations": 1,
+      "iterations": 25
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-18",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52018,
+      "actual_initializations": 1,
+      "iterations": 24
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-19",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52019,
+      "actual_initializations": 1,
+      "iterations": 23
+    },
+    {
+      "experiment_id": "GMM-diag-K3-init-20",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 52020,
+      "actual_initializations": 1,
+      "iterations": 62
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-01",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53001,
+      "actual_initializations": 10,
+      "iterations": 331
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-02",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53002,
+      "actual_initializations": 10,
+      "iterations": 502
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-03",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53003,
+      "actual_initializations": 10,
+      "iterations": 417
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-04",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53004,
+      "actual_initializations": 10,
+      "iterations": 412
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-05",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53005,
+      "actual_initializations": 10,
+      "iterations": 345
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-06",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53006,
+      "actual_initializations": 10,
+      "iterations": 394
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-07",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53007,
+      "actual_initializations": 10,
+      "iterations": 630
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-08",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53008,
+      "actual_initializations": 10,
+      "iterations": 383
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-09",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53009,
+      "actual_initializations": 10,
+      "iterations": 289
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-10",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53010,
+      "actual_initializations": 10,
+      "iterations": 254
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-11",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53011,
+      "actual_initializations": 10,
+      "iterations": 423
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-12",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53012,
+      "actual_initializations": 10,
+      "iterations": 320
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-13",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53013,
+      "actual_initializations": 10,
+      "iterations": 260
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-14",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53014,
+      "actual_initializations": 10,
+      "iterations": 410
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-15",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53015,
+      "actual_initializations": 10,
+      "iterations": 469
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-16",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53016,
+      "actual_initializations": 10,
+      "iterations": 354
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-17",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53017,
+      "actual_initializations": 10,
+      "iterations": 233
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-18",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53018,
+      "actual_initializations": 10,
+      "iterations": 470
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-19",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53019,
+      "actual_initializations": 10,
+      "iterations": 378
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-20",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53020,
+      "actual_initializations": 10,
+      "iterations": 353
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-21",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53021,
+      "actual_initializations": 10,
+      "iterations": 293
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-22",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53022,
+      "actual_initializations": 10,
+      "iterations": 327
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-23",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53023,
+      "actual_initializations": 10,
+      "iterations": 269
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-24",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53024,
+      "actual_initializations": 10,
+      "iterations": 360
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-25",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53025,
+      "actual_initializations": 10,
+      "iterations": 274
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-26",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53026,
+      "actual_initializations": 10,
+      "iterations": 297
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-27",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53027,
+      "actual_initializations": 10,
+      "iterations": 432
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-28",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53028,
+      "actual_initializations": 10,
+      "iterations": 375
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-29",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53029,
+      "actual_initializations": 10,
+      "iterations": 325
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-30",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53030,
+      "actual_initializations": 10,
+      "iterations": 538
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-31",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53031,
+      "actual_initializations": 10,
+      "iterations": 478
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-32",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53032,
+      "actual_initializations": 10,
+      "iterations": 352
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-33",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53033,
+      "actual_initializations": 10,
+      "iterations": 387
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-34",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53034,
+      "actual_initializations": 10,
+      "iterations": 472
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-35",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53035,
+      "actual_initializations": 10,
+      "iterations": 500
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-36",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53036,
+      "actual_initializations": 10,
+      "iterations": 304
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-37",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53037,
+      "actual_initializations": 10,
+      "iterations": 476
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-38",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53038,
+      "actual_initializations": 10,
+      "iterations": 436
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-39",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53039,
+      "actual_initializations": 10,
+      "iterations": 956
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-40",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53040,
+      "actual_initializations": 10,
+      "iterations": 327
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-41",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53041,
+      "actual_initializations": 10,
+      "iterations": 473
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-42",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53042,
+      "actual_initializations": 10,
+      "iterations": 230
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-43",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53043,
+      "actual_initializations": 10,
+      "iterations": 469
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-44",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53044,
+      "actual_initializations": 10,
+      "iterations": 329
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-45",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53045,
+      "actual_initializations": 10,
+      "iterations": 325
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-46",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53046,
+      "actual_initializations": 10,
+      "iterations": 263
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-47",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53047,
+      "actual_initializations": 10,
+      "iterations": 327
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-48",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53048,
+      "actual_initializations": 10,
+      "iterations": 372
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-49",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53049,
+      "actual_initializations": 10,
+      "iterations": 253
+    },
+    {
+      "experiment_id": "GMM-diag-K3-sub-50",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 53050,
+      "actual_initializations": 10,
+      "iterations": 285
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-01",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52001,
+      "actual_initializations": 1,
+      "iterations": 95
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-02",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52002,
+      "actual_initializations": 1,
+      "iterations": 125
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-03",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52003,
+      "actual_initializations": 1,
+      "iterations": 117
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-04",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52004,
+      "actual_initializations": 1,
+      "iterations": 148
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-05",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52005,
+      "actual_initializations": 1,
+      "iterations": 39
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-06",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52006,
+      "actual_initializations": 1,
+      "iterations": 76
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-07",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52007,
+      "actual_initializations": 1,
+      "iterations": 145
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-08",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52008,
+      "actual_initializations": 1,
+      "iterations": 39
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-09",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52009,
+      "actual_initializations": 1,
+      "iterations": 126
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-10",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52010,
+      "actual_initializations": 1,
+      "iterations": 32
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-11",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52011,
+      "actual_initializations": 1,
+      "iterations": 61
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-12",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52012,
+      "actual_initializations": 1,
+      "iterations": 93
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-13",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52013,
+      "actual_initializations": 1,
+      "iterations": 25
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-14",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52014,
+      "actual_initializations": 1,
+      "iterations": 36
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-15",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52015,
+      "actual_initializations": 1,
+      "iterations": 125
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-16",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52016,
+      "actual_initializations": 1,
+      "iterations": 43
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-17",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52017,
+      "actual_initializations": 1,
+      "iterations": 49
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-18",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52018,
+      "actual_initializations": 1,
+      "iterations": 40
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-19",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52019,
+      "actual_initializations": 1,
+      "iterations": 48
+    },
+    {
+      "experiment_id": "GMM-diag-K4-init-20",
+      "requested_n_init": 1,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 52020,
+      "actual_initializations": 1,
+      "iterations": 126
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-01",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53001,
+      "actual_initializations": 10,
+      "iterations": 536
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-02",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53002,
+      "actual_initializations": 10,
+      "iterations": 461
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-03",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53003,
+      "actual_initializations": 10,
+      "iterations": 538
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-04",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53004,
+      "actual_initializations": 10,
+      "iterations": 821
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-05",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53005,
+      "actual_initializations": 10,
+      "iterations": 795
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-06",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53006,
+      "actual_initializations": 10,
+      "iterations": 515
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-07",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53007,
+      "actual_initializations": 10,
+      "iterations": 763
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-08",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53008,
+      "actual_initializations": 10,
+      "iterations": 850
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-09",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53009,
+      "actual_initializations": 10,
+      "iterations": 470
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-10",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53010,
+      "actual_initializations": 10,
+      "iterations": 538
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-11",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53011,
+      "actual_initializations": 10,
+      "iterations": 696
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-12",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53012,
+      "actual_initializations": 10,
+      "iterations": 744
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-13",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53013,
+      "actual_initializations": 10,
+      "iterations": 644
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-14",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53014,
+      "actual_initializations": 10,
+      "iterations": 598
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-15",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53015,
+      "actual_initializations": 10,
+      "iterations": 668
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-16",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53016,
+      "actual_initializations": 10,
+      "iterations": 651
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-17",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53017,
+      "actual_initializations": 10,
+      "iterations": 560
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-18",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53018,
+      "actual_initializations": 10,
+      "iterations": 687
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-19",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53019,
+      "actual_initializations": 10,
+      "iterations": 677
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-20",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53020,
+      "actual_initializations": 10,
+      "iterations": 686
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-21",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53021,
+      "actual_initializations": 10,
+      "iterations": 546
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-22",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53022,
+      "actual_initializations": 10,
+      "iterations": 470
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-23",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53023,
+      "actual_initializations": 10,
+      "iterations": 572
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-24",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53024,
+      "actual_initializations": 10,
+      "iterations": 597
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-25",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53025,
+      "actual_initializations": 10,
+      "iterations": 470
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-26",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53026,
+      "actual_initializations": 10,
+      "iterations": 480
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-27",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53027,
+      "actual_initializations": 10,
+      "iterations": 626
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-28",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53028,
+      "actual_initializations": 10,
+      "iterations": 592
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-29",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53029,
+      "actual_initializations": 10,
+      "iterations": 706
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-30",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53030,
+      "actual_initializations": 10,
+      "iterations": 546
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-31",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53031,
+      "actual_initializations": 10,
+      "iterations": 716
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-32",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53032,
+      "actual_initializations": 10,
+      "iterations": 790
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-33",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53033,
+      "actual_initializations": 10,
+      "iterations": 878
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-34",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53034,
+      "actual_initializations": 10,
+      "iterations": 630
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-35",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53035,
+      "actual_initializations": 10,
+      "iterations": 582
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-36",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53036,
+      "actual_initializations": 10,
+      "iterations": 734
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-37",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53037,
+      "actual_initializations": 10,
+      "iterations": 625
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-38",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53038,
+      "actual_initializations": 10,
+      "iterations": 989
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-39",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53039,
+      "actual_initializations": 10,
+      "iterations": 769
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-40",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53040,
+      "actual_initializations": 10,
+      "iterations": 645
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-41",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53041,
+      "actual_initializations": 10,
+      "iterations": 699
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-42",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53042,
+      "actual_initializations": 10,
+      "iterations": 740
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-43",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53043,
+      "actual_initializations": 10,
+      "iterations": 535
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-44",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53044,
+      "actual_initializations": 10,
+      "iterations": 586
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-45",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53045,
+      "actual_initializations": 10,
+      "iterations": 747
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-46",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53046,
+      "actual_initializations": 10,
+      "iterations": 478
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-47",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53047,
+      "actual_initializations": 10,
+      "iterations": 511
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-48",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53048,
+      "actual_initializations": 10,
+      "iterations": 554
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-49",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53049,
+      "actual_initializations": 10,
+      "iterations": 608
+    },
+    {
+      "experiment_id": "GMM-diag-K4-sub-50",
+      "requested_n_init": 10,
+      "status": "completed",
+      "K": 4,
+      "covariance": "diag",
+      "seed": 53050,
+      "actual_initializations": 10,
+      "iterations": 652
+    },
+    {
+      "experiment_id": "GMM-diag-K3-M02",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 932
+    },
+    {
+      "experiment_id": "GMM-diag-K3-M06",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 593
+    },
+    {
+      "experiment_id": "GMM-diag-K3-M09",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 979
+    },
+    {
+      "experiment_id": "GMM-diag-K3-S1_refit_spec",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 751
+    },
+    {
+      "experiment_id": "GMM-diag-K3-reg_1e-5",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 654
+    },
+    {
+      "experiment_id": "GMM-diag-K3-reg_1e-4",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "diag",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 655
+    },
+    {
+      "experiment_id": "VERIFY-GMM-spherical-K3",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "spherical",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1258
+    },
+    {
+      "experiment_id": "VERIFY-GMM-full-K3",
+      "requested_n_init": 20,
+      "status": "completed",
+      "K": 3,
+      "covariance": "full",
+      "seed": 51001,
+      "actual_initializations": 20,
+      "iterations": 1117
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "new_figures": 9,
+  "reused_figures": 2,
+  "total": 11,
+  "figures": [
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\01-feature-separation.png",
+      "sha256": "615fa5afb7f5623be242a039398224fb2dd22295ce0f08e3557067e459e05223",
+      "title": "八項事故特徵的區分能力：R與Q的分母不同",
+      "requirement_types": [
+        1
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\02-pairwise-centroid-separation.png",
+      "sha256": "82dd0db21fad1016226ae1bb071f01d57de29e17227bb8f74ed2bad11db30f54",
+      "title": "不同群對以不同特徵區分：固定八維標準化空間",
+      "requirement_types": [
+        4,
+        5
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\03-representative-raw-profiles.png",
+      "sha256": "0d6073ad94e6f3b6e541752d6055aac33176fa70c10790713e85cf83074d484f",
+      "title": "九個選取位置、七個不同里：原始事故比例比較",
+      "requirement_types": [
+        6
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\04-case-centroid-distances.png",
+      "sha256": "944ddd4b15610714e9b3a67b1dbcc909dc0272a3b745900fa23178bbdfe5592b",
+      "title": "代表里到三個原固定中心的距離",
+      "requirement_types": [
+        7
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\05-signed-assignment-contributions.png",
+      "sha256": "7f502cbfbb35d979102bd159628eb1d667159e7fd4d1a548d80bd2f86ac0ab91",
+      "title": "正值支持本群，負值支持次近群：保留抵銷而不轉成機率",
+      "requirement_types": [
+        8
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\06-typical-boundary-reliability.png",
+      "sha256": "d6327415a06c6fec40dfb716b64e937260b1b3da63596beddefe332b1a21a3ee",
+      "title": "典型與邊界里：分類明確性和分母資訊分開呈現",
+      "requirement_types": [
+        9
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\07-explainable-cluster-cards.png",
+      "sha256": "0ee85fa998a4660fa0acce1a097745a17699d0cf1ff21cf7cf6a60065dd48c4d",
+      "title": "三群研究說明卡：事故特徵、實際案例與尚待驗證事項",
+      "requirement_types": [
+        10
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\08-M03-M04-variation-spaces.png",
+      "sha256": "707a6a242aa687ea5a13abc15160eac7c8916891ebc735e1b7b78be856d529e0",
+      "title": "M03與M04目的不同：共同空間與原加權空間分開比較",
+      "requirement_types": [
+        11
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_external_comparison_design_explainability\\09-frozen-cluster-formation.png",
+      "sha256": "3bf922f9fce160be77bf68b56eb3425478c87f731b8e7d70d5a3f776ddabe59c",
+      "title": "這三群如何形成：實際凍結模型的計算規則",
+      "requirement_types": [
+        0
+      ],
+      "source": "Saved Unit5.1 numeric outputs"
+    },
+    {
+      "path": "finding\\assets\\taipei_final_cluster_selection_delivery\\03-original-accident-profiles.png",
+      "sha256": "582777bc16919c0c09fabd31df7c58b8323c0ff9b37e6060182d8defeeabba0e",
+      "title": "原始比例與全市百分點差",
+      "requirement_types": [
+        2,
+        3
+      ],
+      "source": "Immutable Unit4.7 executed figure reused"
+    },
+    {
+      "path": "finding\\assets\\taipei_final_cluster_selection_delivery\\04-proposed-pooled-cluster-maps.png",
+      "sha256": "ed4ed17dba2e655e6b549c6515f1fad56bf71b5bb4235f1f7ac95747913d5da2",
+      "title": "固定456里分群地圖",
+      "requirement_types": [
+        10
+      ],
+      "source": "Immutable Unit4.7 executed figure reused"
+    }
+  ],
+  "no_confidence_interval_claim": "Finite observed-village distributions/model geometry, not independent-sample mean inference."
+}

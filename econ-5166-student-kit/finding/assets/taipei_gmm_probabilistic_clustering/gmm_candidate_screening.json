@@ -1,0 +1,11 @@
+{
+  "rule": "Best BIC technically valid K3; plus best BIC different technically valid K>=2 model. At most2. K1 retained in all rankings; if superior report it explicitly, never claim multi-groups proven.",
+  "deep_candidates": [
+    "GMM-diag-K3",
+    "GMM-diag-K4"
+  ],
+  "best_BIC_including_K1": "GMM-diag-K3",
+  "selection_before_stability": true,
+  "no_B_C_values_used": true,
+  "BIC_is_working_iid_density_diagnostic_not_natural_K": true
+}

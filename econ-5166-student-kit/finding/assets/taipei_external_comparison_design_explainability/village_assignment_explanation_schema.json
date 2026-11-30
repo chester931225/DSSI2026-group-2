@@ -1,0 +1,340 @@
+{
+  "data_file": "finding\\assets\\taipei_external_comparison_design_explainability\\village_assignment_explanations.csv.gz",
+  "sha256": "532c04278cf9fc71c00720f5f3f789aaee820141221fc4f7708771d2a2f0c27e",
+  "row_count": 456,
+  "column_count": 76,
+  "primary_key": [
+    "village_id"
+  ],
+  "model": "A-M03-K3",
+  "period": "S0 pooled2024–2025",
+  "columns": {
+    "village_id": {
+      "dtype": "str",
+      "missing_count": 0
+    },
+    "district_id": {
+      "dtype": "str",
+      "missing_count": 0
+    },
+    "district_name": {
+      "dtype": "str",
+      "missing_count": 0
+    },
+    "village_name": {
+      "dtype": "str",
+      "missing_count": 0
+    },
+    "assigned_cluster": {
+      "dtype": "int64",
+      "missing_count": 0
+    },
+    "nearest_centroid": {
+      "dtype": "int64",
+      "missing_count": 0
+    },
+    "second_centroid": {
+      "dtype": "int64",
+      "missing_count": 0
+    },
+    "distance_squared_assigned": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "distance_squared_second": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "squared_margin": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "absolute_margin": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "relative_margin": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "distance_squared_cluster_0": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "distance_squared_cluster_1": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "distance_squared_cluster_2": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "reference_silhouette": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "reference_margin": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "assignment_stability": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "minimum_valid_denominator": {
+      "dtype": "int64",
+      "missing_count": 0
+    },
+    "max_wilson_width": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_morning_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_morning_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_morning_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_morning_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_morning_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_morning_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_morning_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_evening_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_evening_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_evening_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_evening_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_evening_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_evening_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_evening_peak_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_late_night_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_late_night_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_late_night_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_late_night_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_late_night_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_late_night_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_late_night_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_weekend_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_weekend_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_weekend_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_weekend_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_weekend_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_weekend_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_weekend_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_intersection_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_intersection_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_intersection_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_intersection_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_intersection_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_intersection_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_intersection_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_rear_end_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_rear_end_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_rear_end_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_rear_end_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_rear_end_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_rear_end_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_rear_end_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_side_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_side_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_side_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_side_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_side_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_side_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_side_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "raw_pedestrian_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "numerator_pedestrian_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "denominator_pedestrian_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "smooth_pedestrian_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "standard_pedestrian_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "model_pedestrian_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    },
+    "margin_contribution_pedestrian_collision_ratio": {
+      "dtype": "float64",
+      "missing_count": 0
+    }
+  },
+  "feature_order": [
+    "morning_peak_ratio",
+    "evening_peak_ratio",
+    "late_night_ratio",
+    "weekend_ratio",
+    "intersection_ratio",
+    "rear_end_ratio",
+    "side_collision_ratio",
+    "pedestrian_collision_ratio"
+  ],
+  "original_labels": {
+    "0": "側撞偏高、深夜偏低型",
+    "1": "追撞偏高、路口比例偏低型",
+    "2": "追撞偏低、週末偏高型"
+  },
+  "margin_definitions": {
+    "squared_margin": "d_second_squared-d_assigned_squared",
+    "absolute_margin": "sqrt(d_second_squared)-sqrt(d_assigned_squared)",
+    "relative_margin": "absolute_margin/sqrt(d_second_squared); zero denominator ->0",
+    "margin_contribution_feature": "(z-mu_second)^2-(z-mu_assigned)^2; signed, sums to squared_margin"
+  },
+  "scope": "DatasetA + original labels and reliability metadata only, no DatasetB/C values, no refits.",
+  "limitations": "Descriptive distances, not causal effects or probabilities; original fixed geography and source limitations retained."
+}

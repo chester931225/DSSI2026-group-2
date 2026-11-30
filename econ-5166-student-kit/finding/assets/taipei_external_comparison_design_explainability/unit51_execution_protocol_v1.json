@@ -1,0 +1,29 @@
+{
+  "version": "unit51_execution_v1",
+  "authorized_units": [
+    "5.1"
+  ],
+  "actions": [
+    "A_feature_explainability",
+    "approval_registration",
+    "formal_findings_delivery",
+    "B_C_schema_key_validation",
+    "future_method_planning"
+  ],
+  "disallowed_actions": [
+    "fit",
+    "external_B_C_comparison",
+    "external_test",
+    "regression",
+    "correlation"
+  ],
+  "unit52_authorized": false,
+  "track_B_authorized": false,
+  "statistical_method_proposal_approved": false,
+  "model_fingerprints": {
+    "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+    "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8",
+    "B-M04-K2": "f6259ef70904e66cbf46811d73768f6d664a54029d2003256f22e3d3e1f83c04"
+  },
+  "representative_case_policy": "Frozen before computation, A-only geometry and saved reliability, deterministic village ID ties"
+}

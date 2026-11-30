@@ -1,0 +1,190 @@
+{
+  "figure_count": 20,
+  "required_visualization_types": 24,
+  "figures": [
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\01-GMM-workflow.png",
+      "sha256": "bd22f5b90cd78a6d38d19de7bb83e336ed1edbf880142f332be9026eed475b35",
+      "title": "Unit5.1A研究設計與實際執行範圍",
+      "types": [
+        1
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\02-covariance-teaching.png",
+      "sha256": "25b983f555aa59b2d72df89d6295dbd40db8fd42d950534103af1e201825ae14",
+      "title": "共變異數限制：理論形狀示意，非研究估計",
+      "types": [
+        2
+      ],
+      "teaching_illustration": true
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\03-information-criteria.png",
+      "sha256": "df279d01c71dbea6a4285130333b7a7f7c46b5cf50fba3c9222d94fcb0bab78f",
+      "title": "工作似然資訊準則：保留K1，最低BIC不證明自然群數",
+      "types": [
+        3,
+        4
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\04-density-and-diagnostics.png",
+      "sha256": "0c6137cfb2ab1b2634d3aea4fcdc377ade8c5bc5474165716ae78024e44af745",
+      "title": "模型複雜度、收斂與共變異數診斷",
+      "types": [
+        5,
+        6
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\05-hard-soft-sizes.png",
+      "sha256": "47e367d58d2ac1dca8dbc69a7fb0d616effb41dcb15e21abd1ec1b05459607d2",
+      "title": "MAP成員數、加總後驗權重與權重集中度",
+      "types": [
+        7
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\06-posterior-and-entropy-distributions.png",
+      "sha256": "9de9780baf7a99c32f3dadee77bf4227e0f0a01b7c3e158f731f040f0e184772",
+      "title": "分類明確程度具有分布差異，低entropy不等於研究品質較佳",
+      "types": [
+        8,
+        9
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\07-hard-soft-accident-profiles.png",
+      "sha256": "809b908e174013b264a374f928f635eb8b6b3dfeb7fc48366766a50d8d778bda",
+      "title": "原始事故輪廓：MAP平均與後驗加權平均分開",
+      "types": [
+        10,
+        11
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\08-KMeans-GMM-profile-comparison.png",
+      "sha256": "acfeabd325b6413a19b46f6e26fc8ff7c141fc89c6ede1c88e99ad4398898f74",
+      "title": "對齊僅供輪廓比較，原標籤與成分ID不變",
+      "types": [
+        12
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\09-overlap-contingency.png",
+      "sha256": "a640e1b9693b0d870b41fd3ec0ef77ebb57a3c1013e5a664dd01a4187320c38c",
+      "title": "K-means與GMM MAP成員重疊",
+      "types": [
+        13
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\10-covariance-and-correlations.png",
+      "sha256": "c2ab060c8e932fdca1c3a607e4c88926668654c3e418fd8164e4069e71fca089",
+      "title": "Diagonal模型限制與實際MAP／後驗加權描述不同",
+      "types": [
+        14
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\11-uncertainty-model-comparison.png",
+      "sha256": "ed5ba0e898922a644ecae1fbe3086a32decf6c147c134c40d88b1726b1757909",
+      "title": "逐里不確定性指標比較：無iid顯著性檢定",
+      "types": [
+        15
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\12-representative-posteriors.png",
+      "sha256": "c66fa38b846f4eb7e377251d10019ab5ab46d6b369a52b7c70e0efc0043b4ad5",
+      "title": "實際行政里的完整後驗向量",
+      "types": [
+        16
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\13-SanYu-complete-comparison.png",
+      "sha256": "7856ceb8c5086d10f99d8b15c3a8a820c8424f9bf9a34dd30ec290718c6acc20",
+      "title": "三玉里完整案例：後驗來自實際高斯密度而非KM距離",
+      "types": [
+        17
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\14-initialization-stability.png",
+      "sha256": "0dad2e83dd419e9e70a4393cf40cb99c8e4e6fc252caa2bf64bb0d7f0414921d",
+      "title": "20次單起點完整保留，未替換Reference",
+      "types": [
+        18
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\15-subsampling-hard-soft-stability.png",
+      "sha256": "5a920d6e3eae231e2c5bd2f7274b2c1b10bc9194d2697b0da6f8797c1e5f96bf",
+      "title": "50次固定前處理子樣本：非無洩漏未來預測驗證",
+      "types": [
+        19
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\16-method-sensitivity.png",
+      "sha256": "30b03351dae86bf682f1f327058fcb6500234b7eee0d6ebcea1dc9513ac960ae",
+      "title": "Raw／EB變更成員及後驗，正則化／S1影響較小",
+      "types": [
+        20
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\17-MAP-and-disagreement-maps.png",
+      "sha256": "659676438f775b6a42f671874472537f10fd7ad36ed3e7cda8dd3a73e8695a4b",
+      "title": "原GMM硬分類、模型不一致與代表案例位置",
+      "types": [
+        21
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\18-component-probability-maps.png",
+      "sha256": "65a3fff7d49e3ecd5996b5d30933454bf07a25fa839b2f9fa10446bf96a90e90",
+      "title": "三張成分後驗地圖使用相同0–1色階",
+      "types": [
+        22
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\19-classification-uncertainty-maps.png",
+      "sha256": "7fa048005bef24854a0741315de2a28a9a375b64f613b886fc098a28116a2d25",
+      "title": "GMM條件分類不確定性：完整固定456里",
+      "types": [
+        23
+      ],
+      "teaching_illustration": false
+    },
+    {
+      "path": "finding\\assets\\taipei_gmm_probabilistic_clustering\\20-integrated-GMM-evidence.png",
+      "sha256": "a2d9fb706be6b4143902826b9ea88a6ae1b6010afb473929a4859974a3894dee",
+      "title": "研究價值與反證並列：尚不預設Soft外部比較",
+      "types": [
+        24
+      ],
+      "teaching_illustration": false
+    }
+  ]
+}

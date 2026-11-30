@@ -1,0 +1,399 @@
+{
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Unit 5.1A 學生授權完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "學生明示接受5.1及本次有限GMM擬合；unit51a_student_approval保存，非GMM最終採用。"
+    },
+    {
+      "number": 2,
+      "criterion": "Research Framework Revision 2.1 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "新增Framework2.1，引用未改2.0 SHA；RQ1–7、方案C、既有模型／Finding保留。"
+    },
+    {
+      "number": 3,
+      "criterion": "前序固定資料版本一致",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "406必要來源逐檔expected SHA一致，Chapter2五輸出validator通過。"
+    },
+    {
+      "number": 4,
+      "criterion": "原 Chapter 4 正式模型受保護",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "原五模型指紋與固定參數保持，formal KMeans refit=0。"
+    },
+    {
+      "number": 5,
+      "criterion": "Unit 5.1 成果受保護",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "含未提交5.1在內775前序檔案逐檔hash一致；PROJECT唯一授權更新。"
+    },
+    {
+      "number": 6,
+      "criterion": "正式核准狀態正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "Chapter4／Finding01–03已核准；GMM／Finding04／詳細方法／5.2仍False或Pending。"
+    },
+    {
+      "number": 7,
+      "criterion": "授權閘門及負向測試通過",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "八負向案例拒絕缺核准、矩陣／模型不符、KM refit、B/C選模、5.2、6、GMM年度。"
+    },
+    {
+      "number": 8,
+      "criterion": "M03 原始特徵矩陣正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "原A:S0:Pooled:M03:fit canonical與固定CSV bytes來源核對。"
+    },
+    {
+      "number": 9,
+      "criterion": "456 里完整樣本保留",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "456固定里完整、糖廍正常；不加權、不排里。"
+    },
+    {
+      "number": 10,
+      "criterion": "八項特徵順序正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "A1八欄／排序與Registry一致；strict敏感度只替換原第五欄並列明。"
+    },
+    {
+      "number": 11,
+      "criterion": "主要前處理契約未變更",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "不fit先驗／Scaler／PCA，不二次標準化，不改原M03。"
+    },
+    {
+      "number": 12,
+      "criterion": "四種 covariance type 比較完成",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "Spherical／Diagonal／Tied／Full各K1–5完整20規格。"
+    },
+    {
+      "number": 13,
+      "criterion": "K=1–5 候選範圍正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "僅K1–5；K3公平比較，K2／4／5診斷，不改原KMeansK。"
+    },
+    {
+      "number": 14,
+      "criterion": "K=1 基準及不適用指標正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "K1四結構均保留；Tied／Full等價核對；entropy／群間ARI等NA。"
+    },
+    {
+      "number": 15,
+      "criterion": "GMM 參數及 seed 可重現",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "基準seed51001／20起點，獨立種子清單；單執行緒，兩事前指定固定seed重擬一致。"
+    },
+    {
+      "number": 16,
+      "criterion": "模型自由參數計算正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "q公式與AIC／BIC獨立核對；K3 q=29／50／62／134。"
+    },
+    {
+      "number": 17,
+      "criterion": "EM convergence 診斷完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "每fit與每起點收斂／迭代／lower bound／warnings保存。"
+    },
+    {
+      "number": 18,
+      "criterion": "失敗及退化模型保留",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "含20基準的166研究fit實際無失敗；未刪任何結果，全部1600起點含兩重擬可追溯。"
+    },
+    {
+      "number": 19,
+      "criterion": "Covariance 診斷完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "eigenvalues／condition／正定／小權重／hard absent／近重複距離皆保存；規模門檻只警告。"
+    },
+    {
+      "number": 20,
+      "criterion": "Log-likelihood 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "SciPy multivariate_normal獨立重算Gaussian scores與total／mean LL。"
+    },
+    {
+      "number": 21,
+      "criterion": "AIC／BIC 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "相同矩陣下AIC=2q-2LL、BIC=qlogn-2LL核對。"
+    },
+    {
+      "number": 22,
+      "criterion": "候選模型篩選具有透明依據",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "先固定技術／規模／BIC／解釋／穩定性原則；穩定性前選diagK3與diagK4，無B/C。"
+    },
+    {
+      "number": 23,
+      "criterion": "Posterior probability 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "獨立SciPy posterior與序列化表最大差約7.8e-15，row sums=1。"
+    },
+    {
+      "number": 24,
+      "criterion": "MAP assignment 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "原component最大posterior與tie政策正確。"
+    },
+    {
+      "number": 25,
+      "criterion": "Normalized entropy 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "0log0及K1 NA、H範圍／各分位數核對。"
+    },
+    {
+      "number": 26,
+      "criterion": "Probability margin 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "最大減次大posterior，與KM距離margin分開。"
+    },
+    {
+      "number": 27,
+      "criterion": "Hard count 與 Soft membership mass 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "全部有效基準Hard count／soft mass／pi各自保留，深入兩候選逐成分彙整。"
+    },
+    {
+      "number": 28,
+      "criterion": "Effective weight-based size 定義正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "Kish (sumw)^2/sumw²只作集中度，不當獨立N。"
+    },
+    {
+      "number": 29,
+      "criterion": "GMM Hard Profile 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "逐成分raw mean／median／SD／分位／分子／有效分母／smooth／model保存，原始及加權獨立驗算。"
+    },
+    {
+      "number": 30,
+      "criterion": "GMM Soft Profile 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "sum_valid gamma*ratio/sum_valid gamma，另列gamma*分子／gamma*有效分母；獨立核對。"
+    },
+    {
+      "number": 31,
+      "criterion": "原始與平滑事故比例清楚區分",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "原始／平滑／模型平均及正確Scaler反轉換分開；M02 raw、M09 strict另標明。"
+    },
+    {
+      "number": 32,
+      "criterion": "等里及事故分母加權清楚區分",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "等里／後驗加權與事故分母共同加權分開，未用總事故數取代各特徵分母。"
+    },
+    {
+      "number": 33,
+      "criterion": "K-means／GMM 比較使用共同矩陣",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "KM與主要GMM同456／S0／M03／A1，不跨尺度評比。"
+    },
+    {
+      "number": 34,
+      "criterion": "ARI／NMI 正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "全20規格中K>=2的ARI／NMI獨立核對，K1不適用。"
+    },
+    {
+      "number": 35,
+      "criterion": "成分對齊及缺席狀態正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "原ID、cost、positive overlap、mapping／缺席／歧義／有效分母完整；不覆寫原labels。"
+    },
+    {
+      "number": 36,
+      "criterion": "GMM 成分名稱具有數值依據或合理保留未命名",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "diagK3暫稱依實際GMM raw soft輪廓支持；K4保留中性Component ID。"
+    },
+    {
+      "number": 37,
+      "criterion": "既有代表性行政里完整保留",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "5.1九歷史角色／七不同里全部保留，另固定規則GMM代表案例。"
+    },
+    {
+      "number": 38,
+      "criterion": "三玉里案例完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "三玉里raw／KM3距離／margin／121分母／posterior／H／score三因素及各covariance向量。"
+    },
+    {
+      "number": 39,
+      "criterion": "GMM 分類解釋正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "log pi、logdet、Mahalanobis quadratic及logsumexp；不以KM距離造posterior，不誤拆full交叉項。"
+    },
+    {
+      "number": 40,
+      "criterion": "初始化穩定性完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "兩候選各20單起點，全部成功／警告／似然／ARI／posterior保留；無替換Reference。"
+    },
+    {
+      "number": 41,
+      "criterion": "50 次子樣本分析完成或據實回報限制",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "每候選50次365里，重用4.3相同A樣本，n_init10，全部完成。"
+    },
+    {
+      "number": 42,
+      "criterion": "Hard stability 指標正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "共365里ARI／NMI／aligned agreement／Jaccard，逐里全456一致程度分開。"
+    },
+    {
+      "number": 43,
+      "criterion": "Soft stability 指標正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "L1／TV／maxP／entropy／mass變動、posterior分位與實驗分母保留。"
+    },
+    {
+      "number": 44,
+      "criterion": "後驗機率對齊後比較正確",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "共同fit里posterior成本對齊；K3兩次／K4五次子樣本映射歧義另標，非偷偷省略。"
+    },
+    {
+      "number": 45,
+      "criterion": "限定方法敏感度完成",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "主要diagK3完成Raw／EB／Strict／S1凍結指派與規格重擬。"
+    },
+    {
+      "number": 46,
+      "criterion": "正則化敏感度符合契約",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "僅1e-5／1e-4補充強度，原1e-6不改。"
+    },
+    {
+      "number": 47,
+      "criterion": "未超出授權搜尋範圍",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "20baseline＋40init＋100sub＋6sensitivity＋2verify=168fits，1600EM起點，未擴張搜尋。"
+    },
+    {
+      "number": 48,
+      "criterion": "機率式地圖使用真實結果",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "20圖涵蓋24類型；實際MAP／3posterior／maxP／H／margin／不一致／案例地圖，機率統一0–1。"
+    },
+    {
+      "number": 49,
+      "criterion": "空間解讀限制完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "固定地理／Queen孤立里，無新GIS配對／修復，名目ID不算連續Moran；posterior非風險。"
+    },
+    {
+      "number": 50,
+      "criterion": "Soft External Comparison 契約完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "Hard／MAP／Soft三estimand、NA／加權mean／median／variance／集中度與共享觀測限制；尚未執行。"
+    },
+    {
+      "number": 51,
+      "criterion": "未使用 B／C 數值",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "GMM研究只讀A；B/C僅既有validator全契約／schema與metadata，不讀其值選模／命名／比較。"
+    },
+    {
+      "number": 52,
+      "criterion": "未執行跨年度 GMM",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "無GMM年度模型／指派，不借RouteB年度證據。"
+    },
+    {
+      "number": 53,
+      "criterion": "原正式 K-means refit calls 為 0",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "正式Chapter4 KM refit=0；1600內部KMeans初始計算另計。"
+    },
+    {
+      "number": 54,
+      "criterion": "模型採用建議包含反對證據",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "推薦OptionC，列Raw／EB低ARI／TV、seed／sub擾動與低硬分離；A／B／D替代決策列明。"
+    },
+    {
+      "number": 55,
+      "criterion": "Finding 04 依證據建立或不建立",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "Finding04按實際H分布、三玉與方法擾動建立Pending草案，沒有預設全里高度重疊／自然群。"
+    },
+    {
+      "number": 56,
+      "criterion": "Notebook 乾淨 kernel 完整執行",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "乾淨DSSI Urban Crash 10格／20圖／0error；Notebook只參數重算，未新增fit。"
+    },
+    {
+      "number": 57,
+      "criterion": "獨立數值驗證完成",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "獨立SciPy密度／AICBIC／posterior／profiles／140對齊／敏感度／地理與前序保護通過。"
+    },
+    {
+      "number": 58,
+      "criterion": "人工驗證案例完成",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "14人工案例全過，僅公式／程式驗證，不作臺北市研究證據。"
+    },
+    {
+      "number": 59,
+      "criterion": "正式模型參數可重現",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "Gaussian權重／means／cov／precisions與matrix/order/config完整；兩事前指定refit密度／對齊posterior差0。"
+    },
+    {
+      "number": 60,
+      "criterion": "機器可讀成果及 manifest 完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "JSON／CSV／CSV.gz、正式Notebook／helpers／圖／schema與逐檔bytes SHA manifest。"
+    },
+    {
+      "number": 61,
+      "criterion": "PROJECT.md 正確更新",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "最小更新現行5.1A／架構／證據／反證／待審查／新Data Artifact與貢獻，舊史保留。"
+    },
+    {
+      "number": 62,
+      "criterion": "未執行 Git 寫入",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "只用Git讀取；stage空、HEAD／快取不變；ls-remote因連線失敗無法核對即時遠端。"
+    },
+    {
+      "number": 63,
+      "criterion": "Unit 5.2 更新交接完整",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "unit52_handoff_after_gmm另存，舊5.1handoff未改；原核心B5／C4與方法待審查保持。"
+    },
+    {
+      "number": 64,
+      "criterion": "GMM 最終人工核准仍為 False",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "GMM_final_approval=False，推薦不等於正式採用。"
+    },
+    {
+      "number": 65,
+      "criterion": "Unit 5.2 執行授權為 False",
+      "status": "passed_local_technical_scope",
+      "evidence_and_limitations": "Unit5.2=False，停止5.1A Final Review。"
+    }
+  ],
+  "passed_local_technical_scope": 65,
+  "human_review": "pending",
+  "GMM_adoption": false,
+  "Finding04_adoption": false,
+  "does_not_claim_GMM_superiority_or_hypotheses_proven": true
+}

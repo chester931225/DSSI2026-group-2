@@ -1,0 +1,115 @@
+{
+  "status": "passed",
+  "authorization": {
+    "chapter4_final_approval_effective": true,
+    "student_final_model_approved": true,
+    "names_approved": true,
+    "chapter5_framework_approved": true,
+    "authorized_unit": "5.1",
+    "technical_ready": true,
+    "unit51_execution_authorized": true,
+    "unit52_execution_authorized": false,
+    "statistical_protocol_approved": false,
+    "approval_sha256": "1edf5d556c1a4e1ae295bfa7b2e94b3a2a35bcd23e099dca5ae50125c6daef75",
+    "final_student_approval_sha256": "75fc1dd6f6b189e94bd4a250ea4db78a8a2087be9bc75a4de1015f2ef3958e29"
+  },
+  "fixed_sources_verified": 355,
+  "models_fingerprints_verified": 5,
+  "numerically_explained_models": 2,
+  "counts": {
+    "A-M03-K3": {
+      "0": 161,
+      "1": 132,
+      "2": 163
+    },
+    "A-M04-K2": {
+      "0": 177,
+      "1": 279
+    }
+  },
+  "village_explanations": 456,
+  "pairwise_center_comparisons": 3,
+  "representative_slots": 9,
+  "distinct_case_villages": 7,
+  "manual_cases": [
+    {
+      "case": "squared_centroid_distances",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "signed_feature_contributions",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "positive_negative_contributions",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "zero_margin_and_exact_tie",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "zero_TSS_guard",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "sqrt_feature_weights",
+      "passed": true,
+      "research_evidence": false
+    },
+    {
+      "case": "deterministic_case_ordering",
+      "passed": true,
+      "research_evidence": false
+    }
+  ],
+  "negative_tests": [
+    {
+      "case": "Missing Chapter4 final approval",
+      "passed": true
+    },
+    {
+      "case": "Model fingerprint mismatch",
+      "passed": true
+    },
+    {
+      "case": "Missing Unit5.1 approval",
+      "passed": true
+    },
+    {
+      "case": "Unauthorized unit 5.2",
+      "passed": true
+    },
+    {
+      "case": "Unauthorized action external_B_C_comparison",
+      "passed": true
+    },
+    {
+      "case": "Unauthorized unit 6",
+      "passed": true
+    },
+    {
+      "case": "Unauthorized action fit",
+      "passed": true
+    }
+  ],
+  "external_metadata_columns": 28,
+  "geography": {
+    "village_count": 456,
+    "district_count": 12,
+    "epsg": 3826,
+    "area_km2": 268.55008383104825
+  },
+  "protected_prior_files": 724,
+  "baseline_snapshot_available": true,
+  "model_fit_calls": 0,
+  "external_B_C_group_statistics": false,
+  "unit52_execution_authorized": false,
+  "full_mode_B_reproduction": false,
+  "verification_scope": "Independent arithmetic from fixed inputs, scipy cdist and Python selection ordering; no model fitting. Frozen sources are verified by expected byte hashes, not replaced with newly observed values."
+}
