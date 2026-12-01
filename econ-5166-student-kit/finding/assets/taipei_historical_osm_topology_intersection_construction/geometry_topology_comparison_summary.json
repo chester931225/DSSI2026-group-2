@@ -1,0 +1,20 @@
+{
+  "old_geometry_records": 2013,
+  "representation_matches_0_10m": 1584,
+  "no_topological_match_0_10m": 429,
+  "match_status_counts": {
+    "ordinary_topological_junction": 1370,
+    "uncertain": 182,
+    "ramp_network_junction": 28,
+    "roundabout_entry_node": 4
+  },
+  "ground_truth_accuracy_computed": false,
+  "grade_conflict_field": "grade_conflict_excluded",
+  "original_grade_conflicts": 303,
+  "grade_conflicts_without_matched_topological_node": 277,
+  "grade_conflicts_matched_uncertain": 25,
+  "grade_conflicts_matched_ordinary": 1,
+  "old_conflict_way_ids_all_share_matched_node": 25,
+  "ordinary_pilot_nodes_without_GEO_P1_representation": 2,
+  "interpretation": "Near same coordinates do not prove that every old geometric way shares original node. Way-incidence overlap is checked separately; no truth accuracy/recall."
+}

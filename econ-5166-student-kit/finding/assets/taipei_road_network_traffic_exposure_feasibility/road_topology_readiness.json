@@ -1,0 +1,22 @@
+{
+  "level": "B",
+  "node_connectivity": false,
+  "bridge_tunnel_layer": true,
+  "way_identifier": true,
+  "junction_tag": false,
+  "access_tag": false,
+  "original_pbf_found": false,
+  "reliable_at_grade_intersections": false,
+  "allowed": "Limited geometric_crossing_candidate proxy in <=24 fixed pilot villages only",
+  "forbidden": "INT-S1/INT-S2 real-data topology claims; full456 candidate features",
+  "required_for_A": [
+    "same-period OSM node IDs and ordered way node lists",
+    "connectivity and grade metadata",
+    "complex-junction QA and boundaries"
+  ],
+  "limitations": [
+    "same coordinates do not certify shared original OSM nodes",
+    "bridge/tunnel/layer tags are partial; missing or identical tags do not certify same-level passage",
+    "no junction tag to identify all roundabouts; no access restrictions; divided roads and ramp branches may overcount"
+  ]
+}

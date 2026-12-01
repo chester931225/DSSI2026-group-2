@@ -1,0 +1,51 @@
+{
+  "level": "T2 for limited historical station studies; full-villageVKTBlocked",
+  "requirements": [
+    {
+      "requirement": "Two-year observed traffic data",
+      "available": "A001 one weekday per year;23station directories each",
+      "missing": "Full days, seasonal/day type histories",
+      "blocking": true
+    },
+    {
+      "requirement": "Traffic units",
+      "available": "Survey class vehicle counts separate fromPCU",
+      "missing": "Legacy XML interval/units certified; never PCU=vehicles",
+      "blocking": true
+    },
+    {
+      "requirement": "Road-direction and length mapping",
+      "available": "OSM fixed selected line lengths; currentVD link IDs",
+      "missing": "Compatible historical link geometry, detector service ranges and OSM crosswalk",
+      "blocking": true
+    },
+    {
+      "requirement": "Whole village road coverage",
+      "available": "456fixed polygons",
+      "missing": "Qualified monitored-length fractions including local roads; unknown not0",
+      "blocking": true
+    },
+    {
+      "requirement": "Days",
+      "available": "2024=366;2025=365",
+      "missing": "AADT qualification first",
+      "blocking": false
+    },
+    {
+      "requirement": "Pedestrian exposure",
+      "available": "None",
+      "missing": "VKT measures vehicles, cannot replace pedestrian exposure",
+      "blocking": true
+    }
+  ],
+  "day_formula": "sum_s AADT_s * L_si (km) -> vehicle-km/day",
+  "year_formula": "D_y * sum_s AADT_sy * L_siy;2024=366,2025=365",
+  "daily_records_formula": "Sum observed daily traffic*length over dates, do not multiply days again",
+  "pooled_formula": "VKT_2024+VKT_2025",
+  "rate_formula_proposal": "N_compatible_roads / VKT_compatible * 1e6; not calculated",
+  "missing_roads": "No zero filling or extrapolation without validated model and authorization",
+  "direction": "Direction-specific flows on matching direction lengths; bidirectional total never duplicated per carriageway",
+  "accident_rate_calculations": 0,
+  "vehicle_counts_not_unique_people_or_trips": true,
+  "only_observed_road_scope": "Future accident numerator must match monitored road scope"
+}

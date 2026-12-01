@@ -1,0 +1,582 @@
+{
+  "version": "Unit6.2A completed local feasibility, pending human review",
+  "files": [
+    {
+      "path": "data/code/prepare_unit62a_road_candidate_pilot.ipynb",
+      "bytes": 75706,
+      "sha256": "4514c88043c782468af7ce34f48c67e0c869589b1f9cd0eeea625582d3b2523d"
+    },
+    {
+      "path": "data/code/unit62a_fetch_public_evidence.py",
+      "bytes": 5470,
+      "sha256": "502cd9bec8c8445385606e01e2d64a50b04a201102bd5b8f5d89d61a2089d7da"
+    },
+    {
+      "path": "data/code/unit62a_road_pilot.py",
+      "bytes": 25227,
+      "sha256": "652c3c26426b59543770d3752a363c316d961bec6d919c9803844ebc5d44016f"
+    },
+    {
+      "path": "data/code/unit62a_traffic_assessment.py",
+      "bytes": 23812,
+      "sha256": "ad1d0badc5d63f2ffcb59a533e6a79feaa740c968f8004cb49849618530c525b"
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/candidate_data_schema.json",
+      "bytes": 16115,
+      "sha256": "dea99bf591de9eeb936a5960e88c1193a2bc6835c6cb949eaa4cc7173f87cd8e"
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/current_vd_equipment_locations.csv",
+      "bytes": 139691,
+      "sha256": "88a20e20a206ef0d76eda129add06825ee866e108bdf34dce8de28e1a76d069c"
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/pilot_environment.csv",
+      "bytes": 3320,
+      "sha256": "7846cda8f50b79cde2f08e28989d15e0b71481debe5b5a8e0c383b1585750712"
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/pilot_geometry_crossings.csv",
+      "bytes": 605429,
+      "sha256": "c2c4058c566b9219b60862e955944702ef0926acfb25200976166dd51c368b99"
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/pilot_village_results.csv",
+      "bytes": 8818,
+      "sha256": "72da14898f36ae7323c9dee2d9db0424bf7b1a307d91cdeafb1b741576fae532"
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/unit62a_candidate_pilot_documentation.ipynb",
+      "bytes": 186206,
+      "sha256": "a15eeb374a7e610da5c7fc31a3bb9d5aa44373237d3411542d56a6b9b9b2cab8"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/01-concepts.png",
+      "bytes": 109504,
+      "sha256": "b8d32856a84bf5315af135887f483f6f865769dcf96cee84ae662fda02d94818"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/02-source-gate.png",
+      "bytes": 113464,
+      "sha256": "2205f84d4facc983fcb7f31b1c6727392edff9db460d4c8cbb7d28cbc0c20ee0"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/03-synthetic-topology.png",
+      "bytes": 90794,
+      "sha256": "6d4c2969d8d82aa4c34d8398f0def503d452bd0f3f8611e7f02a9f93ee1961f9"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/04-pilot-sample.png",
+      "bytes": 205469,
+      "sha256": "470aff5eff7949631c8df58f77fb03467511510782770cc7f3556939ed0dc3f9"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/05-pilot-networks.png",
+      "bytes": 1132948,
+      "sha256": "c26b0496408f38f32123613c2273019e296871d8bec557f8f43be1185554b85e"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/06a-local-QA.png",
+      "bytes": 352493,
+      "sha256": "eaf32f72064e8dbcaf9858be91b50f4b428f98a60a02728373c235dfc9f5191e"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/06b-local-QA.png",
+      "bytes": 307504,
+      "sha256": "e6f478ccd01878487dbbc8433c3dd5ab6e8a3c8e38e18e79999460690228ad37"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/06c-local-QA.png",
+      "bytes": 266657,
+      "sha256": "ffa81265a7ce3ed2f8fde65d6709655cf7fa0640b243b90fd3cdd67bfd8b128d"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/07-method-comparison.png",
+      "bytes": 84013,
+      "sha256": "54c8a101b61b13cca482f33371173841a62d1b7974bb4532aa20dc1553284b9f"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/08-current-equipment.png",
+      "bytes": 274366,
+      "sha256": "a7c0baeac138dc9c471d200f8a2c6cfc7b990cacdf3527df5934f361ba951c49"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/09-historical-availability.png",
+      "bytes": 132127,
+      "sha256": "32c8caead5481baa1e55340ef22b5d78eff318ee21778b92e6c1513e7023185c"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/10-vkt-pipeline.png",
+      "bytes": 124579,
+      "sha256": "bb5f71c324bc69e509bcd0b56eba27e72f42f9f3a3a762b4ee0edd86cb6e6585"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/11-options.png",
+      "bytes": 136382,
+      "sha256": "cb725762e8e3a37cba6bc6ed99cdbb08374ac93d57c289411862457f3bd0958c"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/bounded_public_probe_log.json",
+      "bytes": 1493,
+      "sha256": "6f5acc395860d58ea49ad1c1420d1764429eab08d2a39f4810a5b92d26b29eed"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/candidate_feature_adoption_proposal.json",
+      "bytes": 404,
+      "sha256": "c7b7dfe6f4af51250cf9457ed7c1d306c6c2edf3ecd5474c88cebd06216ce0c2"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_01_preflight.json",
+      "bytes": 2031,
+      "sha256": "c80649c040e1511c63020036c01d5d45c85d327871fa5930a32d51ae12249f5a"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_02_original_road_data_audit.json",
+      "bytes": 3597,
+      "sha256": "12b0c485832a6a1ffbec2c8c4836e26212e5070ff84b9306ff23c19f0779fa89"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_03_topology_feasibility_gate.json",
+      "bytes": 3592,
+      "sha256": "cdcffd8a92e4f76365994a57c3795b83018fa00b8da67401cd49bfb4330017a9"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_04_intersection_definition_freeze.json",
+      "bytes": 4486,
+      "sha256": "d9e5dec51950634b9d3d1935650618bff8bda49d42a91c1be379e5113b8b8e08"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_05_synthetic_validation.json",
+      "bytes": 4640,
+      "sha256": "8685ea583d9e79c01476ee3e6855346b1e63c5098ca78c6c6f73f916a692a24b"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_06_pilot_completion.json",
+      "bytes": 5938,
+      "sha256": "6726aad3983e822d4311e22e2fd2ca70123f714ed6f8e1e3bd3c30f29fb9ebcc"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_07_full-city_candidate_gate.json",
+      "bytes": 6394,
+      "sha256": "9b2d3f6e5e85f6a33380fb491c649a8e3fd900f8114042f4717d2600b4a58a73"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_08_candidate_dataset_and_diagnostics.json",
+      "bytes": 6426,
+      "sha256": "bcf313956a251dbaeab4933ed8bc7d26aaf8a9e71985b06b4cc061784890c959"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_09_official_traffic_source_investigation.json",
+      "bytes": 9862,
+      "sha256": "441f4a2e6859fa8206d9de5e4cf5eac7b76d83b2786ae391259c252ff31bf3ab"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_10_historical_availability.json",
+      "bytes": 9884,
+      "sha256": "7baafdaacaa0c3fd2751c6eb2fb22a0eba86fb0f4de374531df4d1e5fa7c0ac8"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_11_vkt_feasibility.json",
+      "bytes": 9819,
+      "sha256": "c39418f21fbf3364929d4a5d9420415e384aad70115c906efd81a2ff1830d5ff"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_12_cost-benefit_assessment.json",
+      "bytes": 9875,
+      "sha256": "fa1a3c9a04614df3054943b81e3b39f992a636ce338b8b2faf1fd42fdca980c1"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_13_independent_verification.json",
+      "bytes": 15348,
+      "sha256": "8e740d38bd670d4df3c4f6304ce94db254846b14f6e99190595ff32b0564f6bf"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/checkpoint_14_final_student_handoff.json",
+      "bytes": 17014,
+      "sha256": "99acf6ec59efb0de798babddafdfb93dc67d4361dd0f59dd6b2ef8c322245d32"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/current_vd_equipment_locations_categorical_summary.csv",
+      "bytes": 4485,
+      "sha256": "3d87ea27c7d17e6143ac0b97c0150d133ea48c29f9cf0ab59f41a4ae4c7c81e1"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/current_vd_equipment_locations_numeric_summary.csv",
+      "bytes": 802,
+      "sha256": "e6c55902fd1d1c67e46dc401aefc8fa304396d36ca7e0f7b61f52bc91c3b5d6a"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/existing_road_data_inventory.csv",
+      "bytes": 1422,
+      "sha256": "3fd730500a33707e3419b221f7000112d542daf373c0153a9b8de000c7852c9c"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/existing_software_capability.json",
+      "bytes": 682,
+      "sha256": "e12546438c4beb21dd063f877ecad6cc2b3d5fee1a693aa1cf9cc73e099abf18"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/full_city_candidate_construction_gate.json",
+      "bytes": 851,
+      "sha256": "c80729292675f1c96f4ecd537b759ee1bf8c7a0555ec51192a787ec6b1fc65d8"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/git_final_state.json",
+      "bytes": 1153,
+      "sha256": "3669a7e731851aa116ecab42def08c13170300b0fb70b17ecc04eb5278246c4d"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/historical_station_verification.json",
+      "bytes": 9688,
+      "sha256": "51df92bf9882e7db09a32c9c69e6215c11310ea9b0a2681bd02ad6092d95a602"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/historical_survey_probe_log.json",
+      "bytes": 1431,
+      "sha256": "fc086c81ba3352535bf05f6f12e20dc4251086181e3e94ab21350d881e4c3f2e"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_boundary_diagnostics.csv",
+      "bytes": 394,
+      "sha256": "0baf8b41058203c3109e605629b348ba6279022a558320472787d0cced52a933"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_candidate_design_diagnostics.json",
+      "bytes": 591,
+      "sha256": "e9008b79a03bfbf84e73c09c129116ffac1f60685b3dcef4c2a0de8dd324f034"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_definition_registry.json",
+      "bytes": 991,
+      "sha256": "d510b6e18f56d5fcf71c8dafc510f6e96567e6ff455c982795b216e7c46e3d24"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_method_comparison.csv",
+      "bytes": 422,
+      "sha256": "56d6745326af45726dd420324a6cdfa8638b0b466d41c97f20aa0c80fb5b0ffa"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_method_registry.json",
+      "bytes": 394,
+      "sha256": "8f8edb98fc3f36504096334f4beb69afa05d9c7da8e90b5ec5dff68dd5ee53c7"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_pilot_results.csv",
+      "bytes": 8818,
+      "sha256": "72da14898f36ae7323c9dee2d9db0424bf7b1a307d91cdeafb1b741576fae532"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_pilot_sample.csv",
+      "bytes": 3320,
+      "sha256": "7846cda8f50b79cde2f08e28989d15e0b71481debe5b5a8e0c383b1585750712"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/intersection_synthetic_tests.json",
+      "bytes": 4305,
+      "sha256": "d71bfe2a66849c13e8cbef17c42ef61deb650f45cc17d97df3e5f14e58408070"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/isolated_data_bindings.json",
+      "bytes": 16115,
+      "sha256": "dea99bf591de9eeb936a5960e88c1193a2bc6835c6cb949eaa4cc7173f87cd8e"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/notebook_execution.json",
+      "bytes": 1590,
+      "sha256": "086a52833e6a3816b6f1c5f2ea1faaefdcd4d48b7ffbc8361f01046eadb32bad"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/station_A001_2024.pdf",
+      "bytes": 71200,
+      "sha256": "625c2e76482766f7f9c94da6c3d0f64afc4a16df31580fe06e5994b36acb85a7"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/station_A001_2025.pdf",
+      "bytes": 71451,
+      "sha256": "a2d9e38849ffdee9611e62b4c1cf31fd38a15a11e4a48c7ef547ad63bc4844ae"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/survey_index_2025.pdf",
+      "bytes": 125207,
+      "sha256": "f10aa9271ef7a140093229c16df99393f067707a1554ce5368db6c5e7327946b"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/survey_road_113.pdf",
+      "bytes": 76803,
+      "sha256": "aeaf89dfdb6f7d416d5399d4a01e31b5b3bb59acd8ecc5b109024d70f92b2e12"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/survey_road_114.pdf",
+      "bytes": 76803,
+      "sha256": "cf4324bbf5d1812796211f5ba510564f70f9f3adb2fb466e2928da2cc498f92a"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/VD_dynamic_single_response.xml",
+      "bytes": 502557,
+      "sha256": "c151a6cd7bbfb6e5758db022a0f26d7cd50a9b6b393b2f05b3841d22c52a03ee"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/VD_static_current.xml",
+      "bytes": 807436,
+      "sha256": "0e1ebe3744b0ebf646e26e302a62b1f7c9468e21640ffb3cc4a3eda5ea233e1d"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_environment_categorical_summary.csv",
+      "bytes": 1744,
+      "sha256": "d660b10396f431cb4bc2b3ade2f8ad14bf88fe37e4fe957aa6181dd62ac1f144"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_environment_numeric_summary.csv",
+      "bytes": 1024,
+      "sha256": "314c804e2527228e5735198a15352c8d44d3c42f7ec62a1d0a4341215fb3cb80"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_geometry_crossings_categorical_summary.csv",
+      "bytes": 5456,
+      "sha256": "631524ed7b98e8d14a29f730d58ab71900ef7f2147a436c06d76b186d6678e30"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_geometry_crossings_numeric_summary.csv",
+      "bytes": 1381,
+      "sha256": "02e75f4ae3ff3ef7ed4c733c63a4d479836154be42ec45597458d0e067dd7d8c"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_processing_receipt.json",
+      "bytes": 793,
+      "sha256": "8124b372dc95f2fda9f3332a8011a19747b45d85500479928b57a4b02126324d"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_village_results_categorical_summary.csv",
+      "bytes": 2018,
+      "sha256": "6c11406cdab8394610b89baff7d2e91d462c235c90ddf8de94cb83d2e09fac0a"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_village_results_numeric_summary.csv",
+      "bytes": 2392,
+      "sha256": "61bf868c5664457c5ef71fc015f6e1678f53dc26d9e4fd7680e7015ee6b1ccef"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/pilot_visual_QA_registry.json",
+      "bytes": 3755,
+      "sha256": "e2bcb180037fb2e0b527efbe9544a8d735d3bb931c6ee1e28fddcdbc76355df2"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/PROJECT_update_validation.json",
+      "bytes": 1321,
+      "sha256": "4a780ebd075c1e053a7db6c97d15e09f695adade87145d4a08940c4c8f47d0d6"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/protected_artifact_registry.json",
+      "bytes": 494183,
+      "sha256": "b9e41491b912193c394baeb65a15aa62120d329181b1a291db89a94c96ec2517"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/regional_road_read.json",
+      "bytes": 542,
+      "sha256": "613ca15f306e25e61052524aadbaac07fb7f0d5b21013de8b0c8c2a8e833df45"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/research_option_comparison.csv",
+      "bytes": 1576,
+      "sha256": "55655d8ff75f53fde9952f880d309485c7e2ca6356c4281209d8adb9f1cfc744"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/road_archive_audit.json",
+      "bytes": 2012,
+      "sha256": "62fc83370143d001f509b1befe1ef5201e86fa38e448b77933cee011b6c89715"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/road_attribute_counts.csv",
+      "bytes": 3746,
+      "sha256": "3a3c278514cf04312bedb65f4c6ff251998b9751256ab81e7f5997a178821e08"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/road_topology_readiness.json",
+      "bytes": 909,
+      "sha256": "a28489832808d99f1432533695521ec1659e4a389692ea5cba692c37e35cdd7c"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/road_variable_contract.json",
+      "bytes": 1176,
+      "sha256": "b4c46c38bc0dd27132f8d1c8ec2541a766165ba72359007983e5101a69a8618a"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/supplementary_research_design_proposal.json",
+      "bytes": 628,
+      "sha256": "b42089e17d48fa598a0a73dd6304ab2ce98070f8d0af813617e938762c4fb9f8"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/survey_index_links.json",
+      "bytes": 17192,
+      "sha256": "4919ce976c27122faeacaa9aaafb67a5b269b4c1b7b402736ad869ce6a435773"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_candidate_variable_registry.json",
+      "bytes": 2434,
+      "sha256": "383bab222cb5d476e5398a694947b470101a0207223660c8e87f8b05f37121d1"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_data_access_requirements.json",
+      "bytes": 481,
+      "sha256": "d568fc40adec8b5025837cb17a46a21001354b9d678ba6c1f9989f6413d7f897"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_data_source_registry.csv",
+      "bytes": 9103,
+      "sha256": "4ede67470b8da9acddf4ec77f811b7fa3765ab522cc6e6551fa8463329503015"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_historical_availability.csv",
+      "bytes": 3223,
+      "sha256": "94fa2a5e5749a726849a9758a555470fec649253d24d82e73c70772d1ef8e8d5"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_source_verification.json",
+      "bytes": 4543,
+      "sha256": "568d1c1bd11acd33788f1177fc0bb23f46b2992c0bd5f8cf8fa9233a56d9fe29"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_spatial_coverage_assessment.csv",
+      "bytes": 1926,
+      "sha256": "dde612e5052fa739a716d3f3f3988f7a4e97990c184b3d3fa5cf929890687352"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_temporal_coverage_assessment.csv",
+      "bytes": 897,
+      "sha256": "4fe219426b51a0f53b436a14d29a474d524a58535a72151f713dbdd91564cb81"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_vkt_feasibility.json",
+      "bytes": 2187,
+      "sha256": "74f7eb21ad6241bae7c32319cd18ef6bf10d5c1c5c1957d1d8d05d1e07b114b2"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/traffic_xml_evidence_audit.json",
+      "bytes": 1257,
+      "sha256": "5d4a782e58c9c25ecc69f081c26369bf6483d063a166b2208130b5a815fa2422"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_acceptance_review.json",
+      "bytes": 13160,
+      "sha256": "5833ff1ad0971d3ddf9f8478acd66f8200d2cc71c85932bd09924f2922b9f996"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_checkpoint.json",
+      "bytes": 17014,
+      "sha256": "99acf6ec59efb0de798babddafdfb93dc67d4361dd0f59dd6b2ef8c322245d32"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_final_delivery_audit.json",
+      "bytes": 997,
+      "sha256": "c449896333e727a9874ce256a27d5b0c8890a9dca89677a5cea3ff5ee28a285b"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_independent_verification.json",
+      "bytes": 50262,
+      "sha256": "4706cbbe6d65da65965a7fd91cfc3b35855f8c8e663aa437c7c89ad3c5689fe5"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_negative_authorization_tests.json",
+      "bytes": 1905,
+      "sha256": "94d0026b1d042d4b4fc9ba99ef17c66919b7c940c95e041d0ceb9ba21b45efa4"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_request.txt",
+      "bytes": 52090,
+      "sha256": "86abdeaa8dbb0cbc35241032a6df84910d1790e955aeed1374ffe809cb0c6f5c"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_research_protocol.json",
+      "bytes": 2221,
+      "sha256": "70ab5c9098fbcc6b3d53d1c00743a3350d8f1ff22575887299708c96f2a51038"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_student_authorization.json",
+      "bytes": 1037,
+      "sha256": "be5fa43d44907abd12193924f91cbb491d64dee28a25d988a2f21457afe8cf74"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_student_decision_handoff.json",
+      "bytes": 1357,
+      "sha256": "f4d844afc5800cedb065d4faefc34be2c2ecf64b122c3a4add1a55e8e3742568"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/visual_review.json",
+      "bytes": 871,
+      "sha256": "86d6657360fea9de3182d1d17a02dbb6a86dc0be6a602c53df097b969cd830fb"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/vkt_requirements.csv",
+      "bytes": 732,
+      "sha256": "430ad9611be04c1c2cf06089a6dc44065aa4fecb166874754d1a47817e1a179e"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/workspace_preflight.json",
+      "bytes": 690,
+      "sha256": "1dd8896b58e8c9db7b74c0f7c25056d11d3613db49a80dd51dec70b0e49fddc5"
+    },
+    {
+      "path": "finding/finalize_unit62a.py",
+      "bytes": 20673,
+      "sha256": "7ad436a06ab737bc22390c820e18f89574e93eaff4a1961f32bbe0e248e60150"
+    },
+    {
+      "path": "finding/taipei_road_network_traffic_exposure_feasibility.ipynb",
+      "bytes": 4850954,
+      "sha256": "1ac27e0ab8a48c9d41678585e6d1a55718afd9a091d8a5f9dce799f048d4b6e3"
+    },
+    {
+      "path": "finding/unit62a_control.py",
+      "bytes": 6507,
+      "sha256": "aa08b9e04292a325c9d474c6ff489b11a62abead12729f3bf81b8ccb1c30b9e3"
+    },
+    {
+      "path": "finding/unit62a_delivery.py",
+      "bytes": 41467,
+      "sha256": "010dfe2b6cb803305d81295f6edeeb1a9a3a78a521cb5b88f5a191e03cd107d3"
+    },
+    {
+      "path": "finding/unit62a_plots.py",
+      "bytes": 14514,
+      "sha256": "cc482129bb3f1b3b64a666a94a297765da0680437270657a1ee27f78b6cc87a5"
+    },
+    {
+      "path": "finding/verify_unit62a.py",
+      "bytes": 11093,
+      "sha256": "b591ab3e58856a890353f32bfb269f871a6727a1bba5d881c501ef6eb05a2a13"
+    },
+    {
+      "path": "PROJECT.md",
+      "bytes": 395448,
+      "sha256": "194ccdbf1f09400c763dcd8361aefdb25bc0fbf4050c9107a937874a8f72df1e"
+    }
+  ],
+  "not_generated": [
+    {
+      "path": "candidate_village_intersection_features.csv",
+      "reason": "LevelB, fullcity gate false"
+    },
+    {
+      "path": "intersection_environmental_correlations.csv",
+      "reason": "No qualified fullcity candidate;21pair study not applicable"
+    },
+    {
+      "path": "fullcity_intersection_maps_or_EXT_VIF",
+      "reason": "Conditional gate unmet"
+    },
+    {
+      "path": "village_traffic_exposure_or_VKT.csv",
+      "reason": "T3/T4notmet; no compatible complete-year road exposure"
+    }
+  ],
+  "exclusions": [
+    "delivery_manifest.json",
+    "report/taipei-road-network-traffic-exposure-feasibility-completion.md",
+    "unit62a_completion_report.md"
+  ],
+  "source_inputs_preserved": true,
+  "technical_completion": true,
+  "student_approval": false,
+  "STOP": true
+}

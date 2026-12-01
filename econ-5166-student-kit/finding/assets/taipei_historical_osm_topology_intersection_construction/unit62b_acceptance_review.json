@@ -1,0 +1,363 @@
+{
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Unit 6.2 最終學生驗收正確登錄",
+      "status": "Pass",
+      "evidence": "unit62_final_student_review.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 2,
+      "criterion": "Unit 6.2A 最終學生驗收正確登錄",
+      "status": "Pass",
+      "evidence": "unit62a_final_student_review.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 3,
+      "criterion": "正式研究進度74%",
+      "status": "Pass",
+      "evidence": "PROJECT_update_validation.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 4,
+      "criterion": "原歷史成果完整保護",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 5,
+      "criterion": "指定歷史 PBF 取得或明確阻礙",
+      "status": "Pass",
+      "evidence": "historical_pbf_source_manifest.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 6,
+      "criterion": "PBF Header 核對",
+      "status": "Pass",
+      "evidence": "pbf_header_metadata.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 7,
+      "criterion": "Snapshot consistency 判定",
+      "status": "Pass",
+      "evidence": "snapshot_consistency_review.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 8,
+      "criterion": "PBF SHA 保存",
+      "status": "Pass",
+      "evidence": "historical_pbf_source_manifest.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 9,
+      "criterion": "原研究環境不變",
+      "status": "Pass",
+      "evidence": "osm_topology_environment_manifest.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 10,
+      "criterion": "隔離工具環境可追溯",
+      "status": "Pass",
+      "evidence": "osm_topology_environment_manifest.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 11,
+      "criterion": "原道路類別契約保持",
+      "status": "Pass",
+      "evidence": "unit62b_research_protocol.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 12,
+      "criterion": "PBF–SHP 道路類別對照",
+      "status": "Pass",
+      "evidence": "road_class_harmonization_registry.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 13,
+      "criterion": "新舊道路長度相容性",
+      "status": "Pass",
+      "evidence": "pbf_shp_road_length_comparison.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 14,
+      "criterion": "Node–Way 拓樸完整性",
+      "status": "Pass",
+      "evidence": "independent_raw_pbf_scan.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 15,
+      "criterion": "實體道路分支計算",
+      "status": "Pass",
+      "evidence": "road_topology_integrity.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 16,
+      "criterion": "形狀節點排除",
+      "status": "Pass",
+      "evidence": "intersection_synthetic_tests.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 17,
+      "criterion": "立體交會區隔",
+      "status": "Pass",
+      "evidence": "intersection_definition_registry_v2_0.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 18,
+      "criterion": "INT-S1 方法",
+      "status": "Pass",
+      "evidence": "intersection_pilot_results.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 19,
+      "criterion": "INT-S2 方法或明確阻礙",
+      "status": "Blocked",
+      "evidence": "intersection_method_registry.json",
+      "qualification": "INT-S2-D10/D20真實同entity證據不足；不以距離強行合併，計數NA。"
+    },
+    {
+      "number": 20,
+      "criterion": "複雜路口合併限制",
+      "status": "Pass",
+      "evidence": "intersection_definition_registry_v2_0.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 21,
+      "criterion": "圓環與匝道處理",
+      "status": "Pass",
+      "evidence": "roundabout_component_diagnostics.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 22,
+      "criterion": "人工拓樸測試",
+      "status": "Pass",
+      "evidence": "intersection_synthetic_tests.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 23,
+      "criterion": "原24里 Pilot 保持",
+      "status": "Pass",
+      "evidence": "intersection_pilot_sample.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 24,
+      "criterion": "Pilot 實際成果",
+      "status": "Pass",
+      "evidence": "intersection_pilot_results.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 25,
+      "criterion": "GEO-P1 與新方法比較",
+      "status": "Pass",
+      "evidence": "geometry_topology_comparison.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 26,
+      "criterion": "原12個 QA 位置核對",
+      "status": "Pass",
+      "evidence": "pilot_visual_qa_registry.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 27,
+      "criterion": "人工審查文件",
+      "status": "Pass",
+      "evidence": "intersection_pilot_human_review.csv",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 28,
+      "criterion": "全市建置資格",
+      "status": "Pending human review",
+      "evidence": "unit62b_full_city_construction_gate.json",
+      "qualification": "INT-S1 StatusB；必要學生QA未核准，全市建置停止。"
+    },
+    {
+      "number": 29,
+      "criterion": "行政里邊界政策",
+      "status": "Pass",
+      "evidence": "intersection_synthetic_tests.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 30,
+      "criterion": "全市候選建置或合法停止",
+      "status": "Pass",
+      "evidence": "unit62b_full_city_construction_gate.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 31,
+      "criterion": "候選路口數",
+      "status": "Pass",
+      "evidence": "intersection_pilot_results.csv",
+      "qualification": "僅24里INT-S1/VB-S1 Pilot指標；不是全456里實體路口結果。"
+    },
+    {
+      "number": 32,
+      "criterion": "候選路口密度",
+      "status": "Pass",
+      "evidence": "intersection_pilot_results.csv",
+      "qualification": "僅24里INT-S1/VB-S1 Pilot指標；不是全456里實體路口結果。"
+    },
+    {
+      "number": 33,
+      "criterion": "每公里道路路口數",
+      "status": "Pass",
+      "evidence": "intersection_pilot_results.csv",
+      "qualification": "僅24里INT-S1/VB-S1 Pilot指標；不是全456里實體路口結果。"
+    },
+    {
+      "number": 34,
+      "criterion": "數學依賴及共同分母",
+      "status": "Pass",
+      "evidence": "unit62b_independent_verification.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 35,
+      "criterion": "方法敏感度或不適用說明",
+      "status": "Not applicable",
+      "evidence": "conditional_stage_status.json",
+      "qualification": "全市候選未獲人工建置資格；相應全市敏感度／21環境配對／VIF不適用且未執行。"
+    },
+    {
+      "number": 36,
+      "criterion": "環境內部相關或不適用說明",
+      "status": "Not applicable",
+      "evidence": "conditional_stage_status.json",
+      "qualification": "全市候選未獲人工建置資格；相應全市敏感度／21環境配對／VIF不適用且未執行。"
+    },
+    {
+      "number": 37,
+      "criterion": "X-only 診斷或不適用說明",
+      "status": "Not applicable",
+      "evidence": "conditional_stage_status.json",
+      "qualification": "全市候選未獲人工建置資格；相應全市敏感度／21環境配對／VIF不適用且未執行。"
+    },
+    {
+      "number": 38,
+      "criterion": "候選變數採用建議",
+      "status": "Pass",
+      "evidence": "intersection_candidate_adoption_proposal.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 39,
+      "criterion": "補充研究問題及模型提案",
+      "status": "Pass",
+      "evidence": "supplementary_research_design_proposal.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 40,
+      "criterion": "Notebook 乾淨執行",
+      "status": "Pass",
+      "evidence": "notebook_execution.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 41,
+      "criterion": "獨立資料及數值驗證",
+      "status": "Pass",
+      "evidence": "unit62b_independent_verification.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 42,
+      "criterion": "負向授權測試",
+      "status": "Pass",
+      "evidence": "unit62b_negative_authorization_tests.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 43,
+      "criterion": "原正式研究變數不變",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 44,
+      "criterion": "原核心假說及171預算不變",
+      "status": "Pass",
+      "evidence": "unit62b_student_authorization.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 45,
+      "criterion": "新事故 Outcome 分析為零",
+      "status": "Pass",
+      "evidence": "unit62b_independent_verification.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 46,
+      "criterion": "正式事故 Outcome 擬合為零",
+      "status": "Pass",
+      "evidence": "unit62b_independent_verification.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 47,
+      "criterion": "車流及 VKT 研究暫緩",
+      "status": "Pass",
+      "evidence": "unit62b_student_authorization.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 48,
+      "criterion": "Git 寫入為零",
+      "status": "Pass",
+      "evidence": "git_final_state.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 49,
+      "criterion": "Checkpoint 及 Manifest",
+      "status": "Pass",
+      "evidence": "unit62b_checkpoint.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    },
+    {
+      "number": 50,
+      "criterion": "人工研究交接",
+      "status": "Pass",
+      "evidence": "unit62b_student_decision_handoff.json",
+      "qualification": "本項為技術交付及資料／規則核對，不代表學生／教師驗收、實體真值或正式採用。"
+    }
+  ],
+  "status_counts": {
+    "Pass": 45,
+    "Not applicable": 3,
+    "Blocked": 1,
+    "Pending human review": 1
+  },
+  "student_final_approval": false,
+  "professor_team_approval": false,
+  "fullcity_constructed": false
+}

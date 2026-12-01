@@ -1,0 +1,97 @@
+{
+  "status": "B",
+  "status_label": "Technically eligible INT-S1 candidate; necessary human QA pending",
+  "INT_S1_status": "B",
+  "INT_S2_D10_status": "C: Blocked real entity identification",
+  "INT_S2_D20_status": "C: Blocked real entity identification",
+  "requirements": [
+    {
+      "requirement": "Specified historical source",
+      "status": "Pass",
+      "evidence": "historical_pbf_source_manifest.json"
+    },
+    {
+      "requirement": "Source SHA and complete file",
+      "status": "Pass",
+      "evidence": "pbf_parse_execution.json"
+    },
+    {
+      "requirement": "ODbL rights and attribution",
+      "status": "Pass",
+      "evidence": "historical_pbf_source_manifest.json"
+    },
+    {
+      "requirement": "Snapshot compatibility",
+      "status": "Pass",
+      "evidence": "snapshot_consistency_review.json"
+    },
+    {
+      "requirement": "Required original node references",
+      "status": "Pass",
+      "evidence": "independent_raw_pbf_scan.json"
+    },
+    {
+      "requirement": "Original road classes",
+      "status": "Pass",
+      "evidence": "road_class_harmonization_registry.csv"
+    },
+    {
+      "requirement": "Physical branch and simplification",
+      "status": "Pass",
+      "evidence": "road_topology_integrity.json"
+    },
+    {
+      "requirement": "Grade/access limitations",
+      "status": "Qualified; human QA required",
+      "evidence": "intersection_definition_registry_v2_0.json"
+    },
+    {
+      "requirement": "Artificial topology rules",
+      "status": "Pass",
+      "evidence": "intersection_synthetic_tests.json"
+    },
+    {
+      "requirement": "Original24 pilot",
+      "status": "Complete",
+      "evidence": "intersection_pilot_results.csv"
+    },
+    {
+      "requirement": "Original12 QA internal review",
+      "status": "Complete; human review Pending",
+      "evidence": "pilot_visual_qa_registry.json"
+    },
+    {
+      "requirement": "Complex consolidation",
+      "status": "Blocked for INT-S2; no independently verified entity map",
+      "evidence": "intersection_definition_registry_v2_0.json"
+    },
+    {
+      "requirement": "Boundary policy",
+      "status": "Pass artificial; real assignments retained without repair",
+      "evidence": "intersection_synthetic_tests.json"
+    },
+    {
+      "requirement": "Road denominator compatibility",
+      "status": "Pass",
+      "evidence": "pbf_shp_road_length_comparison.csv"
+    },
+    {
+      "requirement": "Original data and environment protection",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json"
+    },
+    {
+      "requirement": "Required student QA approval",
+      "status": "Pending human review",
+      "evidence": "intersection_pilot_human_review.csv"
+    }
+  ],
+  "human_approved": false,
+  "full_city_construction_authorized_now": false,
+  "full_city_constructed": false,
+  "candidate_456_shell_generated": false,
+  "environment_correlations_executed": false,
+  "X_only_VIF_executed": false,
+  "formal_adoption": false,
+  "next_legal_action": "Student review actual24 pilot/QA; no Unit6.3 execution or automatic Unit6.2C"
+}

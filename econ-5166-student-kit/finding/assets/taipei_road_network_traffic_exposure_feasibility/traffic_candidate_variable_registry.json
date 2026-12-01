@@ -1,0 +1,72 @@
+[
+  {
+    "candidate": "ADT",
+    "candidate_unit": "vehicles/day",
+    "current_status": "Blocked",
+    "reason": "Need full observed24h days; six-hour peak survey not daily traffic",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "AADT",
+    "candidate_unit": "vehicles/day",
+    "current_status": "Blocked",
+    "reason": "Need year/day/season coverage or validated adjustment, not one weekday",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "Morning peak",
+    "candidate_unit": "vehicles/defined period",
+    "current_status": "Limited station-only",
+    "reason": "A00107–09 observed;06–09 incomplete",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "Evening peak",
+    "candidate_unit": "vehicles/defined period",
+    "current_status": "Limited station-only",
+    "reason": "17:30–19:30 differs from17–19; cannot split hourly bins across boundary",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "Late-night",
+    "candidate_unit": "vehicles/defined period",
+    "current_status": "Blocked",
+    "reason": "No22–06 in sampled station sheets",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "Motorcycle share",
+    "candidate_unit": "fraction or percent",
+    "current_status": "Limited observed sessions",
+    "reason": "Use compatible original vehicle counts, not PCU total denominator",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "Heavy vehicle share",
+    "candidate_unit": "fraction or percent",
+    "current_status": "Conditional",
+    "reason": "Need explicit class grouping and original vehicle counts",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "Average speed",
+    "candidate_unit": "km/h candidate",
+    "current_status": "Unverified",
+    "reason": "Legacy field exists but units/aggregation/time eligibility need documentation",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "Occupancy",
+    "candidate_unit": "percent candidate",
+    "current_status": "Unverified",
+    "reason": "Raw field exists; detector definition and aggregation pending",
+    "formal_feature_adoption": false
+  },
+  {
+    "candidate": "VKT",
+    "candidate_unit": "vehicle-km",
+    "current_status": "Blocked",
+    "reason": "No full-year link flow+length+scope correspondence",
+    "formal_feature_adoption": false
+  }
+]

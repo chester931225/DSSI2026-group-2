@@ -1,0 +1,13 @@
+{
+  "version": "2.0",
+  "physical_branch": "Unique unordered neighboring original node-ID pair; not directed degree; exact same pair multiple ways collapsed, distinct chains retained",
+  "ordinary_candidate": ">=3 unique physical branches, no ramp/roundabout or grade/access/area/duplicate-geometry/revisit uncertainty",
+  "grade": "Shared original node preserves connectivity. Conflicting signatures uncertain, bridge/tunnel endpoints remain connected and separately flagged, not blanket deleted",
+  "roundabout": "junction=roundabout/circular node entries excluded from ordinary totals; connected tagged ring groups separate, not each entry a physical roundabout",
+  "ramp": "Any incident motorway or *_link classified broad network ramp junction, not ordinary intersection",
+  "S2": "Blocked on real data pending same-entity evidence and student QA; distance10/20 alone never merges",
+  "physical_ground_truth": false,
+  "formal_feature_adoption": false,
+  "branch_duplicate_limit": "Distinct coincident node IDs flagged; near-parallel branches not merged by angle",
+  "synthetic_frozen_before_pilot": true
+}

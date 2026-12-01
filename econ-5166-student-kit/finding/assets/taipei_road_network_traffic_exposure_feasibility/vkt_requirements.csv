@@ -1,0 +1,7 @@
+﻿requirement,available,missing,blocking
+Two-year observed traffic data,A001 one weekday per year;23station directories each,"Full days, seasonal/day type histories",True
+Traffic units,Survey class vehicle counts separate fromPCU,Legacy XML interval/units certified; never PCU=vehicles,True
+Road-direction and length mapping,OSM fixed selected line lengths; currentVD link IDs,"Compatible historical link geometry, detector service ranges and OSM crosswalk",True
+Whole village road coverage,456fixed polygons,Qualified monitored-length fractions including local roads; unknown not0,True
+Days,2024=366;2025=365,AADT qualification first,False
+Pedestrian exposure,None,"VKT measures vehicles, cannot replace pedestrian exposure",True

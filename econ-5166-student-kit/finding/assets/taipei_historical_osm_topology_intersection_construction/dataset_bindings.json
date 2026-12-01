@@ -1,0 +1,101 @@
+{
+  "files": {
+    "pilot_intersection_features.csv": {
+      "path": "data/processed/unit62b_intersection_pilot/pilot_intersection_features.csv",
+      "sha256": "5d58199ef1912859f395ace5cd932fbae1ce243fadc5de8de8c5e68c4a96383f",
+      "rows": 24,
+      "columns": [
+        "village_id",
+        "district_name",
+        "standard_village_name",
+        "fixed_area_km2",
+        "original_effective_road_km",
+        "original_inclusive_road_km",
+        "original_road_density",
+        "pbf_inclusive_road_km",
+        "pbf_effective_road_km",
+        "GEO_P1",
+        "INT_S1_ordinary_count",
+        "INT_S2_D10_count",
+        "INT_S2_D20_count",
+        "uncertain_count",
+        "ramp_junction_node_count",
+        "roundabout_entry_node_count",
+        "boundary_count",
+        "INT_S1_density",
+        "INT_S1_per_inclusive_road_km",
+        "pbf_inclusive_road_density",
+        "method_id",
+        "physical_intersection_confirmed_count",
+        "formal_feature_adoption",
+        "quality"
+      ],
+      "unit_of_observation": "frozen24 pilot village",
+      "key": [
+        "village_id"
+      ]
+    },
+    "pilot_topological_junction_nodes.csv": {
+      "path": "data/processed/unit62b_intersection_pilot/pilot_topological_junction_nodes.csv",
+      "sha256": "4668b530eccd860588e313eea666291933a2942373e2ca7740d409d1ea855ae2",
+      "rows": 1589,
+      "columns": [
+        "node_id",
+        "x_m",
+        "y_m",
+        "physical_branch_count",
+        "connected_way_ids",
+        "neighbor_node_ids",
+        "road_classes",
+        "grade_signatures",
+        "roundabout",
+        "ramp",
+        "bridge_end_connection_preserved",
+        "explicit_access_restriction",
+        "coincident_branch_geometry",
+        "candidate_valid",
+        "candidate_type",
+        "uncertainty_reason",
+        "formal_feature_adoption",
+        "village_id",
+        "spatial_assignment",
+        "covered_village_ids",
+        "vb_s2_weight"
+      ],
+      "unit_of_observation": "original OSM junction Node in24 pilot",
+      "key": [
+        "node_id"
+      ]
+    },
+    "road_length_compatibility.csv": {
+      "path": "data/processed/unit62b_intersection_pilot/road_length_compatibility.csv",
+      "sha256": "70dbf91270ac462ec399f6f6e336f2dda86a90ea3c326c0781473e72ce78cb17",
+      "rows": 456,
+      "columns": [
+        "village_id",
+        "district_name",
+        "standard_village_name",
+        "fixed_area_km2",
+        "original_effective_m",
+        "original_inclusive_m",
+        "pbf_effective_m",
+        "pbf_inclusive_m",
+        "original_major_effective_m",
+        "pbf_major_effective_m",
+        "original_major_inclusive_m",
+        "pbf_major_inclusive_m",
+        "effective_difference_m",
+        "inclusive_difference_m",
+        "effective_relative_difference",
+        "inclusive_relative_difference"
+      ],
+      "unit_of_observation": "fixed village road-length audit",
+      "key": [
+        "village_id"
+      ]
+    }
+  },
+  "processed_documentation": "data/processed/unit62b_intersection_pilot/unit62b_intersection_pilot_documentation.ipynb",
+  "processing_notebook": "data/code/prepare_unit62b_osm_topology_intersections.ipynb",
+  "original_formal_data_modified": false
+}

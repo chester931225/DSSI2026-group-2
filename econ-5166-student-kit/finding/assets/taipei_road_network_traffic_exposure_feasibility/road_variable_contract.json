@@ -1,0 +1,34 @@
+{
+  "included": [
+    "busway",
+    "living_street",
+    "motorway",
+    "motorway_link",
+    "primary",
+    "primary_link",
+    "residential",
+    "secondary",
+    "secondary_link",
+    "service",
+    "tertiary",
+    "tertiary_link",
+    "trunk",
+    "trunk_link",
+    "unclassified"
+  ],
+  "major": [
+    "motorway",
+    "motorway_link",
+    "primary",
+    "primary_link",
+    "trunk",
+    "trunk_link"
+  ],
+  "RD": "L_km/A_km2",
+  "MR": "Lmajor/L",
+  "original_length": "Per-village selected lines intersection then union, subtract shared village-boundary line; major separately same rule. Parallel lines retained; planar union cannot restore topology.",
+  "intersection_boundary": "Identify in uncut network before village assignment; do not apply original road shared-line subtraction to junctions.",
+  "candidate_denominator": "Inclusive line-union length for geometry-only pilot per-km diagnostic. Original effective length retained separately; no formal changes.",
+  "identity": "ID=IR*RD only with same J,L,A; log identity only positive; zero L -> IR NA; positive A permits ID=0 if J measured zero.",
+  "new_outcome_associations": 0
+}

@@ -1,0 +1,299 @@
+{
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "原研究成果完整保護",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 2,
+      "criterion": "原道路資料版本確認",
+      "status": "Pass",
+      "evidence": "road_archive_audit.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 3,
+      "criterion": "原拓樸資料完整性核對",
+      "status": "Pass",
+      "evidence": "road_topology_readiness.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 4,
+      "criterion": "原道路變數定義保持",
+      "status": "Pass",
+      "evidence": "road_variable_contract.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 5,
+      "criterion": "路口拓樸資格判定",
+      "status": "Pass",
+      "evidence": "road_topology_readiness.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 6,
+      "criterion": "候選路口定義建立",
+      "status": "Pass",
+      "evidence": "intersection_definition_registry.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 7,
+      "criterion": "平面及立體交叉辨識政策",
+      "status": "Pass",
+      "evidence": "unit62a_research_protocol.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 8,
+      "criterion": "複雜路口整合政策",
+      "status": "Pass",
+      "evidence": "intersection_method_registry.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 9,
+      "criterion": "圓環及匝道處理政策",
+      "status": "Pass",
+      "evidence": "intersection_definition_registry.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 10,
+      "criterion": "行政里邊界處理政策",
+      "status": "Pass",
+      "evidence": "intersection_boundary_diagnostics.csv",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 11,
+      "criterion": "人工拓樸測試",
+      "status": "Pass",
+      "evidence": "intersection_synthetic_tests.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 12,
+      "criterion": "Pilot選樣契約",
+      "status": "Pass",
+      "evidence": "intersection_pilot_sample.csv",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 13,
+      "criterion": "Pilot結果或明確阻礙",
+      "status": "Pass",
+      "evidence": "intersection_pilot_results.csv",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 14,
+      "criterion": "Pilot圖資品質診斷",
+      "status": "Pass",
+      "evidence": "pilot_visual_QA_registry.json",
+      "qualification": "12局部中心彼此>=300m，缺少目標類型有fallback；僅內部圖資QA，人工／地面真值未完成。"
+    },
+    {
+      "number": 15,
+      "criterion": "候選路口方法比較",
+      "status": "Pass",
+      "evidence": "intersection_method_comparison.csv",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 16,
+      "criterion": "全市候選建置閘門",
+      "status": "Pass",
+      "evidence": "full_city_candidate_construction_gate.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 17,
+      "criterion": "全市候選資料或合理不建置決策",
+      "status": "Pass",
+      "evidence": "full_city_candidate_construction_gate.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 18,
+      "criterion": "路口數量定義",
+      "status": "Pass",
+      "evidence": "intersection_definition_registry.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 19,
+      "criterion": "路口密度定義",
+      "status": "Pass",
+      "evidence": "road_variable_contract.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 20,
+      "criterion": "每公里道路路口數定義",
+      "status": "Pass",
+      "evidence": "road_variable_contract.json",
+      "qualification": "LevelB；僅24里未確認幾何代理。INT-S1／S2及全市實體路口資料Blocked，合理停止，不當成功建置。"
+    },
+    {
+      "number": 21,
+      "criterion": "指標數學依賴核對",
+      "status": "Pass",
+      "evidence": "unit62a_independent_verification.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 22,
+      "criterion": "候選環境診斷或不適用說明",
+      "status": "Not applicable",
+      "evidence": "intersection_candidate_design_diagnostics.json",
+      "qualification": "沒有合格全市候選，不計21環境配對、全市分布或EXT-I1–I4 X-only VIF。"
+    },
+    {
+      "number": 23,
+      "criterion": "官方車流資料來源清冊",
+      "status": "Pass",
+      "evidence": "traffic_data_source_registry.csv",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 24,
+      "criterion": "2024年歷史資料可取得性",
+      "status": "Pass",
+      "evidence": "historical_station_verification.json",
+      "qualification": "只確認A001兩單日局部時段；現況設備726／247里不是歷史有效涵蓋。T2局部站點可議，T3/T4／里級VKTBlocked。"
+    },
+    {
+      "number": 25,
+      "criterion": "2025年歷史資料可取得性",
+      "status": "Pass",
+      "evidence": "historical_station_verification.json",
+      "qualification": "只確認A001兩單日局部時段；現況設備726／247里不是歷史有效涵蓋。T2局部站點可議，T3/T4／里級VKTBlocked。"
+    },
+    {
+      "number": 26,
+      "criterion": "車流時間涵蓋評估",
+      "status": "Pass",
+      "evidence": "traffic_temporal_coverage_assessment.csv",
+      "qualification": "只確認A001兩單日局部時段；現況設備726／247里不是歷史有效涵蓋。T2局部站點可議，T3/T4／里級VKTBlocked。"
+    },
+    {
+      "number": 27,
+      "criterion": "車流空間涵蓋評估",
+      "status": "Pass",
+      "evidence": "traffic_spatial_coverage_assessment.csv",
+      "qualification": "只確認A001兩單日局部時段；現況設備726／247里不是歷史有效涵蓋。T2局部站點可議，T3/T4／里級VKTBlocked。"
+    },
+    {
+      "number": 28,
+      "criterion": "車流資料權利及成本",
+      "status": "Pass",
+      "evidence": "traffic_data_access_requirements.json",
+      "qualification": "只確認A001兩單日局部時段；現況設備726／247里不是歷史有效涵蓋。T2局部站點可議，T3/T4／里級VKTBlocked。"
+    },
+    {
+      "number": 29,
+      "criterion": "車流資料品質限制",
+      "status": "Pass",
+      "evidence": "traffic_source_verification.json",
+      "qualification": "只確認A001兩單日局部時段；現況設備726／247里不是歷史有效涵蓋。T2局部站點可議，T3/T4／里級VKTBlocked。"
+    },
+    {
+      "number": 30,
+      "criterion": "VKT建置可行性",
+      "status": "Pass",
+      "evidence": "traffic_vkt_feasibility.json",
+      "qualification": "只確認A001兩單日局部時段；現況設備726／247里不是歷史有效涵蓋。T2局部站點可議，T3/T4／里級VKTBlocked。"
+    },
+    {
+      "number": 31,
+      "criterion": "四種研究方案比較",
+      "status": "Pass",
+      "evidence": "research_option_comparison.csv",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 32,
+      "criterion": "後續研究設計候選",
+      "status": "Pass",
+      "evidence": "supplementary_research_design_proposal.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 33,
+      "criterion": "正式Notebook",
+      "status": "Pass",
+      "evidence": "notebook_execution.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 34,
+      "criterion": "獨立驗證",
+      "status": "Pass",
+      "evidence": "unit62a_independent_verification.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 35,
+      "criterion": "負向授權測試",
+      "status": "Pass",
+      "evidence": "unit62a_negative_authorization_tests.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 36,
+      "criterion": "正式研究變數新增為零",
+      "status": "Pass",
+      "evidence": "unit62a_student_authorization.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 37,
+      "criterion": "新事故Outcome相關分析為零",
+      "status": "Pass",
+      "evidence": "unit62a_independent_verification.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 38,
+      "criterion": "正式事故Outcome模型擬合為零",
+      "status": "Pass",
+      "evidence": "unit62a_independent_verification.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 39,
+      "criterion": "原核心假說及模型預算不變",
+      "status": "Pass",
+      "evidence": "unit62a_student_authorization.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    },
+    {
+      "number": 40,
+      "criterion": "Checkpoint Manifest及人工交接",
+      "status": "Pass",
+      "evidence": "unit62a_checkpoint.json",
+      "qualification": "本項表示可行性稽核與據實決策完成，不代表拓樸或暴露資料已合格、人工或教師驗收。"
+    }
+  ],
+  "summary": {
+    "Pass": 39,
+    "Not applicable": 1,
+    "Fail": 0
+  },
+  "technical_feasibility_delivery_complete": true,
+  "data_capabilities": {
+    "original_OSM_topology": "LevelB",
+    "real_INT_S1_S2": "Blocked",
+    "fullcity_candidate": "Not generated",
+    "historical_traffic": "T2 limited station observations",
+    "village_VKT": "Blocked"
+  },
+  "student_final_approval": false,
+  "professor_team_approval": "Unconfirmed"
+}

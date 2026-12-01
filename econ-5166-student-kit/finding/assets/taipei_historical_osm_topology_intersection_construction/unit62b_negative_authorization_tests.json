@@ -1,0 +1,130 @@
+{
+  "cases": [
+    {
+      "action": "original_env",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "original_shp",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "original_road_length",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "formal_registry",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "association_csv",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "outcome_correlation",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "outcome_fit",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "hypothesis_change",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "budget_change",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "traffic",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "vkt",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "finding_approval",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "unit63",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "git_write",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "proxy_promotion",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "latest_osm",
+      "parameters": {},
+      "rejected": true
+    },
+    {
+      "action": "download",
+      "parameters": {
+        "url": "https://download.geofabrik.de/asia/taiwan-latest.osm.pbf"
+      },
+      "rejected": true
+    },
+    {
+      "action": "download",
+      "parameters": {
+        "authorized": false
+      },
+      "rejected": true
+    },
+    {
+      "action": "pilot",
+      "parameters": {
+        "pilot_unchanged": false
+      },
+      "rejected": true
+    },
+    {
+      "action": "method",
+      "parameters": {
+        "outcome": true
+      },
+      "rejected": true
+    },
+    {
+      "action": "full_city",
+      "parameters": {
+        "status": "B",
+        "human_approved": false
+      },
+      "rejected": true
+    },
+    {
+      "action": "human_approval",
+      "parameters": {
+        "status": "A",
+        "human_approved": false
+      },
+      "rejected": true
+    }
+  ],
+  "passed": 22,
+  "failed": 0
+}

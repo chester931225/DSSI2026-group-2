@@ -1,0 +1,13 @@
+{
+  "cached_output_review": "Validated from exact processed SHA and source/pilot metadata; no PBF download, stream, GIS or tests repeated by notebooks",
+  "GIS_processing_reproduction": "Processing Python scripts plus existing raw PBF/ZIP/fixed boundaries; local run completed. Ignored regional PBF caches can be rederived by isolated parser. Original SHP comparison currently binds Unit6.2A regional_roads.gpkg cache; regenerate only in fresh isolated research copy using same original source contract before raw-end-to-end reproduction.",
+  "raw_end_to_end": "Not independently repeated; source download and isolated package restoration need network, sufficient disk and original raw inputs; do not claim FullModeB",
+  "cross_machine_fullmodeB": "Unverified",
+  "kernel": "dssi-urban-crash",
+  "isolated_parser_command": "data/temp/unit62b/topology-env/Scripts/python.exe -X utf8 data/code/unit62b_parse_pbf.py",
+  "GIS_command": ".venv/Scripts/python.exe -X utf8 data/code/unit62b_topology.py",
+  "review_does_not_rerun_processing": true,
+  "original_source_rights": "ODbL1.0 attribution; other original fixed ZIP/right limits retained",
+  "raw_pbf_excluded_from_git": true,
+  "original_tool_environment_unchanged": true
+}

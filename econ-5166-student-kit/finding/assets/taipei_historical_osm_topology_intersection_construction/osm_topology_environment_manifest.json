@@ -1,0 +1,1368 @@
+{
+  "python": "3.12.2 (tags/v3.12.2:6abddd9, Feb  6 2024, 21:26:36) [MSC v.1937 64 bit (AMD64)]",
+  "isolated_environment": "data/temp/unit62b/topology-env",
+  "packages": {
+    "certifi": "2026.11.20",
+    "charset-normalizer": "3.5.3",
+    "idna": "3.20",
+    "osmium": "4.3.2",
+    "pip": "24.0",
+    "requests": "2.34.2",
+    "urllib3": "2.8.0"
+  },
+  "install_command": "data/temp/unit62b/topology-env/Scripts/python.exe -m pip install --only-binary=:all: --disable-pip-version-check --no-cache-dir osmium==4.3.2",
+  "source": "Official PyPI wheels; https://pypi.org/project/osmium/4.3.2/",
+  "dependency_lock": [
+    "certifi==2026.11.20",
+    "charset-normalizer==3.5.3",
+    "idna==3.20",
+    "osmium==4.3.2",
+    "pip==24.0",
+    "requests==2.34.2",
+    "urllib3==2.8.0"
+  ],
+  "actual_use": {
+    "osmium": "PBF streaming, original ordered node references and coordinates",
+    "requests": "osmium dependency, no traffic requests"
+  },
+  "original_environment_fingerprint_before": [
+    {
+      "path": ".venv/pyvenv.cfg",
+      "bytes": 408,
+      "sha256": "25c7ada5864611b0b34906ced4cd8b74302c31e8ef776dc689ad13fa78b76e65"
+    },
+    {
+      "path": ".venv/Lib/site-packages/anyio-4.16.0.dist-info/METADATA",
+      "bytes": 4733,
+      "sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/argon2_cffi-25.1.0.dist-info/METADATA",
+      "bytes": 4119,
+      "sha256": "e90851075b68261faccf407b29430f45e6a5b1a0759a0d50b8d93101b0de2179"
+    },
+    {
+      "path": ".venv/Lib/site-packages/argon2_cffi_bindings-26.2.0.dist-info/METADATA",
+      "bytes": 7634,
+      "sha256": "9bc984ae9b2b02528db1becdcda8f9d4c54d834b9efdb92f5d9cf4047552b37e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/arrow-1.4.0.dist-info/METADATA",
+      "bytes": 7719,
+      "sha256": "36407a40cd6a7f3147f8c8ab802d516fb4c152d7e2aabab52718ff3407a1706d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/astral-3.2.dist-info/METADATA",
+      "bytes": 1673,
+      "sha256": "d8cf5fcdffd265a9b055dec9222ffe9ae9af37c564a2923a2dbc841b64f6c178"
+    },
+    {
+      "path": ".venv/Lib/site-packages/asttokens-3.0.2.dist-info/METADATA",
+      "bytes": 5713,
+      "sha256": "8b3567b29654e6e9a60ab50fde2c317899152790acadaab7868a708bf931c3d3"
+    },
+    {
+      "path": ".venv/Lib/site-packages/async_lru-2.4.0.dist-info/METADATA",
+      "bytes": 10696,
+      "sha256": "3007de1666e8ab1b79fe0ed4be215c64a7c0e551251b909a5cf6a46b6a2dfc4a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/attrs-26.1.0.dist-info/METADATA",
+      "bytes": 8754,
+      "sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/babel-2.19.0.dist-info/METADATA",
+      "bytes": 2560,
+      "sha256": "b5d8437153fa57ba2af8ede4252955e84dea502346fcf853fb26f2fd367f7ea5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/beautifulsoup4-4.15.0.dist-info/METADATA",
+      "bytes": 3812,
+      "sha256": "b2f888103259f1607c85f3b1163be1bc49fc9941a3243c3b89a21075bfc6d4fb"
+    },
+    {
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib-1.1.dist-info/METADATA",
+      "bytes": 16076,
+      "sha256": "637c3e9ddff6d87427411cb7cb2a55b15fe47b6145f78b940f8faf1a97360e72"
+    },
+    {
+      "path": ".venv/Lib/site-packages/bleach-6.4.0.dist-info/METADATA",
+      "bytes": 32173,
+      "sha256": "757bfd0f144af9186a9bd94f06014963f5b0919a4e124fa55e9737a8c8981764"
+    },
+    {
+      "path": ".venv/Lib/site-packages/certifi-2026.11.20.dist-info/METADATA",
+      "bytes": 2526,
+      "sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553"
+    },
+    {
+      "path": ".venv/Lib/site-packages/cffi-2.1.1.dist-info/METADATA",
+      "bytes": 2594,
+      "sha256": "67b6a7595df7ede2195016a05d285faa7d362a8f57c238984edb8bb674b5770d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/charset_normalizer-3.5.3.dist-info/METADATA",
+      "bytes": 44176,
+      "sha256": "9e9b0a56383dbb8f94d19b096d1971b6c50b8019c12dcbcd89069f34bcc799d5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/cloudpickle-3.1.3.dist-info/METADATA",
+      "bytes": 7070,
+      "sha256": "29419274b4938274ce7d4f3f8fc392aa7033a0be25bfbf185e846e797c5c8c9e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/colorama-0.4.6.dist-info/METADATA",
+      "bytes": 17158,
+      "sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/comm-0.2.3.dist-info/METADATA",
+      "bytes": 3661,
+      "sha256": "e475291f8fdedbecbbfd788a2c5de9c912424d23574aba7b9fc51985d7158878"
+    },
+    {
+      "path": ".venv/Lib/site-packages/contourpy-1.4.0.dist-info/METADATA",
+      "bytes": 3756,
+      "sha256": "40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/cycler-0.12.1.dist-info/METADATA",
+      "bytes": 3779,
+      "sha256": "23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36"
+    },
+    {
+      "path": ".venv/Lib/site-packages/debugpy-1.8.22.dist-info/METADATA",
+      "bytes": 1421,
+      "sha256": "dad0ffa81756bcf79a9ef2961c532e411545c608159378446f087e6a2f2ea41a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/defusedxml-0.7.1.dist-info/METADATA",
+      "bytes": 32518,
+      "sha256": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1"
+    },
+    {
+      "path": ".venv/Lib/site-packages/esda-2.10.0.dist-info/METADATA",
+      "bytes": 2365,
+      "sha256": "ef55b63d0021c62cf00acd9a8686ea9ecf2b5f137c2e32023ab0d31a8bd97aed"
+    },
+    {
+      "path": ".venv/Lib/site-packages/executing-2.3.0.dist-info/METADATA",
+      "bytes": 9123,
+      "sha256": "d619489e8b06a0bcd934e4dae17fe86bd651b2aea0b3a4d2964221fd66c55db0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/fastjsonschema-2.22.3.dist-info/METADATA",
+      "bytes": 2117,
+      "sha256": "89efd1044f18a61988fcd02eed0d1e307e5d2027f2c43aac1068e1463afca3b7"
+    },
+    {
+      "path": ".venv/Lib/site-packages/flatbuffers-25.12.19.dist-info/METADATA",
+      "bytes": 1004,
+      "sha256": "9f38239f96faa21522a6aadab6912e1e560708bbe9c9f696a0679c9403fa089e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/fonttools-4.68.0.dist-info/METADATA",
+      "bytes": 142576,
+      "sha256": "7382b1e9edaa1a2766b381ca2bc6d07acd150c96ca2bacc00dafa8d2631dea91"
+    },
+    {
+      "path": ".venv/Lib/site-packages/formulaic-1.2.2.dist-info/METADATA",
+      "bytes": 7021,
+      "sha256": "abc2ce34c42d629b55aa1665550d8f1ba50fcacf874db97954f3b9f2890e0643"
+    },
+    {
+      "path": ".venv/Lib/site-packages/fqdn-1.6.0.dist-info/METADATA",
+      "bytes": 9403,
+      "sha256": "3baa3c9f310023b1ea28d08f35a2179ca4dd624149902d0e0dbdd68dcac58db0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/geopandas-1.2.0.dist-info/METADATA",
+      "bytes": 2008,
+      "sha256": "8e88c22d2ad9465a370c005aa5bfbfd1566ca8589382b430856a48407ee18193"
+    },
+    {
+      "path": ".venv/Lib/site-packages/h11-0.16.0.dist-info/METADATA",
+      "bytes": 8348,
+      "sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64"
+    },
+    {
+      "path": ".venv/Lib/site-packages/httpcore-1.0.9.dist-info/METADATA",
+      "bytes": 21529,
+      "sha256": "fe2d4fda6199128978779e0cf27f3c045c531863fcdd987eacc74f3a18d41c21"
+    },
+    {
+      "path": ".venv/Lib/site-packages/httpx-0.28.1.dist-info/METADATA",
+      "bytes": 7052,
+      "sha256": "febb9b0f8f3e80d57c8199c304f35c4336e8581d1d18d7983c92766b82793b25"
+    },
+    {
+      "path": ".venv/Lib/site-packages/idna-3.20.dist-info/METADATA",
+      "bytes": 7207,
+      "sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85"
+    },
+    {
+      "path": ".venv/Lib/site-packages/interface_meta-2.0.1.dist-info/METADATA",
+      "bytes": 6365,
+      "sha256": "e9f0a6845e13e5de8b4ee9419760ca1517ee3cdd2c41b1b205499122117f0222"
+    },
+    {
+      "path": ".venv/Lib/site-packages/ipykernel-7.4.0.dist-info/METADATA",
+      "bytes": 3381,
+      "sha256": "39f6a0cbe6a0d0b404880684902f085c1c6c93947d218b317b0d8a9c3ee1a137"
+    },
+    {
+      "path": ".venv/Lib/site-packages/ipython-9.19.1.dist-info/METADATA",
+      "bytes": 4592,
+      "sha256": "dc1e33be6d85f4bf44fa2027bb5625903cfa70864bba647339634f26c33cff83"
+    },
+    {
+      "path": ".venv/Lib/site-packages/ipython_pygments_lexers-1.1.1.dist-info/METADATA",
+      "bytes": 1121,
+      "sha256": "6b38c0946bdbc4778f4e38e2298547cbd7d13aeba9979ec4e4a412eabfbdfadb"
+    },
+    {
+      "path": ".venv/Lib/site-packages/isoduration-20.11.0.dist-info/METADATA",
+      "bytes": 5742,
+      "sha256": "440045201154827793cad24bafbd54deca6800819259e3b17f6edbc06ca7b56b"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jedi-0.20.1.dist-info/METADATA",
+      "bytes": 23678,
+      "sha256": "b9450ab995663c682c807066e067a2f4c176de4754901c61c95ba9144291516a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jinja2-3.1.6.dist-info/METADATA",
+      "bytes": 2871,
+      "sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/joblib-1.6.0.dist-info/METADATA",
+      "bytes": 6540,
+      "sha256": "c5fd6509906c5795fd6724d97bc1709d1f266b78aff92c0156d6cf5ad7c045e3"
+    },
+    {
+      "path": ".venv/Lib/site-packages/json5-0.17.3.dist-info/METADATA",
+      "bytes": 27161,
+      "sha256": "2d8a0b940c06271b7b5c612b5ad2c9aa01ac01d3d255e6184b3472a42b91b724"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jsonpointer-3.12.dist-info/METADATA",
+      "bytes": 2688,
+      "sha256": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jsonschema-4.26.0.dist-info/METADATA",
+      "bytes": 7592,
+      "sha256": "05b189866ca98a96da3934bf6b83687ced3ff85325273b77e16b705f6d8b26d2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jsonschema_specifications-2025.9.1.dist-info/METADATA",
+      "bytes": 2907,
+      "sha256": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyterlab-4.6.6.dist-info/METADATA",
+      "bytes": 16565,
+      "sha256": "5e0a8f2a450ce5a7d6640ae07dbfcb6d6924e01194a3354292615e4b8839c899"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyterlab_pygments-0.3.0.dist-info/METADATA",
+      "bytes": 4366,
+      "sha256": "779802ccb231a915a67e42fd6247daacf6c6f5c2a29d3a61914b58b4c35cae46"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyterlab_server-2.28.1.dist-info/METADATA",
+      "bytes": 5828,
+      "sha256": "f569da8b222c13982ba106fff96f2eeadf68c877faf5897f867dbf2839d89eaf"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_builder-1.3.0.dist-info/METADATA",
+      "bytes": 8501,
+      "sha256": "f8324b86de4c98c50c04a9cf1ff0dc61749be2d5d9a7c75dfc0fad4be72ae749"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_client-8.10.0.dist-info/METADATA",
+      "bytes": 8464,
+      "sha256": "95ec04e32a2decceb7325efa691e6e160201e4e8184db1b1e36a239f9170f560"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_core-5.9.1.dist-info/METADATA",
+      "bytes": 1520,
+      "sha256": "68a656d7e2ebe45d40becf6032998192790d8a7536942f72167d79b8559e5ded"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_events-0.12.1.dist-info/METADATA",
+      "bytes": 5787,
+      "sha256": "eaba123d824409959b98e9d5ab4e725f7bc64de041da34779df7bc993b03d4fa"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_lsp-2.3.1.dist-info/METADATA",
+      "bytes": 1827,
+      "sha256": "75517195ccde8ffad9eecfc42bb39d26f12d55cfe5623e1f369497eff4d3c334"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_server-2.21.1.dist-info/METADATA",
+      "bytes": 8503,
+      "sha256": "8226733ae338cde3da8cf2ca7f4e3f338ec3518485602cad0f49fddf1bf6d11d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_server_terminals-0.5.4.dist-info/METADATA",
+      "bytes": 5942,
+      "sha256": "811110bdf2240b02fde7baf2a6ace5ba8e6726739daf00547922675919daae8e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/kiwisolver-1.5.1.dist-info/METADATA",
+      "bytes": 5250,
+      "sha256": "4e635948bf0b496e7e1bf6b8f7f577504670453459bd98e8dcfb0b919257d476"
+    },
+    {
+      "path": ".venv/Lib/site-packages/lark-1.3.1.dist-info/METADATA",
+      "bytes": 1848,
+      "sha256": "730d3f056045a9096bc0a65e4faccae53fe7f3634055174d4b8245cd19cb4cde"
+    },
+    {
+      "path": ".venv/Lib/site-packages/libpysal-4.15.1.dist-info/METADATA",
+      "bytes": 5668,
+      "sha256": "b29f754f7bb1284259bf947a8c0e1c21e5725fdfdc4bc94adfa47b026dd1d7ce"
+    },
+    {
+      "path": ".venv/Lib/site-packages/markupsafe-3.0.4.dist-info/METADATA",
+      "bytes": 2764,
+      "sha256": "08fa79954ab288d778b0fee4f0e6c7dbc869e545a415747d1324622465d3b08d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/matplotlib-3.11.2.dist-info/METADATA",
+      "bytes": 80264,
+      "sha256": "e5f532226d1025af2dd15ff951df27391f66d46403b8244ea61e6b8eb3e4d806"
+    },
+    {
+      "path": ".venv/Lib/site-packages/matplotlib_inline-0.2.2.dist-info/METADATA",
+      "bytes": 2394,
+      "sha256": "fedb3d587ec2d3fa4b0a81fd5353df697d2534c8ee714dbf050009afc60bcab7"
+    },
+    {
+      "path": ".venv/Lib/site-packages/mistune-3.4.0.dist-info/METADATA",
+      "bytes": 2117,
+      "sha256": "63032f44fb2cac78a935689a5cd3b1762e6a1db5398b865f3e191fce493a9ed4"
+    },
+    {
+      "path": ".venv/Lib/site-packages/narwhals-2.29.0.dist-info/METADATA",
+      "bytes": 15565,
+      "sha256": "10f6c4c5a017640f6c8406f5833adea64a4929f93fd737e877ca6c08f5f851c2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nbclient-0.11.0.dist-info/METADATA",
+      "bytes": 7262,
+      "sha256": "97b199c27c838caf67939deb40ea5432a3cc0ce2b68deb5bb20043dd7e295191"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nbconvert-7.17.2.dist-info/METADATA",
+      "bytes": 8353,
+      "sha256": "21d755ab7181dfb7894d46095df3bfbacb690f55625d23836c0b8b6e1ce8a971"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nbformat-5.11.1.dist-info/METADATA",
+      "bytes": 3686,
+      "sha256": "6a25a2f961025655ed80a66f794ac6b8ded4e4ea4c0600ad1801876c0bec6c74"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nest_asyncio2-1.7.4.dist-info/METADATA",
+      "bytes": 7050,
+      "sha256": "5aa5b09a2e2d3f6f51a54498c96a77b94097eba06e194c136a9ec87707d758b0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/networkx-3.7.dist-info/METADATA",
+      "bytes": 6719,
+      "sha256": "ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/notebook_shim-0.2.4.dist-info/METADATA",
+      "bytes": 4032,
+      "sha256": "2eb0313d82c04428a5606bf2b3c79987fa778bf6c28bfe315072e607c264eb57"
+    },
+    {
+      "path": ".venv/Lib/site-packages/numpy-2.5.5.dist-info/METADATA",
+      "bytes": 6635,
+      "sha256": "b184c8d5951f32a8b8b080ff80744e0b80523783061402446a5dcaf52dc40bff"
+    },
+    {
+      "path": ".venv/Lib/site-packages/onnxruntime-1.32.0.dist-info/METADATA",
+      "bytes": 6099,
+      "sha256": "206f37f65f1b4e61890ea454b9c66f352a4ccff3f43fcce6b857d7816e68a983"
+    },
+    {
+      "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/METADATA",
+      "bytes": 3520,
+      "sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pandas-3.1.1.dist-info/METADATA",
+      "bytes": 16693,
+      "sha256": "cad8d83d2ccb92a42ae58c0164170ec0e21517bec2ffaad4d84f5fea4a2ad096"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pandocfilters-1.5.1.dist-info/METADATA",
+      "bytes": 8978,
+      "sha256": "c3ef8768dba260dd46311e1acc3a67863a0e5671a9d23fcd2e1a7b7256aab52e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/parso-0.8.7.dist-info/METADATA",
+      "bytes": 8180,
+      "sha256": "2fd8c9f8209218163a6c086ba8075d177122430645fea770cc02c53cd426119d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/patsy-1.0.3.dist-info/METADATA",
+      "bytes": 3702,
+      "sha256": "c9d8d1a6ebfdadd02c21b9f4d15b1c26716f181c4bb6bcccb1006c9d892da31f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pillow-13.0.0.dist-info/METADATA",
+      "bytes": 9300,
+      "sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pip-24.0.dist-info/METADATA",
+      "bytes": 3581,
+      "sha256": "90d11f277fd5868da679ee257c97656dde511c8aac7d025231407e6ce90839e2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/platformdirs-4.14.8.dist-info/METADATA",
+      "bytes": 5733,
+      "sha256": "16616d8437c098f6ab99175ec081c3cc86afd64ef12a0a862a0a9cc7551d045f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/prometheus_client-0.26.0.dist-info/METADATA",
+      "bytes": 2089,
+      "sha256": "ea4a4f111b1723da4c588baa002fe7b7886f0e8f653c4dd3d05738686ea85004"
+    },
+    {
+      "path": ".venv/Lib/site-packages/prompt_toolkit-3.0.53.dist-info/METADATA",
+      "bytes": 6447,
+      "sha256": "d04994e4401b88abf884ca54fb3b85e50a8b4fb1fde1ed7eb3ece9d8bf5459a9"
+    },
+    {
+      "path": ".venv/Lib/site-packages/protobuf-7.36.2.dist-info/METADATA",
+      "bytes": 595,
+      "sha256": "445916389cc3a87d5f815d763192372a17a221339d474cb661523157bf07d61c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/psutil-7.2.2.dist-info/METADATA",
+      "bytes": 22729,
+      "sha256": "a263a40220d921d9cb963fc636d34f817aa2eb72c2696e3e3465d088cdb1976b"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pure_eval-0.2.4.dist-info/METADATA",
+      "bytes": 6351,
+      "sha256": "4fe70f69411b9963d7275084210743afa819c2350899a29150bc43b1abf105d0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pycparser-3.12.dist-info/METADATA",
+      "bytes": 9709,
+      "sha256": "ad8db5fe2b0e0a3b0e8419fe5041b80be92470a40b06bd9c1462a0a8bb637c92"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pygments-2.21.0.dist-info/METADATA",
+      "bytes": 2527,
+      "sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pymupdf-2.1.dist-info/METADATA",
+      "bytes": 26498,
+      "sha256": "8ad17d38075bd7bcb0d54fd6c54c656da34f7608b37ae5ba4f802a909dea7557"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pymupdf4llm-2.1.dist-info/METADATA",
+      "bytes": 648,
+      "sha256": "da43459931931a7cef979b67a7d4090e4933b8d98e5f2791e32db156e925898e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pymupdf_layout-2.1.dist-info/METADATA",
+      "bytes": 657,
+      "sha256": "9acd548e9ebd5b21f6049f4f7dda4116db9534bcf2a08692300b8a667d4ed962"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyogrio-0.13.0.dist-info/METADATA",
+      "bytes": 5951,
+      "sha256": "e53aca3f37c7daac41f29f506b0b69cb121264be03031fd297a9730f6bff7f3e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyparsing-3.3.3.dist-info/METADATA",
+      "bytes": 5857,
+      "sha256": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyproj-3.8.0.dist-info/METADATA",
+      "bytes": 40762,
+      "sha256": "f664f37727107c93b25535a15382f58c69ea0352bdaa5b1aa66be31317453cda"
+    },
+    {
+      "path": ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/METADATA",
+      "bytes": 7341,
+      "sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907"
+    },
+    {
+      "path": ".venv/Lib/site-packages/python_json_logger-4.2.0.dist-info/METADATA",
+      "bytes": 2866,
+      "sha256": "92071f7474963816ff791dd78383abf06cf2b83c3d1db0a5633f5c4f1e32e465"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pywinpty-3.1.2.dist-info/METADATA",
+      "bytes": 5891,
+      "sha256": "aa51e4c009c6f3a74156942c8cef2ab3e428b2b768627c408d286958309c22bf"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyyaml-6.0.4.dist-info/METADATA",
+      "bytes": 2361,
+      "sha256": "585dbe99cc34d718ad3bf7ac539e8f5624b427d4f2e69a2a3943fdee53881aa5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/METADATA",
+      "bytes": 3805,
+      "sha256": "212193497ae55f0771da25fa455a63e63eca73e78990b4654ad7b30c7ee08139"
+    },
+    {
+      "path": ".venv/Lib/site-packages/referencing-0.37.0.dist-info/METADATA",
+      "bytes": 2845,
+      "sha256": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/requests-2.34.2.dist-info/METADATA",
+      "bytes": 4806,
+      "sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rfc3339_validator-0.1.4.dist-info/METADATA",
+      "bytes": 1533,
+      "sha256": "ac4dc2cdea6a8b61c16babbf35c0e9fa6e22e45f1c0338e66e089108dde872d2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rfc3986_validator-0.1.1.dist-info/METADATA",
+      "bytes": 1713,
+      "sha256": "feddd8265433ba7be465e1649b486ec83c4c78f593f36284e7ae6d655cae163c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rfc3987_syntax-1.1.0.dist-info/METADATA",
+      "bytes": 7688,
+      "sha256": "7a518ae5bb5685568b537061e8207a4dbba766ae785b16ad26d930ad3853cb0d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rpds_py-2026.9.1.dist-info/METADATA",
+      "bytes": 4215,
+      "sha256": "778fb36890d26c5657d256db3e61a05a637468aa4cf607f8d1059c5079fcefd8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/scikit_learn-1.9.1.dist-info/METADATA",
+      "bytes": 9274,
+      "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    {
+      "path": ".venv/Lib/site-packages/scipy-1.18.1.dist-info/METADATA",
+      "bytes": 61161,
+      "sha256": "c8313d18ca0168ff291fe0a3b50532f3a18b14547695e9aa7ca1c1ce6eca92dc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/seaborn-0.13.2.dist-info/METADATA",
+      "bytes": 5381,
+      "sha256": "98cfe2b7a5004466cdd5c7c8ccf016ebdcfa0337fc177ea7aad27f527c53fc96"
+    },
+    {
+      "path": ".venv/Lib/site-packages/send2trash-2.2.0.dist-info/METADATA",
+      "bytes": 4070,
+      "sha256": "7f49c5f56d227befc6836dbc5b0d8025c4684358bd2f67b8e9f1abee6607a7b8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/shapely-2.2.0.dist-info/METADATA",
+      "bytes": 6774,
+      "sha256": "f4fef957712e3a9e731434b4213dc72fd80b116cbd49f50f0d956c2237efb203"
+    },
+    {
+      "path": ".venv/Lib/site-packages/six-1.17.0.dist-info/METADATA",
+      "bytes": 1658,
+      "sha256": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468"
+    },
+    {
+      "path": ".venv/Lib/site-packages/soupsieve-4.1.3.dist-info/METADATA",
+      "bytes": 4389,
+      "sha256": "2352ead919b7cf4247532035490d5d7c1a0f6b4775005bbaa2ead42995ad6415"
+    },
+    {
+      "path": ".venv/Lib/site-packages/stack_data-0.6.3.dist-info/METADATA",
+      "bytes": 18440,
+      "sha256": "f28a66f2adde54e7031355e09a166e437bc0d023a31c10c973ac494288ca4c6f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/statsmodels-0.15.0.dist-info/METADATA",
+      "bytes": 9611,
+      "sha256": "5c2b2bc90b451ec1d9d87529d25754011b4436f55f2a2956e0fabda34b82a826"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tabulate-0.10.0.dist-info/METADATA",
+      "bytes": 40783,
+      "sha256": "38dfc6db689745ff4c3890b3c30ef7e5d0b156fdbeeb765b9027fd917043d84b"
+    },
+    {
+      "path": ".venv/Lib/site-packages/terminado-0.18.1.dist-info/METADATA",
+      "bytes": 5788,
+      "sha256": "b8fbc894ff0bdf734736edc53bdac8456eb8a8f251762bcfde4ab89fb4d5ba65"
+    },
+    {
+      "path": ".venv/Lib/site-packages/threadpoolctl-3.8.0.dist-info/METADATA",
+      "bytes": 29481,
+      "sha256": "029ce653dcfe225efdebe95d40c6539948bb7048d15de74bb8d9899c88a3de4f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tinycss2-1.5.1.dist-info/METADATA",
+      "bytes": 3007,
+      "sha256": "97a184ce0b479d613e7bb4bbc693067ae4c04e5665fd78e8381252f855bcab59"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tornado-6.6.1.dist-info/METADATA",
+      "bytes": 2694,
+      "sha256": "52c6092011f8a9fbdcf3f8e61e67dce1fdd221a4bd17f008c66d62afa07622b4"
+    },
+    {
+      "path": ".venv/Lib/site-packages/traitlets-5.16.1.dist-info/METADATA",
+      "bytes": 10832,
+      "sha256": "e42b503240c058625ffb30c390818d72933117840cb25060614cb24f0be9e587"
+    },
+    {
+      "path": ".venv/Lib/site-packages/typing_extensions-4.16.0.dist-info/METADATA",
+      "bytes": 3310,
+      "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tzdata-2026.6.dist-info/METADATA",
+      "bytes": 1358,
+      "sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/uri_template-1.3.0.dist-info/METADATA",
+      "bytes": 8764,
+      "sha256": "3a8c53a915e5755c13b09faa29a4211fcff0c6ee188a169fc02cc092d89f46bc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/urllib3-2.8.0.dist-info/METADATA",
+      "bytes": 7389,
+      "sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4"
+    },
+    {
+      "path": ".venv/Lib/site-packages/wcwidth-0.9.5.dist-info/METADATA",
+      "bytes": 26712,
+      "sha256": "831df79fe9a65d64513bc5b9a8fffe1ac823a3c0bdf02abacd3b93ebb38bfa62"
+    },
+    {
+      "path": ".venv/Lib/site-packages/webcolors-25.10.0.dist-info/METADATA",
+      "bytes": 2209,
+      "sha256": "53b0da874b2e90dd8f1ccaa9c75c41e8db9107eb2568fc7a4e605b71c955d099"
+    },
+    {
+      "path": ".venv/Lib/site-packages/webencodings-0.6.1.dist-info/METADATA",
+      "bytes": 3426,
+      "sha256": "3d9819d1209e5b56d4c6315efca7d5ca452ba7e55d4c3617ec63555c099bfb70"
+    },
+    {
+      "path": ".venv/Lib/site-packages/websocket_client-1.9.2.dist-info/METADATA",
+      "bytes": 8273,
+      "sha256": "4a97c326e009bd602e900d0059912bc57c56b5fa1129f6198d10533b6e89450c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/wrapt-2.5.2.dist-info/METADATA",
+      "bytes": 7745,
+      "sha256": "3ff687637af9ffe59405f9c67a5e2f0fcbe25a1034fda529843635baf4932626"
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "bytes": 270616,
+      "sha256": "9b0bffb7a259cd2722df454fdfff41ee13665820cff1f578b1d97d31f9ef93d5"
+    },
+    {
+      "path": ".venv/share/jupyter/kernels/dssi-urban-crash/kernel.json",
+      "bytes": 518,
+      "sha256": "ce7724bba40f0cbdf5391e0a4ea38418f8513cee3fe6cf3e2bfd0bbbb474f6b7"
+    },
+    {
+      "path": ".venv/share/jupyter/kernels/python3/kernel.json",
+      "bytes": 272,
+      "sha256": "fe0f8e229faecd2bfb32d61a62b78f76b915fd6c7379d598fa1c70bcb2dfe20a"
+    }
+  ],
+  "original_venv_unchanged": true,
+  "networkx_osmnx_not_installed_in_isolated_env": true,
+  "notebook_kernel": "dssi-urban-crash",
+  "recreate": ".venv/Scripts/python.exe -m venv data/temp/unit62b/topology-env; then pinned pip command; no original package updates",
+  "original_tool_inventory": {
+    "networkx": "3.7",
+    "shapely": "2.2.0",
+    "geopandas": "1.2.0",
+    "pandas": "3.1.1",
+    "numpy": "2.5.5",
+    "pyogrio": "0.13.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "osmium_tool_commandline": "not installed; not required",
+  "osmnx": "not installed; custom traceable graph semantics used",
+  "original_environment_fingerprint_after": [
+    {
+      "path": ".venv/pyvenv.cfg",
+      "bytes": 408,
+      "sha256": "25c7ada5864611b0b34906ced4cd8b74302c31e8ef776dc689ad13fa78b76e65"
+    },
+    {
+      "path": ".venv/Lib/site-packages/anyio-4.16.0.dist-info/METADATA",
+      "bytes": 4733,
+      "sha256": "b184ac9cd097e2bb7f90d42799346cc91c276095d000d95d7f7ddd407d0c887e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/argon2_cffi-25.1.0.dist-info/METADATA",
+      "bytes": 4119,
+      "sha256": "e90851075b68261faccf407b29430f45e6a5b1a0759a0d50b8d93101b0de2179"
+    },
+    {
+      "path": ".venv/Lib/site-packages/argon2_cffi_bindings-26.2.0.dist-info/METADATA",
+      "bytes": 7634,
+      "sha256": "9bc984ae9b2b02528db1becdcda8f9d4c54d834b9efdb92f5d9cf4047552b37e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/arrow-1.4.0.dist-info/METADATA",
+      "bytes": 7719,
+      "sha256": "36407a40cd6a7f3147f8c8ab802d516fb4c152d7e2aabab52718ff3407a1706d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/astral-3.2.dist-info/METADATA",
+      "bytes": 1673,
+      "sha256": "d8cf5fcdffd265a9b055dec9222ffe9ae9af37c564a2923a2dbc841b64f6c178"
+    },
+    {
+      "path": ".venv/Lib/site-packages/asttokens-3.0.2.dist-info/METADATA",
+      "bytes": 5713,
+      "sha256": "8b3567b29654e6e9a60ab50fde2c317899152790acadaab7868a708bf931c3d3"
+    },
+    {
+      "path": ".venv/Lib/site-packages/async_lru-2.4.0.dist-info/METADATA",
+      "bytes": 10696,
+      "sha256": "3007de1666e8ab1b79fe0ed4be215c64a7c0e551251b909a5cf6a46b6a2dfc4a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/attrs-26.1.0.dist-info/METADATA",
+      "bytes": 8754,
+      "sha256": "4cd40e690f23bf37cbcad34efd6758e062df1df07c86833f7e3ce95bf1fa38cc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/babel-2.19.0.dist-info/METADATA",
+      "bytes": 2560,
+      "sha256": "b5d8437153fa57ba2af8ede4252955e84dea502346fcf853fb26f2fd367f7ea5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/beautifulsoup4-4.15.0.dist-info/METADATA",
+      "bytes": 3812,
+      "sha256": "b2f888103259f1607c85f3b1163be1bc49fc9941a3243c3b89a21075bfc6d4fb"
+    },
+    {
+      "path": ".venv/Lib/site-packages/bleach/_vendor/html5lib-1.1.dist-info/METADATA",
+      "bytes": 16076,
+      "sha256": "637c3e9ddff6d87427411cb7cb2a55b15fe47b6145f78b940f8faf1a97360e72"
+    },
+    {
+      "path": ".venv/Lib/site-packages/bleach-6.4.0.dist-info/METADATA",
+      "bytes": 32173,
+      "sha256": "757bfd0f144af9186a9bd94f06014963f5b0919a4e124fa55e9737a8c8981764"
+    },
+    {
+      "path": ".venv/Lib/site-packages/certifi-2026.11.20.dist-info/METADATA",
+      "bytes": 2526,
+      "sha256": "940f90089b8c6f2bbd0fa6e93a66634289853a5bc1453e9f9b88ae53859a2553"
+    },
+    {
+      "path": ".venv/Lib/site-packages/cffi-2.1.1.dist-info/METADATA",
+      "bytes": 2594,
+      "sha256": "67b6a7595df7ede2195016a05d285faa7d362a8f57c238984edb8bb674b5770d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/charset_normalizer-3.5.3.dist-info/METADATA",
+      "bytes": 44176,
+      "sha256": "9e9b0a56383dbb8f94d19b096d1971b6c50b8019c12dcbcd89069f34bcc799d5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/cloudpickle-3.1.3.dist-info/METADATA",
+      "bytes": 7070,
+      "sha256": "29419274b4938274ce7d4f3f8fc392aa7033a0be25bfbf185e846e797c5c8c9e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/colorama-0.4.6.dist-info/METADATA",
+      "bytes": 17158,
+      "sha256": "7baed29eb50c3b29bdb33ff84e3177bf1bc05784f7685ecdcaa4471c7dd810cc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/comm-0.2.3.dist-info/METADATA",
+      "bytes": 3661,
+      "sha256": "e475291f8fdedbecbbfd788a2c5de9c912424d23574aba7b9fc51985d7158878"
+    },
+    {
+      "path": ".venv/Lib/site-packages/contourpy-1.4.0.dist-info/METADATA",
+      "bytes": 3756,
+      "sha256": "40450acd747b288a5db999c435e1e921ffee0a38c7884a80cd46934c8004568f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/cycler-0.12.1.dist-info/METADATA",
+      "bytes": 3779,
+      "sha256": "23289e19b76f1e01394227696e6af2b6cd1ce79e89731209bf9195148b18ed36"
+    },
+    {
+      "path": ".venv/Lib/site-packages/debugpy-1.8.22.dist-info/METADATA",
+      "bytes": 1421,
+      "sha256": "dad0ffa81756bcf79a9ef2961c532e411545c608159378446f087e6a2f2ea41a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/defusedxml-0.7.1.dist-info/METADATA",
+      "bytes": 32518,
+      "sha256": "369d3cef64870daf849fba711cb8d05a7efe3c8d9ab0f763adc34079fe378bb1"
+    },
+    {
+      "path": ".venv/Lib/site-packages/esda-2.10.0.dist-info/METADATA",
+      "bytes": 2365,
+      "sha256": "ef55b63d0021c62cf00acd9a8686ea9ecf2b5f137c2e32023ab0d31a8bd97aed"
+    },
+    {
+      "path": ".venv/Lib/site-packages/executing-2.3.0.dist-info/METADATA",
+      "bytes": 9123,
+      "sha256": "d619489e8b06a0bcd934e4dae17fe86bd651b2aea0b3a4d2964221fd66c55db0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/fastjsonschema-2.22.3.dist-info/METADATA",
+      "bytes": 2117,
+      "sha256": "89efd1044f18a61988fcd02eed0d1e307e5d2027f2c43aac1068e1463afca3b7"
+    },
+    {
+      "path": ".venv/Lib/site-packages/flatbuffers-25.12.19.dist-info/METADATA",
+      "bytes": 1004,
+      "sha256": "9f38239f96faa21522a6aadab6912e1e560708bbe9c9f696a0679c9403fa089e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/fonttools-4.68.0.dist-info/METADATA",
+      "bytes": 142576,
+      "sha256": "7382b1e9edaa1a2766b381ca2bc6d07acd150c96ca2bacc00dafa8d2631dea91"
+    },
+    {
+      "path": ".venv/Lib/site-packages/formulaic-1.2.2.dist-info/METADATA",
+      "bytes": 7021,
+      "sha256": "abc2ce34c42d629b55aa1665550d8f1ba50fcacf874db97954f3b9f2890e0643"
+    },
+    {
+      "path": ".venv/Lib/site-packages/fqdn-1.6.0.dist-info/METADATA",
+      "bytes": 9403,
+      "sha256": "3baa3c9f310023b1ea28d08f35a2179ca4dd624149902d0e0dbdd68dcac58db0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/geopandas-1.2.0.dist-info/METADATA",
+      "bytes": 2008,
+      "sha256": "8e88c22d2ad9465a370c005aa5bfbfd1566ca8589382b430856a48407ee18193"
+    },
+    {
+      "path": ".venv/Lib/site-packages/h11-0.16.0.dist-info/METADATA",
+      "bytes": 8348,
+      "sha256": "28f326098ac09fcba79b8f180f96087c841fe2456215cb7b872a9c7d5cd19d64"
+    },
+    {
+      "path": ".venv/Lib/site-packages/httpcore-1.0.9.dist-info/METADATA",
+      "bytes": 21529,
+      "sha256": "fe2d4fda6199128978779e0cf27f3c045c531863fcdd987eacc74f3a18d41c21"
+    },
+    {
+      "path": ".venv/Lib/site-packages/httpx-0.28.1.dist-info/METADATA",
+      "bytes": 7052,
+      "sha256": "febb9b0f8f3e80d57c8199c304f35c4336e8581d1d18d7983c92766b82793b25"
+    },
+    {
+      "path": ".venv/Lib/site-packages/idna-3.20.dist-info/METADATA",
+      "bytes": 7207,
+      "sha256": "dbd8c14c1e4ca1e0c9824a6dbc7cbbf78884f38eb52d91148cd3025f671e4b85"
+    },
+    {
+      "path": ".venv/Lib/site-packages/interface_meta-2.0.1.dist-info/METADATA",
+      "bytes": 6365,
+      "sha256": "e9f0a6845e13e5de8b4ee9419760ca1517ee3cdd2c41b1b205499122117f0222"
+    },
+    {
+      "path": ".venv/Lib/site-packages/ipykernel-7.4.0.dist-info/METADATA",
+      "bytes": 3381,
+      "sha256": "39f6a0cbe6a0d0b404880684902f085c1c6c93947d218b317b0d8a9c3ee1a137"
+    },
+    {
+      "path": ".venv/Lib/site-packages/ipython-9.19.1.dist-info/METADATA",
+      "bytes": 4592,
+      "sha256": "dc1e33be6d85f4bf44fa2027bb5625903cfa70864bba647339634f26c33cff83"
+    },
+    {
+      "path": ".venv/Lib/site-packages/ipython_pygments_lexers-1.1.1.dist-info/METADATA",
+      "bytes": 1121,
+      "sha256": "6b38c0946bdbc4778f4e38e2298547cbd7d13aeba9979ec4e4a412eabfbdfadb"
+    },
+    {
+      "path": ".venv/Lib/site-packages/isoduration-20.11.0.dist-info/METADATA",
+      "bytes": 5742,
+      "sha256": "440045201154827793cad24bafbd54deca6800819259e3b17f6edbc06ca7b56b"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jedi-0.20.1.dist-info/METADATA",
+      "bytes": 23678,
+      "sha256": "b9450ab995663c682c807066e067a2f4c176de4754901c61c95ba9144291516a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jinja2-3.1.6.dist-info/METADATA",
+      "bytes": 2871,
+      "sha256": "68c5548fb67c4132a13898d9b31ec50c6bea2abdd915d921f214355c3a6499c8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/joblib-1.6.0.dist-info/METADATA",
+      "bytes": 6540,
+      "sha256": "c5fd6509906c5795fd6724d97bc1709d1f266b78aff92c0156d6cf5ad7c045e3"
+    },
+    {
+      "path": ".venv/Lib/site-packages/json5-0.17.3.dist-info/METADATA",
+      "bytes": 27161,
+      "sha256": "2d8a0b940c06271b7b5c612b5ad2c9aa01ac01d3d255e6184b3472a42b91b724"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jsonpointer-3.12.dist-info/METADATA",
+      "bytes": 2688,
+      "sha256": "a164bc304cf06acb32574452e945445dc697ca0a9008e956a690e68271539ffb"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jsonschema-4.26.0.dist-info/METADATA",
+      "bytes": 7592,
+      "sha256": "05b189866ca98a96da3934bf6b83687ced3ff85325273b77e16b705f6d8b26d2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jsonschema_specifications-2025.9.1.dist-info/METADATA",
+      "bytes": 2907,
+      "sha256": "35abd41757f32b4ea24756920ded47b70173d77cbc052a5a6d3ab583b2e8d89d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyterlab-4.6.6.dist-info/METADATA",
+      "bytes": 16565,
+      "sha256": "5e0a8f2a450ce5a7d6640ae07dbfcb6d6924e01194a3354292615e4b8839c899"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyterlab_pygments-0.3.0.dist-info/METADATA",
+      "bytes": 4366,
+      "sha256": "779802ccb231a915a67e42fd6247daacf6c6f5c2a29d3a61914b58b4c35cae46"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyterlab_server-2.28.1.dist-info/METADATA",
+      "bytes": 5828,
+      "sha256": "f569da8b222c13982ba106fff96f2eeadf68c877faf5897f867dbf2839d89eaf"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_builder-1.3.0.dist-info/METADATA",
+      "bytes": 8501,
+      "sha256": "f8324b86de4c98c50c04a9cf1ff0dc61749be2d5d9a7c75dfc0fad4be72ae749"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_client-8.10.0.dist-info/METADATA",
+      "bytes": 8464,
+      "sha256": "95ec04e32a2decceb7325efa691e6e160201e4e8184db1b1e36a239f9170f560"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_core-5.9.1.dist-info/METADATA",
+      "bytes": 1520,
+      "sha256": "68a656d7e2ebe45d40becf6032998192790d8a7536942f72167d79b8559e5ded"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_events-0.12.1.dist-info/METADATA",
+      "bytes": 5787,
+      "sha256": "eaba123d824409959b98e9d5ab4e725f7bc64de041da34779df7bc993b03d4fa"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_lsp-2.3.1.dist-info/METADATA",
+      "bytes": 1827,
+      "sha256": "75517195ccde8ffad9eecfc42bb39d26f12d55cfe5623e1f369497eff4d3c334"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_server-2.21.1.dist-info/METADATA",
+      "bytes": 8503,
+      "sha256": "8226733ae338cde3da8cf2ca7f4e3f338ec3518485602cad0f49fddf1bf6d11d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/jupyter_server_terminals-0.5.4.dist-info/METADATA",
+      "bytes": 5942,
+      "sha256": "811110bdf2240b02fde7baf2a6ace5ba8e6726739daf00547922675919daae8e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/kiwisolver-1.5.1.dist-info/METADATA",
+      "bytes": 5250,
+      "sha256": "4e635948bf0b496e7e1bf6b8f7f577504670453459bd98e8dcfb0b919257d476"
+    },
+    {
+      "path": ".venv/Lib/site-packages/lark-1.3.1.dist-info/METADATA",
+      "bytes": 1848,
+      "sha256": "730d3f056045a9096bc0a65e4faccae53fe7f3634055174d4b8245cd19cb4cde"
+    },
+    {
+      "path": ".venv/Lib/site-packages/libpysal-4.15.1.dist-info/METADATA",
+      "bytes": 5668,
+      "sha256": "b29f754f7bb1284259bf947a8c0e1c21e5725fdfdc4bc94adfa47b026dd1d7ce"
+    },
+    {
+      "path": ".venv/Lib/site-packages/markupsafe-3.0.4.dist-info/METADATA",
+      "bytes": 2764,
+      "sha256": "08fa79954ab288d778b0fee4f0e6c7dbc869e545a415747d1324622465d3b08d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/matplotlib-3.11.2.dist-info/METADATA",
+      "bytes": 80264,
+      "sha256": "e5f532226d1025af2dd15ff951df27391f66d46403b8244ea61e6b8eb3e4d806"
+    },
+    {
+      "path": ".venv/Lib/site-packages/matplotlib_inline-0.2.2.dist-info/METADATA",
+      "bytes": 2394,
+      "sha256": "fedb3d587ec2d3fa4b0a81fd5353df697d2534c8ee714dbf050009afc60bcab7"
+    },
+    {
+      "path": ".venv/Lib/site-packages/mistune-3.4.0.dist-info/METADATA",
+      "bytes": 2117,
+      "sha256": "63032f44fb2cac78a935689a5cd3b1762e6a1db5398b865f3e191fce493a9ed4"
+    },
+    {
+      "path": ".venv/Lib/site-packages/narwhals-2.29.0.dist-info/METADATA",
+      "bytes": 15565,
+      "sha256": "10f6c4c5a017640f6c8406f5833adea64a4929f93fd737e877ca6c08f5f851c2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nbclient-0.11.0.dist-info/METADATA",
+      "bytes": 7262,
+      "sha256": "97b199c27c838caf67939deb40ea5432a3cc0ce2b68deb5bb20043dd7e295191"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nbconvert-7.17.2.dist-info/METADATA",
+      "bytes": 8353,
+      "sha256": "21d755ab7181dfb7894d46095df3bfbacb690f55625d23836c0b8b6e1ce8a971"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nbformat-5.11.1.dist-info/METADATA",
+      "bytes": 3686,
+      "sha256": "6a25a2f961025655ed80a66f794ac6b8ded4e4ea4c0600ad1801876c0bec6c74"
+    },
+    {
+      "path": ".venv/Lib/site-packages/nest_asyncio2-1.7.4.dist-info/METADATA",
+      "bytes": 7050,
+      "sha256": "5aa5b09a2e2d3f6f51a54498c96a77b94097eba06e194c136a9ec87707d758b0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/networkx-3.7.dist-info/METADATA",
+      "bytes": 6719,
+      "sha256": "ffcf42a343af6ffc54ff9cc4c09cf9638cd73b131370f395abd11b630186c90c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/notebook_shim-0.2.4.dist-info/METADATA",
+      "bytes": 4032,
+      "sha256": "2eb0313d82c04428a5606bf2b3c79987fa778bf6c28bfe315072e607c264eb57"
+    },
+    {
+      "path": ".venv/Lib/site-packages/numpy-2.5.5.dist-info/METADATA",
+      "bytes": 6635,
+      "sha256": "b184c8d5951f32a8b8b080ff80744e0b80523783061402446a5dcaf52dc40bff"
+    },
+    {
+      "path": ".venv/Lib/site-packages/onnxruntime-1.32.0.dist-info/METADATA",
+      "bytes": 6099,
+      "sha256": "206f37f65f1b4e61890ea454b9c66f352a4ccff3f43fcce6b857d7816e68a983"
+    },
+    {
+      "path": ".venv/Lib/site-packages/packaging-26.4.dist-info/METADATA",
+      "bytes": 3520,
+      "sha256": "f2fe7a3440ed0e67f703ec9cf0275c9f9b27be0eae3844258606caa7b0c56d62"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pandas-3.1.1.dist-info/METADATA",
+      "bytes": 16693,
+      "sha256": "cad8d83d2ccb92a42ae58c0164170ec0e21517bec2ffaad4d84f5fea4a2ad096"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pandocfilters-1.5.1.dist-info/METADATA",
+      "bytes": 8978,
+      "sha256": "c3ef8768dba260dd46311e1acc3a67863a0e5671a9d23fcd2e1a7b7256aab52e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/parso-0.8.7.dist-info/METADATA",
+      "bytes": 8180,
+      "sha256": "2fd8c9f8209218163a6c086ba8075d177122430645fea770cc02c53cd426119d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/patsy-1.0.3.dist-info/METADATA",
+      "bytes": 3702,
+      "sha256": "c9d8d1a6ebfdadd02c21b9f4d15b1c26716f181c4bb6bcccb1006c9d892da31f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pillow-13.0.0.dist-info/METADATA",
+      "bytes": 9300,
+      "sha256": "140f39cb31ec9b46109828a6286f034a4848621263d6aab38d2f142083dd06c5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pip-24.0.dist-info/METADATA",
+      "bytes": 3581,
+      "sha256": "90d11f277fd5868da679ee257c97656dde511c8aac7d025231407e6ce90839e2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/platformdirs-4.14.8.dist-info/METADATA",
+      "bytes": 5733,
+      "sha256": "16616d8437c098f6ab99175ec081c3cc86afd64ef12a0a862a0a9cc7551d045f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/prometheus_client-0.26.0.dist-info/METADATA",
+      "bytes": 2089,
+      "sha256": "ea4a4f111b1723da4c588baa002fe7b7886f0e8f653c4dd3d05738686ea85004"
+    },
+    {
+      "path": ".venv/Lib/site-packages/prompt_toolkit-3.0.53.dist-info/METADATA",
+      "bytes": 6447,
+      "sha256": "d04994e4401b88abf884ca54fb3b85e50a8b4fb1fde1ed7eb3ece9d8bf5459a9"
+    },
+    {
+      "path": ".venv/Lib/site-packages/protobuf-7.36.2.dist-info/METADATA",
+      "bytes": 595,
+      "sha256": "445916389cc3a87d5f815d763192372a17a221339d474cb661523157bf07d61c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/psutil-7.2.2.dist-info/METADATA",
+      "bytes": 22729,
+      "sha256": "a263a40220d921d9cb963fc636d34f817aa2eb72c2696e3e3465d088cdb1976b"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pure_eval-0.2.4.dist-info/METADATA",
+      "bytes": 6351,
+      "sha256": "4fe70f69411b9963d7275084210743afa819c2350899a29150bc43b1abf105d0"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pycparser-3.12.dist-info/METADATA",
+      "bytes": 9709,
+      "sha256": "ad8db5fe2b0e0a3b0e8419fe5041b80be92470a40b06bd9c1462a0a8bb637c92"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pygments-2.21.0.dist-info/METADATA",
+      "bytes": 2527,
+      "sha256": "1dde075570136774c706bf0009183a793fe0ee262e4a5590cc6eff8453eedd43"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pymupdf-2.1.dist-info/METADATA",
+      "bytes": 26498,
+      "sha256": "8ad17d38075bd7bcb0d54fd6c54c656da34f7608b37ae5ba4f802a909dea7557"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pymupdf4llm-2.1.dist-info/METADATA",
+      "bytes": 648,
+      "sha256": "da43459931931a7cef979b67a7d4090e4933b8d98e5f2791e32db156e925898e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pymupdf_layout-2.1.dist-info/METADATA",
+      "bytes": 657,
+      "sha256": "9acd548e9ebd5b21f6049f4f7dda4116db9534bcf2a08692300b8a667d4ed962"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyogrio-0.13.0.dist-info/METADATA",
+      "bytes": 5951,
+      "sha256": "e53aca3f37c7daac41f29f506b0b69cb121264be03031fd297a9730f6bff7f3e"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyparsing-3.3.3.dist-info/METADATA",
+      "bytes": 5857,
+      "sha256": "f2ca34052d720622d300023472ef8ae94fe5b57d69acbb28a8667f6dd0e13497"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyproj-3.8.0.dist-info/METADATA",
+      "bytes": 40762,
+      "sha256": "f664f37727107c93b25535a15382f58c69ea0352bdaa5b1aa66be31317453cda"
+    },
+    {
+      "path": ".venv/Lib/site-packages/python_dateutil-4.0.0.dist-info/METADATA",
+      "bytes": 7341,
+      "sha256": "39adffb0c736bb6b6839f89fd158bb9b9ad54a3a795e0ea2ea53e79e1f821907"
+    },
+    {
+      "path": ".venv/Lib/site-packages/python_json_logger-4.2.0.dist-info/METADATA",
+      "bytes": 2866,
+      "sha256": "92071f7474963816ff791dd78383abf06cf2b83c3d1db0a5633f5c4f1e32e465"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pywinpty-3.1.2.dist-info/METADATA",
+      "bytes": 5891,
+      "sha256": "aa51e4c009c6f3a74156942c8cef2ab3e428b2b768627c408d286958309c22bf"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyyaml-6.0.4.dist-info/METADATA",
+      "bytes": 2361,
+      "sha256": "585dbe99cc34d718ad3bf7ac539e8f5624b427d4f2e69a2a3943fdee53881aa5"
+    },
+    {
+      "path": ".venv/Lib/site-packages/pyzmq-27.3.0.dist-info/METADATA",
+      "bytes": 3805,
+      "sha256": "212193497ae55f0771da25fa455a63e63eca73e78990b4654ad7b30c7ee08139"
+    },
+    {
+      "path": ".venv/Lib/site-packages/referencing-0.37.0.dist-info/METADATA",
+      "bytes": 2845,
+      "sha256": "c93b00e6ab1524fd60848376604c189a114374776475c25a31d57be47b29de6a"
+    },
+    {
+      "path": ".venv/Lib/site-packages/requests-2.34.2.dist-info/METADATA",
+      "bytes": 4806,
+      "sha256": "8c384ba3e979480faae2859d3c5e6c1276dd2c3616e322e124d52c8cfc556f27"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rfc3339_validator-0.1.4.dist-info/METADATA",
+      "bytes": 1533,
+      "sha256": "ac4dc2cdea6a8b61c16babbf35c0e9fa6e22e45f1c0338e66e089108dde872d2"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rfc3986_validator-0.1.1.dist-info/METADATA",
+      "bytes": 1713,
+      "sha256": "feddd8265433ba7be465e1649b486ec83c4c78f593f36284e7ae6d655cae163c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rfc3987_syntax-1.1.0.dist-info/METADATA",
+      "bytes": 7688,
+      "sha256": "7a518ae5bb5685568b537061e8207a4dbba766ae785b16ad26d930ad3853cb0d"
+    },
+    {
+      "path": ".venv/Lib/site-packages/rpds_py-2026.9.1.dist-info/METADATA",
+      "bytes": 4215,
+      "sha256": "778fb36890d26c5657d256db3e61a05a637468aa4cf607f8d1059c5079fcefd8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/scikit_learn-1.9.1.dist-info/METADATA",
+      "bytes": 9274,
+      "sha256": "32e503c710a61e4e04be4edb450f9f8141233ac6af3f3db59a877667538fa4ec"
+    },
+    {
+      "path": ".venv/Lib/site-packages/scipy-1.18.1.dist-info/METADATA",
+      "bytes": 61161,
+      "sha256": "c8313d18ca0168ff291fe0a3b50532f3a18b14547695e9aa7ca1c1ce6eca92dc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/seaborn-0.13.2.dist-info/METADATA",
+      "bytes": 5381,
+      "sha256": "98cfe2b7a5004466cdd5c7c8ccf016ebdcfa0337fc177ea7aad27f527c53fc96"
+    },
+    {
+      "path": ".venv/Lib/site-packages/send2trash-2.2.0.dist-info/METADATA",
+      "bytes": 4070,
+      "sha256": "7f49c5f56d227befc6836dbc5b0d8025c4684358bd2f67b8e9f1abee6607a7b8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/shapely-2.2.0.dist-info/METADATA",
+      "bytes": 6774,
+      "sha256": "f4fef957712e3a9e731434b4213dc72fd80b116cbd49f50f0d956c2237efb203"
+    },
+    {
+      "path": ".venv/Lib/site-packages/six-1.17.0.dist-info/METADATA",
+      "bytes": 1658,
+      "sha256": "562042078c2752549f6d8a7c86dbc5dd708088a7be6d80672ec7b07100b72468"
+    },
+    {
+      "path": ".venv/Lib/site-packages/soupsieve-4.1.3.dist-info/METADATA",
+      "bytes": 4389,
+      "sha256": "2352ead919b7cf4247532035490d5d7c1a0f6b4775005bbaa2ead42995ad6415"
+    },
+    {
+      "path": ".venv/Lib/site-packages/stack_data-0.6.3.dist-info/METADATA",
+      "bytes": 18440,
+      "sha256": "f28a66f2adde54e7031355e09a166e437bc0d023a31c10c973ac494288ca4c6f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/statsmodels-0.15.0.dist-info/METADATA",
+      "bytes": 9611,
+      "sha256": "5c2b2bc90b451ec1d9d87529d25754011b4436f55f2a2956e0fabda34b82a826"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tabulate-0.10.0.dist-info/METADATA",
+      "bytes": 40783,
+      "sha256": "38dfc6db689745ff4c3890b3c30ef7e5d0b156fdbeeb765b9027fd917043d84b"
+    },
+    {
+      "path": ".venv/Lib/site-packages/terminado-0.18.1.dist-info/METADATA",
+      "bytes": 5788,
+      "sha256": "b8fbc894ff0bdf734736edc53bdac8456eb8a8f251762bcfde4ab89fb4d5ba65"
+    },
+    {
+      "path": ".venv/Lib/site-packages/threadpoolctl-3.8.0.dist-info/METADATA",
+      "bytes": 29481,
+      "sha256": "029ce653dcfe225efdebe95d40c6539948bb7048d15de74bb8d9899c88a3de4f"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tinycss2-1.5.1.dist-info/METADATA",
+      "bytes": 3007,
+      "sha256": "97a184ce0b479d613e7bb4bbc693067ae4c04e5665fd78e8381252f855bcab59"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tornado-6.6.1.dist-info/METADATA",
+      "bytes": 2694,
+      "sha256": "52c6092011f8a9fbdcf3f8e61e67dce1fdd221a4bd17f008c66d62afa07622b4"
+    },
+    {
+      "path": ".venv/Lib/site-packages/traitlets-5.16.1.dist-info/METADATA",
+      "bytes": 10832,
+      "sha256": "e42b503240c058625ffb30c390818d72933117840cb25060614cb24f0be9e587"
+    },
+    {
+      "path": ".venv/Lib/site-packages/typing_extensions-4.16.0.dist-info/METADATA",
+      "bytes": 3310,
+      "sha256": "b05084ca1d50879865178d9fff9fabeab61bdfb1f361bfbde95421ffc8f9be46"
+    },
+    {
+      "path": ".venv/Lib/site-packages/tzdata-2026.6.dist-info/METADATA",
+      "bytes": 1358,
+      "sha256": "8173da8700dd125e60c9caf7663d02ee3318851ee60d387b2b080f23a74a86a8"
+    },
+    {
+      "path": ".venv/Lib/site-packages/uri_template-1.3.0.dist-info/METADATA",
+      "bytes": 8764,
+      "sha256": "3a8c53a915e5755c13b09faa29a4211fcff0c6ee188a169fc02cc092d89f46bc"
+    },
+    {
+      "path": ".venv/Lib/site-packages/urllib3-2.8.0.dist-info/METADATA",
+      "bytes": 7389,
+      "sha256": "10898c620e8007c030e07fa5622b68358a43010025dfbd78a1cb797699de2bb4"
+    },
+    {
+      "path": ".venv/Lib/site-packages/wcwidth-0.9.5.dist-info/METADATA",
+      "bytes": 26712,
+      "sha256": "831df79fe9a65d64513bc5b9a8fffe1ac823a3c0bdf02abacd3b93ebb38bfa62"
+    },
+    {
+      "path": ".venv/Lib/site-packages/webcolors-25.10.0.dist-info/METADATA",
+      "bytes": 2209,
+      "sha256": "53b0da874b2e90dd8f1ccaa9c75c41e8db9107eb2568fc7a4e605b71c955d099"
+    },
+    {
+      "path": ".venv/Lib/site-packages/webencodings-0.6.1.dist-info/METADATA",
+      "bytes": 3426,
+      "sha256": "3d9819d1209e5b56d4c6315efca7d5ca452ba7e55d4c3617ec63555c099bfb70"
+    },
+    {
+      "path": ".venv/Lib/site-packages/websocket_client-1.9.2.dist-info/METADATA",
+      "bytes": 8273,
+      "sha256": "4a97c326e009bd602e900d0059912bc57c56b5fa1129f6198d10533b6e89450c"
+    },
+    {
+      "path": ".venv/Lib/site-packages/wrapt-2.5.2.dist-info/METADATA",
+      "bytes": 7745,
+      "sha256": "3ff687637af9ffe59405f9c67a5e2f0fcbe25a1034fda529843635baf4932626"
+    },
+    {
+      "path": ".venv/Scripts/python.exe",
+      "bytes": 270616,
+      "sha256": "9b0bffb7a259cd2722df454fdfff41ee13665820cff1f578b1d97d31f9ef93d5"
+    },
+    {
+      "path": ".venv/share/jupyter/kernels/dssi-urban-crash/kernel.json",
+      "bytes": 518,
+      "sha256": "ce7724bba40f0cbdf5391e0a4ea38418f8513cee3fe6cf3e2bfd0bbbb474f6b7"
+    },
+    {
+      "path": ".venv/share/jupyter/kernels/python3/kernel.json",
+      "bytes": 272,
+      "sha256": "fe0f8e229faecd2bfb32d61a62b78f76b915fd6c7379d598fa1c70bcb2dfe20a"
+    }
+  ]
+}

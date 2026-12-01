@@ -1,0 +1,15 @@
+{
+  "timestamp": "2025-01-01T21:21:00Z",
+  "sequence": 4288,
+  "generator": "osmium/1.14.0",
+  "base_url": "https://download.geofabrik.de/asia/taiwan-updates",
+  "required_features": [
+    "OsmSchema-V0.6",
+    "DenseNodes"
+  ],
+  "optional_features": [
+    "Sort.Type_then_ID"
+  ],
+  "source": "Independent stdlib struct/zlib protobuf Header reader using official OSM-binary schema",
+  "schema_url": "https://github.com/openstreetmap/OSM-binary/blob/master/osmpbf/osmformat.proto"
+}

@@ -1,0 +1,115 @@
+{
+  "selection": "Fixed category order, first point_id not reused; >=300m between centres; no accident data; no success-only sample",
+  "locations": [
+    {
+      "target_case": "bridge conflict",
+      "point_id": "GP000016",
+      "x_m": 299616.94756137335,
+      "y_m": 2769064.8690051218,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "tunnel conflict",
+      "point_id": "GP000292",
+      "x_m": 300894.1223298596,
+      "y_m": 2768073.926154862,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "boundary",
+      "point_id": "GP000041",
+      "x_m": 299807.2234926375,
+      "y_m": 2783676.314305545,
+      "fallback": "No observed separated case satisfying target category; first unused point >=300m from earlier centres, not claimed as target.",
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "overlap nonunique",
+      "point_id": "GP000045",
+      "x_m": 299843.6110693696,
+      "y_m": 2769285.1736360746,
+      "fallback": "No observed separated case satisfying target category; first unused point >=300m from earlier centres, not claimed as target.",
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "three geometric branches",
+      "point_id": "GP000115",
+      "x_m": 300080.26971128414,
+      "y_m": 2769498.6994044324,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "four geometric branches",
+      "point_id": "GP000219",
+      "x_m": 300671.7722961142,
+      "y_m": 2783047.987401874,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "many geometric branches",
+      "point_id": "GP000910",
+      "x_m": 302853.6257404914,
+      "y_m": 2776658.9061003453,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "ramp links",
+      "point_id": "GP000696",
+      "x_m": 301931.85670308466,
+      "y_m": 2771317.059858299,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "no endpoint identity",
+      "point_id": "GP000387",
+      "x_m": 301089.1827630629,
+      "y_m": 2778971.2314280337,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "tunnel present uncertain",
+      "point_id": "GP000764",
+      "x_m": 302234.1114969964,
+      "y_m": 2771360.0384582826,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "multi-line complex candidate",
+      "point_id": "GP000283",
+      "x_m": 300876.58078906185,
+      "y_m": 2769329.399104362,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    },
+    {
+      "target_case": "nearby distinct candidates <=20m",
+      "point_id": "GP000182",
+      "x_m": 300455.7210401405,
+      "y_m": 2783588.4532683054,
+      "fallback": null,
+      "human_review": "Pending; source internal diagnostic only",
+      "radius_m": 90
+    }
+  ],
+  "independent_ground_truth": false,
+  "precision_recall_accuracy": null
+}

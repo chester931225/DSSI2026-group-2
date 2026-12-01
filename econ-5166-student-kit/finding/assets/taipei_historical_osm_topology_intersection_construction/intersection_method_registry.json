@@ -1,0 +1,24 @@
+{
+  "methods": [
+    {
+      "method_id": "INT-S1",
+      "status": "Pilot complete; human QA Pending",
+      "quantity": "Ordinary OSM topology junction nodes, not physical entities",
+      "physical_branch_rule": "Unique unordered original node pair; no directed duplication",
+      "scope": "Original24 pilot only"
+    },
+    {
+      "method_id": "INT-S2-D10",
+      "status": "Blocked",
+      "quantity": null,
+      "reason": "Same-entity evidence missing; diameter10m alone insufficient"
+    },
+    {
+      "method_id": "INT-S2-D20",
+      "status": "Blocked",
+      "quantity": null,
+      "reason": "Same-entity evidence missing; diameter20m alone insufficient"
+    }
+  ],
+  "formal_adoption": false
+}

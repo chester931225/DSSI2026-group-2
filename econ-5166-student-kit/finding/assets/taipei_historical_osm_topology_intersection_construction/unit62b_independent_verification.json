@@ -1,0 +1,1441 @@
+{
+  "checks": [
+    {
+      "check": "All previous artifacts preserved",
+      "pass_": true,
+      "detail": 2341
+    },
+    {
+      "check": "Independent raw Header timestamp",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Independent Header sequence",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Exact specified PBF identity",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "PBF size",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Independent full raw-PBF original references and incidence",
+      "pass_": true,
+      "detail": {
+        "checked_graph_nodes": 27602,
+        "checked_ordered_ways": 60,
+        "checked_raw_node_coordinates": 162
+      }
+    },
+    {
+      "check": "Every graph node branch count from independent NetworkX",
+      "pass_": true,
+      "detail": 266848
+    },
+    {
+      "check": "Every unique physical edge count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Sum degree=2E",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "No shape node admitted as junction",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Simplification all original physical edges preserved exactly once",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Simplification independent numpy lengths",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Simplification total edge length",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Original24 exact order IDs",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Pilot unique24",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400013 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400013 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400013 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400013 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400013 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400001 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400001 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400001 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400001 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300400001 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500004 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500004 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500004 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500004 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500004 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500015 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500015 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500015 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500015 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300500015 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200033 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200033 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200033 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200033 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200033 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200017 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200017 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200017 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200017 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300200017 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000012 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000012 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000012 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000012 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000012 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000020 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000020 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000020 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000020 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301000020 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200041 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200041 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200041 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200041 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200041 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200015 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200015 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200015 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200015 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301200015 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900018 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900018 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900018 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900018 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900018 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900015 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900015 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900015 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900015 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300900015 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100048 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100048 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100048 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100048 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100048 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100006 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100006 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100006 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100006 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6301100006 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600009 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600009 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600009 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600009 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600009 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600002 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600002 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600002 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600002 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300600002 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300037 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300037 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300037 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300037 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300037 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300009 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300009 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300009 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300009 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300300009 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800036 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800036 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800036 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800036 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800036 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800015 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800015 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800015 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800015 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300800015 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100010 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100010 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100010 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100010 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100010 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100024 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100024 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100024 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100024 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300100024 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700036 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700036 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700036 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700036 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700036 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700016 candidate count",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700016 density",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700016 per compatible inclusive km",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700016 identity J/A=(J/L)*(L/A)",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "6300700016 original L retained",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Physical ground truth counts remain NA",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Blocked S2 counts stay NA",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "No formal adoption",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Ordinary candidates exclude special/uncertain flags",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 48076213
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 305937176
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 320480960
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 619120477
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 622617798
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 622617973
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 632257936
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 632258073
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 632258396
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 632569873
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 637640285
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 654154684
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 655375494
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 656401466
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 656401491
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 656415995
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 660878031
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 661095280
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 661095329
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 702380002
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 771860723
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 773904542
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 965531287
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1218554171
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1304688982
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1304689264
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1414915880
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1489439361
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1491310024
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1506315987
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1664261347
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1664284327
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1667397484
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1709291595
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1709344928
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1937683056
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 1985571176
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2122270972
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2133950366
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2151432848
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2197211185
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2382915081
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2391869900
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2501592205
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2544343371
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2618215445
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2679831324
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 2747384937
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3015634266
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3144544445
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3159585109
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3165649268
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3196998928
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3353917392
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3554555628
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3624143561
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3648155378
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3744245303
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3752985317
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3783134767
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3783134829
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3787085762
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3791652096
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3792467871
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3798496802
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3800441806
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3808304722
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3824626257
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3848439172
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3848439230
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 3891600731
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4015954302
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4293292210
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4409175864
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4409176598
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4427471656
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4457178505
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4683920522
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4864974782
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4866659872
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4881832786
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 4898630516
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5011667706
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5128423916
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5128424583
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5173476057
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5328351858
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5355742981
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5358473447
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5367648306
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 5759703659
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 6654324910
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 7127014602
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 7700422469
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 7726684198
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 8401554383
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 9311645981
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 11398178385
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 12103095994
+    },
+    {
+      "check": "Independent node strictly within saved fixed village",
+      "pass_": true,
+      "detail": 12304785169
+    },
+    {
+      "check": "40322 unique Way IDs/class match",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Per-way geometry tolerance floating precision",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "456 separate road-length rows",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Road lengths match original effective and inclusive",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Original12 QA location/radius/issue exact",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "New QA max12",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "All QA centers separated300m",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "No human QA signed",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Fullcity not bypassed",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "No456 candidate shell",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "No environmental or VIF calculation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: original_env",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: original_shp",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: original_road_length",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: formal_registry",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: association_csv",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: outcome_correlation",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: outcome_fit",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: hypothesis_change",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: budget_change",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: traffic",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: vkt",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: finding_approval",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: unit63",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: git_write",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: proxy_promotion",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: latest_osm",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: download",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: download",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: pilot",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: method",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: full_city",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Negative authorization: human_approval",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "No Git stage",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Git branch/HEAD preserved",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_control.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_plots.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_qa.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call verify_unit62b.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_acquire_pbf.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_parse_pbf.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_raw_verify.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_synthetic.py",
+      "pass_": true,
+      "detail": null
+    },
+    {
+      "check": "Syntax and no model fit call unit62b_topology.py",
+      "pass_": true,
+      "detail": null
+    }
+  ],
+  "passed": 283,
+  "failed": 0,
+  "additional_full_raw_scan": {
+    "seconds": 150.95564269996248,
+    "pbf_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+    "checked_graph_nodes": 27602,
+    "checked_ordered_ways": 60,
+    "checked_raw_node_coordinates": 162,
+    "neighbor_set_mismatches": [],
+    "all_selected_node_incident_ways_scanned_nationally": true,
+    "production_helper_called": false,
+    "pass_": true
+  },
+  "protected_files": 2341,
+  "original_environment_unchanged": true,
+  "method": "Independent raw Header protobuf, national original-PBF scan, NetworkX degree, NumPy length, formulas and point-in-polygon; production reconstruction helper not called",
+  "new_accident_outcome_analysis": 0,
+  "real_accident_outcome_fits": 0
+}

@@ -1,0 +1,85 @@
+{
+  "source_urls": {
+    "BOTE-index": "https://bote.gov.taipei/cp.aspx?n=E0C93DC334AE8028",
+    "VD-static": "https://data.gov.tw/dataset/135705",
+    "VD-legacy": "https://data.taipei/dataset/detail?id=e57afe7f-3c9e-4f31-9208-eed859a92600",
+    "TDX-history": "https://tdx.transportdata.tw/api-service/swagger/historical/4b4708cc-ab49-4037-a896-e24544d51609",
+    "TDX-current": "https://data.gov.tw/dataset/166031",
+    "Road-speed": "https://data.taipei/dataset/detail?id=b5aaf33a-a6dc-4836-bce6-09986241fe11",
+    "Travel-time": "https://its.taipei.gov.tw/Help/cht/Help/Help.htm",
+    "Restricted-107": "https://data.taipei/dataset/detail?id=f1e4f064-8163-4418-809d-d59d5686b373"
+  },
+  "historical_station_samples": [
+    {
+      "year": 2024,
+      "source_index": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/survey_road_113.pdf",
+      "relative_link": "PDF/A001-113.pdf",
+      "url": "https://online.bote.gov.taipei/botedata/%E4%BA%A4%E9%80%9A%E6%B5%81%E9%87%8F/113%E5%B9%B4%E5%BA%A6/PDF/A001-113.pdf",
+      "sampling": "First listed road station A001 each year; fixed before reading any station results",
+      "access_date": "2026-12-01",
+      "status": "Historical station content read",
+      "file": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/station_A001_2024.pdf",
+      "bytes": 71200,
+      "sha256": "625c2e76482766f7f9c94da6c3d0f64afc4a16df31580fe06e5994b36acb85a7",
+      "pages": 2
+    },
+    {
+      "year": 2025,
+      "source_index": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/survey_road_114.pdf",
+      "relative_link": "PDF/A001-114.pdf",
+      "url": "https://online.bote.gov.taipei/botedata/%E4%BA%A4%E9%80%9A%E6%B5%81%E9%87%8F/114%E5%B9%B4%E5%BA%A6/PDF/A001-114.pdf",
+      "sampling": "First listed road station A001 each year; fixed before reading any station results",
+      "access_date": "2026-12-01",
+      "status": "Historical station content read",
+      "file": "finding/assets/taipei_road_network_traffic_exposure_feasibility/official_evidence/station_A001_2025.pdf",
+      "bytes": 71451,
+      "sha256": "a2d9e38849ffdee9611e62b4c1cf31fd38a15a11e4a48c7ef547ad63bc4844ae",
+      "pages": 2
+    }
+  ],
+  "station_scope": "OnlyA001 inspected per year; road index23 each year. Relative PDF links reconstructed using URL resolution, not guessed filename patterns.",
+  "XML": {
+    "source_UpdateTime": "2026-11-11T00:00:00.000+08:00",
+    "LinkVersion": "25.12.1",
+    "UpdateInterval_header_raw": "60",
+    "static_devices": 726,
+    "unique_interior_devices": 725,
+    "outside_or_hole_devices": 1,
+    "boundary_or_overlap_devices": 0,
+    "current_equipment_villages": 247,
+    "current_equipment_village_share_percent": 54.166666666666664,
+    "historical_qualified_traffic_village_coverage": null,
+    "historical_road_length_coverage": null,
+    "note": "Current2026 equipment point coverage only, not historical service-segment / traffic exposure coverage",
+    "dynamic_ExchangeTime_literal": "2024/11/14T16:46:02",
+    "dynamic_device_records": 724,
+    "dynamic_unique_devices": 724,
+    "dynamic_TimeInterval_raw": [
+      "5"
+    ],
+    "dynamic_lane_fields": [
+      "AvgOccupancy",
+      "AvgSpeed",
+      "LaneNO",
+      "Lvolume",
+      "Mvolume",
+      "Svolume",
+      "Volume"
+    ],
+    "dynamic_unit_status": "Legacy XML field units not confirmed from metadata alone; TimeInterval value5 not silently interpreted as minutes",
+    "dynamic_static_ID_overlap": 594,
+    "dynamic_static_temporal_join": "Not performed:2024 single-response time versus2026 static source",
+    "static_empty_start_end_rows": 726,
+    "accuracy_estimated": false
+  },
+  "web_access_limitations": [
+    "Browser cannot render XML / online.bote PDFs; bounded public document reads succeeded after authorization evidence supplied",
+    "TDX live Swagger/pricing JS shell; official search-visible summary, no authenticated request"
+  ],
+  "network_review": "Initial escalation rejected because request context was mistaken for prior heatmap; current attachment lines38/47/69 explicitly verified, same bounded request then approved; no workaround/security changes",
+  "bulk_history_downloads": 0,
+  "accounts_created": 0,
+  "applications_submitted": 0,
+  "private_credentials_used": 0,
+  "verified_traffic_level": "T2 limited observed station surveys; device snapshot separatelyT1; T3/T4 not qualified"
+}

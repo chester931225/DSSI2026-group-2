@@ -1,0 +1,31 @@
+{
+  "frozen_before_actual_pilot": true,
+  "cases": [
+    "straight",
+    "curve",
+    "T3",
+    "cross4",
+    "five5",
+    "parallel",
+    "geometry_same_xy_distinct_ids",
+    "bridge_no_shared_id",
+    "tunnel_no_shared_id",
+    "bridge_end_shared_connectivity",
+    "bidirectional_not_double",
+    "split_way_degree2",
+    "divided_same_entity",
+    "nearby_independent",
+    "roundabout",
+    "ramp",
+    "cross_village_no_cut",
+    "shared_boundary_fraction",
+    "missing_reference",
+    "contradictory_height",
+    "diameter_chain_limit",
+    "disconnected_no_virtual_connection",
+    "duplicate_branch",
+    "closed_loop_retained"
+  ],
+  "expected": "Explicit assertions in preserved source; failure retained, not threshold-tuned",
+  "source_sha256": "62a8111b41c741d3ff719ef118b7c55adf7952e070c8a59f5e01f8280ded53e2"
+}

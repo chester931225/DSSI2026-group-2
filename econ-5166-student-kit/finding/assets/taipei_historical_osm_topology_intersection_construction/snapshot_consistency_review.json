@@ -1,0 +1,40 @@
+{
+  "status": "Exact snapshot verified",
+  "original_shp_timestamp": "2025-01-01T21:21:00Z",
+  "pbf_timestamp": "2025-01-01T21:21:00Z",
+  "original_prj": "EPSG4326",
+  "working_crs": "EPSG3826",
+  "evidence": "Raw ZIP README vs actual PBF replication header plus original way IDs/classes/geometry; download date not snapshot",
+  "shp_unique_way_ids": 40322,
+  "pbf_regional_way_ids": 40322,
+  "matched_unique_way_ids": 40322,
+  "matched_class_agreements": 40322,
+  "length_absolute_difference_statistics": {
+    "effective_difference_m": {
+      "mean": 2.3864263391914663e-12,
+      "median": 9.094947017729282e-13,
+      "P95": 1.0913936421275139e-11,
+      "max": 5.093170329928398e-11
+    },
+    "inclusive_difference_m": {
+      "mean": 2.27897233248529e-12,
+      "median": 9.094947017729282e-13,
+      "P95": 7.275957614183426e-12,
+      "max": 5.820766091346741e-11
+    },
+    "effective_relative_difference": {
+      "mean": 2.2984188534987254e-16,
+      "median": 1.700501100909535e-16,
+      "P95": 6.779903141422339e-16,
+      "max": 1.877283003737316e-15
+    },
+    "inclusive_relative_difference": {
+      "mean": 2.206699509758874e-16,
+      "median": 1.7000592454267758e-16,
+      "P95": 6.60507979366703e-16,
+      "max": 1.6895547033636149e-15
+    }
+  },
+  "flagged_villages": [],
+  "original_data_modified": false
+}

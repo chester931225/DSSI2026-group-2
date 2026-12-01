@@ -1,0 +1,12 @@
+{
+  "geometry_vertex": "Ordinary shape point: not a junction",
+  "dead_end": "one physical branch",
+  "degree_2": "road continuation or artificial segmentation, not junction",
+  "topological_junction": ">=3 distinct physical branches connected by original shared OSM node IDs",
+  "at_grade": "verified passable same-level shared-node connection; geometry alone insufficient",
+  "grade_separated": "different heights with no shared topology; excluded",
+  "complex": "multiple connected junction nodes of same physical entity; real INT-S2 blocked",
+  "roundabout": "separate named physical roundabout entity; junction tag missing in actual source",
+  "merge_diverge": "separate ramp type, not automatically ordinary at-grade T junction",
+  "proxy": "Exact geometric crossing with >=3 distinct outgoing geometric rays, all labelled uncertain; no snap/interpolation. Exclude conflicting layer/bridge/tunnel signatures conservatively, but do not infer passage from equal signatures."
+}

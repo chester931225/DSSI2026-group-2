@@ -1,0 +1,154 @@
+{
+  "cases": [
+    {
+      "case": "single straight line",
+      "actual": 0,
+      "expected": 0,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "ordinary shape / split node",
+      "actual": 0,
+      "expected": 0,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "3-branch junction",
+      "actual": 3,
+      "expected": 3,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "4-branch junction",
+      "actual": 4,
+      "expected": 4,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "5-branch junction",
+      "actual": 5,
+      "expected": 5,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "parallel roads",
+      "actual": 0,
+      "expected": 0,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "bridge without shared node",
+      "actual": 0,
+      "expected": 0,
+      "pass": true,
+      "qualification": "Crossing coordinates do not create graph edge"
+    },
+    {
+      "case": "tunnel without shared node",
+      "actual": 0,
+      "expected": 0,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "bidirectional edges deduplicated",
+      "actual": 3,
+      "expected": 3,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "village cutting not applied",
+      "actual": 0,
+      "expected": 0,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "shared boundary equal weights sum",
+      "actual": 1.0,
+      "expected": 1.0,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "complex raw versus consolidated10",
+      "actual": 1,
+      "expected": 1,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "complex consolidated20",
+      "actual": 1,
+      "expected": 1,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "near independent junctions not merged",
+      "actual": 2,
+      "expected": 2,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "roundabout ordinary ring nodes",
+      "actual": 0,
+      "expected": 0,
+      "pass": true,
+      "qualification": "Roundabout requires entity recognition; ring vertices are not separate ordinary junctions"
+    },
+    {
+      "case": "ramp merge distinct three branches",
+      "actual": 3,
+      "expected": 3,
+      "pass": true,
+      "qualification": "Tagged merge/diverge separate from ordinary at-grade junction"
+    },
+    {
+      "case": "zero road length per-km missing",
+      "actual": null,
+      "expected": null,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "positive area measured zero count",
+      "actual": 0.0,
+      "expected": 0.0,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "missing topology returns unknown",
+      "actual": null,
+      "expected": null,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "complete diameter prevents transitive10",
+      "actual": 3,
+      "expected": 3,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    },
+    {
+      "case": "grade prevents consolidation",
+      "actual": 2,
+      "expected": 2,
+      "pass": true,
+      "qualification": "Artificial rule test, not OSM field accuracy"
+    }
+  ],
+  "all_pass": true,
+  "accuracy_estimated": false,
+  "real_INT_S1_INT_S2_implemented": false
+}

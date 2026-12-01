@@ -1,0 +1,11 @@
+﻿source,qualified_historical_village_coverage,qualified_road_length_coverage,verified_status,limitation
+BOTE-index,__MISSING__,__MISSING__,Official documentation verified,Directory existence is not all station content or city coverage; intersection/roundabout files not all probed
+SURVEY-2024,__MISSING__,__MISSING__,Historical data confirmed accessible,"One weekday each year, six observation hours plus overlapping peak rows; not ADT/AADT/full T5/night/seasonal; not all23 station data verified"
+SURVEY-2025,__MISSING__,__MISSING__,Historical data confirmed accessible,"One weekday each year, six observation hours plus overlapping peak rows; not ADT/AADT/full T5/night/seasonal; not all23 station data verified"
+VD-static,__MISSING__,__MISSING__,Official documentation verified,2026 snapshot; device locations do not prove represented segment length or historical operation
+VD-legacy,__MISSING__,__MISSING__,Historical data mentioned but not verified,Stale legacy response on query day; neither live2026 nor continuous2024 archive; never pair with2026 locations to infer historical coverage
+TDX-history,__MISSING__,__MISSING__,Historical data mentioned but not verified,"Search-visible official Swagger description verified, live page JS shell. History service is not proof of city/date completeness. No inferred free academic entitlement."
+TDX-current,__MISSING__,__MISSING__,Access unavailable,"Official page explicitly says dataset removed. Listed provider地政司, not proof of currentTDX/Taipei feed availability"
+Road-speed,__MISSING__,__MISSING__,Current feed only,Road performance is not volume exposure; exact history and actual intervals unverified
+Travel-time,__MISSING__,__MISSING__,Official documentation verified,Travel time/speed alone cannot determine vehicle counts or VKT
+Restricted-107,__MISSING__,__MISSING__,Application required,Catalogue is2018 and limited viewing; cannot substitute for new years

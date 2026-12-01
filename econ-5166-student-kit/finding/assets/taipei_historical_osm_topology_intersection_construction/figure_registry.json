@@ -1,0 +1,102 @@
+{
+  "figures": [
+    {
+      "file": "01-source-structure.png",
+      "caption": "同快照：SHP 與 PBF 保存的證據不同；拓樸連接證據改善，不等於取得官方實體路口真值。",
+      "artificial": false
+    },
+    {
+      "file": "02-road-length.png",
+      "caption": "456里道路長度相容比較；沒有替換原正式道路變數。",
+      "artificial": false
+    },
+    {
+      "file": "03-simplification-concept.png",
+      "caption": "人工示意，非臺北估計值；真實簡化節點／路段／長度另列核對表。",
+      "artificial": true
+    },
+    {
+      "file": "04-node-branch.png",
+      "caption": "人工 Node–Way 示意：實體分支與 directed degree 不同；人工規則測試不是路口辨識 accuracy。",
+      "artificial": true
+    },
+    {
+      "file": "05-grade-policy.png",
+      "caption": "平面／立體：共享連接與高度標籤共同判讀；主計數稱 INT-S1 拓樸交會節點候選，不稱確認實體路口。",
+      "artificial": false
+    },
+    {
+      "file": "06-frozen-pilot.png",
+      "caption": "24里ID保持；沒有使用事故、分群或新路口數重新選樣。",
+      "artificial": false
+    },
+    {
+      "file": "07-pilot-comparison.png",
+      "caption": "完整24里GEO-P1與INT-S1比較；不把方法一致率稱為辨識準確率。",
+      "artificial": false
+    },
+    {
+      "file": "08-geometry-topology.png",
+      "caption": "原303高度衝突及2013幾何位置完整比較；0.10m只比表示位置，非拓樸推斷容差。",
+      "artificial": false
+    },
+    {
+      "file": "09-consolidation-gate.png",
+      "caption": "INT-S2-D10／D20：距離不是實體路口識別；不產生「零次合併＝已成功 INT-S2」的假結果。",
+      "artificial": false
+    },
+    {
+      "file": "10-qa-01.png",
+      "caption": "真實歷史 OSM QA 第1頁；中心／範圍可追溯，非地面真值；必要人工簽核尚未完成。",
+      "artificial": true
+    },
+    {
+      "file": "10-qa-02.png",
+      "caption": "真實歷史 OSM QA 第2頁；中心／範圍可追溯，非地面真值；必要人工簽核尚未完成。",
+      "artificial": true
+    },
+    {
+      "file": "10-qa-03.png",
+      "caption": "真實歷史 OSM QA 第3頁；中心／範圍可追溯，非地面真值；必要人工簽核尚未完成。",
+      "artificial": true
+    },
+    {
+      "file": "10-qa-04.png",
+      "caption": "真實歷史 OSM QA 第4頁；中心／範圍可追溯，非地面真值；必要人工簽核尚未完成。",
+      "artificial": true
+    },
+    {
+      "file": "10-qa-05.png",
+      "caption": "真實歷史 OSM QA 第5頁；中心／範圍可追溯，非地面真值；必要人工簽核尚未完成。",
+      "artificial": true
+    },
+    {
+      "file": "10-qa-06.png",
+      "caption": "真實歷史 OSM QA 第6頁；中心／範圍可追溯，非地面真值；必要人工簽核尚未完成。",
+      "artificial": true
+    },
+    {
+      "file": "11-pilot-types.png",
+      "caption": "各Pilot完整分層；同一圓環的入口節點不冒充多個普通實體路口。",
+      "artificial": false
+    },
+    {
+      "file": "12-boundary-policy.png",
+      "caption": "人工共界示意：整數內部計數與分配權重不同；人工政策驗證，不宣稱已完成全456里路口特徵。",
+      "artificial": true
+    },
+    {
+      "file": "13-adoption.png",
+      "caption": "本輪採用判定：拓樸問題改善，實體路口仍需審查；原171模型、6H及正式Registry保持；車流／VKT暫緩；不自動進6.3。",
+      "artificial": false
+    },
+    {
+      "file": "14-real-simplification.png",
+      "caption": "真實PBF局部簡化前後；道路座標不簡化、不吸附，保留class／grade變更點。",
+      "artificial": false
+    }
+  ],
+  "fullcity_maps_not_executed": "StatusB human gate; no456 shell",
+  "environment_figures_not_executed": "No qualified fullcity feature table",
+  "new_outcome_scatter_correlation_regression_figures": 0
+}

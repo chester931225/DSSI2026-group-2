@@ -1,0 +1,34 @@
+{
+  "source_UpdateTime": "2026-11-11T00:00:00.000+08:00",
+  "LinkVersion": "25.12.1",
+  "UpdateInterval_header_raw": "60",
+  "static_devices": 726,
+  "unique_interior_devices": 725,
+  "outside_or_hole_devices": 1,
+  "boundary_or_overlap_devices": 0,
+  "current_equipment_villages": 247,
+  "current_equipment_village_share_percent": 54.166666666666664,
+  "historical_qualified_traffic_village_coverage": null,
+  "historical_road_length_coverage": null,
+  "note": "Current2026 equipment point coverage only, not historical service-segment / traffic exposure coverage",
+  "dynamic_ExchangeTime_literal": "2024/11/14T16:46:02",
+  "dynamic_device_records": 724,
+  "dynamic_unique_devices": 724,
+  "dynamic_TimeInterval_raw": [
+    "5"
+  ],
+  "dynamic_lane_fields": [
+    "AvgOccupancy",
+    "AvgSpeed",
+    "LaneNO",
+    "Lvolume",
+    "Mvolume",
+    "Svolume",
+    "Volume"
+  ],
+  "dynamic_unit_status": "Legacy XML field units not confirmed from metadata alone; TimeInterval value5 not silently interpreted as minutes",
+  "dynamic_static_ID_overlap": 594,
+  "dynamic_static_temporal_join": "Not performed:2024 single-response time versus2026 static source",
+  "static_empty_start_end_rows": 726,
+  "accuracy_estimated": false
+}

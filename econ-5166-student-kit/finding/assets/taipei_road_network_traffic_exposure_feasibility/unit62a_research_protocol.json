@@ -1,0 +1,19 @@
+{
+  "pilot_rule": "Each district minimum and maximum original osm_road_density; stable tie-break village_id ascending. If identical min/max select next unused ID, record fallback. No accident or cluster column read.",
+  "max_pilot_villages": 24,
+  "geometry_method": "GEO-P1",
+  "intersection_pair_scope": "Original full line features within city+2km bbox; pair computation limited to pilot union+100m; identify crossings before village assignment",
+  "coordinate_key": "exact float64 x,y; no rounding / snapping; near-coincident locations remain separate",
+  "branch_definition": "Unique outgoing unit rays at exact cross coordinate; round normalized direction to 8 decimals for numerical ray equality only, not coordinate merging. >=3; original node identity unknown.",
+  "grade_policy": "Pair excluded if any layer/bridge/tunnel signature differs; endpoints with inconsistent signatures remain excluded/uncertain; this can miss real bridge transitions. All remaining points still uncertain.",
+  "consolidation": "Real INT-S1 and INT-S2 Blocked. Only synthetic same-entity + connected + same-grade + complete diameter <=10/20m consolidation; no real-data distance-only merge.",
+  "boundary_policy": "All456 original polygons query within and covered_by; unique within=covered_by same sole ID primary, else boundary / overlap / unmatched. Boundary-only equal shares among actual covering polygons supplemental; overlaps never forced to one ID. City boundary distance <=1e-7m numerical flag, not assignment tolerance.",
+  "network_extent": "No village cutting before intersection discovery. 2km regional bbox feature selection; pilot roads may extend beyond; crossingpoints near regional boundary flagged; full local road completeness unverified.",
+  "source_inputs": {
+    "data/processed/taipei_dataset_b3.csv": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+    "data/processed/taipei_village_base.csv": "db0a225df3568ddb2a47eab1e1d28843e1594dec37956c57eea926e444968209",
+    "data/code/unit26_transportation_support.py": "dcdbeb261cec78d6eb3d967755da79607d25186671dea3988d61696db7f6c557"
+  },
+  "candidate_formal_adoption": false,
+  "parameter_selection_uses_accidents": false
+}

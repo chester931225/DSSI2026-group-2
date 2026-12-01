@@ -1,0 +1,1441 @@
+Unit 6.2A — Road Network & Traffic Exposure Enhancement Feasibility
+1. Research Context
+本研究已正式採用 Research Framework Revision 3.0 — Option F+。
+
+研究題目：
+
+都市空間異質性與交通事故型態之關聯：以臺北市行政里為例。
+
+Urban Spatial Heterogeneity and Traffic Accident Patterns: A Village-Level Analysis of Taipei City.
+
+目前研究範圍為臺北市456個固定行政里、2024–2025年共44,212件觀測交通事故。
+
+Chapter 0–5 已完成學生驗收，Unit 6.1 已完成正式學生驗收及統計研究契約核准，Unit 6.2 已完成本地技術交付，等待最終學生驗收。
+
+Unit 6.2 發現以下重要道路環境關聯：
+Research pair	Pearson	Spearman	Within-district Pearson
+道路密度 × 路口事故比例	0.404637	0.332971	0.448831
+道路密度 × 事故數量	0.128316	0.196293	0.049561
+主要道路比例 × 路口事故比例	−0.139794	−0.160293	−0.191483
+主要道路比例 × 追撞事故比例	0.288066	0.332298	0.254962
+主要道路比例 × 事故總數	0.416254	0.415430	0.385122
+道路密度 × 事故空間密度	0.711695	0.757379	依原正式結果
+
+上述結果顯示，道路密度與主要道路比例可能衡量不同的都市道路結構。
+
+然而，目前研究缺乏：
+- 實際道路交會頻繁程度。
+- 完整路口數量及密度。
+- 交通流量。
+- 交通暴露量。
+- 車輛行駛公里數（VKT）。
+- 各時段道路使用程度。
+因此，新增 Unit 6.2A，評估是否能在有限研究成本下補充上述資料。
+
+本單元為 Unit 6.2 完成後提出的探索性延伸研究，不得宣稱新增變數為研究開始前已預先設定的核心變數。
+
+2. Student Authorization and Research Scope
+本人主動送出本 Prompt，授權執行 Unit 6.2A。
+2.1 Authorized
+本單元允許：
+1. 核對既有 OSM 道路資料、原始檔案、圖資版本及拓樸資訊。
+2. 評估既有資料能否辨識道路交叉口。
+3. 建立有限的人工路口拓樸測試。
+4. 使用既有道路資料進行候選路口辨識。
+5. 建立有限行政里路口試算及品質驗證。
+6. 在技術資格通過時，建立全456里隔離式候選統計資料。
+7. 調查臺北市官方交通流量、車輛偵測器及 TDX 歷史資料來源。
+8. 評估2024–2025年車流資料的可取得性、空間涵蓋率、時間涵蓋率、資料權利及建置成本。
+9. 建立路口及交通暴露候選變數清冊。
+10. 提出後續正式資料建置與研究設計建議。
+2.2 Not Authorized
+本單元禁止：
+- 修改原 Dataset A、B、C。
+- 修改原 Association Pooled／Annual 資料。
+- 將候選變數直接加入正式 Feature Registry。
+- 修改原六組核心假說。
+- 修改原11項主要統計比較。
+- 修改 REG-S3 主要規格。
+- 擬合任何真實事故 Outcome 迴歸模型。
+- 計算新增道路變數與事故 Outcome 的相關係數。
+- 依事故結果選擇路口辨識參數。
+- 重新進行分群。
+- 大規模下載新的 OSM 或車流資料。
+- 申請資料、建立外部帳號、購買資料或使用付費 API。
+- 安裝新套件或修改既有 Python 環境。
+- 執行 Unit 6.3–6.5。
+- 自行核准新的 Research Finding。
+- 執行任何 Git 寫入。
+外部官方公開網頁、資料目錄、文件及 API 規格調查屬本次授權範圍，但不包含自動大量下載、使用私人憑證或實際提交資料申請。
+
+若外部網路無法存取，據實記錄，不得變更安全設定或假設已取得資料。
+
+本次授權不自動代表 Unit 6.2 最終驗收。
+
+3. Execution Environment
+沿用目前專案：
+- Repository：DSSI2026-group-2。
+- Working package：econ-5166-student-kit/。
+- Python：既有 .venv/Scripts/python.exe。
+- Jupyter kernel：DSSI Urban Crash。
+- Kernel ID：dssi-urban-crash。
+Primary Owner：詹明翰（DA）。
+
+Collaborator：謝子詮（DE）。
+
+Reviewer：曾翊涵（PM）。
+
+共同作者：詹明翰、謝子詮、曾翊涵。
+
+執行前閱讀：
+- AGENTS.md
+- PROJECT.md
+- FINDING-RULES.md
+- README.md
+- stat-analysis skill
+- data-preparation skill
+- data-processing skill
+- maintain-project-context skill
+- 其他實際存在且適用的 GIS／資料工程 skills
+- templates/finding/template-stat-analysis.ipynb
+教師正式規範優先於本 Prompt 的建議交付格式。
+
+不得將預定角色分工冒充已確認的個別人工貢獻。
+
+4. Stage 1 — Preflight and Historical Protection
+Task 1 — Workspace Preflight
+使用 Git 唯讀操作確認：
+- Current branch。
+- HEAD。
+- Cached origin/main。
+- Working tree。
+- Staged files。
+- Untracked files。
+Unit 6.2 報告中的歷史 HEAD：
+
+07a7a92ebf24bfbb436101f5ff8ce08cc37cde63
+
+若學生已自行提交前序成果，應建立新的合法 baseline，不得強制恢復至歷史 HEAD。
+Task 2 — Historical Artifact Protection
+完整保護：
+- 所有 raw 資料。
+- Chapter 0–5 成果。
+- Unit 6.1 成果。
+- Unit 6.2 成果。
+- 原始及正式分析資料。
+- Finding 01–07。
+- E62-A 至 E62-D 候選發現。
+- 原統計 Protocol、Registry、Manifest 及 Checkpoint。
+- 原 OSM 道路資料及處理程式。
+重要固定資料：
+
+data/processed/association/taipei_association_pooled.csv
+
+Expected SHA-256：
+
+83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17
+
+data/processed/association/taipei_association_annual.csv
+
+Expected SHA-256：
+
+8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a
+
+Chapter 6 Approved Protocol SHA-256：
+
+0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf
+
+Unit 6.2 Delivery Manifest SHA-256：
+
+4ee7cda79ee199b2759c5cbd07c1a1ff770c2f78ee0d3c3c4a80e2d820d83ad5
+
+本單元不得覆寫以上檔案。
+Task 3 — Separate Feasibility Workspace
+新增獨立候選成果目錄：
+
+finding/assets/taipei_road_network_traffic_exposure_feasibility/
+
+如需新增試算資料、方法程式或暫存產出，必須與正式研究資料隔離。
+
+不得因候選欄位可以計算，就將其自動加入正式分析資料。
+
+5. Stage 2 — Existing Road Network Audit
+Task 4 — Original Road Data Inventory
+確認目前 Repository 中實際存在的道路資料。
+
+原道路圖資為：
+- OpenStreetMap。
+- Geofabrik 固定快照。
+- Snapshot：2025-01-01T21:21:00Z。
+- 原投影座標系統：EPSG:3826。
+不得假設原始 .osm.pbf 一定仍然存在。
+
+建立資料清冊，確認：
+Item	Required information
+File path	實際檔案路徑
+File format	PBF、SHP、GeoPackage、GeoJSON 或其他
+Snapshot date	實際資料時間
+SHA-256	檔案指紋
+Geometry type	Point、LineString、MultiLineString
+OSM node ID	是否保留
+OSM way ID	是否保留
+Highway classification	是否保留
+Bridge／Tunnel／Layer	是否保留
+Junction tag	是否保留
+Oneway information	是否保留
+Access restrictions	是否保留
+Topological connectivity	能否可靠重建
+Spatial extent	是否包含市界外緩衝區
+Data rights	原授權及使用限制
+
+特別區分：
+- 原始 OSM 拓樸資料。
+- 轉換後的道路線段資料。
+- 已經過幾何聯集的道路長度計算資料。
+原道路長度成果不一定足以直接重建道路拓樸。
+Task 5 — Original Road Variable Definitions
+核對原正式研究變數。
+
+道路密度：
+\[
+RD_i=\frac{L_i}{A_i}
+\]
+
+主要道路比例：
+\[
+MR_i=\frac{L_i^{major}}{L_i}
+\]
+
+原主要道路包含六項 OSM 類別：
+OSM tag	Road type
+motorway	高速公路
+motorway_link	高速公路連接道
+trunk	重要幹線道路
+trunk_link	重要幹線連接道
+primary	主要幹道
+primary_link	主要幹道連接道
+
+原機動車道路候選範圍，以既有 Feature Registry 及處理程式為準。
+
+不得擅自：
+- 將所有 OSM highway 類別都納入。
+- 將 secondary 提升為主要道路。
+- 修改原主要道路分類。
+- 將道路面積或車道數當成道路線段長度。
+確認原道路長度計算採用的幾何聯集及共同里界線段扣除政策。
+
+路口候選分析須另外考慮邊界路口，不得直接套用道路長度的里界扣除政策而遺漏有效路口。
+Task 6 — Existing Software Capability
+檢查既有環境中實際可用的：
+- GeoPandas。
+- Shapely。
+- NetworkX。
+- SciPy。
+- OSMnx。
+- Pyrosm。
+- osmium 或其他 PBF 讀取工具。
+- 其他既有 GIS 或拓樸分析工具。
+以上為候選工具，不代表已安裝。
+
+若 OSMnx、Pyrosm 等工具未安裝，不得自行安裝。
+
+優先評估既有套件能否完成可靠分析。
+
+不得將單純 Shapely 幾何交點計算冒充完整道路網絡拓樸分析。
+Task 7 — Road Topology Feasibility Gate
+依原資料可用性，判定以下三級資格：
+Level	Definition	Authorized next action
+A	原始道路節點、路段及連接資訊足夠	可建立拓樸式候選路口
+B	只有道路線段及部分拓樸屬性	僅可建立受限代理方法及有限試算
+C	已失去關鍵拓樸及道路連接資訊	不進行全市路口建置
+
+若為 Level B，必須說明可辨識與不可辨識的情況，不得直接宣稱已取得實際路口數量。
+
+若為 Level C，保留資料缺口、所需資料規格及未來建置方案，繼續完成車流資料可行性評估。
+
+不得因希望產出完整456里資料而降低資格門檻。
+
+6. Stage 3 — Intersection Definition and Topological Construction
+本 Stage 須優先處理道路交會的定義，而非先計算數量。
+Task 8 — Candidate Intersection Definition
+建立 intersection_definition_registry.json。
+
+至少區分：
+Concept	Definition
+Geometry vertex	描述道路形狀的普通節點
+Dead-end node	道路終點
+Degree-2 node	一般道路延續或分段節點
+Topological junction	具有多個有效道路分支的連接節點
+At-grade intersection	道路於同一平面形成可通行的交會
+Grade-separated crossing	高架、地下道等不同高度交叉
+Complex intersection	多個拓樸節點對應同一實體路口
+Roundabout	圓環式交會
+Merge／diverge	匯入、分流等道路連接
+
+主要候選路口應以道路實際連接關係及有效道路分支為基礎。
+
+建議候選定義：
+
+在符合原研究道路資格的網絡中，具有至少三個有效實體道路分支的連接節點，經必要的拓樸簡化與複雜路口整合後形成的候選道路交會位置。
+
+不得將以下情況直接計為獨立路口：
+- 道路曲線上的普通節點。
+- 路段資料被人工切割形成的節點。
+- 未相互連接的高架與平面道路。
+- 單一雙向道路被表示成兩條有向 edge。
+- 同一實體路口內的重複節點。
+- 單純因道路穿越行政里邊界而形成的切割節點。
+Node degree 須依實體道路分支計算，不得直接將有向 graph 的 in-degree 加 out-degree 當成路口岔數。
+Task 9 — At-grade and Grade-separated Crossings
+建立道路平面交會與立體交叉辨識政策。
+
+優先使用：
+- OSM 原始 node connectivity。
+- Bridge tag。
+- Tunnel tag。
+- Layer tag。
+- 道路類別。
+- 其他實際存在的拓樸資訊。
+重要原則：
+
+道路幾何上相交，不代表兩條道路可以互相連通。
+
+若兩條道路沒有共享拓樸節點，不得僅因幾何相交而認定為平面路口。
+
+若只有幾何線資料，且缺乏足夠高度及連接資訊，將交點標示為：
+
+geometric_crossing_candidate
+
+不得標示為已確認路口。
+Task 10 — Complex Intersection Consolidation
+評估以下情況：
+- 分隔島道路。
+- 雙向分離道路。
+- 多車道交會。
+- 圓環。
+- 大型路口。
+- 匝道匯入及分流。
+- 鄰近但不同的獨立路口。
+可建立兩種候選規格：
+INT-S1 — Topological Junction Count
+依實際道路拓樸節點辨識，尚未整合複雜路口。
+
+優點為較容易追溯原始 node ID。
+
+限制為可能將一個複雜實體路口計算為多個節點。
+INT-S2 — Consolidated Intersection Count
+在拓樸資格足夠的前提下，整合屬於同一實體路口的鄰近連接節點。
+
+整合必須同時考量：
+- 空間距離。
+- 實際網絡連接。
+- 道路分支。
+- Grade separation。
+- 匝道及圓環結構。
+不能僅依歐氏距離將所有鄰近節點合併。
+
+可使用10公尺及20公尺作為有限幾何整合敏感度候選，但必須明確記錄其距離定義、合併規則及是否可能因傳遞式合併而造成過度整合。
+
+若既有資料或工具不足以正確實作，保留 INT-S1 或將 INT-S2 標記 Blocked。
+
+本次不進行大規模路口合併參數搜尋。
+
+不得使用事故位置、事故比例或交通事故相關係數選擇路口辨識參數。
+Task 11 — Intersection Type Classification
+在路口拓樸與整合資格通過後，可有條件建立：
+- Three-leg intersection。
+- Four-leg intersection。
+- Five-or-more-leg intersection。
+- Roundabout。
+- Ramp merge／diverge。
+- Uncertain intersection type。
+圓環及匝道的研究角色須另外說明，不自動當成普通平面三岔或四岔路口。
+
+若無法可靠區分類型，保留路口總數及基本密度候選，不強制產生細分類別。
+
+7. Stage 4 — Spatial Assignment and Candidate Variables
+Task 12 — Spatial Assignment to Villages
+沿用原456個固定行政里及 EPSG:3826。
+
+原則上應先在完整可用道路網絡中辨識路口，再進行行政里空間配對。
+
+不得先將道路切割至各里，之後直接依切割後的節點 degree 判斷路口。
+
+因為這可能造成邊界路口被誤判為終點或道路延續節點。
+
+至少區分：
+- 唯一位於某里內部的路口。
+- 位於兩個以上行政里共同邊界的路口。
+- 無法唯一配對的路口。
+- 臺北市市界路口。
+- 因原資料範圍不足而可能缺少道路分支的路口。
+主要候選規格可先使用唯一里內配對。
+
+另建立邊界路口的有限補充試算，例如在實際相鄰行政里間等比例分配權重。
+
+不得將同一邊界路口完整計入每個相鄰行政里後，再宣稱行政里總和等於全市唯一實體路口數。
+
+明確區分：
+- 整數路口計數。
+- 邊界分配後的加權路口數。
+- 全市唯一候選路口數。
+保留全部原行政里幾何限制，不自行修復或更換行政里界。
+Task 13 — Main Candidate Variables
+優先建立以下三項候選變數。
+Candidate 1 — Intersection Count
+建議欄位：
+
+osm_intersection_count_candidate
+\[
+J_i=\text{行政里內符合資格的候選路口數}
+\]
+
+單位：處。
+
+研究意義：行政里內的道路交會總量。
+Candidate 2 — Intersection Density
+建議欄位：
+
+osm_intersection_density_candidate
+\[
+ID_i=\frac{J_i}{A_i}
+\]
+
+單位：處/km²。
+
+研究意義：單位地理面積的道路交會密集程度。
+Candidate 3 — Intersections per Road Kilometer
+建議欄位：
+
+osm_intersections_per_road_km_candidate
+\[
+IR_i=\frac{J_i}{L_i}
+\]
+
+單位：處/km。
+
+研究意義：單位道路長度對應的道路交會頻繁程度。
+
+其中道路長度應優先與路口候選網絡的道路篩選及空間範圍相容。
+
+若使用原道路長度分母，但路口候選保留原先排除的里界道路，必須揭露口徑差異，並將其列為資料品質限制或建立相容口徑的候選分母。
+
+不得修改原正式道路長度資料。
+Task 14 — Supplementary Candidate Variables
+僅在路口類型及拓樸資格足夠時，建立：
+Candidate variable	Formula
+Three-leg intersection ratio	三岔路口數／有效路口數
+Four-leg intersection ratio	四岔路口數／有效路口數
+Multi-leg intersection ratio	五岔以上路口數／有效路口數
+Mean topological street segment length	相容道路長度／有效拓樸路段數
+Roundabout count	有效圓環數
+Complex intersection share	整合式複雜路口數／有效路口數
+
+原有全部正式研究變數不受影響。
+
+這些欄位只屬候選資料，不進入正式 Dataset B。
+Task 15 — Mathematical Dependence and Future Model Implications
+特別核對：
+\[
+ID_i=IR_i\times RD_i
+\]
+
+此恆等式僅在路口數、道路長度及面積採用相同口徑時成立。
+
+其推導如下：
+\[
+\frac{J_i}{A_i}
+=
+\frac{J_i}{L_i}
+\times
+\frac{L_i}{A_i}
+\]
+
+因此：
+- 道路密度。
+- 路口密度。
+- 單位道路長度路口數。
+三項並非完全獨立的道路環境資訊。
+
+若全部為正，取對數後存在精確線性關係：
+\[
+\log(ID_i)=\log(IR_i)+\log(RD_i)
+\]
+
+未來不得不加區分地將三項指標全部納入同一對數模型。
+
+本單元可以進行環境變數彼此間的描述性相關與共線性診斷，但不得計算候選路口指標與事故 Outcome 的關聯。
+
+另說明路口密度與事故空間密度仍可能具有共同面積分母問題。
+
+8. Stage 5 — Intersection Method Validation
+Task 16 — Synthetic Topological Test Cases
+至少建立以下人工資料測試：
+Test case	Expected behavior
+單一直線道路	不形成路口
+道路中間的普通形狀節點	不形成路口
+T字路口	辨識為三分支交會
+十字路口	辨識為四分支交會
+五岔路口	辨識為多分支交會
+平行道路	不形成路口
+高架道路跨越平面道路	不因幾何相交而計入
+地下道穿越道路	不因幾何相交而計入
+雙向有向 edge	不重複計算實體分支
+道路跨越行政里邊界	不因切割而產生路口
+路口位於共同里界	正確保留配對不確定性
+分隔道路形成複雜路口	區分原節點數與整合路口數
+圓環	不將所有普通圓環節點視為獨立路口
+匝道匯入及分流	依核准候選定義分類
+鄰近但不同的路口	不因距離過近而無條件合併
+零道路長度	密度及每公里指標依各自分母資格處理
+缺少拓樸資訊	標記不確定，不強制判定有效路口
+
+對無法支援的情境，須明確回報方法限制。
+
+人工測試成功僅代表演算法符合設定規則，不代表真實 OSM 道路圖資完整或所有實體路口皆可辨識。
+Task 17 — Fixed Pilot Sample
+建立最多24個行政里的有限試算樣本。
+
+建議每個行政區選取兩個行政里，以既有道路環境及地理特徵進行事前選樣。
+
+應涵蓋：
+- 道路密度較高及較低地區。
+- 主要道路比例較高及較低地區。
+- 山區與都市建成區。
+- 行政區及市界附近。
+- 大型道路與複雜路口。
+選樣不得使用：
+- 事故數量。
+- 路口事故比例。
+- 原事故分群標籤。
+- 事故相關係數。
+應先保存 Pilot Sample Registry 及選樣規則，再查看候選路口試算結果。
+
+若特定行政區無法滿足原預定條件，使用事前定義的確定性替代規則，並保存理由。
+
+Pilot 的目的為檢驗方法可行性及錯誤類型，不代表統計上足以估計全市路口辨識準確率。
+Task 18 — Pilot Visual Validation
+對試算樣本產出：
+- 原道路網絡圖。
+- 候選拓樸路口圖。
+- 立體交叉排除圖。
+- 複雜路口整合前後比較。
+- 行政里邊界路口圖。
+- 不確定路口標記圖。
+至少挑選12個具不同拓樸特徵的局部位置，建立可供學生人工審查的 QA 圖。
+
+不得只挑選辨識成功的路口。
+
+應包含可能誤判、漏判及無法確認的案例。
+
+Codex 的程式化檢查及圖資內部一致性核對，不得冒充學生人工審查或獨立地面實測。
+
+若沒有獨立路口清冊，不報告虛構的 precision、recall 或 accuracy。
+Task 19 — Intersection Method Comparison
+比較實際可執行的候選方法。
+Method	Junction count	Complex consolidation	Grade separation	Boundary handling	Main limitation
+INT-S1	實際結果	未整合	依資料資格	依設定	拓樸節點可能重複
+INT-S2	實際結果	已整合	依資料資格	依設定	合併規則敏感
+Geometry-only proxy	如適用	有限	不一定可靠	依設定	非實際道路路口
+
+僅比較實際具備資料及方法資格的規格。
+
+不得為了取得較合理的路口數量，而任意修改辨識定義。
+Task 20 — Full-city Candidate Construction Gate
+只有在下列條件全部滿足時，才允許建立全456里的隔離式候選資料：
+1. 原道路資料拓樸資格為 Level A。
+2. 有效道路分支定義已固定。
+3. 必要人工拓樸測試通過。
+4. Grade-separated crossing 不會直接因幾何相交被計入。
+5. 複雜路口整合政策已說明。
+6. 行政里邊界路口政策已建立。
+7. Pilot 未發現足以使整體方法失效的重大系統性錯誤。
+8. 全市處理不需要安裝新套件。
+9. 全市處理不需要下載新的大量資料。
+10. 候選資料不會覆寫或修改原正式資料。
+全市候選建置不代表正式研究採用，也不代表路口資料已取得地面真值驗證。
+
+若條件不滿足：
+- 停止全市建置。
+- 保留有限 Pilot。
+- 說明阻礙。
+- 提出需要的新資料或工具。
+- 不將方法失敗視為整個 Unit 6.2A 的失敗。
+
+9. Stage 6 — Full-city Intersection Candidate Diagnostics
+本 Stage 僅於 Task 20 通過後執行。
+Task 21 — Candidate Village Dataset
+建立：
+
+candidate_village_intersection_features.csv
+
+保留原456個行政里骨架。
+
+建議包含：
+Field	Description
+CPTVID	原行政里識別碼，保留字串
+District	原行政區
+Village	原行政里
+Fixed area	固定行政里面積
+Original road length	原道路總長度
+Intersection count	候選路口數
+Intersection density	候選路口密度
+Intersections per road km	單位道路長度路口數
+Boundary junctions	邊界候選路口數
+Uncertain junctions	不確定候選路口數
+Method ID	路口方法規格
+Data quality flag	品質旗標
+Validity	有效性
+Source snapshot	圖資時間
+
+若使用兩種路口方法及兩種有限整合距離，須保留各自 Method ID。
+
+不得混用不同規格的路口分子與道路分母。
+
+不確定或無法測量的行政里保留 NA，不得一律填0。
+Task 22 — Descriptive Statistics
+對合法候選路口指標回報：
+- Valid N。
+- Missing N。
+- Zero count。
+- Minimum／maximum。
+- Mean。
+- Standard deviation。
+- Median。
+- P5、P25、P75、P95。
+- 各行政區候選統計。
+- 邊界路口比例。
+- 不確定路口比例。
+若可計算全市候選路口數，須區分全市唯一數量與各里配對數量。
+Task 23 — Geographic and Environmental Diagnostics
+建立：
+- 行政里路口總量地圖。
+- 路口密度地圖。
+- 每公里道路路口數地圖。
+- 候選路口方法差異地圖。
+- 不確定及邊界路口分布圖。
+允許比較候選指標與既有都市環境變數，例如：
+Pair	Research purpose
+路口密度 × 道路密度	是否提供不同道路網絡資訊
+每公里道路路口數 × 道路密度	區分交會頻繁程度與道路總量
+路口密度 × 人口密度	都市環境結構
+路口密度 × 號誌位置密度	有限設施一致性診斷
+路口密度 × 行人穿越道面積比例	有限設施一致性診斷
+路口密度 × 主要道路比例	道路功能組成與交會結構
+
+最多建立三項主要候選路口指標與原五項核心環境變數及號誌、行穿道的21組環境配對。
+
+計算 Pearson、Spearman 及共同有效樣本數。
+
+不得擴張為新一輪全面事故相關分析。
+
+號誌位置數量不能直接視為路口真值，因為：
+- 同一路口可能具有多個號誌位置。
+- 部分路口沒有號誌。
+- 部分號誌可能設置在非典型道路交會位置。
+因此，即使兩者高度相關，也不代表已完成路口準確率驗證。
+Task 24 — Candidate Model Readiness
+僅使用都市環境解釋變數，評估以下未來補充設計：
+Design candidate	Environmental variables
+Original REG-S3	原五項核心 X＋行政區固定效果
+EXT-I1	Original REG-S3＋路口密度
+EXT-I2	Original REG-S3＋每公里道路路口數
+EXT-I3	以路口密度替代道路密度
+EXT-I4	Original REG-S3＋路口數量，另核對面積問題
+
+上述全部屬未核准補充模型候選。
+
+若全市候選資料資格足夠，可計算：
+- 有效樣本。
+- Design rank。
+- VIF。
+- Condition number。
+- 行政區內變異。
+- 缺失及零值分布。
+只允許 X-only 診斷，不得加入事故 Outcome。
+
+不得依任何事故研究結果選擇上述設計。
+
+未來是否需要 EXT-I1–I4、採用哪項路口指標及增加多少模型預算，須另行由學生決定。
+
+10. Stage 7 — Traffic Volume Data Source Investigation
+本 Stage 評估2024–2025年臺北市歷史車流資料，不進行大規模資料下載。
+Task 25 — Official Source Inventory
+優先調查下列資料來源：
+A. 臺北市交通管制工程處
+調查：
+- 年度交通流量及特性調查。
+- 重要道路及路口交通量調查。
+- 各車種交通量。
+- 轉向交通量。
+- 平日／假日交通量。
+- 分時段交通量。
+- 調查站點及位置資料。
+B. 臺北市政府資料開放平台
+調查：
+- 車輛偵測器 VD 靜態資料。
+- 車輛偵測器 VD 動態資料。
+- 交通流量資料。
+- 道路旅行時間。
+- 道路平均車速。
+- 歷史交通觀測資料。
+C. TDX 運輸資料流通服務
+調查：
+- Traffic／VD 相關資料服務。
+- 歷史交通資料取得方式。
+- 臺北市資料範圍。
+- 資料申請限制。
+- API 權限、額度及費用。
+- 歷史資料下載或申請機制。
+D. 其他可信官方來源
+若存在交通部或臺北市其他官方資料，可納入有限調查。
+
+優先使用官方資料目錄、正式文件及公開資料規格，不依賴未經驗證的第三方網站。
+
+不得將資料來源「存在」與2024–2025年歷史資料「實際可取得」混為一談。
+Task 26 — Source Evidence Registry
+對每項資料來源保存：
+Field	Required information
+Source ID	資料來源識別碼
+Agency	資料發布機關
+Dataset name	正式資料集名稱
+Official URL	已查核的實際連結
+Access date	查詢日期
+Data period	實際資料期間
+Historical availability	是否確認2024–2025年可取得
+Update frequency	更新頻率
+Spatial unit	路口、路段、偵測器或行政區
+Temporal resolution	分鐘、時段、每日或年度
+Coordinates	是否提供位置
+Road identifier	是否提供可配對道路識別碼
+Direction	行車方向
+Vehicle classes	車種類別
+Traffic count	車流量
+Speed	車速
+Occupancy	佔有率
+Data format	CSV、JSON、XML、API 或 PDF
+Access requirements	帳號、API、申請或其他限制
+Cost	已確認費用或未知
+License	資料使用權利
+Verification status	驗證程度
+
+驗證程度至少區分：
+- Official documentation verified。
+- Historical data confirmed accessible。
+- Historical data mentioned but not verified。
+- Current feed only。
+- Application required。
+- Access unavailable。
+- Unknown。
+若網站無法存取，保留明確限制，不得虛構資料欄位、年份或授權條件。
+Task 27 — Static and Dynamic Data Distinction
+特別區分：
+靜態資料
+例如偵測器：
+- 設備 ID。
+- 經緯度。
+- 道路名稱。
+- 道路方向。
+- 車道資訊。
+動態資料
+例如：
+- 實際交通量。
+- 觀測時間。
+- 車速。
+- 車道佔有率。
+- 車種交通量。
+只有靜態偵測器位置，不代表已取得交通流量。
+
+只有即時動態 API，也不代表可取得2024–2025年完整歷史資料。
+Task 28 — Temporal Coverage
+確認是否涵蓋：
+Period	Required assessment
+2024	是否有實際歷史觀測資料
+2025	是否有實際歷史觀測資料
+2024–2025 pooled	是否能建立相容雙年度資料
+Weekdays	是否涵蓋平日
+Weekends	是否涵蓋假日
+All hours	是否具完整時段
+Seasonal variation	是否能反映季節差異
+
+年度交通調查可能只涵蓋特定日期、時段或調查位置。
+
+不得將單日、單時段或尖峰交通量直接當成全年平均每日交通量（AADT）。
+
+2026年即時或近期資料不能直接作為2024–2025年歷史交通暴露量。
+Task 29 — Spatial Coverage
+評估資料是否能涵蓋456個行政里。
+
+至少建立以下可行性指標：
+\[
+VillageCoverage=
+\frac{\text{具有合格交通量觀測的行政里數}}
+{456}
+\]
+
+以及：
+\[
+RoadLengthCoverage_i=
+\frac{\text{具有合格車流量資料的道路長度}}
+{\text{對應研究道路總長度}}
+\]
+
+但必須注意：
+
+偵測器位置的存在，只能證明某個位置可能具有觀測設備，不能自動認定整條道路皆具有完整車流資料。
+
+若現有資料不足以取得偵測器實際服務路段及歷史觀測資格，上述指標應標示為無法計算，不得自行假設覆蓋範圍。
+
+如果已有合法可用的靜態位置資料，可進行唯讀或隔離式設備涵蓋度試算。
+
+否則僅提供計算方法及未來資料需求。
+Task 30 — Traffic Data Quality Risks
+至少評估：
+- 車流觀測集中於主要道路。
+- 住宅巷弄缺乏觀測。
+- 偵測器故障或停用。
+- 設備新增、移除及位置改變。
+- 車種分類不一致。
+- 同一道路多偵測器重複。
+- 方向及車道計數重複。
+- 缺失紀錄與真實零車流。
+- 不同時間解析度。
+- 資料期間不一致。
+- 交通調查抽樣日期代表性。
+- 道路空間配對不確定性。
+不得將未監測道路的車流量填零。
+
+不得將同一車輛經過多個偵測器的觀測量，直接加總解讀為行政里的獨立車輛數。
+
+11. Stage 8 — Traffic Exposure and VKT Feasibility
+Task 31 — Candidate Traffic Variables
+建立候選交通暴露變數清冊。
+Candidate	Unit	Research meaning
+Average Daily Traffic（ADT）	輛次／日	實際觀測日的平均交通量
+Annual Average Daily Traffic（AADT）	輛次／日	全年平均每日交通量
+Morning peak traffic volume	輛次／時段	早尖峰道路使用程度
+Evening peak traffic volume	輛次／時段	晚尖峰道路使用程度
+Late-night traffic volume	輛次／時段	深夜道路使用程度
+Motorcycle share	%	機車交通組成
+Heavy vehicle share	%	大型車交通組成
+Average traffic speed	km/h	道路運行速度
+Traffic occupancy	%	偵測位置佔有率
+Vehicle kilometers traveled	車公里	車輛行駛暴露量
+
+逐項判定現有官方資料是否足以建立。
+
+不得因資料欄位名稱包含 Volume、Speed 或 Occupancy，就推定其單位、聚合方法及觀測對象。
+Task 32 — Temporal Alignment with Accident Composition
+若車流資料具有足夠時間解析度，評估能否對應原事故時間組成。
+T5 category	Time period
+晨間	06:00–09:00
+日間	09:00–17:00
+晚尖峰	17:00–19:00
+晚間	19:00–22:00
+深夜	22:00–翌日06:00
+
+另保留原 A8 早尖峰07:00–09:00定義。
+
+不得將不同時間邊界的事故量及交通量直接配對。
+
+評估是否能建立各時段：
+- 事故觀測量。
+- 交通暴露量。
+- 事故組成。
+- 交通量組成。
+本單元只評估資料及方法可行性，不計算實際事故率。
+Task 33 — Road-level Traffic Assignment
+評估交通量能否配對至道路網絡中的有效路段。
+
+可能需要：
+- 偵測器識別碼。
+- 道路名稱。
+- 道路方向。
+- 空間位置。
+- 實際觀測車道。
+- 道路長度。
+- 路段起訖位置。
+- 與 OSM 道路的對應關係。
+不得僅使用最近距離將所有偵測器配對至 OSM 道路，而忽略：
+- 平行道路。
+- 高架與平面道路。
+- 雙向道路。
+- 匝道。
+- 不同道路層級。
+- 道路改建及歷史版本差異。
+若無法可靠辨識各偵測器代表的路段，不能直接建置全行政里交通暴露量。
+Task 34 — VKT Construction Feasibility
+若具有合法且相容的路段交通量，可評估：
+\[
+VKT_i^{day}
+=
+\sum_{s\in i}AADT_sL_{si}
+\]
+
+其中：
+- \(AADT_s\)：路段全年平均每日交通量。
+- \(L_{si}\)：路段位於行政里 \(i\) 內的有效長度。
+上式結果為日平均車公里。
+
+若使用年度 AADT，則年度 VKT 為：
+\[
+VKT_{iy}^{year}
+=
+D_y\sum_{s\in i}AADT_{sy}L_{siy}
+\]
+
+其中 \(D_y\) 為該年度天數。
+
+2024及2025年應分別使用相應的366及365天，且道路長度與觀測交通量須具有一致時間及方向口徑。
+
+若採實際逐日交通量，則應直接加總相應日期的交通暴露，不再重複乘以年度天數。
+
+Pooled VKT：
+\[
+VKT_i^{pooled}
+=
+VKT_{i,2024}^{year}
++
+VKT_{i,2025}^{year}
+\]
+
+未來若資料資格充足，才可能建立：
+\[
+AccidentRate_i
+=
+\frac{N_i}{VKT_i^{pooled}}
+\times10^6
+\]
+
+單位：每百萬車公里觀測事故數。
+
+必須確認：
+- 事故與 VKT 的時間範圍一致。
+- 道路空間範圍一致。
+- 雙向及單向交通量口徑一致。
+- 路段未被重複計算。
+- 未監測道路的處理合理。
+- 原事故納入範圍與交通暴露分母相容。
+不能使用少數道路的 VKT 作為行政里所有事故的分母。
+
+若只能估計特定觀測路段的 VKT，未來事故分子也須限制於相容的觀測道路範圍。
+Task 35 — Traffic Exposure Feasibility Levels
+將交通量資料可行性區分為：
+Level	Conditions	Research implication
+T0	只有資料來源資訊	暫不進行正式分析
+T1	有偵測器位置，無歷史車流	只能研究監測設施涵蓋
+T2	有部分道路或路口歷史車流	可考慮局部描述性研究
+T3	有可配對的歷史路段交通量	可評估觀測道路 VKT
+T4	具充分時間及道路涵蓋	可進一步評估行政里交通暴露模型
+
+不得僅依資料筆數判定 T4。
+
+正式採用交通暴露模型仍須另行核准資料涵蓋標準、研究對象及估計契約。
+
+12. Stage 9 — Research Value and Cost-benefit Assessment
+Task 36 — Intersection Data Research Value
+從以下角度評估路口資料是否值得正式納入：
+Dimension	Assessment question
+Conceptual validity	是否實際衡量道路交會程度
+Incremental information	是否補充原道路密度未能衡量的資訊
+Spatial coverage	是否能涵蓋固定456里
+Temporal consistency	是否與原2025年 OSM 快照一致
+Measurement quality	是否存在大量誤判或不確定路口
+Reproducibility	是否能由既有資料與環境重現
+Interpretability	是否具有明確交通研究意義
+Collinearity	是否與既有道路指標高度依賴
+Cost	是否需要新增工具、資料及人工處理
+
+不能只因新變數容易計算，就認定具有研究價值。
+Task 37 — Traffic Data Research Value
+對每個交通量來源評估：
+- 是否能取得2024–2025年資料。
+- 是否具有足夠空間及時間涵蓋。
+- 是否可建立完整道路交通暴露。
+- 是否需要額外道路配對。
+- 是否需要資料插補或流量推估。
+- 是否需要帳號、申請或付費。
+- 是否具有可重現性。
+- 是否能在目前課程研究期限內完成。
+工時、資料容量及費用若無可靠依據，使用區間估計或標記未知，不虛構精確數字。
+Task 38 — Alternative Research Plans
+至少比較四種方案。
+Option A — 維持原研究架構
+不新增路口及車流變數。
+
+優點：
+- 不影響原統計契約。
+- 研究成本最低。
+- 可立即進入 Unit 6.3。
+限制：
+- 無法直接描述路口交會頻繁程度。
+- 無法衡量交通暴露。
+Option B — 補充路口資料
+保留原主要模型，另建立有限路口相關補充研究。
+
+優點：
+- 能進一步區分道路網絡密集程度與道路交會程度。
+- 可使用原 OSM 圖資。
+- 不必依賴車流資料。
+限制：
+- 路口拓樸辨識可能存在測量誤差。
+- 與道路密度可能高度相關。
+Option C — 補充路口及局部車流研究
+保留原456里研究，另外建立符合交通量資料資格的道路或行政里子樣本。
+
+優點：
+- 可研究實際道路使用程度。
+- 不必等待全市車流資料完整。
+限制：
+- 研究樣本可能集中於主要道路。
+- 不能直接推廣至所有行政里。
+- 需要相容事故及交通暴露資料。
+Option D — 完整交通暴露研究
+在交通量資料資格足夠時，建立相容 VKT 或其他交通暴露量，另行設計事故率模型。
+
+優點：
+
+- 最接近交通使用量標準化的事故負擔研究。
+
+限制：
+- 資料工程及驗證成本最高。
+- 可能需要大量歷史交通資料。
+- 涉及研究估計目標改變。
+- 不一定適合目前課程時程。
+須提供比較表：
+Option	Research value	Data quality	Cost	Risk	Schedule impact	Recommendation
+
+根據實際可行性選出最值得學生進一步討論的方案。
+
+不得自行正式採用任何方案。
+Task 39 — Future Supplementary Research Design
+若路口資料資格足夠，可提出以下待核准研究問題：
+- 道路密度與路口事故比例的關聯，在加入路口密度後是否改變？
+- 路口密度是否比單純道路密度更直接描述道路交會程度？
+- 單位道路長度路口數是否提供額外資訊？
+- 三岔及四岔路口組成是否具有研究價值？
+若車流資料資格足夠，可提出：
+- 不同時段的事故組成是否伴隨不同交通量組成？
+- 主要道路比例與事故數量的關聯，在考量交通暴露後是否改變？
+- 事故空間密度與以交通暴露標準化的事故率是否呈現不同地理輪廓？
+以上皆為 Unit 6.2 後提出的新探索性研究問題。
+
+不得：
+- 改寫原 H6-1 至 H6-6。
+- 將新問題放入原11項 Holm 檢定家族。
+- 宣稱為預先註冊的主要假說。
+- 使用係數變化直接宣稱已辨識中介效果或因果機制。
+若需增加模型，須提出獨立補充預算，等待學生核准，不直接增加原171次模型上限。
+
+13. Formal Deliverables
+Task 40 — Formal Notebook
+建立：
+
+finding/taipei_road_network_traffic_exposure_feasibility.ipynb
+
+建議章節：
+1. Research Background。
+2. Research Scope and Student Authorization。
+3. Original Road Data Inventory。
+4. Road Variable Definitions。
+5. Topological Data Readiness。
+6. Intersection Definitions。
+7. Intersection Method Validation。
+8. Synthetic Test Cases。
+9. Pilot Sample and Results。
+10. Complex Intersection Comparison。
+11. Spatial Boundary Policy。
+12. Full-city Candidate Construction Gate。
+13. Candidate Intersection Features。
+14. Environmental Variable Diagnostics。
+15. Official Traffic Data Inventory。
+16. Historical Traffic Availability。
+17. Spatial and Temporal Coverage。
+18. VKT Feasibility。
+19. Research Alternatives。
+20. Cost-benefit Assessment。
+21. Independent Verification。
+22. Student Decision Handoff。
+若某部分因資料資格不足而未執行，保留該章節並說明阻礙，不產生虛構結果。
+
+Notebook 必須符合教師正式研究範本。
+Task 41 — Asset Directory
+建立：
+
+finding/assets/taipei_road_network_traffic_exposure_feasibility/
+
+建議成果如下。
+Research Governance
+File	Purpose
+unit62a_student_authorization.json	本次研究授權
+unit62a_research_protocol.json	本單元方法契約
+protected_artifact_registry.json	原成果保護
+unit62a_execution_readiness.json	執行閘門
+
+Road Network and Intersection
+File	Purpose
+existing_road_data_inventory.csv	原道路資料清冊
+road_topology_readiness.json	拓樸資格
+intersection_definition_registry.json	路口定義
+intersection_method_registry.json	候選方法
+intersection_synthetic_tests.json	人工拓樸測試
+intersection_pilot_sample.csv	Pilot 選樣
+intersection_pilot_results.csv	Pilot 結果
+intersection_method_comparison.csv	方法比較
+intersection_boundary_diagnostics.csv	邊界路口
+full_city_candidate_construction_gate.json	全市建置資格
+candidate_village_intersection_features.csv	有條件全市候選資料
+intersection_descriptive_statistics.csv	候選統計
+intersection_environmental_correlations.csv	環境內部相關
+intersection_candidate_design_diagnostics.json	X-only 診斷
+
+Traffic Exposure
+File	Purpose
+traffic_data_source_registry.csv	官方來源清冊
+traffic_source_verification.json	來源查證狀態
+traffic_historical_availability.csv	歷史期間
+traffic_spatial_coverage_assessment.csv	空間涵蓋
+traffic_temporal_coverage_assessment.csv	時間涵蓋
+traffic_candidate_variable_registry.json	車流候選變數
+traffic_vkt_feasibility.json	VKT 可行性
+traffic_data_access_requirements.json	資料取得條件
+
+Final Assessment
+File	Purpose
+research_option_comparison.csv	四種研究方案
+candidate_feature_adoption_proposal.json	待核准變數
+supplementary_research_design_proposal.json	待核准研究設計
+unit62a_independent_verification.json	獨立驗證
+unit62a_acceptance_review.json	技術驗收
+unit62a_checkpoint.json	Checkpoint
+unit62a_completion_report.md	完整成果報告
+unit62a_student_decision_handoff.json	學生決策交接
+delivery_manifest.json	交付清冊
+
+允許依正式規範合併檔案或調整檔名。
+
+受阻而未建置的候選資料，不得以空白 CSV 冒充完整交付。
+
+應在 Manifest 中明確標記 Not generated 及原因。
+
+14. Required Visualizations
+依實際資料資格產出以下研究圖表。
+No.	Visualization
+1	道路密度與路口密度概念比較
+2	原 OSM 資料結構及路口辨識流程
+3	平面交叉與立體交叉辨識
+4	複雜路口整合前後比較
+5	圓環及匝道辨識案例
+6	Pilot 行政里位置
+7	Pilot 道路網絡與候選路口
+8	邊界路口處理案例
+9	不同路口候選方法比較
+10	全市候選路口數分布（有條件）
+11	全市候選路口密度分布（有條件）
+12	全市每公里道路路口數分布（有條件）
+13	道路密度與候選路口密度散布圖（有條件）
+14	路口指標與既有環境變數相關矩陣（有條件）
+15	路口補充設計 VIF 比較（有條件）
+16	官方交通資料來源比較
+17	2024–2025年歷史交通資料可用性
+18	車流空間涵蓋程度（如可取得）
+19	VKT 所需資料及建置流程
+20	四種研究方案成本效益比較
+
+允許將多項圖表整合為 panel。
+
+不要求為了達到圖表數量而繪製重複或沒有實證內容的圖表。
+
+所有人工示意及真實資料圖必須明確區隔。
+
+本單元不產出候選路口指標與事故 Outcome 的散布圖、相關矩陣或迴歸圖。
+
+15. Independent Verification
+Task 42 — Numerical and Geospatial Verification
+至少獨立核對：
+1. 原道路資料版本。
+2. 原固定行政里骨架。
+3. 原資料 SHA。
+4. 原研究成果保護。
+5. 道路篩選範圍。
+6. 原拓樸資訊可用性。
+7. 實體道路分支計算。
+8. 普通形狀節點排除。
+9. 高架及地下道路辨識。
+10. 雙向道路重複計算。
+11. 複雜路口整合。
+12. 圓環及匝道處理。
+13. Pilot 選樣不使用事故資料。
+14. 行政里邊界政策。
+15. 市界及資料截斷問題。
+16. 候選路口數合法性。
+17. 路口密度公式。
+18. 每公里道路路口數公式。
+19. 原道路長度分母口徑。
+20. 共同分母及數學依賴。
+21. 全456里骨架保留。
+22. 缺失及真實零值政策。
+23. 環境內部相關計算。
+24. X-only 診斷範圍。
+25. 官方交通資料來源。
+26. 2024–2025年歷史資料驗證狀態。
+27. VKT 單位及時間換算。
+28. 原統計契約保持。
+29. 新正式研究變數為零。
+30. 新事故 Outcome 相關分析為零。
+31. 真實事故 Outcome 模型擬合為零。
+32. Git 寫入為零。
+使用獨立公式、替代實作或人工 closed-form 案例核對。
+
+不得只重新執行原 Helper 便宣稱完成獨立驗證。
+Task 43 — Negative Authorization Tests
+確認執行閘門會拒絕：
+- 缺少本單元授權。
+- 修改正式 Association 資料。
+- 修改原研究變數。
+- 未通過拓樸資格即建置完整路口資料。
+- 將立體交叉直接計為有效路口。
+- 依事故相關結果選擇路口方法。
+- 大規模新資料下載。
+- 新套件安裝。
+- 未授權 API 使用。
+- 新增正式研究假說。
+- 執行事故 Outcome 相關分析。
+- 執行事故 Outcome 迴歸。
+- 修改原171次模型預算。
+- 自行核准新研究發現。
+- 自動進入 Unit 6.3。
+- Git 寫入。
+
+16. Checkpoint Recovery
+至少建立以下 Checkpoint：
+1. Preflight。
+2. Original Road Data Audit。
+3. Topology Feasibility Gate。
+4. Intersection Definition Freeze。
+5. Synthetic Validation。
+6. Pilot Completion。
+7. Full-city Candidate Gate。
+8. Candidate Dataset and Diagnostics。
+9. Official Traffic Source Investigation。
+10. Historical Availability。
+11. VKT Feasibility。
+12. Cost-benefit Assessment。
+13. Independent Verification。
+14. Final Student Handoff。
+每個 Checkpoint 保存：
+- 已完成工作。
+- 未完成工作。
+- 已確認的資料資格。
+- 重要輸入 SHA。
+- 已完成成果 SHA。
+- 原道路資料保護狀態。
+- 實際候選資料筆數。
+- 外部資料調查狀態。
+- 正式事故 Outcome 模型擬合次數。
+- 下一個已授權任務。
+沿用既有 Auto Resume 機制。
+
+若額度中斷，從最新合法 Checkpoint 接續。
+
+不得因續跑而重複執行已驗證工作，或自動擴張授權範圍。
+
+17. Acceptance Criteria
+#	Acceptance criterion
+1	原研究成果完整保護
+2	原道路資料版本確認
+3	原拓樸資料完整性核對
+4	原道路變數定義保持
+5	路口拓樸資格判定
+6	候選路口定義建立
+7	平面及立體交叉辨識政策
+8	複雜路口整合政策
+9	圓環及匝道處理政策
+10	行政里邊界處理政策
+11	人工拓樸測試
+12	Pilot 選樣契約
+13	Pilot 結果或明確阻礙
+14	Pilot 圖資品質診斷
+15	候選路口方法比較
+16	全市候選建置閘門
+17	全市候選資料或合理不建置決策
+18	路口數量定義
+19	路口密度定義
+20	每公里道路路口數定義
+21	指標數學依賴核對
+22	候選環境診斷或不適用說明
+23	官方車流資料來源清冊
+24	2024年歷史資料可取得性
+25	2025年歷史資料可取得性
+26	車流時間涵蓋評估
+27	車流空間涵蓋評估
+28	車流資料權利及成本
+29	車流資料品質限制
+30	VKT 建置可行性
+31	四種研究方案比較
+32	後續研究設計候選
+33	正式 Notebook
+34	獨立驗證
+35	負向授權測試
+36	正式研究變數新增為零
+37	新事故 Outcome 相關分析為零
+38	正式事故 Outcome 模型擬合為零
+39	原核心假說及模型預算不變
+40	Checkpoint、Manifest 及人工交接
+
+各項據實標記：
+- Pass。
+- Fail。
+- Blocked。
+- Not applicable。
+可行性研究不要求所有候選資料都成功建置。
+
+若資料不可取得或方法不可靠，但已完整辨識阻礙、提供可驗證證據及合理停止決策，則本單元仍可完成可行性評估交付。
+
+不得將無法取得的資料宣稱為已成功建置。
+
+18. Completion Report
+使用繁體中文產出完整 Completion Report。
+
+本次報告最重要的內容不是測試數量，而是：
+
+路口資料究竟能不能可靠建置，以及2024–2025年的車流資料究竟值不值得繼續投入。
+A. Executive Summary
+直接回答：
+1. 原 OSM 資料是否保留足夠道路拓樸？
+2. 是否能可靠辨識平面道路交會？
+3. 哪些路口類型容易發生誤判？
+4. 是否完成24里以內的 Pilot？
+5. 是否具備全456里候選建置資格？
+6. 是否已取得全市候選路口數及密度？
+7. 路口指標是否提供原道路密度以外的資訊？
+8. 哪些官方交通流量資料實際存在？
+9. 哪些來源確認可取得2024及2025年歷史資料？
+10. 交通流量資料能否合理涵蓋456里？
+11. 是否具備建置 VKT 的條件？
+12. 建議採用 Option A、B、C 或 D？
+13. 是否需要額外資料下載、套件或人工審查？
+14. 是否會影響原 Chapter 6 時程？
+B. Required Numerical Summary Tables
+至少呈現以下表格。
+Table 1 — OSM Topology Readiness
+Data source	Format	Node connectivity	Bridge／Tunnel／Layer	Readiness
+
+Table 2 — Intersection Method Comparison
+Method	Pilot N	Intersection count	Uncertain count	Boundary cases	Main limitation
+
+Table 3 — Pilot Village Results
+Village	Area	Road length	Road density	Candidate intersection count	Intersection density	Intersections/km
+
+Table 4 — Full-city Candidate Summary
+僅於全市候選建置資格通過時提供實際數值。
+Variable	Valid N	Mean	SD	Median	P25	P75	Zero	Missing
+
+Table 5 — Incremental Environmental Information
+Candidate	Existing environmental variable	Pearson	Spearman	Valid N	Interpretation
+
+Table 6 — Official Traffic Data Sources
+Agency	Dataset	2024	2025	Spatial resolution	Temporal resolution	Access	Cost
+
+Table 7 — Traffic Coverage Readiness
+Source	Village coverage	Road coverage	Temporal coverage	Verified status	Limitation
+
+未知涵蓋率不得填0或100%。
+Table 8 — VKT Feasibility
+Requirement	Available	Missing	Blocking status	Required action
+
+Table 9 — Research Option Evaluation
+Option	Research value	Cost	Measurement risk	Schedule impact	Recommendation
+
+Table 10 — Proposed Next Research Step
+Proposed action	Required resources	Expected deliverable	New authorization required
+
+C. Research Interpretation
+說明候選資料可以補足目前研究的哪些限制，以及仍然不能回答哪些問題。
+
+特別強調：
+- OSM 候選路口數不等於官方實體路口普查。
+- 路口密度不等於實際交通衝突次數。
+- 路口密度不等於車流量。
+- 車輛偵測器數量不等於交通量。
+- 部分道路交通量不能直接代表行政里完整交通暴露。
+- 車輛 VKT 不能取代行人暴露量。
+- 新增變數不能直接解決生態謬誤及因果辨識問題。
+
+19. Student Decision Handoff
+建立：
+
+unit62a_student_decision_handoff.json
+
+提出下列待學生確認事項：
+Decision	Options
+路口資料資格	接受／有條件接受／不採用
+候選路口定義	採用 INT-S1／INT-S2／其他
+路口變數	路口數／路口密度／每公里道路路口數
+邊界處理	原主要候選／替代規格
+補充路口研究	採用／暫緩
+車流資料	繼續取得／局部研究／暫緩
+VKT 研究	另立研究／暫緩
+新資料下載	另行授權／不授權
+新套件	另行授權／不授權
+正式補充研究模型	另行授權
+Unit 6.3	等待原正式研究授權
+
+若需要正式建置新資料，可提出 Unit 6.2B，但不得自行執行。
+
+若現有資料已足以完成路口候選建置，也可以提出將其正式整合為獨立補充資料層的方案，不必強制增加新的大型單元。
+
+20. PROJECT.md and Final Stop Instruction
+依原 maintain-project-context skill 最小必要更新 PROJECT.md。
+
+記錄：
+- Unit 6.2A 新增原因。
+- 路口拓樸資料資格。
+- 路口 Pilot 及全市候選成果。
+- 官方交通量資料可取得性。
+- VKT 建置限制。
+- 推薦後續研究方案。
+- 待學生核准的資料及研究變數。
+- 原 Chapter 6 統計契約保持。
+- 原171次模型預算保持。
+- 原 Finding 01–07 保持。
+- Unit 6.2 的實際人工驗收狀態。
+- Git 狀態及可重現性限制。
+本次不自行調整研究 Roadmap 權重。
+
+若 Unit 6.2 尚未取得正式學生驗收，正式規劃完成度維持71%，待驗收完成度為74%。
+
+Unit 6.2A 屬新增的有限可行性研究，不因技術交付而自行增加研究完成度。
+
+最終授權狀態：
+{
+  "unit62a_execution_authorized": true,
+  "unit62a_technical_completion": "according_to_actual_result",
+  "unit62a_final_student_approval": false,
+  "intersection_candidate_features_authorized": true,
+  "intersection_formal_feature_adoption_authorized": false,
+  "traffic_data_source_investigation_authorized": true,
+  "bulk_external_data_download_authorized": false,
+  "traffic_data_application_authorized": false,
+  "new_package_installation_authorized": false,
+  "new_substantive_variables_added_to_formal_registry": 0,
+  "new_accident_outcome_association_analysis": 0,
+  "real_accident_outcome_model_fits": 0,
+  "primary_hypotheses_modified": false,
+  "chapter6_model_budget_modified": false,
+  "additional_clustering_authorized": false,
+  "unit62b_execution_authorized": false,
+  "unit63_execution_authorized": false,
+  "unit64_execution_authorized": false,
+  "unit65_execution_authorized": false,
+  "new_research_finding_approved": false,
+  "git_write_authorized": false,
+  "human_review_required": true
+}
+
+
+完成後保存 Notebook、成果資料、研究圖表、Completion Report、Checkpoint、Manifest 及 Student Decision Handoff。
+
+立即停止，等待人工審查。
+
+Execute Unit 6.2A → Existing Road Data Audit → Intersection Feasibility → Synthetic Validation → Pilot → Conditional Full-city Candidate Construction → Traffic Source Investigation → VKT Feasibility → Cost-benefit Assessment → Human Review → STOP.

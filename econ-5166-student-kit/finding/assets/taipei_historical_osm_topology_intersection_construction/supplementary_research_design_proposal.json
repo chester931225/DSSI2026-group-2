@@ -1,0 +1,72 @@
+{
+  "questions": [
+    {
+      "question": "EXT-H1",
+      "variable": "INT-S1 density",
+      "model": "Original intersection Fractional Logit + candidate density",
+      "post_Unit62_extension": true,
+      "approved": false,
+      "executed": false,
+      "not_original_Holm_family": true
+    },
+    {
+      "question": "EXT-H2",
+      "variable": "INT-S1 density",
+      "model": "Same added-density model; paired coefficient comparison descriptive, no causal mediation",
+      "post_Unit62_extension": true,
+      "approved": false,
+      "executed": false,
+      "not_original_Holm_family": true
+    },
+    {
+      "question": "EXT-H3",
+      "variable": "INT-S1 per-road-km",
+      "model": "Original intersection Fractional Logit + candidate per-km",
+      "post_Unit62_extension": true,
+      "approved": false,
+      "executed": false,
+      "not_original_Holm_family": true
+    },
+    {
+      "question": "EXT-H4",
+      "variable": "Qualified intersection structure",
+      "model": "Deferred composition supplement; requires classification and new separate budget",
+      "post_Unit62_extension": true,
+      "approved": false,
+      "executed": false,
+      "not_original_Holm_family": true
+    }
+  ],
+  "max_priority_model_options": 4,
+  "options": [
+    {
+      "id": "SUP-M1",
+      "model": "REG-S3 + density",
+      "minimum_new_point_fits_if_later_approved": 1
+    },
+    {
+      "id": "SUP-M2",
+      "model": "REG-S3 + per-km",
+      "minimum_new_point_fits_if_later_approved": 1
+    },
+    {
+      "id": "SUP-M3",
+      "model": "Replace road density with junction density",
+      "minimum_new_point_fits_if_later_approved": 1,
+      "estimand_changed": true
+    },
+    {
+      "id": "SUP-M4",
+      "model": "One prereviewed junction-definition sensitivity",
+      "minimum_new_point_fits_if_later_approved": 1
+    }
+  ],
+  "priority": "After qualified fullcity candidate adoption only; currently no execution",
+  "additional_budget_proposal": "At most4 single point fits for4 options; covariance-only variants, matched baseline reuse and restrictions/multiplicity must be separately frozen before execution; no automatic sensitivity expansion",
+  "new_fits_this_unit": 0,
+  "original_budget": 171,
+  "original_H6_families": 6,
+  "original_primary_comparisons": 11,
+  "new_Holm_family": "Undecided; do not pool into original11",
+  "student_approval": false
+}

@@ -1,0 +1,38 @@
+{
+  "stage": 1,
+  "label": "Preflight",
+  "status": "in_progress",
+  "completed": [],
+  "remaining": [
+    "Original road data audit"
+  ],
+  "input_sha256": {
+    "data/processed/association/taipei_association_pooled.csv": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17",
+    "data/processed/association/taipei_association_annual.csv": "8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a",
+    "finding/assets/taipei_correlation_exploratory_association/chapter6_association_protocol_approved_v1_0.json": "0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf",
+    "finding/assets/taipei_correlation_exploratory_association/delivery_manifest.json": "4ee7cda79ee199b2759c5cbd07c1a1ff770c2f78ee0d3c3c4a80e2d820d83ad5",
+    "data/raw/taiwan-250101-free.shp.zip": "ad19e79129efc0a447db5fe5d684e732199a900251f04f2aacef821cfa9ff1ab",
+    "data/processed/taipei_village_base.csv": "db0a225df3568ddb2a47eab1e1d28843e1594dec37956c57eea926e444968209",
+    "data/raw/G97_A_CAVLGE_P.shp": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc"
+  },
+  "output_sha256": [
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_request.txt",
+      "sha256": "86abdeaa8dbb0cbc35241032a6df84910d1790e955aeed1374ffe809cb0c6f5c"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_student_authorization.json",
+      "sha256": "be5fa43d44907abd12193924f91cbb491d64dee28a25d988a2f21457afe8cf74"
+    },
+    {
+      "path": "finding/assets/taipei_road_network_traffic_exposure_feasibility/workspace_preflight.json",
+      "sha256": "1dd8896b58e8c9db7b74c0f7c25056d11d3613db49a80dd51dec70b0e49fddc5"
+    }
+  ],
+  "original_road_data_protected": true,
+  "candidate_fullcity_rows": 0,
+  "real_accident_outcome_model_fits": 0,
+  "new_accident_outcome_associations": 0,
+  "next_authorized_task": "Original road data audit",
+  "updated_at_utc": "2026-12-01T15:05:24.924708+00:00"
+}

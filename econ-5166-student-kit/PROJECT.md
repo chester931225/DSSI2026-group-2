@@ -174,8 +174,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Unit6.2本地技術完成：180環境×事故配對全有效（168組N456／路寬12組N453）、105環境／45組成／40分母加權、地理／VIF／尺度與完整組成描述、Unit6.3資料資格完成；學生驗收Pending。正式進度71%，74%待驗收；STOP，不自動開始6.3。 |
-| Assignment constraints | Unit6.1與Chapter6具體統計契約依本次明示學生核准，6H／11比較／7主模型凍結，4NB2暫緩、未來上限171／84LODO／63cov-only。僅6.2實證探索獲授權，6.3–6.5執行False；事故Outcome模型／正式Wald／Holm／AME／殘差0，新增／刪除實質變數0，原B2/C4/TL10與分群保持，Finding08未核准，Git寫入0。 |
+| Current task / target variables | Unit6.2B到人工QA閘門交付：指定同快照PBF、原15道路資格、40322 Way相容及原24里INT-S1 Pilot完成；1369普通拓樸候選、188不確定。INT-S2受阻；全市Status B／人工Pending，未建456里候選。6.2與6.2A依本次明示驗收，正式進度74%；STOP。 |
+| Assignment constraints | Option A＋有限B；原A/B/C、Association、正式Registry、6H／11比較／7主模型／REG-S3、171模型上限／84LODO／63cov-only、Findings01–07及E62候選保持。只隔離工具env新增osmium與依賴，原.venv／ACL／安全不改。候選正式採用False，事故Outcome相關／fit0，Git寫入0；全市須必要人工QA核准；車流／VKT暫緩，不自動新增6.2C，6.3–6.5仍未授權。 |
 
 ### Known Data Issues and Verification Status
 
@@ -1301,3 +1301,72 @@ B2五觀測分區為已辨識類別面積／完整固定里面積，未除以已
 | 曾翊涵（PM，預定審查） | 範圍／證據／教師規範之預定審查；人工驗收未確認。 | 本單元待提交。 |
 
 現行規劃完成度正式71%（已採6.1內部3%）；Unit6.2技術成果待學生驗收，驗收後才更新74%，非工時／教師評分／人工比例。[完整報告](report/taipei-correlation-exploratory-association-completion.md)、[manifest](finding/assets/taipei_correlation_exploratory_association/delivery_manifest.json)、[unit63_handoff](finding/assets/taipei_correlation_exploratory_association/unit63_handoff.json)列全部限制。**交付完成即STOP，不自行進入6.3或執行事故Outcome模型／核心正式檢定。**
+
+
+## Unit 6.2A — Road Network & Traffic Exposure Enhancement Feasibility（2026-12-01）
+
+學生在Unit6.2後提出道路交會與交通暴露資料增強的有限可行性研究；不是原始事前核心變數。前序研究與本次新增候選分開。原Geofabrik2025-01-01T21:21:00Z ZIP與全部前序檔保持；原ZIP CRS實為EPSG4326，既有工作CRS3826。SHP有way標籤與bridge/tunnel/layer，缺原node identity、junction與access，研究用PBF未找到，判LevelB。
+
+24里依各行政區原道路密度最低／最高各1里、ID平手規則先凍結，不用事故、分群或相關選樣。2013幾何交點紀錄中1553為未確認GEO-P1代理，303點有高度標籤衝突而排除；全部確認路口數NA，不宣稱實體路口普查。12局部QA中心相隔至少300m，含失敗、類型缺口及不確定情況。INT-S1／S2真實拓樸及全456里候選門檻不通過；不建空白CSV，不計候選與事故關聯，亦不對不合格全市候選做21環境配對或EXT-I1–I4 VIF。原線先辨識後歸里、唯一內部主規格／邊界1/k補充及原孔洞重疊限制均保存；10／20m複雜整合僅人工有前提試驗。
+
+官方113／114年度各有23路段站索引；只抽核每年第一站A001大度路實際兩頁表，日期2024-09-10（二）／2025-09-03（三），07–09與17:30–21:30及額外滾動尖峰列。分車種輛數、PCU總計及主線／匝道分開，不能當全天ADT／AADT／完整T5、不能重複加總。現況VD XML UpdateTime2026-11-11，有726設備，725唯一里內、247里54.1667%；只有設備點涵蓋，不是歷史有效流量或道路長度涵蓋，後兩者NA。舊VD回應時間戳2024-11-14，未硬接2026位置；原格式單位／區間仍未完整認證。TDX官方摘要提歷史服務，但臺北2024/25具體端點完整性及金額未驗證；未用帳號／憑證／申請／付費。166031為已下架目錄，107年限閱報告不當新年度資料。
+
+T2局部歷史站點資料可議；T3/T4與里級VKT受阻：缺完整日期、合格路段與方向長度／服務範圍、歷史OSM對照、未監測道路及權利契約。VKT年日數2024=366、2025=365，逐日實量不再乘天數；不以少量道路VKT作全里事故分母，車公里不能替代行人暴露。本次實際事故率0。
+
+建議OptionA維持原主線供學生採決，OptionC可另授權站點局部研究，OptionB需另取同時點node-way拓樸與人工QA，D另立完整暴露研究。全部為待確認方案；原H6-1–6、11Holm比較、REG-S3、171模型上限、84LODO／63cov-only與Finding01–07／E62候選不改。不自行更動Roadmap；Unit6.2人工最終驗收仍Pending，正式71%、其驗收後74%，6.2A不自行加權。6.2B／6.3–6.5與新候選正式採用False。
+
+正式[Notebook](finding/taipei_road_network_traffic_exposure_feasibility.ipynb)47code cells／13PNG／0error，處理4格與共用資料文件5格亦乾淨DSSI kernel通過；review未重算GIS／網路擷取。獨立363項核對及16負向授權案例，21人工拓樸情境；人工規則不等於地面精確率。原2245前序檔逐檔保護，PROJECT唯一授權例外；原固定pins與歷史版本未以本次觀測取代。無套件／環境／ACL／安全變更、Outcome關聯／fit／分群／正式新變數／Git寫入皆0。跨機器FullModeB未驗證，原固定ZIP／權利依賴保持。
+
+Git合法新baseline main／HEAD／cachedorigin=`33deabc36957b5bc68192f98c262e5b6822254d7`，不恢復歷史07a7a92；stage空，cachedref不是即時push證明。新檔與本PROJECT更新待學生VSCode檢閱提交。Codex協助本輪實作／統計與GIS稽核／圖／文件；預定DA詹明翰、DE謝子詮、PM曾翊涵，個別人工工作、學生人工QA、教授／全組驗收未確認。
+
+### Unit6.2A Data Artifacts（隔離候選；非正式Association／Feature Registry）
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| pilot_environment.csv | 24里事前環境選樣；無事故／labels | [pilot_environment.csv](data/processed/unit62a_road_candidate_pilot/pilot_environment.csv) | [共用四表文件](data/processed/unit62a_road_candidate_pilot/unit62a_candidate_pilot_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62a_road_candidate_pilot.ipynb)；unit62a_road_pilot／traffic_assessment | 24列，key唯一，saved-file SHA與公式／NA核對；正式採用False | `7846cda8f50b79cde2f08e28989d15e0b71481debe5b5a8e0c383b1585750712` |
+| pilot_village_results.csv | 24里不確定GEO-P1結果；確認路口全NA | [pilot_village_results.csv](data/processed/unit62a_road_candidate_pilot/pilot_village_results.csv) | [共用四表文件](data/processed/unit62a_road_candidate_pilot/unit62a_candidate_pilot_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62a_road_candidate_pilot.ipynb)；unit62a_road_pilot／traffic_assessment | 24列，key唯一，saved-file SHA與公式／NA核對；正式採用False | `72da14898f36ae7323c9dee2d9db0424bf7b1a307d91cdeafb1b741576fae532` |
+| pilot_geometry_crossings.csv | 2013幾何交點及來源／歸里QA；非OSMnode | [pilot_geometry_crossings.csv](data/processed/unit62a_road_candidate_pilot/pilot_geometry_crossings.csv) | [共用四表文件](data/processed/unit62a_road_candidate_pilot/unit62a_candidate_pilot_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62a_road_candidate_pilot.ipynb)；unit62a_road_pilot／traffic_assessment | 2013列，key唯一，saved-file SHA與公式／NA核對；正式採用False | `c2c4058c566b9219b60862e955944702ef0926acfb25200976166dd51c368b99` |
+| current_vd_equipment_locations.csv | 726當期設備點；非2024/25有效車流 | [current_vd_equipment_locations.csv](data/processed/unit62a_road_candidate_pilot/current_vd_equipment_locations.csv) | [共用四表文件](data/processed/unit62a_road_candidate_pilot/unit62a_candidate_pilot_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62a_road_candidate_pilot.ipynb)；unit62a_road_pilot／traffic_assessment | 726列，key唯一，saved-file SHA與公式／NA核對；正式採用False | `88a20e20a206ef0d76eda129add06825ee866e108bdf34dce8de28e1a76d069c` |
+
+### Unit6.2A Key Contributions（預定分工與實際協助分開）
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰（DA，預定主責） | 道路與交通暴露研究問題／可行性採決之預定責任，個別人工完成未確認；Codex協助本輪程式、GIS／數值稽核與圖文。 | 待提交，由學生VSCode操作；不以Git作者推定個人工作。 |
+| 謝子詮（DE，預定協作） | 原來源／拓樸／隔離資料及重現性之預定責任；個別人工完成未確認。 | 待提交。 |
+| 曾翊涵（PM，預定審查） | 範圍／資料品質／方案成本之預定審查；人工驗收未確認。 | 待提交。 |
+
+[完整完成報告](report/taipei-road-network-traffic-exposure-feasibility-completion.md)、[來源與結果manifest](finding/assets/taipei_road_network_traffic_exposure_feasibility/delivery_manifest.json)、[學生決策交接](finding/assets/taipei_road_network_traffic_exposure_feasibility/unit62a_student_decision_handoff.json)。**有限可行性交付後STOP；不自行建立全市路口、VKT、新正式模型或開始後續單元。**
+
+
+### Unit 6.2B — Historical OSM Topology Reconstruction & Intersection Feature Construction（2026-12-02）
+
+本次學生明示最終驗收Unit6.2及6.2A，正式研究進度74%；不是教授／全組驗收。選Option A＋有限B，原Chapter6主線、6H／11比較／7主要模型／REG-S3及171預算保持；Findings01–07與E62-A–D未改。原所有Pending歷史文件保持，不回寫舊檔。
+
+指定Geofabrik `taiwan-250101.osm.pbf` 已取289603818bytes，SHA `8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a`；Header2025-01-01T21:21:00Z／sequence4288與原SHP相同。研究區40322唯一Way ID／分類一致，原15類及六major不變；456里inclusive/effective路長差僅浮點。必要道路原Node參照缺失0。原SHP／里界／道路長度與正式CSV不改。
+
+隔離工具位於Git已忽略的`data/temp/unit62b/topology-env`，新增osmium4.3.2及requests／charset-normalizer／idna／urllib3／certifi直接或傳遞依賴；原.venv fingerprint前後一致。原DSSI kernel乾淨review三Notebook，不再次解析PBF／GIS／下載。原24里INT-S1有1369普通拓樸交會節點、188不確定、28匝道網絡節點、4圓環入口；普通Node不是確認實體路口。INT-S2-D10/D20缺同entity證據而Blocked，保留NA。
+
+原12局部QA位置與半徑保持，另12固定問題導向QA，全部人工Pending／未簽署。全市建置StatusB，沒有456里路口表或NA／0空殼；21環境配對、EXT-I1–I4及全市路口圖未執行。J／J/A／J/L只條件式描述候選，沒有實證增量資訊結論或正式採用。依本次Task29，下一步為學生人工QA，不是自行開始6.3。
+
+[正式Notebook](finding/taipei_historical_osm_topology_intersection_construction.ipynb)、[處理Notebook](data/code/prepare_unit62b_osm_topology_intersections.ipynb)、[完成報告](report/taipei-historical-osm-topology-intersection-construction-completion.md)、[人工審查表](finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_pilot_human_review.csv)、[Gate](finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_full_city_construction_gate.json)、[交接](finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_student_decision_handoff.json)。
+
+ModeA本地saved-file與獨立原PBF抽核完成；Raw-data end-to-end未另重跑、FullModeB／跨機器未驗證，原固定ZIP及權利依賴保留。原raw PBF與新工具env排除Git；manifest／程式／小型衍生資料與Notebook交學生檢閱。Git main／HEAD／cachedorigin保持33deabc36957b5bc68192f98c262e5b6822254d7，stage空，cachedref非即時push證據；無Git寫入。
+
+車流／VKT暫緩；不自動新增6.2C；6.3–6.5仍False。DA詹明翰／DE謝子詮／PM曾翊涵為預定責任與三共同作者，個別人工工作未確認，Codex協助本輪程式／圖／稽核／文件。6.2B不增Roadmap權重。到人工閘門交付，最終學生審查Pending；STOP。
+
+#### Unit 6.2B Data Artifacts
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 指定歷史OSM PBF | 不可修改raw來源；排除Git | [taiwan-250101.osm.pbf](data/raw/osm/2025-01-01/taiwan-250101.osm.pbf) | [historical_pbf_source_manifest.json](finding/assets/taipei_historical_osm_topology_intersection_construction/historical_pbf_source_manifest.json) | [unit62b_acquire_pbf.py](data/code/unit62b_acquire_pbf.py) | 實際Header／原Node參照／SHA；官方歷史md5 unavailable | 8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a |
+| pilot_intersection_features.csv | frozen24 pilot village；formal adoption False | [pilot_intersection_features.csv](data/processed/unit62b_intersection_pilot/pilot_intersection_features.csv) | [unit62b_intersection_pilot_documentation.ipynb](data/processed/unit62b_intersection_pilot/unit62b_intersection_pilot_documentation.ipynb) | [prepare_unit62b_osm_topology_intersections.ipynb](data/code/prepare_unit62b_osm_topology_intersections.ipynb) | 24列；saved-file／keys／SHA／獨立核對；人工QA Pending | 5d58199ef1912859f395ace5cd932fbae1ce243fadc5de8de8c5e68c4a96383f |
+| pilot_topological_junction_nodes.csv | original OSM junction Node in24 pilot；formal adoption False | [pilot_topological_junction_nodes.csv](data/processed/unit62b_intersection_pilot/pilot_topological_junction_nodes.csv) | [unit62b_intersection_pilot_documentation.ipynb](data/processed/unit62b_intersection_pilot/unit62b_intersection_pilot_documentation.ipynb) | [prepare_unit62b_osm_topology_intersections.ipynb](data/code/prepare_unit62b_osm_topology_intersections.ipynb) | 1589列；saved-file／keys／SHA／獨立核對；人工QA Pending | 4668b530eccd860588e313eea666291933a2942373e2ca7740d409d1ea855ae2 |
+| road_length_compatibility.csv | fixed village road-length audit；formal adoption False | [road_length_compatibility.csv](data/processed/unit62b_intersection_pilot/road_length_compatibility.csv) | [unit62b_intersection_pilot_documentation.ipynb](data/processed/unit62b_intersection_pilot/unit62b_intersection_pilot_documentation.ipynb) | [prepare_unit62b_osm_topology_intersections.ipynb](data/code/prepare_unit62b_osm_topology_intersections.ipynb) | 456列；saved-file／keys／SHA／獨立核對；人工QA Pending | 70dbf91270ac462ec399f6f6e336f2dda86a90ea3c326c0781473e72ce78cb17 |
+| Unit6.2B schema | 逐欄定義／NA／角色 | [unit62b_pilot_schema.json](data/processed/unit62b_intersection_pilot/unit62b_pilot_schema.json) | [unit62b_intersection_pilot_documentation.ipynb](data/processed/unit62b_intersection_pilot/unit62b_intersection_pilot_documentation.ipynb) | [unit62b_delivery.py](finding/unit62b_delivery.py) | 三表全部欄位定義及單位；未合併正式表 | 1c674fcba705b9d5610c2d8464558ba16816fa18fe7ac469970f159045b1ee3b |
+
+#### Unit 6.2B Key Contributions
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（共同作者；預定DA／DE／PM，人工工作未確認） | 歷史OSM拓樸來源／24里Pilot／人工QA交接；Codex協助本輪實作與技術核對 | 待提交；學生自行VSCode檢閱、stage、commit、push，AI未代行 |

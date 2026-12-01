@@ -1,0 +1,52 @@
+{
+  "readme": "The files in this archive have been created from OpenStreetMap data\nand are licensed under the Open Database 1.0 License. See \nwww.openstreetmap.org for details about the project.\n\nThis file contains OpenStreetMap data as of 2025-01-01T21:21:00Z\n. Every day\na new version of this file will be made available at:\n\nhttps://download.geofabrik.de/asia/taiwan-latest-free.shp.zip\n\nA documentation of the layers in this shape file is available here:\n\nhttps://download.geofabrik.de/osm-data-in-gis-formats-free.pdf\n\nGeofabrik also makes extended shapefiles to order; please see\nhttps://www.geofabrik.de/data/shapefiles.html for details and example\ndownloads.\n",
+  "members": [
+    {
+      "member": "gis_osm_roads_free_1.cpg",
+      "bytes": 6,
+      "sha256": "146d6789ffe033a5297c1ad046e6a62ee35319b86b021444f05b6ea2aa8a1f4a"
+    },
+    {
+      "member": "gis_osm_roads_free_1.dbf",
+      "bytes": 135020865,
+      "sha256": "e50afca6029e7ba5ea55c68ab559a31fa767ba4e600117783a8b83645c112576"
+    },
+    {
+      "member": "gis_osm_roads_free_1.prj",
+      "bytes": 144,
+      "sha256": "ffc9162903c37f0867d1e7f36c20036a165f7aa555dda24c1ae0ee4328d2977f"
+    },
+    {
+      "member": "gis_osm_roads_free_1.shp",
+      "bytes": 152891996,
+      "sha256": "27bf37e87a2113381b4b45ace1be3e5809d2477f5c9eb7b9a58512d88d47d6b7"
+    },
+    {
+      "member": "gis_osm_roads_free_1.shx",
+      "bytes": 5902636,
+      "sha256": "0da183da6913035c5e7f53b10062e386b9e350a8dea20e0944a791b62db3affe"
+    }
+  ],
+  "fields": [
+    "osm_id",
+    "code",
+    "fclass",
+    "name",
+    "ref",
+    "oneway",
+    "maxspeed",
+    "layer",
+    "bridge",
+    "tunnel"
+  ],
+  "raw_research_pbf": [],
+  "national_bounds": [
+    118.1532554,
+    21.8972996,
+    122.0839432,
+    26.3830898
+  ],
+  "geometry": "LineString",
+  "features": 737817,
+  "raw_crs_correction": "Prompt describes EPSG3826; actual ZIP PRJ is EPSG4326, prior working CRS3826. Preserve both."
+}

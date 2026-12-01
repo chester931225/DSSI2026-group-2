@@ -1,0 +1,1829 @@
+{
+  "checks": [
+    {
+      "name": "Original source / protocol / manifest pinned bytes",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "All prior files unchanged except authorizedPROJECT",
+      "status": "Pass",
+      "qualification": "2245"
+    },
+    {
+      "name": "Pilot <=24 fixed IDs and2 per district",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 中山區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 中正區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 信義區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 內湖區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 北投區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 南港區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 士林區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 大同區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 大安區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 文山區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 松山區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot environmental extremes 萬華區",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "No accident dataset or label input in pilot producer",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "SHP lacks original node identity",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original six major classes preserved",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Free archive source4326 versus work3826",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Fixed456 geometry CRS and key",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300400013",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300400013",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300400013",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300400013",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300400013",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300400001",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300400001",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300400001",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300400001",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300400001",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300500004",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300500004",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300500004",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300500004",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300500004",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300500015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300500015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300500015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300500015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300500015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300200033",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300200033",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300200033",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300200033",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300200033",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300200017",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300200017",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300200017",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300200017",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300200017",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6301000012",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6301000012",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6301000012",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6301000012",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6301000012",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6301000020",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6301000020",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6301000020",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6301000020",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6301000020",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6301200041",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6301200041",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6301200041",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6301200041",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6301200041",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6301200015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6301200015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6301200015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6301200015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6301200015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300900018",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300900018",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300900018",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300900018",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300900018",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300900015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300900015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300900015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300900015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300900015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6301100048",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6301100048",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6301100048",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6301100048",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6301100048",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6301100006",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6301100006",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6301100006",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6301100006",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6301100006",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300600009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300600009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300600009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300600009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300600009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300600002",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300600002",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300600002",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300600002",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300600002",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300300037",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300300037",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300300037",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300300037",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300300037",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300300009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300300009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300300009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300300009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300300009",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300800036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300800036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300800036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300800036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300800036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300800015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300800015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300800015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300800015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300800015",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300100010",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300100010",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300100010",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300100010",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300100010",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300100024",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300100024",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300100024",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300100024",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300100024",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300700036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300700036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300700036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300700036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300700036",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot count 6300700016",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot density 6300700016",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Pilot compatible per-km 6300700016",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Original effective road length 6300700016",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Matched denominator algebra 6300700016",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "All physical intersection counts NA",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "All actual proxy junctions uncertain",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "No grade-conflict point directly counted",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "No full456 candidate file exists",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Full-city gate false",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "No environmental correlation or X-fit result",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000016",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000016",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000059",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000059",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000098",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000098",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000122",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000122",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000174",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000174",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000200",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000200",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000281",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000281",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000314",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000314",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000352",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000352",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000393",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000393",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000442",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000442",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000485",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000485",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000522",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000522",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000581",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000581",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000608",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000608",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000691",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000691",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000718",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000718",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000758",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000758",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000800",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000800",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000914",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000914",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP000961",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP000961",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001001",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001001",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001041",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001041",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001076",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001076",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001109",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001109",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001133",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001133",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001159",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001159",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001193",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001193",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001220",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001220",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001249",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001249",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001279",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001279",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001324",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001324",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001369",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001369",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001399",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001399",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001460",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001460",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001518",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001518",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001577",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001577",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001599",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001599",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001620",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001620",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001645",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001645",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001676",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001676",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001714",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001714",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001742",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001742",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001770",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001770",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001797",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001797",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001837",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001837",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP001885",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP001885",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002016",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002016",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002050",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002050",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002078",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002078",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002104",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002104",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002126",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002126",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002152",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002152",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002176",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002176",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002224",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002224",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002268",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002268",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002309",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002309",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002333",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002333",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002359",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002359",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002406",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002406",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002444",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002444",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002488",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002488",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002539",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002539",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002570",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002570",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002619",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002619",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002670",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002670",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002705",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002705",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002734",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002734",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002772",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002772",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002800",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002800",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002845",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002845",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002896",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002896",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002927",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002927",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002953",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002953",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP002978",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP002978",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003000",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003000",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003023",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003023",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003045",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003045",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003072",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003072",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003138",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003138",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003166",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003166",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003194",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003194",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003226",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003226",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003258",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003258",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003283",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003283",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003312",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003312",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003342",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003342",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003365",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003365",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003391",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003391",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003414",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003414",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003437",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003437",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003458",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003458",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003480",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003480",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003508",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003508",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003530",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003530",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent geometric branch point GP003556",
+      "status": "Pass",
+      "qualification": "vector projection reference, no topology inference"
+    },
+    {
+      "name": "Independent interior assignment GP003556",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Closed-form physical branches1",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Closed-form physical branches2",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Closed-form physical branches3",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Closed-form physical branches4",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Closed-form physical branches5",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Geometric X without shared endpoints not topological",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Saved synthetic rules allpass",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Complex/roundabout/ramps remain limited",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "12 distinct QA locations, no groundtruth claims",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Independent static XML count",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Equipment coverage not traffic coverage",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Legacy2024 timestamp not2026 current",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "No eligible historical inference from2026 static",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Historical actual station 2024",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Historical actual station 2025",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "VKT daily artificial unit",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "VKT annual leap-year artificial",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "No repeated day multiplication for actual daily totals",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Positive-domain J/A vs IR*RD0",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Positive-domain J/A vs IR*RD1",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Positive-domain J/A vs IR*RD5",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Log identity positive domains",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "16negative authorization gates reject",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "H6/171/Finding01–07 unchanged",
+      "status": "Pass",
+      "qualification": ""
+    },
+    {
+      "name": "Current GitHEAD/stage preserved",
+      "status": "Pass",
+      "qualification": ""
+    }
+  ],
+  "check_count": 363,
+  "all_pass": true,
+  "negative_authorization_cases": 16,
+  "sampled_geometric_points_independent_reconstruction": 96,
+  "protected_files": 2245,
+  "real_accident_outcome_model_fits": 0,
+  "new_outcome_correlations": 0,
+  "no_precision_recall_accuracy_estimates": true,
+  "independence": "Direct saved-source comparison, NumPy coordinate projections, brute-force polygon predicates, XML counts and PDF content; does not call processing/analysis helpers",
+  "qualifications": "Not statistical accuracy or ground-truth validation; LevelB and VKTBlock remain."
+}

@@ -1,0 +1,23 @@
+{
+  "conditions": {
+    "level_A": false,
+    "branch_definition_frozen": true,
+    "synthetic_pass": true,
+    "geometric_grade_crossing_not_confirmed": true,
+    "complex_policy_documented": true,
+    "village_boundary_policy": true,
+    "pilot_no_systemic_topology_gap": false,
+    "no_new_packages": true,
+    "no_bulk_download": true,
+    "formal_data_unchanged": true
+  },
+  "passed": false,
+  "decision": "STOP full-city construction; preserve limited proxy pilot",
+  "reason": "Level B, no source node identities/access/junction tags, all proxy counts unconfirmed",
+  "candidate_fullcity_rows": 0,
+  "not_generated": [
+    "candidate_village_intersection_features.csv",
+    "intersection_environmental_correlations.csv"
+  ],
+  "next": "Evaluate official traffic sources; future PBF+QA only after separate authorization"
+}

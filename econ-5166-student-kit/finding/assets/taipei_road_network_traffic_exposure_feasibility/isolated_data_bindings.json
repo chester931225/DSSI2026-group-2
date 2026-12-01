@@ -1,0 +1,435 @@
+{
+  "files": [
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/pilot_environment.csv",
+      "sha256": "7846cda8f50b79cde2f08e28989d15e0b71481debe5b5a8e0c383b1585750712",
+      "rows": 24,
+      "columns": 10,
+      "key": "village_id",
+      "fields": [
+        {
+          "name": "village_id",
+          "dtype_read": "str",
+          "definition": "Fixed CPTVID10digit string; original IDs unchanged"
+        },
+        {
+          "name": "district_name",
+          "dtype_read": "str",
+          "definition": "Original standard district name"
+        },
+        {
+          "name": "standard_village_name",
+          "dtype_read": "str",
+          "definition": "Original processed village name"
+        },
+        {
+          "name": "village_area_km2",
+          "dtype_read": "float64",
+          "definition": "Original geometry.area/1e6; fixed polygon, no repair"
+        },
+        {
+          "name": "osm_road_length_km",
+          "dtype_read": "float64",
+          "definition": "Original selected planar union length excluding shared-boundary lines, km"
+        },
+        {
+          "name": "osm_inclusive_road_length_m",
+          "dtype_read": "float64",
+          "definition": "Original selected planar union inclusive length, m; compatible proxy diagnostic denominator"
+        },
+        {
+          "name": "osm_road_density",
+          "dtype_read": "float64",
+          "definition": "Original effective selected road km / fixed km2"
+        },
+        {
+          "name": "osm_major_road_ratio",
+          "dtype_read": "float64",
+          "definition": "Original six-class major selected union length / total selected length"
+        },
+        {
+          "name": "selection_role",
+          "dtype_read": "str",
+          "definition": "Each district environmental RD min or max, fixed before proxy results"
+        },
+        {
+          "name": "selection_fallback",
+          "dtype_read": "str",
+          "definition": "Predefined deterministic tie fallback; none used"
+        }
+      ]
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/pilot_village_results.csv",
+      "sha256": "72da14898f36ae7323c9dee2d9db0424bf7b1a307d91cdeafb1b741576fae532",
+      "rows": 24,
+      "columns": 24,
+      "key": "village_id",
+      "fields": [
+        {
+          "name": "village_id",
+          "dtype_read": "str",
+          "definition": "Fixed CPTVID10digit string; original IDs unchanged"
+        },
+        {
+          "name": "district_name",
+          "dtype_read": "str",
+          "definition": "Original standard district name"
+        },
+        {
+          "name": "standard_village_name",
+          "dtype_read": "str",
+          "definition": "Original processed village name"
+        },
+        {
+          "name": "village_area_km2",
+          "dtype_read": "float64",
+          "definition": "Original geometry.area/1e6; fixed polygon, no repair"
+        },
+        {
+          "name": "osm_road_length_km",
+          "dtype_read": "float64",
+          "definition": "Original selected planar union length excluding shared-boundary lines, km"
+        },
+        {
+          "name": "osm_inclusive_road_length_m",
+          "dtype_read": "float64",
+          "definition": "Original selected planar union inclusive length, m; compatible proxy diagnostic denominator"
+        },
+        {
+          "name": "osm_road_density",
+          "dtype_read": "float64",
+          "definition": "Original effective selected road km / fixed km2"
+        },
+        {
+          "name": "osm_major_road_ratio",
+          "dtype_read": "float64",
+          "definition": "Original six-class major selected union length / total selected length"
+        },
+        {
+          "name": "selection_role",
+          "dtype_read": "str",
+          "definition": "Each district environmental RD min or max, fixed before proxy results"
+        },
+        {
+          "name": "selection_fallback",
+          "dtype_read": "str",
+          "definition": "Predefined deterministic tie fallback; none used"
+        },
+        {
+          "name": "method_id",
+          "dtype_read": "str",
+          "definition": "GEO-P1 only, uncertain geometry crossing proxy"
+        },
+        {
+          "name": "confirmed_intersection_count",
+          "dtype_read": "float64",
+          "definition": "All NA: shared original OSM nodes and physical junction entities unavailable"
+        },
+        {
+          "name": "geometry_proxy_unique_count",
+          "dtype_read": "int64",
+          "definition": "Number of unconfirmed GEO-P1 points with unique interior match to this pilot village; not physical intersections"
+        },
+        {
+          "name": "geometry_proxy_density",
+          "dtype_read": "float64",
+          "definition": "Unconfirmed unique geometry count / fixed area km2"
+        },
+        {
+          "name": "geometry_proxy_per_inclusive_road_km",
+          "dtype_read": "float64",
+          "definition": "Unconfirmed unique count / original inclusive selected union road km; planar grade caveat"
+        },
+        {
+          "name": "geometry_proxy_per_original_road_km",
+          "dtype_read": "float64",
+          "definition": "Diagnostic only: proxy count / original effective road km; boundary road denominator differs"
+        },
+        {
+          "name": "boundary_proxy_count",
+          "dtype_read": "int64",
+          "definition": "GEO-P1 boundary-only points covered by this village; not a mutually exclusive city sum"
+        },
+        {
+          "name": "boundary_fractional_weight",
+          "dtype_read": "float64",
+          "definition": "Supplement: sum1/k over k actual covering polygons of each boundary-only proxy"
+        },
+        {
+          "name": "geometry_proxy_weighted_count",
+          "dtype_read": "float64",
+          "definition": "Unique interior proxy count + supplemental boundary fractions"
+        },
+        {
+          "name": "grade_conflict_point_count",
+          "dtype_read": "int64",
+          "definition": "Covered source crossing points where any layer/bridge/tunnel pair signature differs; conservative exclusion may omit bridge transitions"
+        },
+        {
+          "name": "all_proxy_unconfirmed_count",
+          "dtype_read": "int64",
+          "definition": "Every unique interior proxy remains unconfirmed, equals geometry_proxy_unique_count"
+        },
+        {
+          "name": "valid_for_formal_intersection_features",
+          "dtype_read": "bool",
+          "definition": "False for all pilot rows; no LevelA"
+        },
+        {
+          "name": "source_snapshot",
+          "dtype_read": "str",
+          "definition": "2025-01-01T21:21:00Z Geofabrik README date"
+        },
+        {
+          "name": "road_denominator_note",
+          "dtype_read": "str",
+          "definition": "Definition limitation text"
+        }
+      ]
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/pilot_geometry_crossings.csv",
+      "sha256": "c2c4058c566b9219b60862e955944702ef0926acfb25200976166dd51c368b99",
+      "rows": 2013,
+      "columns": 26,
+      "key": "point_id",
+      "fields": [
+        {
+          "name": "point_id",
+          "dtype_read": "str",
+          "definition": "Deterministic GP integer-order key; only a computational point, not OSM node ID"
+        },
+        {
+          "name": "x_m",
+          "dtype_read": "float64",
+          "definition": "Unchanged computed intersection x, EPSG3826 metres"
+        },
+        {
+          "name": "y_m",
+          "dtype_read": "float64",
+          "definition": "Unchanged computed intersection y, EPSG3826 metres"
+        },
+        {
+          "name": "max_signature_geometric_branches",
+          "dtype_read": "int64",
+          "definition": "Maximum distinct outgoing geometric rays within identical(layer,bridge,tunnel) signature; no original-node claim"
+        },
+        {
+          "name": "all_geometric_branches",
+          "dtype_read": "int64",
+          "definition": "All signatures outgoing rays count, diagnostic only"
+        },
+        {
+          "name": "proxy_candidate",
+          "dtype_read": "bool",
+          "definition": "True only>=3 geometric rays with compatible pair and no conflicting height pair; still uncertain"
+        },
+        {
+          "name": "grade_conflict_excluded",
+          "dtype_read": "bool",
+          "definition": "Some source-line pair has distinct height signature; not counted as confirmed intersection"
+        },
+        {
+          "name": "topology_confirmed",
+          "dtype_read": "bool",
+          "definition": "False; original node connectivity not verified"
+        },
+        {
+          "name": "quality",
+          "dtype_read": "str",
+          "definition": "Explicit unconfirmed geometry / excluded quality status"
+        },
+        {
+          "name": "accepted_pairs",
+          "dtype_read": "int64",
+          "definition": "Same height-signature geometry pair count, not confirmation"
+        },
+        {
+          "name": "excluded_pairs",
+          "dtype_read": "int64",
+          "definition": "Conflicting signature pair count"
+        },
+        {
+          "name": "endpoint_pair_N",
+          "dtype_read": "int64",
+          "definition": "Pairs with at least one exact exported line endpoint at crossing; not shared OSM node identity"
+        },
+        {
+          "name": "source_rows",
+          "dtype_read": "str",
+          "definition": "Pipe-separated original nationalSHP row references (FID+1)"
+        },
+        {
+          "name": "osm_way_ids",
+          "dtype_read": "str",
+          "definition": "Pipe-separated retained osm_id way labels, not original node IDs"
+        },
+        {
+          "name": "source_line_indices",
+          "dtype_read": "str",
+          "definition": "Indices in reproducible temporary regional source selection, use source_rows for stable archive lookup"
+        },
+        {
+          "name": "fclasses",
+          "dtype_read": "str",
+          "definition": "Original selected road class labels at point"
+        },
+        {
+          "name": "layers",
+          "dtype_read": "str",
+          "definition": "Original height layer values at point"
+        },
+        {
+          "name": "bridge_present",
+          "dtype_read": "bool",
+          "definition": "At least one intersecting source line bridge=T"
+        },
+        {
+          "name": "tunnel_present",
+          "dtype_read": "bool",
+          "definition": "At least one intersecting source line tunnel=T"
+        },
+        {
+          "name": "assignment",
+          "dtype_read": "str",
+          "definition": "unique_interior / boundary / overlap_nonunique / unmatched under original polygons"
+        },
+        {
+          "name": "unique_village_id",
+          "dtype_read": "str",
+          "definition": "Only when within and covers each yield same sole village; elseNA"
+        },
+        {
+          "name": "covered_village_ids",
+          "dtype_read": "int64",
+          "definition": "All actual original polygons covering point; no nearest matching"
+        },
+        {
+          "name": "pilot_covered_village_ids",
+          "dtype_read": "int64",
+          "definition": "Subset of covering polygons in frozen24pilot"
+        },
+        {
+          "name": "city_boundary",
+          "dtype_read": "bool",
+          "definition": "Point distance<=1e-7m to original city union boundary, numerical diagnostic only"
+        },
+        {
+          "name": "boundary_weight",
+          "dtype_read": "float64",
+          "definition": "1/k for boundary-only k covering polygons, otherwiseNA"
+        },
+        {
+          "name": "point_wkt",
+          "dtype_read": "str",
+          "definition": "EPSG3826 computational point WKT"
+        }
+      ]
+    },
+    {
+      "path": "data/processed/unit62a_road_candidate_pilot/current_vd_equipment_locations.csv",
+      "sha256": "88a20e20a206ef0d76eda129add06825ee866e108bdf34dce8de28e1a76d069c",
+      "rows": 726,
+      "columns": 18,
+      "key": "device_id",
+      "fields": [
+        {
+          "name": "device_id",
+          "dtype_read": "str",
+          "definition": "Static XML VDID, unique in this response"
+        },
+        {
+          "name": "longitude",
+          "dtype_read": "float64",
+          "definition": "XML WGS84 longitude, degrees"
+        },
+        {
+          "name": "latitude",
+          "dtype_read": "float64",
+          "definition": "XML WGS84 latitude, degrees"
+        },
+        {
+          "name": "road_name",
+          "dtype_read": "str",
+          "definition": "Static XML road label"
+        },
+        {
+          "name": "road_id",
+          "dtype_read": "str",
+          "definition": "Static XML RoadID; not OSM way ID"
+        },
+        {
+          "name": "detection_link_ids",
+          "dtype_read": "str",
+          "definition": "Static DetectionLink LinkID labels; no historic OSM correspondence"
+        },
+        {
+          "name": "bearings",
+          "dtype_read": "str",
+          "definition": "Static link Bearings"
+        },
+        {
+          "name": "directions",
+          "dtype_read": "str",
+          "definition": "Static link RoadDirection codes"
+        },
+        {
+          "name": "link_N",
+          "dtype_read": "int64",
+          "definition": "Number of static detection-link records, not length coverage"
+        },
+        {
+          "name": "start_text",
+          "dtype_read": "str",
+          "definition": "Static road-section start text, empty retained"
+        },
+        {
+          "name": "end_text",
+          "dtype_read": "str",
+          "definition": "Static road-section end text, empty retained"
+        },
+        {
+          "name": "source_UpdateTime",
+          "dtype_read": "str",
+          "definition": "Actual2026-11-11 static XML header; not2024/2025"
+        },
+        {
+          "name": "historical_2024_2025_eligible",
+          "dtype_read": "bool",
+          "definition": "False; current equipment is not historical eligible volume"
+        },
+        {
+          "name": "unique_village_id",
+          "dtype_read": "str",
+          "definition": "Only when within and covers each yield same sole village; elseNA"
+        },
+        {
+          "name": "assignment",
+          "dtype_read": "str",
+          "definition": "unique_interior / boundary / overlap_nonunique / unmatched under original polygons"
+        },
+        {
+          "name": "covered_village_ids",
+          "dtype_read": "str",
+          "definition": "All actual original polygons covering point; no nearest matching"
+        },
+        {
+          "name": "x_m",
+          "dtype_read": "float64",
+          "definition": "Unchanged computed intersection x, EPSG3826 metres"
+        },
+        {
+          "name": "y_m",
+          "dtype_read": "float64",
+          "definition": "Unchanged computed intersection y, EPSG3826 metres"
+        }
+      ]
+    }
+  ],
+  "producer": "data/code/prepare_unit62a_road_candidate_pilot.ipynb",
+  "documentation": "data/processed/unit62a_road_candidate_pilot/unit62a_candidate_pilot_documentation.ipynb",
+  "role": "Isolated feasibility pilot and current equipment QA only; not formal DatasetB / Association inputs",
+  "csv": "UTF8 BOM, LF; __MISSING__ isNA; empty text retained by source semantics; current doc reads keep_default_na=False except sentinel",
+  "rights": "OSM-derived geometry/attributes underODbL1.0; OpenStreetMap contributors andGeofabrik attribution. Official currentVD source open license1.0. Report PDFs reused for finite verification; no blanket report redistribution rights inferred."
+}

@@ -1,0 +1,390 @@
+{
+  "stage": 15,
+  "label": "Environmental diagnostics NOT APPLICABLE",
+  "updated_at_utc": "2026-12-01T16:45:52.833270+00:00",
+  "status": "in_progress",
+  "completed": [
+    "Actual evidence saved; audit checkpoint record"
+  ],
+  "remaining": [
+    "Final handoff"
+  ],
+  "next_authorized_task": "Final handoff",
+  "input_pins": {
+    "data/processed/association/taipei_association_pooled.csv": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17",
+    "data/processed/association/taipei_association_annual.csv": "8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a",
+    "finding/assets/taipei_correlation_exploratory_association/chapter6_association_protocol_approved_v1_0.json": "0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf",
+    "finding/assets/taipei_correlation_exploratory_association/delivery_manifest.json": "4ee7cda79ee199b2759c5cbd07c1a1ff770c2f78ee0d3c3c4a80e2d820d83ad5",
+    "finding/assets/taipei_road_network_traffic_exposure_feasibility/delivery_manifest.json": "4c83ee79e86fca03d031e56b15b9e2468e8bcd59504d140c88ec7c5433cf8a62",
+    "data/raw/taiwan-250101-free.shp.zip": "ad19e79129efc0a447db5fe5d684e732199a900251f04f2aacef821cfa9ff1ab",
+    "data/raw/G97_A_CAVLGE_P.shp": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+    "data/processed/unit62a_road_candidate_pilot/pilot_geometry_crossings.csv": "c2c4058c566b9219b60862e955944702ef0926acfb25200976166dd51c368b99",
+    "data/processed/unit62a_road_candidate_pilot/pilot_environment.csv": "7846cda8f50b79cde2f08e28989d15e0b71481debe5b5a8e0c383b1585750712"
+  },
+  "pbf_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+  "protocol_sha256": "a8ef48f8aec0c45a818d3dbb144a432ac4590f803d8b33901c24f187dac9f66b",
+  "new_accident_outcome_associations": 0,
+  "real_accident_outcome_model_fits": 0,
+  "git_writes": 0,
+  "audit_record_created_after_processing": true,
+  "new_processing_executed": false,
+  "actual_stage_status": "Not applicable; no qualified fullcity table",
+  "pilot_completed": true,
+  "pilot_human_review": "Pending",
+  "full_city_constructed": false,
+  "final_delivery_audit_appendix": {
+    "note": "Added at delivery; original step status/timestamp retained, not a repeated processing execution",
+    "artifact_fingerprints": [
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/01-source-structure.png",
+        "bytes": 89749,
+        "sha256": "083998e9fca8f28bf20f9e295cd436be91d2adfdd77f7302a944e622c1a5de24"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/02-road-length.png",
+        "bytes": 83003,
+        "sha256": "37c8bf4e5fa9d205cae4827ae776a12d1678f48eadea7738d6d91fa13b7b71a6"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/03-simplification-concept.png",
+        "bytes": 54273,
+        "sha256": "4389840b6c224fd5f71a859ee40f8af67cf6042fe618b561d54a13dc55fe1e8f"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/04-node-branch.png",
+        "bytes": 85083,
+        "sha256": "b11396c9c8dad4a358c64a622749e13e7b8739a6fc2f4ad7c47a9bec3f12b3d1"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/05-grade-policy.png",
+        "bytes": 96408,
+        "sha256": "ecd68305a9babe2b1e85c9816916b28d40876fb4f05c19ae72ae1adef1e4104f"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/06-frozen-pilot.png",
+        "bytes": 204801,
+        "sha256": "3135ef8eb6668d2a8280f03b031da9665e2751bfdd79422440996e21565b1b56"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/07-pilot-comparison.png",
+        "bytes": 100955,
+        "sha256": "873da19ffdd21b4c61e0c8cbeb5fa2452511d9cd06fe5764c479459295b8ef7a"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/08-geometry-topology.png",
+        "bytes": 65324,
+        "sha256": "78f9a597e426b65613bcac4229ffff28fdc1eb54bc942da0b73122c3d88c5957"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/09-consolidation-gate.png",
+        "bytes": 84338,
+        "sha256": "916dec45a38d5937d10726b83bc78aee238a1e607e80d822de5a6c527cc6592b"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/10-qa-01.png",
+        "bytes": 593130,
+        "sha256": "74e742835374c55a7ded1bcb973319cc9ddc8ddd7e203f23c8a02253a87bb443"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/10-qa-02.png",
+        "bytes": 529618,
+        "sha256": "9be09e73a43d475cccc9d78c8d0b1837c8c38aa649e3589267840ad8443dd52c"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/10-qa-03.png",
+        "bytes": 504191,
+        "sha256": "f8733983801243aba83a33346bf516cceafefb6d691faeabd926561f3507bd63"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/10-qa-04.png",
+        "bytes": 539592,
+        "sha256": "325be37303f1939131d9e71073e8d9f4957ef95d01cb933770ac98c6db81b07e"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/10-qa-05.png",
+        "bytes": 543695,
+        "sha256": "ee85edd8e14857de8fd7a8790625f5f4b50228f077e072306a7a1b1bb2205fcc"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/10-qa-06.png",
+        "bytes": 461812,
+        "sha256": "58604276cbbf3a60c5faa871d60cb3ce4d8bde6186dcf29f2009c2ccf946db8a"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/11-pilot-types.png",
+        "bytes": 107097,
+        "sha256": "90b51ddfa02dae84ca1903a684d99ea93b710612f040a28a720cb9b1b1e90aa8"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/12-boundary-policy.png",
+        "bytes": 78586,
+        "sha256": "aa0b2c1a16218b6b5d7900fbedabc79e2dea45e690171510f12f7d1d7c6cbb4f"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/13-adoption.png",
+        "bytes": 94788,
+        "sha256": "73f03c2484f6a67781e17376eeb0ae32c845fafdc08dc1964790a0ac2181b7db"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/14-real-simplification.png",
+        "bytes": 174242,
+        "sha256": "16e8600515e82fd8014e07abb6a383dc75f52c6afcac2ad80e75fdd6d438a212"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/conditional_stage_status.json",
+        "bytes": 293,
+        "sha256": "22028889bee52b1a633f796711af2c7a9134925eafdc78c7c2d40b17069682b4"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/dataset_bindings.json",
+        "bytes": 3335,
+        "sha256": "dcbcb372798c4e6f591941ba836749ac0604009025ebb9a234c2f7a4b6be9d68"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/figure_registry.json",
+        "bytes": 4151,
+        "sha256": "d0a6f2eda6d7829355a54f5812a006cc68a06bb8d506f721f7d8c9904adcbf4a"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/geometry_topology_comparison.csv",
+        "bytes": 522204,
+        "sha256": "fba5caa1fa0b9234f92ae1a11f624804bc13c284372e45f3e888bfece69926ef"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/geometry_topology_comparison_summary.json",
+        "bytes": 857,
+        "sha256": "0d444c0e7069b3191b6948bee56200279266f82eb759ca9715d1e3da4c88c641"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/git_final_state.json",
+        "bytes": 2303,
+        "sha256": "28575f81063ce5151afeb98ebbaa21f118f407fa5f958d48778fa02dd0f194da"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/historical_pbf_source_manifest.json",
+        "bytes": 2852,
+        "sha256": "e89eef9967daf494d92d5cd6f16dc20b05d7ac4a0a4151e976af2578b69b8982"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/independent_pbf_header.json",
+        "bytes": 497,
+        "sha256": "07f98b115c1dc727d1b855252f752cfec24bd32a01ce9b6ba44255cb591eac78"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/independent_raw_pbf_scan.json",
+        "bytes": 379,
+        "sha256": "3bf02240172450eb3fd8a21add7b3648916309fc2a17f109dffce38dc6a3bb53"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_candidate_adoption_proposal.json",
+        "bytes": 3537,
+        "sha256": "e6d4b2425926583a550c70ad9cbde79c0294ab6845b75a2e76502813db5339e2"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_definition_registry_v2_0.json",
+        "bytes": 1123,
+        "sha256": "145068b733824ebe16fb4d8870f8014e8d914e83c42350d010b86e8c17b4e81f"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_method_registry.json",
+        "bytes": 732,
+        "sha256": "e63ce9ea85916cc786fc6f28d973e34a58d7ed708602e11a55325712a975f63e"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_pilot_human_review.csv",
+        "bytes": 8232,
+        "sha256": "d450707d964db9d2ce2dba6177836225703bfb4b9e3b11d6bf16f6e75aa0c043"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_pilot_results.csv",
+        "bytes": 8420,
+        "sha256": "5d58199ef1912859f395ace5cd932fbae1ce243fadc5de8de8c5e68c4a96383f"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_pilot_sample.csv",
+        "bytes": 3342,
+        "sha256": "76afd6b2eaa6834a539841ce74f319fa9b564858c045ba9e22dc500a68ea2b46"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_synthetic_test_specification.json",
+        "bytes": 856,
+        "sha256": "013837f34cea65b8751e972dd49d36d73b0527f4d8a9fda344e51ca8430f0a3f"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/intersection_synthetic_tests.json",
+        "bytes": 3162,
+        "sha256": "da64987576be72f86287ea2c732a0879152e0d3d5f304fdf2afa333de9da1167"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/notebook_execution.json",
+        "bytes": 1643,
+        "sha256": "ec3050db6110296beade4b5a3812a350b069cd95637f76032c6c588f767c5ce9"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/osm_topology_environment_manifest.json",
+        "bytes": 54144,
+        "sha256": "cc6daf2f97f1c8a4a2bb0f1ddbdb3d183d949d871b3c22d1297353c1fe59ce24"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/pbf_header_metadata.json",
+        "bytes": 508,
+        "sha256": "e7e5a95ad11e5b51f801e9d12506d3d7a53b84bedc05adc14b58f316a7617e65"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/pbf_parse_execution.json",
+        "bytes": 838,
+        "sha256": "7717b21effd2152c60414c48d74a3567215259a2508e71570193f34de6521c6c"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/pbf_shp_road_length_comparison.csv",
+        "bytes": 108918,
+        "sha256": "70dbf91270ac462ec399f6f6e336f2dda86a90ea3c326c0781473e72ce78cb17"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/pbf_shp_way_comparison.csv",
+        "bytes": 4294690,
+        "sha256": "b4ceff71c04c249ded5b4b83df7b067b7083f35ae73c900af29298f3afd357d3"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/pbf_structure_audit.json",
+        "bytes": 3942825,
+        "sha256": "6b7356cd24b68da83156ce68d6582e616bbe4f4dfd369ab93bca08655cd0112b"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/pbf_transfer_attempts.json",
+        "bytes": 421,
+        "sha256": "d0741041e1baf7f3256b793ddd54f972d0e6d29d5145c7a6b9677541989a04e7"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/pilot_visual_qa_registry.json",
+        "bytes": 21571,
+        "sha256": "9132d58e9037f2920f96c14cc088865a10c51d95e9a140c292941583af76855b"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/PROJECT_update_validation.json",
+        "bytes": 256,
+        "sha256": "a94e2856470c04e24760015bef25eabd95bfb261565076e6d0d359a9cd8a6635"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/protected_artifact_registry.json",
+        "bytes": 517261,
+        "sha256": "34f6600a53c0ff301207b13cf79c7024fcef1a57102d75b6767f973281bbb3d9"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/reproducibility.json",
+        "bytes": 1237,
+        "sha256": "021cd36cc16e896c591bad3f96d1ca9abbc347fe7513f0f40b443ab2ff2b0bf0"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/road_class_harmonization_registry.csv",
+        "bytes": 3441,
+        "sha256": "40edc14672b179616fad1d48481ded15e9aa72a4b8d7dec0e4a6df311b2046ad"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/road_topology_integrity.json",
+        "bytes": 4444,
+        "sha256": "4a19aeefa83250482684a8fc701e72e325879bad5a4338888f3a348f99ff88e6"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/roundabout_component_diagnostics.csv",
+        "bytes": 5926,
+        "sha256": "039ccb3959c68f932e6cc4e004ffb389db92663cc8ebbab4a60affab4d768acd"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/snapshot_consistency_review.json",
+        "bytes": 1373,
+        "sha256": "8e26df7c9f9666814e553b71a6b38a6eaee75f415ffbf31ff6732308a9f5d429"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/supplementary_research_design_proposal.json",
+        "bytes": 2453,
+        "sha256": "6f344911d4d5f7c1b0f104b0f886351cacd2404a83048510ebf037ecf20c1777"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/technical_issue_log.json",
+        "bytes": 745,
+        "sha256": "0f211703775d426f37e83d4493a355afd9288249e8195cca681a69cb6ca2b65a"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/topology_geometry_reverse_comparison.csv",
+        "bytes": 185403,
+        "sha256": "f47a9d59182386a197859cc39cd9d81606892fec29eadb643a087ac2acaba06b"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/topology_processing_execution.json",
+        "bytes": 635,
+        "sha256": "0251c09379da21f7cf033114682d3fcba802b1a86a92edc1db4f472629d40f76"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62_final_student_review.json",
+        "bytes": 271,
+        "sha256": "7e5619762a9f79efe5592562f974f6c1647b5f6a9f46addf37c50897f1010eea"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62a_final_student_review.json",
+        "bytes": 271,
+        "sha256": "7e5619762a9f79efe5592562f974f6c1647b5f6a9f46addf37c50897f1010eea"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_acceptance_review.json",
+        "bytes": 15280,
+        "sha256": "fbc66184c6f8ca7334241d5f93f2bdcfb8ccebd194007262c1cf44cb7a0bec46"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_final_delivery_audit.json",
+        "bytes": 577,
+        "sha256": "e73911b2d56f681c785a6ff9acb6764719299314deeffd12e41b4aa7c6daf947"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_full_city_construction_gate.json",
+        "bytes": 3193,
+        "sha256": "9c243837f0b7bd854959c1e909dddc1909101712636fdd87475b8988a2dca28a"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_independent_verification.json",
+        "bytes": 34814,
+        "sha256": "bc7b7c043a7b5bd10f4d1a5bb3dc3078ce2b3ffdfd71377ffcc6c0f8518a1307"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_negative_authorization_tests.json",
+        "bytes": 2500,
+        "sha256": "dd8e483ce39b209036f4ee813b950ab2b8f30fcdb35831c2b3afb6ae2e3154ff"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_request.txt",
+        "bytes": 58980,
+        "sha256": "a274fc7ffdde0e660799f7bdbcec2f02f3c901a5b4a07d1f67da12ce01e3f8af"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_research_protocol.json",
+        "bytes": 2683,
+        "sha256": "a8ef48f8aec0c45a818d3dbb144a432ac4590f803d8b33901c24f187dac9f66b"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_student_authorization.json",
+        "bytes": 1020,
+        "sha256": "dd547743bc223d7e83f9926830f5cc16dfa395ba1d790357940c201ad147c8d7"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unit62b_student_decision_handoff.json",
+        "bytes": 1857,
+        "sha256": "f4729634dd1163c74288fb4a0e8e33b9c653c362a04d2f0fefdfe6e010a80571"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/unmatched_shp_raw_pbf_diagnosis.json",
+        "bytes": 69,
+        "sha256": "42070f6f3a012599fbcb037ba732a131adc423c03e5c5da38bd42c30921705db"
+      },
+      {
+        "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/workspace_preflight.json",
+        "bytes": 27894,
+        "sha256": "f1c96e82be6bc7fd968f22a32d8ab4daf1cfe48df540d9dc31fcba9510e0f211"
+      }
+    ],
+    "tool_environment_manifest_sha256": "cc6daf2f97f1c8a4a2bb0f1ddbdb3d183d949d871b3c22d1297353c1fe59ce24",
+    "pilot_human_review": "Pending",
+    "full_city_constructed": false,
+    "formal_model_fits": 0,
+    "outcome_associations": 0
+  }
+}

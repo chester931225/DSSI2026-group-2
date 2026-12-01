@@ -1,0 +1,440 @@
+{
+  "files": {
+    "pilot_intersection_features.csv": {
+      "village_id": {
+        "definition": "原固定10碼CPTVID，字串鍵",
+        "unit": "ID",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "district_name": {
+        "definition": "原固定里界行政區名",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "standard_village_name": {
+        "definition": "原已接受crosswalk里名",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "fixed_area_km2": {
+        "definition": "原EPSG3826固定里界geometry.area /1e6；不修界",
+        "unit": "km2",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "original_effective_road_km": {
+        "definition": "原15類道路線聯集扣共界後長度",
+        "unit": "km",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "original_inclusive_road_km": {
+        "definition": "原15類道路線聯集含共界長度",
+        "unit": "km",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "original_road_density": {
+        "definition": "原effective road km /固定km2，保持原值",
+        "unit": "km/km2",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "pbf_inclusive_road_km": {
+        "definition": "同快照同15類PBF線聯集含共界長度",
+        "unit": "km",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "pbf_effective_road_km": {
+        "definition": "PBF相同線聯集扣原共界線段長度",
+        "unit": "km",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "GEO_P1": {
+        "definition": "原6.2A未確認幾何代理數；不是真值",
+        "unit": "points",
+        "dtype": "int64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "INT_S1_ordinary_count": {
+        "definition": "VB-S1唯一內部、≥3實體分支、排除匝道/圓環及明示不確定標籤的OSM拓樸節點數",
+        "unit": "nodes",
+        "dtype": "int64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "INT_S2_D10_count": {
+        "definition": "10m最大群內距離的實體整合尚受阻；NA不是0",
+        "unit": "NA; blocked",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "INT_S2_D20_count": {
+        "definition": "20m最大群內距離的實體整合尚受阻；NA不是0",
+        "unit": "NA; blocked",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "uncertain_count": {
+        "definition": "原Node共享但高度/access/area/重訪等問題的≥3分支節點數",
+        "unit": "nodes",
+        "dtype": "int64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "ramp_junction_node_count": {
+        "definition": "無其他不確定旗標且連至motorway或*_link的特殊網絡交會節點；不當普通實體路口",
+        "unit": "nodes",
+        "dtype": "int64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "roundabout_entry_node_count": {
+        "definition": "無其他不確定旗標且連至junction=roundabout/circular的入口節點；不是圓環處數",
+        "unit": "nodes",
+        "dtype": "int64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "boundary_count": {
+        "definition": "符合精確共界且涵蓋該Pilot里的原degree≥3節點診斷，不以容差吸附",
+        "unit": "nodes",
+        "dtype": "int64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "INT_S1_density": {
+        "definition": "INT_S1_ordinary_count / fixed_area_km2",
+        "unit": "nodes/km2",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "INT_S1_per_inclusive_road_km": {
+        "definition": "INT_S1_ordinary_count / pbf_inclusive_road_km；分母仍含原15類道路",
+        "unit": "nodes/km",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "pbf_inclusive_road_density": {
+        "definition": "pbf_inclusive_road_km / fixed_area_km2；僅相容性恆等式診斷",
+        "unit": "km/km2",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "method_id": {
+        "definition": "明示INT-S1/VB-S1，未完成實體整合",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "physical_intersection_confirmed_count": {
+        "definition": "沒有獨立地面真值或人工確認，全部NA",
+        "unit": "NA; not measured",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "formal_feature_adoption": {
+        "definition": "全部False；不修改正式Registry或Association",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "quality": {
+        "definition": "原始OSM／人工QA／整合限制文字",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      }
+    },
+    "pilot_topological_junction_nodes.csv": {
+      "node_id": {
+        "definition": "原始OSM Node ID，按識別類別處理，不計均值",
+        "unit": "ID",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "x_m": {
+        "definition": "原OSM座標轉EPSG3826東向，不吸附",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "y_m": {
+        "definition": "原OSM座標轉EPSG3826北向，不吸附",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "physical_branch_count": {
+        "definition": "該Node的唯一無向鄰接Node數，同一unordered pair多Way只計一次；不是directed degree",
+        "unit": "branches",
+        "dtype": "int64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "connected_way_ids": {
+        "definition": "連接該Node的原Way IDs有序JSON清單",
+        "unit": "JSON IDs",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "neighbor_node_ids": {
+        "definition": "唯一實體分支另一端的原Node IDs JSON清單",
+        "unit": "JSON IDs",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "road_classes": {
+        "definition": "相連Way的原highway類別集合",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "grade_signatures": {
+        "definition": "相連Way的[layer,bridge,tunnel]組合；缺值工作0/no不證明地面",
+        "unit": "JSON categories",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "roundabout": {
+        "definition": "任一相連Way帶junction=roundabout/circular；原標籤不保證完整",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "ramp": {
+        "definition": "任一相連Way屬motorway或*_link；保守廣義網絡分流旗標",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "bridge_end_connection_preserved": {
+        "definition": "任一bridge/tunnel Way以此Node作端點；保留連接且衝突另列不確定",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "explicit_access_restriction": {
+        "definition": "access、vehicle或motor_vehicle任一明示no/private；缺值不自行判禁止",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "coincident_branch_geometry": {
+        "definition": "不同鄰接Node ID卻具完全相同第一段端座標；不盲合併",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "candidate_valid": {
+        "definition": "符合普通INT-S1工作契約，不代表官方實體路口真值",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "candidate_type": {
+        "definition": "ordinary／uncertain／ramp／roundabout入口互斥工作分層",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "uncertainty_reason": {
+        "definition": "高度衝突、access、area、分支共點或Way重訪；空值表示無已登錄旗標，非已地面驗證",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "formal_feature_adoption": {
+        "definition": "全部False；不修改正式Registry或Association",
+        "unit": "boolean",
+        "dtype": "bool",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "village_id": {
+        "definition": "原固定10碼CPTVID，字串鍵",
+        "unit": "ID",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "spatial_assignment": {
+        "definition": "原固定里幾何contains/covers分類，Pilot輸出僅唯一內部",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "covered_village_ids": {
+        "definition": "原幾何covers的全部CPTVID JSON清單",
+        "unit": "JSON IDs",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "vb_s2_weight": {
+        "definition": "精確合格共界的1/k政策；Pilot唯一內部為1，非已建立全市VB-S2",
+        "unit": "weight",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      }
+    },
+    "road_length_compatibility.csv": {
+      "village_id": {
+        "definition": "原固定10碼CPTVID，字串鍵",
+        "unit": "ID",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "district_name": {
+        "definition": "原固定里界行政區名",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "standard_village_name": {
+        "definition": "原已接受crosswalk里名",
+        "unit": "category",
+        "dtype": "str",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "fixed_area_km2": {
+        "definition": "原EPSG3826固定里界geometry.area /1e6；不修界",
+        "unit": "km2",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "original_effective_m": {
+        "definition": "原SHP原15道路資格中扣除原精確共界線段的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "original_inclusive_m": {
+        "definition": "原SHP原15道路資格中包含共界的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "pbf_effective_m": {
+        "definition": "PBF原15道路資格中扣除原精確共界線段的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "pbf_inclusive_m": {
+        "definition": "PBF原15道路資格中包含共界的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "original_major_effective_m": {
+        "definition": "原SHP原15道路資格中六major類扣除共界的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "pbf_major_effective_m": {
+        "definition": "PBF原15道路資格中六major類扣除共界的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "original_major_inclusive_m": {
+        "definition": "原SHP原15道路資格中六major類包含共界的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "pbf_major_inclusive_m": {
+        "definition": "PBF原15道路資格中六major類包含共界的里內線聯集長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "effective_difference_m": {
+        "definition": "PBF effective−原SHP effective里內長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "inclusive_difference_m": {
+        "definition": "PBF inclusive−原SHP inclusive里內長度",
+        "unit": "m",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "effective_relative_difference": {
+        "definition": "(PBF effective−原SHP effective) /原SHP effective；非百分比",
+        "unit": "fraction",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      },
+      "inclusive_relative_difference": {
+        "definition": "(PBF inclusive−原SHP inclusive) /原SHP inclusive；非百分比",
+        "unit": "fraction",
+        "dtype": "float64",
+        "missing_policy": "Blocked/unmeasured=>NA; observed complete count0 retained. Empty uncertainty text means no registered flag, not verified truth.",
+        "role": "isolated diagnostic/pilot; formal_adoption=False"
+      }
+    }
+  },
+  "source_pbf_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+  "snapshot": "2025-01-01T21:21:00Z",
+  "candidate_456_table_constructed": false
+}

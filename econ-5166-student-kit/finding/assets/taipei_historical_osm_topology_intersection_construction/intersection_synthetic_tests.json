@@ -1,0 +1,148 @@
+{
+  "cases": [
+    {
+      "case": "straight",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "curve",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "T3",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "cross4",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "five5",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "parallel",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "geometry_same_xy_distinct_ids",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "bridge_no_shared_id",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "tunnel_no_shared_id",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "bridge_end_shared_connectivity",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "bidirectional_not_double",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "split_way_degree2",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "divided_same_entity",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "nearby_independent",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "roundabout",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "ramp",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "cross_village_no_cut",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "shared_boundary_fraction",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "missing_reference",
+      "expected": "Parser marks unresolved; production load asserts no missing before graph",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "contradictory_height",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "diameter_chain_limit",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "disconnected_no_virtual_connection",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "duplicate_branch",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    },
+    {
+      "case": "closed_loop_retained",
+      "actual": "True",
+      "artificial_only": true,
+      "pass": true
+    }
+  ],
+  "passed": 24,
+  "failed": 0,
+  "historical21_tests_preserved": true,
+  "real_data_accuracy_claim": false
+}
