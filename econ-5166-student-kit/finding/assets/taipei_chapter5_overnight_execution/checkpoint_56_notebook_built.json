@@ -1,0 +1,35 @@
+{
+  "unit": 56,
+  "stage": "notebook_built",
+  "completed": "Figures and AST checked notebook built",
+  "remaining": "Clean existing kernel execution then gate",
+  "next_allowed_work": "Clean existing kernel execution then gate",
+  "outputs": {},
+  "fixed_inputs_manifest_sha256": "83895e9a6ff9e15125e8d1251ccfe09b6c11b10fed4172ade6e6c108cf219310",
+  "blocking_issues": [],
+  "state": {
+    "batch_id": "chapter5_overnight",
+    "student_authorized": true,
+    "execution_mode": "sequential",
+    "unit54": {
+      "status": "completed",
+      "execution_authorized": true
+    },
+    "unit55": {
+      "status": "completed",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "unit56": {
+      "status": "running",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "chapter5_final_student_approval": false,
+    "finding05_approved": false,
+    "finding06_approved": false,
+    "chapter6_execution_authorized": false,
+    "batch_execution_finished": false
+  },
+  "latest_safe_recovery_position": "checkpoint_56_notebook_built.json"
+}

@@ -1,0 +1,166 @@
+{
+  "answers": [
+    {
+      "number": 1,
+      "question": "原分群為主的研究架構是否已完成 F+ 方向轉換？",
+      "actual_answer": "方向已正式轉為F+：連續事故特徵與環境直接關聯為主、分類為補充；完整Revision3.0方法與6.1執行未核准。"
+    },
+    {
+      "number": 2,
+      "question": "原研究成果可以保留多少？",
+      "actual_answer": "原資料、固定里界、五Chapter4模型、GMM OptionC、Chapter3–5/U57及全部核准歷史均保留；1815前序檔與689歷史expected核對，PROJECT為唯一更新例外。"
+    },
+    {
+      "number": 3,
+      "question": "原研究問題與新版研究問題有何對應？",
+      "actual_answer": "原RQ1→新1；RQ2→新5；RQ3→新5及2/3/4；RQ4→新6；RQ7→新2/3/4/6。RQ5環境分群與RQ6預測保留暫緩；新編號仍候選。"
+    },
+    {
+      "number": 4,
+      "question": "Finding 01–06 如何納入新版研究？",
+      "actual_answer": "01空間異質作核心描述，02–04分類／年度／GMM作次要方法與描述；05環境及06負擔依本次限定原模型有條件學生採用，不能移植U57或當直接關聯。"
+    },
+    {
+      "number": 5,
+      "question": "Unit 5.7 是否值得形成新的方法論 Finding 候選？",
+      "actual_answer": "值得保留未編號方法論候選：可解釋性、資訊損失及事件／年度可靠性分層；無讀者或直接關聯實證，未核准、不是Finding07。"
+    },
+    {
+      "number": 6,
+      "question": "原所有研究變數是否完整保留？",
+      "actual_answer": "是。1357來源－欄位條目中833唯一既有欄union實體整合，原494欄union全部保持；來源補充／GMM／joint診斷精確參照。刪除0、實質新增0。"
+    },
+    {
+      "number": 7,
+      "question": "哪些變數適合未來核心模型？",
+      "actual_answer": "五核心人口密度、高齡比、幼年比、OSM道路密度與major比為解釋候選；事故原始比例、完整T5/C4及負擔為outcome候選。正式納入Registry待6.1核准。"
+    },
+    {
+      "number": 8,
+      "question": "哪些變數維持補充或受限定位？",
+      "actual_answer": "B2觀測分區及Q/L/U受限補充；號誌／行穿／路寬為條件補充，MRT2026晚於事故期；死亡兩口徑、歷史密度及R20分開保留；不因保留而自動入模。"
+    },
+    {
+      "number": 9,
+      "question": "原事故比例是否具有可驗證的分子及分母？",
+      "actual_answer": "有。A1八項、multi_injury及strict_intersection共10組均有原T、有效N、False/Missing與比例，獨立從原source flags及saved S0逐里核對；N0比例NA。"
+    },
+    {
+      "number": 10,
+      "question": "T5、T24、C4、TC20 是否具備年度資料？",
+      "actual_answer": "有，既有U57每家族均保留Pooled456及2024/2025各456列。2025一里N0不硬造組成；完整joint目前只有S0，其他空間規格未宣稱可用。"
+    },
+    {
+      "number": 11,
+      "question": "C4 Other 包含哪些重要事故分類？",
+      "actual_answer": "Other主要為17車與車其他14510、12同向擦撞4720、15路口交岔撞3479筆；完整19個有效原碼、官方保存碼表名稱與兩種占比均列。15未知不入Other；未建C5/C6。"
+    },
+    {
+      "number": 12,
+      "question": "是否存在不需改變變數定義即可修正的資料品質問題？",
+      "actual_answer": "本次只修四個U57報告引用與資料銜接metadata／顯示資格，未發現需全面重建前序資料的實質不一致。原碰撞／B2／NA／來源時點限制不改、不自行清除。"
+    },
+    {
+      "number": 13,
+      "question": "是否存在共同分母造成的統計風險？",
+      "actual_answer": "有：共同面積、人口、有效事故N、組成閉合、J=Nvalid×mean及巢狀major線長。只登錄結構，未計真實B對A/C相關；offset不能自動消除數學依賴。"
+    },
+    {
+      "number": 14,
+      "question": "是否具備人口及道路原始量？",
+      "actual_answer": "有：12/24月人口person-month分子分母、平均月人口、道路與major線長（m/km）、固定面積。均來自原精確欄，不由四捨五入比例反推。"
+    },
+    {
+      "number": 15,
+      "question": "是否具備適當的面積及事故有效分母？",
+      "actual_answer": "有。原固定面積和268.550083831km²，EPSG3826原geometry.area分母；N44212、受傷有效44211及各特徵N分開。歷史面積年及適用旗標另保留。"
+    },
+    {
+      "number": 16,
+      "question": "Pooled 與 Annual 資料是否一致？",
+      "actual_answer": "一致。事故21920+22292=44212、受傷觀測和58663／有效44211；逐里所有T、N與完整cell加總一致。人口按person-month加總及12/24月平均，不平均兩年度比率。"
+    },
+    {
+      "number": 17,
+      "question": "是否存在不可直接進入統計模型的變數？",
+      "actual_answer": "有：N0比例、部分缺失傷亡、路寬NA、B2完整未知分區、晚期MRT、來源情境字段、平滑／標準化／cluster診斷都不能未經角色／樣本／方法審查直接入模型。"
+    },
+    {
+      "number": 18,
+      "question": "原平滑及標準化分群特徵是否已與原始關聯分析資料區分？",
+      "actual_answer": "已區分。新829欄表為原始量、比例、品質與現有分布；labels、GMMposterior、silhouette、平滑／Scaler／sqrt/Hellinger僅歷史參照，資料可完全不依clusterID使用。"
+    },
+    {
+      "number": 19,
+      "question": "哪些替代資料規格可供未來敏感度研究？",
+      "actual_answer": "原Final S0–S3、R20只排明確True保留Unknown、低N旗標、B2覆蓋／L/U、固定／歷史面積與設施替代欄均有精確SHA參照。U57全joint S1–S3尚無，未重做GIS。"
+    },
+    {
+      "number": 20,
+      "question": "Fractional Logit 是否具備必要資料及技術支援？",
+      "actual_answer": "技術候選可行。statsmodels0.15 GLM Binomial可接受獨立人工0/1／fractional資料並完成HC1／未加權AME測試；真資料未fit。等里estimand、權重與空間推論待決。"
+    },
+    {
+      "number": 21,
+      "question": "Grouped Binomial 是否具備合法分子分母？",
+      "actual_answer": "原T與N合法，兩欄[T,N−T]人工API測試通過。trial分母加權與等里fractional目標不同，事件相依／過度離散及covariance契約仍待6.1。"
+    },
+    {
+      "number": 22,
+      "question": "T5、C4 完整組成模型是否具有技術可行性？",
+      "actual_answer": "資料T5/C4互斥完整、counts/N與零格已核對。categorical MNLogit人工預測和為1，但grouped count likelihood及行政里等權組成估計尚未驗證，不能只因API存在宣稱正式可用。"
+    },
+    {
+      "number": 23,
+      "question": "Poisson 及 Negative Binomial 是否具備資料及套件支援？",
+      "actual_answer": "有非負計數與套件；人工Poisson、GLM NB固定alpha及discrete NB2估alpha都可執行。兩NB不同，分布、dispersion、平均結構與推論規格未選；真研究fit0。"
+    },
+    {
+      "number": 24,
+      "question": "Area Offset 及事故分母 Offset 是否可正確建立？",
+      "actual_answer": "資料資格已核對：log(tA)全456/912有效，log(Nvalid)Pooled456／Annual911有效；年度N0一里不取log0。只準備domain，不代表unit coefficient或風險解釋適當。"
+    },
+    {
+      "number": 25,
+      "question": "現有環境是否支援適當的空間穩健推論？",
+      "actual_answer": "部分支援。libpysal4.15.1/esda2.10.0人工Moran通過，原四權重保留；一般HC1／12區cluster API不是完整空間穩健推論，Conley型score/sandwich及距離設定仍未驗證。"
+    },
+    {
+      "number": 26,
+      "question": "哪些方法仍需要 Unit 6.1 進一步決定？",
+      "actual_answer": "Outcome/X搭配、等里或trial權重、完整組成識別、缺失matched samples、Poisson/NB與offset、行政區FE、殘差與空間/有限12群推論、年度／多重比較／停止規則都需正式設計。"
+    },
+    {
+      "number": 27,
+      "question": "Unit 5.8 是否達到預期目的？",
+      "actual_answer": "達到本單元授權目的：方向及限定採用版本化、變數完整保留、四勘誤、兩分析準備層、測量與方法稽核、Notebook及交接完成；不是Chapter6實際研究完成。"
+    },
+    {
+      "number": 28,
+      "question": "是否存在任何阻斷 Chapter 6 的問題？",
+      "actual_answer": "未見阻斷6.1設計的資料不一致。實際建模前仍須核准完整契約，組成等里方法與空間HAC需驗證；缺交通暴露阻斷風險／因果解讀，完整actual-use取得／年份／權利仍Blocked。"
+    },
+    {
+      "number": 29,
+      "question": "是否有前序研究必須重新執行？",
+      "actual_answer": "本次沒有證據要求重做原GIS、分群或Chapter5；四勘誤只影響引用。若未來設計選新資料或不同outcome，應先界定範圍再另授權，不全面重跑。"
+    },
+    {
+      "number": 30,
+      "question": "是否已具備進入 Unit 6.1 研究設計的條件？",
+      "actual_answer": "具備資料及可審查候選，建議人工審閱後另行授權6.1設計。本次unit61_execution_authorized=False，立即STOP。"
+    },
+    {
+      "number": 31,
+      "question": "學生下一步應優先核准哪些統計方法？",
+      "actual_answer": "先確認估計目標與Outcome/X／有效分母，再決定等里Fractional與trial加權對照、T5/C4 grouped實作、Poisson/NB與offset；同時決定空間／12區推論及多重比較，不能只核准套件名。"
+    },
+    {
+      "number": 32,
+      "question": "新版研究工作量應如何評估？",
+      "actual_answer": "舊Roadmap73%保持歷史；新版0–5建議權重合計68%，其餘6/7/9為20/5/7%。這是待確認規劃估算，非評分、工時、精確完成時間或人工驗收比例。"
+    }
+  ],
+  "actual_research_models": 0,
+  "unit61_authorized": false
+}

@@ -1,0 +1,44 @@
+{
+  "unit": "5.2",
+  "date": "2026-11-30",
+  "models": {
+    "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+    "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8"
+  },
+  "model_fit_calls": 0,
+  "GMM_role": "Option C",
+  "GMM_external": false,
+  "Finding04_approved": true,
+  "Finding05_approved": false,
+  "unit53_authorized": false,
+  "TrackB_executed": false,
+  "B2_supplementaryB3_C_compared": false,
+  "iid_inference_executed": false,
+  "technical_completed": true,
+  "human_unit52_review": "pending",
+  "teacher_and_whole_team_review": "unconfirmed",
+  "notebook": {
+    "status": "passed",
+    "clean_kernel": true,
+    "kernel": "DSSI Urban Crash",
+    "code_cells": 9,
+    "errors": 0,
+    "embedded_png_outputs": 16,
+    "notebook_sha256": "eea838af99c3a907ec6a8dad2f52f120f1f3a1777ae1976eee1465c0e3a0c293",
+    "model_fit_calls": 0
+  },
+  "git_final": {
+    "branch": "main",
+    "head": "c0a59f45f34db5063d17086596824d15761fbcee",
+    "cached_origin": "c0a59f45f34db5063d17086596824d15761fbcee",
+    "stage": "",
+    "working_tree": "M econ-5166-student-kit/PROJECT.md\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/01-fixed-external-workflow.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/02-data-quality.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/03-population-density.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/04-age-structure.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/05-road-network-distributions.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/06-major-road-zero-and-ECDF.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/07-five-variable-ECDF.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/08-signed-SMD.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/09-absolute-SMD.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/10-city-relative-profiles.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/11-M04-external-comparison.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/12-district-composition.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/13-population-maps.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/14-road-network-maps.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/15-fixed-village-cases.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/16-hypothesis-evidence.png\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/analysis_ready_validation.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/analysis_variable_summary.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/approved_finding_registry.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/chapter5_external_comparison_protocol_approved_v1_0.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/city_reference_statistics.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/comparison_model_descriptive_statistics.csv\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/comparison_model_pairwise_effect_sizes.csv\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/cross_model_external_comparison.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/delivery_manifest.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/district_composition_diagnostics.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/environment_versions.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/execution_readiness.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/execution_summary.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/external_cluster_profiles.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/external_data_quality.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/external_distribution_summary.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/external_spatial_diagnostics.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/figure_manifest.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/geographic_join_verification.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/hypothesis_evidence_registry.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/notebook_execution_validation.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/notebook_input_bindings.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/population_structure_profiles.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/primary_model_descriptive_statistics.csv\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/primary_model_pairwise_effect_sizes.csv\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/representative_village_external_profiles.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/research_finding_04_approved.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/research_finding_05_candidate.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/research_interpretation.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/road_network_profiles.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/source_definition_verification.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/teacher_question_response.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit51a_final_student_approval.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit52_acceptance_review.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit52_analytical_dataset.csv\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit52_analytical_dataset_schema.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit52_delivery_scope.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit52_reproducibility.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit52_student_approval.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit52_variable_registry.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/unit53_handoff.json\n?? econ-5166-student-kit/finding/assets/taipei_population_road_network_comparison/workspace_preflight.json\n?? econ-5166-student-kit/finding/taipei_population_road_network_comparison.ipynb\n?? econ-5166-student-kit/finding/taipei_population_road_network_comparison_plots.py\n?? econ-5166-student-kit/finding/taipei_population_road_network_comparison_support.py\n?? econ-5166-student-kit/finding/validate_taipei_population_road_execution.py\n?? econ-5166-student-kit/finding/verify_taipei_population_road_network_comparison.py\n?? econ-5166-student-kit/report/taipei-population-road-network-comparison-completion.md",
+    "fresh_remote": "not independently verified"
+  },
+  "execution_notes": [
+    "Initial sandbox kernel startup rejected by Windows connection-file ACL before any Notebook cell; reused existing kernel outside sandbox, no installation.",
+    "Initial plot helper syntax corrected before execution; missing Unicode-minus font glyph replaced with ASCII for readability. No model fitting in either step.",
+    "No old expected SHA or historical pending approval modified."
+  ],
+  "Full_ModeB": "unverified; fixed ZIP and licensing dependency retained"
+}

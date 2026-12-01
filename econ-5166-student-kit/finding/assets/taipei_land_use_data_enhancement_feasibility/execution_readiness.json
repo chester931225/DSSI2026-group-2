@@ -1,0 +1,56 @@
+{
+  "authorized": true,
+  "fixed_sources": 609,
+  "protected_files": 975,
+  "negative_tests": [
+    {
+      "case": "missingapproval",
+      "rejected": true
+    },
+    {
+      "case": "modify_B2",
+      "rejected": true
+    },
+    {
+      "case": "formal_new_data",
+      "rejected": true
+    },
+    {
+      "case": "paid",
+      "rejected": true
+    },
+    {
+      "case": "application",
+      "rejected": true
+    },
+    {
+      "case": "fit",
+      "rejected": true
+    },
+    {
+      "case": "5.3B",
+      "rejected": true
+    },
+    {
+      "case": "5.3C",
+      "rejected": true
+    },
+    {
+      "case": "5.4",
+      "rejected": true
+    },
+    {
+      "case": "Chapter6",
+      "rejected": true
+    },
+    {
+      "case": "unclear_license",
+      "rejected": true
+    },
+    {
+      "case": "fixed_fingerprint_mismatch",
+      "rejected": true
+    }
+  ],
+  "snapshot": "before audit/GIS/candidate acquisition"
+}

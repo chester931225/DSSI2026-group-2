@@ -1,0 +1,287 @@
+{
+  "independent_verification_passed": true,
+  "fixed_source_count": 545,
+  "protected_old_files": 910,
+  "rows": 456,
+  "source_columns": {
+    "b2": {
+      "sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+      "compared_columns": [
+        "village_id",
+        "fixed_village_area_km2",
+        "fixed_village_area_m2",
+        "candidate_zoning_area_m2",
+        "candidate_zoning_coverage_share",
+        "classified_candidate_coverage_share",
+        "identified_zoning_area_m2",
+        "identified_zoning_coverage_share",
+        "uncertain_union_area_m2",
+        "uncertain_union_share",
+        "unclassified_coverage_share",
+        "geometry_sensitive_coverage_share",
+        "non_zoning_boundary_area_m2",
+        "non_zoning_boundary_share",
+        "quality_share_roundoff_flag",
+        "quality_share_roundoff_max_excess_m2",
+        "commercial_identified_area_m2",
+        "commercial_observed_share",
+        "educational_identified_area_m2",
+        "educational_observed_share",
+        "industrial_identified_area_m2",
+        "industrial_observed_share",
+        "park_green_identified_area_m2",
+        "park_green_observed_share",
+        "residential_identified_area_m2",
+        "residential_observed_share",
+        "core_five_identified_area_m2",
+        "core_five_identified_share",
+        "other_noncore_identified_area_m2",
+        "other_noncore_identified_share",
+        "residential_conditional_lower_bound",
+        "residential_conditional_upper_bound",
+        "residential_conditional_bound_width",
+        "commercial_conditional_lower_bound",
+        "commercial_conditional_upper_bound",
+        "commercial_conditional_bound_width",
+        "industrial_conditional_lower_bound",
+        "industrial_conditional_upper_bound",
+        "industrial_conditional_bound_width",
+        "educational_conditional_lower_bound",
+        "educational_conditional_upper_bound",
+        "educational_conditional_bound_width",
+        "park_green_conditional_lower_bound",
+        "park_green_conditional_upper_bound",
+        "park_green_conditional_bound_width",
+        "identified_uncertain_overlap_m2",
+        "coverage_ge_50",
+        "coverage_ge_70",
+        "coverage_ge_80",
+        "coverage_ge_90",
+        "coverage_ge_95",
+        "coverage_ge_99"
+      ]
+    },
+    "b3": {
+      "sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+      "compared_columns": [
+        "village_id",
+        "fixed_village_area_km2",
+        "fixed_village_area_m2",
+        "signal_filename_date",
+        "signal_observation_date_status",
+        "crosswalk_packaging_date",
+        "mrt_snapshot_date",
+        "mrt_pre_accident_environment_verified",
+        "observed_signal_record_count",
+        "observed_unique_signal_location_count",
+        "signal_source_district_conflict_record_count",
+        "signal_source_district_unknown_record_count",
+        "signal_same_coordinate_record_count",
+        "observed_signal_location_density",
+        "observed_crosswalk_area_m2",
+        "crosswalk_area_ratio",
+        "annotated_road_width_sample_count",
+        "median_annotated_road_width",
+        "annotated_road_width_no_valid_samples",
+        "observed_mrt_entrance_count",
+        "mrt_entrance_density",
+        "mrt_entrance_buffer_500m_area_m2",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_buffer_500m_crossborder_extra_area_m2",
+        "coverage_ratio_roundoff_flag",
+        "coverage_ratio_max_excess_m2",
+        "observed_signal_location_density_readiness_status",
+        "observed_signal_location_density_value_state",
+        "crosswalk_area_ratio_readiness_status",
+        "crosswalk_area_ratio_value_state",
+        "median_annotated_road_width_readiness_status",
+        "median_annotated_road_width_value_state",
+        "mrt_entrance_density_readiness_status",
+        "mrt_entrance_density_value_state",
+        "mrt_entrance_buffer_500m_ratio_readiness_status",
+        "mrt_entrance_buffer_500m_ratio_value_state"
+      ]
+    }
+  },
+  "group_valid_n": {
+    "residential_observed_share": [
+      161,
+      132,
+      163
+    ],
+    "commercial_observed_share": [
+      161,
+      132,
+      163
+    ],
+    "industrial_observed_share": [
+      161,
+      132,
+      163
+    ],
+    "educational_observed_share": [
+      161,
+      132,
+      163
+    ],
+    "park_green_observed_share": [
+      161,
+      132,
+      163
+    ],
+    "observed_signal_location_density": [
+      161,
+      132,
+      163
+    ],
+    "crosswalk_area_ratio": [
+      161,
+      132,
+      163
+    ],
+    "median_annotated_road_width": [
+      161,
+      130,
+      162
+    ],
+    "mrt_entrance_buffer_500m_ratio": [
+      161,
+      132,
+      163
+    ],
+    "mrt_entrance_density": [
+      161,
+      132,
+      163
+    ]
+  },
+  "descriptive_rows": 50,
+  "pairwise_comparisons": 40,
+  "group_bounds": 25,
+  "pair_bounds": 20,
+  "spatial_variables": 10,
+  "case_roles": 9,
+  "synthetic_cases": [
+    {
+      "case": "fully_identified",
+      "passed": true
+    },
+    {
+      "case": "partly_identified",
+      "passed": true
+    },
+    {
+      "case": "unidentified",
+      "passed": true
+    },
+    {
+      "case": "bounds_equal_observed",
+      "passed": true
+    },
+    {
+      "case": "positive_interval",
+      "passed": true
+    },
+    {
+      "case": "negative_interval",
+      "passed": true
+    },
+    {
+      "case": "interval_contains_zero",
+      "passed": true
+    },
+    {
+      "case": "different_valid_n",
+      "passed": true
+    },
+    {
+      "case": "observed_zero",
+      "passed": true
+    },
+    {
+      "case": "missing_width",
+      "passed": true
+    },
+    {
+      "case": "zero_pooled_sd",
+      "passed": true
+    },
+    {
+      "case": "illegal_ratio",
+      "passed": true
+    },
+    {
+      "case": "isolate",
+      "passed": true
+    },
+    {
+      "case": "illegal_join",
+      "passed": true
+    }
+  ],
+  "negative_authorization_cases": [
+    {
+      "case": "execution_authorized",
+      "rejected": true,
+      "reason": "Missing execution_authorized"
+    },
+    {
+      "case": "chapter4_final_approved",
+      "rejected": true,
+      "reason": "Missing chapter4_final_approved"
+    },
+    {
+      "case": "unit52_technical_accepted",
+      "rejected": true,
+      "reason": "Missing unit52_technical_accepted"
+    },
+    {
+      "case": "chapter5_protocol_approved",
+      "rejected": true,
+      "reason": "Missing chapter5_protocol_approved"
+    },
+    {
+      "case": "models",
+      "rejected": true,
+      "reason": "Model fingerprints"
+    },
+    {
+      "case": "labels",
+      "rejected": true,
+      "reason": "Modified labels"
+    },
+    {
+      "case": "C",
+      "rejected": true,
+      "reason": "GMM/fitting/C prohibited"
+    },
+    {
+      "case": "GMM",
+      "rejected": true,
+      "reason": "GMM/fitting/C prohibited"
+    },
+    {
+      "case": "fit",
+      "rejected": true,
+      "reason": "GMM/fitting/C prohibited"
+    },
+    {
+      "case": "5.4",
+      "rejected": true,
+      "reason": "Unauthorized unit/variables"
+    },
+    {
+      "case": "6",
+      "rejected": true,
+      "reason": "Unauthorized unit/variables"
+    },
+    {
+      "case": "extra",
+      "rejected": true,
+      "reason": "Unauthorized unit/variables"
+    }
+  ],
+  "model_fit_calls": 0,
+  "no_helper_recomputation": true,
+  "scope": "Local Mode A arithmetic/contracts only; not Full Mode B, cross-machine, manual or teacher acceptance"
+}

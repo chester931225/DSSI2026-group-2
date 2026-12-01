@@ -1,0 +1,109 @@
+{
+  "pass": true,
+  "source": "Direct original C annual/pooled; independent fsum/sample SD/linear quantile/bin counts/neighbor loops",
+  "checked_effects": 16,
+  "checked_descriptive_groups": 20,
+  "checked_aggregates": 5,
+  "checked_moran": 4,
+  "protected_files": 1056,
+  "synthetic_tests": [
+    {
+      "case": "positive_signed",
+      "pass": true
+    },
+    {
+      "case": "negative_signed",
+      "pass": true
+    },
+    {
+      "case": "different_n",
+      "pass": true
+    },
+    {
+      "case": "missing_not_zero",
+      "pass": true
+    },
+    {
+      "case": "true_zero",
+      "pass": true
+    },
+    {
+      "case": "linear_quantile",
+      "pass": true
+    },
+    {
+      "case": "sample_sd",
+      "pass": true
+    },
+    {
+      "case": "zero_sd_NA",
+      "pass": true
+    },
+    {
+      "case": "small_n_NA",
+      "pass": true
+    },
+    {
+      "case": "pp_scale",
+      "pass": true
+    },
+    {
+      "case": "pooled_ratio_not_mean",
+      "pass": true
+    },
+    {
+      "case": "density_annualized",
+      "pass": true
+    },
+    {
+      "case": "zero_denominator_NA",
+      "pass": true
+    },
+    {
+      "case": "threshold_ties_kept",
+      "pass": true
+    },
+    {
+      "case": "isolate_policy",
+      "pass": true
+    },
+    {
+      "case": "bounds_contains_zero",
+      "pass": true
+    },
+    {
+      "case": "bounds_direction_positive",
+      "pass": true
+    },
+    {
+      "case": "bounds_direction_negative",
+      "pass": true
+    },
+    {
+      "case": "missing_width_preserved",
+      "pass": true
+    },
+    {
+      "case": "district_minimum",
+      "pass": true
+    },
+    {
+      "case": "nonzero_vs_nearzero",
+      "pass": true
+    },
+    {
+      "case": "unknown_R20_retained",
+      "pass": true
+    },
+    {
+      "case": "many_to_many_rejected",
+      "pass": true
+    },
+    {
+      "case": "unaligned_labels_not_same",
+      "pass": true
+    }
+  ],
+  "fit_calls": 0,
+  "limitations": "No full ModeB upstream reconstruction; no human source-data certification"
+}

@@ -1,0 +1,31 @@
+{
+  "batch_id": "chapter5_overnight",
+  "student_authorized": true,
+  "execution_mode": "sequential",
+  "unit54": {
+    "status": "completed",
+    "execution_authorized": true
+  },
+  "unit55": {
+    "status": "completed",
+    "conditional_authorization": true,
+    "execution_authorized": true
+  },
+  "unit56": {
+    "status": "completed",
+    "conditional_authorization": true,
+    "execution_authorized": true
+  },
+  "chapter5_final_student_approval": false,
+  "finding05_approved": false,
+  "finding06_approved": false,
+  "chapter6_execution_authorized": false,
+  "batch_execution_finished": true,
+  "chapter5_technical_completion": true,
+  "final_review_package_complete": true,
+  "status": "completed_pending_student_final_review",
+  "next_allowed_work": "STOP; await explicit student decisions",
+  "chapter6_design_approved": false,
+  "chapter6_model_fitting_authorized": false,
+  "chapter6_statistical_inference_approved": false
+}

@@ -1,0 +1,26 @@
+{
+  "periods": [
+    {
+      "period": "Pooled",
+      "calendar_days": 731,
+      "weekday_days": 523,
+      "weekend_days": 208,
+      "meaning": "calendar observation window, not activity exposure or proof of complete capture every day"
+    },
+    {
+      "period": "2024",
+      "calendar_days": 366,
+      "weekday_days": 262,
+      "weekend_days": 104,
+      "meaning": "calendar observation window, not activity exposure or proof of complete capture every day"
+    },
+    {
+      "period": "2025",
+      "calendar_days": 365,
+      "weekday_days": 261,
+      "weekend_days": 104,
+      "meaning": "calendar observation window, not activity exposure or proof of complete capture every day"
+    }
+  ],
+  "weekend_share_vs_daily_rate_vs_conditional_curve": "separate estimands; observed accident dates also retained, no travel-purpose inference"
+}

@@ -1,0 +1,618 @@
+{
+  "files": [
+    {
+      "path": "data/code/prepare_taipei_association_datasets.ipynb",
+      "bytes": 66520,
+      "sha256": "8c91ab61dc9e9199a84be444308d5f6aaaecb36ea07c576ca856b41bc31c514e"
+    },
+    {
+      "path": "data/code/unit58_association_preparation.py",
+      "bytes": 15317,
+      "sha256": "246ecbcd34856081031c9bfe3222ec259b78337904d9ab65d78c85a0c20ab51d"
+    },
+    {
+      "path": "data/code/unit58_metadata_enrichment.py",
+      "bytes": 5065,
+      "sha256": "f1f75f0f425d5e288c2787243a31922a9fcc8ea424b91d73191e0dcaa14367f2"
+    },
+    {
+      "path": "data/code/validate_taipei_association_ready.py",
+      "bytes": 16661,
+      "sha256": "9bc5d0a644ba714c64c181dc0cb2d927e08292217ed2e46a1aab453a867176c5"
+    },
+    {
+      "path": "data/processed/association/taipei_association_annual.csv",
+      "bytes": 6831183,
+      "sha256": "8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a"
+    },
+    {
+      "path": "data/processed/association/taipei_association_annual_documentation.ipynb",
+      "bytes": 1671493,
+      "sha256": "2c717c46ecd90c9ba58ceba6b8f6eb2c1127b4d29e569668bb48b6009de5e4f4"
+    },
+    {
+      "path": "data/processed/association/taipei_association_annual_schema.json",
+      "bytes": 2788081,
+      "sha256": "bee01a3465e18313f7376fdd10104fad4ae341303d5a645844bb5364e5fe4961"
+    },
+    {
+      "path": "data/processed/association/taipei_association_data_manifest.json",
+      "bytes": 7626,
+      "sha256": "fae3e45546e61053c125250fff93c47ba4d8c648abfd33d14c39e37d3749cc15"
+    },
+    {
+      "path": "data/processed/association/taipei_association_pooled.csv",
+      "bytes": 3649672,
+      "sha256": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17"
+    },
+    {
+      "path": "data/processed/association/taipei_association_pooled_documentation.ipynb",
+      "bytes": 1671393,
+      "sha256": "d7da1d515e09025c0954d624958c25136ead49380687bcf4b9eb0121d9864f78"
+    },
+    {
+      "path": "data/processed/association/taipei_association_pooled_schema.json",
+      "bytes": 2788198,
+      "sha256": "4a4c1e182f5645e53447afe58cf5ab203146dc71d15183aa57c544629e3f6fdb"
+    },
+    {
+      "path": "data/processed/association/taipei_association_variable_registry.json",
+      "bytes": 5889651,
+      "sha256": "424888ef3036bd6ba5bb0f62983368947fb3b5dcf3d250f21182a6300a7241c2"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/01-framework.png",
+      "bytes": 70234,
+      "sha256": "18c4d85735d9ea8b677df07b97414bc60de38b8c850e9a181af781f0989b2815"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/02-RQ.png",
+      "bytes": 76325,
+      "sha256": "8aa9bf4f5f1a5ca96e33419fcaa590eb0a5331396e067e37fb88fadfea79f2e6"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/03-roles.png",
+      "bytes": 90054,
+      "sha256": "b507938c083269909bc4e00043a870e891d8de10b8b713ebd788d2d04c4c848c"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/04-preservation.png",
+      "bytes": 33787,
+      "sha256": "e5bf187eb89b1eb04d61c40802db3f2a99d1dee90bf5fa800eef930fe5617977"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/05-periods.png",
+      "bytes": 70092,
+      "sha256": "19c0dc55409fbd4b57767e8ae6ecc298684bbf4440593f90c5ca87447b69d925"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/06-completeness.png",
+      "bytes": 77537,
+      "sha256": "2d0a9721450af52c035d8f01c41986388e99d34b6d99fee370e066f7bb51496a"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/07-denominators.png",
+      "bytes": 63886,
+      "sha256": "11f7c7d2eb2833c5814c34d6e093791e74c268ae90ef88681e804b36cd35dd8e"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/08-Other.png",
+      "bytes": 79928,
+      "sha256": "6159891f52fc08e61ac6c81c196c2b678fea65a8001bc2ba44d476e0f1086f36"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/09-district-hourly.png",
+      "bytes": 64620,
+      "sha256": "7581d6582ebc7f62f43641dd5fefd1e624bc241f630c445042564ab83a3745ac"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/10-shared-denominator.png",
+      "bytes": 78171,
+      "sha256": "892001b3ae26bc65e55c1d9b941d00f289a3bc4cd9040fb1e5702206e2d8c9f4"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/11-count-ratio.png",
+      "bytes": 69833,
+      "sha256": "d87c8a8d03c904dcfef562f931815d15673d1122939dec7413a5dbfb7e0726fb"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/12-integration.png",
+      "bytes": 83584,
+      "sha256": "1b3279d5c4dab9aa3df36b2b3efb3a36f7f8bac73a28991892f3ba539c03c0d2"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/13-methods.png",
+      "bytes": 83470,
+      "sha256": "20202b2073e7d07429a7e76927787b16f58ddeed1f1955641ea4f98f70b209a2"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/14-findings-roadmap.png",
+      "bytes": 90769,
+      "sha256": "f72f7eda05e249d90870ff95e3529c43a15fbff092292f7b2944e7585d0447eb"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/accident_burden_measurement_contract.json",
+      "bytes": 1335,
+      "sha256": "2659820deba08aedbb5f06b430681e6987aae9b2ed0104aa7607ece5661f2ffc"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/accident_denominator_registry.csv",
+      "bytes": 3310,
+      "sha256": "fbfc48abf872726335f5fc6560ab30027baabef1b189e07d64ed0aed7c0093f1"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/analysis_variable_summary.json",
+      "bytes": 660983,
+      "sha256": "58c0ce4806cd7ca6cc04c76864931bdeb78eeabdef37e7c3e77343e04be6d5e6"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/association_data_quality_registry.json",
+      "bytes": 341693,
+      "sha256": "6266a33368c5cfa3c260109909f0b8f7260eae54ccf7492142366b97d7280dc9"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/association_sensitivity_source_registry.json",
+      "bytes": 1392,
+      "sha256": "4bfd6d43399158f02a02b00acc64bffa4a27b5366e1a4bf51fca4de2f68ef5ea"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/association_source_suitability_registry.json",
+      "bytes": 4053,
+      "sha256": "41e877d2dcc3d37738fa9ba9130fd6d79cb405de37c82631133c5921c44ebb65"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/association_variable_scale_registry.json",
+      "bytes": 339634,
+      "sha256": "22e79f179437d17fe9d2a17200adddb1e94db507e42de109e0b3bdf67e9d2f78"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/c4_other_audit_evidence.json",
+      "bytes": 323,
+      "sha256": "f35086987b2b5c0c9994f7e337fb0b5c123eecfcc0982e1d4dc7fe80be959929"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/c4_other_collision_audit.csv",
+      "bytes": 12345,
+      "sha256": "057ee49bfdf940fa16f07c1e4bafbe8dfac5fbed15904b2c79402d21fe456a39"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter3_eda_coverage_audit.json",
+      "bytes": 5658,
+      "sha256": "d765997d8fe884e48b0131b5f4d1fd47312659bcadafb495c63bf8afc9dcb514"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter3_supplementary_descriptive_evidence.json",
+      "bytes": 2233,
+      "sha256": "33dc24a0d9fca3bbf21e60ebaf4e2513b53f1f849132b423f26b1757ed6854de"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter6_hypothesis_candidates.json",
+      "bytes": 8251,
+      "sha256": "3c6dd6814722f5cb54c6481331e14bd72be8758729499fd97dfe4ecd5087bfb4"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter6_method_feasibility_registry.json",
+      "bytes": 9435,
+      "sha256": "8c7282506de7718550f08c81e7a1741958ea0bf8e72eed0b99bb400f6af14a6f"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter6_model_specification_candidates.json",
+      "bytes": 838,
+      "sha256": "3d353b98e8147098b75d720063577cdac88d1356f3f9901620866ab05043b859"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_01_preflight.json",
+      "bytes": 2439,
+      "sha256": "c28e62283a4a8a048db4664a1cbc1b92ce02a94c47c16103a64af8157d05196a"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_02_history_frozen.json",
+      "bytes": 2415,
+      "sha256": "2a7a1a13a7f92690a78f5f5085977344ba2fa66b05df063cee2501fadcdc73c2"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_03_f_plus_direction.json",
+      "bytes": 3751,
+      "sha256": "b8c0103dcb0d9c7d69cc87d011d137dcc9ee071dbb857504a10325ee7fa21a52"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_04_findings_errata.json",
+      "bytes": 4877,
+      "sha256": "b0d29b7feda076201594b7cb0ff863e7fe026d9678a20ba3caafa98a480a6a46"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_05_full_variable_registry.json",
+      "bytes": 6485,
+      "sha256": "e57d4d40c47eaca91ec338a55c74f1d34d617a56a601158c2b927a620bd678b2"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_06_measurement_audit.json",
+      "bytes": 7628,
+      "sha256": "fa88c793ed758bd8043406edfdb32f17d5db3a618ba65683916f2b4fe0758648"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_07_shared_scale_audit.json",
+      "bytes": 9456,
+      "sha256": "9e910f12148a73fccaae7421cce3f3ecaefed0d64ecdc7a0fcfbf702109a28ef"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_08_pooled_layer.json",
+      "bytes": 5774,
+      "sha256": "86e7c13dc918f1d9836206352769fd23dda39806015b3c7565e1aee9ad23e3d9"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_09_annual_layer.json",
+      "bytes": 5774,
+      "sha256": "7f71b1b2ffcac079314f2abdf792278c0a48c0f8bba9b2d030211063c2844e78"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_10_method_feasibility.json",
+      "bytes": 10390,
+      "sha256": "9b3c6bd9faed53706fb0146186af6c1d7a92b5a03f6f2fb6bd8ba135f5872b09"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_11_independent_verified.json",
+      "bytes": 16630,
+      "sha256": "f5f7622ea15cceedd65bd14e6295ee947155f77dfa9d5180c29a3d5e81474c71"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/checkpoint_12_final_handoff.json",
+      "bytes": 18250,
+      "sha256": "1863aeb2c89652c117f965c1f0f4c62b051062326b2c517412bfcf901bcd97d9"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/composition_closure_audit.json",
+      "bytes": 5569,
+      "sha256": "65b3b9859d972117616e0c6b4b163e0acd249500a1c8678b1f74781b9fc361b9"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/dataset_role_amendment.json",
+      "bytes": 583,
+      "sha256": "f1da18e51696fe5808dc9882924039de4766c28ab18f315dd38ed1a1c32f1172"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/district_hourly_descriptive.csv",
+      "bytes": 60119,
+      "sha256": "60fc0232be25267b4bc1e5803c76779911d3dbec1febac499fc127906027afc2"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/execution_readiness.json",
+      "bytes": 166,
+      "sha256": "c269f8ee10ad4cb51af25801f41e49aeefce6d7ddc59a71d9a5bdaa90020b38d"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/figure_manifest.json",
+      "bytes": 9050,
+      "sha256": "54d11ae833d29a315592ef4cd7129fc9534bd78555b4ee3cbf9a84351e03a0db"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/final_delivery_audit.json",
+      "bytes": 458,
+      "sha256": "79a451679aa1d7450e3b6efa2d473bec1c175e04819209d884cb9db799141f5d"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/final_history_protection_audit.json",
+      "bytes": 115,
+      "sha256": "b543a8ce0e9bd93a9b1297acf39c954de41d792a4d0e7f5d7fca2d787d31dcbf"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/full_variable_inventory.csv",
+      "bytes": 4733299,
+      "sha256": "1d3e2b6a02995cda0603dc5ccb9a8e5f4b7b8a7bd005662029095730c6bcde13"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/git_final_state.json",
+      "bytes": 4374,
+      "sha256": "ef976465c955d2cd3a90abd82539a4b0958c17ab3c306315ceeb1504d7372f5c"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/installed_API_evidence.json",
+      "bytes": 10876,
+      "sha256": "6eaf8cbc08a64625af1a09b529ae3cc1a7cea1f8d60098a5d6e885bf81cb8bb1"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/missing_research_inputs.json",
+      "bytes": 675,
+      "sha256": "9c18bf8c763b51a04b974c4a217e3c348568dd951dcdd7f877910a6e9049dfa3"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/notebook_execution_analysis.json",
+      "bytes": 448,
+      "sha256": "e5fb3d7bf7c8bfd166d6bb92b4a8d63a32894838e60b533351e24c4101d45c95"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/notebook_execution_annual_doc.json",
+      "bytes": 445,
+      "sha256": "df9997405ecb5291aedce55ef3ad6ae6953326530674acd18085f33be8dba61b"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/notebook_execution_pooled_doc.json",
+      "bytes": 446,
+      "sha256": "2db982cfc9f225b0b2e72cb62285fa2cce6e36603808ee5afe000d917c62ab90"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/notebook_execution_processing.json",
+      "bytes": 425,
+      "sha256": "e085d9ef462409770fabe7e06139d87228180013c3588c428e8289ad85185756"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/notebook_input_bindings.json",
+      "bytes": 6804,
+      "sha256": "14b90c50b622ea0c200945ce84159a1a83ddb9f5fe9699b90b74b57905d285b2"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/offset_readiness_registry.json",
+      "bytes": 3755,
+      "sha256": "c52c0ffdcdb29d49906f33fca240c9287d65611ef7e92297cd5c9ea7ef675aee"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/original_findings_01_04_role_registry.json",
+      "bytes": 558868,
+      "sha256": "ea7a121995ff162cd18467b973dbb9da572c3ad44cddd002877ef1a1b40e56f7"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/original_model_fingerprint_audit.json",
+      "bytes": 766,
+      "sha256": "606c3539478e89d896c4654ee5248266d18c53f87c916926b54578625c4ee0a5"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/original_scale_availability.json",
+      "bytes": 2335,
+      "sha256": "bf5dc5596056afc6680c061eab640f7e8dc4bd894e0b4877c9fe09bdf69bc593"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/pooled_annual_reconciliation.json",
+      "bytes": 37522,
+      "sha256": "5daf1a5b6d70267686b0694ace64cf1e1f7f6948b4508874a1aae25640f3cb59"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/population_measurement_contract.json",
+      "bytes": 6715,
+      "sha256": "8f19803a95e8c1de42a4e2bcc9751e8df6bee3d2889a5c5067122b9a9b7e2bc8"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/PROJECT_update_validation.json",
+      "bytes": 427,
+      "sha256": "810336d4a3b955523aeeb5bb635c26be1438b5b20a47c8a548b9bbce7536f2bc"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/proposed_research_questions.json",
+      "bytes": 578,
+      "sha256": "c20f5d6408c7ed8b12a36074d5c93736952c7ce60cdab508f69f417e16d71fa6"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/protected_artifact_registry.json",
+      "bytes": 387046,
+      "sha256": "cf049e6537a7d5caea0d730a93b18ec13ebb88edef34be5dc3daf872088ab0ee"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_finding_05_approved.json",
+      "bytes": 147229,
+      "sha256": "96d51ab34b901a2e106c4ad56bf191bafd9a2b76bc05c5f4fb0e61c004c9770f"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_finding_06_approved.json",
+      "bytes": 33789,
+      "sha256": "311f6c51dd3edd0d08d5afc4484ac95317e2ca73540858e66bc0a498a57eb3ed"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_framework_revision_3_0.json",
+      "bytes": 1636,
+      "sha256": "3a9ac4dea745393f2202c687976b78a759d870e3d910464113f4628efb04fcdb"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_framework_revision_3_0.md",
+      "bytes": 1702,
+      "sha256": "16d1ff14bbdf640df9af2fab6f61cce42e36d5a5cde84fe59013b648c5604a98"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_question_crosswalk.csv",
+      "bytes": 3576,
+      "sha256": "7a12cf87f5c94bab2c64bb4df29745a8756fb27f975cb62ff06ecb30541c9b0d"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_roadmap_revision_3_0.json",
+      "bytes": 3641,
+      "sha256": "851ba6b8bea1b1a3d961f8f412f227cbc25e150e73e28c0c696b2a53c44f9079"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_title_proposals.json",
+      "bytes": 527,
+      "sha256": "f71659f0ffd2749e0a7f558d1696a49a455fbeb23d1753319cbaaae9e70b389d"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_track_role_amendment.json",
+      "bytes": 511,
+      "sha256": "1e11d0218303929706a8c83b12cd5a60fdbf2f5191aaaa7723f8c9d348e9f40d"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_workload_reassessment.json",
+      "bytes": 459,
+      "sha256": "87b4f4fbe8f30c0042bbc9a575cdbc7735293cfed82f017cd3b3a96390d36aa4"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/road_network_measurement_contract.json",
+      "bytes": 4478,
+      "sha256": "d28debd26ca3d7be36da78485219e7fbe00e1b36549d3dfc6a5c0fb05f861f3f"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/shared_denominator_registry.json",
+      "bytes": 1960,
+      "sha256": "8424867d14600d9b4103f62d1cb64f461ef25cea33372468a011fb2a54ae585b"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/spatial_method_feasibility.json",
+      "bytes": 4516,
+      "sha256": "048df1464b88dbb851fab49eaba77823a364bf20cfb045628ee21c0d4442986e"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/statistical_package_inventory.json",
+      "bytes": 5728,
+      "sha256": "02cf4df13bcf6d47218f403c52e64126e8d18f902af28a99d7e8a43874c61765"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/synthetic_method_smoke_tests.json",
+      "bytes": 5446,
+      "sha256": "8456a11b2e5d97fb0dd36baf84a86ccff2363df77d857c994b807da22d1e3566"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_completion_report_errata.md",
+      "bytes": 642,
+      "sha256": "f50226dad5e3242b53bd89a9d22e3dcaf071d0eff37d762c93b8f150b69b304e"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_final_student_review.json",
+      "bytes": 242,
+      "sha256": "7863baec8b61383074a2c6ec11352b78dfba1ea8294ebe7db0116c191d494f1a"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_methodological_finding_candidate.json",
+      "bytes": 429,
+      "sha256": "934fc088c38daad4b5a3ee7250dba0a4e2a6887c731be5eeb5857de9fa15a6ce"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_numerical_errata.json",
+      "bytes": 2756,
+      "sha256": "f3b0eb4b5b52b99d0e08f385b760a2d27acf890e42406c2d21ef8cb9e5699b96"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_acceptance_review.json",
+      "bytes": 19789,
+      "sha256": "76db02c38ad94bb7584e2406b7398cf02fe9d666603911815faddec545f14f16"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_checkpoint.json",
+      "bytes": 18250,
+      "sha256": "1863aeb2c89652c117f965c1f0f4c62b051062326b2c517412bfcf901bcd97d9"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_final_reference_verification.json",
+      "bytes": 1231,
+      "sha256": "f9047eb2329281edc26e272fe1826224c278d5a281bd3c58e86cfad96eb29eb5"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_independent_verification.json",
+      "bytes": 6573,
+      "sha256": "3106f442aa4010be234d1d1f3598ad6c60d429373303cac103cb4591c0beaf87"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_negative_authorization_tests.json",
+      "bytes": 2157,
+      "sha256": "0bb150bd5ddbd171d5e7c5d722302498bbf14919f0a06ecc39172939b641b2a4"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_reproducibility.json",
+      "bytes": 465,
+      "sha256": "b4a541fcf2ba143c8723751e37f021fb09eb025fd5fba2fb83dea730a6d04c33"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_research_protocol.json",
+      "bytes": 1635,
+      "sha256": "e20916078fcb592049b6a31a277edfc4338909baaa8b2d711840cd5ff67efbaa"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_research_questions_and_answers.json",
+      "bytes": 10339,
+      "sha256": "ead71d01233a07a0257f1d2acc3fff99bcf9be8609816bc31ebc90d1ad6f9ba5"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_student_approval.json",
+      "bytes": 472,
+      "sha256": "54c32e2ffa7099b5043e98f54bce89b9f7f3a78c0662f9bfc0499fb146ce94dd"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_synthetic_contract_tests.json",
+      "bytes": 2818,
+      "sha256": "94104718408502ce1e3eaceaa9f21a5a017038de27363669a3533fe41fb7a799"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit61_handoff.json",
+      "bytes": 6079,
+      "sha256": "ad6b55dd6f92b7d5bedeba28095e1a7e25f1b5e20c8c6638dbf066465e518118"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/variable_preservation_mapping.csv",
+      "bytes": 408097,
+      "sha256": "071c6950445cdd5bb2cda8797f5f5b05cb01e3ef6369426c13dc553286a6ec9a"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/variable_preservation_summary.json",
+      "bytes": 3206,
+      "sha256": "90cc56cc78dd1b4087dcf22c0cc29b152d05eb86391dcd7974868d42d6a15151"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/variable_reference_registry.json",
+      "bytes": 6540,
+      "sha256": "c950ffe009a69f60041682bd055da6dd8528266cf63d620b63b86f6e444a49cd"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/visual_review.json",
+      "bytes": 500,
+      "sha256": "42b2eed113782a0d900db347f2ff21a57e2fb4413f3cab7eca3cebf29028615e"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/workspace_preflight.json",
+      "bytes": 4915,
+      "sha256": "4e214429c88cb4ef6c5d812c45c5fcdaf8474753975125974528fa562604eed3"
+    },
+    {
+      "path": "finding/finalize_unit58_delivery.py",
+      "bytes": 49484,
+      "sha256": "8307c5dd0a82ac67a977474c16d2810fb00af963e0b9551a572db3760a8e6988"
+    },
+    {
+      "path": "finding/taipei_research_framework_transition_pre_association_audit.ipynb",
+      "bytes": 4686590,
+      "sha256": "8b67c3b6e5d5a7ddc8dd7dc709e4dd5ab6ea54d5fde8aad8744767a676064212"
+    },
+    {
+      "path": "finding/unit58_control.py",
+      "bytes": 8023,
+      "sha256": "dc0988741476f72efcce5b578535974ec60b0d88605077e7420e7c6e1bcaf1e5"
+    },
+    {
+      "path": "finding/unit58_delivery.py",
+      "bytes": 19583,
+      "sha256": "c223a65cfebbf3693148a80c28d789503e4cd52afd352fc2cd34a91dfe76d0d6"
+    },
+    {
+      "path": "finding/unit58_descriptive.py",
+      "bytes": 18465,
+      "sha256": "a1cf587585553f355a6d4b0b1073ef885954278ff910dc5c24d003c50a7ae2ea"
+    },
+    {
+      "path": "finding/unit58_framework.py",
+      "bytes": 14611,
+      "sha256": "5aa5a9cd130a70c0bbad4172d4f692f0591c8c04d61476adc6de12e2ad6bb8b9"
+    },
+    {
+      "path": "finding/unit58_measurement.py",
+      "bytes": 18369,
+      "sha256": "fa37a58f2bb672e192296e7633ffd5c8324d8bb3a51124f6ae46da3ffa829321"
+    },
+    {
+      "path": "finding/unit58_methods.py",
+      "bytes": 14905,
+      "sha256": "42aebc3b9c27ce0d27fdb46178026b72092c69abe77e205c8b01f8230f8d582b"
+    },
+    {
+      "path": "finding/unit58_tests.py",
+      "bytes": 5622,
+      "sha256": "b75dc8727075a0dfe2b20789bf5d2bb34f8af6163883c951ff2ebd2faec18d6b"
+    },
+    {
+      "path": "PROJECT.md",
+      "bytes": 367552,
+      "sha256": "6c71995b06c06d7151c86c286ded11943e48c05d578c664a6ece6355e48f4a88"
+    }
+  ],
+  "self_excluded": true,
+  "narrative_reports_excluded": [
+    "report/taipei-research-framework-transition-pre-association-audit-completion.md",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_completion_report.md"
+  ],
+  "restricted_event_and_temp_excluded": true,
+  "all_under25MiB": true,
+  "original_sources_by_fixed_reference_only": true,
+  "mode": "ModeA; FullModeB not verified"
+}

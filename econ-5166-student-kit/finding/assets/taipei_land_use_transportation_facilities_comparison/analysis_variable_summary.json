@@ -1,0 +1,2300 @@
+[
+  {
+    "variable": "specification",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "S0",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "village_id",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "6300100002",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100003",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100004",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100005",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100006",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100007",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100008",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100009",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100010",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "6300100011",
+        "count": 1,
+        "share": 0.0021929824561403508
+      }
+    ]
+  },
+  {
+    "variable": "period",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "2024–2025",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "district_name",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "大安區",
+        "count": 53,
+        "share": 0.1162280701754386
+      },
+      {
+        "value": "士林區",
+        "count": 51,
+        "share": 0.1118421052631579
+      },
+      {
+        "value": "文山區",
+        "count": 43,
+        "share": 0.09429824561403509
+      },
+      {
+        "value": "中山區",
+        "count": 42,
+        "share": 0.09210526315789473
+      },
+      {
+        "value": "北投區",
+        "count": 42,
+        "share": 0.09210526315789473
+      },
+      {
+        "value": "信義區",
+        "count": 41,
+        "share": 0.08991228070175439
+      },
+      {
+        "value": "內湖區",
+        "count": 39,
+        "share": 0.08552631578947369
+      },
+      {
+        "value": "萬華區",
+        "count": 36,
+        "share": 0.07894736842105263
+      },
+      {
+        "value": "松山區",
+        "count": 33,
+        "share": 0.07236842105263158
+      },
+      {
+        "value": "中正區",
+        "count": 31,
+        "share": 0.06798245614035088
+      }
+    ]
+  },
+  {
+    "variable": "standard_village_name",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "中央里",
+        "count": 2,
+        "share": 0.0043859649122807015
+      },
+      {
+        "value": "新安里",
+        "count": 2,
+        "share": 0.0043859649122807015
+      },
+      {
+        "value": "莊敬里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "東榮里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "三民里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "新益里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "富錦里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "新東里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "富泰里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "介壽里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      }
+    ]
+  },
+  {
+    "variable": "fixed_village_area_km2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.5889256224365094,
+    "median": 0.2079456339366501,
+    "sd": 1.3517492812489416,
+    "q1": 0.1345408162330236,
+    "q3": 0.4247976353541897,
+    "iqr": 0.2902568191211661,
+    "p5": 0.08297077079153549,
+    "p95": 2.334524006753935,
+    "min": 0.03174393639119512,
+    "max": 16.32443378793546
+  },
+  {
+    "variable": "fixed_village_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 588925.6224365094,
+    "median": 207945.63393665012,
+    "sd": 1351749.2812489416,
+    "q1": 134540.81623302362,
+    "q3": 424797.63535418967,
+    "iqr": 290256.819121166,
+    "p5": 82970.77079153548,
+    "p95": 2334524.0067539345,
+    "min": 31743.936391195115,
+    "max": 16324433.787935462
+  },
+  {
+    "variable": "candidate_zoning_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 534384.6970323707,
+    "median": 159012.80708852824,
+    "sd": 1342086.373432142,
+    "q1": 96577.3677187973,
+    "q3": 366536.96056687704,
+    "iqr": 269959.59284807974,
+    "p5": 59177.15605503305,
+    "p95": 2219682.061942181,
+    "min": 25112.519874509697,
+    "max": 16240207.173482936
+  },
+  {
+    "variable": "candidate_zoning_coverage_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.7919261054096348,
+    "median": 0.7827438802254562,
+    "sd": 0.10256435609320144,
+    "q1": 0.7160396061029504,
+    "q3": 0.8742959971537136,
+    "iqr": 0.15825639105076328,
+    "p5": 0.6406987022334876,
+    "p95": 0.9704791070087757,
+    "min": 0.42802257738696653,
+    "max": 0.9983904628961893
+  },
+  {
+    "variable": "classified_candidate_coverage_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 1,
+    "mean": 0.7782280055072048,
+    "median": 0.7768489386306019,
+    "sd": 0.12282761999326858,
+    "q1": 0.7044060836086705,
+    "q3": 0.8630975793474664,
+    "iqr": 0.15869149573879593,
+    "p5": 0.6322384089142681,
+    "p95": 0.9615871143103855,
+    "min": 0.0,
+    "max": 0.996706836894858
+  },
+  {
+    "variable": "identified_zoning_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 1,
+    "mean": 383613.03070489474,
+    "median": 154664.3956686199,
+    "sd": 690154.7921684483,
+    "q1": 94218.73866631523,
+    "q3": 343681.4717205869,
+    "iqr": 249462.73305427167,
+    "p5": 56646.32682382856,
+    "p95": 1608071.821878539,
+    "min": 0.0,
+    "max": 7183912.775153495
+  },
+  {
+    "variable": "identified_zoning_coverage_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 1,
+    "mean": 0.7559468842332506,
+    "median": 0.7622939966114667,
+    "sd": 0.1386258004297295,
+    "q1": 0.6939847957709767,
+    "q3": 0.8435130123902077,
+    "iqr": 0.149528216619231,
+    "p5": 0.5805337996482031,
+    "p95": 0.9361531685447043,
+    "min": 0.0,
+    "max": 0.9939718035922087
+  },
+  {
+    "variable": "uncertain_union_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 205312.59169269484,
+    "median": 46645.185153986284,
+    "sd": 1070479.1440645533,
+    "q1": 32755.7869003378,
+    "q3": 70623.67434168821,
+    "iqr": 37867.88744135041,
+    "p5": 18436.32827700248,
+    "p95": 321568.7810949915,
+    "min": 6631.416516685393,
+    "max": 16324433.787935426
+  },
+  {
+    "variable": "uncertain_union_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.24405311574267866,
+    "median": 0.23770600338853198,
+    "sd": 0.13862580041228126,
+    "q1": 0.15648698760966395,
+    "q3": 0.30601520422902323,
+    "iqr": 0.14952821661935928,
+    "p5": 0.06384683145529305,
+    "p95": 0.4194662003517981,
+    "min": 0.006028196411073655,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "unclassified_coverage_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 445,
+    "mean": 0.013698156595183976,
+    "median": 0.0,
+    "sd": 0.09987647023969043,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.0,
+    "min": 0.0,
+    "max": 0.9948404572221811
+  },
+  {
+    "variable": "geometry_sensitive_coverage_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 394,
+    "mean": 0.022290016149575726,
+    "median": 0.0,
+    "sd": 0.09155027570393935,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.14660258059635703,
+    "min": 0.0,
+    "max": 0.772609305403131
+  },
+  {
+    "variable": "non_zoning_boundary_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 1,
+    "mean": 582518.2512351886,
+    "median": 207209.5646303193,
+    "sd": 1347585.44734238,
+    "q1": 134373.87747098733,
+    "q3": 423366.15382891276,
+    "iqr": 288992.27635792544,
+    "p5": 82503.23878154709,
+    "p95": 2309600.8562937737,
+    "min": 0.0,
+    "max": 16324433.787935415
+  },
+  {
+    "variable": "non_zoning_boundary_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 1,
+    "mean": 0.9978070175442532,
+    "median": 1.0,
+    "sd": 0.04682929057910318,
+    "q1": 0.9999999999999997,
+    "q3": 1.0000000000000002,
+    "iqr": 5.551115123125783e-16,
+    "p5": 0.9999999999999911,
+    "p95": 1.0000000000000009,
+    "min": 0.0,
+    "max": 1.0000000006673901
+  },
+  {
+    "variable": "quality_share_roundoff_flag",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 271,
+        "share": 0.5942982456140351
+      },
+      {
+        "value": "True",
+        "count": 185,
+        "share": 0.4057017543859649
+      }
+    ]
+  },
+  {
+    "variable": "quality_share_roundoff_max_excess_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 271,
+    "mean": 2.4669206093102204e-07,
+    "median": 0.0,
+    "sd": 5.262207607476243e-06,
+    "q1": 0.0,
+    "q3": 5.820766091346741e-11,
+    "iqr": 5.820766091346741e-11,
+    "p5": 0.0,
+    "p95": 9.313225746154785e-10,
+    "min": 0.0,
+    "max": 0.00011237026774324477
+  },
+  {
+    "variable": "commercial_identified_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 137,
+    "mean": 19596.828157648502,
+    "median": 9555.527390384646,
+    "sd": 28390.509281763334,
+    "q1": 0.0,
+    "q3": 25257.889534357855,
+    "iqr": 25257.889534357855,
+    "p5": 0.0,
+    "p95": 71583.07109231746,
+    "min": 0.0,
+    "max": 219353.6284041452
+  },
+  {
+    "variable": "commercial_observed_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 137,
+    "mean": 0.10062074590932872,
+    "median": 0.04042134276688644,
+    "sd": 0.14130633830267778,
+    "q1": 0.0,
+    "q3": 0.14279173268094608,
+    "iqr": 0.14279173268094608,
+    "p5": 0.0,
+    "p95": 0.41955022204369197,
+    "min": 0.0,
+    "max": 0.6938447616280922
+  },
+  {
+    "variable": "educational_identified_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 219,
+    "mean": 23348.92020696901,
+    "median": 1450.9437930566228,
+    "sd": 74240.72906834952,
+    "q1": 0.0,
+    "q3": 25615.104343794228,
+    "iqr": 25615.104343794228,
+    "p5": 0.0,
+    "p95": 85469.67683973224,
+    "min": 0.0,
+    "max": 1335556.9822929134
+  },
+  {
+    "variable": "educational_observed_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 219,
+    "mean": 0.058925953519347984,
+    "median": 0.0021022260027130342,
+    "sd": 0.0960866671067673,
+    "q1": 0.0,
+    "q3": 0.09043664466531418,
+    "iqr": 0.09043664466531418,
+    "p5": 0.0,
+    "p95": 0.2497900849618143,
+    "min": 0.0,
+    "max": 0.5844361868926857
+  },
+  {
+    "variable": "industrial_identified_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 424,
+    "mean": 8454.048021772322,
+    "median": 0.0,
+    "sd": 54325.15324735232,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 33500.087665738356,
+    "min": 0.0,
+    "max": 939100.2474254889
+  },
+  {
+    "variable": "industrial_observed_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 424,
+    "mean": 0.01186209988739008,
+    "median": 0.0,
+    "sd": 0.0562379500448035,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.06645068421392711,
+    "min": 0.0,
+    "max": 0.44753677597949637
+  },
+  {
+    "variable": "park_green_identified_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 82,
+    "mean": 27064.921690739488,
+    "median": 3895.971981992,
+    "sd": 103997.80667751568,
+    "q1": 1134.3890740749416,
+    "q3": 16358.372701009775,
+    "iqr": 15223.983626934834,
+    "p5": 0.0,
+    "p95": 111639.19959336036,
+    "min": 0.0,
+    "max": 1914157.5473274605
+  },
+  {
+    "variable": "park_green_observed_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 82,
+    "mean": 0.05324125461621432,
+    "median": 0.01778044220874083,
+    "sd": 0.09795800353427837,
+    "q1": 0.0032380466476430907,
+    "q3": 0.04970849916501617,
+    "iqr": 0.04647045251737308,
+    "p5": 0.0,
+    "p95": 0.27945717562010497,
+    "min": 0.0,
+    "max": 0.6187448498301408
+  },
+  {
+    "variable": "residential_identified_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 41,
+    "mean": 81953.6617775246,
+    "median": 63091.19441467045,
+    "sd": 101821.77903501563,
+    "q1": 42061.00778441987,
+    "q3": 91767.71229034851,
+    "iqr": 49706.70450592865,
+    "p5": 0.0,
+    "p95": 194273.44258228893,
+    "min": 0.0,
+    "max": 1131721.2952471417
+  },
+  {
+    "variable": "residential_observed_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 41,
+    "mean": 0.30690098231709695,
+    "median": 0.30336354674093835,
+    "sd": 0.2092205724936237,
+    "q1": 0.13077483535912798,
+    "q3": 0.4607686121380515,
+    "iqr": 0.3299937767789235,
+    "p5": 0.0,
+    "p95": 0.6594179375082674,
+    "min": 0.0,
+    "max": 0.9280695621288081
+  },
+  {
+    "variable": "core_five_identified_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 1,
+    "mean": 160418.37985465393,
+    "median": 104152.64323459793,
+    "sd": 186290.67333621308,
+    "q1": 75052.56178308852,
+    "q3": 168560.2456174026,
+    "iqr": 93507.68383431408,
+    "p5": 42865.52326974207,
+    "p95": 441850.408188491,
+    "min": 0.0,
+    "max": 2089709.2473779852
+  },
+  {
+    "variable": "core_five_identified_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 1,
+    "mean": 0.531551036249378,
+    "median": 0.6026533809411904,
+    "sd": 0.22080782651728173,
+    "q1": 0.38954917216073837,
+    "q3": 0.6958718892095113,
+    "iqr": 0.3063227170487729,
+    "p5": 0.06899068770281996,
+    "p95": 0.7809899369791373,
+    "min": 0.0,
+    "max": 0.9431737196146341
+  },
+  {
+    "variable": "other_noncore_identified_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 43,
+    "mean": 223194.65069506504,
+    "median": 26330.46737546991,
+    "sd": 622673.724664898,
+    "q1": 3657.501355044073,
+    "q3": 127977.23158624572,
+    "iqr": 124319.73023120164,
+    "p5": 0.0,
+    "p95": 1104629.2273546408,
+    "min": 0.0,
+    "max": 7007190.599744191
+  },
+  {
+    "variable": "other_noncore_identified_share",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 43,
+    "mean": 0.22439584733111262,
+    "median": 0.12530620915782445,
+    "sd": 0.24759955426760327,
+    "q1": 0.0243741671831836,
+    "q3": 0.3646317385672696,
+    "iqr": 0.340257571384086,
+    "p5": 0.0,
+    "p95": 0.7709589238592767,
+    "min": 0.0,
+    "max": 0.9766044977394784
+  },
+  {
+    "variable": "residential_conditional_lower_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 41,
+    "mean": 0.30690098231709695,
+    "median": 0.30336354674093835,
+    "sd": 0.2092205724936237,
+    "q1": 0.13077483535912798,
+    "q3": 0.4607686121380515,
+    "iqr": 0.3299937767789235,
+    "p5": 0.0,
+    "p95": 0.6594179375082674,
+    "min": 0.0,
+    "max": 0.9280695621288081
+  },
+  {
+    "variable": "residential_conditional_upper_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.5509540980597756,
+    "median": 0.5664043500543141,
+    "sd": 0.24410040683099754,
+    "q1": 0.3371152104124767,
+    "q3": 0.7410785948494882,
+    "iqr": 0.4039633844370115,
+    "p5": 0.16170554811753768,
+    "p95": 0.9449579308479291,
+    "min": 0.0198694991496342,
+    "max": 1.0
+  },
+  {
+    "variable": "residential_conditional_bound_width",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.2440531157426786,
+    "median": 0.237706003388532,
+    "sd": 0.13862580041228126,
+    "q1": 0.15648698760966395,
+    "q3": 0.30601520422902323,
+    "iqr": 0.14952821661935928,
+    "p5": 0.06384683145529303,
+    "p95": 0.41946620035179805,
+    "min": 0.006028196411073654,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "commercial_conditional_lower_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 137,
+    "mean": 0.10062074590932872,
+    "median": 0.04042134276688644,
+    "sd": 0.14130633830267778,
+    "q1": 0.0,
+    "q3": 0.14279173268094608,
+    "iqr": 0.14279173268094608,
+    "p5": 0.0,
+    "p95": 0.41955022204369197,
+    "min": 0.0,
+    "max": 0.6938447616280922
+  },
+  {
+    "variable": "commercial_conditional_upper_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.3446738616520073,
+    "median": 0.31961749784510923,
+    "sd": 0.21524140211533854,
+    "q1": 0.17990200170522747,
+    "q3": 0.4669355448865483,
+    "iqr": 0.28703354318132085,
+    "p5": 0.06518024384158908,
+    "p95": 0.799401944326325,
+    "min": 0.006028196411073655,
+    "max": 1.0
+  },
+  {
+    "variable": "commercial_conditional_bound_width",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.24405311574267866,
+    "median": 0.23770600338853198,
+    "sd": 0.13862580041228126,
+    "q1": 0.15648698760966395,
+    "q3": 0.30601520422902323,
+    "iqr": 0.14952821661935928,
+    "p5": 0.06384683145529305,
+    "p95": 0.4194662003517981,
+    "min": 0.006028196411073655,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "industrial_conditional_lower_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 424,
+    "mean": 0.01186209988739008,
+    "median": 0.0,
+    "sd": 0.0562379500448035,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.06645068421392711,
+    "min": 0.0,
+    "max": 0.44753677597949637
+  },
+  {
+    "variable": "industrial_conditional_upper_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.25591521563006875,
+    "median": 0.24703738224180394,
+    "sd": 0.14556130200396883,
+    "q1": 0.1657907028538074,
+    "q3": 0.31379172779979014,
+    "iqr": 0.14800102494598275,
+    "p5": 0.06384683145529305,
+    "p95": 0.4942234451635293,
+    "min": 0.006028196411073655,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "industrial_conditional_bound_width",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.24405311574267866,
+    "median": 0.23770600338853198,
+    "sd": 0.13862580041228126,
+    "q1": 0.15648698760966395,
+    "q3": 0.30601520422902323,
+    "iqr": 0.14952821661935928,
+    "p5": 0.06384683145529305,
+    "p95": 0.4194662003517981,
+    "min": 0.006028196411073655,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "educational_conditional_lower_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 219,
+    "mean": 0.058925953519347984,
+    "median": 0.0021022260027130342,
+    "sd": 0.0960866671067673,
+    "q1": 0.0,
+    "q3": 0.09043664466531418,
+    "iqr": 0.09043664466531418,
+    "p5": 0.0,
+    "p95": 0.2497900849618143,
+    "min": 0.0,
+    "max": 0.5844361868926857
+  },
+  {
+    "variable": "educational_conditional_upper_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.3029790692620266,
+    "median": 0.28382537359301446,
+    "sd": 0.1604124465854467,
+    "q1": 0.19964972607450704,
+    "q3": 0.38439255028770436,
+    "iqr": 0.18474282421319732,
+    "p5": 0.0745066476672257,
+    "p95": 0.5733292496100733,
+    "min": 0.006028196411073655,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "educational_conditional_bound_width",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.24405311574267866,
+    "median": 0.23770600338853198,
+    "sd": 0.13862580041228126,
+    "q1": 0.15648698760966395,
+    "q3": 0.30601520422902323,
+    "iqr": 0.14952821661935928,
+    "p5": 0.06384683145529305,
+    "p95": 0.4194662003517981,
+    "min": 0.006028196411073655,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "park_green_conditional_lower_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 82,
+    "mean": 0.05324125461621432,
+    "median": 0.01778044220874083,
+    "sd": 0.09795800353427837,
+    "q1": 0.0032380466476430907,
+    "q3": 0.04970849916501617,
+    "iqr": 0.04647045251737308,
+    "p5": 0.0,
+    "p95": 0.27945717562010497,
+    "min": 0.0,
+    "max": 0.6187448498301408
+  },
+  {
+    "variable": "park_green_conditional_upper_bound",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.297294370358893,
+    "median": 0.28923661710776455,
+    "sd": 0.14938417569076962,
+    "q1": 0.21462921904490695,
+    "q3": 0.3467132909968119,
+    "iqr": 0.13208407195190497,
+    "p5": 0.08564753935902986,
+    "p95": 0.5698217104127657,
+    "min": 0.009554200178042474,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "park_green_conditional_bound_width",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.24405311574267866,
+    "median": 0.23770600338853196,
+    "sd": 0.13862580041228126,
+    "q1": 0.15648698760966395,
+    "q3": 0.3060152042290233,
+    "iqr": 0.14952821661935933,
+    "p5": 0.06384683145529305,
+    "p95": 0.4194662003517981,
+    "min": 0.006028196411073655,
+    "max": 0.9999999999999978
+  },
+  {
+    "variable": "identified_uncertain_overlap_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 436,
+    "mean": 5.323396976457102e-05,
+    "median": 0.0,
+    "sd": 0.0005050996562513107,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.0,
+    "min": 0.0,
+    "max": 0.0076809643913220435
+  },
+  {
+    "variable": "coverage_ge_50",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 441,
+        "share": 0.9671052631578947
+      },
+      {
+        "value": "False",
+        "count": 15,
+        "share": 0.03289473684210526
+      }
+    ]
+  },
+  {
+    "variable": "coverage_ge_70",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 331,
+        "share": 0.7258771929824561
+      },
+      {
+        "value": "False",
+        "count": 125,
+        "share": 0.2741228070175439
+      }
+    ]
+  },
+  {
+    "variable": "coverage_ge_80",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 294,
+        "share": 0.6447368421052632
+      },
+      {
+        "value": "True",
+        "count": 162,
+        "share": 0.35526315789473684
+      }
+    ]
+  },
+  {
+    "variable": "coverage_ge_90",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 407,
+        "share": 0.8925438596491229
+      },
+      {
+        "value": "True",
+        "count": 49,
+        "share": 0.1074561403508772
+      }
+    ]
+  },
+  {
+    "variable": "coverage_ge_95",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 440,
+        "share": 0.9649122807017544
+      },
+      {
+        "value": "True",
+        "count": 16,
+        "share": 0.03508771929824561
+      }
+    ]
+  },
+  {
+    "variable": "coverage_ge_99",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 454,
+        "share": 0.9956140350877193
+      },
+      {
+        "value": "True",
+        "count": 2,
+        "share": 0.0043859649122807015
+      }
+    ]
+  },
+  {
+    "variable": "signal_filename_date",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "2023-07-06",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "signal_observation_date_status",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "not_certified",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "crosswalk_packaging_date",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "2024-07-12",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "mrt_snapshot_date",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "2026-08-04",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "mrt_pre_accident_environment_verified",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "observed_signal_record_count",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 27,
+    "mean": 5.649122807017544,
+    "median": 5.0,
+    "sd": 4.8261785326323485,
+    "q1": 2.0,
+    "q3": 8.0,
+    "iqr": 6.0,
+    "p5": 0.0,
+    "p95": 13.25,
+    "min": 0.0,
+    "max": 46.0
+  },
+  {
+    "variable": "observed_unique_signal_location_count",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 27,
+    "mean": 5.631578947368421,
+    "median": 5.0,
+    "sd": 4.784614826703134,
+    "q1": 2.0,
+    "q3": 8.0,
+    "iqr": 6.0,
+    "p5": 0.0,
+    "p95": 13.0,
+    "min": 0.0,
+    "max": 46.0
+  },
+  {
+    "variable": "signal_source_district_conflict_record_count",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 406,
+    "mean": 0.25877192982456143,
+    "median": 0.0,
+    "sd": 0.9180305152828818,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 2.0,
+    "min": 0.0,
+    "max": 8.0
+  },
+  {
+    "variable": "signal_source_district_unknown_record_count",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 456,
+    "mean": 0.0,
+    "median": 0.0,
+    "sd": 0.0,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.0,
+    "min": 0.0,
+    "max": 0.0
+  },
+  {
+    "variable": "signal_same_coordinate_record_count",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 455,
+    "mean": 0.02412280701754386,
+    "median": 0.0,
+    "sd": 0.5151221963699316,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.0,
+    "min": 0.0,
+    "max": 11.0
+  },
+  {
+    "variable": "observed_signal_location_density",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 27,
+    "mean": 22.441216355732887,
+    "median": 19.60640827681843,
+    "sd": 17.40042479346515,
+    "q1": 8.674375803825207,
+    "q3": 33.63573300450515,
+    "iqr": 24.96135720067994,
+    "p5": 0.0,
+    "p95": 52.42139440684713,
+    "min": 0.0,
+    "max": 116.58407717267755
+  },
+  {
+    "variable": "observed_crosswalk_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 1481.4881373360759,
+    "median": 1235.5360954306134,
+    "sd": 1215.9129408322813,
+    "q1": 768.0375788790764,
+    "q3": 1803.0580435659854,
+    "iqr": 1035.020464686909,
+    "p5": 309.819063329875,
+    "p95": 3224.620208112765,
+    "min": 87.15388030035506,
+    "max": 15206.288780310133
+  },
+  {
+    "variable": "crosswalk_area_ratio",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.006334387617151763,
+    "median": 0.006484089113132275,
+    "sd": 0.00411007222814241,
+    "q1": 0.002620507056395491,
+    "q3": 0.009135330277745116,
+    "iqr": 0.006514823221349625,
+    "p5": 0.00033944374754062476,
+    "p95": 0.013713032788366178,
+    "min": 1.9256595314796926e-05,
+    "max": 0.01929095520447812
+  },
+  {
+    "variable": "annotated_road_width_sample_count",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 3,
+    "mean": 49.125,
+    "median": 46.0,
+    "sd": 24.7134734351683,
+    "q1": 34.0,
+    "q3": 62.25,
+    "iqr": 28.25,
+    "p5": 13.5,
+    "p95": 91.25,
+    "min": 0.0,
+    "max": 190.0
+  },
+  {
+    "variable": "median_annotated_road_width",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 453,
+    "missing_n": 3,
+    "zero_n": 0,
+    "mean": 9.282748344370862,
+    "median": 8.0,
+    "sd": 3.4686107791757625,
+    "q1": 8.0,
+    "q3": 10.0,
+    "iqr": 2.0,
+    "p5": 6.0,
+    "p95": 15.0,
+    "min": 5.45,
+    "max": 37.0
+  },
+  {
+    "variable": "annotated_road_width_no_valid_samples",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 453,
+        "share": 0.993421052631579
+      },
+      {
+        "value": "True",
+        "count": 3,
+        "share": 0.006578947368421052
+      }
+    ]
+  },
+  {
+    "variable": "observed_mrt_entrance_count",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 318,
+    "mean": 0.6140350877192983,
+    "median": 0.0,
+    "sd": 1.2117285586570317,
+    "q1": 0.0,
+    "q3": 1.0,
+    "iqr": 1.0,
+    "p5": 0.0,
+    "p95": 3.0,
+    "min": 0.0,
+    "max": 12.0
+  },
+  {
+    "variable": "mrt_entrance_density",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 318,
+    "mean": 2.6312948101563607,
+    "median": 0.0,
+    "sd": 5.343689742859067,
+    "q1": 0.0,
+    "q3": 2.646806317519628,
+    "iqr": 2.646806317519628,
+    "p5": 0.0,
+    "p95": 15.536605147609967,
+    "min": 0.0,
+    "max": 32.82146208801454
+  },
+  {
+    "variable": "mrt_entrance_buffer_500m_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 108,
+    "mean": 128013.25715315128,
+    "median": 107998.05213244559,
+    "sd": 144387.30871967456,
+    "q1": 7423.006512877997,
+    "q3": 177946.3548758053,
+    "iqr": 170523.3483629273,
+    "p5": 0.0,
+    "p95": 384721.2881681543,
+    "min": 0.0,
+    "max": 1300033.5851806167
+  },
+  {
+    "variable": "mrt_entrance_buffer_500m_ratio",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 108,
+    "mean": 0.5092869445346747,
+    "median": 0.5468085037711143,
+    "sd": 0.40906536223813383,
+    "q1": 0.02118239745565154,
+    "q3": 0.95763706756581,
+    "iqr": 0.9364546701101585,
+    "p5": 0.0,
+    "p95": 1.0000000000000002,
+    "min": 0.0,
+    "max": 1.0000000000000229
+  },
+  {
+    "variable": "mrt_entrance_buffer_500m_crossborder_extra_area_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 446,
+    "mean": 224.2481263480423,
+    "median": 0.0,
+    "sd": 4744.522026429013,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 0.0,
+    "min": 0.0,
+    "max": 101314.62517587126
+  },
+  {
+    "variable": "coverage_ratio_roundoff_flag",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 363,
+        "share": 0.7960526315789473
+      },
+      {
+        "value": "True",
+        "count": 93,
+        "share": 0.20394736842105263
+      }
+    ]
+  },
+  {
+    "variable": "coverage_ratio_max_excess_m2",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 363,
+    "mean": 2.4653004322572726e-07,
+    "median": 0.0,
+    "sd": 5.262215114867678e-06,
+    "q1": 0.0,
+    "q3": 0.0,
+    "iqr": 0.0,
+    "p5": 0.0,
+    "p95": 8.731149137020111e-11,
+    "min": 0.0,
+    "max": 0.00011237026774324477
+  },
+  {
+    "variable": "observed_signal_location_density_readiness_status",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "Partially ready",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "observed_signal_location_density_value_state",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "observed_positive_with_source_limits",
+        "count": 429,
+        "share": 0.9407894736842105
+      },
+      {
+        "value": "observed_zero_not_confirmed_absent",
+        "count": 23,
+        "share": 0.05043859649122807
+      },
+      {
+        "value": "locations_excluded_by_primary_quality_policy",
+        "count": 4,
+        "share": 0.008771929824561403
+      }
+    ]
+  },
+  {
+    "variable": "crosswalk_area_ratio_readiness_status",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "Partially ready",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "crosswalk_area_ratio_value_state",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "observed_positive_with_source_limits",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "median_annotated_road_width_readiness_status",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "Partially ready",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "median_annotated_road_width_value_state",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "observed_positive_with_source_limits",
+        "count": 453,
+        "share": 0.993421052631579
+      },
+      {
+        "value": "no_valid_annotation_samples",
+        "count": 3,
+        "share": 0.006578947368421052
+      }
+    ]
+  },
+  {
+    "variable": "mrt_entrance_density_readiness_status",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "Ready with explicit assumptions",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "mrt_entrance_density_value_state",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "zero_entrances_not_zero_accessibility",
+        "count": 318,
+        "share": 0.6973684210526315
+      },
+      {
+        "value": "observed_positive_with_source_limits",
+        "count": 138,
+        "share": 0.3026315789473684
+      }
+    ]
+  },
+  {
+    "variable": "mrt_entrance_buffer_500m_ratio_readiness_status",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "Ready with explicit assumptions",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "mrt_entrance_buffer_500m_ratio_value_state",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "observed_positive_with_source_limits",
+        "count": 348,
+        "share": 0.7631578947368421
+      },
+      {
+        "value": "observed_zero_not_confirmed_absent",
+        "count": 108,
+        "share": 0.23684210526315788
+      }
+    ]
+  },
+  {
+    "variable": "district_id",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "6300300",
+        "count": 53,
+        "share": 0.1162280701754386
+      },
+      {
+        "value": "6301100",
+        "count": 51,
+        "share": 0.1118421052631579
+      },
+      {
+        "value": "6300800",
+        "count": 43,
+        "share": 0.09429824561403509
+      },
+      {
+        "value": "6300400",
+        "count": 42,
+        "share": 0.09210526315789473
+      },
+      {
+        "value": "6301200",
+        "count": 42,
+        "share": 0.09210526315789473
+      },
+      {
+        "value": "6300200",
+        "count": 41,
+        "share": 0.08991228070175439
+      },
+      {
+        "value": "6301000",
+        "count": 39,
+        "share": 0.08552631578947369
+      },
+      {
+        "value": "6300700",
+        "count": 36,
+        "share": 0.07894736842105263
+      },
+      {
+        "value": "6300100",
+        "count": 33,
+        "share": 0.07236842105263158
+      },
+      {
+        "value": "6300500",
+        "count": 31,
+        "share": 0.06798245614035088
+      }
+    ]
+  },
+  {
+    "variable": "village_name",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "中央里",
+        "count": 2,
+        "share": 0.0043859649122807015
+      },
+      {
+        "value": "新安里",
+        "count": 2,
+        "share": 0.0043859649122807015
+      },
+      {
+        "value": "莊敬里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "東榮里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "三民里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "新益里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "富錦里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "新東里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "富泰里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      },
+      {
+        "value": "介壽里",
+        "count": 1,
+        "share": 0.0021929824561403508
+      }
+    ]
+  },
+  {
+    "variable": "primary_label",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "2",
+        "count": 163,
+        "share": 0.3574561403508772
+      },
+      {
+        "value": "0",
+        "count": 161,
+        "share": 0.3530701754385965
+      },
+      {
+        "value": "1",
+        "count": 132,
+        "share": 0.2894736842105263
+      }
+    ]
+  },
+  {
+    "variable": "primary_minimum_valid_denominator",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 96.92324561403508,
+    "median": 78.0,
+    "sd": 78.03485152071747,
+    "q1": 47.0,
+    "q3": 120.25,
+    "iqr": 73.25,
+    "p5": 20.0,
+    "p95": 238.25,
+    "min": 1.0,
+    "max": 717.0
+  },
+  {
+    "variable": "primary_reference_silhouette",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.1241157245050724,
+    "median": 0.11823061788638542,
+    "sd": 0.07882607370235178,
+    "q1": 0.06608959176766227,
+    "q3": 0.17352990686640107,
+    "iqr": 0.1074403150987388,
+    "p5": 0.005279739624620943,
+    "p95": 0.26646683352317946,
+    "min": -0.036591044656513715,
+    "max": 0.3211734457812563
+  },
+  {
+    "variable": "primary_reference_margin",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.6995671857901753,
+    "median": 0.6312271444985009,
+    "sd": 0.4450221999803592,
+    "q1": 0.3550156991010606,
+    "q3": 0.9867027927516248,
+    "iqr": 0.6316870936505641,
+    "p5": 0.08114931465206521,
+    "p95": 1.5489865108201886,
+    "min": 0.0018732638699048287,
+    "max": 1.9066400887866797
+  },
+  {
+    "variable": "primary_assignment_stability",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.9578343964629485,
+    "median": 1.0,
+    "sd": 0.11099658746169185,
+    "q1": 1.0,
+    "q3": 1.0,
+    "iqr": 0.0,
+    "p5": 0.6724806201550387,
+    "p95": 1.0,
+    "min": 0.358974358974359,
+    "max": 1.0
+  },
+  {
+    "variable": "primary_stability_lt075",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 422,
+        "share": 0.9254385964912281
+      },
+      {
+        "value": "True",
+        "count": 34,
+        "share": 0.07456140350877193
+      }
+    ]
+  },
+  {
+    "variable": "primary_stability_lt090",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 403,
+        "share": 0.8837719298245614
+      },
+      {
+        "value": "True",
+        "count": 53,
+        "share": 0.1162280701754386
+      }
+    ]
+  },
+  {
+    "variable": "primary_margin_bottom_decile",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 410,
+        "share": 0.8991228070175439
+      },
+      {
+        "value": "True",
+        "count": 46,
+        "share": 0.10087719298245613
+      }
+    ]
+  },
+  {
+    "variable": "primary_silhouette_negative",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 437,
+        "share": 0.9583333333333334
+      },
+      {
+        "value": "True",
+        "count": 19,
+        "share": 0.041666666666666664
+      }
+    ]
+  },
+  {
+    "variable": "primary_denominator_lt5",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 453,
+        "share": 0.993421052631579
+      },
+      {
+        "value": "True",
+        "count": 3,
+        "share": 0.006578947368421052
+      }
+    ]
+  },
+  {
+    "variable": "primary_denominator_lt10",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "False",
+        "count": 450,
+        "share": 0.9868421052631579
+      },
+      {
+        "value": "True",
+        "count": 6,
+        "share": 0.013157894736842105
+      }
+    ]
+  },
+  {
+    "variable": "comparison_label",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "1",
+        "count": 279,
+        "share": 0.6118421052631579
+      },
+      {
+        "value": "0",
+        "count": 177,
+        "share": 0.3881578947368421
+      }
+    ]
+  },
+  {
+    "variable": "comparison_minimum_valid_denominator",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 96.92324561403508,
+    "median": 78.0,
+    "sd": 78.03485152071747,
+    "q1": 47.0,
+    "q3": 120.25,
+    "iqr": 73.25,
+    "p5": 20.0,
+    "p95": 238.25,
+    "min": 1.0,
+    "max": 717.0
+  },
+  {
+    "variable": "comparison_reference_silhouette",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.19914315646971964,
+    "median": 0.20844551359929336,
+    "sd": 0.11018462067360374,
+    "q1": 0.10390538344994844,
+    "q3": 0.29122170154779825,
+    "iqr": 0.18731631809784982,
+    "p5": 0.01725329968465695,
+    "p95": 0.3618845834916803,
+    "min": -0.025185660792183706,
+    "max": 0.4075406877120468
+  },
+  {
+    "variable": "comparison_reference_margin",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 1.183177553498761,
+    "median": 1.1577026765229799,
+    "sd": 0.7056640707998384,
+    "q1": 0.5498429209967729,
+    "q3": 1.7552683700033453,
+    "iqr": 1.2054254490065723,
+    "p5": 0.13691258008882556,
+    "p95": 2.297934459475206,
+    "min": 0.018824913454252634,
+    "max": 2.542637464434422
+  },
+  {
+    "variable": "comparison_assignment_stability",
+    "type": "numeric",
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 0,
+    "mean": 0.9730694478511188,
+    "median": 1.0,
+    "sd": 0.07936672751846391,
+    "q1": 1.0,
+    "q3": 1.0,
+    "iqr": 0.0,
+    "p5": 0.8417582417582418,
+    "p95": 1.0,
+    "min": 0.5,
+    "max": 1.0
+  },
+  {
+    "variable": "primary_name",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "追撞偏低、週末偏高型",
+        "count": 163,
+        "share": 0.3574561403508772
+      },
+      {
+        "value": "側撞偏高、深夜偏低型",
+        "count": 161,
+        "share": 0.3530701754385965
+      },
+      {
+        "value": "追撞偏高、路口比例偏低型",
+        "count": 132,
+        "share": 0.2894736842105263
+      }
+    ]
+  },
+  {
+    "variable": "comparison_name",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "高路口附近事故比例群",
+        "count": 279,
+        "share": 0.6118421052631579
+      },
+      {
+        "value": "低路口附近事故比例群",
+        "count": 177,
+        "share": 0.3881578947368421
+      }
+    ]
+  },
+  {
+    "variable": "eligible_residential_observed_share",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_commercial_observed_share",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_industrial_observed_share",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_educational_observed_share",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_park_green_observed_share",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_observed_signal_location_density",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_crosswalk_area_ratio",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_median_annotated_road_width",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 453,
+        "share": 0.993421052631579
+      },
+      {
+        "value": "False",
+        "count": 3,
+        "share": 0.006578947368421052
+      }
+    ]
+  },
+  {
+    "variable": "eligible_mrt_entrance_buffer_500m_ratio",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  },
+  {
+    "variable": "eligible_mrt_entrance_density",
+    "type": "categorical",
+    "n": 456,
+    "missing_n": 0,
+    "percentage_denominator": 456,
+    "top10": [
+      {
+        "value": "True",
+        "count": 456,
+        "share": 1.0
+      }
+    ]
+  }
+]

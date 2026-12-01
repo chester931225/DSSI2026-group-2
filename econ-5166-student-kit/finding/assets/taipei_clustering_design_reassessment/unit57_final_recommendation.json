@@ -1,0 +1,34 @@
+{
+  "recommended_option": "F",
+  "current_formal_state": "A remains unchanged pending human decision",
+  "recommendation": "將分群定位為次要描述資訊壓縮；以C4/T5完整輪廓輔助解釋，先審查資訊損失與年度弱證據，再決定是否調整架構。",
+  "easiest_candidate_to_explain": "C4 four mutually exclusive known-valid collision compositions; T5 coarser temporal view next",
+  "not_preselected_E": true,
+  "main_counter_evidence": [
+    "原M03比同K單維候選保留較多A8；M04保留更多路口資訊",
+    "各家族K2的subsampleARI較高；有限期間的描述用途仍存在",
+    "沒有讀者實驗或Chapter6直接關聯結果，不能保證降低分群地位能改善整體研究"
+  ],
+  "annual_ARI_range": [
+    0.014317585846620795,
+    0.15981577373243228
+  ],
+  "raw_vs_smoothed_ARI_range": {
+    "min": 0.018889326330203085,
+    "max": 0.5363632443317692
+  },
+  "fit_calls": 396,
+  "new_fit_wall_seconds_sum": 15.759191274642944,
+  "development_hours": "not recorded; do not infer from fit runtime",
+  "priority_weights": {
+    "concept": 0.25,
+    "interpretability": 0.25,
+    "stability": 0.2,
+    "information": 0.15,
+    "separation": 0.1,
+    "external": 0.05
+  },
+  "weighted_total_computed": false,
+  "formal_architecture_adopted": false,
+  "Chapter6_design_or_execution_approved": false
+}

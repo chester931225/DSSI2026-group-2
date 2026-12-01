@@ -1,0 +1,175 @@
+{
+  "figures": [
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/01-fixed-external-workflow.png",
+      "title": "Unit5.2：已核准分類的外部描述比較",
+      "required_types": [
+        1
+      ],
+      "sha256": "bda6e874c2f738134bd0bf8eaf69062d063ab19fe4942b4c77903b62d9abea01",
+      "bytes": 89932
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/02-data-quality.png",
+      "title": "五項核心B：完整資格與主要道路觀測零值",
+      "required_types": [
+        2
+      ],
+      "sha256": "dd8381eb32eb5684c032438ae57fe7e30052e1f0aff4f6f5c1eb4eafb91a4083",
+      "bytes": 87963
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/03-population-density.png",
+      "title": "群2人口密度較高，群0／1接近且分布重疊",
+      "required_types": [
+        3
+      ],
+      "sha256": "e4f136b514c793efdc8e623abb77c0c09a0057a31d4f658c1fa71ef484048b72",
+      "bytes": 102342
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/04-age-structure.png",
+      "title": "居民年齡結構：群0高齡較低、幼年較高",
+      "required_types": [
+        4,
+        5
+      ],
+      "sha256": "8eb65e2cb48367df603da52422970cf15cf50e0be8d4101f1965634b3f1eb5b2",
+      "bytes": 90409
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/05-road-network-distributions.png",
+      "title": "道路密度差異較有限，群1主要道路比例較高",
+      "required_types": [
+        6,
+        7
+      ],
+      "sha256": "2fd326654484530cc6a22f596b4ab6734542faa57d59aa8891ac7e71b5c09daa",
+      "bytes": 91744
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/06-major-road-zero-and-ECDF.png",
+      "title": "主要道路比例：群0／2中位皆0，平均差不等於典型里分離",
+      "required_types": [
+        7,
+        8
+      ],
+      "sha256": "bc90e5fc8624aeeb13058e41b3940f74ac41020c5bb5f76bcd85c91bc7edcd0c",
+      "bytes": 98573
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/07-five-variable-ECDF.png",
+      "title": "五項外部特徵完整分布：保留全部有效里與觀測零值",
+      "required_types": [
+        8
+      ],
+      "sha256": "6d25030df551b543d9a38ca4ef9a36847d85d59da5784bc3a22e4d8730fa236e",
+      "bytes": 235338
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/08-signed-SMD.png",
+      "title": "15組成對效果量：正負方向全部保留",
+      "required_types": [
+        9
+      ],
+      "sha256": "144ffb292ac9bee9b2f74d36ee51dcce1c532028c9eb071d34f67ea69618384f",
+      "bytes": 96019
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/09-absolute-SMD.png",
+      "title": "主要道路、年齡與人口集中有部分差異；道路密度較弱",
+      "required_types": [
+        10
+      ],
+      "sha256": "752a239566d9a727918f2f63b64baa35564ac65801734aa959914e147d786cc3",
+      "bytes": 72273
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/10-city-relative-profiles.png",
+      "title": "五項外部輪廓：同色階使用全市SD單位",
+      "required_types": [
+        11,
+        16
+      ],
+      "sha256": "cbef0e40792f27888bf7901005fd58a7435b74daaf6e3c772ecde85c135a7a66",
+      "bytes": 95562
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/11-M04-external-comparison.png",
+      "title": "路口導向對照：高路口群人口／道路較密，主要道路比例反而較低",
+      "required_types": [
+        12
+      ],
+      "sha256": "1580be74f6dc4914758c7b1cbb2a5f8be4c74856e42dc88d9b3e4e0536a9592f",
+      "bytes": 227639
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/12-district-composition.png",
+      "title": "群組地理組成不同：本圖未控制混雜或取代5.5",
+      "required_types": [
+        13
+      ],
+      "sha256": "011bdca53dd165521e23d480ae14819744f8ddb971c50e799b235c15f96cc3a2",
+      "bytes": 121728
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/13-population-maps.png",
+      "title": "固定地理與人口：2024–2025完整24個月戶籍資料，非交通暴露",
+      "required_types": [
+        14
+      ],
+      "sha256": "c37bbc7d23ab5285d44d051affbdf9396f50f3db224c61548fbcb58d311b8e4d",
+      "bytes": 677860
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/14-road-network-maps.png",
+      "title": "道路快照2025-01-01：原始線性色階，零值與缺失不同",
+      "required_types": [
+        15
+      ],
+      "sha256": "647d5fdc47cb8c29b911f84a4b0680518a0a10e9d2fc4787ed3d1bac2f202a65",
+      "bytes": 420977
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/15-fixed-village-cases.png",
+      "title": "既定代表／邊界里可不符合群平均，完整保留",
+      "required_types": [
+        17
+      ],
+      "sha256": "0694dcc475569ec917f84a82d7ac25af52b2bf14e970f134c19bbbbe1809dcd8",
+      "bytes": 151075
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/16-hypothesis-evidence.png",
+      "title": "非方向性假說的描述證據與反證：不拒絕或接受H0",
+      "required_types": [
+        18
+      ],
+      "sha256": "28786b4473d47c66b8d826997de749e2cf18ab88f796ad67af5aeb8895b8f228",
+      "bytes": 117420
+    }
+  ],
+  "required_types_covered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "figure_count": 16,
+  "no_CI_reason": "Explicit authorized fixed finite-population descriptive comparison; no justified iid inferential target.",
+  "map_missing_vs_zero": "Missing gray hatch; zero retained at lowest continuous scale; all five variables currently eligible456."
+}

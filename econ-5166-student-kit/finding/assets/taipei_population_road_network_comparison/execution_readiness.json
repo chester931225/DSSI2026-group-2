@@ -1,0 +1,70 @@
+{
+  "technical_ready": true,
+  "protocol_approved": true,
+  "execution_authorized": true,
+  "authorized_unit": "5.2",
+  "negative_tests": [
+    {
+      "case": "unit51a_final_student_approval",
+      "rejected": true,
+      "reason": "Missing unit51a_final_student_approval"
+    },
+    {
+      "case": "chapter5_statistical_protocol_approved",
+      "rejected": true,
+      "reason": "Missing chapter5_statistical_protocol_approved"
+    },
+    {
+      "case": "unit52_execution_authorized",
+      "rejected": true,
+      "reason": "Missing unit52_execution_authorized"
+    },
+    {
+      "case": "fingerprint",
+      "rejected": true,
+      "reason": "Model fingerprint"
+    },
+    {
+      "case": "labels",
+      "rejected": true,
+      "reason": "Modified labels"
+    },
+    {
+      "case": "GMM",
+      "rejected": true,
+      "reason": "GMM external or fitting prohibited"
+    },
+    {
+      "case": "B2",
+      "rejected": true,
+      "reason": "Unauthorized external variables"
+    },
+    {
+      "case": "B3 extra",
+      "rejected": true,
+      "reason": "Unauthorized external variables"
+    },
+    {
+      "case": "C",
+      "rejected": true,
+      "reason": "Unauthorized external variables"
+    },
+    {
+      "case": "5.3",
+      "rejected": true,
+      "reason": "Unit outside scope"
+    },
+    {
+      "case": "Chapter6",
+      "rejected": true,
+      "reason": "Unit outside scope"
+    },
+    {
+      "case": "fit",
+      "rejected": true,
+      "reason": "GMM external or fitting prohibited"
+    }
+  ],
+  "fixed_source_count": 480,
+  "external_values_not_read_before_gate": true
+}

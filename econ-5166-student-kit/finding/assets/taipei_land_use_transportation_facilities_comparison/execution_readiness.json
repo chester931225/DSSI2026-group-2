@@ -1,0 +1,68 @@
+{
+  "technical_ready": true,
+  "authorized": true,
+  "fixed_sources": 545,
+  "negative_cases": [
+    {
+      "case": "execution_authorized",
+      "rejected": true,
+      "reason": "Missing execution_authorized"
+    },
+    {
+      "case": "chapter4_final_approved",
+      "rejected": true,
+      "reason": "Missing chapter4_final_approved"
+    },
+    {
+      "case": "unit52_technical_accepted",
+      "rejected": true,
+      "reason": "Missing unit52_technical_accepted"
+    },
+    {
+      "case": "chapter5_protocol_approved",
+      "rejected": true,
+      "reason": "Missing chapter5_protocol_approved"
+    },
+    {
+      "case": "models",
+      "rejected": true,
+      "reason": "Model fingerprints"
+    },
+    {
+      "case": "labels",
+      "rejected": true,
+      "reason": "Modified labels"
+    },
+    {
+      "case": "C",
+      "rejected": true,
+      "reason": "GMM/fitting/C prohibited"
+    },
+    {
+      "case": "GMM",
+      "rejected": true,
+      "reason": "GMM/fitting/C prohibited"
+    },
+    {
+      "case": "fit",
+      "rejected": true,
+      "reason": "GMM/fitting/C prohibited"
+    },
+    {
+      "case": "5.4",
+      "rejected": true,
+      "reason": "Unauthorized unit/variables"
+    },
+    {
+      "case": "6",
+      "rejected": true,
+      "reason": "Unauthorized unit/variables"
+    },
+    {
+      "case": "extra",
+      "rejected": true,
+      "reason": "Unauthorized unit/variables"
+    }
+  ],
+  "external_values_not_yet_read": true
+}

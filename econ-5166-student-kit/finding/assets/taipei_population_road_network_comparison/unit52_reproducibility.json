@@ -1,0 +1,136 @@
+{
+  "status": "passed",
+  "fixed_sources": 480,
+  "protected_old_files": 846,
+  "independent_group_profiles": 25,
+  "independent_pairwise_comparisons": 20,
+  "source_and_formula_checks": [
+    "Final/B1/B3 values",
+    "24month population pooling",
+    "ratio numerators and denominators",
+    "road lengths/fixed area",
+    "exact original labels",
+    "linear interpolated quantiles",
+    "20 bin overlap/ECDF",
+    "sparse-matrix Moran453/3isolates",
+    "12district summaries",
+    "456geographic area/IDs",
+    "9fixed case roles",
+    "unchanged hypotheses"
+  ],
+  "model_fit_calls": 0,
+  "GMM_external_compared": false,
+  "iid_tests": false,
+  "synthetic": [
+    {
+      "case": "mean_positive",
+      "passed": true
+    },
+    {
+      "case": "mean_negative",
+      "passed": true
+    },
+    {
+      "case": "different_N",
+      "passed": true
+    },
+    {
+      "case": "missing_values",
+      "passed": true
+    },
+    {
+      "case": "real_zero",
+      "passed": true
+    },
+    {
+      "case": "zero_denominator",
+      "passed": true
+    },
+    {
+      "case": "zero_variance",
+      "passed": true
+    },
+    {
+      "case": "insufficient_N",
+      "passed": true
+    },
+    {
+      "case": "percentage_points",
+      "passed": true
+    },
+    {
+      "case": "ID_label_alignment",
+      "passed": true
+    },
+    {
+      "case": "spatial_isolate",
+      "passed": true
+    },
+    {
+      "case": "illegal_many_to_many_join",
+      "passed": true
+    }
+  ],
+  "negative_gate_cases": [
+    {
+      "case": "unit51a_final_student_approval",
+      "rejected": true,
+      "reason": "Missing unit51a_final_student_approval"
+    },
+    {
+      "case": "chapter5_statistical_protocol_approved",
+      "rejected": true,
+      "reason": "Missing chapter5_statistical_protocol_approved"
+    },
+    {
+      "case": "unit52_execution_authorized",
+      "rejected": true,
+      "reason": "Missing unit52_execution_authorized"
+    },
+    {
+      "case": "fingerprint",
+      "rejected": true,
+      "reason": "Model fingerprint"
+    },
+    {
+      "case": "labels",
+      "rejected": true,
+      "reason": "Modified labels"
+    },
+    {
+      "case": "GMM",
+      "rejected": true,
+      "reason": "GMM external or fitting prohibited"
+    },
+    {
+      "case": "B2",
+      "rejected": true,
+      "reason": "Unauthorized external variables"
+    },
+    {
+      "case": "B3 extra",
+      "rejected": true,
+      "reason": "Unauthorized external variables"
+    },
+    {
+      "case": "C",
+      "rejected": true,
+      "reason": "Unauthorized external variables"
+    },
+    {
+      "case": "5.3",
+      "rejected": true,
+      "reason": "Unit outside scope"
+    },
+    {
+      "case": "Chapter6",
+      "rejected": true,
+      "reason": "Unit outside scope"
+    },
+    {
+      "case": "fit",
+      "rejected": true,
+      "reason": "GMM external or fitting prohibited"
+    }
+  ]
+}

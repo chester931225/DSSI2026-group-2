@@ -1,0 +1,1640 @@
+{
+  "date": "2026-12-01",
+  "scope": "54->Gate54->55->Gate55->56->Gate56->FinalReview->STOP",
+  "external_variables": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio",
+    "residential_observed_share",
+    "commercial_observed_share",
+    "industrial_observed_share",
+    "educational_observed_share",
+    "park_green_observed_share",
+    "observed_signal_location_density",
+    "crosswalk_area_ratio",
+    "median_annotated_road_width",
+    "mrt_entrance_buffer_500m_ratio",
+    "mrt_entrance_density",
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "mean_injuries_per_accident",
+    "mean_annual_observed_accidents_per_fixed_km2"
+  ],
+  "core_B": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "supplementary_B": [
+    "residential_observed_share",
+    "commercial_observed_share",
+    "industrial_observed_share",
+    "educational_observed_share",
+    "park_green_observed_share",
+    "observed_signal_location_density",
+    "crosswalk_area_ratio",
+    "median_annotated_road_width",
+    "mrt_entrance_buffer_500m_ratio",
+    "mrt_entrance_density"
+  ],
+  "core_C": [
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "mean_injuries_per_accident",
+    "mean_annual_observed_accidents_per_fixed_km2"
+  ],
+  "model_fingerprints": {
+    "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+    "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8",
+    "B-M04-K2": "f6259ef70904e66cbf46811d73768f6d664a54029d2003256f22e3d3e1f83c04"
+  },
+  "statistics": "Chapter5approved1.0; equalvillage, variableeligible, ddof1, linearquantile, pooledSDsignedSMD, common20globalbins, ECDF; no iidp/CI/inference/models",
+  "near_zero_abs_smd": 0.1,
+  "sensitivity": [
+    {
+      "experiment_id": "stable75",
+      "family": "classification_reliability",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "stable75",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": 0.75,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.7 own-model original fixed-subsample assignment_stability",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "stable90",
+      "family": "classification_reliability",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "stable90",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": 0.9,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.7 own-model original fixed-subsample assignment_stability",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "silhouette_nonnegative",
+      "family": "classification_reliability",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "silhouette_nonnegative",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": 0,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.7 own-model reference_silhouette",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "original_margin_flag",
+      "family": "classification_reliability",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "original_margin_flag",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.4 original model flag_member_ids margin_bottom_decile / originalwithinmodeldecile; no new threshold",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "T5",
+      "family": "low_count",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "T5",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": 5,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.7 own-model minimumvalidA1denominator; verifyIDs against4.5 savedT*_fixed;notcount>=t",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "T10",
+      "family": "low_count",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "T10",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": 10,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.7 own-model minimumvalidA1denominator; verifyIDs against4.5 savedT*_fixed;notcount>=t",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_01",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_01",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_02",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_02",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_03",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_03",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_04",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_04",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_05",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_05",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_06",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_06",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_07",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_07",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_08",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_08",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_09",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_09",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_10",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_10",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_11",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_11",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "LODO_12",
+      "family": "district_leaveout",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "LODO_12",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Frozen12districtlabels; everydistrict; originalB2bounds on retainedvalidset",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "within_district",
+      "family": "within_district",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "within_district",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": 5,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "OriginalfrozenChapter2/4/5",
+      "eligibility": "Bothgroups>=5 validforvariable/district; equal-districtsupplementonlycommon-supportdistricts",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "S1_measurement",
+      "family": "spatial_matching",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "S1_measurement",
+      "alternative_labels": "original",
+      "alternative_measurement": "S1",
+      "variables": [
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "FormalChapter2S1 burdens; originalS0labels",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "S1_assignment_labels",
+      "family": "spatial_matching",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "S1_assignment_labels",
+      "alternative_labels": "Chapter4.5savedaligned_S1_assignment",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.5 preservedlabels+positiveoverlapmapping; ifunmappedblockalignment",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "S1_assignment_joint",
+      "family": "spatial_matching",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "S1_assignment_joint",
+      "alternative_labels": "Chapter4.5savedaligned_S1_assignment",
+      "alternative_measurement": "S1",
+      "variables": [
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.5 savedlabels andChapter2S1; matchedsamplebaseline+labelonly+measureonly+jointseparate",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "S1_fixed_refit_labels",
+      "family": "spatial_matching",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "S1_fixed_refit_labels",
+      "alternative_labels": "Chapter4.5savedaligned_S1_fixed_refit",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.5 preservedlabels+positiveoverlapmapping; ifunmappedblockalignment",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "S1_fixed_refit_joint",
+      "family": "spatial_matching",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "S1_fixed_refit_joint",
+      "alternative_labels": "Chapter4.5savedaligned_S1_fixed_refit",
+      "alternative_measurement": "S1",
+      "variables": [
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "4.5 savedlabels andChapter2S1; matchedsamplebaseline+labelonly+measureonly+jointseparate",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "R20_exclude_true",
+      "family": "R20",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "R20_exclude_true",
+      "alternative_labels": "original",
+      "alternative_measurement": "savedr20_excluded; count/density derivedfromsavedsameperiodcountandfixedarea;ratiofromsavedvaliddenominator",
+      "variables": [
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "FormalCmetadata; unknownpreserved; no newrawprocessing",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "P1_P99",
+      "family": "extreme_values",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "P1_P99",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": [
+        0.01,
+        0.99
+      ],
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "OriginalfrozenChapter2/4/5",
+      "eligibility": "Global per-variableS0baseline linearP1/P99, retainties; no-permanentexclusion; keepzero; forB2same-subsetbounds",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "coverage50",
+      "family": "zoning_coverage",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "coverage50",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share"
+      ],
+      "threshold": 50,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "OriginalB2coverage/shareandL/U; never5.3Apilot;95/99qualitysummaryonly",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "coverage70",
+      "family": "zoning_coverage",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "coverage70",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share"
+      ],
+      "threshold": 70,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "OriginalB2coverage/shareandL/U; never5.3Apilot;95/99qualitysummaryonly",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "coverage80",
+      "family": "zoning_coverage",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "coverage80",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share"
+      ],
+      "threshold": 80,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "OriginalB2coverage/shareandL/U; never5.3Apilot;95/99qualitysummaryonly",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "coverage90",
+      "family": "zoning_coverage",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "coverage90",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share"
+      ],
+      "threshold": 90,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "OriginalB2coverage/shareandL/U; never5.3Apilot;95/99qualitysummaryonly",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "width_quality",
+      "family": "road_width_quality",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "width_quality",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "median_annotated_road_width"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Originalannotatedcounts/flags only; ifnoexistingthreshold reportmissingnessnoinventedcoverage",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "Queen",
+      "family": "spatial_weights",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "Queen",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Chapter3savedundirectedgraph; inducedvalid; activemean,row-standardized; no newweights",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "KNN4",
+      "family": "spatial_weights",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "KNN4",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Chapter3savedundirectedgraph; inducedvalid; activemean,row-standardized; no newweights",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    },
+    {
+      "experiment_id": "KNN8",
+      "family": "spatial_weights",
+      "models": [
+        "primary",
+        "comparison"
+      ],
+      "baseline_sample": "fullS0 original456",
+      "alternative_sample": "KNN8",
+      "alternative_labels": "original",
+      "alternative_measurement": "S0",
+      "variables": [
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "osm_road_density",
+        "osm_major_road_ratio",
+        "residential_observed_share",
+        "commercial_observed_share",
+        "industrial_observed_share",
+        "educational_observed_share",
+        "park_green_observed_share",
+        "observed_signal_location_density",
+        "crosswalk_area_ratio",
+        "median_annotated_road_width",
+        "mrt_entrance_buffer_500m_ratio",
+        "mrt_entrance_density",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "mean_injuries_per_accident",
+        "mean_annual_observed_accidents_per_fixed_km2"
+      ],
+      "threshold": null,
+      "orientation": {
+        "primary": [
+          "0-1",
+          "0-2",
+          "1-2"
+        ],
+        "comparison": [
+          "1-0"
+        ]
+      },
+      "required_source": "Chapter3savedundirectedgraph; inducedvalid; activemean,row-standardized; no newweights",
+      "eligibility": "Per-variable originalvalid; n>=2 forSMD; no imputation",
+      "interpretation": "One-factorfinitepopulationdescriptivecontrast; no independenttrials/no CI",
+      "failure_handling": "preserve NA reason; supplemental absent source -> nonblocking limitation; core baseline mismatch -> stop"
+    }
+  ],
+  "no_cartesian_search": true,
+  "B2_bounds": "OriginalI/A,min(1,I/A+Q/A),samevalidsample; difference[Lg-Uh,Ug-Lh],notCI",
+  "robustness_reading": "Family-specificevidence, no success-proportion classification; direction+absdeltaSMD+nearzero; reportcounterevidence, no effect-selectedspecs",
+  "claim_sets": {
+    "A": [
+      "elderly_ratio",
+      "children_ratio"
+    ],
+    "B": [
+      "osm_major_road_ratio"
+    ],
+    "C": [
+      "population_density"
+    ],
+    "D": [
+      "osm_road_density"
+    ],
+    "E": [
+      "population_density",
+      "osm_road_density",
+      "osm_major_road_ratio",
+      "observed_signal_location_density",
+      "crosswalk_area_ratio"
+    ],
+    "F": [
+      "residential_observed_share",
+      "commercial_observed_share",
+      "industrial_observed_share",
+      "educational_observed_share",
+      "park_green_observed_share"
+    ],
+    "G": [
+      "observed_accident_count",
+      "injuries_observed_sum",
+      "mean_injuries_per_accident",
+      "mean_annual_observed_accidents_per_fixed_km2"
+    ],
+    "H": [
+      "population_density",
+      "elderly_ratio",
+      "children_ratio",
+      "osm_road_density",
+      "osm_major_road_ratio",
+      "residential_observed_share",
+      "commercial_observed_share",
+      "industrial_observed_share",
+      "educational_observed_share",
+      "park_green_observed_share",
+      "observed_signal_location_density",
+      "crosswalk_area_ratio",
+      "median_annotated_road_width",
+      "mrt_entrance_buffer_500m_ratio",
+      "mrt_entrance_density",
+      "observed_accident_count",
+      "injuries_observed_sum",
+      "mean_injuries_per_accident",
+      "mean_annual_observed_accidents_per_fixed_km2"
+    ]
+  },
+  "claim_interpretation_rules": "baselineabsSMD<.10 limiteddifference; substantive reversal bothbaseline/alternativeabs>=.10; absdelta>=.20 markedmagnitude-sensitive descriptive reference; familymax andwithin-districtsupport alwayspresent; B2dataqualitylimited; no singlepassrate",
+  "S1_scope": "OnlysavedS1_assignment andS1_fixed_refit;noS1full/S2/S3newhistoricaldensitycomparisons",
+  "manual_approvals_reserved": [
+    "Findings05/06",
+    "Chapter5final",
+    "Chapter6methods/execution"
+  ],
+  "retries": "Atmost3consecutivefixesonsameissue, thenstopaffectedstage; normalindependentdevelopmentallowed",
+  "forbidden": [
+    "fit",
+    "GMMexternal",
+    "newsource",
+    "landrebuild",
+    "paid",
+    "application",
+    "correlation",
+    "regression",
+    "inference",
+    "Gitwrite",
+    "Chapter6execution"
+  ]
+}

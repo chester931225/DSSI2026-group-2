@@ -1,0 +1,485 @@
+{
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Unit 5.3 技術接受正確登錄",
+      "status": "Pass",
+      "evidence": "unit53_student_review.json；接受技術及限制，非人工作業驗收",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 2,
+      "criterion": "Unit 5.3A 執行授權正確",
+      "status": "Pass",
+      "evidence": "unit53a_student_approval及protocol SHA",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 3,
+      "criterion": "Unit 5.4 暫緩狀態正確",
+      "status": "Pass",
+      "evidence": "5.4=False；未讀C研究值",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 4,
+      "criterion": "研究架構補充紀錄完整",
+      "status": "Pass",
+      "evidence": "research_framework_land_use_amendment",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 5,
+      "criterion": "前序固定成果指紋一致",
+      "status": "Pass",
+      "evidence": "609必要expected來源＋975前序檔hash",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 6,
+      "criterion": "原 Dataset B2 完整保留",
+      "status": "Pass",
+      "evidence": "原B2 bytes SHA未改",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 7,
+      "criterion": "原正式模型保持不變",
+      "status": "Pass",
+      "evidence": "原五模型／labels／names前序hash保持",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 8,
+      "criterion": "執行閘門及負向測試完成",
+      "status": "Pass",
+      "evidence": "12負向案例實際拒絕；正式fit阻擋",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 9,
+      "criterion": "原土地分區測量定義完整",
+      "status": "Pass",
+      "evidence": "original_measurement_contract_audit",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 10,
+      "criterion": "原全市覆蓋率核對",
+      "status": "Pass",
+      "evidence": "面積加權65.137772%、等里75.594688%",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 11,
+      "criterion": "原不確定面積核對",
+      "status": "Pass",
+      "evidence": "Q93.622542 km²里加總與93.622541全市聯集分開",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 12,
+      "criterion": "面積加權與等里平均正確區分",
+      "status": "Pass",
+      "evidence": "分母及估計目標各自保存",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 13,
+      "criterion": "不確定面積來源分類完整",
+      "status": "Pass",
+      "evidence": "16互斥原子與八歸因類",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 14,
+      "criterion": "非互斥問題旗標正確",
+      "status": "Pass",
+      "evidence": "nonexclusive flags明示不可加總",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 15,
+      "criterion": "互斥面積歸因正確",
+      "status": "Pass",
+      "evidence": "atomic intersection/difference；多旗標歸mixed",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 16,
+      "criterion": "未歸因面積據實保留",
+      "status": "Pass",
+      "evidence": "未歸因約0.505m²、signed residual保留",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 17,
+      "criterion": "未重複計算面積",
+      "status": "Pass",
+      "evidence": "atom互斥／聯集獨立核對",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 18,
+      "criterion": "行政區品質診斷完成",
+      "status": "Pass",
+      "evidence": "district_uncertainty_audit，完整12區",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 19,
+      "criterion": "逐里品質診斷完成",
+      "status": "Pass",
+      "evidence": "village_uncertainty_audit，456唯一ID",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 20,
+      "criterion": "原20組辨識界限核對",
+      "status": "Pass",
+      "evidence": "原20界限逐項重算對照5.3，差<1e-12",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 21,
+      "criterion": "原分類字典稽核完成",
+      "status": "Pass",
+      "evidence": "296鍵／15518面／原143 invalid及105/38政策",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 22,
+      "criterion": "未知類別面積排序完成",
+      "status": "Pass",
+      "evidence": "按實際Q交集優先，不按筆數",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 23,
+      "criterion": "候選分類具有來源依據",
+      "status": "Pass",
+      "evidence": "候選296鍵表；未知國家公園不任意映射",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 24,
+      "criterion": "複合及特殊分區限制完整",
+      "status": "Pass",
+      "evidence": "mixed_special及國家公園不同制度限制",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 25,
+      "criterion": "其他已辨識類別政策合理",
+      "status": "Pass",
+      "evidence": "其他已辨識保持，不硬塞五類",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 26,
+      "criterion": "主要計畫資料調查完成",
+      "status": "Pass",
+      "evidence": "既有官方主計archive重用＋實際診斷",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 27,
+      "criterion": "主細計相容性評估完成",
+      "status": "Pass",
+      "evidence": "code/name唯一粗研究對應；不得當法律優先",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 28,
+      "criterion": "國家公園資料調查完成",
+      "status": "Pass",
+      "evidence": "官方第4次通盤檢討1範圍＋27分區已取得",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 29,
+      "criterion": "地籍資料可行性評估完成",
+      "status": "Pass",
+      "evidence": "CSV無同期面幾何，未執行地籍GIS",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 30,
+      "criterion": "候選來源 Registry 完整",
+      "status": "Pass",
+      "evidence": "candidate_source_registry含來源/時間/成本/權利/存取",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 31,
+      "criterion": "資料年份正確區分",
+      "status": "Pass",
+      "evidence": "公告/影像/調查/製作/資源時間分開",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 32,
+      "criterion": "研究使用及重新分發授權區分",
+      "status": "Pass",
+      "evidence": "metadata公開不等於受管制向量可散布",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 33,
+      "criterion": "新取得候選資料具有合法依據",
+      "status": "Pass",
+      "evidence": "主計原OGL證據；公園官方目錄OGL1；無C向量取得",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 34,
+      "criterion": "試驗資料獨立保存",
+      "status": "Pass",
+      "evidence": "data/temp/unit53a隔離；正式B2不寫",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 35,
+      "criterion": "GIS pilot 範圍事前記錄",
+      "status": "Pass",
+      "evidence": "事前Protocol／pilot plan，36里非效果選樣",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 36,
+      "criterion": "CRS 及幾何診斷正確",
+      "status": "Blocked",
+      "evidence": "B主計GradeB三對照／公園XML3826及有效幾何已核對；C無向量，GIS未執行",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 37,
+      "criterion": "幾何覆蓋與語義辨識區分",
+      "status": "Pass",
+      "evidence": "Tier1條件0.3150 vs Tier2聯集78.7673 km²",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 38,
+      "criterion": "多來源改善面積避免重複",
+      "status": "Pass",
+      "evidence": "聯集與主計/公園交集47.9666km²獨立核對",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 39,
+      "criterion": "實測、潛在及未驗證改善區分",
+      "status": "Pass",
+      "evidence": "Tier1/Tier2/Tier3及情境明確不同",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 40,
+      "criterion": "類別特定不確定範圍定義合理",
+      "status": "Pass",
+      "evidence": "verified singleton admissible sets；其他Q保守全候選",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 41,
+      "criterion": "試驗辨識界限正確或說明未能估計原因",
+      "status": "Pass",
+      "evidence": "完整2280里類界限＋20群差；非CI/非sharp",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 42,
+      "criterion": "未試驗行政里維持原資訊",
+      "status": "Pass",
+      "evidence": "420未試驗里原L/U不變；未外推",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 43,
+      "criterion": "假設情境清楚標記",
+      "status": "Pass",
+      "evidence": "120情境I固定、Q排除10/25/50/75/90/100%",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 44,
+      "criterion": "國土利用現況資料調查完成",
+      "status": "Pass",
+      "evidence": "官方來源/分類/年份/管道查證；實際向量試驗Blocked",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 45,
+      "criterion": "全市涵蓋及調查年份據實回報",
+      "status": "Pass",
+      "evidence": "114批次僅臺北部分；456里逐片年未核驗",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 46,
+      "criterion": "方案C取得方式及成本評估完整",
+      "status": "Pass",
+      "evidence": "免費學術服務須申請、SHP付費；總價NA",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 47,
+      "criterion": "實際土地利用候選變數完整",
+      "status": "Pass",
+      "evidence": "八actual_use_*候選依官方PDF，未採用",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 48,
+      "criterion": "Land use mix 可行性評估完整",
+      "status": "Pass",
+      "evidence": "固定J=9、未知fullH NA、條件mix另分母",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 49,
+      "criterion": "未混合法定分區與實際土地利用",
+      "status": "Pass",
+      "evidence": "國家公園/法定分區/實際利用不混",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 50,
+      "criterion": "Chapter 5 研究價值評估完成",
+      "status": "Pass",
+      "evidence": "Chapter5分層描述價值及反證",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 51,
+      "criterion": "Chapter 6 研究價值評估完成",
+      "status": "Pass",
+      "evidence": "Chapter6潛在背景關聯、非暴露／因果；未執行",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 52,
+      "criterion": "方案A／B／C／B+C成本效益比較完成",
+      "status": "Pass",
+      "evidence": "A/B/C/B+C四維度、工作量與成本限制",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 53,
+      "criterion": "未將未知資訊虛構為數值",
+      "status": "Pass",
+      "evidence": "成本/品質NA，不填3或假年份",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 54,
+      "criterion": "決策敏感度完成或說明限制",
+      "status": "Pass",
+      "evidence": "四權重完整；不完整總分不排名",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 55,
+      "criterion": "最終建議具有支持及反對證據",
+      "status": "Pass",
+      "evidence": "保留A＋Pending補件，支持/反對/退出條件",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 56,
+      "criterion": "未依群間效果量選擇資料",
+      "status": "Pass",
+      "evidence": "無事故群差選分類、來源或樣本",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 57,
+      "criterion": "未修改正式分析資料",
+      "status": "Pass",
+      "evidence": "正式processed/raw與前序成果保持",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 58,
+      "criterion": "未購買資料或提交申請",
+      "status": "Pass",
+      "evidence": "新增現金成本0，未購買/申請/帳號註冊",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 59,
+      "criterion": "未重新擬合模型",
+      "status": "Pass",
+      "evidence": "模型fit0；無Scaler/先驗重估",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 60,
+      "criterion": "未執行事故負擔或直接關聯分析",
+      "status": "Pass",
+      "evidence": "無C負擔／TrackB／Chapter6研究",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 61,
+      "criterion": "正式Notebook執行完成",
+      "status": "Pass",
+      "evidence": "乾淨DSSI 26 code cells/18PNG/0errors",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 62,
+      "criterion": "獨立驗證完成",
+      "status": "Pass",
+      "evidence": "43獨立集合/來源/數值核對；不宣稱全域人工GIS認證",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 63,
+      "criterion": "人工數值及GIS測試完成",
+      "status": "Pass",
+      "evidence": "24人工GIS/數值＋12授權拒絕案例",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 64,
+      "criterion": "正式成果與manifest完整",
+      "status": "Pass",
+      "evidence": "正式Notebook/圖/JSON/CSV/helper與逐檔manifest",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 65,
+      "criterion": "PROJECT.md正確更新",
+      "status": "Pass",
+      "evidence": "PROJECT現行focus/責任/資料索引/歷史/待提交更新",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 66,
+      "criterion": "未執行Git寫入",
+      "status": "Pass",
+      "evidence": "main/HEAD/cache/stage不變；只Git唯讀",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 67,
+      "criterion": "後續研究決策交接完整",
+      "status": "Pass",
+      "evidence": "land_use_decision_handoff；必要資料，不是正式後續計畫",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    },
+    {
+      "number": 68,
+      "criterion": "Unit 5.3B／5.3C／5.4均未取得執行授權",
+      "status": "Pass",
+      "evidence": "5.3B/5.3C/5.4/Chapter6均False",
+      "scope": "本地可行性／技術；非方案採用、假說成立或教師全組驗收"
+    }
+  ],
+  "conditional_completion": true,
+  "blocked_subtask": "36: C候選向量無法依現授權直接取得，GIS未執行；B候選診斷Pass",
+  "acceptance_is_not_human_approval": true,
+  "C_pilot_status": "Blocked",
+  "cadastral_pilot_status": "Not applicable to bounded pilot; metadata feasibility completed"
+}

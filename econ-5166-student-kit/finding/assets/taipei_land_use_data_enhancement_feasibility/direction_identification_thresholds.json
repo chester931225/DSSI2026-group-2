@@ -1,0 +1,202 @@
+[
+  {
+    "model": "primary",
+    "variable": "residential_observed_share",
+    "comparison": "0-1",
+    "observed_delta": 0.0418273778444464,
+    "Q_reduction_must_exceed": 0.8337694336829916,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "residential_observed_share",
+    "comparison": "0-2",
+    "observed_delta": -0.02038339204758366,
+    "Q_reduction_must_exceed": 0.9064588740700826,
+    "direction": "negative",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "residential_observed_share",
+    "comparison": "1-2",
+    "observed_delta": -0.06221076989203006,
+    "Q_reduction_must_exceed": 0.7527616589156494,
+    "direction": "negative",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "commercial_observed_share",
+    "comparison": "0-1",
+    "observed_delta": -0.03288897746082774,
+    "Q_reduction_must_exceed": 0.8490696751949977,
+    "direction": "negative",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "commercial_observed_share",
+    "comparison": "0-2",
+    "observed_delta": -0.05598389880772449,
+    "Q_reduction_must_exceed": 0.7430851098680652,
+    "direction": "negative",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "commercial_observed_share",
+    "comparison": "1-2",
+    "observed_delta": -0.023094921346896752,
+    "Q_reduction_must_exceed": 0.9082160524425238,
+    "direction": "negative",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "industrial_observed_share",
+    "comparison": "0-1",
+    "observed_delta": 0.018648218177017586,
+    "Q_reduction_must_exceed": 0.92588816157931,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "industrial_observed_share",
+    "comparison": "0-2",
+    "observed_delta": 0.02443027341603135,
+    "Q_reduction_must_exceed": 0.9073723700804545,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "industrial_observed_share",
+    "comparison": "1-2",
+    "observed_delta": 0.005782055239013765,
+    "Q_reduction_must_exceed": 0.9780772788035076,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "educational_observed_share",
+    "comparison": "0-1",
+    "observed_delta": 0.00028790386828944636,
+    "Q_reduction_must_exceed": 0.9988558110611525,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "educational_observed_share",
+    "comparison": "0-2",
+    "observed_delta": 0.01823034593519534,
+    "Q_reduction_must_exceed": 0.9308794581282718,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "educational_observed_share",
+    "comparison": "1-2",
+    "observed_delta": 0.017942442066905893,
+    "Q_reduction_must_exceed": 0.9319710485705965,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "park_green_observed_share",
+    "comparison": "0-1",
+    "observed_delta": 0.039532722774699665,
+    "Q_reduction_must_exceed": 0.842888862903842,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "park_green_observed_share",
+    "comparison": "0-2",
+    "observed_delta": 0.04776232006422062,
+    "Q_reduction_must_exceed": 0.8189086781114626,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "primary",
+    "variable": "park_green_observed_share",
+    "comparison": "1-2",
+    "observed_delta": 0.008229597289520954,
+    "Q_reduction_must_exceed": 0.9687973982468644,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "comparison",
+    "variable": "residential_observed_share",
+    "comparison": "1-0",
+    "observed_delta": 0.09871637647645226,
+    "Q_reduction_must_exceed": 0.6022418596852017,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "comparison",
+    "variable": "commercial_observed_share",
+    "comparison": "1-0",
+    "observed_delta": 0.04466895396287712,
+    "Q_reduction_must_exceed": 0.8200152731262418,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "comparison",
+    "variable": "industrial_observed_share",
+    "comparison": "1-0",
+    "observed_delta": 0.0004743028402471698,
+    "Q_reduction_must_exceed": 0.9980888903906664,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "comparison",
+    "variable": "educational_observed_share",
+    "comparison": "1-0",
+    "observed_delta": 0.0046126139558548135,
+    "Q_reduction_must_exceed": 0.9814143831595303,
+    "direction": "positive",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  },
+  {
+    "model": "comparison",
+    "variable": "park_green_observed_share",
+    "comparison": "1-0",
+    "observed_delta": -0.0016491443701625377,
+    "Q_reduction_must_exceed": 0.9931693716047306,
+    "direction": "negative",
+    "assumptions": "I unchanged, uniformly remove target-admissible Q, no saturation for original I+Q<=A; not adoption target",
+    "no_achievable_gain_claim": true
+  }
+]

@@ -1,0 +1,141 @@
+{
+  "technical_pass": true,
+  "criteria": [
+    {
+      "criterion": "G55-01",
+      "condition": "Unit 5.4 正式成果保持不變",
+      "status": "Pass",
+      "evidence": "Gate54已凍結，protected registry逐檔一致"
+    },
+    {
+      "criterion": "G55-02",
+      "condition": "76組基準完整核對",
+      "status": "Pass",
+      "evidence": "baseline_reconciliation76行全部原欄一致"
+    },
+    {
+      "criterion": "G55-03",
+      "condition": "敏感度規格事前凍結",
+      "status": "Pass",
+      "evidence": "34列registry在5.4讀C值前固定SHA"
+    },
+    {
+      "criterion": "G55-04",
+      "condition": "分類可靠性分析完成",
+      "status": "Pass",
+      "evidence": "各模型自己的四可靠性規格與原flags"
+    },
+    {
+      "criterion": "G55-05",
+      "condition": "低事故數分析完成",
+      "status": "Pass",
+      "evidence": "T5/T10原minvalidA1及4.5保存IDs一致"
+    },
+    {
+      "criterion": "G55-06",
+      "condition": "12區 LODO 完整",
+      "status": "Pass",
+      "evidence": "12區×76對比完整LODO912行"
+    },
+    {
+      "criterion": "G55-07",
+      "condition": "行政區內比較及資格完整",
+      "status": "Pass",
+      "evidence": "區內912行；每群N≥5，262NA附原因"
+    },
+    {
+      "criterion": "G55-08",
+      "condition": "原授權替代空間規格完成或據實限制",
+      "status": "Pass",
+      "evidence": "S1四保存mapping/labels核對；量測/labels/joint分開"
+    },
+    {
+      "criterion": "G55-09",
+      "condition": "R20 敏感度完成或據實限制",
+      "status": "Pass",
+      "evidence": "R20保存欄位、True10與Unknown418核對"
+    },
+    {
+      "criterion": "G55-10",
+      "condition": "極端值影響診斷完成",
+      "status": "Pass",
+      "evidence": "19原P1/P99含平手及0；全部76對比"
+    },
+    {
+      "criterion": "G55-11",
+      "condition": "B2 覆蓋率及辨識界限完成",
+      "status": "Pass",
+      "evidence": "原B2四覆蓋門檻與同樣本L/U，95/99只計數"
+    },
+    {
+      "criterion": "G55-12",
+      "condition": "道路寬度品質限制完整",
+      "status": "Pass",
+      "evidence": "453valid／三NA、原註記樣本數；無新門檻"
+    },
+    {
+      "criterion": "G55-13",
+      "condition": "空間依賴診斷完成",
+      "status": "Pass",
+      "evidence": "57個Queen/KNN4/KNN8描述I獨立核對"
+    },
+    {
+      "criterion": "G55-14",
+      "condition": "所有有效效果量及變化可驗證",
+      "status": "Pass",
+      "evidence": "2652效果／118mask／matched與delta全核對"
+    },
+    {
+      "criterion": "G55-15",
+      "condition": "未選擇性報告",
+      "status": "Pass",
+      "evidence": "全76與所有case保留，無效果選規格"
+    },
+    {
+      "criterion": "G55-16",
+      "condition": "核心研究主張逐項評估",
+      "status": "Pass",
+      "evidence": "claimA-H逐對比及家族、LODO／區內反證完整"
+    },
+    {
+      "criterion": "G55-17",
+      "condition": "Finding 05／06 維持候選",
+      "status": "Pass",
+      "evidence": "研究Finding05/06 approvedFalse"
+    },
+    {
+      "criterion": "G55-18",
+      "condition": "前序成果未修改",
+      "status": "Pass",
+      "evidence": "前序protected hashes全一致"
+    },
+    {
+      "criterion": "G55-19",
+      "condition": "Notebook 乾淨執行",
+      "status": "Pass",
+      "evidence": "乾淨DSSI kernel16PNG／0error receipt"
+    },
+    {
+      "criterion": "G55-20",
+      "condition": "獨立驗證及人工測試完成",
+      "status": "Pass",
+      "evidence": "independent_verification＋24人工情境"
+    },
+    {
+      "criterion": "G55-21",
+      "condition": "模型擬合次數為零",
+      "status": "Pass",
+      "evidence": "fit guard及fit_calls0"
+    },
+    {
+      "criterion": "G55-22",
+      "condition": "Unit 5.6 交接完整",
+      "status": "Pass",
+      "evidence": "unit56_handoff＋checkpoint完成"
+    }
+  ],
+  "protected_file_count": 1094,
+  "human_research_approval": false,
+  "teacher_whole_team_acceptance": "unconfirmed",
+  "final_finding05_06_approved": false
+}

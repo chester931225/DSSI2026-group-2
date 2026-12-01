@@ -1,0 +1,38 @@
+{
+  "annual": [
+    {
+      "period": "2024",
+      "observed_accidents": 21920,
+      "time_valid": 21920,
+      "collision_valid": 21914,
+      "location_valid": 21914,
+      "time_collision_valid": 21914,
+      "triple_valid": 21914,
+      "unique_record_ids": 21920,
+      "zero_accident_villages": 0
+    },
+    {
+      "period": "2025",
+      "observed_accidents": 22292,
+      "time_valid": 22292,
+      "collision_valid": 22283,
+      "location_valid": 22283,
+      "time_collision_valid": 22283,
+      "triple_valid": 22283,
+      "unique_record_ids": 22292,
+      "zero_accident_villages": 1
+    }
+  ],
+  "pooled_accidents": 44212,
+  "pooled_time_valid": 44212,
+  "pooled_collision_valid": 44197,
+  "pooled_location_valid": 44197,
+  "pooled_joint_valid": 44197,
+  "pooled_triple_valid": 44197,
+  "all_original_A8_numerators_denominators_reconciled": true,
+  "original_R20_true_included": 10,
+  "R20_unknown_included": 418,
+  "record_id_unique": true,
+  "official_accident_ID_available": false,
+  "identification_limit": "Original source-row based first-party selection; no official unique event ID; no additional deduplication of same date/address"
+}

@@ -1,0 +1,520 @@
+{
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Unit 5.7 最終學生審查正確登錄",
+      "status": "Pass",
+      "evidence": "unit57_final_student_review.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 2,
+      "criterion": "Unit 5.8 執行授權正確",
+      "status": "Pass",
+      "evidence": "unit58_student_approval.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 3,
+      "criterion": "F+ 研究方向正確",
+      "status": "Pass",
+      "evidence": "research_framework_revision_3_0.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 4,
+      "criterion": "原 Research Framework 歷史保留",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 5,
+      "criterion": "Revision 3.0 架構文件完成",
+      "status": "Pass",
+      "evidence": "research_framework_revision_3_0.md",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 6,
+      "criterion": "Track A／B 主次定位正確",
+      "status": "Pass",
+      "evidence": "research_track_role_amendment.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 7,
+      "criterion": "新舊 RQ 對照完整",
+      "status": "Pass",
+      "evidence": "research_question_crosswalk.csv",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 8,
+      "criterion": "研究題目維持待核准",
+      "status": "Pass",
+      "evidence": "research_title_proposals.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 9,
+      "criterion": "Finding 01–04 保持",
+      "status": "Pass",
+      "evidence": "original_findings_01_04_role_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 10,
+      "criterion": "Finding 05 有條件採用",
+      "status": "Pass",
+      "evidence": "research_finding_05_approved.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 11,
+      "criterion": "Finding 06 有條件採用",
+      "status": "Pass",
+      "evidence": "research_finding_06_approved.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 12,
+      "criterion": "Unit 5.7 新 Finding 維持候選",
+      "status": "Pass",
+      "evidence": "unit57_methodological_finding_candidate.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 13,
+      "criterion": "四項數值差異完成核對",
+      "status": "Pass",
+      "evidence": "unit57_numerical_errata.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 14,
+      "criterion": "勘誤未破壞歷史成果",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 15,
+      "criterion": "完整研究變數清冊",
+      "status": "Pass",
+      "evidence": "full_variable_inventory.csv",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 16,
+      "criterion": "所有既有研究變數保持",
+      "status": "Pass",
+      "evidence": "variable_preservation_summary.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 17,
+      "criterion": "無新增實質研究變數",
+      "status": "Pass",
+      "evidence": "variable_preservation_summary.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 18,
+      "criterion": "A8 原特徵保持",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 19,
+      "criterion": "Dataset B1 保持",
+      "status": "Pass",
+      "evidence": "population_measurement_contract.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 20,
+      "criterion": "Dataset B2 保持及限制完整",
+      "status": "Pass",
+      "evidence": "association_source_suitability_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 21,
+      "criterion": "Dataset B3 保持",
+      "status": "Pass",
+      "evidence": "road_network_measurement_contract.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 22,
+      "criterion": "Dataset C 核心及補充變數保持",
+      "status": "Pass",
+      "evidence": "variable_preservation_mapping.csv",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 23,
+      "criterion": "T5 保持",
+      "status": "Pass",
+      "evidence": "composition_closure_audit.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 24,
+      "criterion": "T24 保持",
+      "status": "Pass",
+      "evidence": "composition_closure_audit.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 25,
+      "criterion": "C4 保持",
+      "status": "Pass",
+      "evidence": "composition_closure_audit.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 26,
+      "criterion": "TC20 保持",
+      "status": "Pass",
+      "evidence": "composition_closure_audit.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 27,
+      "criterion": "其他既有聯合分布保持",
+      "status": "Pass",
+      "evidence": "composition_closure_audit.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 28,
+      "criterion": "C4 Other 稽核完成或據實限制",
+      "status": "Pass",
+      "evidence": "c4_other_collision_audit.csv",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 29,
+      "criterion": "資料來源適用性完成",
+      "status": "Pass",
+      "evidence": "association_source_suitability_registry.json",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 30,
+      "criterion": "原事故計數核對",
+      "status": "Pass",
+      "evidence": "pooled_annual_reconciliation.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 31,
+      "criterion": "原受傷計數及有效分母核對",
+      "status": "Pass",
+      "evidence": "accident_burden_measurement_contract.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 32,
+      "criterion": "事故比例分子分母合法",
+      "status": "Pass",
+      "evidence": "accident_denominator_registry.csv",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 33,
+      "criterion": "零分母及缺失處理正確",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 34,
+      "criterion": "人口原始量契約",
+      "status": "Pass",
+      "evidence": "population_measurement_contract.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 35,
+      "criterion": "道路原始量契約",
+      "status": "Pass",
+      "evidence": "road_network_measurement_contract.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 36,
+      "criterion": "固定行政里面積契約",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 37,
+      "criterion": "組成總和及邊際核對",
+      "status": "Pass",
+      "evidence": "composition_closure_audit.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 38,
+      "criterion": "共同分母問題完整登錄",
+      "status": "Pass",
+      "evidence": "shared_denominator_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 39,
+      "criterion": "Offset 資料資格確認",
+      "status": "Pass",
+      "evidence": "offset_readiness_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 40,
+      "criterion": "變數單位及尺度完整",
+      "status": "Pass",
+      "evidence": "association_variable_scale_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 41,
+      "criterion": "Pooled 456里資料骨架",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 42,
+      "criterion": "Annual 912筆資料骨架",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 43,
+      "criterion": "Pooled／Annual 聚合核對",
+      "status": "Pass",
+      "evidence": "pooled_annual_reconciliation.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 44,
+      "criterion": "原始資料未覆寫",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 45,
+      "criterion": "所有變數保留方式可追溯",
+      "status": "Pass",
+      "evidence": "variable_preservation_mapping.csv",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 46,
+      "criterion": "固定都市環境年度限制完整",
+      "status": "Pass",
+      "evidence": "association_data_quality_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 47,
+      "criterion": "原 S0–S3、R20 規格可追溯",
+      "status": "Pass",
+      "evidence": "association_sensitivity_source_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 48,
+      "criterion": "分群資料與關聯資料角色區分",
+      "status": "Pass",
+      "evidence": "dataset_role_amendment.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 49,
+      "criterion": "分析準備資料獨立 Validator",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 50,
+      "criterion": "Chapter 3 EDA 涵蓋稽核",
+      "status": "Pass",
+      "evidence": "chapter3_eda_coverage_audit.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 51,
+      "criterion": "必要描述性證據整合",
+      "status": "Pass",
+      "evidence": "chapter3_supplementary_descriptive_evidence.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 52,
+      "criterion": "原描述性研究證據保留",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 53,
+      "criterion": "統計套件盤點",
+      "status": "Pass",
+      "evidence": "statistical_package_inventory.json",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 54,
+      "criterion": "比例模型可行性",
+      "status": "Pass",
+      "evidence": "chapter6_method_feasibility_registry.json",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 55,
+      "criterion": "組成模型可行性",
+      "status": "Pass",
+      "evidence": "chapter6_method_feasibility_registry.json",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 56,
+      "criterion": "計數模型可行性",
+      "status": "Pass",
+      "evidence": "chapter6_method_feasibility_registry.json",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 57,
+      "criterion": "空間方法可行性",
+      "status": "Pass",
+      "evidence": "spatial_method_feasibility.json",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 58,
+      "criterion": "人工 API 測試與研究分析區分",
+      "status": "Pass",
+      "evidence": "synthetic_method_smoke_tests.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 59,
+      "criterion": "H6 候選及其來源完整",
+      "status": "Pass",
+      "evidence": "chapter6_hypothesis_candidates.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 60,
+      "criterion": "正式模型規格仍待核准",
+      "status": "Pass",
+      "evidence": "chapter6_model_specification_candidates.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 61,
+      "criterion": "新版 Roadmap",
+      "status": "Pass",
+      "evidence": "research_roadmap_revision_3_0.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 62,
+      "criterion": "工作量估算及限制",
+      "status": "Pass",
+      "evidence": "research_workload_reassessment.json",
+      "qualification": "技術稽核完成；不是正式模型可用性或教師／全組驗收。方法與資料實際可用性另見Registry。"
+    },
+    {
+      "number": 63,
+      "criterion": "正式 Notebook 乾淨執行",
+      "status": "Pass",
+      "evidence": "notebook_execution_analysis.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 64,
+      "criterion": "獨立驗證完成",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 65,
+      "criterion": "人工測試完成",
+      "status": "Pass",
+      "evidence": "unit58_synthetic_contract_tests.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 66,
+      "criterion": "Checkpoint 及 manifest 完整",
+      "status": "Pass",
+      "evidence": "unit58_checkpoint.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 67,
+      "criterion": "原分群模型重新擬合次數為零",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 68,
+      "criterion": "實際研究迴歸擬合次數為零",
+      "status": "Pass",
+      "evidence": "synthetic_method_smoke_tests.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 69,
+      "criterion": "未進行直接都市環境關聯分析",
+      "status": "Pass",
+      "evidence": "unit58_independent_verification.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 70,
+      "criterion": "未執行 Chapter 6",
+      "status": "Pass",
+      "evidence": "unit61_handoff.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 71,
+      "criterion": "未執行 Git 寫入",
+      "status": "Pass",
+      "evidence": "git_final_state.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    },
+    {
+      "number": 72,
+      "criterion": "Unit 6.1 人工審查交接完整",
+      "status": "Pass",
+      "evidence": "unit61_handoff.json",
+      "qualification": "限本次授權及原始測量；新方法／6.1執行未核准。"
+    }
+  ],
+  "Pass": 72,
+  "Fail": 0,
+  "Blocked": 0,
+  "availability_not_equated_to_audit_pass": true,
+  "unavailable_or_pending": [
+    "spreg/linearmodels/pysal umbrella packages absent (libpysal/esda present)",
+    "grouped multinomial/equal-village objective requires validation",
+    "model-compatible spatialHAC requires validation",
+    "traffic exposure / complete actual-use unavailable",
+    "FullModeB / cross-machine / final human acceptance unverified"
+  ],
+  "human_final_acceptance": "Pending"
+}

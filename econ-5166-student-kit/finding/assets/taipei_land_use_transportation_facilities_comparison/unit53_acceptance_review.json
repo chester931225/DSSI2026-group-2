@@ -1,0 +1,389 @@
+{
+  "criteria_count": 63,
+  "all_local_technical_scope_passed": true,
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Unit 5.2 技術接受正確登錄",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "unit52_student_review：學生本次明示接受技術及限制，非教師全組驗收。"
+    },
+    {
+      "number": 2,
+      "criterion": "Unit 5.3 授權正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "unit53_student_approval／Protocol SHA／readiness，5.4與TrackB仍False。"
+    },
+    {
+      "number": 3,
+      "criterion": "原 Chapter 5 正式方法保持",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原核准Chapter5 Protocol1.0 SHA保持；等里／ddof1／linear quantile／pooledSD，不執行iid推論。"
+    },
+    {
+      "number": 4,
+      "criterion": "GMM Option C 保持",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "GMM OptionC、MAP/soft不進CSV/比較/選樣，原GMM檔案受保護。"
+    },
+    {
+      "number": 5,
+      "criterion": "前序成果及資料指紋一致",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "545必要來源expected SHA與910前序檔一致，原ZIP/來源限制保持。"
+    },
+    {
+      "number": 6,
+      "criterion": "正式主模型及對照模型不變",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原兩KM內容指紋、每里labels/names與主161/132/163、對照177/279不變。"
+    },
+    {
+      "number": 7,
+      "criterion": "執行閘門負向測試通過",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "12拒絕案例，缺核准/錯指紋labels/未授權變數/GMM/C/fit/5.4/6。"
+    },
+    {
+      "number": 8,
+      "criterion": "完整456里骨架",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "CSV456唯一10碼ID、one-to-one接labels、糖廍正常、逐變數資格。"
+    },
+    {
+      "number": 9,
+      "criterion": "十項補充變數定義正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "十欄Registry定義/單位/NA/readiness/來源保持，僅必要分母與品質metadata。"
+    },
+    {
+      "number": 10,
+      "criterion": "來源時間正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "B2日期語義分開、號誌/行穿/路寬不同快照、MRT2026非事故前驗證。"
+    },
+    {
+      "number": 11,
+      "criterion": "逐變數有效樣本正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "九欄有效456；路寬453，主群161/130/162、對照低174/高279。"
+    },
+    {
+      "number": 12,
+      "criterion": "缺失及零值正確區分",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原觀測零保留；平等/湖山/湖田無路寬樣本NA，不補零或刪全列。"
+    },
+    {
+      "number": 13,
+      "criterion": "分區測量口徑正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "各類已識別面積/完整固定里面積；非已識別總面積、實際土地活動。"
+    },
+    {
+      "number": 14,
+      "criterion": "分區覆蓋率正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原identified area/area與群mean/median、原門檻診斷均獨立核對，不作排除。"
+    },
+    {
+      "number": 15,
+      "criterion": "不確定聯集比例正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原不確定幾何聯集面積/area，與原B2逐值一致，不將重疊成分相加。"
+    },
+    {
+      "number": 16,
+      "criterion": "原分區上下界正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原L=I/A,U=min(1,L+Q/A),width=U-L逐里核對，核心0–1、品質微差按原旗標容差。"
+    },
+    {
+      "number": 17,
+      "criterion": "群平均上下界正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "25群平均上下界，同有效L/U集合、等里原observed mean及有效N保存。"
+    },
+    {
+      "number": 18,
+      "criterion": "群間差異界限正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "20差異界限，15主及5對照；meanL_g-meanU_h至meanU_g-meanL_h獨立核對。"
+    },
+    {
+      "number": 19,
+      "criterion": "上下界非CI解讀完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "條件式辨識非CI/sharp/官方真值；全部差界限含0，不推定相同，不用中點。"
+    },
+    {
+      "number": 20,
+      "criterion": "未重新正規化分區",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "五觀測比例原值保持；非核心識別面積另列，不正規化、不補未知。"
+    },
+    {
+      "number": 21,
+      "criterion": "住宅分區比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "住宅完整三群分布/原差/SMD及上下界；mean31.172/26.989/33.211%。"
+    },
+    {
+      "number": 22,
+      "criterion": "商業分區比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "商業完整三群分布/原差/SMD及上下界；mean7.109/10.398/12.707%。"
+    },
+    {
+      "number": 23,
+      "criterion": "工業分區比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "工業完整結果，424觀測零、三群median0，mean2.599/0.735/0.156%。"
+    },
+    {
+      "number": 24,
+      "criterion": "教育分區比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "教育完整結果，mean6.553/6.524/4.730%；小差與界限反證保留。"
+    },
+    {
+      "number": 25,
+      "criterion": "公園綠地分區比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "公園綠地完整結果，mean8.176/4.222/3.400%；|SMD|max0.496不當已辨識完整分區差。"
+    },
+    {
+      "number": 26,
+      "criterion": "號誌位置密度比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "號誌主A去重觀測位置/area，mean22.278/19.559/24.936，不當路口數/流量。"
+    },
+    {
+      "number": 27,
+      "criterion": "行人穿越道比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "行穿有效面聯集/area，mean0.617/0.604/0.674%，非行人流量或風險。"
+    },
+    {
+      "number": 28,
+      "criterion": "已註記道路寬度比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原註記樣本里內median、群mean9.188/9.644/9.087m、median皆8m；三NA及涵蓋保留。"
+    },
+    {
+      "number": 29,
+      "criterion": "捷運緩衝區覆蓋比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "沿原500m幾何聯集及跨界契約，mean50.429/58.180/45.549%，無新buffer。"
+    },
+    {
+      "number": 30,
+      "criterion": "捷運出入口密度比較完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "入口數/area非站數；318零入口中210仍有鄰近覆蓋，2026來源明示。"
+    },
+    {
+      "number": 31,
+      "criterion": "交通設施測量限制完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "位置非路口、行穿非人流、路寬非完整道路/速度、MRT非歷史/路網/旅次。"
+    },
+    {
+      "number": 32,
+      "criterion": "等里描述統計正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "50群摘要、全市mean/median/SD/分位與實際N；等里無人口/面積/事故權重。"
+    },
+    {
+      "number": 33,
+      "criterion": "主要30組比較完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "完整10變數×3固定pairs=30，包含弱差，不按最大值挑報。"
+    },
+    {
+      "number": 34,
+      "criterion": "對照10組比較完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "完整10變數×高1-低0=10，路寬另有有效N。"
+    },
+    {
+      "number": 35,
+      "criterion": "SMD計算正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "獨立pooledSD、signed/absoluteSMD40組核對，保存兩組mean/SD/median及分母。"
+    },
+    {
+      "number": 36,
+      "criterion": "未定義效果量處理正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "全部實際40可定義；人工n不足/零pooledSD為NA附reason，不填0。"
+    },
+    {
+      "number": 37,
+      "criterion": "分布重疊正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "全10ECDF、20共同全市bins overlap/最大CDF差/IQR及極端值保留，揭露分箱依賴。"
+    },
+    {
+      "number": 38,
+      "criterion": "原始差異及百分點正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原fraction保存；展示比例乘100與pp差、密度/路寬原單位，SMD尺度不變。"
+    },
+    {
+      "number": 39,
+      "criterion": "未選擇性回報研究結果",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "完整30+10、零/NA/小差與反證均保存，無外部結果回選模型。"
+    },
+    {
+      "number": 40,
+      "criterion": "M03／M04 定位正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "M03主多面向、M04路口導向、同里非獨立樣本，不強制三群對兩群。"
+    },
+    {
+      "number": 41,
+      "criterion": "描述性空間診斷完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "十Moran原Queen誘導圖、active mean、row std及有效邊數，獨立sparse核對，無p值/置換。"
+    },
+    {
+      "number": 42,
+      "criterion": "空間孤立點處理正確",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "三原孤立里保留456骨架，通常active453/路寬450，缺失不新增孤立。"
+    },
+    {
+      "number": 43,
+      "criterion": "真實分區及設施地圖完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "18圖覆蓋16類型，固定EPSG3826/456/12、原色、原尺度、零點紋/低覆蓋斜線/NA灰叉。"
+    },
+    {
+      "number": 44,
+      "criterion": "H5-1 補充證據完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "H5-1原0vs1/2號誌/行穿完整差/N/SMD/重疊，群0非最高，原非方向性保留。"
+    },
+    {
+      "number": 45,
+      "criterion": "H5-2 補充證據完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "H5-2原1vs0/2路寬補充；mean略高、median皆8m，非速度因果。"
+    },
+    {
+      "number": 46,
+      "criterion": "H5-3 補充證據完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "H5-3原2vs0/1行穿略高、SMD小且重疊，核心人口沿5.2。"
+    },
+    {
+      "number": 47,
+      "criterion": "H5-4 研究證據完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "H5-4五分區完整比較/覆蓋/界限，方向未辨識；不命名住宅/商業自然型。"
+    },
+    {
+      "number": 48,
+      "criterion": "支持及反對證據完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "每假說support/counter/有效N/原差/效果/限制/待做均列，H5-5未評、H5-6沿5.2。"
+    },
+    {
+      "number": 49,
+      "criterion": "核心與補充變數明確區分",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "核心5沿5.2；B2/設施條件補充、MRT2026現況補充，Registry readiness不升級。"
+    },
+    {
+      "number": 50,
+      "criterion": "十五項外部輪廓完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "三卡保留原事故/可靠性/核心，增十補充/界限/日期/重疊/反證，負擔not_evaluated。"
+    },
+    {
+      "number": 51,
+      "criterion": "既定代表性行政里保持",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "七不同里/九角色原ID/順序保持，十補充值/覆蓋皆列，不按結果重挑。"
+    },
+    {
+      "number": 52,
+      "criterion": "Finding 05 維持候選",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "finding_05_evidence_extension引用原候選SHA，approvedFalse；01–04原版受保護，未拆新Finding。"
+    },
+    {
+      "number": 53,
+      "criterion": "未提前執行事故負擔分析",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "分析strict usecols無C值；C僅交接Registry/schema metadata，H5-5留5.4。"
+    },
+    {
+      "number": 54,
+      "criterion": "未執行未授權統計檢定",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "無Welch/KW/普通CI/p值/星號/多重調整/迴歸/相關/因果。"
+    },
+    {
+      "number": 55,
+      "criterion": "未執行 GMM 外部比較",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "CSV/執行摘要/Notebook無GMM外部，OptionC保持。"
+    },
+    {
+      "number": 56,
+      "criterion": "未重新擬合分群模型",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "所有分群/Scaler fit阻擋；原中心/labels/先驗保持，fit calls0。"
+    },
+    {
+      "number": 57,
+      "criterion": "Notebook 乾淨執行",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "實際乾淨DSSI kernel10 code cells、18內嵌PNG、0error；Notebook SHA與receipt一致。"
+    },
+    {
+      "number": 58,
+      "criterion": "獨立數值驗證完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "原B2/B3、50摘要/40效果/25群界限/20差界限/10Moran/九案例/三卡/來源日期獨立核對。"
+    },
+    {
+      "number": 59,
+      "criterion": "人工測試完成",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "14人工情境全過；非法比例與零SD實際應用guard受測；另12授權拒絕。"
+    },
+    {
+      "number": 60,
+      "criterion": "正式成果及 manifest 完整",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "JSON/CSV重開、Notebook驗證/圖hash、逐檔bytes/SHA manifest；自排除/不含報告避免循環。"
+    },
+    {
+      "number": 61,
+      "criterion": "PROJECT.md 正確更新",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "PROJECT現行focus/分工/結果/限制/資料索引/貢獻待提交更新；歷史段落逐字保留。"
+    },
+    {
+      "number": 62,
+      "criterion": "未執行 Git 寫入",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "main/HEAD/cache不變，stage空；只PROJECT tracked修改及既有/新untracked；無Git寫入。"
+    },
+    {
+      "number": 63,
+      "criterion": "Unit 5.4 交接完整且未授權",
+      "result": "passed_local_technical_scope",
+      "evidence_and_limitations": "unit54_handoff含模型/方法/15外部/反證/C四主/Registry/schema，execution_authorized=False。"
+    }
+  ],
+  "student_unit53_human_review": "pending",
+  "teacher_whole_team_acceptance": "unconfirmed",
+  "not_hypothesis_proof": true,
+  "Notebook_sha256": "fee878d240d51289d9ea40eac5712ebf487bb60a3fa82e1af64e7bbc6b0454ee",
+  "PROJECT_sha256": "c06918a3a03dc0cb8e4cced40e48760dec7d79e5301dff8efa604d90bb655944"
+}

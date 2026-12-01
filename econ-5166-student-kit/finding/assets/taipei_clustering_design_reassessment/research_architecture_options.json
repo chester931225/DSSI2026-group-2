@@ -1,0 +1,50 @@
+[
+  {
+    "option": "A",
+    "architecture": "保留原M03/M04正式基準",
+    "support": "既有多面向資訊壓縮、全Chapter5已完成；同K的A8/路口保留較完整",
+    "counter": "概念橫跨時地型態，原群低分離；不能自稱自然型",
+    "additional_cost": "低",
+    "recommendation": "目前正式狀態保留，非宣稱原模型最佳"
+  },
+  {
+    "option": "B",
+    "architecture": "時間分類為主",
+    "support": "T5粗曲線較清楚、K2 subsample穩定",
+    "counter": "T5年度ARI0.043；碰撞與路口資訊大幅損失，不能稱通勤",
+    "additional_cost": "中至高",
+    "recommendation": "不建議直接替換"
+  },
+  {
+    "option": "C",
+    "architecture": "碰撞分類為主",
+    "support": "C4四類互斥，K2/3較易說明與區隔",
+    "counter": "年度ARI最高仍僅0.156；時間與路口資訊損失；alpha敏感",
+    "additional_cost": "中至高",
+    "recommendation": "可作說明性補充，暫不正式替換"
+  },
+  {
+    "option": "D",
+    "architecture": "聯合分類為主",
+    "support": "真實聯合20格及殘差資訊可量化",
+    "counter": "稀疏、原生Sil低、命名負擔高、年度弱；新增殘差保留有限",
+    "additional_cost": "高",
+    "recommendation": "不建議直接替換"
+  },
+  {
+    "option": "E",
+    "architecture": "時間／碰撞分開分類",
+    "support": "各自問題清楚，交叉矩陣保留互補性",
+    "counter": "交叉細胞與兩套標籤增加敘事；年度弱、不保留原路口資訊，非一個模型",
+    "additional_cost": "高",
+    "recommendation": "可供後續研究設計選項，未證明優於全部其他方案"
+  },
+  {
+    "option": "F",
+    "architecture": "分群降為次要描述工具",
+    "support": "全部候選年度低、抽樣及平滑敏感；有限類型可輔助連續輪廓說明",
+    "counter": "可能降低敘事簡潔，直接關聯研究仍需方法與授權；本次無Chapter6實證",
+    "additional_cost": "中至高",
+    "recommendation": "建議供學生採決；不是已核准變更"
+  }
+]

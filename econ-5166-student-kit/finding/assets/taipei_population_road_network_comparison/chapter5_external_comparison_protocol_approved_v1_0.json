@@ -1,0 +1,53 @@
+{
+  "version": "1.0",
+  "unit": "5.2",
+  "framework": "2.1",
+  "models": {
+    "primary": "A-M03-K3",
+    "comparison": "A-M04-K2"
+  },
+  "model_fingerprints": {
+    "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+    "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8"
+  },
+  "variables": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "sample": "S0 Pooled; fixed456; each variable valid finite denominator; no imputation or arbitrary exclusion",
+  "estimand": "Fixed finite-population equal-village descriptive contrast",
+  "summary": "ddof1 sample SD; numpy quantile method linear; N<2 SD NA",
+  "primary_pairs": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ],
+    [
+      1,
+      2
+    ]
+  ],
+  "comparison_pair": [
+    1,
+    0
+  ],
+  "SMD": "(meanA-meanB)/sqrt(((nA-1)*varA+(nB-1)*varB)/(nA+nB-2)); n<2 or pooledSD0 -> NA with reason",
+  "proportion_display": "percent; raw differences percentage points; native fractions retained",
+  "overlap": "20 equal-width common city min/max bins per variable; sum min normalized bin masses; IQR intersection; ECDF sup difference descriptive only. Bin-dependent, not density-independent probability.",
+  "Moran": "Original Queen induced valid graph, remove induced isolates from statistic only, center on active nodes, row standardize; retain isolates in456dataset; no permutations/p-values",
+  "inference": "No iid tests, p-values, CIs, stars or Holm/BH execution; finite descriptive targets do not eliminate measurement/model uncertainty.",
+  "hypotheses": "Preserve H5-1..6 unchanged; non-directional; post-clustering pre-external-analysis; only5.2 relevant subsets",
+  "sensitivity_plan": "Approve pre-existing finite single-factor plan for future authorized5.5; no full sensitivity now",
+  "GMM_external_comparison_enabled": false,
+  "unit53_execution_authorized": false,
+  "TrackB_authorized": false,
+  "model_fit_calls": 0,
+  "frozen_before_external_values": true
+}

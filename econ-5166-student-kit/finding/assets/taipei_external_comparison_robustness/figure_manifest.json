@@ -1,0 +1,133 @@
+{
+  "figures": [
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/01-frozen-inventory.png",
+      "title": "34列事前規格：逐項完成；不做多因子交叉搜尋",
+      "sha256": "88a89006708f3ecbfed4c7fe5d81b391762ffbdbbb38f68275441cd549a22a7a",
+      "source": "experiment_inventory.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/02-sample-retention.png",
+      "title": "各模型使用自己的原可靠性指標與最小A1有效分母",
+      "sha256": "323aee72d362bfa458b8e82b4c424e4e161f08664a415549441f5010f63f0acd",
+      "source": "sample_retention.csv;original saved thresholds/flags",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/03-classification_reliability.png",
+      "title": "可靠性四規格：全19變數、兩模型均保留小差與反證",
+      "sha256": "6374108e5915f7734d57cc0170fc03a48c24a60ce471f1002a0d2cc0a58d0929",
+      "source": "sensitivity_effect_sizes.csv; all comparisons in this family",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/04-low_count.png",
+      "title": "T5/T10固定原labels：只改原最小有效分母樣本，不用事故總數代替",
+      "sha256": "504bcee4f7505b5af445d601df8f1336537a04d8f6f40f25b7fe57921f980458",
+      "source": "sensitivity_effect_sizes.csv; all comparisons in this family",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/05-all-twelve-LODO.png",
+      "title": "完整12區逐區排除；不是空間控制或信賴區間",
+      "sha256": "364c333de5e1b0179125b18dc6ebd6c40014228067f5ba405d23f93521ef9dea",
+      "source": "sensitivity_effect_sizes.csv; all12 LODO",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/06-LODO-ranges.png",
+      "title": "影響區、最小／最大／中位與方向數均保存；不挑單一地區講故事",
+      "sha256": "2a27029bb40726a56b9660ccad3e374b399b6cec915079302da2c8e2c80e5bb9",
+      "source": "leave_one_district_out_summary.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/07-within-district.png",
+      "title": "區內方向異質：支持區不足保留NA；不是固定效果模型或獨立試驗",
+      "sha256": "0a45dbfee535b3048ea3207a40a3134c7dbaa916cff7aad657cc9bae4e8339b1",
+      "source": "within_district_summary.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/08-S1-alignment.png",
+      "title": "只讀4.5既有S1 labels與正重疊mapping；沒有新擬合或重新對齊",
+      "sha256": "5fde9e36a8ca9d42d9adcfe44bcf4af202b1f6eddcee3ef4b706160594d48da1",
+      "source": "S1_alignment_verification.json",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/09-spatial_matching.png",
+      "title": "S1分開量測、標籤與聯合變動；matched-sample S0另完整保存",
+      "sha256": "4bf25cf66311ee6b07a45c499464e0bc32ad3e6156e4633925af154a9ddea5c9",
+      "source": "sensitivity_effect_sizes.csv; all comparisons in this family",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/10-R20-effect-deltas.png",
+      "title": "R20只排除10件明確True，418件Unknown保留；不使用移除數當保留數",
+      "sha256": "f35905a6443ad9b524e7a66644941745077ef758194968584f55c9bdb4e4e306",
+      "source": "R20_measurement_contract.json;sensitivity_effect_sizes.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/11-extreme_values.png",
+      "title": "原全市逐變數P1–P99保留平手；不永久刪里或截尾",
+      "sha256": "65dde4e3a4038e842fa533f8f2d6701c2ded34bc5c87ad11c01e10c33326303d",
+      "source": "sensitivity_effect_sizes.csv; all comparisons in this family",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/12-coverage-effects.png",
+      "title": "覆蓋率篩選改變研究樣本與觀測分區差，不能當改善後全市結果",
+      "sha256": "4cf0d7991909855b67979ce47f20284b3dce11c8c588d3a7a5e9a08bc69ff8dd",
+      "source": "sensitivity_effect_sizes.csv;coverage_quality_counts.json",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/13-coverage-bounds.png",
+      "title": "界限隨樣本改變：完整每變數每對比L/U保存；非CI、未插補Q",
+      "sha256": "30e79ee08e60dfe89eac0e116f14696400a23dd36548f6888e1ded12e1037293",
+      "source": "zoning_sensitivity_identification_bounds.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/14-spatial-weights.png",
+      "title": "三個既有權重均不提供空間穩健推論；沒有權重搜尋",
+      "sha256": "cd4f00795a6830003f5b7fe3107ba5830d5893c1658c128dbd6be826fa32acf6",
+      "source": "spatial_weight_diagnostics.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/15-claims-and-geography.png",
+      "title": "全市規格一致與區內異質可以並存；研究主張須附地理限制",
+      "sha256": "7180420fc1ecf26a7b75ef5bae135570b3f53cfc3247b8162429e1d0908f61ee",
+      "source": "claim_robustness_assessment.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/16-width-quality.png",
+      "title": "路寬只代表已註記樣本；三缺失與來源時點限制保持",
+      "sha256": "9f0f6ea6e072d39c17879ed00c06aa55ba21b2fece27f7a8aa7048a57d473ac1",
+      "source": "road_width_quality.csv;road_width_quality_contract.json",
+      "actual_research_data": true,
+      "newly_rendered": true
+    }
+  ],
+  "count": 16
+}

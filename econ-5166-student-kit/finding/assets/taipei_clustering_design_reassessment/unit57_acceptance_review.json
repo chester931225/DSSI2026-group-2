@@ -1,0 +1,458 @@
+{
+  "rows": [
+    {
+      "#": 1,
+      "原驗收條件": "Unit 5.7 授權正確",
+      "Status": "Pass",
+      "具體證據": "unit57_student_approval.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 2,
+      "原驗收條件": "原 Chapter 5 成果凍結",
+      "Status": "Pass",
+      "具體證據": "protected_previous_artifacts.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 3,
+      "原驗收條件": "原 M03、M04 完整保留",
+      "Status": "Pass",
+      "具體證據": "protected_previous_artifacts.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 4,
+      "原驗收條件": "原模型無重新擬合",
+      "Status": "Pass",
+      "具體證據": "unit57_fit_ledger.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 5,
+      "原驗收條件": "原八項特徵概念稽核完成",
+      "Status": "Pass",
+      "具體證據": "original_feature_conceptual_audit.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 6,
+      "原驗收條件": "原八項特徵描述性相關完成",
+      "Status": "Pass",
+      "具體證據": "original_feature_pearson.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 7,
+      "原驗收條件": "原群組形成邏輯完整檢討",
+      "Status": "Pass",
+      "具體證據": "original_cluster_narrative_audit.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 8,
+      "原驗收條件": "原事故層級資料可用性確認",
+      "Status": "Pass",
+      "具體證據": "accident_count_reconciliation.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 9,
+      "原驗收條件": "原事故數及識別規則核對",
+      "Status": "Pass",
+      "具體證據": "accident_count_reconciliation.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 10,
+      "原驗收條件": "時間及碰撞有效分母正確",
+      "Status": "Pass",
+      "具體證據": "candidate_feature_registry.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 11,
+      "原驗收條件": "五時段分類互斥及完整",
+      "Status": "Pass",
+      "具體證據": "candidate_feature_registry.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 12,
+      "原驗收條件": "24小時分布正確",
+      "Status": "Pass",
+      "具體證據": "candidate_feature_registry.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 13,
+      "原驗收條件": "碰撞分類契約正確",
+      "Status": "Pass",
+      "具體證據": "candidate_feature_registry.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 14,
+      "原驗收條件": "未知碰撞與其他有效碰撞區分",
+      "Status": "Pass",
+      "具體證據": "accident_count_reconciliation.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 15,
+      "原驗收條件": "聯合分布正確或有合理受阻說明",
+      "Status": "Pass",
+      "具體證據": "conditional_accident_relationships.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 16,
+      "原驗收條件": "原邊際及聯合資訊明確區分",
+      "Status": "Pass",
+      "具體證據": "original_cluster_narrative_audit.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 17,
+      "原驗收條件": "時間碰撞條件比例正確",
+      "Status": "Pass",
+      "具體證據": "conditional_accident_relationships.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 18,
+      "原驗收條件": "地點共同分布評估完成",
+      "Status": "Pass",
+      "具體證據": "time_collision_location_triple_diagnostics.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 19,
+      "原驗收條件": "稀疏程度完整診斷",
+      "Status": "Pass",
+      "具體證據": "candidate_feature_quality.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 20,
+      "原驗收條件": "候選特徵及 K 事前凍結",
+      "Status": "Pass",
+      "具體證據": "candidate_model_experiment_registry.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 21,
+      "原驗收條件": "平滑及轉換契約正確",
+      "Status": "Pass",
+      "具體證據": "unit57_research_protocol.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 22,
+      "原驗收條件": "T5 候選研究完成或據實受阻",
+      "Status": "Pass",
+      "具體證據": "candidate_model_profiles.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 23,
+      "原驗收條件": "T24 候選研究完成或據實受阻",
+      "Status": "Pass",
+      "具體證據": "candidate_model_profiles.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 24,
+      "原驗收條件": "C4 候選研究完成或據實受阻",
+      "Status": "Pass",
+      "具體證據": "candidate_model_profiles.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 25,
+      "原驗收條件": "TC20 候選研究完成或據實受阻",
+      "Status": "Pass",
+      "具體證據": "candidate_model_profiles.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 26,
+      "原驗收條件": "分開分群交叉研究完成",
+      "Status": "Pass",
+      "具體證據": "cross_view_matrices.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 27,
+      "原驗收條件": "未強制採用 K=3",
+      "Status": "Pass",
+      "具體證據": "candidate_model_experiment_registry.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 28,
+      "原驗收條件": "全部候選模型結果保存",
+      "Status": "Pass",
+      "具體證據": "candidate_model_profiles.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 29,
+      "原驗收條件": "內部群組區隔診斷完成",
+      "Status": "Pass",
+      "具體證據": "candidate_model_metrics.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 30,
+      "原驗收條件": "Subsample stability 完成",
+      "Status": "Pass",
+      "具體證據": "candidate_subsample_stability.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 31,
+      "原驗收條件": "事故抽樣不確定性診斷完成",
+      "Status": "Pass",
+      "具體證據": "candidate_accident_sampling_stability.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 32,
+      "原驗收條件": "年度模型未使用未來資料",
+      "Status": "Pass",
+      "具體證據": "candidate_temporal_stability.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 33,
+      "原驗收條件": "年度分類穩定性完成",
+      "Status": "Pass",
+      "具體證據": "candidate_temporal_stability.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 34,
+      "原驗收條件": "低事故數敏感度完成",
+      "Status": "Pass",
+      "具體證據": "candidate_low_count_sensitivity.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 35,
+      "原驗收條件": "未平滑替代規格完成",
+      "Status": "Pass",
+      "具體證據": "candidate_smoothing_sensitivity.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 36,
+      "原驗收條件": "擬合次數符合預定範圍",
+      "Status": "Pass",
+      "具體證據": "unit57_fit_ledger.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 37,
+      "原驗收條件": "原生及共同特徵空間區分",
+      "Status": "Pass",
+      "具體證據": "native_vs_common_silhouette.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 38,
+      "原驗收條件": "資訊保留矩陣完成",
+      "Status": "Pass",
+      "具體證據": "information_retention_matrix.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 39,
+      "原驗收條件": "資訊損失可量化",
+      "Status": "Pass",
+      "具體證據": "information_loss_comparison.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 40,
+      "原驗收條件": "同 K 模型比較正確",
+      "Status": "Pass",
+      "具體證據": "information_loss_comparison.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 41,
+      "原驗收條件": "聯合資訊新增價值評估",
+      "Status": "Pass",
+      "具體證據": "joint_marginal_information_diagnostics.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 42,
+      "原驗收條件": "未納入事故特徵比較",
+      "Status": "Pass",
+      "具體證據": "withheld_feature_descriptions.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 43,
+      "原驗收條件": "外部比較範圍正確",
+      "Status": "Pass",
+      "具體證據": "limited_external_scope.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 44,
+      "原驗收條件": "外部變數未用於選模",
+      "Status": "Pass",
+      "具體證據": "candidate_model_shortlist.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 45,
+      "原驗收條件": "群組完整輪廓可解釋",
+      "Status": "Pass",
+      "具體證據": "candidate_cluster_research_cards.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 46,
+      "原驗收條件": "未將事故時間解讀為出行目的",
+      "Status": "Pass",
+      "具體證據": "interpretability_assessment.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 47,
+      "原驗收條件": "YouBike-style研究設計比較完成",
+      "Status": "Pass",
+      "具體證據": "youbike_design_comparison.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 48,
+      "原驗收條件": "側撞與深夜問題獲得實際回應",
+      "Status": "Pass",
+      "具體證據": "original_cluster_narrative_audit.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 49,
+      "原驗收條件": "概念一致性及資訊損失並列評估",
+      "Status": "Pass",
+      "具體證據": "information_loss_comparison.csv",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 50,
+      "原驗收條件": "後續研究成本評估完成",
+      "Status": "Pass",
+      "具體證據": "research_cost_assessment.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 51,
+      "原驗收條件": "最終研究架構建議有證據支持",
+      "Status": "Pass",
+      "具體證據": "unit57_final_recommendation.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 52,
+      "原驗收條件": "反對證據完整保留",
+      "Status": "Pass",
+      "具體證據": "unit57_final_recommendation.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 53,
+      "原驗收條件": "Finding 01–04 原範圍保持",
+      "Status": "Pass",
+      "具體證據": "existing_findings_impact.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 54,
+      "原驗收條件": "Finding 05、06 未正式核准",
+      "Status": "Pass",
+      "具體證據": "unit57_student_decision_handoff.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 55,
+      "原驗收條件": "正式 Notebook 乾淨執行",
+      "Status": "Pass",
+      "具體證據": "notebook_execution_analysis.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 56,
+      "原驗收條件": "獨立驗證完成",
+      "Status": "Pass",
+      "具體證據": "unit57_independent_verification.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 57,
+      "原驗收條件": "人工測試完成",
+      "Status": "Pass",
+      "具體證據": "unit57_synthetic_tests.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 58,
+      "原驗收條件": "Checkpoint 及 manifest 完整",
+      "Status": "Pass",
+      "具體證據": "latest_checkpoint.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 59,
+      "原驗收條件": "PROJECT.md 正確更新",
+      "Status": "Pass",
+      "具體證據": "PROJECT.md",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 60,
+      "原驗收條件": "未修改原正式分析資料",
+      "Status": "Pass",
+      "具體證據": "protected_previous_artifacts.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 61,
+      "原驗收條件": "未替換正式主模型",
+      "Status": "Pass",
+      "具體證據": "unit57_student_decision_handoff.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 62,
+      "原驗收條件": "未執行 Chapter 6",
+      "Status": "Pass",
+      "具體證據": "chapter6_design_implications.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 63,
+      "原驗收條件": "未執行 Git 寫入",
+      "Status": "Pass",
+      "具體證據": "git_final_state.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    },
+    {
+      "#": 64,
+      "原驗收條件": "最終人工決策交接完整",
+      "Status": "Pass",
+      "具體證據": "unit57_student_decision_handoff.json",
+      "限制": "本地技術／授權範圍；非人工／自然群／假說驗證"
+    }
+  ],
+  "pass": 64,
+  "fail": 0,
+  "blocked": 0,
+  "not_applicable": 0,
+  "human_acceptance": "Pending",
+  "model_quality_can_be_limited_while_technical_checks_pass": true
+}

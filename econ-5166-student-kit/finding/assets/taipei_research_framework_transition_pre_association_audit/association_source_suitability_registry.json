@@ -1,0 +1,104 @@
+{
+  "sources": [
+    {
+      "family": "A/C",
+      "paths": [
+        "data/processed/taipei_dataset_a_annual.csv",
+        "data/processed/taipei_dataset_c_annual.csv"
+      ],
+      "measurement_period": "2024–2025",
+      "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+      "role": "raw outcomes/counts",
+      "main_limitation": "Original first-party record contract; source injury missing, deaths distinct, R20 uncertainties",
+      "availability": "Available locally under original licensing / fixed ZIP limitations",
+      "annual": "Available",
+      "default_model_inclusion": false
+    },
+    {
+      "family": "B1",
+      "paths": [
+        "data/processed/taipei_dataset_b1_annual.csv"
+      ],
+      "measurement_period": "2024–2025 monthly stocks",
+      "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+      "role": "3 core candidates",
+      "main_limitation": "Registered population not flow/exposure; geographic/time changes retained",
+      "availability": "Available locally under original licensing / fixed ZIP limitations",
+      "annual": "Available",
+      "default_model_inclusion": false
+    },
+    {
+      "family": "B2",
+      "paths": [
+        "data/processed/taipei_dataset_b2.csv"
+      ],
+      "measurement_period": "Fixed zoning source; legal historical applicability unknown",
+      "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+      "role": "limited supplement",
+      "main_limitation": "GradeB3826, Q93.6225km², no whole-city full composition; U53A pilot not substituted",
+      "availability": "Available locally under original licensing / fixed ZIP limitations",
+      "annual": "B2/B3 only repeated snapshot",
+      "default_model_inclusion": false
+    },
+    {
+      "family": "B3",
+      "paths": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "measurement_period": "OSM2025-01-01; crosswalk package2024; signal filename2023; width resource mixed; MRT2026",
+      "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+      "role": "2 core plus conditional facilities",
+      "main_limitation": "Metadata release/package/acquisition not observation date; no complete traffic exposure",
+      "availability": "Available locally under original licensing / fixed ZIP limitations",
+      "annual": "B2/B3 only repeated snapshot",
+      "default_model_inclusion": false
+    },
+    {
+      "family": "U57",
+      "paths": [
+        "data/processed/unit57_village_feature_counts.csv"
+      ],
+      "measurement_period": "Pooled and2024/2025",
+      "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+      "role": "complete composition candidates",
+      "main_limitation": "Finite count and sparse zeros; full original categories, time ≠ travel purpose",
+      "availability": "Available locally under original licensing / fixed ZIP limitations",
+      "annual": "Available",
+      "default_model_inclusion": false
+    }
+  ],
+  "B3_exact_date_fields": {
+    "osm_snapshot_time": [
+      "2025-01-01T21:21:00Z"
+    ],
+    "signal_filename_date": [
+      "2023-07-06"
+    ],
+    "signal_observation_date_status": [
+      "not_certified"
+    ],
+    "crosswalk_packaging_date": [
+      "2024-07-12"
+    ],
+    "road_width_resource_date": [
+      "2023-12-28"
+    ],
+    "mrt_snapshot_date": [
+      "2026-08-04"
+    ]
+  },
+  "B2_exact_date_fields": {
+    "snapshot_source_description": [
+      "2025-01"
+    ],
+    "snapshot_resource_version": [
+      "2026-04-09"
+    ],
+    "source_dbf_header_date": [
+      "2026-04-09"
+    ],
+    "legal_snapshot_effective_date": []
+  },
+  "new_acquisition": false,
+  "license": "Original permissions remain; public site does not authorize restricted vector redistribution"
+}

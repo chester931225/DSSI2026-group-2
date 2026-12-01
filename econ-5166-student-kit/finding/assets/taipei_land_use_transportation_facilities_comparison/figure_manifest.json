@@ -1,0 +1,171 @@
+{
+  "figures": [
+    {
+      "file": "01-data-quality.png",
+      "title": "十項補充變數：路寬缺失3里，其餘完整；零值完整保留",
+      "required_types": [
+        1
+      ],
+      "sha256": "a524f4cd520f7d06cb6d080105c610f8b1e3a045028a5eea97f1b7bddfba8b6e"
+    },
+    {
+      "file": "02-coverage-and-samples.png",
+      "title": "資料涵蓋不同：不以覆蓋率刪里，路寬樣本非全部道路",
+      "required_types": [
+        2
+      ],
+      "sha256": "c64142377a42f5870c6bff9c884f3792b9e1f98f7b648db9a600311094e7ede7"
+    },
+    {
+      "file": "03-observed-zoning-profiles.png",
+      "title": "五項分區觀測比例：群內異質與觀測零值保留",
+      "required_types": [
+        3
+      ],
+      "sha256": "1f2ae9842a0187d68f0428ecc699d35dff50edd796317df885dcde5f25ac6ba1"
+    },
+    {
+      "file": "04-group-identification-bounds.png",
+      "title": "群平均 identification bounds：圓點是觀測平均，線段不是 CI",
+      "required_types": [
+        4
+      ],
+      "sha256": "b82609c0727b76dd3c37e8d290161056095744346267efb779d6149b5eb33147"
+    },
+    {
+      "file": "05-pair-identification-bounds.png",
+      "title": "差異 identification bounds 全部包含0，觀測差方向未被辨識",
+      "required_types": [
+        5
+      ],
+      "sha256": "07ec419ee0b7cf2d1d4c7d82cdabb5184d9cdc3be36c495f688503cbb349fada"
+    },
+    {
+      "file": "06-signals-and-crosswalks.png",
+      "title": "號誌位置與行穿面積：差異有限，不能當交通流量或風險",
+      "required_types": [
+        6,
+        7
+      ],
+      "sha256": "dfa6fffb1b852db2b12564e66877a11e4a8b8244cade1887370ca45185b263ca"
+    },
+    {
+      "file": "07-annotated-width.png",
+      "title": "已註記道路寬度：三群中位皆8m，無樣本留 NA",
+      "required_types": [
+        8
+      ],
+      "sha256": "b97e898307d390821f5cbaef9a4c150cc2e21690d68a155726f34a0951055474"
+    },
+    {
+      "file": "08-MRT-current-supplement.png",
+      "title": "捷運2026現況補充：出入口非站數，直線覆蓋非步行可達性",
+      "required_types": [
+        9,
+        10
+      ],
+      "sha256": "ec3ee71b8d3a0cc0f90baf8d4f9ceb2521191c7a32a7bb5795f31bc368ed7568"
+    },
+    {
+      "file": "09-zoning-ECDF.png",
+      "title": "完整 ECDF：分區觀測組成",
+      "required_types": [
+        11
+      ],
+      "sha256": "2b9a111c3e546dc5b3234ad252d04de725e9c8fbf6b9475c89e07d0eb18483db"
+    },
+    {
+      "file": "10-facilities-ECDF.png",
+      "title": "完整 ECDF：條件式補充設施",
+      "required_types": [
+        11
+      ],
+      "sha256": "7edb6c895912304a1b1ba4653060c163b926f65295b95d284c81de50396491a0"
+    },
+    {
+      "file": "11-complete-signed-SMD.png",
+      "title": "完整30組比較：對稱零中心尺度，較小差異也全部呈現",
+      "required_types": [
+        12
+      ],
+      "sha256": "903c9789b4111e7c21cf082becb2766ecdd01e9cc24ea85b4d7a11bdb69c1646"
+    },
+    {
+      "file": "12-M04-comparison.png",
+      "title": "M04完整10組對照：分類目的不同，不用外部效果重選模型",
+      "required_types": [
+        13
+      ],
+      "sha256": "19e64144346e4ab6fd1b865a429c0259d7f79e44773ccf485dac99ac2390c82d"
+    },
+    {
+      "file": "13-zoning-maps.png",
+      "title": "五項分區觀測比例與原事故分類",
+      "required_types": [
+        14
+      ],
+      "sha256": "e88bd02d6b94a6a4c9c2ede713dda0d5b631b4db55cc7aec18c5b26d66e327dc"
+    },
+    {
+      "file": "14-coverage-maps.png",
+      "title": "辨識品質的地理分布：未知面積不改成已確認無分區",
+      "required_types": [
+        14
+      ],
+      "sha256": "e33e0377878dc90a0aba14794d9a52b9b678b0724f8216fdfc8aad171a9c4252"
+    },
+    {
+      "file": "15-facilities-maps.png",
+      "title": "五項設施補充地圖：來源時點不同，非事故風險",
+      "required_types": [
+        14
+      ],
+      "sha256": "81361b6e4a575dc4976926539eac1e3c54ad96b1aced2d20a816464c3eadac8b"
+    },
+    {
+      "file": "16-integrated-fifteen-profiles.png",
+      "title": "十五項外部輪廓：核心與補充品質不同，原群名稱保持",
+      "required_types": [
+        15
+      ],
+      "sha256": "0561639559eb6eb74a1315503955dd6bbd88ba9f406036e022edbf3535654795"
+    },
+    {
+      "file": "17-hypothesis-evidence.png",
+      "title": "原非方向性假說：觀察差異與反對證據同列",
+      "required_types": [
+        16
+      ],
+      "sha256": "5aac86b8c05602225a77e7ec90a6a7b542a11cbee89f1780da6a40a7f736f242"
+    },
+    {
+      "file": "18-fixed-village-cases.png",
+      "title": "既定七里/九角色全部保留：案例不替代全群分布",
+      "required_types": [
+        15
+      ],
+      "sha256": "3fc5c4f0b79769ddcb452837a8bcba4b99cfcc65ac7eab510a21e671bf9af295"
+    }
+  ],
+  "count": 18,
+  "required_types_covered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "fixed_geography": true,
+  "illustrative_results": false
+}

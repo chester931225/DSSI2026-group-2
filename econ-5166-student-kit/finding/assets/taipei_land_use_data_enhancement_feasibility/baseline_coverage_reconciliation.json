@@ -1,0 +1,85 @@
+{
+  "village_n": 456,
+  "district_n": 12,
+  "fixed_area_sum_km2": 268.55008383104825,
+  "fixed_union_area_km2": 268.5500826693036,
+  "village_sum_minus_union_m2": 1.1617446541786194,
+  "recognized_village_sum_km2": 174.927542001432,
+  "recognized_city_union_km2": 174.92754199526007,
+  "unknown_village_sum_km2": 93.62254181186884,
+  "unknown_city_union_km2": 93.62254065638002,
+  "area_weighted_coverage": 0.6513777225684405,
+  "equal_village_coverage": 0.7559468842332506,
+  "R_reconstruction_max_error_m2": 0.0,
+  "Q_reconstruction_max_error_m2": 0.0,
+  "partition_max_error_m2": 0.010988633148372173,
+  "attribution_residual_max_m2": 0.001552850124426186,
+  "threshold_counts": {
+    "50": 441,
+    "70": 331,
+    "80": 162,
+    "90": 49,
+    "95": 16,
+    "99": 2
+  },
+  "groups": [
+    {
+      "model": "primary",
+      "cluster": 0,
+      "n": 161,
+      "area_km2": 78.00833424524194,
+      "recognized_km2": 60.913670151225254,
+      "unknown_km2": 17.09466409212711,
+      "area_weighted_coverage": 0.7808610546627669,
+      "equal_village_coverage": 0.7820916538419506
+    },
+    {
+      "model": "primary",
+      "cluster": 1,
+      "n": 132,
+      "area_km2": 90.36594929451665,
+      "recognized_km2": 56.482851738929206,
+      "unknown_km2": 33.88309754146292,
+      "area_weighted_coverage": 0.6250457410107298,
+      "equal_village_coverage": 0.7483773365022943
+    },
+    {
+      "model": "primary",
+      "cluster": 2,
+      "n": 163,
+      "area_km2": 100.17580029128963,
+      "recognized_km2": 57.531020111277535,
+      "unknown_km2": 42.64478017827883,
+      "area_weighted_coverage": 0.5743005790219767,
+      "equal_village_coverage": 0.7362528498374566
+    },
+    {
+      "model": "comparison",
+      "cluster": 0,
+      "n": 177,
+      "area_km2": 188.3658518146394,
+      "recognized_km2": 111.6267622266864,
+      "unknown_km2": 76.73908957046353,
+      "area_weighted_coverage": 0.5926061499540385,
+      "equal_village_coverage": 0.7518180861901064
+    },
+    {
+      "model": "comparison",
+      "cluster": 1,
+      "n": 279,
+      "area_km2": 80.18423201640883,
+      "recognized_km2": 63.300779774745614,
+      "unknown_km2": 16.883452241405294,
+      "area_weighted_coverage": 0.7894417416355849,
+      "equal_village_coverage": 0.7585662292283637
+    }
+  ],
+  "geographic_concentration": {
+    "top5_villages_unknown_share": 0.47120958993585565,
+    "top10_villages_unknown_share": 0.631968387331928,
+    "top2_districts_unknown_share": 0.6735072911323188
+  },
+  "local_original_geometry_reconstruction_seconds": 894.608108400018,
+  "FullModeB": false,
+  "scope": "Local original-B2 geometry reconstruction under original working assumptions only; not all-source Chapter2 ModeB"
+}

@@ -1,0 +1,23 @@
+{
+  "pilot_geographic_scope": "all456 baseline; one simple main-plan union/coverage and one park union/coverage if legal reasonably small; detailed main/actual-use at most36 villages",
+  "selection": "Within each of12districts select lowestcoverage, closesttodistrictmedian, highestcoverage, ID tie-break; unique, never by cluster/effect. Purposive, no city extrapolation.",
+  "semantic_pilot": "Existing reliable detail unchanged. Main candidate exact(code,name) mapping only if original v2 unanimous classified mapping and official same target meaning; only original uncovered, non-sensitive unique main coverage, no competing main categories. Conditional coarse research compatibility B, not legal priority or annual certification. Other areas geometric Tier2 or unverifiedTier3. National park different legal regime notoriginal five; actual-use never fills legal zoning.",
+  "candidate_CRS": "Declared source PRJ/official metadata/control evidence required; if unsupported stop that overlay. Existing original GradeB main evidence can be reused explicitly, not upgraded toA.",
+  "area_tolerance_m2": 0.1,
+  "download_limits": {
+    "per_file_MiB": 50,
+    "total_MiB": 150,
+    "sources": "Official, free, lawful localresearch, no login/payment/application; unclear license noacquisition; no circumvention"
+  },
+  "sources": [
+    "official Taipei main-plan archive alreadypreservedUnit1.4; rehash originals",
+    "official nationalpark data if permissibly acquired",
+    "official actual-use source only if free vectors noapplication"
+  ],
+  "one_original_reconstruction": true,
+  "per_source_full_city_simple_overlay_passes": 1,
+  "detailed_village_limit": 36,
+  "full_formal_new_B2": false,
+  "failures": "Record blocked source/stage and continue independent work; no invented gains",
+  "scope_frozen_before_GIS": true
+}

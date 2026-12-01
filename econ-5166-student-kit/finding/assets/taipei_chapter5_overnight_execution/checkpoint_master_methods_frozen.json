@@ -1,0 +1,38 @@
+{
+  "unit": "master",
+  "stage": "methods_frozen",
+  "completed": "Preflight fixedidentities/protection and54-56methods frozen",
+  "remaining": "Unit54 formalModeAvalidator thenauthorizedC4 values",
+  "next_allowed_work": "Unit54 formalModeAvalidator thenauthorizedC4 values",
+  "outputs": {
+    "finding/assets/taipei_chapter5_overnight_execution/overnight_execution_protocol.json": "d437ddd621763e022352aa5bc16ed7c1ed47d37066a8ae79594891b148f11980",
+    "finding/assets/taipei_chapter5_overnight_execution/unit55_robustness_experiment_registry.json": "e6574cb05d9bb752455a46cef9c5137ef1fa74c5228151f2441514a651e7216b"
+  },
+  "fixed_inputs_manifest_sha256": "a2008cb07c34ac89ab49bda22b8900c61a5f7f989849dd48aaea04a385621fad",
+  "blocking_issues": [],
+  "state": {
+    "batch_id": "chapter5_overnight",
+    "student_authorized": true,
+    "execution_mode": "sequential",
+    "unit54": {
+      "status": "pending",
+      "execution_authorized": true
+    },
+    "unit55": {
+      "status": "pending",
+      "conditional_authorization": true,
+      "execution_authorized": false
+    },
+    "unit56": {
+      "status": "pending",
+      "conditional_authorization": true,
+      "execution_authorized": false
+    },
+    "chapter5_final_student_approval": false,
+    "finding05_approved": false,
+    "finding06_approved": false,
+    "chapter6_execution_authorized": false,
+    "batch_execution_finished": false
+  },
+  "latest_safe_recovery_position": "checkpoint_master_methods_frozen.json"
+}

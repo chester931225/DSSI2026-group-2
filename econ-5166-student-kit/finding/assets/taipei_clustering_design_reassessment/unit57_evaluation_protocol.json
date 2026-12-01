@@ -1,0 +1,10 @@
+{
+  "phase1_sha256": "65a6dd1cc954fdee9a0a55467b29443b2f796ad037650c9b2cc15bad6cefbb26",
+  "BSS_TSS": "same IDs/features/scale per space; TSS=WSS+BSS; TSS0 ->NA; analytic K1 retention0",
+  "loss": "reference retention minus candidate retention in pp; K2 vs M04/K3 vs M03 primary; K4 separate",
+  "A8_correlation": "raw/smoothed Pearson/Spearman, pairwise validN; no p/CI",
+  "joint": "P/time-margin/collision-margin same joint valid denominator; conditional row/column fractions and TV=.5sum|P-product|; no independence inference",
+  "uncertainty": "finite empirical perturbations not iid CI or true membership probability",
+  "withheld": "same-source description, not independent validation",
+  "concept_vs_mechanism": "marginal coexistence not eventwise interaction or causal mechanism"
+}

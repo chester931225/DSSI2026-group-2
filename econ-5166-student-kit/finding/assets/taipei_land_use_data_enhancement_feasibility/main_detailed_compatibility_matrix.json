@@ -1,0 +1,5091 @@
+{
+  "rules": "Exact original(code,name) unanimous category; nationalpark excluded; sensitive/unknown/cross-category overlap withheld; original detail reliable never overridden",
+  "matrix": [
+    {
+      "code": "A",
+      "name": "農業區",
+      "records": 27,
+      "proposed_category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 371182.96434378834,
+      "sample_Q_overlap_m2": 444.6678346900946,
+      "formal_adoption": false
+    },
+    {
+      "code": "B",
+      "name": "商業區",
+      "records": 578,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 680343.0671348721,
+      "sample_Q_overlap_m2": 136922.41062438372,
+      "formal_adoption": false
+    },
+    {
+      "code": "B5",
+      "name": "特定觀光商業專用區",
+      "records": 6,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "BAH",
+      "name": "聯合開發區",
+      "records": 11,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "BAI",
+      "name": "捷運開發區",
+      "records": 9,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 2611.7567912807926,
+      "sample_Q_overlap_m2": 22.891641665774195,
+      "formal_adoption": false
+    },
+    {
+      "code": "C",
+      "name": "文教區",
+      "records": 68,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 65799.92108346886,
+      "sample_Q_overlap_m2": 5.385372963580475,
+      "formal_adoption": false
+    },
+    {
+      "code": "CDH",
+      "name": "私立西湖工商學校用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CDI",
+      "name": "私立文德女中學校用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CDU",
+      "name": "私立中國海專用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CEC",
+      "name": "私立文化大學用地",
+      "records": 6,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CED",
+      "name": "私立德明商專學校用地",
+      "records": 2,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CHA1",
+      "name": "文教區(供私立薇閣中小學使用)",
+      "records": 2,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CIA1",
+      "name": "文教區(供幼華高級中學使用)",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CIA2",
+      "name": "文教區(供奎山實驗高級中等學校使用)",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CIA3",
+      "name": "文教區(供私立東山高中使用)",
+      "records": 4,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 43172.04304474233,
+      "sample_Q_overlap_m2": 0.0010385384547633846,
+      "formal_adoption": false
+    },
+    {
+      "code": "CJA1",
+      "name": "文教區(供臺北城市科技大學使用)",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "CKA1",
+      "name": "文教區(供馬偕醫護管理專科學校使用)",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D",
+      "name": "特定專用區",
+      "records": 87,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 298433.0607003769,
+      "sample_Q_overlap_m2": 42030.06365867297,
+      "formal_adoption": false
+    },
+    {
+      "code": "D10",
+      "name": "金融資訊專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D12",
+      "name": "國際事務及公共服務特定專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 13964.65972989034,
+      "sample_Q_overlap_m2": 3.811158644683201,
+      "formal_adoption": false
+    },
+    {
+      "code": "D13",
+      "name": "歷史聚落風貌特定專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D15",
+      "name": "露營場專用區\n",
+      "records": 2,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 31.611621336094743,
+      "sample_Q_overlap_m2": 0.014121853878040129,
+      "formal_adoption": false
+    },
+    {
+      "code": "D16",
+      "name": "科技產業專用區\n",
+      "records": 4,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D18",
+      "name": "文化特定專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 41181.435720758534,
+      "sample_Q_overlap_m2": 52.02230976193992,
+      "formal_adoption": false
+    },
+    {
+      "code": "D19",
+      "name": "休閒農業特定專用區",
+      "records": 8,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D24",
+      "name": "宗教特定專用區",
+      "records": 2,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D25",
+      "name": "產業支援專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D26",
+      "name": "博物館特定專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D28",
+      "name": "溫泉產業特定專用區",
+      "records": 15,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D29",
+      "name": "電信及社會福利專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D3",
+      "name": "商務產業專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D6",
+      "name": "金融服務專用區",
+      "records": 2,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D7",
+      "name": "資訊產業專用區",
+      "records": 6,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D8",
+      "name": "創意文化專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "D9",
+      "name": "文化觀光專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "E",
+      "name": "遊樂區",
+      "records": 2,
+      "proposed_category": "other_classified",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "F",
+      "name": "娛樂區",
+      "records": 2,
+      "proposed_category": "other_classified",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "G",
+      "name": "行政區",
+      "records": 20,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 329446.81046328804,
+      "sample_Q_overlap_m2": 101.82046141014503,
+      "formal_adoption": false
+    },
+    {
+      "code": "G01",
+      "name": "行政專用區",
+      "records": 4,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "I",
+      "name": "工業區",
+      "records": 80,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 202795.05404256913,
+      "sample_Q_overlap_m2": 8571.356466305331,
+      "formal_adoption": false
+    },
+    {
+      "code": "IF",
+      "name": "產業服務區",
+      "records": 2,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "K",
+      "name": "保存區",
+      "records": 34,
+      "proposed_category": "other_classified",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 16109.488186771054,
+      "sample_Q_overlap_m2": 0.001023789421206335,
+      "formal_adoption": false
+    },
+    {
+      "code": "K1",
+      "name": "古蹟用地",
+      "records": 1,
+      "proposed_category": "other_classified",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "K3",
+      "name": "古蹟保存區",
+      "records": 7,
+      "proposed_category": "other_classified",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "K5",
+      "name": "聚落風貌保存專用區",
+      "records": 6,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "KD",
+      "name": "寺廟專用區",
+      "records": 3,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 220.0719797950112,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "L",
+      "name": "風景區",
+      "records": 9,
+      "proposed_category": "other_classified",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 1286767.6000484524,
+      "sample_Q_overlap_m2": 1242105.0565689069,
+      "formal_adoption": false
+    },
+    {
+      "code": "O1",
+      "name": "機場邊緣特定專用區",
+      "records": 2,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "O3",
+      "name": "中央各軍事學校同學會館建築用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PA2",
+      "name": "產業支援設施用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PDA",
+      "name": "殯儀館用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PDA2",
+      "name": "殯葬設施用地",
+      "records": 4,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PDB",
+      "name": "公墓用地",
+      "records": 17,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 9559.481084653642,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PDB1",
+      "name": "軍人公墓用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 254785.97576253928,
+      "sample_Q_overlap_m2": 34.97309354580508,
+      "formal_adoption": false
+    },
+    {
+      "code": "PE",
+      "name": "中正紀念堂用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PEA",
+      "name": "公園用地",
+      "records": 261,
+      "proposed_category": "park_green",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 280985.51045570814,
+      "sample_Q_overlap_m2": 469.1999771626753,
+      "formal_adoption": false
+    },
+    {
+      "code": "PEA1",
+      "name": "公園綠地",
+      "records": 7,
+      "proposed_category": "park_green",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PEAB",
+      "name": "公園廣場用地",
+      "records": 1,
+      "proposed_category": "park_green",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PEB",
+      "name": "綠地用地",
+      "records": 122,
+      "proposed_category": "park_green",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 31306.708254738674,
+      "sample_Q_overlap_m2": 246.27189629857236,
+      "formal_adoption": false
+    },
+    {
+      "code": "PEB3",
+      "name": "綠地(苗圃)",
+      "records": 4,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PEC2",
+      "name": "體育場用地",
+      "records": 6,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PEC3",
+      "name": "動物園用地",
+      "records": 2,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PED",
+      "name": "廣場用地",
+      "records": 23,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 2330.4529743624335,
+      "sample_Q_overlap_m2": 80.88249656842989,
+      "formal_adoption": false
+    },
+    {
+      "code": "PED1",
+      "name": "交通廣場用地",
+      "records": 9,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PED2",
+      "name": "文化廣場用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFA",
+      "name": "河道用地",
+      "records": 13,
+      "proposed_category": "water",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 34260.559444958286,
+      "sample_Q_overlap_m2": 83.62137081798149,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFB",
+      "name": "排水溝用地",
+      "records": 30,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 8844.971624944026,
+      "sample_Q_overlap_m2": 185.71071553068995,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFB2",
+      "name": "水利設施用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFB3",
+      "name": "水溝用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 31.018406227641414,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFB4",
+      "name": "溝渠用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFC1",
+      "name": "防洪蓄水池用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFC2",
+      "name": "防洪調節池用地",
+      "records": 6,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFC3",
+      "name": "沉砂池用地",
+      "records": 2,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFD1",
+      "name": "抽水站用地",
+      "records": 43,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 21694.822899003862,
+      "sample_Q_overlap_m2": 137.81157098084313,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFD2",
+      "name": "污水抽水站用地",
+      "records": 2,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 3816.0172881300105,
+      "sample_Q_overlap_m2": 5.234508702308544,
+      "formal_adoption": false
+    },
+    {
+      "code": "PFE",
+      "name": "堤防用地",
+      "records": 28,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 8681.957362349449,
+      "sample_Q_overlap_m2": 17.120469344201492,
+      "formal_adoption": false
+    },
+    {
+      "code": "PG",
+      "name": "機關用地",
+      "records": 178,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 408299.00427914667,
+      "sample_Q_overlap_m2": 1361.106402222058,
+      "formal_adoption": false
+    },
+    {
+      "code": "PG3",
+      "name": "機關用地(供中央機關使用)",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGA0",
+      "name": "社教機構用地",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAB",
+      "name": "服務中心用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAC",
+      "name": "社會福利設施用地",
+      "records": 4,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAD",
+      "name": "市民運動中心用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAE",
+      "name": "機關及社會福利設施用地",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAF",
+      "name": "社會福利設施及機關用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAG",
+      "name": "社福及機關用地",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAH",
+      "name": "機關用地兼供社會福利設施使用",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 5144.37111896002,
+      "sample_Q_overlap_m2": 0.5458942847185047,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAI",
+      "name": "衛生及社會福利設施用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAJ",
+      "name": "社福及機關用地(供本府及相關單位公務使用)",
+      "records": 4,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAM",
+      "name": "社福及機關用地",
+      "records": 9,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 9400.477174990732,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAO",
+      "name": "社福及機關用地(供本府及相關單位公務使用)",
+      "records": 4,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGAP",
+      "name": "衛福及機關用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 9504.593027868126,
+      "sample_Q_overlap_m2": 65.02695633515246,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGB1",
+      "name": "警察機關用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGB4",
+      "name": "消防用地",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PGC",
+      "name": "軍事機關用地",
+      "records": 8,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PHB",
+      "name": "醫院用地",
+      "records": 2,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PHC",
+      "name": "醫療用地",
+      "records": 9,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 33887.46675242659,
+      "sample_Q_overlap_m2": 0.0017021374997120025,
+      "formal_adoption": false
+    },
+    {
+      "code": "PHD",
+      "name": "醫療專用區",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PHI",
+      "name": "醫療及衛生用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PM",
+      "name": "市場用地",
+      "records": 15,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PMA",
+      "name": "批發市場用地",
+      "records": 7,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PPA",
+      "name": "垃圾處理場用地",
+      "records": 7,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PPB",
+      "name": "垃圾掩理場用地",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PPC",
+      "name": "污水處理場用地",
+      "records": 8,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PS",
+      "name": "學校用地",
+      "records": 11,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 747.8005848240971,
+      "sample_Q_overlap_m2": 1.60706588543554,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSA",
+      "name": "文教用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSA2",
+      "name": "社教用地",
+      "records": 2,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 5484.817487792462,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSB",
+      "name": "國小用地",
+      "records": 140,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 200903.88446735442,
+      "sample_Q_overlap_m2": 261.5028614186535,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSC",
+      "name": "國中用地",
+      "records": 63,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 127423.07395579282,
+      "sample_Q_overlap_m2": 139.10011475264434,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSD",
+      "name": "高中用地",
+      "records": 24,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 96708.60245831843,
+      "sample_Q_overlap_m2": 0.5824511760107485,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSD2",
+      "name": "復興劇校學校用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSD3",
+      "name": "市立啟智學校用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSD4",
+      "name": "市立啟明學校用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSE",
+      "name": "高職用地",
+      "records": 8,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 162856.58595509015,
+      "sample_Q_overlap_m2": 217.6092739558231,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF",
+      "name": "大專用地",
+      "records": 17,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 72784.51450601786,
+      "sample_Q_overlap_m2": 84.0714992253238,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF1",
+      "name": "台北工專用地",
+      "records": 2,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF2",
+      "name": "師專用地",
+      "records": 2,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF3",
+      "name": "台灣大學用地",
+      "records": 2,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF4",
+      "name": "政治大學用地",
+      "records": 3,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 410982.7695224818,
+      "sample_Q_overlap_m2": 409464.97114034375,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF5",
+      "name": "師範大學用地",
+      "records": 4,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 95075.7767947348,
+      "sample_Q_overlap_m2": 35.720279326510905,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF6",
+      "name": "警察學校用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF7",
+      "name": "國立臺北藝術大學用地",
+      "records": 3,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSF9",
+      "name": "國立陽明大學用地",
+      "records": 1,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PSG",
+      "name": "大學用地",
+      "records": 4,
+      "proposed_category": "educational",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 67826.56034287972,
+      "sample_Q_overlap_m2": 0.01585663164076894,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA",
+      "name": "交通用地",
+      "records": 196,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 320329.09101360705,
+      "sample_Q_overlap_m2": 14865.195042634074,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA1",
+      "name": "人行步道用地",
+      "records": 11,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA2",
+      "name": "人行步道(無遮簷)",
+      "records": 3,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "records": 40,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 865239.3234797406,
+      "sample_Q_overlap_m2": 924.921094494056,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA4",
+      "name": "隧道用地",
+      "records": 12,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA5",
+      "name": "護坡用地",
+      "records": 32,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 7118.513187984135,
+      "sample_Q_overlap_m2": 1.2659775288071713,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA6",
+      "name": "道路護坡用地",
+      "records": 12,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTA8",
+      "name": "擋土牆護坡用地",
+      "records": 4,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 730.5799444999744,
+      "sample_Q_overlap_m2": 0.014731500245436013,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTAA",
+      "name": "橋樑用地",
+      "records": 1,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTB",
+      "name": "鐵路用地",
+      "records": 17,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 7206.919412892536,
+      "sample_Q_overlap_m2": 36.40511464684501,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTC",
+      "name": "車站用地",
+      "records": 5,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 3462.4665101080946,
+      "sample_Q_overlap_m2": 0.006165092574001437,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTD",
+      "name": "停車場用地",
+      "records": 8,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 768.0149072319136,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTE",
+      "name": "機場用地",
+      "records": 5,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 2000899.538078209,
+      "sample_Q_overlap_m2": 91.81295535435734,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTE4",
+      "name": "調度站用地",
+      "records": 1,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 3787.0153892455983,
+      "sample_Q_overlap_m2": 43.31127540538096,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTE5",
+      "name": "公車調度站用地",
+      "records": 4,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 5636.955752519765,
+      "sample_Q_overlap_m2": 1.6534467925122078,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTG2",
+      "name": "轉運站用地",
+      "records": 3,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 6526.347299154371,
+      "sample_Q_overlap_m2": 236.41946763384658,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTG3",
+      "name": "捷運系統用地",
+      "records": 12,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 541.9730420783299,
+      "sample_Q_overlap_m2": 0.0005464544581828461,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTG4",
+      "name": "捷運系統用地(兼供道路使用)",
+      "records": 4,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PTR",
+      "name": "道路用地",
+      "records": 3,
+      "proposed_category": "transportation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUA",
+      "name": "煤氣公用事業用地",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUB",
+      "name": "電力設施用地",
+      "records": 54,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 3166.5636739934585,
+      "sample_Q_overlap_m2": 1213.2954742617278,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUB1",
+      "name": "變電所用地",
+      "records": 23,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 2574.42666819173,
+      "sample_Q_overlap_m2": 15.997645362446047,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUB3",
+      "name": "電路鐵塔用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUC",
+      "name": "電信用地",
+      "records": 16,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 2015.971441564278,
+      "sample_Q_overlap_m2": 13.767088607713982,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUC1",
+      "name": "電信專用區",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUE",
+      "name": "自來水事業用地",
+      "records": 8,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "records": 12,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 65952.02694141431,
+      "sample_Q_overlap_m2": 42947.57083266422,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUE2",
+      "name": "自來水用地",
+      "records": 8,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 1826.3502457308657,
+      "sample_Q_overlap_m2": 4.202788485079992,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUE3",
+      "name": "自來水工程用地",
+      "records": 2,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUE4",
+      "name": "自來水加壓站用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUE5",
+      "name": "自來水設備用地",
+      "records": 3,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUF",
+      "name": "郵政用地",
+      "records": 12,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 328.81838880702514,
+      "sample_Q_overlap_m2": 1.7056689028868528,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUF1",
+      "name": "郵政電信用地",
+      "records": 1,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUF2",
+      "name": "學校及郵政用地",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PUG",
+      "name": "加油站用地",
+      "records": 7,
+      "proposed_category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PW",
+      "name": "河川用地",
+      "records": 1,
+      "proposed_category": null,
+      "confidence": "C_pending_semantics",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "PW1",
+      "name": "河川區",
+      "records": 175,
+      "proposed_category": "water",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 1418558.6511838755,
+      "sample_Q_overlap_m2": 88747.0239926276,
+      "formal_adoption": false
+    },
+    {
+      "code": "R",
+      "name": "住宅區",
+      "records": 729,
+      "proposed_category": "residential",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 3405290.1252058307,
+      "sample_Q_overlap_m2": 376432.3494316653,
+      "formal_adoption": false
+    },
+    {
+      "code": "R5",
+      "name": "特定休閒旅館住宅專用區",
+      "records": 1,
+      "proposed_category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    },
+    {
+      "code": "S1",
+      "name": "糧倉專用區",
+      "records": 1,
+      "proposed_category": "other_classified",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 7630.636656145307,
+      "sample_Q_overlap_m2": 66.9244115416171,
+      "formal_adoption": false
+    },
+    {
+      "code": "T",
+      "name": "保護區",
+      "records": 201,
+      "proposed_category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 19819810.67862845,
+      "sample_Q_overlap_m2": 5427426.27470487,
+      "formal_adoption": false
+    },
+    {
+      "code": "TP",
+      "name": "陽明山國家公園區",
+      "records": 1,
+      "proposed_category": null,
+      "confidence": "D_different_legal_regime",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 22578368.082075175,
+      "sample_Q_overlap_m2": 22578367.897914633,
+      "formal_adoption": false
+    },
+    {
+      "code": "W",
+      "name": "行水區",
+      "records": 2,
+      "proposed_category": "water",
+      "confidence": "B_conditional_exact_code_name",
+      "scope": "research coarse compatibility only; no legal priority/effective-year certification",
+      "sample_union_m2": 0.0,
+      "sample_Q_overlap_m2": 0.0,
+      "formal_adoption": false
+    }
+  ],
+  "sample_records": [
+    {
+      "row": 1000,
+      "code": "A",
+      "name": "農業區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1145,
+      "code": "A",
+      "name": "農業區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1146,
+      "code": "A",
+      "name": "農業區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1965,
+      "code": "A",
+      "name": "農業區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2127,
+      "code": "A",
+      "name": "農業區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 161,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 162,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 170,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 299,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 337,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 338,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 434,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 435,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 436,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 437,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 445,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 446,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 447,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 454,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 496,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 519,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 531,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 579,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 613,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 628,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 657,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 664,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 665,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 697,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 698,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 699,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 743,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 858,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 905,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 951,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 952,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1011,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1053,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1056,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1057,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1232,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1325,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1337,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1408,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1409,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1490,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1492,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1515,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 1516,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2020,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2028,
+      "code": "B",
+      "name": "商業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 915,
+      "code": "BAI",
+      "name": "捷運開發區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2025,
+      "code": "BAI",
+      "name": "捷運開發區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2026,
+      "code": "BAI",
+      "name": "捷運開發區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 10,
+      "code": "C",
+      "name": "文教區",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1730,
+      "code": "C",
+      "name": "文教區",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2037,
+      "code": "C",
+      "name": "文教區",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2128,
+      "code": "CIA3",
+      "name": "文教區(供私立東山高中使用)",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2129,
+      "code": "CIA3",
+      "name": "文教區(供私立東山高中使用)",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2130,
+      "code": "CIA3",
+      "name": "文教區(供私立東山高中使用)",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2131,
+      "code": "CIA3",
+      "name": "文教區(供私立東山高中使用)",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 578,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 594,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1233,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1235,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1236,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1514,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1517,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1518,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1618,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1619,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1620,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1675,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1914,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2145,
+      "code": "D",
+      "name": "特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1477,
+      "code": "D12",
+      "name": "國際事務及公共服務特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 392,
+      "code": "D15",
+      "name": "露營場專用區\n",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1450,
+      "code": "D18",
+      "name": "文化特定專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1449,
+      "code": "G",
+      "name": "行政區",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1451,
+      "code": "G",
+      "name": "行政區",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 488,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 514,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 530,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 536,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 537,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 539,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 540,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2045,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2046,
+      "code": "I",
+      "name": "工業區",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2034,
+      "code": "K",
+      "name": "保存區",
+      "category": "other_classified",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2072,
+      "code": "KD",
+      "name": "寺廟專用區",
+      "category": "mixed_special_use",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1465,
+      "code": "L",
+      "name": "風景區",
+      "category": "other_classified",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1466,
+      "code": "L",
+      "name": "風景區",
+      "category": "other_classified",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1467,
+      "code": "L",
+      "name": "風景區",
+      "category": "other_classified",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2123,
+      "code": "L",
+      "name": "風景區",
+      "category": "other_classified",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2124,
+      "code": "L",
+      "name": "風景區",
+      "category": "other_classified",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3829,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3830,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3831,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3832,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3833,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3834,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3835,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3836,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3837,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3838,
+      "code": "PDB",
+      "name": "公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3321,
+      "code": "PDB1",
+      "name": "軍人公墓用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2434,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2735,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2809,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2996,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2997,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2998,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3178,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3181,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3244,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3399,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3401,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3403,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3504,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3578,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3621,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3720,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3743,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3785,
+      "code": "PEA",
+      "name": "公園用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2314,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2324,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2325,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2445,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2446,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2448,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2497,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2924,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3019,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3020,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3021,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3225,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3400,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3593,
+      "code": "PEB",
+      "name": "綠地用地",
+      "category": "park_green",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2316,
+      "code": "PED",
+      "name": "廣場用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2494,
+      "code": "PFA",
+      "name": "河道用地",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2495,
+      "code": "PFA",
+      "name": "河道用地",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2496,
+      "code": "PFA",
+      "name": "河道用地",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2409,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2410,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2411,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2412,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2413,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2802,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2803,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2804,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3063,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3096,
+      "code": "PFB",
+      "name": "排水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2385,
+      "code": "PFB3",
+      "name": "水溝用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2407,
+      "code": "PFD1",
+      "name": "抽水站用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2408,
+      "code": "PFD1",
+      "name": "抽水站用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2447,
+      "code": "PFD1",
+      "name": "抽水站用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2805,
+      "code": "PFD1",
+      "name": "抽水站用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2807,
+      "code": "PFD1",
+      "name": "抽水站用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3782,
+      "code": "PFD1",
+      "name": "抽水站用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2944,
+      "code": "PFD2",
+      "name": "污水抽水站用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2685,
+      "code": "PFE",
+      "name": "堤防用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3640,
+      "code": "PFE",
+      "name": "堤防用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2363,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2429,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2430,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2481,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2551,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3026,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3027,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3062,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3180,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3183,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3269,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3546,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3778,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3779,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3780,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3781,
+      "code": "PG",
+      "name": "機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3733,
+      "code": "PGAH",
+      "name": "機關用地兼供社會福利設施使用",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3784,
+      "code": "PGAM",
+      "name": "社福及機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3776,
+      "code": "PGAP",
+      "name": "衛福及機關用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3718,
+      "code": "PHC",
+      "name": "醫療用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2395,
+      "code": "PS",
+      "name": "學校用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3719,
+      "code": "PSA2",
+      "name": "社教用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2317,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2364,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2394,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2536,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2537,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2565,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2736,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2808,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3182,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3378,
+      "code": "PSB",
+      "name": "國小用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2568,
+      "code": "PSC",
+      "name": "國中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2679,
+      "code": "PSC",
+      "name": "國中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3145,
+      "code": "PSC",
+      "name": "國中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3179,
+      "code": "PSC",
+      "name": "國中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3783,
+      "code": "PSC",
+      "name": "國中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2427,
+      "code": "PSD",
+      "name": "高中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2567,
+      "code": "PSD",
+      "name": "高中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3404,
+      "code": "PSD",
+      "name": "高中用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2428,
+      "code": "PSE",
+      "name": "高職用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3405,
+      "code": "PSE",
+      "name": "高職用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3409,
+      "code": "PSE",
+      "name": "高職用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3410,
+      "code": "PSE",
+      "name": "高職用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2789,
+      "code": "PSF",
+      "name": "大專用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2890,
+      "code": "PSF4",
+      "name": "政治大學用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2806,
+      "code": "PSF5",
+      "name": "師範大學用地",
+      "category": null,
+      "confidence": "C_pending_semantics"
+    },
+    {
+      "row": 2035,
+      "code": "PSG",
+      "name": "大學用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2036,
+      "code": "PSG",
+      "name": "大學用地",
+      "category": "educational",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2420,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2490,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2501,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2562,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2759,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2767,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2811,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3152,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3322,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3323,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3326,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3328,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3329,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3339,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3377,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3379,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3389,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3390,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3393,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3508,
+      "code": "PTA",
+      "name": "交通用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2462,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2516,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2574,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3051,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3384,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3385,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3412,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3650,
+      "code": "PTA3",
+      "name": "高速公路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2464,
+      "code": "PTA5",
+      "name": "護坡用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2491,
+      "code": "PTA5",
+      "name": "護坡用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2492,
+      "code": "PTA5",
+      "name": "護坡用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2493,
+      "code": "PTA5",
+      "name": "護坡用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3024,
+      "code": "PTA8",
+      "name": "擋土牆護坡用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2605,
+      "code": "PTB",
+      "name": "鐵路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3079,
+      "code": "PTB",
+      "name": "鐵路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3387,
+      "code": "PTB",
+      "name": "鐵路用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2432,
+      "code": "PTC",
+      "name": "車站用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2563,
+      "code": "PTD",
+      "name": "停車場用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3067,
+      "code": "PTD",
+      "name": "停車場用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3038,
+      "code": "PTE",
+      "name": "機場用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3093,
+      "code": "PTE",
+      "name": "機場用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2444,
+      "code": "PTE4",
+      "name": "調度站用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3402,
+      "code": "PTE5",
+      "name": "公車調度站用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2414,
+      "code": "PTG2",
+      "name": "轉運站用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3701,
+      "code": "PTG3",
+      "name": "捷運系統用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3702,
+      "code": "PTG3",
+      "name": "捷運系統用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3703,
+      "code": "PTG3",
+      "name": "捷運系統用地",
+      "category": "transportation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3298,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3786,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3787,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3788,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3789,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3790,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3791,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3792,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3793,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3794,
+      "code": "PUB",
+      "name": "電力設施用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3681,
+      "code": "PUB1",
+      "name": "變電所用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2353,
+      "code": "PUC",
+      "name": "電信用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2591,
+      "code": "PUC",
+      "name": "電信用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3083,
+      "code": "PUC",
+      "name": "電信用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3614,
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3615,
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3616,
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3617,
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3618,
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3619,
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3620,
+      "code": "PUE1",
+      "name": "自來水廠用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2365,
+      "code": "PUE2",
+      "name": "自來水用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2631,
+      "code": "PUF",
+      "name": "郵政用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3406,
+      "code": "PUF",
+      "name": "郵政用地",
+      "category": "other_public_facilities",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 391,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 418,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 549,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 550,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 551,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 552,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 555,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 556,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 557,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 558,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1050,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1144,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1184,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1634,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1686,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1687,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1691,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1692,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1693,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1694,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1695,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1696,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1697,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1706,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1708,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1753,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1755,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1756,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1757,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1782,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1783,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1820,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1901,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1902,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1935,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1936,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1940,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1941,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1952,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1954,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1973,
+      "code": "PW1",
+      "name": "河川區",
+      "category": "water",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 163,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 164,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 165,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 166,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 167,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 168,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 187,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 188,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 192,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 230,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 236,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 239,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 242,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 243,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 245,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 281,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 284,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 297,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 301,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 333,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 334,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 335,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 336,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 374,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 375,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 376,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 470,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 471,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 472,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 473,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 474,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 475,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 518,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 619,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 634,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 643,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 645,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 742,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 747,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 818,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 843,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 844,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 857,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 904,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 916,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 917,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 990,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1010,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1054,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1055,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1130,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1178,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1186,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1204,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1342,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1344,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1345,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1347,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1350,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1448,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1478,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1489,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1493,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1531,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1551,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1598,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1599,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1601,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1602,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1603,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1608,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1625,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1626,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1649,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1673,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1674,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1719,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1720,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1731,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1766,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1886,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2022,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2038,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2039,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2057,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2074,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2097,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2117,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2125,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2126,
+      "code": "R",
+      "name": "住宅區",
+      "category": "residential",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 14,
+      "code": "S1",
+      "name": "糧倉專用區",
+      "category": "other_classified",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 193,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 227,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 228,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 235,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 240,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 379,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 388,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 542,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 545,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 546,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 559,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 956,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1048,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1188,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1197,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1198,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1199,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1200,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1201,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1202,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1203,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1331,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1332,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1343,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1348,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1610,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1613,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1614,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1679,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1743,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1884,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1885,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1904,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1908,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1910,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1911,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1912,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 1913,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2027,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2060,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2092,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2093,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2094,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2096,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2098,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2114,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2132,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2133,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 2143,
+      "code": "T",
+      "name": "保護區",
+      "category": "agriculture_conservation",
+      "confidence": "B_conditional_exact_code_name"
+    },
+    {
+      "row": 3,
+      "code": "TP",
+      "name": "陽明山國家公園區",
+      "category": null,
+      "confidence": "D_different_legal_regime"
+    }
+  ],
+  "review_status": "candidate only",
+  "sample_n": 36,
+  "classified_full_city": false
+}

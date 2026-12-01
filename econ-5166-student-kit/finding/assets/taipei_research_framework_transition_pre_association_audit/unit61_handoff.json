@@ -1,0 +1,98 @@
+{
+  "status": {
+    "unit58_execution_authorized": true,
+    "unit58_technical_completion": true,
+    "framework_f_plus_direction_approved": true,
+    "framework_revision_3_0_final_approval": false,
+    "existing_variables_preserved": true,
+    "new_substantive_variables_authorized": false,
+    "finding05_student_approved": true,
+    "finding06_student_approved": true,
+    "finding05_approval_scope": "qualified_original_model_scope",
+    "finding06_approval_scope": "qualified_original_model_scope",
+    "unit57_new_finding_approved": false,
+    "research_title_final_approval": false,
+    "chapter5_final_student_approval": false,
+    "chapter6_design_approved": false,
+    "unit61_execution_authorized": false,
+    "chapter6_execution_authorized": false,
+    "chapter6_model_fitting_authorized": false,
+    "chapter6_statistical_inference_approved": false,
+    "additional_clustering_authorized": false,
+    "git_write_authorized": false,
+    "human_review_required": true
+  },
+  "confirmed_direction": "F+: TrackB主要，TrackA補充；M03/M04僅分群子研究內主／對照",
+  "validated_contracts": [
+    "S0 fixed456 Pooled;912 annual; raw original units",
+    "all existing variables retained; N0 ratioNA; no complete-case exclusion",
+    "person-month population; original road lengths / area; joint closure / margins",
+    "B2/B3 repeated snapshots flagged; MRT2026 late; R20/S0–S3 referenced"
+  ],
+  "candidate_design": {
+    "unit": "village",
+    "period": "Pooled2024–2025",
+    "annual": "Separate2024/2025, not912 independent villages",
+    "proportion_estimand": "equal village candidate; denominator-weighted supplement distinct",
+    "core_explanatory_candidates": [
+      "population_density",
+      "elderly_ratio",
+      "children_ratio",
+      "osm_road_density",
+      "osm_major_road_ratio"
+    ],
+    "supplement": "original facilities; B2 quality-limited",
+    "outcomes": "original raw A; fullT5/C4 candidate; original4C plus supplements retained",
+    "model_candidates": "FractionalLogit / GroupedBinomial / OLS; T5/C4 composition; Poisson / NB; no final selection",
+    "geography": "District FE, LODO, residual diagnostics; spatial robust inference unresolved"
+  },
+  "inputs": {
+    "framework": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_framework_revision_3_0.json",
+    "questions": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_question_crosswalk.csv",
+    "findings": [
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/research_finding_05_approved.json",
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/research_finding_06_approved.json"
+    ],
+    "inventory": "finding/assets/taipei_research_framework_transition_pre_association_audit/full_variable_inventory.csv",
+    "mapping": "finding/assets/taipei_research_framework_transition_pre_association_audit/variable_preservation_mapping.csv",
+    "pooled": "data/processed/association/taipei_association_pooled.csv",
+    "annual": "data/processed/association/taipei_association_annual.csv",
+    "data_manifest": "data/processed/association/taipei_association_data_manifest.json",
+    "validator": "data/code/validate_taipei_association_ready.py",
+    "measurement": [
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/accident_denominator_registry.csv",
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/pooled_annual_reconciliation.json",
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/shared_denominator_registry.json",
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/composition_closure_audit.json",
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/offset_readiness_registry.json",
+      "finding/assets/taipei_research_framework_transition_pre_association_audit/association_variable_scale_registry.json"
+    ],
+    "methods": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter6_method_feasibility_registry.json",
+    "spatial": "finding/assets/taipei_research_framework_transition_pre_association_audit/spatial_method_feasibility.json",
+    "H6": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter6_hypothesis_candidates.json",
+    "specs": "finding/assets/taipei_research_framework_transition_pre_association_audit/chapter6_model_specification_candidates.json",
+    "roadmap": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_roadmap_revision_3_0.json"
+  },
+  "pending_formal_decisions": [
+    "正式題目",
+    "Revision3.0完整方法契約",
+    "RQ最終措辭及編號",
+    "H6方向／估計目標",
+    "Outcome／Explanatory Registry",
+    "樣本／缺失／權重",
+    "模型方程式與組成識別",
+    "推論／多重比較",
+    "行政區固定效果與空間穩健策略",
+    "年度及敏感度規格",
+    "新Finding及Chapter5最終人工驗收",
+    "Unit6.1執行"
+  ],
+  "blocking_vs_nonblocking": {
+    "for_unit61_design": "No unresolved source-data inconsistency in audited S0 layer; design possible only after new authorization",
+    "before_real_modeling": "Outcome/X registry, estimand, sample/weights, equations and inference/multiple-comparison contract require approval; grouped equal-village composition and model-compatible spatialHAC require validation",
+    "interpretation_blocks": "Traffic exposure, complete year-matched actual landuse, causality and prediction not supported; fixed source rights remain",
+    "nonblocking_for_current_audit": "B2 unknownQ; width3NA;2025one zero-accident village; repeated fixed B; exact missing policies retained"
+  },
+  "recommendation": "具備另行啟動Unit6.1設計的資料條件；本次不啟動。",
+  "next_allowed_task": "STOP; student and ChatGPT review; no auto-resume to6.1"
+}

@@ -1,0 +1,59 @@
+{
+  "weights_frozen_before_pilot": true,
+  "dimensions": [
+    "quality",
+    "relevance",
+    "newinformation",
+    "feasibility"
+  ],
+  "scores": {
+    "A": {
+      "quality": 2,
+      "relevance": 3,
+      "newinformation": 0,
+      "feasibility": 5
+    },
+    "B": {
+      "quality": null,
+      "relevance": 3,
+      "newinformation": null,
+      "feasibility": 2
+    },
+    "C": {
+      "quality": null,
+      "relevance": 4,
+      "newinformation": 4,
+      "feasibility": null
+    },
+    "B+C": {
+      "quality": null,
+      "relevance": 4,
+      "newinformation": 4,
+      "feasibility": null
+    }
+  },
+  "justifications": {
+    "A": "已知B2面積加權覆蓋低、界限方向未辨識；保留已執行研究且無新增工程成本",
+    "B": "36里條件試驗不能代表全市語義品質；國家公園異制，不能將幾何大面積當原變數改善；有限主計試驗可作證據",
+    "C": "實際利用與研究問句契合且不同於法定分區；未取得向量/逐片年份/使用授權，品質與成本未知",
+    "B+C": "概念互補但須分欄；成本與資訊有重疊，不能直接加總；雙來源限制尚未解"
+  },
+  "scale": "0..5, highfeasibility=lowcost; missingNA neverfilled3",
+  "score_not_empirical_statistic": true,
+  "noncompensatory_status": {
+    "A": "Pass within known originalqualifiedscope",
+    "B": "Conditional: fullcitysemanticpriority/time notverified",
+    "C": "Blocked acquisition/time/fullcoverage/license",
+    "B+C": "Blocked C plusBconditions"
+  },
+  "workload": {
+    "A": "低；保留既有證據及限制，無新資料工程",
+    "B": "中至高；已完成兩候選簡單覆蓋和<=36里；正式全市分類/字典/面積/驗證/教師組員審查另待決策",
+    "C": "未知至高；取得授權、逐片年/向量、分類/幾何/面積/完整性、獨立驗證及審查；不得虛構工時",
+    "B+C": "高且依C取得；共用地理/驗證可重用，不可將兩成本或分數直接相加"
+  },
+  "measured_pilot_seconds": 195.65571069996804,
+  "formal_development_hours": null,
+  "incremental_cash_spent_TWD": 0,
+  "fullcity_quality_estimate": null
+}

@@ -1,0 +1,55 @@
+{
+  "unit": 55,
+  "stage": "data_and_outputs_saved",
+  "completed": "76 baseline comparisons and all frozen families saved",
+  "remaining": "Independent verification, figures/notebook,Gate55",
+  "next_allowed_work": "Independent verification, figures/notebook,Gate55",
+  "outputs": {
+    "finding/assets/taipei_external_comparison_robustness/alternative_measurements_and_labels.csv": "59378c0c856237fcf8cf9f66004cf3158ae1d74ce4110d4c3b227ed5dcbf27e8",
+    "finding/assets/taipei_external_comparison_robustness/baseline_descriptive_statistics.csv": "8c5e71b0bd9421bd80bc8c6cf4e9910a0671f5ab8df019bcb9fdf93d6ef336f6",
+    "finding/assets/taipei_external_comparison_robustness/baseline_effect_sizes.csv": "04019e3cf6232506f3c63e9529c810049681bd74c1aaed5f6ada268d1575d962",
+    "finding/assets/taipei_external_comparison_robustness/baseline_reconciliation.csv": "a465707b95822b331ee1748c22dca228effe34c3621f9af1e87bdfc95a88fc13",
+    "finding/assets/taipei_external_comparison_robustness/claim_robustness_assessment.csv": "d641b7ba120aa3e504c215fb87d21c6780059b422293bc10edcc9d4e9df2ad2e",
+    "finding/assets/taipei_external_comparison_robustness/experiment_inventory.csv": "3d4c3db1b7af4f21199b35d6048c6e63192f6fb2096788b59eb7e1d251c81950",
+    "finding/assets/taipei_external_comparison_robustness/extreme_value_thresholds.csv": "77b171bee6a03fcbde952412b5d6935512f6f5754848eb73013fb95bab5c0393",
+    "finding/assets/taipei_external_comparison_robustness/family_comparison_summary.csv": "6e0c291e0c50692399b3eae1adaa2c7fe2af5de86d5482578b34da9dc1ed1622",
+    "finding/assets/taipei_external_comparison_robustness/leave_one_district_out_summary.csv": "a4305150cae27fdc9d7f53fb5f7015153dff5a1c9bbaad836a38f64d07dadda5",
+    "finding/assets/taipei_external_comparison_robustness/matched_sample_baseline_effect_sizes.csv": "c09cda7b985afea574140c59e33534e3cd7a3678f7067029345aa06a04ccd15f",
+    "finding/assets/taipei_external_comparison_robustness/road_width_quality.csv": "7bbeecba4c0fa37c5dd2d5e1a3a1b773680796f9dcc4192a62f16b9e9dcb3f75",
+    "finding/assets/taipei_external_comparison_robustness/sample_retention.csv": "c94fa13d88ab326f9ff36dd35a462b1a6e9d6f603944fe30f5ebb7f3e62e5e51",
+    "finding/assets/taipei_external_comparison_robustness/sensitivity_descriptive_statistics.csv": "a2d525167b65a3669611630d6feb525bb0f19c01f6af4a1396d703a29af6bba0",
+    "finding/assets/taipei_external_comparison_robustness/sensitivity_effect_sizes.csv": "6b79da2051b5b3ffbf7720ddce3a62f52be796d2b0633b59fa5ea75c72dcaede",
+    "finding/assets/taipei_external_comparison_robustness/spatial_weight_diagnostics.csv": "f00247e89e2f641fba2fb7e5317072a5dd068ffd25a5223f61d605a460a976a5",
+    "finding/assets/taipei_external_comparison_robustness/unit55_analytical_dataset.csv": "fbbe8ec72a0e5db22cd0c2ba0697dc3c65f5ec1e4870dc6808d064c07201c278",
+    "finding/assets/taipei_external_comparison_robustness/within_district_comparisons.csv": "ae1f75910f6fdcb02ba1a1ec483e4e86dbd6ca0435630f6200c0825236511b14",
+    "finding/assets/taipei_external_comparison_robustness/within_district_summary.csv": "0017df62021b205cc55c8c86c5e58fd9f69f67cc47149c949b201686b3bbb166",
+    "finding/assets/taipei_external_comparison_robustness/zoning_sensitivity_identification_bounds.csv": "732cf577bcb581d1de49e693632f34e6396d23869dfd5b08a2b8879e44f8839d"
+  },
+  "fixed_inputs_manifest_sha256": "79080e792634061f2509816d576c48f5584677d498ca05e2a80ac1fe3ba40fca",
+  "blocking_issues": [],
+  "state": {
+    "batch_id": "chapter5_overnight",
+    "student_authorized": true,
+    "execution_mode": "sequential",
+    "unit54": {
+      "status": "completed",
+      "execution_authorized": true
+    },
+    "unit55": {
+      "status": "running",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "unit56": {
+      "status": "pending",
+      "conditional_authorization": true,
+      "execution_authorized": false
+    },
+    "chapter5_final_student_approval": false,
+    "finding05_approved": false,
+    "finding06_approved": false,
+    "chapter6_execution_authorized": false,
+    "batch_execution_finished": false
+  },
+  "latest_safe_recovery_position": "checkpoint_55_data_and_outputs_saved.json"
+}

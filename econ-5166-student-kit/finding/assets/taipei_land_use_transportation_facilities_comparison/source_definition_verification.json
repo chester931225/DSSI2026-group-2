@@ -1,0 +1,92 @@
+{
+  "residential_observed_share": {
+    "observed_formula_max_error": 0.0,
+    "lower_max_error": 0.0,
+    "upper_max_error": 0.0,
+    "width_max_error": 0.0
+  },
+  "commercial_observed_share": {
+    "observed_formula_max_error": 0.0,
+    "lower_max_error": 0.0,
+    "upper_max_error": 0.0,
+    "width_max_error": 0.0
+  },
+  "industrial_observed_share": {
+    "observed_formula_max_error": 0.0,
+    "lower_max_error": 0.0,
+    "upper_max_error": 0.0,
+    "width_max_error": 0.0
+  },
+  "educational_observed_share": {
+    "observed_formula_max_error": 0.0,
+    "lower_max_error": 0.0,
+    "upper_max_error": 0.0,
+    "width_max_error": 0.0
+  },
+  "park_green_observed_share": {
+    "observed_formula_max_error": 0.0,
+    "lower_max_error": 0.0,
+    "upper_max_error": 0.0,
+    "width_max_error": 0.0
+  },
+  "identified_zoning_coverage_share": {
+    "max_error": 0.0
+  },
+  "uncertain_union_share": {
+    "max_error": 0.0
+  },
+  "observed_signal_location_density": {
+    "max_error": 0.0
+  },
+  "crosswalk_area_ratio": {
+    "max_error": 0.0
+  },
+  "mrt_entrance_density": {
+    "max_error": 0.0
+  },
+  "mrt_entrance_buffer_500m_ratio": {
+    "max_error": 0.0
+  },
+  "roundoff": {
+    "candidate_zoning_coverage_share": {
+      "max": 0.9983904628961893,
+      "exceed_one": 0
+    },
+    "classified_candidate_coverage_share": {
+      "max": 0.996706836894858,
+      "exceed_one": 0
+    },
+    "identified_zoning_coverage_share": {
+      "max": 0.9939718035922087,
+      "exceed_one": 0
+    },
+    "uncertain_union_share": {
+      "max": 0.9999999999999978,
+      "exceed_one": 0
+    },
+    "unclassified_coverage_share": {
+      "max": 0.9948404572221811,
+      "exceed_one": 0
+    },
+    "geometry_sensitive_coverage_share": {
+      "max": 0.772609305403131,
+      "exceed_one": 0
+    },
+    "non_zoning_boundary_share": {
+      "max": 1.0000000006673901,
+      "exceed_one": 185
+    },
+    "core_five_identified_share": {
+      "max": 0.9431737196146341,
+      "exceed_one": 0
+    },
+    "other_noncore_identified_share": {
+      "max": 0.9766044977394784,
+      "exceed_one": 0
+    },
+    "mrt_entrance_buffer_500m_ratio": {
+      "max": 1.0000000000000229,
+      "exceed_one": 36
+    }
+  }
+}

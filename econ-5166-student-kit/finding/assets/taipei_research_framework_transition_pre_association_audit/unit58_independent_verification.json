@@ -1,0 +1,275 @@
+{
+  "status": "Pass",
+  "mode": "Mode A saved files + independent eventwise reconstruction; no GIS or fits",
+  "checks": [
+    {
+      "check": "01 historical1815 observed baseline preserved",
+      "status": "Pass",
+      "details": 1815
+    },
+    {
+      "check": "02 historical689 expected not replaced",
+      "status": "Pass",
+      "details": 689
+    },
+    {
+      "check": "03 formal source pins",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "04 original model fingerprints",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "05 all original494 variable IDs retained",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "06 original variable definitions exact",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "07 all variable references resolve",
+      "status": "Pass",
+      "details": 10
+    },
+    {
+      "check": "08 original B2 and C4 protected",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "09 original Findings01_04 content",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "10 qualified Findings05_06 scopes",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "11 errata source4 / report preserved",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "12 pooled456 / annual912 skeleton",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "13 keys and10digit IDs",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "14 S0 / districts12",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "15 schema pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "16 all490 original fields exact pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "17 fixed positive area pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "18 N / J / Nvalid pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "19 all A numerator denominator / raw ratio pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "20 full composition / zeroNA pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "21 same-denominator joint margins pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "22 original population denominator pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "23 road original L/A and Lmajor/L pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "24 burden raw scales pooled",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "15 schema annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "16 all490 original fields exact annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "17 fixed positive area annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "18 N / J / Nvalid annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "19 all A numerator denominator / raw ratio annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "20 full composition / zeroNA annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "21 same-denominator joint margins annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "22 original population denominator annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "23 road original L/A and Lmajor/L annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "24 burden raw scales annual",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "25 independent pooled-annual sums",
+      "status": "Pass",
+      "details": 181
+    },
+    {
+      "check": "26 population person-month aggregation",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "27 fixed annual B repeated / late MRT flags",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "28 offset positive eligibility",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "29 common denominators not correlated",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "30 no deleted / added substantive variables",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "31 cluster independent CSV",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "32 sensitivity references / S0-only U57",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "33 formal methods and Chapter6 unauthorized",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "34 synthetic tests isolated",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "35 source first-party S0 counts",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "36 independent event A10 counts / denominators",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "37 independent all9 composition count families",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "38 independent injury partial sum / valid N",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "39 C4 Other known valid codes",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "check": "40 real research fits / B association / cluster refits zero",
+      "status": "Pass",
+      "details": "AST execution surface and isolated synthetic-only inputs; not an external process-wide audit"
+    },
+    {
+      "check": "41 Git HEAD/cache/stage unchanged",
+      "status": "Pass",
+      "details": null
+    }
+  ],
+  "check_count": 51,
+  "pooled_shape": [
+    456,
+    829
+  ],
+  "annual_shape": [
+    912,
+    829
+  ],
+  "actual_research_fits": 0,
+  "original_clustering_refits": 0,
+  "synthetic_fit_calls_not_repeated": 10,
+  "FullModeB": "Not verified; fixedZIP/licensing/source dependencies remain",
+  "no_direct_B_to_A_C_association": true
+}

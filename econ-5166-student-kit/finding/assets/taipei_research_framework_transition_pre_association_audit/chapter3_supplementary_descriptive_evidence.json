@@ -1,0 +1,60 @@
+{
+  "new_gap": "District24h curves / equal-village versus event-weighted; full Other code inventory; completeness / denominator / raw single-variable summaries",
+  "district_hourly_table": "district_hourly_descriptive.csv",
+  "rows": 864,
+  "Other_top3": [
+    {
+      "period": "Pooled",
+      "original_code": 17,
+      "official_label_from_saved_codebook": "車與車其他",
+      "count": 14510,
+      "share_of_Other": 0.5770301439592778,
+      "share_of_all_known_valid": 0.328191441237673,
+      "label_evidence": "data/processed/taipei_crashes_2024_2025_standardized_schema.json reference_codebooks.accident_type; saved official PDF p1 section15",
+      "definition_changed": false,
+      "new_split_variable_created": false
+    },
+    {
+      "period": "Pooled",
+      "original_code": 12,
+      "official_label_from_saved_codebook": "同向擦撞",
+      "count": 4720,
+      "share_of_Other": 0.18770380975105386,
+      "share_of_all_known_valid": 0.10675834615036642,
+      "label_evidence": "data/processed/taipei_crashes_2024_2025_standardized_schema.json reference_codebooks.accident_type; saved official PDF p1 section15",
+      "definition_changed": false,
+      "new_split_variable_created": false
+    },
+    {
+      "period": "Pooled",
+      "original_code": 15,
+      "official_label_from_saved_codebook": "路口交岔撞",
+      "count": 3479,
+      "share_of_Other": 0.13835202417879583,
+      "share_of_all_known_valid": 0.07868904369854338,
+      "label_evidence": "data/processed/taipei_crashes_2024_2025_standardized_schema.json reference_codebooks.accident_type; saved official PDF p1 section15",
+      "definition_changed": false,
+      "new_split_variable_created": false
+    }
+  ],
+  "Other_unknown_excluded": 15,
+  "time": {
+    "complete_hours": 24,
+    "T5_hours": [
+      3,
+      8,
+      2,
+      3,
+      8
+    ],
+    "weekday_weekend": "Existing condition-specific curves not traffic exposure; calendar731/523/208 days retained"
+  },
+  "no_B_to_A_C_results": true,
+  "all_single_variable_summary": "analysis_variable_summary.json",
+  "high_N_over500": {
+    "Pooled": 1,
+    "2024": 0,
+    "2025": 0
+  },
+  "not_new_Finding": true
+}

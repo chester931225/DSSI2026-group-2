@@ -1,0 +1,123 @@
+{
+  "synthetic_only": true,
+  "count": 23,
+  "cases": [
+    {
+      "test": "Duplicate village ID",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Duplicate village-year",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Missing village retains skeleton",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Invalid year",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Wrong spatial specification",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Zero denominator gives NA",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Missing denominator not guessed",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Numerator greater than denominator rejected",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Pooled ratio is sum/sum",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Different effective denominators retained",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Missing injury not zero",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Negative count rejected",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Nonpositive area not logged",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Composition closure",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Joint marginal same denominator",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Fixed annual covariate flagged constant",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Percent versus proportion rejected",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Shared denominator recognized structurally",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Unavailable annual feature never pooled imputed",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Retained reference correct / wrong hash rejected",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Unauthorized deletion rejected",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Unauthorized addition rejected",
+      "status": "Pass",
+      "observed": "True"
+    },
+    {
+      "test": "Original artifact overwrite rejected before opening",
+      "status": "Pass",
+      "observed": "True"
+    }
+  ],
+  "formal_state_contamination": false,
+  "research_data_modified": false
+}

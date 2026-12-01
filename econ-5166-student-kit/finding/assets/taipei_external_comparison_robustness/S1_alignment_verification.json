@@ -1,0 +1,63 @@
+{
+  "alignments": [
+    {
+      "model": "primary",
+      "experiment": "A-M03-K3__S1_assignment",
+      "mapping_original_to_reference": {
+        "0": 0,
+        "1": 1,
+        "2": 2
+      },
+      "valid_n": 456,
+      "agreement": 0.9868421052631579,
+      "unmapped_rows": 0,
+      "source_sha256": "9d4451e89aadf0620fcc3fc43c3b6e9010c9133fa26cc32838ab44a9e0896f27",
+      "original_mapping_reused": true,
+      "new_fit": false
+    },
+    {
+      "model": "primary",
+      "experiment": "A-M03-K3__S1_fixed_refit",
+      "mapping_original_to_reference": {
+        "2": 0,
+        "0": 1,
+        "1": 2
+      },
+      "valid_n": 456,
+      "agreement": 0.956140350877193,
+      "unmapped_rows": 0,
+      "source_sha256": "9d4451e89aadf0620fcc3fc43c3b6e9010c9133fa26cc32838ab44a9e0896f27",
+      "original_mapping_reused": true,
+      "new_fit": false
+    },
+    {
+      "model": "comparison",
+      "experiment": "A-M04-K2__S1_assignment",
+      "mapping_original_to_reference": {
+        "0": 0,
+        "1": 1
+      },
+      "valid_n": 456,
+      "agreement": 0.9956140350877193,
+      "unmapped_rows": 0,
+      "source_sha256": "9d4451e89aadf0620fcc3fc43c3b6e9010c9133fa26cc32838ab44a9e0896f27",
+      "original_mapping_reused": true,
+      "new_fit": false
+    },
+    {
+      "model": "comparison",
+      "experiment": "A-M04-K2__S1_fixed_refit",
+      "mapping_original_to_reference": {
+        "0": 0,
+        "1": 1
+      },
+      "valid_n": 456,
+      "agreement": 0.993421052631579,
+      "unmapped_rows": 0,
+      "source_sha256": "9d4451e89aadf0620fcc3fc43c3b6e9010c9133fa26cc32838ab44a9e0896f27",
+      "original_mapping_reused": true,
+      "new_fit": false
+    }
+  ],
+  "T5_T10_use_saved_sample_only": true
+}

@@ -1,0 +1,389 @@
+{
+  "B1": "24 population months; density=mean_monthly_population/area; ratios=sumage_months/sumtotal_months; no annual or monthly ratio averaging",
+  "B1_pooling": "sum 24 original monthly population stocks; divide mean by 24; recompute age shares from population sums, never average yearly shares",
+  "B3_road_classification": [
+    {
+      "fclass": "bridleway",
+      "source_definition": "騎馬路徑",
+      "research_group": "walking",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 2,
+      "regional_records": 2,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "busway",
+      "source_definition": "公車專用道路",
+      "research_group": "service",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 34,
+      "regional_records": 34,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "cycleway",
+      "source_definition": "自行車道",
+      "research_group": "cycling",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 1510,
+      "regional_records": 1263,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "footway",
+      "source_definition": "步行路徑",
+      "research_group": "walking",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 24965,
+      "regional_records": 21975,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "living_street",
+      "source_definition": "行人優先街道",
+      "research_group": "local",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 298,
+      "regional_records": 146,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "motorway",
+      "source_definition": "高速道路",
+      "research_group": "major",
+      "included": true,
+      "major": true,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 412,
+      "regional_records": 260,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "motorway_link",
+      "source_definition": "高速道路連接匝道",
+      "research_group": "major",
+      "included": true,
+      "major": true,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 462,
+      "regional_records": 310,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "path",
+      "source_definition": "未指定用途路徑",
+      "research_group": "walking",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 5151,
+      "regional_records": 4116,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "pedestrian",
+      "source_definition": "行人專用街道",
+      "research_group": "walking",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 739,
+      "regional_records": 602,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "primary",
+      "source_definition": "主要道路",
+      "research_group": "major",
+      "included": true,
+      "major": true,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 1271,
+      "regional_records": 879,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "primary_link",
+      "source_definition": "主要道路連接匝道",
+      "research_group": "major",
+      "included": true,
+      "major": true,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 110,
+      "regional_records": 84,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "residential",
+      "source_definition": "住宅區道路",
+      "research_group": "local",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 11148,
+      "regional_records": 8770,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "secondary",
+      "source_definition": "次要道路",
+      "research_group": "secondary",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 2741,
+      "regional_records": 2335,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "secondary_link",
+      "source_definition": "次要道路連接匝道",
+      "research_group": "secondary",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 259,
+      "regional_records": 184,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "service",
+      "source_definition": "出入建物或停車場等服務道路",
+      "research_group": "service",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 30315,
+      "regional_records": 22105,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "steps",
+      "source_definition": "階梯",
+      "research_group": "walking",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 5261,
+      "regional_records": 4566,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "tertiary",
+      "source_definition": "第三級道路",
+      "research_group": "secondary",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 3722,
+      "regional_records": 2794,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "tertiary_link",
+      "source_definition": "第三級道路連接匝道",
+      "research_group": "secondary",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 177,
+      "regional_records": 129,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "track",
+      "source_definition": "農林等產業道路",
+      "research_group": "other_nonmotor_or_unconfirmed",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 945,
+      "regional_records": 553,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "track_grade1",
+      "source_definition": "產業道路路面等級1",
+      "research_group": "other_nonmotor_or_unconfirmed",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 128,
+      "regional_records": 70,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "track_grade2",
+      "source_definition": "產業道路路面等級2",
+      "research_group": "other_nonmotor_or_unconfirmed",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 15,
+      "regional_records": 9,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "track_grade3",
+      "source_definition": "產業道路路面等級3",
+      "research_group": "other_nonmotor_or_unconfirmed",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 11,
+      "regional_records": 8,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "track_grade4",
+      "source_definition": "產業道路路面等級4",
+      "research_group": "other_nonmotor_or_unconfirmed",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 10,
+      "regional_records": 5,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "track_grade5",
+      "source_definition": "產業道路路面等級5",
+      "research_group": "other_nonmotor_or_unconfirmed",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 17,
+      "regional_records": 12,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "trunk",
+      "source_definition": "重要幹道",
+      "research_group": "major",
+      "included": true,
+      "major": true,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 402,
+      "regional_records": 363,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "trunk_link",
+      "source_definition": "重要幹道連接匝道",
+      "research_group": "major",
+      "included": true,
+      "major": true,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 606,
+      "regional_records": 485,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "unclassified",
+      "source_definition": "較小地方道路，並非未知碼",
+      "research_group": "local",
+      "included": true,
+      "major": false,
+      "inclusion_reason": "Unit1.7機動車候選研究規格",
+      "bbox_source_records": 2485,
+      "regional_records": 1444,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    },
+    {
+      "fclass": "unknown",
+      "source_definition": "未定道路或路徑種類",
+      "research_group": "other_nonmotor_or_unconfirmed",
+      "included": false,
+      "major": false,
+      "inclusion_reason": "步行／自行車／產業道路或未知類別，依Unit1.7不納主要機動候選",
+      "bbox_source_records": 19,
+      "regional_records": 4,
+      "source_documentation": "https://download.geofabrik.de/osm-data-in-gis-formats-free.pdf"
+    }
+  ],
+  "B3_source_metadata": {
+    "osm": {
+      "title": "Geofabrik OSM道路",
+      "provider": "Geofabrik／OpenStreetMap contributors",
+      "url": "https://download.geofabrik.de/asia/taiwan.html",
+      "publication": "歷史資源檔名250101；精確發布時間未認證",
+      "period": "包內README明示2025-01-01T21:21:00Z快照；非2024／2025逐年獨立路網",
+      "limitation": "僅讀道路及研究區外圍bbox；線表示密度非實體中心線、交通流量或VKT；免費格式欠完整OSM節點拓樸",
+      "license": "Open Database License 1.0；需OpenStreetMap contributors標示及遵守ODbL"
+    },
+    "signals": {
+      "title": "號誌路口位置",
+      "provider": "臺北市交通局交通管制工程處",
+      "url": "https://data.taipei/dataset/detail?id=4a599738-6550-448a-9a78-03b26c67e249",
+      "publication": "資源更新2025-07-15",
+      "period": "檔名20230706非每筆觀測／設置時間；實際快照時點仍未認證",
+      "limitation": "原檔為tab分隔；路口位置紀錄不等於燈頭或設備數，完整歷史號誌存量未證",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "crossings": {
+      "title": "行人穿越線圖資",
+      "provider": "臺北市交通局交通管制工程處",
+      "url": "https://data.taipei/dataset/detail?id=4d6bd0c6-9f56-408b-bb96-ac41134a95d5",
+      "publication": "目前資源頁更新2026-03-19；本機ZIP成員時間2024-07-12",
+      "period": "2024-07-12封裝標記，非全年有效或2025新增完整紀錄；RDDATE需排除1899占位",
+      "limitation": "六個明示行穿線圖層，Polygon構件不先假定完整設施；長寬欄0與單位未證，面積以有效幾何聯集診斷",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "road_width": {
+      "title": "道路路寬標註",
+      "provider": "臺北市都市發展局",
+      "url": "https://data.taipei/dataset/detail?id=068be2c7-eea1-4303-91f8-fbf50c9b2aec",
+      "publication": "資源2023-12-28；metadata2026-06-17",
+      "period": "ZIP內資料修改2023-12-28，XML製作2021；非2024／2025完整年度實測",
+      "limitation": "官方稱依都市計畫參酌地籍標註；線長與標註寬度相近，不能當道路縱向長度作權重或實測車行空間",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "sidewalk": {
+      "title": "標線型人行道來源候選",
+      "provider": "臺北市交通局交通管制工程處",
+      "url": "https://data.taipei/dataset/detail?id=d647b3af-4bbd-4e8f-b420-8f6c1bc1b597",
+      "publication": "資源2026-10-30",
+      "period": "2026-10-30快照；RDDATE僅現存紀錄歷史資格，不含拆除／遷移歷史",
+      "limitation": "實檔含多種LICODE並重現行穿線；缺確切人行道代碼篩選依據，不能全部43016面當人行道",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "mrt": {
+      "title": "臺北捷運出入口",
+      "provider": "臺北大眾捷運股份有限公司",
+      "url": "https://data.taipei/dataset/detail?id=cfa4778c-62c1-497b-b704-756231de348b",
+      "publication": "資源2026-08-04",
+      "period": "1150804檔名及更新快照，無逐出入口設置／撤除日期",
+      "limitation": "固定設施快照，不證明研究年存在；站名與入口分開、保留跨市點，直線緩衝非實際步行可及性",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    }
+  },
+  "B3_limitations": [
+    "B3僅分群後外部環境比較，不直接加入Dataset A主要分群；D原版為主，D改良版／Prediction暫緩",
+    "OSM指定類線表示，非完整實體中心線、道路容量、流量或VKT；平行分離車道保留，平面union可能合併不同立體層級",
+    "主要道路是Unit1.7研究六類分組，不是臺灣法定道路等級或交通量占比",
+    "號誌為已觀測唯一座標位置，不是完整實體號誌路口、燈頭或管制能力；LCS單位未認證，包含／排除另報",
+    "行穿僅標線面聯集，不是完整設施數、穿越長度、配置完整性或安全程度",
+    "計畫路寬為尺寸標註樣本，不是實測可通行寬度、車道數或長度代表樣本；中點唯一歸里為明示操作假設",
+    "MRT為2026出入口快照，不是2024／2025完整存量；入口數不是站數、搭乘人次或行人暴露",
+    "300／500／800m為EPSG3826直線buffer候選；500m不是已認證通用步行門檻，非路網、時間或通勤人流",
+    "來源日期語義不同，沒有同時點完整設施普查或兩套年度獨立觀測；不得冒充事前環境／預測資料",
+    "觀測0不證明現實不存在；無路寬樣本為NA，Blocked不填0，處理失敗保留ID與NA，不完整案例刪里",
+    "固定原里界孔洞／微量重疊不修補，城市union與逐里和不同；source snapshot completeness unverified",
+    "B3不提供交通暴露、真正事故風險或因果識別；未作正式EDA／模型／推論或最終整合",
+    "本輪Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成"
+  ],
+  "actual_snapshot_values": [
+    "2025-01-01T21:21:00Z"
+  ],
+  "formula_checks_done_by_independent_verifier": true
+}

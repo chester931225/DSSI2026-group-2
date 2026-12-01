@@ -1,0 +1,15 @@
+{
+  "stage": "accident_data_verified",
+  "completed": "Saved S0 source records, original counts/flags/denominators reconciled",
+  "remaining": "Build full mutually exclusive distributions",
+  "next_authorized_work": "Build full mutually exclusive distributions",
+  "blocking_issues": [],
+  "fit_calls": 0,
+  "initialization_starts": 0,
+  "fixed_inputs_sha256": "927805f01ca3956c439b6558d88d13ceb888e89f76b6cf7d7866c288cefc9259",
+  "completed_outputs": {
+    "data/processed/unit57_accident_events.csv.gz": "800decc5ac7bbc7be46c493328a92fce93c5c55ab2e65f64041bbaa4b9480dd8",
+    "finding/assets/taipei_clustering_design_reassessment/accident_count_reconciliation.json": "237a0d35c87a9216ebecbb0adff94ab0af4ac5015d083016e3e347f89aabe9a6"
+  },
+  "latest_valid_recovery": "checkpoint_accident_data_verified.json"
+}

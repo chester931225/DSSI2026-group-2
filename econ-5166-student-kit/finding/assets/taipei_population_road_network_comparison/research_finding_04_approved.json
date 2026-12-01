@@ -1,0 +1,267 @@
+{
+  "finding_id": "04",
+  "approval_status": "approved_with_qualifications",
+  "title": "機率式事故分類揭露群組重疊，但分類結果仍具有方法依賴性。",
+  "title_en": "Probabilistic Accident Classification Reveals Component Overlap and Sensitivity to Modeling Choices.",
+  "approval_source": "finding/assets/taipei_population_road_network_comparison/unit51a_final_student_approval.json",
+  "approval_sha256": "423d87efbccaffd977d61125a79d047e604b562b207497c4decbdfcfbcfc7ec5",
+  "candidate_source": "finding/assets/taipei_gmm_probabilistic_clustering/research_finding_04_candidate.json",
+  "candidate_sha256": "a04e74a6b494f2a7b152a9d45cf24b3cb9339aaeb05117c336275bfcd09b83a6",
+  "original_candidate": {
+    "finding_id": "04",
+    "status": "pending_student_review",
+    "title": "機率式事故分類提供不同於硬分類距離的條件歸屬資訊，且對模型設定及擬合擾動敏感",
+    "statement": "固定M03下Diagonal K3呈現程度不一的成分重疊；後驗資訊與K-means margin／重抽樣一致性並不等同。",
+    "model": "GMM-diag-K3",
+    "fingerprint": "4b2b3756b1a6455b2e09f1f80dc06d8308f24a15ab7bcb1da5832e0c1b727556",
+    "numerical_evidence": {
+      "uncertainty": {
+        "K": 3,
+        "entropy": {
+          "n": 456,
+          "mean": 0.3870613333203425,
+          "median": 0.38662635357260905,
+          "p5": 0.004479584287417676,
+          "p25": 0.0981234074834006,
+          "p75": 0.6265868966236322,
+          "p95": 0.8597729629375198,
+          "min": 1.64906037300844e-07,
+          "max": 0.9956284124065816
+        },
+        "max_posterior": {
+          "n": 456,
+          "mean": 0.8184801504837987,
+          "median": 0.8647289818337316,
+          "p5": 0.5064163160304199,
+          "p25": 0.694018409994007,
+          "p75": 0.9795490719270763,
+          "p95": 0.9994296567173324,
+          "min": 0.3742698887495029,
+          "max": 0.9999999907463373
+        },
+        "probability_margin": {
+          "n": 456,
+          "mean": 0.6645290420567675,
+          "median": 0.7517378914656745,
+          "p5": 0.06766983304132353,
+          "p25": 0.4298217545216696,
+          "p75": 0.961767104561759,
+          "p95": 0.9988792802976451,
+          "min": 0.009319180176921515,
+          "max": 0.999999981635538
+        },
+        "max_posterior_ge090": 200,
+        "max_posterior_ge075": 300,
+        "max_posterior_ge060": 389,
+        "max_posterior_lt060": 67,
+        "entropy_bins": [
+          179,
+          85,
+          142,
+          50
+        ],
+        "K1_NA_reason": null
+      },
+      "KMeans_comparison": {
+        "ari": 0.4648709192807414,
+        "nmi": 0.47230695556203833,
+        "contingency": [
+          [
+            153,
+            8,
+            0
+          ],
+          [
+            48,
+            2,
+            82
+          ],
+          [
+            26,
+            124,
+            13
+          ]
+        ],
+        "silhouette": 0.10771319298858283,
+        "negative_silhouette_share": 0.1162280701754386,
+        "CH": 54.885193388740646,
+        "DB": 2.272487059441755
+      },
+      "SanYu": {
+        "village_id": "6301100033",
+        "role": "Unit5.1 boundary",
+        "reference_cluster": 2,
+        "district": "士林區",
+        "village": "三玉里",
+        "raw_proportions": [
+          0.17355371900826447,
+          0.11570247933884298,
+          0.049586776859504134,
+          0.2727272727272727,
+          0.7851239669421488,
+          0.09090909090909091,
+          0.1652892561983471,
+          0.05785123966942149
+        ],
+        "KMeans_original_label": 2,
+        "KMeans_distance_to_all": [
+          2.604913312206578,
+          3.3541650058064296,
+          2.6030400483366734
+        ],
+        "KMeans_absolute_margin": 0.0018732638699048287,
+        "KMeans_relative_margin": 0.0007191271437428443,
+        "KMeans_subsample_stability": 0.4594594594594595,
+        "minimum_denominator": 121.0,
+        "GMM_original_component": 1,
+        "posterior": [
+          0.3888833605916182,
+          0.4753624467583879,
+          0.1357541926499937
+        ],
+        "max_posterior": 0.4753624467583879,
+        "probability_margin": 0.08647908616676969,
+        "normalized_entropy": 0.9028628495574514,
+        "score_decomposition": [
+          {
+            "component": 0,
+            "log_mixing_weight": -0.7515765999763179,
+            "log_determinant": -2.6695835908633896,
+            "mahalanobis_squared": 9.217286967016118,
+            "unnormalized_log_posterior_score": -11.376936553690063
+          },
+          {
+            "component": 1,
+            "log_mixing_weight": -1.1799850741770952,
+            "log_determinant": -1.5139076660010629,
+            "mahalanobis_squared": 6.803197884848958,
+            "unnormalized_log_posterior_score": -11.176138449238424
+          },
+          {
+            "component": 2,
+            "log_mixing_weight": -1.509166113812165,
+            "log_determinant": -1.7213526459091661,
+            "mahalanobis_squared": 8.858744216387704,
+            "unnormalized_log_posterior_score": -12.429370164688816
+          }
+        ],
+        "K3_covariance_comparison": {
+          "GMM-spherical-K3": {
+            "posterior": [
+              0.0013701661886750028,
+              0.9818237529492296,
+              0.01680608086209587
+            ],
+            "component_ids_are_original": true
+          },
+          "GMM-diag-K3": {
+            "posterior": [
+              0.3888833605916182,
+              0.4753624467583879,
+              0.13575419264999394
+            ],
+            "component_ids_are_original": true
+          },
+          "GMM-tied-K3": {
+            "posterior": [
+              0.9921978787221568,
+              1.1313429184373375e-05,
+              0.007790807848659251
+            ],
+            "component_ids_are_original": true
+          },
+          "GMM-full-K3": {
+            "posterior": [
+              0.550832173178551,
+              0.35894201061110886,
+              0.09022581621033944
+            ],
+            "component_ids_are_original": true
+          }
+        },
+        "no_feature_independence_claim": "Diagonal model constrains within-component covariance to zero; full/tied quadratic cross-terms cannot be called independent feature contributions."
+      },
+      "method_sensitivity": {
+        "M02": {
+          "ari": 0.20819435522550478,
+          "mean_TV": 0.3958970125731195,
+          "alignment_status": "complete"
+        },
+        "M06": {
+          "ari": 0.2000632224857657,
+          "mean_TV": 0.39396592212836706,
+          "alignment_status": "complete"
+        },
+        "M09": {
+          "ari": 0.6186921817432143,
+          "mean_TV": 0.13588599152931202,
+          "alignment_status": "complete"
+        },
+        "S1_refit_spec": {
+          "ari": 0.8300790520373049,
+          "mean_TV": 0.04022570168569325,
+          "alignment_status": "complete"
+        },
+        "reg_1e-5": {
+          "ari": 1.0,
+          "mean_TV": 7.806628109815318e-06,
+          "alignment_status": "complete"
+        },
+        "reg_1e-4": {
+          "ari": 1.0,
+          "mean_TV": 8.587418349405301e-05,
+          "alignment_status": "complete"
+        },
+        "S1_frozen_assignment": {
+          "ari": 0.9583017280981228,
+          "mean_TV": 0.015219488047860578,
+          "alignment_status": "complete"
+        }
+      },
+      "stability": {
+        "initialization_ARI": {
+          "n": 20,
+          "mean": 0.7677870971069853,
+          "median": 0.7558351539038655,
+          "p5": 0.5444236821901712,
+          "p25": 0.5492244607908408,
+          "p75": 1.0,
+          "p95": 1.0,
+          "min": 0.5444236821901712,
+          "max": 1.0
+        },
+        "subsample_ARI": {
+          "n": 50,
+          "mean": 0.6274736927044304,
+          "median": 0.6213938559354687,
+          "p5": 0.37893548721719506,
+          "p25": 0.5413312485301349,
+          "p75": 0.7424943901380623,
+          "p95": 0.8469424164569108,
+          "min": 0.1912829701211202,
+          "max": 0.8664666118610208
+        },
+        "subsample_TV": {
+          "n": 50,
+          "mean": 0.13267253954813724,
+          "median": 0.12332652407026348,
+          "p5": 0.049858663602885864,
+          "p25": 0.08541885693278287,
+          "p75": 0.16641333938914188,
+          "p95": 0.2241582100178812,
+          "min": 0.04282291582285533,
+          "max": 0.45645029290953437
+        }
+      }
+    },
+    "counter_evidence": [
+      "Some villages have very high posterior despite KMeans boundary proximity; not all accidents highly overlap",
+      "Lower GMM hard silhouette and nontrivial seed/subsample/method sensitivity",
+      "Posterior depends on Gaussian/diagonal assumptions; no independent external or temporal validation"
+    ],
+    "scope": "Only this fixed pooledM03 GMM; no natural types, causation, true probability calibration or individual risk."
+  },
+  "formal_notebook": "finding/taipei_gmm_probabilistic_clustering.ipynb",
+  "notebook_sha256": "9a22c3b7b996cbabc18c99afb3b3b657c53f9ae7d7e3b64348dda0938dc3f73c",
+  "adoption_scope": "Supplementary methodology only; Option C; not every village overlaps highly; conditional posterior; no temporal/external validation or natural/causal classes."
+}

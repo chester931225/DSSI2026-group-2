@@ -1,0 +1,949 @@
+{
+  "variables": {
+    "commercial_observed_share": {
+      "column_name": "commercial_observed_share",
+      "dtype": "Float64",
+      "definition": "commercial已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "unit": "fraction",
+      "missing_rule": "處理失敗保留NA，不補零",
+      "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b2.csv"
+      ],
+      "source_column": [
+        "commercial_observed_share"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "supplementary zoning comparison with I/A and Q/A; no final quality threshold",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete. Observed zoning0 does not certify true absence, especially I=0; Q/A and I/A mandatory context.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "commercial_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "commercial已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "commercial已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "commercial_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "commercial已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "commercial已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        }
+      }
+    },
+    "educational_observed_share": {
+      "column_name": "educational_observed_share",
+      "dtype": "Float64",
+      "definition": "educational已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "unit": "fraction",
+      "missing_rule": "處理失敗保留NA，不補零",
+      "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b2.csv"
+      ],
+      "source_column": [
+        "educational_observed_share"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "supplementary zoning comparison with I/A and Q/A; no final quality threshold",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete. Observed zoning0 does not certify true absence, especially I=0; Q/A and I/A mandatory context.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "educational_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "educational已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "educational已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "educational_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "educational已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "educational已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        }
+      }
+    },
+    "industrial_observed_share": {
+      "column_name": "industrial_observed_share",
+      "dtype": "Float64",
+      "definition": "industrial已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "unit": "fraction",
+      "missing_rule": "處理失敗保留NA，不補零",
+      "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b2.csv"
+      ],
+      "source_column": [
+        "industrial_observed_share"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "supplementary zoning comparison with I/A and Q/A; no final quality threshold",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete. Observed zoning0 does not certify true absence, especially I=0; Q/A and I/A mandatory context.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "industrial_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "industrial已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "industrial已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "industrial_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "industrial已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "industrial已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        }
+      }
+    },
+    "park_green_observed_share": {
+      "column_name": "park_green_observed_share",
+      "dtype": "Float64",
+      "definition": "park_green已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "unit": "fraction",
+      "missing_rule": "處理失敗保留NA，不補零",
+      "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b2.csv"
+      ],
+      "source_column": [
+        "park_green_observed_share"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "supplementary zoning comparison with I/A and Q/A; no final quality threshold",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete. Observed zoning0 does not certify true absence, especially I=0; Q/A and I/A mandatory context.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "park_green_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "park_green已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "park_green已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "park_green_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "park_green已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "park_green已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        }
+      }
+    },
+    "residential_observed_share": {
+      "column_name": "residential_observed_share",
+      "dtype": "Float64",
+      "definition": "residential已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "unit": "fraction",
+      "missing_rule": "處理失敗保留NA，不補零",
+      "missing_policy": "處理失敗保留NA，不補零; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b2.csv"
+      ],
+      "source_column": [
+        "residential_observed_share"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "supplementary zoning comparison with I/A and Q/A; no final quality threshold",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete. Observed zoning0 does not certify true absence, especially I=0; Q/A and I/A mandatory context.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "residential_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "residential已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "residential已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b2.csv",
+              "source_family": "b2",
+              "source_column": "residential_observed_share",
+              "source_sha256": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+              "source_schema_sha256": "d5857362444df6bea1f606330d0363d792cc1a7f56812c9bb4917ce1b5e3a102",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "residential已辨識面積／完整里面積，不以已辨識總面積為分母",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "處理失敗保留NA，不補零",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "residential已辨識面積／完整里面積，不以已辨識總面積為分母",
+          "unit": "fraction",
+          "missing_rule": "處理失敗保留NA，不補零",
+          "temporal_reference": {
+            "b2": "static planning snapshot: content label 2025-01, resource2026-04-09, DBF/legal dates separately retained; not annual observations"
+          }
+        }
+      }
+    },
+    "observed_signal_location_density": {
+      "column_name": "observed_signal_location_density",
+      "dtype": "Float64",
+      "definition": "主要A口徑，全部非測試有效成員區名皆已識別且吻合；唯一觀測位置／完整里面積，不認證實體路口",
+      "unit": "locations/km²",
+      "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+      "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "source_column": [
+        "observed_signal_location_density"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "conditional / supplementary transport comparison, retain source definition limits",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "observed_signal_location_density",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "主要A口徑，全部非測試有效成員區名皆已識別且吻合；唯一觀測位置／完整里面積，不認證實體路口",
+              "unit": "locations/km²",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "主要A口徑，全部非測試有效成員區名皆已識別且吻合；唯一觀測位置／完整里面積，不認證實體路口",
+          "unit": "locations/km²",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "observed_signal_location_density",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "主要A口徑，全部非測試有效成員區名皆已識別且吻合；唯一觀測位置／完整里面積，不認證實體路口",
+              "unit": "locations/km²",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "主要A口徑，全部非測試有效成員區名皆已識別且吻合；唯一觀測位置／完整里面積，不認證實體路口",
+          "unit": "locations/km²",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        }
+      }
+    },
+    "crosswalk_area_ratio": {
+      "column_name": "crosswalk_area_ratio",
+      "dtype": "Float64",
+      "definition": "標線聯集面積／完整里面積，非完整性／安全評分",
+      "unit": "fraction",
+      "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+      "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "source_column": [
+        "crosswalk_area_ratio"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "conditional / supplementary transport comparison, retain source definition limits",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "crosswalk_area_ratio",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "標線聯集面積／完整里面積，非完整性／安全評分",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "標線聯集面積／完整里面積，非完整性／安全評分",
+          "unit": "fraction",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "crosswalk_area_ratio",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "標線聯集面積／完整里面積，非完整性／安全評分",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "標線聯集面積／完整里面積，非完整性／安全評分",
+          "unit": "fraction",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        }
+      }
+    },
+    "median_annotated_road_width": {
+      "column_name": "median_annotated_road_width",
+      "dtype": "Float64",
+      "definition": "中點唯一歸里標註樣本中位數，非實測通行路寬",
+      "unit": "m",
+      "missing_rule": "no valid samples => count 0, summary NA; never length-weight or impute",
+      "missing_policy": "no valid samples => count 0, summary NA; never length-weight or impute; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "source_column": [
+        "median_annotated_road_width"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Partially ready",
+      "recommended_use": "conditional / supplementary transport comparison, retain source definition limits",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete. No annotation sample: count0 and median/quartiles NA, not zero width.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "median_annotated_road_width",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "中點唯一歸里標註樣本中位數，非實測通行路寬",
+              "unit": "m",
+              "dtype": "Float64",
+              "missing_rule": "no valid samples => count 0, summary NA; never length-weight or impute",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "中點唯一歸里標註樣本中位數，非實測通行路寬",
+          "unit": "m",
+          "missing_rule": "no valid samples => count 0, summary NA; never length-weight or impute",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "median_annotated_road_width",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "中點唯一歸里標註樣本中位數，非實測通行路寬",
+              "unit": "m",
+              "dtype": "Float64",
+              "missing_rule": "no valid samples => count 0, summary NA; never length-weight or impute",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "中點唯一歸里標註樣本中位數，非實測通行路寬",
+          "unit": "m",
+          "missing_rule": "no valid samples => count 0, summary NA; never length-weight or impute",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        }
+      }
+    },
+    "mrt_entrance_density": {
+      "column_name": "mrt_entrance_density",
+      "dtype": "Float64",
+      "definition": "入口紀錄／完整里面積；零入口不等於無可及性",
+      "unit": "entrances/km²",
+      "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+      "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "source_column": [
+        "mrt_entrance_density"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Ready with explicit assumptions",
+      "recommended_use": "2026 current-environment supplement only; never pre-accident covariate",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "mrt_entrance_density",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "入口紀錄／完整里面積；零入口不等於無可及性",
+              "unit": "entrances/km²",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "入口紀錄／完整里面積；零入口不等於無可及性",
+          "unit": "entrances/km²",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "mrt_entrance_density",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "入口紀錄／完整里面積；零入口不等於無可及性",
+              "unit": "entrances/km²",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "入口紀錄／完整里面積；零入口不等於無可及性",
+          "unit": "entrances/km²",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        }
+      }
+    },
+    "mrt_entrance_buffer_500m_ratio": {
+      "column_name": "mrt_entrance_buffer_500m_ratio",
+      "dtype": "Float64",
+      "definition": "500m直線覆蓋／完整里面積，非步行路網或流量",
+      "unit": "fraction",
+      "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+      "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "source_column": [
+        "mrt_entrance_buffer_500m_ratio"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "supplementary_external",
+      "readiness": "Ready with explicit assumptions",
+      "recommended_use": "2026 current-environment supplement only; never pre-accident covariate",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "mrt_entrance_buffer_500m_ratio",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "500m直線覆蓋／完整里面積，非步行路網或流量",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "500m直線覆蓋／完整里面積，非步行路網或流量",
+          "unit": "fraction",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "mrt_entrance_buffer_500m_ratio",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "500m直線覆蓋／完整里面積，非步行路網或流量",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "500m直線覆蓋／完整里面積，非步行路網或流量",
+          "unit": "fraction",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        }
+      }
+    }
+  },
+  "order": [
+    "residential_observed_share",
+    "commercial_observed_share",
+    "industrial_observed_share",
+    "educational_observed_share",
+    "park_green_observed_share",
+    "observed_signal_location_density",
+    "crosswalk_area_ratio",
+    "median_annotated_road_width",
+    "mrt_entrance_buffer_500m_ratio",
+    "mrt_entrance_density"
+  ],
+  "all_supplementary": true,
+  "core_five_unchanged": true,
+  "FeatureRegistry_sha256": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c"
+}

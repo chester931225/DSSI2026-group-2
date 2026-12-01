@@ -1,0 +1,127 @@
+{
+  "inventory_entries": 1357,
+  "counting_unit": "source-field entry; repeated names across source tables are distinct provenance entries",
+  "by_family_status": [
+    {
+      "research_dimension": "A",
+      "preservation_status": "Materialized",
+      "count": 123
+    },
+    {
+      "research_dimension": "B1",
+      "preservation_status": "Materialized",
+      "count": 50
+    },
+    {
+      "research_dimension": "B2",
+      "preservation_status": "Materialized",
+      "count": 121
+    },
+    {
+      "research_dimension": "B3",
+      "preservation_status": "Materialized",
+      "count": 105
+    },
+    {
+      "research_dimension": "C",
+      "preservation_status": "Materialized",
+      "count": 61
+    },
+    {
+      "research_dimension": "C4",
+      "preservation_status": "Materialized",
+      "count": 9
+    },
+    {
+      "research_dimension": "CL8",
+      "preservation_status": "Materialized",
+      "count": 17
+    },
+    {
+      "research_dimension": "Clustering / joint diagnostic",
+      "preservation_status": "Historical diagnostic",
+      "count": 197
+    },
+    {
+      "research_dimension": "Clustering / joint diagnostic",
+      "preservation_status": "Retained by reference",
+      "count": 20
+    },
+    {
+      "research_dimension": "Event/source supplementary",
+      "preservation_status": "Restricted",
+      "count": 282
+    },
+    {
+      "research_dimension": "GMM historical diagnostic",
+      "preservation_status": "Historical diagnostic",
+      "count": 25
+    },
+    {
+      "research_dimension": "Identifiers / metadata",
+      "preservation_status": "Materialized",
+      "count": 34
+    },
+    {
+      "research_dimension": "T24",
+      "preservation_status": "Materialized",
+      "count": 49
+    },
+    {
+      "research_dimension": "T5",
+      "preservation_status": "Materialized",
+      "count": 11
+    },
+    {
+      "research_dimension": "TC20",
+      "preservation_status": "Materialized",
+      "count": 41
+    },
+    {
+      "research_dimension": "TCL40",
+      "preservation_status": "Materialized",
+      "count": 81
+    },
+    {
+      "research_dimension": "TL10",
+      "preservation_status": "Materialized",
+      "count": 21
+    },
+    {
+      "research_dimension": "WD24",
+      "preservation_status": "Materialized",
+      "count": 49
+    },
+    {
+      "research_dimension": "WE24",
+      "preservation_status": "Materialized",
+      "count": 49
+    },
+    {
+      "research_dimension": "calendar",
+      "preservation_status": "Materialized",
+      "count": 1
+    },
+    {
+      "research_dimension": "observed",
+      "preservation_status": "Materialized",
+      "count": 2
+    },
+    {
+      "research_dimension": "weekday",
+      "preservation_status": "Materialized",
+      "count": 4
+    },
+    {
+      "research_dimension": "weekend",
+      "preservation_status": "Materialized",
+      "count": 5
+    }
+  ],
+  "materialized_unique_union": 833,
+  "deleted": 0,
+  "added_substantive": 0,
+  "added_technical_columns": 0,
+  "all_original494_registry_fields_preserved": true,
+  "model_inclusion_approved": false
+}

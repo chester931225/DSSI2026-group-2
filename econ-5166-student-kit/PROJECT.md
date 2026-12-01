@@ -11,7 +11,7 @@
 | Remote repository | `origin`：https://github.com/chester931225/DSSI2026-group-2.git （2026-11-25 本機設定唯讀核對；不等於已核對遠端提交狀態）。 |
 | Target branch | 本機目前為 `main`，追蹤 `origin/main`；本次不變更分支或同步。 |
 | Setup status | Git 根目錄為 `DSSI2026-group-2/`；研究工作包根目錄為其下 `econ-5166-student-kit/`，含 `AGENTS.md` 與 `templates/`。依學生 Unit 0.3 指示維持現有結構；下列研究路徑均相對於工作包根目錄。 |
-| Last push verification | 2026-11-30本機main及cached origin/main皆`14578ccccef16bb04698bb5cd3daa71128d94ed8`；實際核對該提交含4.6／4.7共104新增成果及PROJECT。快取不證明即時遠端推送；本次5.1待學生提交，Codex無Git寫入。 |
+| Last push verification | 2026-11-30本機main與cached origin/main皆`c0a59f45f34db5063d17086596824d15761fbcee`；該本機提交123檔含5.1／5.1A已唯讀核對，不能證明即時remote push。Unit5.2／5.3／5.3A待學生提交，Codex無Git寫入。 |
 
 ## Research Question
 
@@ -147,6 +147,9 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | Unit 4.7 Final Cluster Selection & Delivery | 詹明翰（DA）選模判斷／解讀／Findings | 謝子詮（DE）固定契約／ID／資料完整性 | 曾翊涵（PM）範圍／規範／交付審查 | [Notebook](finding/taipei_final_cluster_selection_delivery.ipynb)、[Final Review](finding/assets/taipei_final_cluster_selection_delivery/chapter4_final_review.md)、[完整報告](report/taipei-final-cluster-selection-delivery-completion.md) | 預定責任、三位共同作者；Codex協助證據整合／繪圖／交付及核驗，人工工作與審查待據實登錄。 |
 | Unit 5.1 External Comparison Design & Cluster Explainability | 詹明翰（DA）形成解釋／研究假說／方法規劃 | 謝子詮（DE）固定契約／ID／來源metadata | 曾翊涵（PM）範圍／規範／人工審查 | [Notebook](finding/taipei_external_comparison_design_explainability.ipynb)、[完成報告](report/taipei-external-comparison-design-explainability-completion.md) | 預定分工、三共同作者保留；本次Codex協助編寫／運算／繪圖／驗證；成員實際工作與5.1驗收待確認。 |
 | Unit 5.1A Probabilistic Clustering & Soft Membership | 詹明翰（DA）GMM／EM／研究解讀 | 謝子詮（DE）矩陣／參數／固定地理 | 曾翊涵（PM）範圍／規範／方法審查 | [Notebook](finding/taipei_gmm_probabilistic_clustering.ipynb)、[報告](report/taipei-gmm-probabilistic-clustering-completion.md) | 預定責任及三共同作者保留；Codex實際協助擬合／統計／圖表／驗證；本單元人工工作與驗收待確認。 |
+| Unit 5.2 Population & Road Network Comparison | 詹明翰（DA）方法／效果量／研究解讀 | 謝子詮（DE）來源／分母／ID／驗證 | 曾翊涵（PM）假說／規範／範圍審查 | [Notebook](finding/taipei_population_road_network_comparison.ipynb)、[報告](report/taipei-population-road-network-comparison-completion.md) | 預定責任及三共同作者；Codex協助程式／統計／圖表／驗證；人工實際工作與5.2驗收待確認。 |
+| Unit 5.3 Land Use & Transportation Facilities Comparison | 詹明翰（DA）：品質／辨識界限／效果量／解讀 | 謝子詮（DE）：原分母／ID／來源時間／獨立驗證 | 曾翊涵（PM）：規範／假說／範圍審查 | [Notebook](finding/taipei_land_use_transportation_facilities_comparison.ipynb)、[報告](report/taipei-land-use-transportation-facilities-comparison-completion.md) | 預定責任及三共同作者保持；Codex協助技術，個別人工工作及5.3驗收待據實確認。 |
+| Unit 5.3A Land Use Data Audit & Enhancement Feasibility | 詹明翰（DA）：測量／界限／決策審查 | 謝子詮（DE）：來源／幾何／面積／驗證 | 曾翊涵（PM）：範圍／資料權利／共同審查 | [Notebook](finding/taipei_land_use_data_enhancement_feasibility.ipynb)、[報告](report/taipei-land-use-data-enhancement-feasibility-completion.md) | 預定責任與三共同作者保留；Codex實際協助技術，個別人工貢獻及驗收待確認。 |
 
 ## Student Preferences
 
@@ -171,8 +174,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Unit5.1A GMM本地技術完成、待Final Review。Framework2.1；GMM最低BIC為Diagonal K3，另diagK4補充。168fit／1600EM起點，soft／hard／entropy／穩定與敏感度完整；推薦OptionC僅不確定性診斷。原KMeans主模型與Finding01–03不變。 |
-| Assignment constraints | 本次只授權GMM有限K1–5／四covariance及限定擾動。正式KMeans refit=0；無B/C外部數值分析／GMM年度／TrackB／Chapter6–7。GMM採用、Finding04、5.1詳細統計方法待審查，5.2授權False；保留Ward／原年度／ModeA/B及固定ZIP授權限制。 |
+| Current task / target variables | Unit5.8本地技術完成：明示採F+方向、05/06原模型限定採用；S0 Pooled456×829／Annual912×829、完整變數與分母／方法稽核；STOP人工審查，不自動執行6.1。 |
+| Assignment constraints | 原M03/M04與名稱僅在分群子研究保留；原B2/C4及01–04不改。F+方向核准，完整Revision3.0方法、題目、H6、Chapter5最終人工驗收及Unit6.1/Chapter6執行未核准；實質變數新增/刪除0，真實研究fit0，無新分群／GIS／套件／Git寫入。 |
 
 ### Known Data Issues and Verification Status
 
@@ -235,7 +238,7 @@ PROJECT.md承接研究方向及單元狀態，不另建ROADMAP.md。Chapter0–2
 | Chapter 4 / Unit 4.5 Preprocessing & Spatial Specification Sensitivity | 學生於4.6接受附限制技術結果與歷史更正 | 81比較與Ward scope notice保留；受影響Ward_sub摘要持續停用，非全組／教授驗收。 |
 | Chapter 4 / Unit 4.6 Cross-year Temporal Stability | 學生於4.7接受有限年度成員穩健性的技術結果 | 原3模型、455共同里及125／191／166轉組結果保留，不回改原2024優先模型。 |
 | Chapter 4 / Unit 4.7 Final Cluster Selection & Delivery | 本地技術完成，學生於5.1接受附限制技術與最終建議 | 原4.7資產／pending紀錄保留；新5.1核准附錄使模型、名稱、Finding02／03決策生效。4.6／4.7本機14578cc已核對，遠端待核對。 |
-| Chapter 5 Cluster-based External Comparison | TrackA框架已核准；5.1學生接受技術，5.1A技術完成，外部比較尚未執行 | 新Framework2.1加入GMM／Soft；推薦先作不確定性診斷，GMM角色及詳細方法待學生審查，5.2–5.6未授權。 |
+| Chapter 5 Cluster-based External Comparison | TrackA；5.2技術接受、5.3本地技術完成待審查 | 五核心及十補充完整外部描述；分區差方向未辨識、設施來源限制保留。Finding05候選；5.4未授權、5.5完整敏感度未執行。 |
 | Chapter 6 Direct Association Analysis | Track B 規劃；尚未執行 | RQ7 暫定，直接關聯比例及負擔；正式方法由 6.1 決定。 |
 | Chapter 7 Integrated Research Findings | 跨 Track 整合規劃；尚未執行 | 7.1 Cross-track Evidence Integration，7.2 Integrated Findings & Implications。 |
 | Chapter 8 Prediction | 暫緩 | 保留歷史選用規劃，須另行確認目標、時點與防洩漏設計。 |
@@ -870,6 +873,32 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 - 406固定必要來源與775既有檔案（PROJECT授權更新除外）SHA一致；包含尚未提交的5.1全部51成果。[新版5.2交接](finding/assets/taipei_gmm_probabilistic_clustering/unit52_handoff_after_gmm.json)另存不改舊handoff。GMM／Finding04／統計方法待學生審查，5.2授權False；無GMM年度、TrackB／Chapter6–7。FullModeB／跨機器未驗證，原ZIP固定hash與來源授權依賴不省略。
 - Git起始main、HEAD／cached origin/main=`14578ccccef16bb04698bb5cd3daa71128d94ed8`；1個PROJECT修改＋51個5.1 untracked，stage空。本次5.1A亦待學生自行提交。唯讀ls-remote因GitHub連線失敗無法核對即時remote；無fetch或任何Git寫入。三共同作者／預定DA／DE／PM保留，實際本次Codex協助技術，人工工作及驗收待確認。停止Unit5.1A Final Review。
 
+### Unit5.2 人口與道路外部比較（2026-11-30，Mode A）
+
+- 學生明示接受5.1A，採GMM OptionC只作不確定性診斷、Finding04附限制採用；[新核准](finding/assets/taipei_population_road_network_comparison/unit51a_final_student_approval.json)及[Finding Registry](finding/assets/taipei_population_road_network_comparison/approved_finding_registry.json)使現行狀態生效，舊Pending／False與Soft候選契約保持。GMM MAP／posterior未進任何外部分析或選樣。
+- [正式方法1.0](finding/assets/taipei_population_road_network_comparison/chapter5_external_comparison_protocol_approved_v1_0.json)：H5-1..6非方向性核准，等里固定有限地理母體／逐變數有效N／ddof1／linear quantile／固定15＋5比較／pooledSD之SMD。無iid p值／普通CI／星號／HolmBH執行；空間與測量不確定性保持。原有限單因子敏感度規劃核准，實際執行仍待5.5。
+- [Notebook](finding/taipei_population_road_network_comparison.ipynb)、[報告](report/taipei-population-road-network-comparison-completion.md)。原主A-M03-K3與對照A-M04-K2、中心／labels／先驗／Scaler／名稱不改。五核心population_density／elderly_ratio／children_ratio／osm_road_density／osm_major_road_ratio，各有效456、Missing0；主要道路觀測0為238里，原群100／38／100。
+- 主要群0／1／2人口密度mean23,657.779／24,041.331／33,562.075人/km²；高齡22.248／24.341／24.141%、幼年12.645／11.861／10.986%；道路密度24.545／27.457／26.000km/km²、major6.147／12.960／4.828%。全部15比較保留，最大|SMD|依major／高齡／人口／幼年／道路0.799／0.627／0.561／0.456／0.301。群0／1人口、群1／2高齡差很小；major群0／2中位皆0，分布重疊。
+- M04高原1−低原0：人口+9,951.809人/km²、道路+5.696km/km²，major−4.300pp；分類目的與M03不同，不能以外部差異換模。12區組成與五原尺度Queen I0.396／0.510／0.575／0.578／0.355，active453／isolates3；完整456保留。未控制地理混雜或執行5.5，戶籍非暴露／OSM非交通量／因果。
+- 老師問題可回答至事故內部輪廓及部分非輸入B差異，不能稱三種清楚都市環境自然類型；土地／設施／負擔與完整敏感度未做。Finding05是[待審查候選](finding/assets/taipei_population_road_network_comparison/research_finding_05_candidate.json)，含完整反證、未核准。
+- 480固定來源、846舊檔（PROJECT另授權更新）hash保持；獨立原B1/B3／Final／25群摘要／20對比／稀疏Moran／地理／12人工及12負向案例通過；model fit calls0。正式Notebook乾淨kernel9格／16內嵌圖／0error；Windows Jupyter ACL需沙箱外既有kernel啟動，未裝套件／HTML。
+- [Unit5.3交接](finding/assets/taipei_population_road_network_comparison/unit53_handoff.json)保存固定結果及B2／補充B3 metadata，execution_authorized=False。無B2／補充B3／C／年度外部／GMM外部／TrackB或Chapter6–9分析。保留Ward、年度、固定ZIP與來源授權限制，FullModeB／跨機器未驗證。
+- 起始main、HEAD／cache c0a59f45…、乾淨、stage空；核對5.1／5.1A本機提交，不推定人工貢獻或即時push。三作者與預定DA／DE／PM保留，本單元Codex技術工作據實記錄，個別人工修改／5.2驗收與教授全組仍待確認。Git寫入由學生自行操作，停止Unit5.2。
+
+### Unit5.3 土地分區與交通設施補充比較（2026-11-30，Mode A）
+
+- 學生本次明示[接受5.2技術及限制](finding/assets/taipei_land_use_transportation_facilities_comparison/unit52_student_review.json)、[授權5.3](finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_student_approval.json)。Framework2.1、原Chapter5方法1.0/H5-1..6保持；GMM OptionC僅診斷，Finding01–04原核准保持，05候選補充而非正式採用。歷史Pending及舊handoff不改寫。
+- [Notebook](finding/taipei_land_use_transportation_facilities_comparison.ipynb)、[報告](report/taipei-land-use-transportation-facilities-comparison-completion.md)、[Protocol](finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_analysis_protocol.json)。固定S0 Pooled456里、A-M03-K3與A-M04-K2原指紋/labels/名稱不變；五B2 observed_share及號誌/行穿/註記路寬/MRT500m/MRT入口密度共十補充，嚴格usecols。五核心B沿5.2原結果，不重新分群十五變數。
+- B2已識別類別面積/完整里面積，不重新正規化，不當實際土地活動。辨識覆蓋mean C0/1/2=78.209/74.838/73.625%，不確定聯集21.791/25.162/26.375%；不能把重疊的品質成分相加，不設新覆蓋刪除門檻。住宅觀測mean31.172/26.989/33.211%、商業7.109/10.398/12.707%、工業2.599/0.735/0.156%、教育6.553/6.524/4.730%、公園8.176/4.222/3.400%。
+- 原L=I/A、U=min(1,L+Q/A)逐里核對；同有效L/U集合等里群平均與[差異界限](finding/assets/taipei_land_use_transportation_facilities_comparison/zoning_pairwise_identification_bounds.csv)完整保存。15主比較及5對照分區差界限全部含0，沒有辨識確定方向；不是CI/相等證明/官方真值，不用中點/界限SMD。工作GradeB CRS、105既有工作修復與38敏感包絡、2025-01說明/2026-04-09資源/生效日不同等限制保留。
+- 號誌mean22.278/19.559/24.936位置/km²；行穿mean0.617/0.604/0.674%；路寬mean9.188/9.644/9.087m，三群median皆8m。路寬有效161/130/162（平等/湖山/湖田NA），不插補；其餘九項各456有效，觀測零保留。MRT500m mean50.429/58.180/45.549%、入口密度2.226/3.484/2.341/km²；318零入口里中210仍有鄰近入口覆蓋。
+- 號誌為觀測唯一座標非路口/流量；行穿有效面聯集非行人流量；註記路寬非完整道路/長度加權或速度。號誌檔名20230706/資源2025-07-15、行穿封裝2024-07-12/資源2026-03-19、路寬ZIP2023-12-28/XML2021/metadata2026-06-17語義不同；MRT2026-08-04是晚於事故期的現況補充，非歷史或步行路網/旅次。
+- 完整30主＋10對照SMD均可定義；M03補充最大|SMD|公園0.496、工業0.413、商業0.390，均是方向未辨識的觀測值；設施最大MRT覆蓋0.303。M04高1-低0行穿+0.239pp(SMD0.605)、號誌+7.330/km²(0.430)、路寬反低0.779m(-0.226)，定位不同、同樣本非獨立，不回選模型。
+- 十項原Queen I逐變數有效圖/active mean/row-standardization，通常456/active453、路寬453/active450，三孤立原里保留；無p值/置換/地理控制。H5-1..4加設施/分區支持與反證、H5-5待5.4、H5-6沿5.2；七里九角色不重挑。三卡保留原事故/品質/核心並增十補充。[Finding05補充](finding/assets/taipei_land_use_transportation_facilities_comparison/finding_05_evidence_extension.json)仍候選；重疊、來源時間/涵蓋及5.5未做，不強制住宅/商業/交通型故事。
+- 545固定來源與910前序檔（PROJECT唯一授權修改除外）hash保持，包含5.2原64未追蹤；Chapter2五輸出validator通過。獨立原B2/B3/50群摘要/40效果/25群界限/20差界限/sparse Moran/九案例與14人工、12負向測試通過；18圖，乾淨DSSI kernel10格/18PNG/0error，model fit0。不裝套件/HTML，不做新GIS/Scaler/分群擬合。
+- [5.4交接](finding/assets/taipei_land_use_transportation_facilities_comparison/unit54_handoff.json)保存15外部及反證/方法/模型、C原Registry/schema metadata及四主負擔指標，未讀C值做研究或計算群差。unit54 authorization=False；5.5有限敏感度/5.6整合/Chapter6需另行授權。FullModeB/跨機器未驗證，原ZIP固定hash、來源授權、Ward及年度限制保留。
+- Git起始及結束main、HEAD/cache c0a59f45f34db5063d17086596824d15761fbcee，stage空；起始PROJECT修改與5.2原64未追蹤，5.2/5.3待學生自行stage/commit/push，Codex無fetch或Git寫入，遠端未即時驗證。三共同作者及DA/DE/PM預定責任保持，Codex技術工作與人工貢獻分開，5.3人工/教師全組驗收待確認。停止Unit5.3。
+
 ## Historical Research Context
 
 以下保留原夜間事故研究問題與當時的工作焦點原文，**僅為歷史研究階段**；其中「目前」「下一步」「必要範圍」指原記錄時間，不是新案的工作指令。原 Team／AI Agent Context 中的「本次對話」亦指當時紀錄，不用來推定本次學生身分、模型或貢獻歸屬。
@@ -1001,6 +1030,20 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 | Unit5.1 逐里分群形成解釋 | fixed_model_assignment_explanations | [village_assignment_explanations.csv.gz](finding/assets/taipei_external_comparison_design_explainability/village_assignment_explanations.csv.gz) | [schema](finding/assets/taipei_external_comparison_design_explainability/village_assignment_explanation_schema.json)、[獨立驗證](finding/assets/taipei_external_comparison_design_explainability/unit51_reproducibility.json) | [Notebook](finding/taipei_external_comparison_design_explainability.ipynb) | 2026-11-30：456列、76欄、village_id唯一，3中心距離與8有符號貢獻核對；原標籤完全重現、0fit、無B/C數值 | `532c04278cf9fc71c00720f5f3f789aaee820141221fc4f7708771d2a2f0c27e` |
 | Unit5.1A GMM後驗歸屬 | conditional_gaussian_responsibilities | [gmm_posterior_memberships.csv.gz](finding/assets/taipei_gmm_probabilistic_clustering/gmm_posterior_memberships.csv.gz) | [schema](finding/assets/taipei_gmm_probabilistic_clustering/gmm_membership_schema.json)、[驗證](finding/assets/taipei_gmm_probabilistic_clustering/unit51a_reproducibility.json) | [Notebook](finding/taipei_gmm_probabilistic_clustering.ipynb) | 2026-11-30：27360列，主鍵model_id＋village_id＋original_component_id、row sum／MAP／entropy核對；固定456里／20規格，K1NA；非真實標籤機率／事故比例，GMM待採用 | `20accff4248ef1e1bb91c39ccc2ec707607a2e04d933f232521124e8a3dd899f` |
 | Unit5.1A GMM分類不確定性 | model_conditional_entropy_probability_margin | [gmm_classification_uncertainty.csv](finding/assets/taipei_gmm_probabilistic_clustering/gmm_classification_uncertainty.csv) | [schema](finding/assets/taipei_gmm_probabilistic_clustering/gmm_membership_schema.json)、[驗證](finding/assets/taipei_gmm_probabilistic_clustering/unit51a_reproducibility.json) | [Notebook](finding/taipei_gmm_probabilistic_clustering.ipynb) | 2026-11-30：9120列，主鍵model_id＋village_id、row sum／MAP／entropy核對；固定456里／20規格，K1NA；非真實標籤機率／事故比例，GMM待採用 | `a26a9c379e154704865fb75b93c9b9f9631ffbcd76eaf6166f513554347733a8` |
+| Unit5.2 五核心外部比較 | fixed_finite_village_external_comparison | [unit52_analytical_dataset.csv](finding/assets/taipei_population_road_network_comparison/unit52_analytical_dataset.csv) | [schema](finding/assets/taipei_population_road_network_comparison/unit52_analytical_dataset_schema.json)、[獨立驗證](finding/assets/taipei_population_road_network_comparison/unit52_reproducibility.json) | [Notebook](finding/taipei_population_road_network_comparison.ipynb) | 2026-11-30：456里一對一／五欄逐變數資格／原KM labels／分母及原B1/B3公式／15＋5效果／Moran核對，無GMM外部或fit | `d4415c276a62b91a6ae3dfd9a10deeb485d95e05221295d00ef2b641382d6cac` |
+
+### Unit5.3 新增交付索引
+
+| Artifact | Role | File | Schema / validation | Notebook / report | Status / limitation | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Unit5.3 補充外部分析骨架 | supplementary_external_observed | [456里CSV](finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_analytical_dataset.csv) | [schema](finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_analytical_dataset_schema.json)、[Registry](finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_variable_registry.json) | [Notebook](finding/taipei_land_use_transportation_facilities_comparison.ipynb) | 2026-11-30：十補充、原labels/必要品質/原L-U，不含GMM/C；逐變數資格、零/NA保留 | `adcde19827b59e5e48d0ceb2cba7e379c2eebf2d745e43d7649f514e1f832f73` |
+| Unit5.3 統計/辨識/地圖交付 | descriptive_supplementary_evidence | [資產manifest](finding/assets/taipei_land_use_transportation_facilities_comparison/delivery_manifest.json) | [獨立驗證](finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_reproducibility.json)、[方法](finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_analysis_protocol.json) | [報告](report/taipei-land-use-transportation-facilities-comparison-completion.md) | 2026-11-30：30＋10效果、25群平均/20差異界限、18圖、15外部卡及5.4 metadata交接；Finding05候選、5.4未授權 | 逐檔bytes/SHA見manifest；自排除 |
+| Unit5.3A `village_uncertainty_audit.csv` | isolated_feasibility_diagnostic | [CSV](finding/assets/taipei_land_use_data_enhancement_feasibility/village_uncertainty_audit.csv) | [正式Notebook](finding/taipei_land_use_data_enhancement_feasibility.ipynb)；[schema](finding/assets/taipei_land_use_data_enhancement_feasibility/audit_artifact_schema.json) | [原資料稽核](data/code/unit53a_land_use_audit_support.py)／[有限pilot](data/code/unit53a_land_use_candidate_pilot.py)／[界限helper](finding/taipei_land_use_data_enhancement_feasibility_support.py) | 2026-12-01：456列×160欄、882,919bytes；本地43獨立/24人工/12拒絕核對；隔離可行性資料，非正式新B2，C向量Blocked、人工待審查 | `487a175d46b6a357de9ba410db4871999885bc8e88e736dbb295cbf329841678` |
+| Unit5.3A `limited_pilot_village_results.csv` | isolated_feasibility_diagnostic | [CSV](finding/assets/taipei_land_use_data_enhancement_feasibility/limited_pilot_village_results.csv) | [正式Notebook](finding/taipei_land_use_data_enhancement_feasibility.ipynb)；[schema](finding/assets/taipei_land_use_data_enhancement_feasibility/audit_artifact_schema.json) | [原資料稽核](data/code/unit53a_land_use_audit_support.py)／[有限pilot](data/code/unit53a_land_use_candidate_pilot.py)／[界限helper](finding/taipei_land_use_data_enhancement_feasibility_support.py) | 2026-12-01：456列×24欄、100,466bytes；本地43獨立/24人工/12拒絕核對；隔離可行性資料，非正式新B2，C向量Blocked、人工待審查 | `4c0e2681187b0692555f6afe270f2dbfaa5d843cd0d4d6552142237c144d35e7` |
+| Unit5.3A `candidate_classification_dictionary.csv` | isolated_feasibility_diagnostic | [CSV](finding/assets/taipei_land_use_data_enhancement_feasibility/candidate_classification_dictionary.csv) | [正式Notebook](finding/taipei_land_use_data_enhancement_feasibility.ipynb)；[schema](finding/assets/taipei_land_use_data_enhancement_feasibility/audit_artifact_schema.json) | [原資料稽核](data/code/unit53a_land_use_audit_support.py)／[有限pilot](data/code/unit53a_land_use_candidate_pilot.py)／[界限helper](finding/taipei_land_use_data_enhancement_feasibility_support.py) | 2026-12-01：296列×14欄、80,330bytes；本地43獨立/24人工/12拒絕核對；隔離可行性資料，非正式新B2，C向量Blocked、人工待審查 | `81340ca8670bd3de85bba15a9d24f5e1abf8215fe4ef1d8afa02ab40672d5c24` |
+| Unit5.3A `feature_specific_uncertainty_and_bounds.csv` | isolated_feasibility_diagnostic | [CSV](finding/assets/taipei_land_use_data_enhancement_feasibility/feature_specific_uncertainty_and_bounds.csv) | [正式Notebook](finding/taipei_land_use_data_enhancement_feasibility.ipynb)；[schema](finding/assets/taipei_land_use_data_enhancement_feasibility/audit_artifact_schema.json) | [原資料稽核](data/code/unit53a_land_use_audit_support.py)／[有限pilot](data/code/unit53a_land_use_candidate_pilot.py)／[界限helper](finding/taipei_land_use_data_enhancement_feasibility_support.py) | 2026-12-01：2280列×12欄、421,096bytes；本地43獨立/24人工/12拒絕核對；隔離可行性資料，非正式新B2，C向量Blocked、人工待審查 | `4112ab6671112ee8ed1c798f0dce5c1fa3591c4341d31c02302cc2c8302b75b1` |
+| Unit5.3A `candidate_identification_bounds.csv` | isolated_feasibility_diagnostic | [CSV](finding/assets/taipei_land_use_data_enhancement_feasibility/candidate_identification_bounds.csv) | [正式Notebook](finding/taipei_land_use_data_enhancement_feasibility.ipynb)；[schema](finding/assets/taipei_land_use_data_enhancement_feasibility/audit_artifact_schema.json) | [原資料稽核](data/code/unit53a_land_use_audit_support.py)／[有限pilot](data/code/unit53a_land_use_candidate_pilot.py)／[界限helper](finding/taipei_land_use_data_enhancement_feasibility_support.py) | 2026-12-01：20列×17欄、5,504bytes；本地43獨立/24人工/12拒絕核對；隔離可行性資料，非正式新B2，C向量Blocked、人工待審查 | `aa82327f78ecbd997c85c9c7730ffd7fe1638db40714024318c61ba98f9bc464` |
+| Unit5.3A `identification_improvement_scenarios.csv` | hypothetical_scenario_not_observed | [CSV](finding/assets/taipei_land_use_data_enhancement_feasibility/identification_improvement_scenarios.csv) | [正式Notebook](finding/taipei_land_use_data_enhancement_feasibility.ipynb)；[schema](finding/assets/taipei_land_use_data_enhancement_feasibility/audit_artifact_schema.json) | [原資料稽核](data/code/unit53a_land_use_audit_support.py)／[有限pilot](data/code/unit53a_land_use_candidate_pilot.py)／[界限helper](finding/taipei_land_use_data_enhancement_feasibility_support.py) | 2026-12-01：120列×13欄、19,751bytes；本地43獨立/24人工/12拒絕核對；隔離可行性資料，非正式新B2，C向量Blocked、人工待審查 | `fa1e9cecf7ffa6dbc662d465907e50e18a3c4b263fa7af7a4d7b4dd079068502` |
 
 ## Key Contributions
 
@@ -1050,5 +1093,122 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 | 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.5](finding/taipei_preprocessing_spatial_sensitivity.ipynb)固定K敏感度、矩陣、地圖、歷史對齊補充及獨立驗證。[完成報告](report/taipei-preprocessing-spatial-sensitivity-completion.md)。成員人工貢獻／審查待據實確認。 | `0bf430a23c8275a091fe1660a8d941bf660045af`（本機成果已核對；即時遠端、人工貢獻及審查待確認） |
 | 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.6](finding/taipei_cross_year_temporal_stability.ipynb)固定年度指派、轉移／輪廓／距離、門檻與S1、19圖及獨立驗證。[完成報告](report/taipei-cross-year-temporal-stability-completion.md)。人工實際工作與審查待確認。 | `14578ccccef16bb04698bb5cd3daa71128d94ed8`（本機提交內容已核對，遠端待核對；人工歸屬待確認） |
 | 待人工驗收後記錄 | 2026-11-30 Codex協助[Unit4.7](finding/taipei_final_cluster_selection_delivery.ipynb)證據整合、待核准模型／標籤／Findings、Chapter5規劃與獨立驗證、PROJECT紀錄。[報告](report/taipei-final-cluster-selection-delivery-completion.md)。成員人工實際工作與審查待確認。 | `14578ccccef16bb04698bb5cd3daa71128d94ed8`（本機提交內容已核對，遠端待核對；人工歸屬待確認） |
-| 待人工驗收後據實登錄（DA／DE／PM為預定職務） | 2026-11-30 Codex協助[Unit5.1](finding/taipei_external_comparison_design_explainability.ipynb)最終核准登錄、Finding02／03正式交付、456里距離／有符號解釋、代表／邊界案例、圖表、外部方法規劃及獨立驗證。[報告](report/taipei-external-comparison-design-explainability-completion.md)。實際成員修改與本單元人工驗收待確認。 | 待提交（貢獻紀錄未完成） |
-| 待人工驗收後據實登錄 | 2026-11-30 Codex協助[Unit5.1A](finding/taipei_gmm_probabilistic_clustering.ipynb)Framework2.1／GMM有限擬合／HardSoft／案例／穩定／敏感度／地圖／獨立驗證及方法交接。[報告](report/taipei-gmm-probabilistic-clustering-completion.md)。DA／DE／PM為預定職務，成員實際工作與本單元驗收待確認。 | 待提交（貢獻紀錄未完成） |
+| 待人工驗收後據實登錄（DA／DE／PM為預定職務） | 2026-11-30 Codex協助[Unit5.1](finding/taipei_external_comparison_design_explainability.ipynb)最終核准登錄、Finding02／03正式交付、456里距離／有符號解釋、代表／邊界案例、圖表、外部方法規劃及獨立驗證。[報告](report/taipei-external-comparison-design-explainability-completion.md)。實際成員修改與本單元人工驗收待確認。 | `c0a59f45f34db5063d17086596824d15761fbcee`（本機內容核對，遠端與人工歸屬待確認） |
+| 待人工驗收後據實登錄 | 2026-11-30 Codex協助[Unit5.1A](finding/taipei_gmm_probabilistic_clustering.ipynb)Framework2.1／GMM有限擬合／HardSoft／案例／穩定／敏感度／地圖／獨立驗證及方法交接。[報告](report/taipei-gmm-probabilistic-clustering-completion.md)。DA／DE／PM為預定職務，成員實際工作與本單元驗收待確認。 | `c0a59f45f34db5063d17086596824d15761fbcee`（本機內容核對，遠端與人工歸屬待確認） |
+| 待人工驗收後據實登錄 | 2026-11-30 Codex協助[Unit5.2](finding/taipei_population_road_network_comparison.ipynb)核准版本解析、五核心B資料／完整描述與效果量／分布地圖／假說／獨立驗證及PROJECT交接。[報告](report/taipei-population-road-network-comparison-completion.md)。成員實際人工工作與驗收待確認。 | 待提交（貢獻紀錄未完成） |
+| 待人工驗收後據實登錄 | 2026-11-30 Codex協助[Unit5.3](finding/taipei_land_use_transportation_facilities_comparison.ipynb)十補充品質/描述/原辨識界限/40效果/地圖/15外部卡/假說/獨立驗證及5.4 metadata交接。[報告](report/taipei-land-use-transportation-facilities-comparison-completion.md)。三作者保留，成員人工工作及5.3驗收待確認，不以職務/Git作者推定。 | 待提交（貢獻紀錄未完成） |
+| 待確認（Codex協助技術，個別人工貢獻待確認） | [Unit5.3A稽核/有限GIS/來源與研究決策](report/taipei-land-use-data-enhancement-feasibility-completion.md) | 待提交（貢獻紀錄未完成） |
+
+### Unit 5.3A Land Use Data Audit & Enhancement Feasibility — 2026-12-01
+
+學生接受Unit5.3技術並授權本次稽核、免費合法候選及有限GIS；5.4暫緩。原面積加權65.137772%、等里75.594688%、Q93.622542km²。互斥未分類47.925497、未涵蓋24.868475、敏感20.825424km²，其他混合/微殘差另列。原296為複合鍵，無已確認大面積字典五類增益。
+
+主計既有Unit1.4官方包重用，GradeB三面控制；公園第4次通盤檢討新取得，XML3826。主計/公園Q聯集78.767329km²為Tier2，不可算原五類辨識增益。36里條件主計增益0.315029km²；420里保持原資訊，20界限仍含0。候選檔只在ignoredtemp，無正式新B2/actualuse資料。
+
+國土利用官方分類與取得管道核對；114批次僅臺北部分、456里逐片年未知。免費圖台不代表自由向量；學術WFS/API需申請、SHP付費，未申請或購買。八actual_use_*候選、固定J=9混合度契約，完整性/年份/研究與散布權利待確認；C向量GIS Blocked。
+
+建議目前維持A正式基準、Pending取得/年份/權利必要資訊；B/C/B+C均未正式採用。四權重均不補償缺資料條件，NA不補3、不排名不完整分數。新增資料品質不保證增加群差；不是找漂亮結果。
+
+609必要expected與975前序檔保持，PROJECT唯一授權更新。原模型/名稱/Findings01–04/候選05、GMM OptionC、來源ZIP授權、ModeA/B、Ward/年度限制保持。Notebook乾淨執行/18圖/獨立集合與數值/24人工/12拒絕案例；局部原GIS重建非FullModeB/跨機器。main/HEAD/cache c0a59f45...、stage空；5.2/5.3/5.3A待學生自行提交。個別人工貢獻/教授全組驗收未確認。停止5.3A，5.3B/5.3C/5.4/Chapter6=False；僅決策交接，沒有正式後續執行計畫。
+
+### Chapter 5 Overnight Batch — Units5.4/5.5/5.6 Final Review, 2026-12-01
+
+學生明示授權依序執行5.4→技術Gate54→5.5→技術Gate55→5.6→Gate56→FinalReview→STOP，單元間無需人工再核准；這不等於最終研究或教師／全組驗收已完成。已接受5.3A技術及限制，原B2保留；敏感幾何與國家公園變數僅未來候選，未新取土地來源、申請、付款或啟動5.3B/5.3C。
+
+5.4四C及完整12＋4比較：兩年44,212件、受傷觀測58,663人次、有效受傷事故44,211件。原群1等里事故／受傷／年化面積密度mean最高；但群總事故/(2×群總面積)群0=99.823高於群1=93.802，須分開estimand。每事故受傷差較弱，A/C同事故來源，均非暴露校正風險，死亡口徑分開。
+
+5.5原76比較全部重算一致；34事前規格展開118case，2,652行含262未定義結果附原因。可靠性、T5/T10、12區LODO、區內每群有效N≥5、原S1 labels與量測分解、R20、P1/P99、原B2覆蓋與界限、路寬品質及三原權重完整。區內N支持與零變異SMD可定義分開；全市方向多保持，但區內異質不能視為空間混雜已控制。R20明確True10排除，Unknown418保留。
+
+5.6原A8 raw／smoothed／事故分母加權、中心／距離／margin及分類可靠性保持；三主群與兩對照卡、全部19變數／76比較、七里九角色、原H5-1–6與教師五層回答整合。原B2全部20差界限含0；5.3A 36里0.315029km²不是全市增益上界。MRT2026、來源年份、GMM OptionC及RouteB年度限制保留，不將B-M04年度結果移植M03。
+
+Findings01–04原核准文字／限制保留，05環境與06負擔為附限制最終候選，approved=False。Chapter5最終人工驗收Pending；Chapter6保留原五核心，12問題與方法候選僅設計交接，design／execution／fitting／inference均False。未計相關係數、迴歸或推論。
+
+| Unit | Primary Owner（預定） | Collaborator（預定） | Reviewer（預定） | Actual Contribution／驗收 |
+| --- | --- | --- | --- | --- |
+| 5.4 Accident Burden | 詹明翰 DA | 謝子詮 DE | 曾翊涵 PM | Codex協助程式／統計／圖／驗證；個別人工工作及教授全組驗收未確認 |
+| 5.5 External Robustness | 詹明翰 DA | 謝子詮 DE | 曾翊涵 PM | 同上；不以職務或Git作者推定人工完成 |
+| 5.6 External Profiles & Findings | 詹明翰 DA | 謝子詮 DE | 曾翊涵 PM | 同上；Findings05/06及最終研究決策待學生 |
+
+| Artifact | Current delivery |
+| --- | --- |
+| 5.4 Notebook / report | [Notebook](finding/taipei_accident_burden_comparison.ipynb)；[完成報告](report/taipei-accident-burden-comparison-completion.md)；[manifest](finding/assets/taipei_accident_burden_comparison/delivery_manifest.json) |
+| 5.5 Notebook / report | [Notebook](finding/taipei_external_comparison_robustness.ipynb)；[完成報告](report/taipei-external-comparison-robustness-completion.md)；[manifest](finding/assets/taipei_external_comparison_robustness/delivery_manifest.json) |
+| 5.6 Notebook / report | [Notebook](finding/taipei_external_profiles_research_findings.ipynb)；[完成報告](report/taipei-external-profiles-research-findings-completion.md)；[manifest](finding/assets/taipei_external_profiles_research_findings/delivery_manifest.json) |
+| Chapter5 Final Review | [總報告與14表／28問](report/taipei-chapter5-overnight-completion.md)；[主checkpoint／log／方法](finding/assets/taipei_chapter5_overnight_execution/overnight_checkpoint_manifest.json) |
+| Finding05 / Finding06 | [05最終候選](finding/assets/taipei_external_profiles_research_findings/research_finding_05_final_candidate.json)；[06最終候選](finding/assets/taipei_external_profiles_research_findings/research_finding_06_final_candidate.json) |
+| Chapter6 design only | [待核准交接](finding/assets/taipei_external_profiles_research_findings/chapter6_research_design_handoff.json)；無Chapter6實際分析 |
+
+15/22/25項技術閘門、三Notebook乾淨DSSI kernel、獨立數值／整合核對與24人工情境通過；fit0，無套件安裝／環境改動／HTML。689歷史expected與1,056起始前序檔保護，並逐單元凍結新成果。ModeA與原固定ZIP／來源授權依賴保留，FullModeB／跨機器未驗證。Git main、HEAD/cached origin仍c0a59f45f34db5063d17086596824d15761fbcee、stage空；原5.2/5.3/5.3A及本次成果皆待學生自行VS Code檢閱提交，未fetch或確認即時push。停止FinalReview，不自動開始Chapter6–9。
+
+
+
+## Unit 5.7 — Clustering Design Reassessment（2026-12-01現行交接）
+
+學生本次接受5.4–5.6技術成果作固定輸入，未代表Chapter5最終人工驗收。Phase1概念／預算與Phase2確切規格在fit前分階段凍結；只新增U57-T5/T24/C4/TC20×K2/3/4候選，12主＋12alpha0＋360subsample＋12年2024訓練=396fit、7920初始化。原五Chapter4模型、labels/名稱、中心、Scaler/先驗/權重不改；不重擬合原模型、原GIS或前序Chapter5。
+
+原S0 44,212筆與共同碰撞/聯合44,197核對。新T5晨間06–09不覆寫原A1 07–09，碰撞未知不放Other；全分布和條件比例、分母、零/NA及T24/TC20稀疏保持。逐筆中介只存ignored `data/temp/unit57`，來源/hash與storage migration可供本機追溯，不公開複製原事故。
+
+全部12主要模型完整輪廓、原生與共同空間、資訊損失、事件擾動/子樣本/年度/alpha0/N≥10/20，以及原M03/M04交叉保留。共同456里27模型（含12raw/兩歷史/K1解析）×9尺度243列；K2對M04、K3對M03，K4異K參考不宣稱優越。短名單事前規則各K2才讀B5＋C4，36新＋36歷史參考比較，沒有B2/額外B3或B↔事故相關迴歸。
+
+研究建議為OptionF：分群降為次要描述工具，C4/T5可供解釋分布；正式狀態仍A保持。C4/T5較清楚但全部年度ARI約0.014–0.160、alpha0/10 ARI約0.019–0.536；時間/碰撞同K交叉ARI近0，單面向失去路口/另一面向資訊。E可提供互補但非預設勝者。原側撞/深夜里Pearson−0.210；原群0 joint側撞且深夜1.7475%接近邊際乘積1.7523%，不能以名稱解釋統一機制。沒有出行目的、交通暴露或因果證據。
+
+正式交付：[分析Notebook](finding/taipei_clustering_design_reassessment.ipynb)、[Completion Report](report/taipei-clustering-design-reassessment-completion.md)、[完整成果與manifest](finding/assets/taipei_clustering_design_reassessment/delivery_manifest.json)、[人工決策交接](finding/assets/taipei_clustering_design_reassessment/unit57_student_decision_handoff.json)。分析33章/36 code cells/24內嵌PNG/0error；處理與兩資料文件亦乾淨執行，review fit0。獨立44項/24人工情境/15負向通過。Windows既有DSSI ACL流程執行kernel，沒有改ACL/環境/安裝套件/新資料或GIS；FullModeB/跨機器未驗證，原固定ZIP與權利依賴保持。
+
+新主/對照模型、架構、改題目、Findings05/06及Chapter5最終人工驗收均待共同決策；原Findings01–04核准範圍/GMM OptionC保持。Chapter6只列設計問題，所有設計/方法/執行核准False。無5.3B/5.3C、TrackB實際分析、Chapter6–9、Git stage/commit/push/fetch/pull/reset/clean/分支操作。main/HEAD/cached origin仍c0a59f45f34db5063d17086596824d15761fbcee、stage空；即時遠端未驗證，學生自行檢閱提交。
+
+### Unit5.7 Data Artifacts（沿原七欄；一資料檔一列）
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Unit5.7 unit57_village_feature_counts | analysis：候選特徵／日曆診斷，不是正式主模型或train/test副本 | [unit57_village_feature_counts.csv](data/processed/unit57_village_feature_counts.csv) | [獨立文件](data/processed/unit57_village_feature_counts_documentation.ipynb) | [處理Notebook](data/code/prepare_unit57_candidate_features.ipynb)／[feature helper](data/code/unit57_feature_preparation.py)／[calendar helper](data/code/unit57_calendar_summary.py) | 1368里期唯一鍵、完整分母/零NA、乾淨kernel及獨立核對；原source-row/來源限制保持 | `f6d03c19cd1379e81eb6365d003c50fa5ec875c44d251137b5a727480e6b538a` |
+| Unit5.7 unit57_calendar_observation_summary | analysis：候選特徵／日曆診斷，不是正式主模型或train/test副本 | [unit57_calendar_observation_summary.csv](data/processed/unit57_calendar_observation_summary.csv) | [獨立文件](data/processed/unit57_calendar_observation_summary_documentation.ipynb) | [處理Notebook](data/code/prepare_unit57_candidate_features.ipynb)／[feature helper](data/code/unit57_feature_preparation.py)／[calendar helper](data/code/unit57_calendar_summary.py) | 1368里期唯一鍵、完整分母/零NA、乾淨kernel及獨立核對；原source-row/來源限制保持 | `5e87045f049212f0394a76674ac3d098f6299bfbf2973765f26bb4091c79d95f` |
+
+### Unit5.7責任與實際貢獻（待人工確認）
+
+| Unit | Primary Owner | Collaborator | Reviewer | Deliverables | Actual Contribution |
+| --- | --- | --- | --- | --- | --- |
+| Unit5.7 | DA詹明翰：預定研究分析／模型與解釋 | DE謝子詮：預定來源／分母／特徵工程與重現 | PM曾翊涵：預定範圍／文件／交付協調 | 分析Notebook、處理及資料文件、24圖、完整模型/資訊/反證、報告與人工交接 | Codex本輪協助程式／數值／圖／核對；三共同作者保持；個別學生人工工作與教師全組驗收未確認，不能由職務或Git作者推定。 |
+
+本次已授權工作完成即STOP，等待學生與ChatGPT審查實際證據，再決定是否調整研究架構。原歷史段落及所有先前未提交內容保持；只有首組現行task/constraints兩列更新，另追加本節。
+
+
+## Unit5.8 — F+方向轉換與分析前稽核（2026-12-01）
+
+本節為最新方向登錄；原D原版／Revision2.1／原題目、舊RQ及所有歷史Pending完整保留。學生接受U57技術成果，明示採F+：TrackB連續事故與環境的直接關聯為主要方向、TrackA分類為次要描述。原M03/M04及名稱只在分類子研究保留主／對照，五原模型／GMM OptionC／U57不變。完整Rev3.0方法契約及正式題目仍未核准。
+
+Findings01–04原核准範圍保持；[05](finding/assets/taipei_research_framework_transition_pre_association_audit/research_finding_05_approved.json)／[06](finding/assets/taipei_research_framework_transition_pre_association_audit/research_finding_06_approved.json)依本次明示有條件學生採用，只限原模型／原樣本與來源；06獨立保留。舊Pending不覆寫。U57方法論Finding未編號、未核准。四[勘誤](finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_completion_report_errata.md)由固定456里另一式SS核對，只修敘述引用，不改原報告或結論。
+
+完整1357來源－欄位條目：原494欄union與U57／日曆等339欄union實體整合為833唯一欄（兩表各829欄）；原事件補充、joint conditional、labels／GMM等精確SHA參照保留。既有變數刪除0、實質新增0、技術新增欄0；模型納入尚未核准。原B2、C4、時間定義與NA/0均保持。Pooled456里、Annual912里年；2025零事故里保留；B1真年度12／24月、B2/B3固定重複、MRT2026晚於期。S0–S3/R20/低N/覆蓋／歷史面積規格參照保留；U57完整joint只有S0，未宣稱其他規格齊備。
+
+事故44212、受傷觀測和58663、受傷有效分母44211；各自T/N、人口person-month、道路L/A及majorL/L、固定EPSG3826面積、九組閉合／joint邊際、年度聚合、共享分母與offset資格均核對。未知不補0、不正規化B2、不採5.3A條件pilot。未取得流量/VKT／人流／活動人口等暴露與同期actual-use；不下載／申請／付款。
+
+現有statsmodels0.15.0、libpysal4.15.1／esda2.10.0等已盤點；10次獨立人工資料fit與14項API smoke tests，真實研究模型fit及原分群重擬皆0。Fractional／GroupedBinomial／OLS／Poisson／兩種NB可列技術候選；完整組成grouped likelihood／等里權重及模型相容空間HAC待驗證，12區推論、權重／AME／多重比較／樣本契約待6.1決定。H6源自前序探索，非獨立預註冊。沒有B↔A/C相關、散點、VIF或正式迴歸。
+
+[分析Notebook](finding/taipei_research_framework_transition_pre_association_audit.ipynb)、[處理Notebook](data/code/prepare_taipei_association_datasets.ipynb)、兩資料文件皆乾淨既有DSSI kernel執行；31/4/7/6 code cells，18內嵌PNG、0error、review fit0。14新圖＋4舊圖SHA重用，原EDA保持，只補Other原碼與逐區24h兩權重缺口。獨立51項來源／數值及9項最終參照核對、23資料契約與16授權拒絕案例；技術Pass不等於教師／全組或Chapter5最終驗收。
+
+[Revision3.0](finding/assets/taipei_research_framework_transition_pre_association_audit/research_framework_revision_3_0.md)／[Roadmap](finding/assets/taipei_research_framework_transition_pre_association_audit/research_roadmap_revision_3_0.json)保留章0–9與6.1–6.5。舊73%與新版前置68%只是建議工作量權重，不是工時／評分／人工驗收；權重待確認。[完整報告](report/taipei-research-framework-transition-pre-association-audit-completion.md)、[manifest](finding/assets/taipei_research_framework_transition_pre_association_audit/delivery_manifest.json)、[unit61_handoff](finding/assets/taipei_research_framework_transition_pre_association_audit/unit61_handoff.json)。具備另議6.1設計之資料條件，尚未授權；Chapter6設計／推論／執行、Chapter5最終人工驗收、正式題目仍False/Pending。
+
+ModeA本地驗證；FullModeB／跨機器及固定ZIP／授權限制未解除。1815起始前序檔與689歷史expected受保護；PROJECT唯一更新例外，保留既有未提交內容。main/HEAD/cached origin維持c0a59f45f34db5063d17086596824d15761fbcee、stage空，只有PROJECT tracked diff及舊／新untracked；未fetch或任何Git寫入，即時推送未核對。
+
+### Unit5.8 Data Artifacts（七欄；一實際資料檔一列）
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| taipei_association_pooled.csv | analysis preparation | [taipei_association_pooled.csv](data/processed/association/taipei_association_pooled.csv) | [獨立文件](data/processed/association/taipei_association_pooled_documentation.ipynb) | [處理Notebook](data/code/prepare_taipei_association_datasets.ipynb) | saved-file/schema/keys/source值核對；模型未核准 | `83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17` |
+| taipei_association_annual.csv | analysis preparation | [taipei_association_annual.csv](data/processed/association/taipei_association_annual.csv) | [獨立文件](data/processed/association/taipei_association_annual_documentation.ipynb) | [處理Notebook](data/code/prepare_taipei_association_datasets.ipynb) | saved-file/schema/keys/source值核對；模型未核准 | `8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a` |
+| taipei_association_pooled_schema.json | metadata；非模型選擇 | [taipei_association_pooled_schema.json](data/processed/association/taipei_association_pooled_schema.json) | [獨立文件](data/processed/association/taipei_association_pooled_documentation.ipynb) | [處理Notebook](data/code/prepare_taipei_association_datasets.ipynb) | saved-file/schema/keys/source值核對；模型未核准 | `4a4c1e182f5645e53447afe58cf5ab203146dc71d15183aa57c544629e3f6fdb` |
+| taipei_association_annual_schema.json | metadata；非模型選擇 | [taipei_association_annual_schema.json](data/processed/association/taipei_association_annual_schema.json) | [獨立文件](data/processed/association/taipei_association_annual_documentation.ipynb) | [處理Notebook](data/code/prepare_taipei_association_datasets.ipynb) | saved-file/schema/keys/source值核對；模型未核准 | `bee01a3465e18313f7376fdd10104fad4ae341303d5a645844bb5364e5fe4961` |
+| taipei_association_variable_registry.json | metadata；非模型選擇 | [taipei_association_variable_registry.json](data/processed/association/taipei_association_variable_registry.json) | [獨立文件](data/processed/association/taipei_association_pooled_documentation.ipynb) | [處理Notebook](data/code/prepare_taipei_association_datasets.ipynb) | saved-file/schema/keys/source值核對；模型未核准 | `424888ef3036bd6ba5bb0f62983368947fb3b5dcf3d250f21182a6300a7241c2` |
+| taipei_association_data_manifest.json | metadata；非模型選擇 | [taipei_association_data_manifest.json](data/processed/association/taipei_association_data_manifest.json) | [獨立文件](data/processed/association/taipei_association_pooled_documentation.ipynb) | [處理Notebook](data/code/prepare_taipei_association_datasets.ipynb) | saved-file/schema/keys/source值核對；模型未核准 | `fae3e45546e61053c125250fff93c47ba4d8c648abfd33d14c39e37d3749cc15` |
+
+### Unit5.8責任與實際貢獻
+
+| Unit | Primary Owner | Collaborator | Reviewer | Deliverables | Actual Contribution |
+| --- | --- | --- | --- | --- | --- |
+| Unit5.8 | DA詹明翰（預定） | DE謝子詮（預定） | PM曾翊涵（預定） | 新版方向、05/06版本化核准、勘誤、完整清冊、準備資料與文件、可行性、報告交接 | Codex協助程式／稽核／圖與文件；三共同作者保持；個別學生人工完成與教授／全組驗收未確認。 |
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（個別人工工作待確認） | Unit5.8已授權本地技術成果；Codex協助，不能從角色或Git作者推定個別工作 | 待提交；學生自行VS Code檢閱、stage、commit、push |
+
+**STOP：Unit5.8完成；不因Auto Resume自行開始Unit6.1、Chapter6–9或Git寫入。**

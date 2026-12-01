@@ -1,0 +1,11 @@
+{
+  "excluded_count_semantics": "r20_excluded_accident_count equals removed explicit True count; not retained count",
+  "alternative_count_field": "r20_retained_accident_count",
+  "unknown_retained": true,
+  "observed_true_removed": 10,
+  "unknown_retained_count": 418,
+  "original_count": 44212,
+  "retained_count": 44202,
+  "injuries": "saved r20_excluded injury sums/valid denominator; prefix denotes exclusion policy",
+  "density": "retained_count/(2*original_fixed_area)"
+}

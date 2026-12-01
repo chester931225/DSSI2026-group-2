@@ -1,0 +1,30 @@
+{
+  "shortlist_sha256": "2500cd6c620006dec259b48bb4639f6153c9f247551b3fe402905706b578498c",
+  "selected_models": [
+    "U57-T5-K2",
+    "U57-T24-K2",
+    "U57-C4-K2",
+    "U57-TC20-K2"
+  ],
+  "historical_reference_models": [
+    "A-M03-K3",
+    "A-M04-K2"
+  ],
+  "allowed_variables": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio",
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "mean_injuries_per_accident",
+    "mean_annual_observed_accidents_per_fixed_km2"
+  ],
+  "all_fixed_pairs": true,
+  "no_external_selection_or_tuning": true,
+  "source": "data/processed/taipei_final_analytical_pooled.csv",
+  "source_sha256": "ce31390a3af8d941e93b0f150f377f01772b7d748aa75756ef66c8d55a4022e2",
+  "B2_or_additional_B3_read": false,
+  "same_accident_source_not_independent_validation": true
+}

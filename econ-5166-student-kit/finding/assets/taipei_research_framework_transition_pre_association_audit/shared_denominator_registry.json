@@ -1,0 +1,43 @@
+{
+  "groups": [
+    {
+      "variables": "population_density; osm_road_density; observed accident density; facilities area densities",
+      "numerators": "P;L;N;facility count/area",
+      "denominator": "fixed area A (and t for annualized accident density)",
+      "potential_issue": "Common 1/A can induce mathematical association; offset constrains coefficient and does not remove all coupling.",
+      "action": "Audit original counts, area and estimand before model; no observed correlation computed"
+    },
+    {
+      "variables": "elderly_ratio;children_ratio",
+      "numerators": "age-group person-month stocks",
+      "denominator": "total person-month stock",
+      "potential_issue": "Shared population, disjoint age categories and omitted middle-age composition; do not include a full closed set with intercept."
+    },
+    {
+      "variables": "A marginal accident ratios",
+      "numerators": "feature true counts",
+      "denominator": "feature-specific valid N",
+      "potential_issue": "Some share N; overlap and missingness mean not a single composition."
+    },
+    {
+      "variables": "T5;T24;C4;TC20",
+      "numerators": "mutually exclusive category counts",
+      "denominator": "own valid accident N",
+      "potential_issue": "Closure; reference category / reduced dimension required; empirical zeros not structural zeros."
+    },
+    {
+      "variables": "injuries_observed_sum;mean_injuries_per_accident",
+      "numerators": "J",
+      "denominator": "N_valid",
+      "potential_issue": "J=N_valid × mean injury; burden outcomes dependent and share accident source."
+    },
+    {
+      "variables": "osm_major_road_ratio;osm_road_density",
+      "numerators": "Lmajor;L",
+      "denominator": "L;A",
+      "potential_issue": "Nested road numerator and shared L; not interchangeable flow exposure."
+    }
+  ],
+  "actual_correlation_or_VIF": false,
+  "formal_remedy_selected": false
+}

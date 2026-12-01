@@ -1,0 +1,155 @@
+{
+  "problem": "原分區未知面積大；法律規劃與實際利用不同，需按證據選擴充是否值得",
+  "baseline": {
+    "village_n": 456,
+    "district_n": 12,
+    "fixed_area_sum_km2": 268.55008383104825,
+    "fixed_union_area_km2": 268.5500826693036,
+    "village_sum_minus_union_m2": 1.1617446541786194,
+    "recognized_village_sum_km2": 174.927542001432,
+    "recognized_city_union_km2": 174.92754199526007,
+    "unknown_village_sum_km2": 93.62254181186884,
+    "unknown_city_union_km2": 93.62254065638002,
+    "area_weighted_coverage": 0.6513777225684405,
+    "equal_village_coverage": 0.7559468842332506,
+    "R_reconstruction_max_error_m2": 0.0,
+    "Q_reconstruction_max_error_m2": 0.0,
+    "partition_max_error_m2": 0.010988633148372173,
+    "attribution_residual_max_m2": 0.001552850124426186,
+    "threshold_counts": {
+      "50": 441,
+      "70": 331,
+      "80": 162,
+      "90": 49,
+      "95": 16,
+      "99": 2
+    },
+    "groups": [
+      {
+        "model": "primary",
+        "cluster": 0,
+        "n": 161,
+        "area_km2": 78.00833424524194,
+        "recognized_km2": 60.913670151225254,
+        "unknown_km2": 17.09466409212711,
+        "area_weighted_coverage": 0.7808610546627669,
+        "equal_village_coverage": 0.7820916538419506
+      },
+      {
+        "model": "primary",
+        "cluster": 1,
+        "n": 132,
+        "area_km2": 90.36594929451665,
+        "recognized_km2": 56.482851738929206,
+        "unknown_km2": 33.88309754146292,
+        "area_weighted_coverage": 0.6250457410107298,
+        "equal_village_coverage": 0.7483773365022943
+      },
+      {
+        "model": "primary",
+        "cluster": 2,
+        "n": 163,
+        "area_km2": 100.17580029128963,
+        "recognized_km2": 57.531020111277535,
+        "unknown_km2": 42.64478017827883,
+        "area_weighted_coverage": 0.5743005790219767,
+        "equal_village_coverage": 0.7362528498374566
+      },
+      {
+        "model": "comparison",
+        "cluster": 0,
+        "n": 177,
+        "area_km2": 188.3658518146394,
+        "recognized_km2": 111.6267622266864,
+        "unknown_km2": 76.73908957046353,
+        "area_weighted_coverage": 0.5926061499540385,
+        "equal_village_coverage": 0.7518180861901064
+      },
+      {
+        "model": "comparison",
+        "cluster": 1,
+        "n": 279,
+        "area_km2": 80.18423201640883,
+        "recognized_km2": 63.300779774745614,
+        "unknown_km2": 16.883452241405294,
+        "area_weighted_coverage": 0.7894417416355849,
+        "equal_village_coverage": 0.7585662292283637
+      }
+    ],
+    "geographic_concentration": {
+      "top5_villages_unknown_share": 0.47120958993585565,
+      "top10_villages_unknown_share": 0.631968387331928,
+      "top2_districts_unknown_share": 0.6735072911323188
+    },
+    "local_original_geometry_reconstruction_seconds": 894.608108400018,
+    "FullModeB": false,
+    "scope": "Local original-B2 geometry reconstruction under original working assumptions only; not all-source Chapter2 ModeB"
+  },
+  "evidence": {
+    "sample_n": 36,
+    "sampling": "purposive; no extrapolation",
+    "Tier1_conditional_verified_pilot_m2": 315028.75480160693,
+    "Tier1_limit": "Conditional original coarse research mapping, source timing/GradeB persist; no formal adoption",
+    "Tier2_main_geometric_m2": 78628655.66907692,
+    "Tier2_park_geometric_m2": 48105295.44267395,
+    "Tier2_union_geometric_m2": 78767328.99296881,
+    "Tier2_intersection_m2": 47966622.11878206,
+    "remaining_original_Q_after_conditional_pilot_m2": 93307511.90157843,
+    "dictionary_verified_gain_m2": 0,
+    "park_compatible_gain_m2": 0,
+    "formal_B2_changed": false,
+    "runtime_seconds": 195.65571069996804,
+    "workload": "Main3840;park1+27;onecitycoverage each;semantic<=36;noformaldata",
+    "unverified_city_semantic_gain": null
+  },
+  "recommendation": {
+    "decision": "Pending additional information; keep OptionA formalbaseline now",
+    "reason": "先保留原B2與5.3限制，主計詳細試驗僅有限條件資訊；大面積國家公園補充屬不同制度；C有學術服務管道但未取得向量、年份及權利",
+    "support": {
+      "baseline": 0.6513777225684405,
+      "pilot_gain_m2": 315028.75480160693,
+      "geometric_union_m2": 78767328.99296881
+    },
+    "counter": "現況利用有新增資訊潛力；主要計畫少量相容補充不等於毫無價值，不將未採用解讀為失敗",
+    "recommend_B": "不建議直接啟動全市正式重建；先共同審查條件語義和實測增益",
+    "recommend_C": "學生若願意先確認學術短期服務、2024/25逐片涵蓋與研究再現/發布權；不代申請",
+    "recommend_BplusC": "待兩來源必要條件滿足才考慮概念互補，不混分母/分類",
+    "exit": "若向量/年份/權利不適合或新增資訊不值得成本，維持A並停止擴充；5.4另授權",
+    "pending": [
+      "是否接受5.3A技術及限制",
+      "是否願意向NLSC詢問學術服務及2024/25範圍",
+      "是否繼續B/C可行性補件或保留A；非正式採用核准"
+    ],
+    "formal_B_approved": false,
+    "formal_C_approved": false,
+    "student_final_decision": "Pending"
+  },
+  "required_data": {
+    "preferred": "Confirm academic short-term WFS/API scope and offline retention/reproduction/derived-table/publication rights with NLSC before any application",
+    "official_service": "https://www.nlsc.gov.tw/cp.aspx?n=16732",
+    "official_purchase": "https://whgis-nlsc.moi.gov.tw",
+    "scope": "All original456Taipei villages; matching1:5000sheets; nearest confirmed2024/2025 observation; requesteachpolygonreferenceimage/survey/productiondate and fullclasslegend; 114batch2alone insufficient",
+    "fee_reference": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060114",
+    "noncommercial_first_fee_per_sheet_TWD": 150,
+    "fee_note": "PublishedfeeandofficialFAQ; fullTaipeisheetcount/finalquote notverified; school50%reduction requireseligibilityreview, notautomaticallyfree",
+    "free_route": "Academic short-term WFS/API service application potentiallyfree; approval/licenserestrictions pending",
+    "purchased": false,
+    "application_submitted": false,
+    "student_action": "Decide whethertoaskinstitution/NLSCaboutacademicserviceandcompatibleyear/scope/rights; noapplicationauthorizedbythisunit",
+    "student_data_needed": true
+  },
+  "future_work_categories_only": [
+    "取得來源與權利及逐片年份",
+    "若另核准再設計正式分類/面積/驗證",
+    "教師與全組研究審查"
+  ],
+  "formal_execution_plan_created": false,
+  "unit53b_execution_authorized": false,
+  "unit53c_execution_authorized": false,
+  "unit54_execution_authorized": false,
+  "chapter6_execution_authorized": false,
+  "model_refit": 0,
+  "GMM_role": "OptionC diagnostics only",
+  "Finding01_04": "preserved approved",
+  "Finding05": "preserved candidate"
+}

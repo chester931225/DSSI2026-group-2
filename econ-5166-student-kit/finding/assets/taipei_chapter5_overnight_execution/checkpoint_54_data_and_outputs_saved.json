@@ -1,0 +1,54 @@
+{
+  "unit": 54,
+  "stage": "data_and_outputs_saved",
+  "completed": "C4 reconciliation, all16 effects, aggregate and diagnostic outputs",
+  "remaining": "Independent verification, figures, notebook, Gate54",
+  "next_allowed_work": "Independent verification, figures, notebook, Gate54",
+  "outputs": {
+    "finding/assets/taipei_accident_burden_comparison/analysis_ready_validation.json": "d945ba9a1d11a98b0edc8c739cea59a26c940b4a709289c9ffa4a40aecbe6b8d",
+    "finding/assets/taipei_accident_burden_comparison/analysis_variable_summary.json": "7c4b58b92d2fc454edad498f1ce41f851b8662ee88fbca176e6bde86194c1932",
+    "finding/assets/taipei_accident_burden_comparison/annual_pooled_reconciliation.json": "2b941e5ce6f392f6ffad345f31e03efe44e75b33503afa8c37095eb165f9533d",
+    "finding/assets/taipei_accident_burden_comparison/city_reference_statistics.json": "6879552452f25a878975f32888175035c637701f1041daee832ca014fb0af39a",
+    "finding/assets/taipei_accident_burden_comparison/execution_readiness.json": "e901cf934773336f578ac1fcf529ce1cce308aa2e4fe56c76fcf93cd5c21b0fc",
+    "finding/assets/taipei_accident_burden_comparison/execution_summary.json": "22bf27b10c58eb678c637a903cddfe69dd5bc2e1701e074ca67007b9ba433f47",
+    "finding/assets/taipei_accident_burden_comparison/hypothesis_evidence_registry.json": "3cdc7414573d8bbf3bd2aa417ac3142ee0e38842e9e6dea8702aa608b41d3c6b",
+    "finding/assets/taipei_accident_burden_comparison/representative_village_burden_profiles.json": "93e3bd982d2dd0a86ef439b4b7fcf614d8ad48bd6ab0eb9dbb4b556c28645717",
+    "finding/assets/taipei_accident_burden_comparison/research_finding_06_candidate.json": "fdd4c23e41310da18f561fdab36ec6d72b43b3b2a56b4be62caef3567fde956b",
+    "finding/assets/taipei_accident_burden_comparison/unit55_handoff.json": "33a0f510b30bedcf6310eeb4a485829bab0bb99d54686af43df5f0d0920221f5",
+    "finding/assets/taipei_accident_burden_comparison/variable_registry.json": "8d5a9497b47e4409b6034799ac7e8511b0763894501d6a050daace5fe524791e",
+    "finding/assets/taipei_accident_burden_comparison/descriptive_statistics.csv": "887e006cf1233f688d177a9ff64ec595d844b4f8fc1d8ff38957369789e664dc",
+    "finding/assets/taipei_accident_burden_comparison/district_burden_diagnostics.csv": "53cb4d180359d42d192abdeda7c395c893b66ef78957ea46ecaeea58d48ad3d3",
+    "finding/assets/taipei_accident_burden_comparison/group_aggregates.csv": "14f4e36e1ff52ab1e9e6d3ddbbffb2b32390ee5141b8596e59d57fc335dadfc3",
+    "finding/assets/taipei_accident_burden_comparison/mortality_measurement_audit.csv": "461b0b049ea887d8e03c41c6b6b750080a3bb38ec0f97fb4a904f7e223c7b8ab",
+    "finding/assets/taipei_accident_burden_comparison/pairwise_effect_sizes.csv": "6cbbc362c327f8c4a2c32cb67b9b8a64fa96fb02bc3e0eabc2ce46519e23e42c",
+    "finding/assets/taipei_accident_burden_comparison/spatial_diagnostics.csv": "f9e2cec19cfe1ae377c8dba0a3b81828920004386b9f12004c66846315b2114c",
+    "finding/assets/taipei_accident_burden_comparison/unit54_analytical_dataset.csv": "30b3ff88426be87db26bf579dcff2cfb82e4812fa2b8b49fc528e326a81f3736"
+  },
+  "fixed_inputs_manifest_sha256": "a2008cb07c34ac89ab49bda22b8900c61a5f7f989849dd48aaea04a385621fad",
+  "blocking_issues": [],
+  "state": {
+    "batch_id": "chapter5_overnight",
+    "student_authorized": true,
+    "execution_mode": "sequential",
+    "unit54": {
+      "status": "running",
+      "execution_authorized": true
+    },
+    "unit55": {
+      "status": "pending",
+      "conditional_authorization": true,
+      "execution_authorized": false
+    },
+    "unit56": {
+      "status": "pending",
+      "conditional_authorization": true,
+      "execution_authorized": false
+    },
+    "chapter5_final_student_approval": false,
+    "finding05_approved": false,
+    "finding06_approved": false,
+    "chapter6_execution_authorized": false,
+    "batch_execution_finished": false
+  },
+  "latest_safe_recovery_position": "checkpoint_54_data_and_outputs_saved.json"
+}

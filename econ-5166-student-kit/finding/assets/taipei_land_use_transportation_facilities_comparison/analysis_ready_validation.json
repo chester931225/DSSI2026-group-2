@@ -1,0 +1,645 @@
+{
+  "status": "passed",
+  "mode": "Analysis-only validation",
+  "five_output_hashes": {
+    "data/processed/taipei_final_analytical_annual.csv": "b2a6e14d945555b1fa3c4f01d7eadbe38cda4b537cd4327fb16e368fa29d74e6",
+    "data/processed/taipei_final_analytical_pooled.csv": "ce31390a3af8d941e93b0f150f377f01772b7d748aa75756ef66c8d55a4022e2",
+    "data/processed/taipei_final_analytical_annual_schema.json": "06c3979a676d6124a4fa2db8d7e0cea8129ccec1211947d15750408ee952d8ca",
+    "data/processed/taipei_final_analytical_pooled_schema.json": "471c04ca171adc5d49e2a2647460b9d3e896acb1a5088ccccb86bfe5ea95227e",
+    "data/processed/taipei_feature_registry.json": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c"
+  },
+  "registry_union_fields": 494,
+  "A1_count": 8,
+  "A2_count": 9,
+  "datasets": {
+    "annual": {
+      "shape": [
+        3648,
+        490
+      ],
+      "primary_key": [
+        "specification",
+        "village_id",
+        "year"
+      ],
+      "s0_rows": 912,
+      "nullable_dtypes": {
+        "Float64": 186,
+        "Int64": 118,
+        "boolean": 101,
+        "string": 85
+      },
+      "missing_cells": 7592,
+      "candidate_contract": {
+        "morning_peak_ratio": {
+          "numerator": "morning_peak_numerator",
+          "denominator": "morning_peak_denominator",
+          "false_count": "morning_peak_false_count",
+          "quality_columns": [
+            "morning_peak_missing_count",
+            "morning_peak_coverage",
+            "morning_peak_denominator_lt_5",
+            "morning_peak_denominator_lt_10",
+            "morning_peak_denominator_lt_20",
+            "morning_peak_denominator_lt_30",
+            "morning_peak_denominator_lt_50"
+          ]
+        },
+        "evening_peak_ratio": {
+          "numerator": "evening_peak_numerator",
+          "denominator": "evening_peak_denominator",
+          "false_count": "evening_peak_false_count",
+          "quality_columns": [
+            "evening_peak_missing_count",
+            "evening_peak_coverage",
+            "evening_peak_denominator_lt_5",
+            "evening_peak_denominator_lt_10",
+            "evening_peak_denominator_lt_20",
+            "evening_peak_denominator_lt_30",
+            "evening_peak_denominator_lt_50"
+          ]
+        },
+        "late_night_ratio": {
+          "numerator": "late_night_numerator",
+          "denominator": "late_night_denominator",
+          "false_count": "late_night_false_count",
+          "quality_columns": [
+            "late_night_missing_count",
+            "late_night_coverage",
+            "late_night_denominator_lt_5",
+            "late_night_denominator_lt_10",
+            "late_night_denominator_lt_20",
+            "late_night_denominator_lt_30",
+            "late_night_denominator_lt_50"
+          ]
+        },
+        "weekend_ratio": {
+          "numerator": "weekend_numerator",
+          "denominator": "weekend_denominator",
+          "false_count": "weekend_false_count",
+          "quality_columns": [
+            "weekend_missing_count",
+            "weekend_coverage",
+            "weekend_denominator_lt_5",
+            "weekend_denominator_lt_10",
+            "weekend_denominator_lt_20",
+            "weekend_denominator_lt_30",
+            "weekend_denominator_lt_50"
+          ]
+        },
+        "intersection_ratio": {
+          "numerator": "intersection_numerator",
+          "denominator": "intersection_denominator",
+          "false_count": "intersection_false_count",
+          "quality_columns": [
+            "intersection_missing_count",
+            "intersection_coverage",
+            "intersection_denominator_lt_5",
+            "intersection_denominator_lt_10",
+            "intersection_denominator_lt_20",
+            "intersection_denominator_lt_30",
+            "intersection_denominator_lt_50"
+          ]
+        },
+        "rear_end_ratio": {
+          "numerator": "rear_end_numerator",
+          "denominator": "rear_end_denominator",
+          "false_count": "rear_end_false_count",
+          "quality_columns": [
+            "rear_end_missing_count",
+            "rear_end_coverage",
+            "rear_end_denominator_lt_5",
+            "rear_end_denominator_lt_10",
+            "rear_end_denominator_lt_20",
+            "rear_end_denominator_lt_30",
+            "rear_end_denominator_lt_50"
+          ]
+        },
+        "side_collision_ratio": {
+          "numerator": "side_collision_numerator",
+          "denominator": "side_collision_denominator",
+          "false_count": "side_collision_false_count",
+          "quality_columns": [
+            "side_collision_missing_count",
+            "side_collision_coverage",
+            "side_collision_denominator_lt_5",
+            "side_collision_denominator_lt_10",
+            "side_collision_denominator_lt_20",
+            "side_collision_denominator_lt_30",
+            "side_collision_denominator_lt_50"
+          ]
+        },
+        "pedestrian_collision_ratio": {
+          "numerator": "pedestrian_collision_numerator",
+          "denominator": "pedestrian_collision_denominator",
+          "false_count": "pedestrian_collision_false_count",
+          "quality_columns": [
+            "pedestrian_collision_missing_count",
+            "pedestrian_collision_coverage",
+            "pedestrian_collision_denominator_lt_5",
+            "pedestrian_collision_denominator_lt_10",
+            "pedestrian_collision_denominator_lt_20",
+            "pedestrian_collision_denominator_lt_30",
+            "pedestrian_collision_denominator_lt_50"
+          ]
+        },
+        "multi_injury_ratio": {
+          "numerator": "multi_injury_numerator",
+          "denominator": "multi_injury_denominator",
+          "false_count": "multi_injury_false_count",
+          "quality_columns": [
+            "multi_injury_missing_count",
+            "multi_injury_coverage",
+            "multi_injury_denominator_lt_5",
+            "multi_injury_denominator_lt_10",
+            "multi_injury_denominator_lt_20",
+            "multi_injury_denominator_lt_30",
+            "multi_injury_denominator_lt_50"
+          ]
+        },
+        "strict_intersection_ratio": {
+          "numerator": "strict_intersection_numerator",
+          "denominator": "strict_intersection_denominator",
+          "false_count": "strict_intersection_false_count",
+          "quality_columns": [
+            "strict_intersection_missing_count",
+            "strict_intersection_coverage",
+            "strict_intersection_denominator_lt_5",
+            "strict_intersection_denominator_lt_10",
+            "strict_intersection_denominator_lt_20",
+            "strict_intersection_denominator_lt_30",
+            "strict_intersection_denominator_lt_50"
+          ]
+        }
+      },
+      "readable_feature_sets": {
+        "A1": {
+          "columns": [
+            "morning_peak_ratio",
+            "evening_peak_ratio",
+            "late_night_ratio",
+            "weekend_ratio",
+            "intersection_ratio",
+            "rear_end_ratio",
+            "side_collision_ratio",
+            "pedestrian_collision_ratio"
+          ],
+          "valid_cells": 29152,
+          "missing_cells": 32
+        },
+        "A2": {
+          "columns": [
+            "morning_peak_ratio",
+            "evening_peak_ratio",
+            "late_night_ratio",
+            "weekend_ratio",
+            "intersection_ratio",
+            "rear_end_ratio",
+            "side_collision_ratio",
+            "pedestrian_collision_ratio",
+            "multi_injury_ratio"
+          ],
+          "valid_cells": 32796,
+          "missing_cells": 36
+        },
+        "strict_intersection_alternative": {
+          "columns": [
+            "strict_intersection_ratio"
+          ],
+          "valid_cells": 3644,
+          "missing_cells": 4
+        },
+        "B1_core_external": {
+          "columns": [
+            "population_density",
+            "elderly_ratio",
+            "children_ratio"
+          ],
+          "valid_cells": 10944,
+          "missing_cells": 0
+        },
+        "B2_supplementary_observed": {
+          "columns": [
+            "residential_observed_share",
+            "commercial_observed_share",
+            "industrial_observed_share",
+            "educational_observed_share",
+            "park_green_observed_share"
+          ],
+          "valid_cells": 18240,
+          "missing_cells": 0
+        },
+        "B3_priority_external": {
+          "columns": [
+            "osm_road_density",
+            "osm_major_road_ratio"
+          ],
+          "valid_cells": 7296,
+          "missing_cells": 0
+        },
+        "B3_conditional_supplementary": {
+          "columns": [
+            "observed_signal_location_density",
+            "crosswalk_area_ratio",
+            "median_annotated_road_width"
+          ],
+          "valid_cells": 10920,
+          "missing_cells": 24
+        },
+        "B3_2026_current_supplementary": {
+          "columns": [
+            "mrt_entrance_buffer_500m_ratio",
+            "mrt_entrance_density"
+          ],
+          "valid_cells": 7296,
+          "missing_cells": 0
+        },
+        "B3_sensitivity": {
+          "columns": [
+            "mrt_entrance_buffer_300m_ratio",
+            "mrt_entrance_buffer_800m_ratio",
+            "signal_geometry_only_location_density",
+            "signal_main_without_lcs_location_density",
+            "signal_geometry_without_lcs_location_density"
+          ],
+          "valid_cells": 18240,
+          "missing_cells": 0
+        },
+        "C_burden_and_sensitivity": {
+          "columns": [
+            "observed_accident_count",
+            "injuries_observed_sum",
+            "fatalities_source_observed_sum",
+            "fatalities_2_30d_observed_sum",
+            "mean_injuries_per_accident",
+            "source_positive_fatality_ratio",
+            "r20_excluded_injuries_observed_sum",
+            "r20_excluded_fatalities_source_observed_sum",
+            "r20_excluded_fatalities_2_30d_observed_sum",
+            "mean_injuries_r20_difference",
+            "observed_accidents_per_fixed_km2",
+            "mean_annual_observed_accidents_per_fixed_km2",
+            "historical_mean_annual_accidents_per_km2"
+          ],
+          "valid_cells": 45588,
+          "missing_cells": 1836
+        },
+        "C_R20_sensitivity": {
+          "columns": [
+            "r20_true_count",
+            "r20_false_count",
+            "r20_unknown_count",
+            "r20_excluded_accident_count",
+            "r20_retained_accident_count",
+            "r20_excluded_injuries_observed_sum",
+            "r20_excluded_injuries_valid_accident_count",
+            "r20_excluded_injuries_missing_accident_count",
+            "r20_excluded_injuries_positive_accident_count",
+            "r20_excluded_injuries_coverage",
+            "r20_excluded_injuries_all_missing_flag",
+            "r20_excluded_injuries_partial_missing_flag",
+            "r20_excluded_fatalities_source_observed_sum",
+            "r20_excluded_fatalities_source_valid_accident_count",
+            "r20_excluded_fatalities_source_missing_accident_count",
+            "r20_excluded_fatalities_source_positive_accident_count",
+            "r20_excluded_fatalities_source_coverage",
+            "r20_excluded_fatalities_source_all_missing_flag",
+            "r20_excluded_fatalities_source_partial_missing_flag",
+            "r20_excluded_fatalities_2_30d_observed_sum",
+            "r20_excluded_fatalities_2_30d_valid_accident_count",
+            "r20_excluded_fatalities_2_30d_missing_accident_count",
+            "r20_excluded_fatalities_2_30d_positive_accident_count",
+            "r20_excluded_fatalities_2_30d_coverage",
+            "r20_excluded_fatalities_2_30d_all_missing_flag",
+            "r20_excluded_fatalities_2_30d_partial_missing_flag",
+            "r20_excluded_mean_injuries_per_accident",
+            "r20_excluded_source_positive_fatality_ratio",
+            "injuries_sum_removed_by_r20",
+            "fatalities_source_sum_removed_by_r20",
+            "fatalities_2_30d_sum_removed_by_r20",
+            "mean_injuries_r20_difference",
+            "source_fatality_ratio_r20_difference"
+          ],
+          "valid_cells": 120356,
+          "missing_cells": 28
+        }
+      }
+    },
+    "pooled": {
+      "shape": [
+        1824,
+        490
+      ],
+      "primary_key": [
+        "specification",
+        "village_id"
+      ],
+      "s0_rows": 456,
+      "nullable_dtypes": {
+        "Float64": 186,
+        "Int64": 118,
+        "boolean": 101,
+        "string": 85
+      },
+      "missing_cells": 3732,
+      "candidate_contract": {
+        "morning_peak_ratio": {
+          "numerator": "morning_peak_numerator",
+          "denominator": "morning_peak_denominator",
+          "false_count": "morning_peak_false_count",
+          "quality_columns": [
+            "morning_peak_missing_count",
+            "morning_peak_coverage",
+            "morning_peak_denominator_lt_5",
+            "morning_peak_denominator_lt_10",
+            "morning_peak_denominator_lt_20",
+            "morning_peak_denominator_lt_30",
+            "morning_peak_denominator_lt_50"
+          ]
+        },
+        "evening_peak_ratio": {
+          "numerator": "evening_peak_numerator",
+          "denominator": "evening_peak_denominator",
+          "false_count": "evening_peak_false_count",
+          "quality_columns": [
+            "evening_peak_missing_count",
+            "evening_peak_coverage",
+            "evening_peak_denominator_lt_5",
+            "evening_peak_denominator_lt_10",
+            "evening_peak_denominator_lt_20",
+            "evening_peak_denominator_lt_30",
+            "evening_peak_denominator_lt_50"
+          ]
+        },
+        "late_night_ratio": {
+          "numerator": "late_night_numerator",
+          "denominator": "late_night_denominator",
+          "false_count": "late_night_false_count",
+          "quality_columns": [
+            "late_night_missing_count",
+            "late_night_coverage",
+            "late_night_denominator_lt_5",
+            "late_night_denominator_lt_10",
+            "late_night_denominator_lt_20",
+            "late_night_denominator_lt_30",
+            "late_night_denominator_lt_50"
+          ]
+        },
+        "weekend_ratio": {
+          "numerator": "weekend_numerator",
+          "denominator": "weekend_denominator",
+          "false_count": "weekend_false_count",
+          "quality_columns": [
+            "weekend_missing_count",
+            "weekend_coverage",
+            "weekend_denominator_lt_5",
+            "weekend_denominator_lt_10",
+            "weekend_denominator_lt_20",
+            "weekend_denominator_lt_30",
+            "weekend_denominator_lt_50"
+          ]
+        },
+        "intersection_ratio": {
+          "numerator": "intersection_numerator",
+          "denominator": "intersection_denominator",
+          "false_count": "intersection_false_count",
+          "quality_columns": [
+            "intersection_missing_count",
+            "intersection_coverage",
+            "intersection_denominator_lt_5",
+            "intersection_denominator_lt_10",
+            "intersection_denominator_lt_20",
+            "intersection_denominator_lt_30",
+            "intersection_denominator_lt_50"
+          ]
+        },
+        "rear_end_ratio": {
+          "numerator": "rear_end_numerator",
+          "denominator": "rear_end_denominator",
+          "false_count": "rear_end_false_count",
+          "quality_columns": [
+            "rear_end_missing_count",
+            "rear_end_coverage",
+            "rear_end_denominator_lt_5",
+            "rear_end_denominator_lt_10",
+            "rear_end_denominator_lt_20",
+            "rear_end_denominator_lt_30",
+            "rear_end_denominator_lt_50"
+          ]
+        },
+        "side_collision_ratio": {
+          "numerator": "side_collision_numerator",
+          "denominator": "side_collision_denominator",
+          "false_count": "side_collision_false_count",
+          "quality_columns": [
+            "side_collision_missing_count",
+            "side_collision_coverage",
+            "side_collision_denominator_lt_5",
+            "side_collision_denominator_lt_10",
+            "side_collision_denominator_lt_20",
+            "side_collision_denominator_lt_30",
+            "side_collision_denominator_lt_50"
+          ]
+        },
+        "pedestrian_collision_ratio": {
+          "numerator": "pedestrian_collision_numerator",
+          "denominator": "pedestrian_collision_denominator",
+          "false_count": "pedestrian_collision_false_count",
+          "quality_columns": [
+            "pedestrian_collision_missing_count",
+            "pedestrian_collision_coverage",
+            "pedestrian_collision_denominator_lt_5",
+            "pedestrian_collision_denominator_lt_10",
+            "pedestrian_collision_denominator_lt_20",
+            "pedestrian_collision_denominator_lt_30",
+            "pedestrian_collision_denominator_lt_50"
+          ]
+        },
+        "multi_injury_ratio": {
+          "numerator": "multi_injury_numerator",
+          "denominator": "multi_injury_denominator",
+          "false_count": "multi_injury_false_count",
+          "quality_columns": [
+            "multi_injury_missing_count",
+            "multi_injury_coverage",
+            "multi_injury_denominator_lt_5",
+            "multi_injury_denominator_lt_10",
+            "multi_injury_denominator_lt_20",
+            "multi_injury_denominator_lt_30",
+            "multi_injury_denominator_lt_50"
+          ]
+        },
+        "strict_intersection_ratio": {
+          "numerator": "strict_intersection_numerator",
+          "denominator": "strict_intersection_denominator",
+          "false_count": "strict_intersection_false_count",
+          "quality_columns": [
+            "strict_intersection_missing_count",
+            "strict_intersection_coverage",
+            "strict_intersection_denominator_lt_5",
+            "strict_intersection_denominator_lt_10",
+            "strict_intersection_denominator_lt_20",
+            "strict_intersection_denominator_lt_30",
+            "strict_intersection_denominator_lt_50"
+          ]
+        }
+      },
+      "readable_feature_sets": {
+        "A1": {
+          "columns": [
+            "morning_peak_ratio",
+            "evening_peak_ratio",
+            "late_night_ratio",
+            "weekend_ratio",
+            "intersection_ratio",
+            "rear_end_ratio",
+            "side_collision_ratio",
+            "pedestrian_collision_ratio"
+          ],
+          "valid_cells": 14592,
+          "missing_cells": 0
+        },
+        "A2": {
+          "columns": [
+            "morning_peak_ratio",
+            "evening_peak_ratio",
+            "late_night_ratio",
+            "weekend_ratio",
+            "intersection_ratio",
+            "rear_end_ratio",
+            "side_collision_ratio",
+            "pedestrian_collision_ratio",
+            "multi_injury_ratio"
+          ],
+          "valid_cells": 16416,
+          "missing_cells": 0
+        },
+        "strict_intersection_alternative": {
+          "columns": [
+            "strict_intersection_ratio"
+          ],
+          "valid_cells": 1824,
+          "missing_cells": 0
+        },
+        "B1_core_external": {
+          "columns": [
+            "population_density",
+            "elderly_ratio",
+            "children_ratio"
+          ],
+          "valid_cells": 5472,
+          "missing_cells": 0
+        },
+        "B2_supplementary_observed": {
+          "columns": [
+            "residential_observed_share",
+            "commercial_observed_share",
+            "industrial_observed_share",
+            "educational_observed_share",
+            "park_green_observed_share"
+          ],
+          "valid_cells": 9120,
+          "missing_cells": 0
+        },
+        "B3_priority_external": {
+          "columns": [
+            "osm_road_density",
+            "osm_major_road_ratio"
+          ],
+          "valid_cells": 3648,
+          "missing_cells": 0
+        },
+        "B3_conditional_supplementary": {
+          "columns": [
+            "observed_signal_location_density",
+            "crosswalk_area_ratio",
+            "median_annotated_road_width"
+          ],
+          "valid_cells": 5460,
+          "missing_cells": 12
+        },
+        "B3_2026_current_supplementary": {
+          "columns": [
+            "mrt_entrance_buffer_500m_ratio",
+            "mrt_entrance_density"
+          ],
+          "valid_cells": 3648,
+          "missing_cells": 0
+        },
+        "B3_sensitivity": {
+          "columns": [
+            "mrt_entrance_buffer_300m_ratio",
+            "mrt_entrance_buffer_800m_ratio",
+            "signal_geometry_only_location_density",
+            "signal_main_without_lcs_location_density",
+            "signal_geometry_without_lcs_location_density"
+          ],
+          "valid_cells": 9120,
+          "missing_cells": 0
+        },
+        "C_burden_and_sensitivity": {
+          "columns": [
+            "observed_accident_count",
+            "injuries_observed_sum",
+            "fatalities_source_observed_sum",
+            "fatalities_2_30d_observed_sum",
+            "mean_injuries_per_accident",
+            "source_positive_fatality_ratio",
+            "r20_excluded_injuries_observed_sum",
+            "r20_excluded_fatalities_source_observed_sum",
+            "r20_excluded_fatalities_2_30d_observed_sum",
+            "mean_injuries_r20_difference",
+            "observed_accidents_per_fixed_km2",
+            "mean_annual_observed_accidents_per_fixed_km2",
+            "historical_mean_annual_accidents_per_km2"
+          ],
+          "valid_cells": 22800,
+          "missing_cells": 912
+        },
+        "C_R20_sensitivity": {
+          "columns": [
+            "r20_true_count",
+            "r20_false_count",
+            "r20_unknown_count",
+            "r20_excluded_accident_count",
+            "r20_retained_accident_count",
+            "r20_excluded_injuries_observed_sum",
+            "r20_excluded_injuries_valid_accident_count",
+            "r20_excluded_injuries_missing_accident_count",
+            "r20_excluded_injuries_positive_accident_count",
+            "r20_excluded_injuries_coverage",
+            "r20_excluded_injuries_all_missing_flag",
+            "r20_excluded_injuries_partial_missing_flag",
+            "r20_excluded_fatalities_source_observed_sum",
+            "r20_excluded_fatalities_source_valid_accident_count",
+            "r20_excluded_fatalities_source_missing_accident_count",
+            "r20_excluded_fatalities_source_positive_accident_count",
+            "r20_excluded_fatalities_source_coverage",
+            "r20_excluded_fatalities_source_all_missing_flag",
+            "r20_excluded_fatalities_source_partial_missing_flag",
+            "r20_excluded_fatalities_2_30d_observed_sum",
+            "r20_excluded_fatalities_2_30d_valid_accident_count",
+            "r20_excluded_fatalities_2_30d_missing_accident_count",
+            "r20_excluded_fatalities_2_30d_positive_accident_count",
+            "r20_excluded_fatalities_2_30d_coverage",
+            "r20_excluded_fatalities_2_30d_all_missing_flag",
+            "r20_excluded_fatalities_2_30d_partial_missing_flag",
+            "r20_excluded_mean_injuries_per_accident",
+            "r20_excluded_source_positive_fatality_ratio",
+            "injuries_sum_removed_by_r20",
+            "fatalities_source_sum_removed_by_r20",
+            "fatalities_2_30d_sum_removed_by_r20",
+            "mean_injuries_r20_difference",
+            "source_fatality_ratio_r20_difference"
+          ],
+          "valid_cells": 60192,
+          "missing_cells": 0
+        }
+      }
+    }
+  },
+  "upstream_sources_verified": false,
+  "full_pipeline_reproduction_verified": false,
+  "scope_notice": "Only five saved analysis outputs validated. Full original source dependencies, including the exact evidence ZIP, remain mandatory for Mode B and were NOT verified by this tool.",
+  "human_acceptance": "DE handoff / DA acceptance / PM review pending"
+}

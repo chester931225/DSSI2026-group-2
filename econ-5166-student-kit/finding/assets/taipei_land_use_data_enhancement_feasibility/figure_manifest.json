@@ -1,0 +1,114 @@
+{
+  "figures": [
+    {
+      "file": "01-measurement-workflow.png",
+      "title": "原 B2 測量流程與固定契約",
+      "note": "流程示意；研究數量來自實際原檔稽核，沒有改正式資料或重新擬合。",
+      "sha256": "0a1ebe4fe0581558052478494e6a8501b9d028e1eb68000fbe4f5cdbf02f3b69"
+    },
+    {
+      "file": "02-identified-uncertain-area.png",
+      "title": "同一資料，面積加權與等里平均回答不同問題",
+      "note": "原正式B2；里界微重疊使里加總與全市幾何聯集略異，不能混用分母。",
+      "sha256": "ccd905b4a69074d27b304aabe036b623ced46a5817c1448fd4366eeda93bd46d"
+    },
+    {
+      "file": "03-uncertainty-attribution.png",
+      "title": "不確定面積來源：互斥加總與非互斥旗標分開",
+      "note": "實際原幾何交集；未歸因與數值殘差保留，不把旗標面積直接相加。",
+      "sha256": "8cc4f9b6ea7f30f5189855c1ff0f78878bf7aeb8e415aef0c3409da88d2e6cd2"
+    },
+    {
+      "file": "04-district-unknown-area.png",
+      "title": "十二行政區不確定面積及來源",
+      "note": "原固定456里；地理構成診斷，非事故負擔或風險。",
+      "sha256": "2d4c60072f4018523fd04af60c37207e397eec3d32808b4f60e6c7b1dd2186ef"
+    },
+    {
+      "file": "05-village-coverage-map.png",
+      "title": "原456里辨識覆蓋率：固定0–100%色階",
+      "note": "固定EPSG3826；本圖只呈現資料品質，不修復里界、不表示事故風險。",
+      "sha256": "6644c87706585f9efe9321d45112ffcb1d23950bb12ba51fd551fdbfb7122b47"
+    },
+    {
+      "file": "06-uncertainty-concentration.png",
+      "title": "不確定面積是否集中在少數大型行政里",
+      "note": "原Q實測排序；排序只診斷資料品質，詳細樣本另按區內覆蓋率選取。",
+      "sha256": "2466845e3733626f69eb460b35ca967d5753889706433091b4320b90521d5b34"
+    },
+    {
+      "file": "07-classification-area-priority.png",
+      "title": "未分類／特殊類別檢討按實際Q交集排序",
+      "note": "296為五欄鍵數，不是296個未知類型；各鍵交集不可相加當改善。",
+      "sha256": "a4b5de109c7aabb4a01df156dd5c00ea60e084a00229646db35877692bf42f91"
+    },
+    {
+      "file": "08-main-detail-coverage.png",
+      "title": "主要計畫補充幾何不等於可相容分類",
+      "note": "原B2細計與主計實際聯集；已排除範圍界線及無使用分區圖徵；Grade B。",
+      "sha256": "1ee9dd7c7eb6d5a2a65f01e8a55dae2ebfe1c563eabb2c4c458afe25adab37fa"
+    },
+    {
+      "file": "09-national-park-overlap.png",
+      "title": "國家公園第4次通盤檢討與原Q的實際重疊",
+      "note": "紅：公園範圍∩原Q，屬另一法定制度；不能直接算成原五分區的辨識改善。",
+      "sha256": "19a352429df1d8a2ef9f51b8f0db35e7c34678c503645db51737e5e1633c98bd"
+    },
+    {
+      "file": "10-verified-geometric-potential.png",
+      "title": "實測語義條件增益與幾何潛力使用不同尺度",
+      "note": "Tier1限<=36里、原精度及粗研究語義；未正式採用。Tier2不可直接列入原變數改善。",
+      "sha256": "672da1e05afa8199181a9937094673c2c934402b08160d024a6dd595533c661d"
+    },
+    {
+      "file": "11-dictionary-review.png",
+      "title": "原分類字典：已辨識其他類別仍是有效資訊",
+      "note": "農業保護、水域、公共設施等不硬塞五類；未知陽明山公園不以名稱改公園綠地。",
+      "sha256": "dc798cc99ce4d6fbc1f3f9909ef83c049032e057e443f922c5fa03734f8e73c0"
+    },
+    {
+      "file": "12-baseline-pilot-coverage.png",
+      "title": "目的性樣本試驗與未試驗里原資訊保留",
+      "note": "未試驗里增益為0；全456的有限資訊更新不是全市完成新分類，也非樣本外推。",
+      "sha256": "cd62897f811510055c6cfe634183577566dfad3b163181e399f4db1d12d78162"
+    },
+    {
+      "file": "13-conditional-bounds.png",
+      "title": "完整20組原與試驗辨識界限：非信賴區間",
+      "note": "原0–1/0–2/1–2及M04高1–低0；原有效群全部保留，沒有bounds SMD或中點插補。",
+      "sha256": "73235ecf91dd6c159d5421efa757c2ac9a08a803655fd2426aab88a92313a717"
+    },
+    {
+      "file": "14-hypothetical-scenarios.png",
+      "title": "假設情境：I固定、Q減10/25/50/75/90/100%",
+      "note": "情境不是取得資料後實現的改善，不作採用目標或統計顯著性。",
+      "sha256": "ea9c9a016a0c187cc84931ac4e90b43cda320013c9153d153d2dd3e97d210edc"
+    },
+    {
+      "file": "15-actual-use-acquisition.png",
+      "title": "方案C取得及時間證據：未製作虛構全市年份地圖",
+      "note": "官方metadata可行性結果；沒有送申請、付費、登入或繞過限制。",
+      "sha256": "24916da9a8b8672af4660c58488fc740d9689c9b73af37f8ea147b4163a627a0"
+    },
+    {
+      "file": "16-actual-use-classes.png",
+      "title": "八項實際利用候選變數：依官方分類，不混入原B2",
+      "note": "全數尚待取得向量及年份／完整面積核對；森林另列，不將混合住宅算純住宅。",
+      "sha256": "86efd643b0cecf3c70dfbea678ed71bc3209982612fb4027811f7ec63133e3d6"
+    },
+    {
+      "file": "17-option-comparison.png",
+      "title": "方案A/B/C/B+C：未知項目保持NA，不作不完整排名",
+      "note": "主觀透明評估，非模型、教師標準或研究結果；B+C不等於兩分數相加。",
+      "sha256": "4477049580ee3975d16ce8ca328ab48e89b7241d3ee0e2a00f45e042464547a8"
+    },
+    {
+      "file": "18-decision-sensitivity.png",
+      "title": "四組權重均不能消除來源取得與年份限制",
+      "note": "只有A有完整評分；不依範圍上限排序，必要條件不能靠其他面向抵銷。",
+      "sha256": "abeb875d55b334af4a6fff6202fff0cc598274c1901826830923ec94af5fbc62"
+    }
+  ],
+  "required_types": 18,
+  "actual_figures": 18
+}

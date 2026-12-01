@@ -1,0 +1,1310 @@
+{
+  "source_hashes": {
+    "data/processed/taipei_crashes_2024_2025_standardized.csv": "b2ac0704068319b74f9aef2a28ad810d0cef473894a2a5cd23976f3fa7d2c252",
+    "data/processed/taipei_crash_spatial_assignment_2024_2025.csv": "2abcb5a69c8998c2f8b40c975404b93d629fd725899f74afc991f349d9201ba5"
+  },
+  "key": [
+    "period",
+    "village_id"
+  ],
+  "rows": 1368,
+  "columns": [
+    "village_id",
+    "district_name",
+    "standard_village_name",
+    "period",
+    "T5_n",
+    "T5_0_count",
+    "T5_0_raw",
+    "T5_1_count",
+    "T5_1_raw",
+    "T5_2_count",
+    "T5_2_raw",
+    "T5_3_count",
+    "T5_3_raw",
+    "T5_4_count",
+    "T5_4_raw",
+    "T24_n",
+    "T24_0_count",
+    "T24_0_raw",
+    "T24_1_count",
+    "T24_1_raw",
+    "T24_2_count",
+    "T24_2_raw",
+    "T24_3_count",
+    "T24_3_raw",
+    "T24_4_count",
+    "T24_4_raw",
+    "T24_5_count",
+    "T24_5_raw",
+    "T24_6_count",
+    "T24_6_raw",
+    "T24_7_count",
+    "T24_7_raw",
+    "T24_8_count",
+    "T24_8_raw",
+    "T24_9_count",
+    "T24_9_raw",
+    "T24_10_count",
+    "T24_10_raw",
+    "T24_11_count",
+    "T24_11_raw",
+    "T24_12_count",
+    "T24_12_raw",
+    "T24_13_count",
+    "T24_13_raw",
+    "T24_14_count",
+    "T24_14_raw",
+    "T24_15_count",
+    "T24_15_raw",
+    "T24_16_count",
+    "T24_16_raw",
+    "T24_17_count",
+    "T24_17_raw",
+    "T24_18_count",
+    "T24_18_raw",
+    "T24_19_count",
+    "T24_19_raw",
+    "T24_20_count",
+    "T24_20_raw",
+    "T24_21_count",
+    "T24_21_raw",
+    "T24_22_count",
+    "T24_22_raw",
+    "T24_23_count",
+    "T24_23_raw",
+    "C4_n",
+    "C4_0_count",
+    "C4_0_raw",
+    "C4_1_count",
+    "C4_1_raw",
+    "C4_2_count",
+    "C4_2_raw",
+    "C4_3_count",
+    "C4_3_raw",
+    "TC20_n",
+    "TC20_0_count",
+    "TC20_0_raw",
+    "TC20_1_count",
+    "TC20_1_raw",
+    "TC20_2_count",
+    "TC20_2_raw",
+    "TC20_3_count",
+    "TC20_3_raw",
+    "TC20_4_count",
+    "TC20_4_raw",
+    "TC20_5_count",
+    "TC20_5_raw",
+    "TC20_6_count",
+    "TC20_6_raw",
+    "TC20_7_count",
+    "TC20_7_raw",
+    "TC20_8_count",
+    "TC20_8_raw",
+    "TC20_9_count",
+    "TC20_9_raw",
+    "TC20_10_count",
+    "TC20_10_raw",
+    "TC20_11_count",
+    "TC20_11_raw",
+    "TC20_12_count",
+    "TC20_12_raw",
+    "TC20_13_count",
+    "TC20_13_raw",
+    "TC20_14_count",
+    "TC20_14_raw",
+    "TC20_15_count",
+    "TC20_15_raw",
+    "TC20_16_count",
+    "TC20_16_raw",
+    "TC20_17_count",
+    "TC20_17_raw",
+    "TC20_18_count",
+    "TC20_18_raw",
+    "TC20_19_count",
+    "TC20_19_raw",
+    "TL10_n",
+    "TL10_0_count",
+    "TL10_0_raw",
+    "TL10_1_count",
+    "TL10_1_raw",
+    "TL10_2_count",
+    "TL10_2_raw",
+    "TL10_3_count",
+    "TL10_3_raw",
+    "TL10_4_count",
+    "TL10_4_raw",
+    "TL10_5_count",
+    "TL10_5_raw",
+    "TL10_6_count",
+    "TL10_6_raw",
+    "TL10_7_count",
+    "TL10_7_raw",
+    "TL10_8_count",
+    "TL10_8_raw",
+    "TL10_9_count",
+    "TL10_9_raw",
+    "CL8_n",
+    "CL8_0_count",
+    "CL8_0_raw",
+    "CL8_1_count",
+    "CL8_1_raw",
+    "CL8_2_count",
+    "CL8_2_raw",
+    "CL8_3_count",
+    "CL8_3_raw",
+    "CL8_4_count",
+    "CL8_4_raw",
+    "CL8_5_count",
+    "CL8_5_raw",
+    "CL8_6_count",
+    "CL8_6_raw",
+    "CL8_7_count",
+    "CL8_7_raw",
+    "TCL40_n",
+    "TCL40_0_count",
+    "TCL40_0_raw",
+    "TCL40_1_count",
+    "TCL40_1_raw",
+    "TCL40_2_count",
+    "TCL40_2_raw",
+    "TCL40_3_count",
+    "TCL40_3_raw",
+    "TCL40_4_count",
+    "TCL40_4_raw",
+    "TCL40_5_count",
+    "TCL40_5_raw",
+    "TCL40_6_count",
+    "TCL40_6_raw",
+    "TCL40_7_count",
+    "TCL40_7_raw",
+    "TCL40_8_count",
+    "TCL40_8_raw",
+    "TCL40_9_count",
+    "TCL40_9_raw",
+    "TCL40_10_count",
+    "TCL40_10_raw",
+    "TCL40_11_count",
+    "TCL40_11_raw",
+    "TCL40_12_count",
+    "TCL40_12_raw",
+    "TCL40_13_count",
+    "TCL40_13_raw",
+    "TCL40_14_count",
+    "TCL40_14_raw",
+    "TCL40_15_count",
+    "TCL40_15_raw",
+    "TCL40_16_count",
+    "TCL40_16_raw",
+    "TCL40_17_count",
+    "TCL40_17_raw",
+    "TCL40_18_count",
+    "TCL40_18_raw",
+    "TCL40_19_count",
+    "TCL40_19_raw",
+    "TCL40_20_count",
+    "TCL40_20_raw",
+    "TCL40_21_count",
+    "TCL40_21_raw",
+    "TCL40_22_count",
+    "TCL40_22_raw",
+    "TCL40_23_count",
+    "TCL40_23_raw",
+    "TCL40_24_count",
+    "TCL40_24_raw",
+    "TCL40_25_count",
+    "TCL40_25_raw",
+    "TCL40_26_count",
+    "TCL40_26_raw",
+    "TCL40_27_count",
+    "TCL40_27_raw",
+    "TCL40_28_count",
+    "TCL40_28_raw",
+    "TCL40_29_count",
+    "TCL40_29_raw",
+    "TCL40_30_count",
+    "TCL40_30_raw",
+    "TCL40_31_count",
+    "TCL40_31_raw",
+    "TCL40_32_count",
+    "TCL40_32_raw",
+    "TCL40_33_count",
+    "TCL40_33_raw",
+    "TCL40_34_count",
+    "TCL40_34_raw",
+    "TCL40_35_count",
+    "TCL40_35_raw",
+    "TCL40_36_count",
+    "TCL40_36_raw",
+    "TCL40_37_count",
+    "TCL40_37_raw",
+    "TCL40_38_count",
+    "TCL40_38_raw",
+    "TCL40_39_count",
+    "TCL40_39_raw",
+    "WD24_n",
+    "WD24_0_count",
+    "WD24_0_raw",
+    "WD24_1_count",
+    "WD24_1_raw",
+    "WD24_2_count",
+    "WD24_2_raw",
+    "WD24_3_count",
+    "WD24_3_raw",
+    "WD24_4_count",
+    "WD24_4_raw",
+    "WD24_5_count",
+    "WD24_5_raw",
+    "WD24_6_count",
+    "WD24_6_raw",
+    "WD24_7_count",
+    "WD24_7_raw",
+    "WD24_8_count",
+    "WD24_8_raw",
+    "WD24_9_count",
+    "WD24_9_raw",
+    "WD24_10_count",
+    "WD24_10_raw",
+    "WD24_11_count",
+    "WD24_11_raw",
+    "WD24_12_count",
+    "WD24_12_raw",
+    "WD24_13_count",
+    "WD24_13_raw",
+    "WD24_14_count",
+    "WD24_14_raw",
+    "WD24_15_count",
+    "WD24_15_raw",
+    "WD24_16_count",
+    "WD24_16_raw",
+    "WD24_17_count",
+    "WD24_17_raw",
+    "WD24_18_count",
+    "WD24_18_raw",
+    "WD24_19_count",
+    "WD24_19_raw",
+    "WD24_20_count",
+    "WD24_20_raw",
+    "WD24_21_count",
+    "WD24_21_raw",
+    "WD24_22_count",
+    "WD24_22_raw",
+    "WD24_23_count",
+    "WD24_23_raw",
+    "WE24_n",
+    "WE24_0_count",
+    "WE24_0_raw",
+    "WE24_1_count",
+    "WE24_1_raw",
+    "WE24_2_count",
+    "WE24_2_raw",
+    "WE24_3_count",
+    "WE24_3_raw",
+    "WE24_4_count",
+    "WE24_4_raw",
+    "WE24_5_count",
+    "WE24_5_raw",
+    "WE24_6_count",
+    "WE24_6_raw",
+    "WE24_7_count",
+    "WE24_7_raw",
+    "WE24_8_count",
+    "WE24_8_raw",
+    "WE24_9_count",
+    "WE24_9_raw",
+    "WE24_10_count",
+    "WE24_10_raw",
+    "WE24_11_count",
+    "WE24_11_raw",
+    "WE24_12_count",
+    "WE24_12_raw",
+    "WE24_13_count",
+    "WE24_13_raw",
+    "WE24_14_count",
+    "WE24_14_raw",
+    "WE24_15_count",
+    "WE24_15_raw",
+    "WE24_16_count",
+    "WE24_16_raw",
+    "WE24_17_count",
+    "WE24_17_raw",
+    "WE24_18_count",
+    "WE24_18_raw",
+    "WE24_19_count",
+    "WE24_19_raw",
+    "WE24_20_count",
+    "WE24_20_raw",
+    "WE24_21_count",
+    "WE24_21_raw",
+    "WE24_22_count",
+    "WE24_22_raw",
+    "WE24_23_count",
+    "WE24_23_raw",
+    "observed_accident_count"
+  ],
+  "distribution_columns": [
+    {
+      "name": "T5_0_raw",
+      "definition": "T5 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T5_1_raw",
+      "definition": "T5 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T5_2_raw",
+      "definition": "T5 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T5_3_raw",
+      "definition": "T5 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T5_4_raw",
+      "definition": "T5 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_0_raw",
+      "definition": "T24 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_1_raw",
+      "definition": "T24 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_2_raw",
+      "definition": "T24 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_3_raw",
+      "definition": "T24 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_4_raw",
+      "definition": "T24 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_5_raw",
+      "definition": "T24 mutually exclusive cell5 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_6_raw",
+      "definition": "T24 mutually exclusive cell6 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_7_raw",
+      "definition": "T24 mutually exclusive cell7 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_8_raw",
+      "definition": "T24 mutually exclusive cell8 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_9_raw",
+      "definition": "T24 mutually exclusive cell9 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_10_raw",
+      "definition": "T24 mutually exclusive cell10 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_11_raw",
+      "definition": "T24 mutually exclusive cell11 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_12_raw",
+      "definition": "T24 mutually exclusive cell12 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_13_raw",
+      "definition": "T24 mutually exclusive cell13 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_14_raw",
+      "definition": "T24 mutually exclusive cell14 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_15_raw",
+      "definition": "T24 mutually exclusive cell15 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_16_raw",
+      "definition": "T24 mutually exclusive cell16 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_17_raw",
+      "definition": "T24 mutually exclusive cell17 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_18_raw",
+      "definition": "T24 mutually exclusive cell18 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_19_raw",
+      "definition": "T24 mutually exclusive cell19 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_20_raw",
+      "definition": "T24 mutually exclusive cell20 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_21_raw",
+      "definition": "T24 mutually exclusive cell21 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_22_raw",
+      "definition": "T24 mutually exclusive cell22 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "T24_23_raw",
+      "definition": "T24 mutually exclusive cell23 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "C4_0_raw",
+      "definition": "C4 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "C4_1_raw",
+      "definition": "C4 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "C4_2_raw",
+      "definition": "C4 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "C4_3_raw",
+      "definition": "C4 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_0_raw",
+      "definition": "TC20 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_1_raw",
+      "definition": "TC20 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_2_raw",
+      "definition": "TC20 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_3_raw",
+      "definition": "TC20 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_4_raw",
+      "definition": "TC20 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_5_raw",
+      "definition": "TC20 mutually exclusive cell5 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_6_raw",
+      "definition": "TC20 mutually exclusive cell6 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_7_raw",
+      "definition": "TC20 mutually exclusive cell7 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_8_raw",
+      "definition": "TC20 mutually exclusive cell8 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_9_raw",
+      "definition": "TC20 mutually exclusive cell9 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_10_raw",
+      "definition": "TC20 mutually exclusive cell10 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_11_raw",
+      "definition": "TC20 mutually exclusive cell11 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_12_raw",
+      "definition": "TC20 mutually exclusive cell12 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_13_raw",
+      "definition": "TC20 mutually exclusive cell13 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_14_raw",
+      "definition": "TC20 mutually exclusive cell14 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_15_raw",
+      "definition": "TC20 mutually exclusive cell15 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_16_raw",
+      "definition": "TC20 mutually exclusive cell16 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_17_raw",
+      "definition": "TC20 mutually exclusive cell17 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_18_raw",
+      "definition": "TC20 mutually exclusive cell18 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TC20_19_raw",
+      "definition": "TC20 mutually exclusive cell19 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_0_raw",
+      "definition": "TL10 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_1_raw",
+      "definition": "TL10 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_2_raw",
+      "definition": "TL10 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_3_raw",
+      "definition": "TL10 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_4_raw",
+      "definition": "TL10 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_5_raw",
+      "definition": "TL10 mutually exclusive cell5 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_6_raw",
+      "definition": "TL10 mutually exclusive cell6 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_7_raw",
+      "definition": "TL10 mutually exclusive cell7 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_8_raw",
+      "definition": "TL10 mutually exclusive cell8 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TL10_9_raw",
+      "definition": "TL10 mutually exclusive cell9 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_0_raw",
+      "definition": "CL8 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_1_raw",
+      "definition": "CL8 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_2_raw",
+      "definition": "CL8 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_3_raw",
+      "definition": "CL8 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_4_raw",
+      "definition": "CL8 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_5_raw",
+      "definition": "CL8 mutually exclusive cell5 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_6_raw",
+      "definition": "CL8 mutually exclusive cell6 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "CL8_7_raw",
+      "definition": "CL8 mutually exclusive cell7 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_0_raw",
+      "definition": "TCL40 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_1_raw",
+      "definition": "TCL40 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_2_raw",
+      "definition": "TCL40 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_3_raw",
+      "definition": "TCL40 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_4_raw",
+      "definition": "TCL40 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_5_raw",
+      "definition": "TCL40 mutually exclusive cell5 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_6_raw",
+      "definition": "TCL40 mutually exclusive cell6 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_7_raw",
+      "definition": "TCL40 mutually exclusive cell7 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_8_raw",
+      "definition": "TCL40 mutually exclusive cell8 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_9_raw",
+      "definition": "TCL40 mutually exclusive cell9 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_10_raw",
+      "definition": "TCL40 mutually exclusive cell10 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_11_raw",
+      "definition": "TCL40 mutually exclusive cell11 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_12_raw",
+      "definition": "TCL40 mutually exclusive cell12 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_13_raw",
+      "definition": "TCL40 mutually exclusive cell13 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_14_raw",
+      "definition": "TCL40 mutually exclusive cell14 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_15_raw",
+      "definition": "TCL40 mutually exclusive cell15 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_16_raw",
+      "definition": "TCL40 mutually exclusive cell16 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_17_raw",
+      "definition": "TCL40 mutually exclusive cell17 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_18_raw",
+      "definition": "TCL40 mutually exclusive cell18 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_19_raw",
+      "definition": "TCL40 mutually exclusive cell19 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_20_raw",
+      "definition": "TCL40 mutually exclusive cell20 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_21_raw",
+      "definition": "TCL40 mutually exclusive cell21 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_22_raw",
+      "definition": "TCL40 mutually exclusive cell22 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_23_raw",
+      "definition": "TCL40 mutually exclusive cell23 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_24_raw",
+      "definition": "TCL40 mutually exclusive cell24 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_25_raw",
+      "definition": "TCL40 mutually exclusive cell25 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_26_raw",
+      "definition": "TCL40 mutually exclusive cell26 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_27_raw",
+      "definition": "TCL40 mutually exclusive cell27 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_28_raw",
+      "definition": "TCL40 mutually exclusive cell28 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_29_raw",
+      "definition": "TCL40 mutually exclusive cell29 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_30_raw",
+      "definition": "TCL40 mutually exclusive cell30 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_31_raw",
+      "definition": "TCL40 mutually exclusive cell31 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_32_raw",
+      "definition": "TCL40 mutually exclusive cell32 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_33_raw",
+      "definition": "TCL40 mutually exclusive cell33 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_34_raw",
+      "definition": "TCL40 mutually exclusive cell34 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_35_raw",
+      "definition": "TCL40 mutually exclusive cell35 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_36_raw",
+      "definition": "TCL40 mutually exclusive cell36 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_37_raw",
+      "definition": "TCL40 mutually exclusive cell37 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_38_raw",
+      "definition": "TCL40 mutually exclusive cell38 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "TCL40_39_raw",
+      "definition": "TCL40 mutually exclusive cell39 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_0_raw",
+      "definition": "WD24 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_1_raw",
+      "definition": "WD24 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_2_raw",
+      "definition": "WD24 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_3_raw",
+      "definition": "WD24 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_4_raw",
+      "definition": "WD24 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_5_raw",
+      "definition": "WD24 mutually exclusive cell5 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_6_raw",
+      "definition": "WD24 mutually exclusive cell6 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_7_raw",
+      "definition": "WD24 mutually exclusive cell7 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_8_raw",
+      "definition": "WD24 mutually exclusive cell8 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_9_raw",
+      "definition": "WD24 mutually exclusive cell9 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_10_raw",
+      "definition": "WD24 mutually exclusive cell10 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_11_raw",
+      "definition": "WD24 mutually exclusive cell11 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_12_raw",
+      "definition": "WD24 mutually exclusive cell12 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_13_raw",
+      "definition": "WD24 mutually exclusive cell13 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_14_raw",
+      "definition": "WD24 mutually exclusive cell14 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_15_raw",
+      "definition": "WD24 mutually exclusive cell15 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_16_raw",
+      "definition": "WD24 mutually exclusive cell16 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_17_raw",
+      "definition": "WD24 mutually exclusive cell17 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_18_raw",
+      "definition": "WD24 mutually exclusive cell18 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_19_raw",
+      "definition": "WD24 mutually exclusive cell19 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_20_raw",
+      "definition": "WD24 mutually exclusive cell20 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_21_raw",
+      "definition": "WD24 mutually exclusive cell21 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_22_raw",
+      "definition": "WD24 mutually exclusive cell22 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WD24_23_raw",
+      "definition": "WD24 mutually exclusive cell23 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_0_raw",
+      "definition": "WE24 mutually exclusive cell0 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_1_raw",
+      "definition": "WE24 mutually exclusive cell1 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_2_raw",
+      "definition": "WE24 mutually exclusive cell2 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_3_raw",
+      "definition": "WE24 mutually exclusive cell3 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_4_raw",
+      "definition": "WE24 mutually exclusive cell4 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_5_raw",
+      "definition": "WE24 mutually exclusive cell5 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_6_raw",
+      "definition": "WE24 mutually exclusive cell6 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_7_raw",
+      "definition": "WE24 mutually exclusive cell7 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_8_raw",
+      "definition": "WE24 mutually exclusive cell8 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_9_raw",
+      "definition": "WE24 mutually exclusive cell9 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_10_raw",
+      "definition": "WE24 mutually exclusive cell10 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_11_raw",
+      "definition": "WE24 mutually exclusive cell11 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_12_raw",
+      "definition": "WE24 mutually exclusive cell12 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_13_raw",
+      "definition": "WE24 mutually exclusive cell13 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_14_raw",
+      "definition": "WE24 mutually exclusive cell14 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_15_raw",
+      "definition": "WE24 mutually exclusive cell15 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_16_raw",
+      "definition": "WE24 mutually exclusive cell16 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_17_raw",
+      "definition": "WE24 mutually exclusive cell17 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_18_raw",
+      "definition": "WE24 mutually exclusive cell18 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_19_raw",
+      "definition": "WE24 mutually exclusive cell19 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_20_raw",
+      "definition": "WE24 mutually exclusive cell20 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_21_raw",
+      "definition": "WE24 mutually exclusive cell21 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_22_raw",
+      "definition": "WE24 mutually exclusive cell22 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    },
+    {
+      "name": "WE24_23_raw",
+      "definition": "WE24 mutually exclusive cell23 count/family valid N",
+      "unit": "fraction",
+      "missing_rule": "zero family denominator ->NA"
+    }
+  ],
+  "raw_counts": "integer; zero exact observed empty cell, not latent probability0",
+  "periods": [
+    "Pooled",
+    "2024",
+    "2025"
+  ],
+  "T5_vs_original_A1": "new06-09 morning; never overwrite original07-09 peak",
+  "ID": "original 10-digit string",
+  "R20": "original include True/False/Unknown"
+}

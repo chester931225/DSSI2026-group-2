@@ -1,0 +1,46 @@
+{
+  "source_level": "Detailed planning only builds originalB2; official main archive alreadyinUnit1.4 but notusedB2",
+  "raw": {
+    "15518features": true,
+    "143invalid": true,
+    "296keys_nottypes": true,
+    "working_CRS": "EPSG3826 GradeB, original PRJ absent",
+    "source_snapshot": "2025-01 content description /2026-04-09 resource; not legal effective date or two annualobservations"
+  },
+  "readable_steps": [
+    "Five-field exact v2 research mapping; other recognized classes retained",
+    "105 consistent linework working repairs;38 method-sensitive candidate unions withheld",
+    "Same-class unions; cross-class overlap and known-unknown/sensitive withheld from all reliable classes; no category priority",
+    "Unclassified and uncovered join original Q; original fixed village area denominator; no renormalization",
+    "0.1m² area tolerance, 1e-4 zoning grid only; original boundaries unchanged"
+  ],
+  "original_helper_sha256": "a5d1a8bbc8b0473921340b01af09506902123030502a61035def77c83af7b2a4",
+  "raw_source_SHA_binding": {
+    "data/raw/細計-面.shp": "67d2ecc469383459e43f2609cf384a4129e09b27c590cbbb82dfa750eba758ee",
+    "data/raw/細計-面.shx": "277e5f623c5c81865aa7288fac979a279b340899a4b3bc4335638f797fc5fd69",
+    "data/raw/細計-面.dbf": "29b0484feef66c6c8417821ada8a28ed1edc0efcdffb492476fe7ada8739e1d4",
+    "data/raw/細計-文.shp": "fa1767fc78c69b7683ec53e0fab8937bac6c33868bedee3c3dcc2ed38dcab731",
+    "data/raw/細計-文.shx": "32d642964d494f49d08830f9c12857f9f4995b56eebf09ef2be994034b864760",
+    "data/raw/細計-文.dbf": "eba92881fc11e574f24024380c946d73cf213e86040663c4070d15b1d552a7be",
+    "data/raw/G97_A_CAVLGE_P.shp": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+    "data/raw/G97_A_CAVLGE_P.shx": "ab7bc5e63229f676d3580b68e98db59b91a2d327c74ca23b0000ca1c568d414e",
+    "data/raw/G97_A_CAVLGE_P.dbf": "2f43f92e84279a45b2512cf453e9b72f706d1ad1402665c946b1a354f75d8577",
+    "data/raw/G97_A_CAVLGE_P.prj": "8dac7d82ea889063f9eaa7df408fcaeb7307d32831ea973b6534d0139a4523c5",
+    "data/raw/G97_A_CAVLGE_P.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "data/processed/taipei_village_base.csv": "db0a225df3568ddb2a47eab1e1d28843e1594dec37956c57eea926e444968209",
+    "data/processed/taipei_village_base_schema.json": "a7e5e3b4d77ab506736ecc940e26a87df6cace3a738cbdaeef1e835e6bed7070",
+    "data/processed/taipei_village_base_documentation.ipynb": "a843d587788b4ea6a943cc05d9413908cf8b66b2f73f9fdbec01e2ab52edd535",
+    "data/processed/urban_zoning_crosswalk.csv": "4326d92d1567167ca67c13dc1c083426bf6d4d789b88ed5da1feec422306383f",
+    "data/processed/urban_zoning_crosswalk_documentation.ipynb": "b931add933d943890b9ec8fbed463836d28838632cec3a5f0636ff0f6b9fa36d",
+    "data/raw/taipei_urban_planning_raw_documentation.ipynb": "bb3dd6bca248ce866b30766762d100cd926e7cbed30f0165381f531709b8aa8f",
+    "data/raw/unit14_urban_planning_evidence.zip": "695e15f7230c076b2b827f72b4337273ff795f6fc7e9c52680641c972dd72730",
+    "data/raw/unit14_urban_planning_evidence_documentation.ipynb": "ec2e9b002441d10b26b426f6d43cf6c5dd9c598ca058cda81a2f9f058e02dc55",
+    "data/raw/unit15_zoning_classification_evidence.zip": "82effe1535fc7577d73accf81ee0663daa78944a11517b9e50c7bc2e197ba9b9",
+    "data/raw/unit15_zoning_classification_evidence_documentation.ipynb": "15f164fd91f2b6459c56e789001bc928e8dd96f01e14e2ff4c311e758ce14c35",
+    "data/code/taipei_urban_planning_crs_validation.ipynb": "cf9cd6a6d46a943fab2f148db114d1ad49a605a664a2ee6109761df8e588b839",
+    "data/code/taipei_urban_planning_geometry_validation.ipynb": "b5c8b2358dc9774c744639c94d85961e44ec8230f223d63387cd6846605e04b7",
+    "data/code/taipei_data_integration_readiness.ipynb": "6048ff52d7653c9ec9d4b32cf2b78da2fb1b22dc0db0164cc48c4d2d98dd338b"
+  },
+  "canonical_B2_SHA": "1af7ce133e62a1188e8755a1e4e7bc55db8b89d639f089f1c75319c8a9ee0269",
+  "original_B2_modified": false
+}

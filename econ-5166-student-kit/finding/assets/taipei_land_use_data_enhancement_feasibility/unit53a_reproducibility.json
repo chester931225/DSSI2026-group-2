@@ -1,0 +1,330 @@
+{
+  "independent_checks": [
+    {
+      "check": "609fixedexpected",
+      "status": "Pass"
+    },
+    {
+      "check": "12negative",
+      "status": "Pass"
+    },
+    {
+      "check": "975previousprotected",
+      "status": "Pass"
+    },
+    {
+      "check": "456uniqueIDs",
+      "status": "Pass"
+    },
+    {
+      "check": "12districts",
+      "status": "Pass"
+    },
+    {
+      "check": "oldareas_exact",
+      "status": "Pass"
+    },
+    {
+      "check": "areaweighted",
+      "status": "Pass"
+    },
+    {
+      "check": "equalvillage",
+      "status": "Pass"
+    },
+    {
+      "check": "area_vs_unionnotconfused",
+      "status": "Pass"
+    },
+    {
+      "check": "exclusiveareas_sum_Q",
+      "status": "Pass"
+    },
+    {
+      "check": "atomic_union_Q",
+      "status": "Pass"
+    },
+    {
+      "check": "atoms_mutuallyexclusive",
+      "status": "Pass"
+    },
+    {
+      "check": "unattributed_preserved",
+      "status": "Pass"
+    },
+    {
+      "check": "nonexclusiveflagsnotadditive",
+      "status": "Pass"
+    },
+    {
+      "check": "dictionary296nottypes",
+      "status": "Pass"
+    },
+    {
+      "check": "pilot<=36",
+      "status": "Pass"
+    },
+    {
+      "check": "12districtsample",
+      "status": "Pass"
+    },
+    {
+      "check": "candidateunion",
+      "status": "Pass"
+    },
+    {
+      "check": "sourceoverlapnotdoublecount",
+      "status": "Pass"
+    },
+    {
+      "check": "mainCRScontrol",
+      "status": "Pass"
+    },
+    {
+      "check": "parkXMLCRS",
+      "status": "Pass"
+    },
+    {
+      "check": "nationalparknotoriginalfive",
+      "status": "Pass"
+    },
+    {
+      "check": "untestedzerogain",
+      "status": "Pass"
+    },
+    {
+      "check": "samplegainnotextrapolated",
+      "status": "Pass"
+    },
+    {
+      "check": "gaincontainedQ",
+      "status": "Pass"
+    },
+    {
+      "check": "independent_fixed_boundary_36_gain_intersections",
+      "status": "Pass"
+    },
+    {
+      "check": "nested_residential",
+      "status": "Pass"
+    },
+    {
+      "check": "nested_commercial",
+      "status": "Pass"
+    },
+    {
+      "check": "nested_industrial",
+      "status": "Pass"
+    },
+    {
+      "check": "nested_educational",
+      "status": "Pass"
+    },
+    {
+      "check": "nested_park_green",
+      "status": "Pass"
+    },
+    {
+      "check": "20bounds_original_and_pilot",
+      "status": "Pass"
+    },
+    {
+      "check": "120hypotheticalscenarios",
+      "status": "Pass"
+    },
+    {
+      "check": "scenarios_independent_formula",
+      "status": "Pass"
+    },
+    {
+      "check": "missingnot3",
+      "status": "Pass"
+    },
+    {
+      "check": "weights",
+      "status": "Pass"
+    },
+    {
+      "check": "noincompleterank",
+      "status": "Pass"
+    },
+    {
+      "check": "actualusepilotBlocked",
+      "status": "Pass"
+    },
+    {
+      "check": "eightofficialcandidatevariables",
+      "status": "Pass"
+    },
+    {
+      "check": "mixfixedJ9",
+      "status": "Pass"
+    },
+    {
+      "check": "allacquiredhashes",
+      "status": "Pass"
+    },
+    {
+      "check": "futureauthfalse",
+      "status": "Pass"
+    },
+    {
+      "check": "noformaladoption",
+      "status": "Pass"
+    }
+  ],
+  "synthetic_GIS_and_numeric_tests": [
+    {
+      "case": "completecoverage",
+      "Pass": true
+    },
+    {
+      "case": "partialcoverage",
+      "Pass": true
+    },
+    {
+      "case": "nocoverage",
+      "Pass": true
+    },
+    {
+      "case": "sameclassunionnotrawsum",
+      "Pass": true
+    },
+    {
+      "case": "crossclasswithhold",
+      "Pass": true
+    },
+    {
+      "case": "knownunknownoverlap",
+      "Pass": true
+    },
+    {
+      "case": "mixedcauseexists",
+      "Pass": true
+    },
+    {
+      "case": "exclusivepartition",
+      "Pass": true
+    },
+    {
+      "case": "pairdisjoint",
+      "Pass": true
+    },
+    {
+      "case": "incompatiblesemanticszerogain",
+      "Pass": true
+    },
+    {
+      "case": "multisourcenodoublecount",
+      "Pass": true
+    },
+    {
+      "case": "partialclassadmissibility",
+      "Pass": true
+    },
+    {
+      "case": "originalbounds",
+      "Pass": true
+    },
+    {
+      "case": "featurespecificbounds",
+      "Pass": true
+    },
+    {
+      "case": "groupdifferencebounds",
+      "Pass": true
+    },
+    {
+      "case": "untestedunchanged",
+      "Pass": true
+    },
+    {
+      "case": "entropy0",
+      "Pass": true
+    },
+    {
+      "case": "entropy1",
+      "Pass": true
+    },
+    {
+      "case": "incompleteentropyNA",
+      "Pass": true
+    },
+    {
+      "case": "unknowncostNA",
+      "Pass": true
+    },
+    {
+      "case": "incompletenorank",
+      "Pass": true
+    },
+    {
+      "case": "fixedJnotpresentJ",
+      "Pass": true
+    },
+    {
+      "case": "zeroareaNA",
+      "Pass": true
+    },
+    {
+      "case": "candidateunionoverlap",
+      "Pass": true
+    }
+  ],
+  "negative_tests": [
+    {
+      "case": "missingapproval",
+      "rejected": true
+    },
+    {
+      "case": "modify_B2",
+      "rejected": true
+    },
+    {
+      "case": "formal_new_data",
+      "rejected": true
+    },
+    {
+      "case": "paid",
+      "rejected": true
+    },
+    {
+      "case": "application",
+      "rejected": true
+    },
+    {
+      "case": "fit",
+      "rejected": true
+    },
+    {
+      "case": "5.3B",
+      "rejected": true
+    },
+    {
+      "case": "5.3C",
+      "rejected": true
+    },
+    {
+      "case": "5.4",
+      "rejected": true
+    },
+    {
+      "case": "Chapter6",
+      "rejected": true
+    },
+    {
+      "case": "unclear_license",
+      "rejected": true
+    },
+    {
+      "case": "fixed_fingerprint_mismatch",
+      "rejected": true
+    }
+  ],
+  "previous_files_protected": 975,
+  "fixed_sources": 609,
+  "formal_model_fit_calls": 0,
+  "actual_use_GIS": "Blocked not performed",
+  "FullModeB": false,
+  "scope": "Independent savedgeometryset invariants, sourceB2/formulas; originalrawrepairreconstruction reused frozencontract, not claimed independentglobaltopologycertification"
+}

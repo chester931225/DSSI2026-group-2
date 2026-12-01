@@ -1,0 +1,164 @@
+{
+  "original_registry": {
+    "status": "proposed_pending_student_method_review",
+    "statistical_protocol_approved": false,
+    "external_B_C_analysis_executed": false,
+    "unit52_execution_authorized": false,
+    "hypotheses": [
+      {
+        "hypothesis_id": "H5-1",
+        "research_question": "側撞與路口的相對差異是否伴隨道路網／設施差異？",
+        "target_cluster_comparison": "0 vs1/2",
+        "external_variables": [
+          "osm_road_density",
+          "osm_major_road_ratio",
+          "observed_signal_location_density",
+          "crosswalk_area_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "側撞26.274%，群1為14.845%；路口是描述之一，主模型Location BSS僅9.01%。",
+        "priority": "core_road_supplementary_facilities",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-2",
+        "research_question": "追撞偏高群是否有不同主要道路及可觀測路寬？",
+        "target_cluster_comparison": "1 vs0/2",
+        "external_variables": [
+          "osm_major_road_ratio",
+          "median_annotated_road_width"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群1追撞18.949%，群0為11.426%、群2為8.459%。",
+        "priority": "core_road_supplementary_width",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-3",
+        "research_question": "人車碰撞代理相對較高群是否有不同人口密度或行穿設施？",
+        "target_cluster_comparison": "2 vs0/1",
+        "external_variables": [
+          "population_density",
+          "crosswalk_area_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群2人車碰撞代理13.487%，群0為9.343%、群1為6.806%。",
+        "priority": "core_population_supplementary_facilities",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-4",
+        "research_question": "週末偏高群是否有不同已識別分區組成？",
+        "target_cluster_comparison": "2 vs0/1",
+        "external_variables": [
+          "residential_observed_share",
+          "commercial_observed_share",
+          "industrial_observed_share",
+          "educational_observed_share",
+          "park_green_observed_share"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群2週末25.981%，群0為19.760%、群1為21.811%。",
+        "priority": "supplementary",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-5",
+        "research_question": "三群觀測事故負擔是否不同？",
+        "target_cluster_comparison": "omnibus; all3pairs",
+        "external_variables": [
+          "observed_accident_count",
+          "injuries_observed_sum",
+          "mean_injuries_per_accident",
+          "mean_annual_observed_accidents_per_fixed_km2"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "事故比例不表示事故量；四項負擔以正式C契約衡量。",
+        "priority": "primary_C",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-6",
+        "research_question": "三群戶籍人口年齡結構是否不同？",
+        "target_cluster_comparison": "omnibus; all3pairs",
+        "external_variables": [
+          "elderly_ratio",
+          "children_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "內部事故組成不足以推論人口年齡；此為外部待驗證問題。",
+        "priority": "primary_B",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      }
+    ],
+    "timing": "Formulated after Chapter4 accident-profile evidence, before this project executes external group comparisons; not a pre-data preregistration."
+  },
+  "source_sha256": "338f5f4a787eadf2dac31add085a34d852c7f260a576f2a5ca057e9c39e9d5ee",
+  "timing": "PostChapter4/pre-external contrast, not before all data contact"
+}

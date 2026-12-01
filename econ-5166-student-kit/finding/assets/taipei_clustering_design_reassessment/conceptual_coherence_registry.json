@@ -1,0 +1,43 @@
+{
+  "candidates": {
+    "T5": {
+      "measurement_target": "互斥五時段事故占比",
+      "common_concept": "時間分布",
+      "similarity": "sqrt組成歐氏距離與Hellinger成比例",
+      "information_omitted": "路口、週末／活動暴露，以及未納入的時間或碰撞細節",
+      "policy_relevance": "描述事故時段／碰撞背景，不推交通行為原因",
+      "main_limitation": "有限分母與零格、分布重疊；Hellinger不使用時間循環順序",
+      "before_fit_justification": "全部輸入共同衡量指定分布，不需要事後挑高低特徵形成概念"
+    },
+    "T24": {
+      "measurement_target": "完整逐小時相對事故曲線",
+      "common_concept": "時間分布",
+      "similarity": "sqrt組成歐氏距離與Hellinger成比例",
+      "information_omitted": "路口、週末／活動暴露，以及未納入的時間或碰撞細節",
+      "policy_relevance": "描述事故時段／碰撞背景，不推交通行為原因",
+      "main_limitation": "有限分母與零格、分布重疊；Hellinger不使用時間循環順序",
+      "before_fit_justification": "全部輸入共同衡量指定分布，不需要事後挑高低特徵形成概念"
+    },
+    "C4": {
+      "measurement_target": "互斥四類碰撞組成",
+      "common_concept": "碰撞組成",
+      "similarity": "sqrt組成歐氏距離與Hellinger成比例",
+      "information_omitted": "路口、週末／活動暴露，以及未納入的時間或碰撞細節",
+      "policy_relevance": "描述事故時段／碰撞背景，不推交通行為原因",
+      "main_limitation": "有限分母與零格、分布重疊；Hellinger不使用時間循環順序",
+      "before_fit_justification": "全部輸入共同衡量指定分布，不需要事後挑高低特徵形成概念"
+    },
+    "TC20": {
+      "measurement_target": "同一事故五時段×四碰撞共同分布",
+      "common_concept": "時間碰撞聯合分布",
+      "similarity": "sqrt組成歐氏距離與Hellinger成比例",
+      "information_omitted": "路口、週末／活動暴露，以及未納入的時間或碰撞細節",
+      "policy_relevance": "描述事故時段／碰撞背景，不推交通行為原因",
+      "main_limitation": "有限分母與零格、分布重疊；Hellinger不使用時間循環順序",
+      "before_fit_justification": "全部輸入共同衡量指定分布，不需要事後挑高低特徵形成概念"
+    }
+  },
+  "original_M03": "不同面向邊際提供整體資訊壓縮，不能僅以低相關否定，也不能當共同事故機制",
+  "original_M04": "區塊等權多面向輸入，原地點導向是觀察到的BSS，不等於設定只用地點",
+  "not_formal_multiview_algorithm": true
+}

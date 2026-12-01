@@ -1,0 +1,50 @@
+claim,model,variable,comparison,baseline_smd,status,max_global_abs_delta_smd,LODO_influential_district,within_support_districts,within_same_direction,within_opposite_direction,within_warning
+A,primary,elderly_ratio,0-1,-0.62679602863996098,Broadly consistent,0.08239147177092121,大安區,7,5,2,District-specific heterogeneity remains; no spatial confounding adjustment
+A,primary,elderly_ratio,0-2,-0.57421646853156616,Broadly consistent,0.10770234772718917,萬華區,8,5,3,District-specific heterogeneity remains; no spatial confounding adjustment
+A,primary,children_ratio,0-1,0.20137438543350059,Broadly consistent,0.083946062839583918,松山區,7,6,1,District-specific heterogeneity remains; no spatial confounding adjustment
+A,primary,children_ratio,0-2,0.45581572733450254,Broadly consistent,0.14713466564131994,萬華區,8,5,3,District-specific heterogeneity remains; no spatial confounding adjustment
+B,primary,osm_major_road_ratio,0-1,-0.6173571828071005,Broadly consistent,0.11224091377003109,北投區,7,7,0,District-specific heterogeneity remains; no spatial confounding adjustment
+B,primary,osm_major_road_ratio,1-2,0.79928924267194745,Broadly consistent,0.090739176963699153,松山區,8,8,0,District-specific heterogeneity remains; no spatial confounding adjustment
+C,primary,population_density,0-2,-0.56063506312546452,Broadly consistent,0.13708218999815769,士林區,8,6,2,District-specific heterogeneity remains; no spatial confounding adjustment
+C,primary,population_density,1-2,-0.51548830153032532,Broadly consistent,0.089447452116509618,萬華區,8,8,0,District-specific heterogeneity remains; no spatial confounding adjustment
+D,primary,osm_road_density,0-1,-0.30076980587565527,Broadly consistent,0.11508052167779864,士林區,7,4,3,District-specific heterogeneity remains; no spatial confounding adjustment
+D,primary,osm_road_density,0-2,-0.14973999939004939,Broadly consistent,0.10619219294478699,士林區,8,4,4,District-specific heterogeneity remains; no spatial confounding adjustment
+D,primary,osm_road_density,1-2,0.14287614106118085,Broadly consistent,0.10736018205915071,中山區,8,3,5,District-specific heterogeneity remains; no spatial confounding adjustment
+E,comparison,population_density,1-0,0.5765109571853092,Broadly consistent,0.08224381664908742,中正區,12,11,1,District-specific heterogeneity remains; no spatial confounding adjustment
+E,comparison,osm_road_density,1-0,0.59799649635058838,Broadly consistent,0.12392418646413361,士林區,12,11,1,District-specific heterogeneity remains; no spatial confounding adjustment
+E,comparison,osm_major_road_ratio,1-0,-0.41059030781706185,Broadly consistent,0.060398443590392425,萬華區,12,12,0,District-specific heterogeneity remains; no spatial confounding adjustment
+E,comparison,observed_signal_location_density,1-0,0.42994196731146728,Broadly consistent,0.11938493125481087,信義區,12,11,1,District-specific heterogeneity remains; no spatial confounding adjustment
+E,comparison,crosswalk_area_ratio,1-0,0.60472701798183359,Broadly consistent,0.12405037257182516,松山區,12,12,0,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,residential_observed_share,0-1,0.21410235670989988,Data-quality-limited,0.17222498821728652,文山區,7,6,1,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,residential_observed_share,0-2,-0.095443899452583261,Data-quality-limited,0.26703995846875278,文山區,8,5,3,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,residential_observed_share,1-2,-0.29020044752453694,Data-quality-limited,0.38561236434588031,大安區,8,7,1,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,commercial_observed_share,0-1,-0.2795345488387177,Data-quality-limited,0.66543944090410334,大同區,7,4,3,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,commercial_observed_share,0-2,-0.39044470539575465,Data-quality-limited,1.0767608658921977,大同區,8,7,1,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,commercial_observed_share,1-2,-0.14930960189636491,Data-quality-limited,0.53337916181999045,信義區,8,7,1,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,industrial_observed_share,0-1,0.27265579117044164,Data-quality-limited,0.1298846039977043,內湖區,7,1,2,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,industrial_observed_share,0-2,0.41291289595999092,Data-quality-limited,0.089192585323648654,南港區,8,3,1,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,industrial_observed_share,1-2,0.18527608453332739,Data-quality-limited,0.3232941068354091,中山區,8,3,2,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,educational_observed_share,0-1,0.0028228126322208426,Data-quality-limited,0.29656119875670528,大安區,7,2,5,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,educational_observed_share,0-2,0.19952929791109819,Data-quality-limited,0.32339157271489449,文山區,8,4,4,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,educational_observed_share,1-2,0.18981612092316671,Data-quality-limited,0.38718814324319667,大安區,8,7,1,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,park_green_observed_share,0-1,0.36525913832044188,Data-quality-limited,0.17980678622271656,內湖區,7,4,3,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,park_green_observed_share,0-2,0.49646710772936753,Data-quality-limited,0.16576096827096176,內湖區,8,7,1,District-specific heterogeneity remains; no spatial confounding adjustment
+F,primary,park_green_observed_share,1-2,0.10143868704120551,Data-quality-limited,0.20274924651641696,信義區,8,3,5,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,observed_accident_count,0-1,-0.36052959875790536,Broadly consistent,0.16339296968093842,內湖區,7,6,1,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,observed_accident_count,0-2,0.37210399684308021,Broadly consistent,0.1019701091722412,文山區,8,5,3,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,observed_accident_count,1-2,0.83089376661169845,Broadly consistent,0.11159332950453349,大安區,8,8,0,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,injuries_observed_sum,0-1,-0.39107222134310754,Broadly consistent,0.15449882248313157,內湖區,7,6,1,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,injuries_observed_sum,0-2,0.36198934117599091,Broadly consistent,0.10570432915266204,中正區,8,5,3,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,injuries_observed_sum,1-2,0.8413194497188804,Broadly consistent,0.10782332613519086,大安區,8,8,0,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,mean_injuries_per_accident,0-1,-0.19884122362127282,Broadly consistent,0.070107043797832835,士林區,7,5,2,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,mean_injuries_per_accident,0-2,-0.043850615098227276,Limited baseline difference,0.12897616010925586,萬華區,8,3,5,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,mean_injuries_per_accident,1-2,0.17050485168292442,Broadly consistent,0.069935252275198159,萬華區,8,6,2,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,mean_annual_observed_accidents_per_fixed_km2,0-1,-0.60755136832743528,Broadly consistent,0.14740448205044487,中正區,7,4,3,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,mean_annual_observed_accidents_per_fixed_km2,0-2,-0.31972456460963117,Broadly consistent,0.14960132714759927,中正區,8,5,3,District-specific heterogeneity remains; no spatial confounding adjustment
+G,primary,mean_annual_observed_accidents_per_fixed_km2,1-2,0.29399499419504743,Broadly consistent,0.083284575047126302,信義區,8,4,4,District-specific heterogeneity remains; no spatial confounding adjustment
+G,comparison,observed_accident_count,1-0,-0.24151208530843438,Broadly consistent,0.11567107076759259,中正區,12,9,3,District-specific heterogeneity remains; no spatial confounding adjustment
+G,comparison,injuries_observed_sum,1-0,-0.23947213536448203,Broadly consistent,0.12083008022702624,中正區,12,9,3,District-specific heterogeneity remains; no spatial confounding adjustment
+G,comparison,mean_injuries_per_accident,1-0,-0.09882036170823677,Limited baseline difference,0.14013209790357556,士林區,12,6,6,District-specific heterogeneity remains; no spatial confounding adjustment
+G,comparison,mean_annual_observed_accidents_per_fixed_km2,1-0,0.28388072246224222,Broadly consistent,0.15253276550777661,信義區,12,10,2,District-specific heterogeneity remains; no spatial confounding adjustment
+H,comparison,all19,all fixed pairs,,基準histogram overlap 0.688840–0.957536; ECDF與區內異質另表,,,,,,重疊不是posterior或分類錯誤機率
+H,primary,all19,all fixed pairs,,基準histogram overlap 0.596765–0.966815; ECDF與區內異質另表,,,,,,重疊不是posterior或分類錯誤機率

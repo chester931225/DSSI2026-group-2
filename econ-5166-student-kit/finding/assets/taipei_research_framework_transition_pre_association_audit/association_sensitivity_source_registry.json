@@ -1,0 +1,27 @@
+{
+  "references": [
+    {
+      "path": "data/processed/taipei_final_analytical_annual.csv",
+      "sha256": "b2a6e14d945555b1fa3c4f01d7eadbe38cda4b537cd4327fb16e368fa29d74e6"
+    },
+    {
+      "path": "data/processed/taipei_final_analytical_pooled.csv",
+      "sha256": "ce31390a3af8d941e93b0f150f377f01772b7d748aa75756ef66c8d55a4022e2"
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/robustness_case_registry.json",
+      "sha256": "68f6445d399937e5c19026498a205e2a2c5cbe5c3341dbac6310c1e3058f4164"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_feature_denominator_registry.csv",
+      "sha256": "0c709e1a17389977a39af23b93542f0f50794a14bdbc8688dec44274915e5e52"
+    }
+  ],
+  "S0_S3": "Final long tables preserve each original assignment/boundary specification; same villages, not independent replicates",
+  "R20": "Existing excluded_ fields; remove True only; unknown retained",
+  "low_count": "Existing flags thresholds5/10/20/30/50; no threshold adopted",
+  "B2": "Existing coverage50/70/80/90/95/99 and original L/U; do not select by larger effect",
+  "U57": "Only S0 feature counts; S1/S2/S3 full joint not constructed, unavailable until separately scoped",
+  "historical_area": "Existing applicability flags separate from fixed area",
+  "additional_GIS_or_cluster_fit": false
+}

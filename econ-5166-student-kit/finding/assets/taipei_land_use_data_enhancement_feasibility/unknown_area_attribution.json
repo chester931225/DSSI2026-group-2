@@ -1,0 +1,449 @@
+{
+  "sources_exclusive": [
+    {
+      "source": "U01_uncovered",
+      "city_union_km2": 24.868473403260154,
+      "village_sum_km2": 24.868474553948438,
+      "share_original_unknown": 0.2656248599180393,
+      "affected_villages": 456,
+      "confidence": "direct reconstructed geometry",
+      "note": ""
+    },
+    {
+      "source": "U02_unclassified",
+      "city_union_km2": 47.92549733573582,
+      "village_sum_km2": 47.925497335627306,
+      "share_original_unknown": 0.511901262325604,
+      "affected_villages": 11,
+      "confidence": "direct reconstructed geometry",
+      "note": ""
+    },
+    {
+      "source": "U03_unclassified_compound",
+      "city_union_km2": 0.0,
+      "village_sum_km2": 0.0,
+      "share_original_unknown": 0.0,
+      "affected_villages": 0,
+      "confidence": "direct reconstructed geometry",
+      "note": "No actual unclassified compound source"
+    },
+    {
+      "source": "U04_cross_class",
+      "city_union_km2": 0.0008711078176021911,
+      "village_sum_km2": 0.000871107817604568,
+      "share_original_unknown": 9.304466646024501e-06,
+      "affected_villages": 184,
+      "confidence": "direct reconstructed geometry",
+      "note": ""
+    },
+    {
+      "source": "U05_known_unknown",
+      "city_union_km2": 8.4354476166759e-10,
+      "village_sum_km2": 8.435447616667943e-10,
+      "share_original_unknown": 9.01006045490484e-12,
+      "affected_villages": 3,
+      "confidence": "direct reconstructed geometry",
+      "note": ""
+    },
+    {
+      "source": "U06_sensitive_geometry",
+      "city_union_km2": 20.82542379908032,
+      "village_sum_km2": 20.825423799275747,
+      "share_original_unknown": 0.22244027342393347,
+      "affected_villages": 62,
+      "confidence": "direct reconstructed geometry",
+      "note": ""
+    },
+    {
+      "source": "U07_mixed_causes",
+      "city_union_km2": 0.0022745153552392707,
+      "village_sum_km2": 0.0022745152635618906,
+      "share_original_unknown": 2.42945258646411e-05,
+      "affected_villages": 51,
+      "confidence": "direct reconstructed geometry",
+      "note": "source co-occurrence preserved"
+    },
+    {
+      "source": "U07_unattributed",
+      "city_union_km2": 5.054642799094849e-07,
+      "village_sum_km2": 5.049906434522173e-07,
+      "share_original_unknown": 5.3939001620675715e-09,
+      "affected_villages": 61,
+      "confidence": "explicit unassigned residual",
+      "note": ""
+    }
+  ],
+  "flags_nonexclusive": [
+    {
+      "flag": "U01_uncovered",
+      "city_union_km2": 24.87066083012446,
+      "village_sum_km2": 24.870661980946736,
+      "affected_villages": 456,
+      "not_additive": true
+    },
+    {
+      "flag": "U02_unclassified",
+      "city_union_km2": 47.92554513823412,
+      "village_sum_km2": 47.92554513823254,
+      "affected_villages": 11,
+      "not_additive": true
+    },
+    {
+      "flag": "U04_cross_class",
+      "city_union_km2": 0.0009103915525976899,
+      "village_sum_km2": 0.0009103915526000708,
+      "affected_villages": 184,
+      "not_additive": true
+    },
+    {
+      "flag": "U05_known_unknown",
+      "city_union_km2": 4.780123091948532e-05,
+      "village_sum_km2": 4.780123091947727e-05,
+      "affected_villages": 5,
+      "not_additive": true
+    },
+    {
+      "flag": "U06_sensitive_geometry",
+      "city_union_km2": 20.827693568189048,
+      "village_sum_km2": 20.827693568393617,
+      "affected_villages": 62,
+      "not_additive": true
+    }
+  ],
+  "atomic_ledger": [
+    {
+      "atom_id": 0,
+      "flags": [
+        "U01_uncovered",
+        "U02_unclassified",
+        "U05_known_unknown"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 5.656273082058744e-09,
+      "village_sum_m2": 5.656273082058744e-09,
+      "affected_villages": 2,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_0.wkb",
+        "bytes": 272,
+        "sha256": "1d3c632632f802875865316e94e49baf6436905d6c5427f6bc99ee8cb4beeea4",
+        "area_m2": 5.656273082058744e-09,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 1,
+      "flags": [
+        "U01_uncovered",
+        "U02_unclassified",
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 1.1068197682835958e-09,
+      "village_sum_m2": 1.1068197682835958e-09,
+      "affected_villages": 2,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_1.wkb",
+        "bytes": 195,
+        "sha256": "56abc8635791d564661ab119708f762d4df2d3fd2189bece3b7b69c56e234cfb",
+        "area_m2": 1.1068197682835958e-09,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 2,
+      "flags": [
+        "U01_uncovered",
+        "U02_unclassified"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 0.0026246215697168164,
+      "village_sum_m2": 0.002624621569723577,
+      "affected_villages": 7,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_2.wkb",
+        "bytes": 4062,
+        "sha256": "d28a8d8eeedc7a1926895c62c8fac4bcf6a6211d880dbb30a5e84c04f4721bb7",
+        "area_m2": 0.0026246215697168164,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 3,
+      "flags": [
+        "U01_uncovered",
+        "U04_cross_class",
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 2.4175864381161677e-11,
+      "village_sum_m2": 2.417586617009526e-11,
+      "affected_villages": 1,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_3.wkb",
+        "bytes": 77,
+        "sha256": "1eb1501bfc7e6dd05a608455a7cfb8e0925abd0308dfbf5a3c3324ba30b3b6eb",
+        "area_m2": 2.4175864381161677e-11,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 4,
+      "flags": [
+        "U01_uncovered",
+        "U05_known_unknown"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 5.362706431645461e-09,
+      "village_sum_m2": 5.362706431645461e-09,
+      "affected_villages": 1,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_4.wkb",
+        "bytes": 288,
+        "sha256": "2932057ae53790f0759a208ad4e36535b590546dc20c6be108403c30066e1909",
+        "area_m2": 5.362706431645461e-09,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 5,
+      "flags": [
+        "U01_uncovered",
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 2187.4242209548847,
+      "village_sum_m2": 2187.424132782884,
+      "affected_villages": 49,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_5.wkb",
+        "bytes": 80446,
+        "sha256": "fd89c9314f9c52eb9e833d6648c78c592645063c896296e41bed1860c21f46d5",
+        "area_m2": 2187.4242209548847,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 6,
+      "flags": [
+        "U01_uncovered"
+      ],
+      "exclusive_category": "U01_uncovered",
+      "city_union_m2": 24868473.403261017,
+      "village_sum_m2": 24868474.55394838,
+      "affected_villages": 456,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_6.wkb",
+        "bytes": 5084748,
+        "sha256": "838d89b4d923edcbf0da9577b735a10819cb9bbb92c61023846fe971f3c4b369",
+        "area_m2": 24868473.403261017,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 7,
+      "flags": [
+        "U02_unclassified",
+        "U05_known_unknown",
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 43.054161260543836,
+      "village_sum_m2": 43.05416126054201,
+      "affected_villages": 2,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_7.wkb",
+        "bytes": 753,
+        "sha256": "f1d6af03ff54554bee3979a5c206beb26b858a57e98f76804e491e47354e59c1",
+        "area_m2": 43.054161260543836,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 8,
+      "flags": [
+        "U02_unclassified",
+        "U05_known_unknown"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 4.741356218086881,
+      "village_sum_m2": 4.74135621808667,
+      "affected_villages": 5,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_8.wkb",
+        "bytes": 4784,
+        "sha256": "41a9f53d4ff5788563adc8a75ac264294055c20931e24edc44ad314097ad335b",
+        "area_m2": 4.741356218086881,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 9,
+      "flags": [
+        "U02_unclassified",
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 0.0044492001734618,
+      "village_sum_m2": 0.004449200174517531,
+      "affected_villages": 4,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_9.wkb",
+        "bytes": 1446,
+        "sha256": "8c13ff29ff3bdcc901f42aea170a0cf19557fae37d0a7be731126d169d760cc6",
+        "area_m2": 0.0044492001734618,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 10,
+      "flags": [
+        "U02_unclassified"
+      ],
+      "exclusive_category": "U02_unclassified",
+      "city_union_m2": 47925497.335735746,
+      "village_sum_m2": 47925497.3356273,
+      "affected_villages": 11,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_10.wkb",
+        "bytes": 34252,
+        "sha256": "ed9a77a7e3604d98bcf8e3991ef7d4354ce3824344b9e766817c8220cc8ce7a9",
+        "area_m2": 47925497.335735746,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 11,
+      "flags": [
+        "U04_cross_class",
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 39.28373499241073,
+      "village_sum_m2": 39.28373499241073,
+      "affected_villages": 17,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_11.wkb",
+        "bytes": 20147,
+        "sha256": "1295ee4f8f0f3408fe0e739754893dd4f146b37481aaadc0a8daabd353a8b5bb",
+        "area_m2": 39.28373499241073,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 12,
+      "flags": [
+        "U04_cross_class"
+      ],
+      "exclusive_category": "U04_cross_class",
+      "city_union_m2": 871.1078176021869,
+      "village_sum_m2": 871.1078176045673,
+      "affected_villages": 184,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_12.wkb",
+        "bytes": 309687,
+        "sha256": "43d0d005bc5a29d7d4d832d3ecc7cc3dabe6c6ef149cf66bfd833b7f182ec398",
+        "area_m2": 871.1078176021869,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 13,
+      "flags": [
+        "U05_known_unknown",
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U07_mixed_causes",
+      "city_union_m2": 0.004807983878560376,
+      "village_sum_m2": 0.004807983878562681,
+      "affected_villages": 2,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_13.wkb",
+        "bytes": 548,
+        "sha256": "7159b042fb62f915758586d265294a750c72b50bb928cd85e17569f7fba21574",
+        "area_m2": 0.004807983878560376,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 14,
+      "flags": [
+        "U05_known_unknown"
+      ],
+      "exclusive_category": "U05_known_unknown",
+      "city_union_m2": 0.000843544761667762,
+      "village_sum_m2": 0.000843544761667512,
+      "affected_villages": 3,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_14.wkb",
+        "bytes": 2799,
+        "sha256": "93a94e756e8d692a2fe7f39074e085310bf452805704b911a99c52c3b68b38d8",
+        "area_m2": 0.000843544761667762,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 15,
+      "flags": [
+        "U06_sensitive_geometry"
+      ],
+      "exclusive_category": "U06_sensitive_geometry",
+      "city_union_m2": 20825423.79908033,
+      "village_sum_m2": 20825423.79927575,
+      "affected_villages": 62,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_15.wkb",
+        "bytes": 155214,
+        "sha256": "b73f178ca52d8d3f58ef077b31b9dcc09ae749ccd08efe002200e12a08e3fa8c",
+        "area_m2": 20825423.79908033,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    },
+    {
+      "atom_id": 16,
+      "flags": [],
+      "exclusive_category": "U07_unattributed",
+      "city_union_m2": 0.5054642799054714,
+      "village_sum_m2": 0.5049906434545125,
+      "affected_villages": 61,
+      "geometry": {
+        "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/atomic_16.wkb",
+        "bytes": 127018,
+        "sha256": "e0fb478c61f4ea7d25e861b26256992a7a63531a489f5c58f5c771618e220e20",
+        "area_m2": 0.5054642799054714,
+        "valid": true
+      },
+      "evidence": "reconstructed original-source membership; mixed means coexistence, not causal priority"
+    }
+  ],
+  "original_unknown_records": [
+    {
+      "圖層": "295",
+      "分區代碼": "陽明山公園",
+      "使用分區": null,
+      "分區說明": null,
+      "分區簡稱": "陽明山公園"
+    }
+  ],
+  "unclassified_compound_source_n": 0,
+  "formal_crosswalk_compound_keys": 296,
+  "not296_unknown_types": true,
+  "numeric_residual_not_forced_zero": true,
+  "residual_m2_sum": -0.005898009681914118,
+  "area_tolerance_m2": 0.1
+}

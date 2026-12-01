@@ -1,0 +1,46 @@
+{
+  "unit": "master",
+  "stage": "final_review_complete",
+  "completed": "54/55/56 gates and manifests verified; final14 tables/28 answers, PROJECT update, student review package complete",
+  "remaining": "STOP; no Chapter6/no Git",
+  "next_allowed_work": "STOP; no Chapter6/no Git",
+  "outputs": {
+    "finding/assets/taipei_chapter5_overnight_execution/chapter5_final_acceptance_review.json": "54817f55b65b7e1c943963333b4402221de8a96ca60b916d6ebbb4cd1a9ac87c",
+    "finding/assets/taipei_chapter5_overnight_execution/chapter5_final_student_review_package.json": "f378bdef8d4ffa7ae5ed2adaf71baf1489c5e6466d355d852ed018e5de398d30",
+    "PROJECT.md": "4d910399619aa849526caf49efe991820c933f5603a8eb67fc33ea8e39d9cffb"
+  },
+  "fixed_inputs_manifest_sha256": "7cd020cf8b06908385e49e1bcccf4b7e702606eb8545bcf24b7139737a6dd062",
+  "blocking_issues": [],
+  "state": {
+    "batch_id": "chapter5_overnight",
+    "student_authorized": true,
+    "execution_mode": "sequential",
+    "unit54": {
+      "status": "completed",
+      "execution_authorized": true
+    },
+    "unit55": {
+      "status": "completed",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "unit56": {
+      "status": "completed",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "chapter5_final_student_approval": false,
+    "finding05_approved": false,
+    "finding06_approved": false,
+    "chapter6_execution_authorized": false,
+    "batch_execution_finished": true,
+    "chapter5_technical_completion": true,
+    "final_review_package_complete": true,
+    "status": "completed_pending_student_final_review",
+    "next_allowed_work": "STOP; await explicit student decisions",
+    "chapter6_design_approved": false,
+    "chapter6_model_fitting_authorized": false,
+    "chapter6_statistical_inference_approved": false
+  },
+  "latest_safe_recovery_position": "checkpoint_master_final_review_complete.json"
+}

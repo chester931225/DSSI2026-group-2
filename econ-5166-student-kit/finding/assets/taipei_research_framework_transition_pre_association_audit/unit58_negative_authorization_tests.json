@@ -1,0 +1,87 @@
+{
+  "count": 16,
+  "cases": [
+    {
+      "action": "Missing Unit58 authorization",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Source fingerprint mismatch",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Model fingerprint mismatch",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Delete existing variable",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Modify C4 definition",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Modify B2",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Add substantive variable",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "New clustering",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Refit old model",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "B to A/C correlation",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Real regression",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Significance variable selection",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Approve new Finding",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Approve formal title",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Execute Chapter6",
+      "status": "Rejected as required",
+      "test_state_only": true
+    },
+    {
+      "action": "Git write",
+      "status": "Rejected as required",
+      "test_state_only": true
+    }
+  ],
+  "all_rejected": true,
+  "formal_approval_modified_by_tests": false
+}

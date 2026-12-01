@@ -1,0 +1,331 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "01 protected historical artifacts",
+      "passed": true,
+      "detail": {
+        "previous": 1240,
+        "expected": 689
+      }
+    },
+    {
+      "check": "02 authorization reserved decisions",
+      "passed": true,
+      "detail": {
+        "unit57_execution_authorized": true,
+        "source_sha256": "e44c47fae7a149dfe6d5dcd0ae356876d76ddf11f86e46daea7e72363bb52827",
+        "old_Chapter5_technical_inputs_accepted": true,
+        "chapter5_final_student_approval": false,
+        "new_primary_model_approved": false,
+        "new_comparison_model_approved": false,
+        "new_clustering_architecture_approved": false,
+        "finding05_approved": false,
+        "finding06_approved": false,
+        "chapter6_execution_authorized": false,
+        "git_write_authorized": false,
+        "teacher_whole_team_acceptance": "unconfirmed"
+      }
+    },
+    {
+      "check": "03 two-phase frozen registry",
+      "passed": true,
+      "detail": 396
+    },
+    {
+      "check": "04 new data fingerprints",
+      "passed": true,
+      "detail": {
+        "families": {
+          "T5": 5,
+          "T24": 24,
+          "C4": 4,
+          "TC20": 20
+        },
+        "T5_hours": [
+          [
+            6,
+            7,
+            8
+          ],
+          [
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          [
+            17,
+            18
+          ],
+          [
+            19,
+            20,
+            21
+          ],
+          [
+            22,
+            23,
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ],
+        "collision_codes": {
+          "rear": [
+            13
+          ],
+          "side": [
+            16
+          ],
+          "pedestrian_proxy": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "other": "known valid not previous; never missing/unknown"
+        },
+        "joint_common_denominator": true,
+        "prepared_file": "data/processed/unit57_village_feature_counts.csv",
+        "prepared_sha256": "f6d03c19cd1379e81eb6365d003c50fa5ec875c44d251137b5a727480e6b538a",
+        "events_file": "data/temp/unit57/unit57_accident_events.csv.gz",
+        "events_sha256": "800decc5ac7bbc7be46c493328a92fce93c5c55ab2e65f64041bbaa4b9480dd8",
+        "statistical_fit": false,
+        "events_distribution": "local ignored dependency only; not public delivery"
+      }
+    },
+    {
+      "check": "05 keys and row counts",
+      "passed": true,
+      "detail": [
+        44212,
+        1368
+      ]
+    },
+    {
+      "check": "06 source records and S0 assignment",
+      "passed": true,
+      "detail": "source-row IDs retained; no new dedup/GIS"
+    },
+    {
+      "check": "07 annual counts",
+      "passed": true,
+      "detail": {
+        "2025": 22292,
+        "2024": 21920
+      }
+    },
+    {
+      "check": "08 time partition and known valid collision",
+      "passed": true,
+      "detail": "15 excluded collision records not Other"
+    },
+    {
+      "check": "09 source hourly/location flags",
+      "passed": true,
+      "detail": "all source flags independently recoded"
+    },
+    {
+      "check": "10 actual joints and triple",
+      "passed": true,
+      "detail": "eventwise, not products of marginal probabilities"
+    },
+    {
+      "check": "11 conditional weekday/weekend events",
+      "passed": true,
+      "detail": "zero denominator preserved"
+    },
+    {
+      "check": "12 all1368 complete counts and distributions",
+      "passed": true,
+      "detail": "9 families independently groupby; no analysis helper"
+    },
+    {
+      "check": "13 margins residual and TV",
+      "passed": true,
+      "detail": "same joint denominator; finite-sample diagnostic"
+    },
+    {
+      "check": "14 original fingerprints and labels",
+      "passed": true,
+      "detail": {
+        "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+        "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8",
+        "B-M04-K2": "f6259ef70904e66cbf46811d73768f6d664a54029d2003256f22e3d3e1f83c04"
+      }
+    },
+    {
+      "check": "15 original narrative joint evidence",
+      "passed": true,
+      "detail": "side/late conditional and joint counts independently recomputed"
+    },
+    {
+      "check": "16 all scoped conditional probabilities",
+      "passed": true,
+      "detail": 456
+    },
+    {
+      "check": "17 exact fit budget",
+      "passed": true,
+      "detail": "396 calls/7920 starts; no independent refits"
+    },
+    {
+      "check": "18 all model source counts pi centers assignments inertia",
+      "passed": true,
+      "detail": 396
+    },
+    {
+      "check": "19 subsample training isolation",
+      "passed": true,
+      "detail": "360 samples own pi;364 IDs seed reproducible"
+    },
+    {
+      "check": "20 annual nofuture isolation",
+      "passed": true,
+      "detail": "2024 count fingerprints and pi only;12 trained2024 models"
+    },
+    {
+      "check": "21 all native Silhouette SS and assignments",
+      "passed": true,
+      "detail": "independent pairwise distance silhouette"
+    },
+    {
+      "check": "22 complete group profiles",
+      "passed": true,
+      "detail": "raw/smoothed/within villages all12 models"
+    },
+    {
+      "check": "23 common sample and frozen A8/residual spaces",
+      "passed": true,
+      "detail": "same456 IDs and scales for every model"
+    },
+    {
+      "check": "24 all common information retention/perfeature",
+      "passed": true,
+      "detail": 243
+    },
+    {
+      "check": "25 information losses signed pp",
+      "passed": true,
+      "detail": 144
+    },
+    {
+      "check": "26 subsample ARI NMI and positive alignments",
+      "passed": true,
+      "detail": 360
+    },
+    {
+      "check": "27 accident resampling exact empirical joint draws",
+      "passed": true,
+      "detail": "20/family fixed centers; original N/cell-zero conservation"
+    },
+    {
+      "check": "28 all fixed-model bootstrap membership and ARI",
+      "passed": true,
+      "detail": 240
+    },
+    {
+      "check": "29 annual assignments zeroN and ARI",
+      "passed": true,
+      "detail": "2025 zero1 remains -1; same2024 centers no alignment"
+    },
+    {
+      "check": "30 lowN fixed labels native/common matched sample",
+      "passed": true,
+      "detail": 216
+    },
+    {
+      "check": "31 alpha0 alternatives partition/lown change counts",
+      "passed": true,
+      "detail": 12
+    },
+    {
+      "check": "32 crossviews all original and candidate comparisons",
+      "passed": true,
+      "detail": 30
+    },
+    {
+      "check": "33 external selection freeze and strict9 scope",
+      "passed": true,
+      "detail": [
+        "U57-T5-K2",
+        "U57-T24-K2",
+        "U57-C4-K2",
+        "U57-TC20-K2"
+      ]
+    },
+    {
+      "check": "34 predeclared shortlist deterministic",
+      "passed": true,
+      "detail": "no external values used"
+    },
+    {
+      "check": "35 external all validN mean SD median quantiles",
+      "passed": true,
+      "detail": 117
+    },
+    {
+      "check": "36 external all72 signed SMD overlap ECDF",
+      "passed": true,
+      "detail": 72
+    },
+    {
+      "check": "37 representative boundary native IDs",
+      "passed": true,
+      "detail": "all36 groups; no external selection"
+    },
+    {
+      "check": "38 recommendation reserved decisions",
+      "passed": true,
+      "detail": "F recommendation; formal state A pending human"
+    },
+    {
+      "check": "41 calendar and observed dates distinct estimands",
+      "passed": true,
+      "detail": 1368
+    },
+    {
+      "check": "42 full triple conditional diagnostic counts",
+      "passed": true,
+      "detail": 240
+    },
+    {
+      "check": "43 all36 cards and eight-criterion rubric",
+      "passed": true,
+      "detail": "no reader/professor experiment claimed"
+    },
+    {
+      "check": "44 original and smoothed eight-feature correlations",
+      "passed": true,
+      "detail": "independent centered-product Pearson and average ranks Spearman"
+    },
+    {
+      "check": "39 synthetic numerical scenarios",
+      "passed": true,
+      "detail": 24
+    },
+    {
+      "check": "40 authorization and contract negative tests",
+      "passed": true,
+      "detail": 15
+    }
+  ],
+  "independent_checks": 44,
+  "synthetic_cases": 24,
+  "negative_cases": 15,
+  "independent_model_fit_calls": 0,
+  "not_human_GIS_or_professor_acceptance": true
+}

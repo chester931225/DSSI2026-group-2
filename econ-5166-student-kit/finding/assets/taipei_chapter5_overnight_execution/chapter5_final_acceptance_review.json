@@ -1,0 +1,426 @@
+{
+  "technical_pass": true,
+  "technical_criteria_passed": 62,
+  "criteria": [
+    {
+      "criterion": "G54-01",
+      "condition": "正式資料及模型保持一致",
+      "status": "Pass",
+      "evidence": "689歷史expected與模型內容指紋、原labels/names核對"
+    },
+    {
+      "criterion": "G54-02",
+      "condition": "完整456里骨架",
+      "status": "Pass",
+      "evidence": "CSV456唯一10碼ID，one-to-one合併"
+    },
+    {
+      "criterion": "G54-03",
+      "condition": "四項事故負擔變數定義正確",
+      "status": "Pass",
+      "evidence": "四C來源Registry與資格／分母／單位"
+    },
+    {
+      "criterion": "G54-04",
+      "condition": "Pooled 分子分母核對",
+      "status": "Pass",
+      "evidence": "逐里年度分子分母加總、J/validN及N/(2A)核對"
+    },
+    {
+      "criterion": "G54-05",
+      "condition": "12組主比較及4組對照比較完整",
+      "status": "Pass",
+      "evidence": "pairwise16行，primary12/comparison4"
+    },
+    {
+      "criterion": "G54-06",
+      "condition": "描述性統計及效果量正確",
+      "status": "Pass",
+      "evidence": "獨立sampleSD/linear quantile/pooledSMD全部核對"
+    },
+    {
+      "criterion": "G54-07",
+      "condition": "群組總量及聚合比率正確",
+      "status": "Pass",
+      "evidence": "五群聚合、有效N與J/ΣN及N/(2ΣA)"
+    },
+    {
+      "criterion": "G54-08",
+      "condition": "分布及空間診斷完成",
+      "status": "Pass",
+      "evidence": "12研究圖、4ECDF/box、4Moran及12區"
+    },
+    {
+      "criterion": "G54-09",
+      "condition": "H5-5 證據及限制完整",
+      "status": "Pass",
+      "evidence": "原H5-5／全比較／Finding06候選"
+    },
+    {
+      "criterion": "G54-10",
+      "condition": "Dataset A／C 非獨立限制完整",
+      "status": "Pass",
+      "evidence": "A/C同來源與四C數學依存明示"
+    },
+    {
+      "criterion": "G54-11",
+      "condition": "Notebook 執行及獨立驗證完成",
+      "status": "Pass",
+      "evidence": "clean kernel receipt＋independent_verification24人工情境"
+    },
+    {
+      "criterion": "G54-12",
+      "condition": "前序成果未修改",
+      "status": "Pass",
+      "evidence": "protected registry逐檔核對"
+    },
+    {
+      "criterion": "G54-13",
+      "condition": "模型擬合次數為零",
+      "status": "Pass",
+      "evidence": "fit guard，execution_summary fit0"
+    },
+    {
+      "criterion": "G54-14",
+      "condition": "未執行未授權研究",
+      "status": "Pass",
+      "evidence": "無GMM外部/推論/Chapter6/新來源/Git寫入"
+    },
+    {
+      "criterion": "G54-15",
+      "condition": "Unit 5.5 交接及 Checkpoint 完整",
+      "status": "Pass",
+      "evidence": "unit55_handoff與checkpoint完成"
+    },
+    {
+      "criterion": "G55-01",
+      "condition": "Unit 5.4 正式成果保持不變",
+      "status": "Pass",
+      "evidence": "Gate54已凍結，protected registry逐檔一致"
+    },
+    {
+      "criterion": "G55-02",
+      "condition": "76組基準完整核對",
+      "status": "Pass",
+      "evidence": "baseline_reconciliation76行全部原欄一致"
+    },
+    {
+      "criterion": "G55-03",
+      "condition": "敏感度規格事前凍結",
+      "status": "Pass",
+      "evidence": "34列registry在5.4讀C值前固定SHA"
+    },
+    {
+      "criterion": "G55-04",
+      "condition": "分類可靠性分析完成",
+      "status": "Pass",
+      "evidence": "各模型自己的四可靠性規格與原flags"
+    },
+    {
+      "criterion": "G55-05",
+      "condition": "低事故數分析完成",
+      "status": "Pass",
+      "evidence": "T5/T10原minvalidA1及4.5保存IDs一致"
+    },
+    {
+      "criterion": "G55-06",
+      "condition": "12區 LODO 完整",
+      "status": "Pass",
+      "evidence": "12區×76對比完整LODO912行"
+    },
+    {
+      "criterion": "G55-07",
+      "condition": "行政區內比較及資格完整",
+      "status": "Pass",
+      "evidence": "區內912行；每群N≥5，262NA附原因"
+    },
+    {
+      "criterion": "G55-08",
+      "condition": "原授權替代空間規格完成或據實限制",
+      "status": "Pass",
+      "evidence": "S1四保存mapping/labels核對；量測/labels/joint分開"
+    },
+    {
+      "criterion": "G55-09",
+      "condition": "R20 敏感度完成或據實限制",
+      "status": "Pass",
+      "evidence": "R20保存欄位、True10與Unknown418核對"
+    },
+    {
+      "criterion": "G55-10",
+      "condition": "極端值影響診斷完成",
+      "status": "Pass",
+      "evidence": "19原P1/P99含平手及0；全部76對比"
+    },
+    {
+      "criterion": "G55-11",
+      "condition": "B2 覆蓋率及辨識界限完成",
+      "status": "Pass",
+      "evidence": "原B2四覆蓋門檻與同樣本L/U，95/99只計數"
+    },
+    {
+      "criterion": "G55-12",
+      "condition": "道路寬度品質限制完整",
+      "status": "Pass",
+      "evidence": "453valid／三NA、原註記樣本數；無新門檻"
+    },
+    {
+      "criterion": "G55-13",
+      "condition": "空間依賴診斷完成",
+      "status": "Pass",
+      "evidence": "57個Queen/KNN4/KNN8描述I獨立核對"
+    },
+    {
+      "criterion": "G55-14",
+      "condition": "所有有效效果量及變化可驗證",
+      "status": "Pass",
+      "evidence": "2652效果／118mask／matched與delta全核對"
+    },
+    {
+      "criterion": "G55-15",
+      "condition": "未選擇性報告",
+      "status": "Pass",
+      "evidence": "全76與所有case保留，無效果選規格"
+    },
+    {
+      "criterion": "G55-16",
+      "condition": "核心研究主張逐項評估",
+      "status": "Pass",
+      "evidence": "claimA-H逐對比及家族、LODO／區內反證完整"
+    },
+    {
+      "criterion": "G55-17",
+      "condition": "Finding 05／06 維持候選",
+      "status": "Pass",
+      "evidence": "研究Finding05/06 approvedFalse"
+    },
+    {
+      "criterion": "G55-18",
+      "condition": "前序成果未修改",
+      "status": "Pass",
+      "evidence": "前序protected hashes全一致"
+    },
+    {
+      "criterion": "G55-19",
+      "condition": "Notebook 乾淨執行",
+      "status": "Pass",
+      "evidence": "乾淨DSSI kernel16PNG／0error receipt"
+    },
+    {
+      "criterion": "G55-20",
+      "condition": "獨立驗證及人工測試完成",
+      "status": "Pass",
+      "evidence": "independent_verification＋24人工情境"
+    },
+    {
+      "criterion": "G55-21",
+      "condition": "模型擬合次數為零",
+      "status": "Pass",
+      "evidence": "fit guard及fit_calls0"
+    },
+    {
+      "criterion": "G55-22",
+      "condition": "Unit 5.6 交接完整",
+      "status": "Pass",
+      "evidence": "unit56_handoff＋checkpoint完成"
+    },
+    {
+      "criterion": "G56-01",
+      "condition": "Unit 5.4、5.5 固定成果一致",
+      "status": "Pass",
+      "evidence": "54/55已凍結與protected hashes一致"
+    },
+    {
+      "criterion": "G56-02",
+      "condition": "三群完整事故組成輪廓",
+      "status": "Pass",
+      "evidence": "五卡原A8 raw/smooth/weighted中心及可靠性原樣保持"
+    },
+    {
+      "criterion": "G56-03",
+      "condition": "十五項都市環境輪廓",
+      "status": "Pass",
+      "evidence": "19矩陣含15B來源／單位／mean/median/N及三SMD"
+    },
+    {
+      "criterion": "G56-04",
+      "condition": "四項事故負擔輪廓",
+      "status": "Pass",
+      "evidence": "C4及五群聚合量與來源／分母限制"
+    },
+    {
+      "criterion": "G56-05",
+      "condition": "全部76組比較整合",
+      "status": "Pass",
+      "evidence": "完整57主＋19對照，原方向不變"
+    },
+    {
+      "criterion": "G56-06",
+      "condition": "核心及補充證據區分",
+      "status": "Pass",
+      "evidence": "五證據層、B5核心／B10補充／C同源分開"
+    },
+    {
+      "criterion": "G56-07",
+      "condition": "穩健性證據整合",
+      "status": "Pass",
+      "evidence": "34規格家族＋LODO/within反證整合"
+    },
+    {
+      "criterion": "G56-08",
+      "condition": "原土地分區限制保留",
+      "status": "Pass",
+      "evidence": "原20B2差界限含0；未知不補"
+    },
+    {
+      "criterion": "G56-09",
+      "condition": "Unit 5.3A 決策保持",
+      "status": "Pass",
+      "evidence": "5.3A原B2保留，36pilot非全市上界，B/C未採用"
+    },
+    {
+      "criterion": "G56-10",
+      "condition": "GMM Option C 保持",
+      "status": "Pass",
+      "evidence": "GMM OptionC無外部／選樣／新fit"
+    },
+    {
+      "criterion": "G56-11",
+      "condition": "年度模型限制保持",
+      "status": "Pass",
+      "evidence": "Pooled M03無同模型年度驗證；B-M04只原RouteB"
+    },
+    {
+      "criterion": "G56-12",
+      "condition": "H5-1至H5-6完整",
+      "status": "Pass",
+      "evidence": "六原非方向性假說支持／反對／缺口"
+    },
+    {
+      "criterion": "G56-13",
+      "condition": "Finding 01–04保持",
+      "status": "Pass",
+      "evidence": "approved registry及01原Background逐字保持"
+    },
+    {
+      "criterion": "G56-14",
+      "condition": "Finding 05最終候選或合理處置",
+      "status": "Pass",
+      "evidence": "05雙語／完整60環境比較／反證／approvedFalse"
+    },
+    {
+      "criterion": "G56-15",
+      "condition": "Finding 06最終候選或合理處置",
+      "status": "Pass",
+      "evidence": "06獨立負擔estimand附限制候選，完整16比較"
+    },
+    {
+      "criterion": "G56-16",
+      "condition": "所有候選尚未正式核准",
+      "status": "Pass",
+      "evidence": "候選05/06與Chapter5final student approval False"
+    },
+    {
+      "criterion": "G56-17",
+      "condition": "教師研究問題完整回應",
+      "status": "Pass",
+      "evidence": "原教師quote及五層、30秒／2分鐘／正式／海報候選"
+    },
+    {
+      "criterion": "G56-18",
+      "condition": "代表性行政里完整",
+      "status": "Pass",
+      "evidence": "七原里九角色A8／距離margin／19值／群差"
+    },
+    {
+      "criterion": "G56-19",
+      "condition": "反對證據及研究限制完整",
+      "status": "Pass",
+      "evidence": "十主要限制及所有卡反證同列"
+    },
+    {
+      "criterion": "G56-20",
+      "condition": "Chapter 6交接完整",
+      "status": "Pass",
+      "evidence": "12問題、五核心與方法候選，所有核准False"
+    },
+    {
+      "criterion": "G56-21",
+      "condition": "Chapter 6未執行",
+      "status": "Pass",
+      "evidence": "無相關／迴歸係數／擬合／推論"
+    },
+    {
+      "criterion": "G56-22",
+      "condition": "Notebook乾淨執行",
+      "status": "Pass",
+      "evidence": "乾淨DSSI kernel16PNG/0error receipt"
+    },
+    {
+      "criterion": "G56-23",
+      "condition": "獨立驗證完成",
+      "status": "Pass",
+      "evidence": "19/76/5cards/9roles獨立核對"
+    },
+    {
+      "criterion": "G56-24",
+      "condition": "前序成果保持不變",
+      "status": "Pass",
+      "evidence": "protected registry逐檔保護"
+    },
+    {
+      "criterion": "G56-25",
+      "condition": "模型擬合次數為零",
+      "status": "Pass",
+      "evidence": "fit guard及model_fit_calls0"
+    }
+  ],
+  "notebook_receipts": [
+    {
+      "unit": 54,
+      "path": "finding/taipei_accident_burden_comparison.ipynb",
+      "clean_kernel": true,
+      "kernel": "DSSI Urban Crash",
+      "code_cells": 30,
+      "embedded_PNG": 12,
+      "errors": 0,
+      "model_fit_calls": 0,
+      "seconds": 6.074344873428345,
+      "notebook_sha256": "233c417a10bc4e88159bf95b88583d7fc105b33f14adde70822b94313c706b7c",
+      "execution": "Existing kernel Windows ACL workflow; no package installation"
+    },
+    {
+      "unit": 55,
+      "path": "finding/taipei_external_comparison_robustness.ipynb",
+      "clean_kernel": true,
+      "kernel": "DSSI Urban Crash",
+      "code_cells": 40,
+      "embedded_PNG": 16,
+      "errors": 0,
+      "model_fit_calls": 0,
+      "seconds": 5.884350776672363,
+      "notebook_sha256": "8bd179182b1edd6e889baf7eca5dc87fb3055eb6dbb55d83a82f1a22779b4d02",
+      "execution": "Existing kernel Windows ACL workflow; no package installation"
+    },
+    {
+      "unit": 56,
+      "path": "finding/taipei_external_profiles_research_findings.ipynb",
+      "clean_kernel": true,
+      "kernel": "DSSI Urban Crash",
+      "code_cells": 37,
+      "embedded_PNG": 16,
+      "errors": 0,
+      "model_fit_calls": 0,
+      "seconds": 6.40025520324707,
+      "notebook_sha256": "b1bdc4be700d8778030f4fee2b3c5a3e6db0b6675427289a6a4abe0f30caccd8",
+      "execution": "Existing kernel Windows ACL workflow; no package installation"
+    }
+  ],
+  "protected_previous_and_completed_unit_files": 1184,
+  "historical_expected_count": 689,
+  "human_acceptance": "Pending",
+  "finding05_06_approved": false,
+  "chapter6_authorized": false,
+  "teacher_whole_team_acceptance": "unconfirmed",
+  "model_fit_calls": 0
+}

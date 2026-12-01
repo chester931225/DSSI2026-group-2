@@ -1,0 +1,484 @@
+{
+  "variables": {
+    "elderly_ratio": {
+      "column_name": "elderly_ratio",
+      "dtype": "Float64",
+      "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+      "unit": "fraction",
+      "missing_rule": "相關月資料不完整或總人口分母0則NA",
+      "missing_policy": "相關月資料不完整或總人口分母0則NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b1_annual.csv",
+        "data/processed/taipei_dataset_b1_pooled.csv"
+      ],
+      "source_column": [
+        "elderly_ratio"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b1_annual": "2024/2025 separately; 12 months for B1"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "core_external",
+      "readiness": "Ready with explicit assumptions",
+      "recommended_use": "core population comparison after accident clustering; registered population is not exposure",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b1_annual.csv",
+              "source_family": "b1_annual",
+              "source_column": "elderly_ratio",
+              "source_sha256": "d4ad76e82ad6f00d5b146c00c0e065d2095cd9fd36fe6bbbad5feb40705ae795",
+              "source_schema_sha256": "89bb5ace9a7abf9bcedcc1ff0d6b2f91d45578f7c6cfe20a685bd6802d8fa7ca",
+              "source_primary_key": [
+                "village_id",
+                "year"
+              ],
+              "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "相關月資料不完整或總人口分母0則NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+          "unit": "fraction",
+          "missing_rule": "相關月資料不完整或總人口分母0則NA",
+          "temporal_reference": {
+            "b1_annual": "2024/2025 separately; 12 months for B1"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b1_pooled.csv",
+              "source_family": "b1_pooled",
+              "source_column": "elderly_ratio",
+              "source_sha256": "3b02fb7b338b59f2552972ccb98efa0d723e525826b301cdda021efa9ddd4e50",
+              "source_schema_sha256": "63f46e1ae0cba9c19549ee5f8b9ad39084a22f5d2d738b62567b1b3f5e86f340",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "相關月資料不完整或總人口分母0則NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+          "unit": "fraction",
+          "missing_rule": "相關月資料不完整或總人口分母0則NA",
+          "temporal_reference": {
+            "b1_pooled": "pooled2024–2025; 24 population months, never mean annual ratios"
+          }
+        }
+      }
+    },
+    "children_ratio": {
+      "column_name": "children_ratio",
+      "dtype": "Float64",
+      "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+      "unit": "fraction",
+      "missing_rule": "相關月資料不完整或總人口分母0則NA",
+      "missing_policy": "相關月資料不完整或總人口分母0則NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b1_annual.csv",
+        "data/processed/taipei_dataset_b1_pooled.csv"
+      ],
+      "source_column": [
+        "children_ratio"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b1_annual": "2024/2025 separately; 12 months for B1"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "core_external",
+      "readiness": "Ready with explicit assumptions",
+      "recommended_use": "core population comparison after accident clustering; registered population is not exposure",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b1_annual.csv",
+              "source_family": "b1_annual",
+              "source_column": "children_ratio",
+              "source_sha256": "d4ad76e82ad6f00d5b146c00c0e065d2095cd9fd36fe6bbbad5feb40705ae795",
+              "source_schema_sha256": "89bb5ace9a7abf9bcedcc1ff0d6b2f91d45578f7c6cfe20a685bd6802d8fa7ca",
+              "source_primary_key": [
+                "village_id",
+                "year"
+              ],
+              "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "相關月資料不完整或總人口分母0則NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+          "unit": "fraction",
+          "missing_rule": "相關月資料不完整或總人口分母0則NA",
+          "temporal_reference": {
+            "b1_annual": "2024/2025 separately; 12 months for B1"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b1_pooled.csv",
+              "source_family": "b1_pooled",
+              "source_column": "children_ratio",
+              "source_sha256": "3b02fb7b338b59f2552972ccb98efa0d723e525826b301cdda021efa9ddd4e50",
+              "source_schema_sha256": "63f46e1ae0cba9c19549ee5f8b9ad39084a22f5d2d738b62567b1b3f5e86f340",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "相關月資料不完整或總人口分母0則NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+          "unit": "fraction",
+          "missing_rule": "相關月資料不完整或總人口分母0則NA",
+          "temporal_reference": {
+            "b1_pooled": "pooled2024–2025; 24 population months, never mean annual ratios"
+          }
+        }
+      }
+    },
+    "population_density": {
+      "column_name": "population_density",
+      "dtype": "Float64",
+      "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+      "unit": "registered person / km²",
+      "missing_rule": "總人口月資料不完整則NA",
+      "missing_policy": "總人口月資料不完整則NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b1_annual.csv",
+        "data/processed/taipei_dataset_b1_pooled.csv"
+      ],
+      "source_column": [
+        "population_density"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b1_annual": "2024/2025 separately; 12 months for B1"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "core_external",
+      "readiness": "Ready with explicit assumptions",
+      "recommended_use": "core population comparison after accident clustering; registered population is not exposure",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b1_annual.csv",
+              "source_family": "b1_annual",
+              "source_column": "population_density",
+              "source_sha256": "d4ad76e82ad6f00d5b146c00c0e065d2095cd9fd36fe6bbbad5feb40705ae795",
+              "source_schema_sha256": "89bb5ace9a7abf9bcedcc1ff0d6b2f91d45578f7c6cfe20a685bd6802d8fa7ca",
+              "source_primary_key": [
+                "village_id",
+                "year"
+              ],
+              "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+              "unit": "registered person / km²",
+              "dtype": "Float64",
+              "missing_rule": "總人口月資料不完整則NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+          "unit": "registered person / km²",
+          "missing_rule": "總人口月資料不完整則NA",
+          "temporal_reference": {
+            "b1_annual": "2024/2025 separately; 12 months for B1"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b1_pooled.csv",
+              "source_family": "b1_pooled",
+              "source_column": "population_density",
+              "source_sha256": "3b02fb7b338b59f2552972ccb98efa0d723e525826b301cdda021efa9ddd4e50",
+              "source_schema_sha256": "63f46e1ae0cba9c19549ee5f8b9ad39084a22f5d2d738b62567b1b3f5e86f340",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+              "unit": "registered person / km²",
+              "dtype": "Float64",
+              "missing_rule": "總人口月資料不完整則NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+          "unit": "registered person / km²",
+          "missing_rule": "總人口月資料不完整則NA",
+          "temporal_reference": {
+            "b1_pooled": "pooled2024–2025; 24 population months, never mean annual ratios"
+          }
+        }
+      }
+    },
+    "osm_road_density": {
+      "column_name": "osm_road_density",
+      "dtype": "Float64",
+      "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+      "unit": "km/km²",
+      "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+      "missing_policy": "source-specific missing/zero rules; processing failure => NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "source_column": [
+        "osm_road_density"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "priority_external",
+      "readiness": "Ready with explicit assumptions",
+      "recommended_use": "priority external transport comparison after accident clustering",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "osm_road_density",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+              "unit": "km/km²",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+          "unit": "km/km²",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "osm_road_density",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+              "unit": "km/km²",
+              "dtype": "Float64",
+              "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+          "unit": "km/km²",
+          "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        }
+      }
+    },
+    "osm_major_road_ratio": {
+      "column_name": "osm_major_road_ratio",
+      "dtype": "Float64",
+      "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+      "unit": "fraction",
+      "missing_rule": "zero road denominator => NA; processing failure => NA",
+      "missing_policy": "zero road denominator => NA; processing failure => NA; preserve exact nullable source values, no imputation",
+      "source_dataset": [
+        "data/processed/taipei_dataset_b3.csv"
+      ],
+      "source_column": [
+        "osm_major_road_ratio"
+      ],
+      "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+      "temporal_reference": {
+        "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+      },
+      "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+      "interpretation_limitations": [
+        "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+        "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+        "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+        "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+        "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+        "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+        "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+        "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+        "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+        "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+        "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+      ],
+      "formal_analysis_selected": false,
+      "analytical_role": "priority_external",
+      "readiness": "Ready with explicit assumptions",
+      "recommended_use": "priority external transport comparison after accident clustering",
+      "allowed_for_main_clustering": false,
+      "allowed_for_external_comparison": true,
+      "sensitivity_group": null,
+      "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled. Static snapshots are not independent annual measurements or verified pre-accident environment; MRT2026 excluded from pre-accident use.",
+      "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+      "dataset_variants": {
+        "annual": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "osm_major_road_ratio",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "zero road denominator => NA; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+          "unit": "fraction",
+          "missing_rule": "zero road denominator => NA; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        },
+        "pooled": {
+          "source": [
+            {
+              "source_dataset": "data/processed/taipei_dataset_b3.csv",
+              "source_family": "b3",
+              "source_column": "osm_major_road_ratio",
+              "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+              "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+              "source_primary_key": [
+                "village_id"
+              ],
+              "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+              "unit": "fraction",
+              "dtype": "Float64",
+              "missing_rule": "zero road denominator => NA; processing failure => NA",
+              "transformation": "identity; no numeric transform"
+            }
+          ],
+          "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+          "unit": "fraction",
+          "missing_rule": "zero road denominator => NA; processing failure => NA",
+          "temporal_reference": {
+            "b3": "mixed static transport snapshots: OSM2025, signal filename2023/date uncertified, crossings2024 packaging, planned width2023 resource, MRT2026"
+          }
+        }
+      }
+    }
+  },
+  "fixed_feature_registry_sha256": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c",
+  "authorized_variables": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "additional_metadata_only": true
+}

@@ -1,0 +1,76 @@
+{
+  "core_explanatory_variables": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "supplementary_candidates": [
+    "residential_observed_share",
+    "commercial_observed_share",
+    "industrial_observed_share",
+    "educational_observed_share",
+    "park_green_observed_share",
+    "observed_signal_location_density",
+    "crosswalk_area_ratio",
+    "median_annotated_road_width",
+    "mrt_entrance_buffer_500m_ratio",
+    "mrt_entrance_density"
+  ],
+  "outcome_candidates": [
+    "事故時間組成",
+    "碰撞型態",
+    "路口比例",
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "mean_injuries_per_accident",
+    "mean_annual_observed_accidents_per_fixed_km2"
+  ],
+  "method_candidates": [
+    "Pearson",
+    "Spearman",
+    "grouped binomial",
+    "quasi-binomial",
+    "fractional response",
+    "OLS descriptive",
+    "Poisson",
+    "negative binomial",
+    "area-offset count",
+    "spatial dependence handling",
+    "annual/district sensitivity"
+  ],
+  "questions": [
+    "主要道路比例是否與追撞事故組成具有連續關聯？",
+    "人口密度是否與週末及人車碰撞代理事故組成具有關聯？",
+    "高齡及幼年人口比例是否提供不同人口環境資訊？",
+    "道路密度與路口附近事故比例是否具有連續關聯？",
+    "都市環境特徵與事故總數的關聯是否不同於事故空間密度？",
+    "事故負擔與事故組成是否需要不同統計模型？",
+    "如何處理事故比例的有效分母？",
+    "如何處理空間相依？",
+    "如何區分戶籍人口與交通暴露？",
+    "如何避免土地分區測量不確定性影響正式模型？",
+    "如何建立多重比較及正式推論契約？",
+    "如何保留描述性研究定位而不產生不當因果解釋？"
+  ],
+  "student_method_decisions": [
+    "正式outcome Registry與有效分母",
+    "有限描述或推論目標",
+    "來源年份／樣本／缺失政策",
+    "核心／補充變數角色與共線／組成處理",
+    "模型連結／分布與過度離散",
+    "面積offset意義與非交通暴露限制",
+    "空間權重／相依與年度契約",
+    "多重比較與正式推論策略",
+    "獨立驗證與停止規則"
+  ],
+  "area_offset": "Area-standardized counts, not traffic-exposure risk",
+  "chapter6_design_approved": false,
+  "chapter6_execution_authorized": false,
+  "chapter6_model_fitting_authorized": false,
+  "chapter6_statistical_inference_approved": false,
+  "student_review_pending": true,
+  "correlation_coefficients_computed": false,
+  "regression_coefficients_computed": false
+}

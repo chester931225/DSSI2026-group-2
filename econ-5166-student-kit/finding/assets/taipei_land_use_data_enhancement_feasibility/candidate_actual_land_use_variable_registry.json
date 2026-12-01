@@ -1,0 +1,102 @@
+{
+  "source_classification_url": "https://www.nlsc.gov.tw/NLSC_Content.aspx?n=11987&s=336098&sms=11699",
+  "downloaded_classification_PDF_SHA": "5ae1c89169feae7000ec8cf69d68b563550644edb990ddd31582a4836d756262",
+  "variables": [
+    {
+      "variable": "actual_use_commercial_share",
+      "official_prefixes": [
+        "0501"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "商業活動用地，非商業分區",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    },
+    {
+      "variable": "actual_use_pure_residential_share",
+      "official_prefixes": [
+        "0502"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "純住宅，不將混合住宅全算純住宅",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    },
+    {
+      "variable": "actual_use_mixed_residential_share",
+      "official_prefixes": [
+        "0503"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "住宅占50%以上之混合使用住宅，非全樓層比例",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    },
+    {
+      "variable": "actual_use_manufacturing_share",
+      "official_prefixes": [
+        "0504"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "製造業利用，非所有法定工業",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    },
+    {
+      "variable": "actual_use_transport_share",
+      "official_prefixes": [
+        "03"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "交通使用，非VKT",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    },
+    {
+      "variable": "actual_use_school_share",
+      "official_prefixes": [
+        "0602"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "學校用地，非學生或暴露",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    },
+    {
+      "variable": "actual_use_park_green_square_share",
+      "official_prefixes": [
+        "0702"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "公園綠地廣場，非所有森林",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    },
+    {
+      "variable": "actual_use_forest_share",
+      "official_prefixes": [
+        "02"
+      ],
+      "denominator": "fixed original village area; require complete/certified nonoverlappingpolygoncoverage",
+      "research_value": "森林另列，不能直接當都市公園",
+      "feasibility": "conditional; no actual vector acquired",
+      "namespace": "actual_use_* distinctfromB2",
+      "unit": "fraction",
+      "NA": "unverifiedcoverage/year or denominator nonpositive -> NA, never zero"
+    }
+  ]
+}

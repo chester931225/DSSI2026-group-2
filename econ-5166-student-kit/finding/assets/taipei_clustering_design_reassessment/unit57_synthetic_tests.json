@@ -1,0 +1,187 @@
+{
+  "cases": [
+    {
+      "case": "T5 all24 hours exactly once",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "duration sum24",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "known code13",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "known code16",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "known code1",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "known code9",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "known code12",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "unknown not Other",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "joint index",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "joint margin sum",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "row conditional",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "column conditional",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "product margins zero residual",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "TV nonnegative",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "zeroN unassigned despite smoothing",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "shrink composition sums1",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "raw exact observed zero",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "SS decomposition",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "K1 analytic0",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "zeroTSS undefined",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "ARI label permutation",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "differentN signed SMD",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "zero SD SMD NA",
+      "passed": true,
+      "research_data": false
+    },
+    {
+      "case": "linear quantile interpolates",
+      "passed": true,
+      "research_data": false
+    }
+  ],
+  "negative_cases": [
+    {
+      "case": "missing approval",
+      "rejected": true
+    },
+    {
+      "case": "Chapter6",
+      "rejected": true
+    },
+    {
+      "case": "original model refit",
+      "rejected": true
+    },
+    {
+      "case": "GMM",
+      "rejected": true
+    },
+    {
+      "case": "K5",
+      "rejected": true
+    },
+    {
+      "case": "unregistered fit",
+      "rejected": true
+    },
+    {
+      "case": "repeat completed fit",
+      "rejected": true
+    },
+    {
+      "case": "B clustering",
+      "rejected": true
+    },
+    {
+      "case": "Git write",
+      "rejected": true
+    },
+    {
+      "case": "new source",
+      "rejected": true
+    },
+    {
+      "case": "full Chapter5 rerun",
+      "rejected": true
+    },
+    {
+      "case": "formal model adoption",
+      "rejected": true
+    },
+    {
+      "case": "negative counts",
+      "rejected": true
+    },
+    {
+      "case": "fractional counts",
+      "rejected": true
+    },
+    {
+      "case": "nonfinite counts",
+      "rejected": true
+    }
+  ],
+  "independent_actual_fits": 0
+}

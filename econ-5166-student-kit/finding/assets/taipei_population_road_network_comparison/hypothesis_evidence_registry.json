@@ -1,0 +1,803 @@
+{
+  "approved_original_hypotheses": {
+    "status": "proposed_pending_student_method_review",
+    "statistical_protocol_approved": false,
+    "external_B_C_analysis_executed": false,
+    "unit52_execution_authorized": false,
+    "hypotheses": [
+      {
+        "hypothesis_id": "H5-1",
+        "research_question": "側撞與路口的相對差異是否伴隨道路網／設施差異？",
+        "target_cluster_comparison": "0 vs1/2",
+        "external_variables": [
+          "osm_road_density",
+          "osm_major_road_ratio",
+          "observed_signal_location_density",
+          "crosswalk_area_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "側撞26.274%，群1為14.845%；路口是描述之一，主模型Location BSS僅9.01%。",
+        "priority": "core_road_supplementary_facilities",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-2",
+        "research_question": "追撞偏高群是否有不同主要道路及可觀測路寬？",
+        "target_cluster_comparison": "1 vs0/2",
+        "external_variables": [
+          "osm_major_road_ratio",
+          "median_annotated_road_width"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群1追撞18.949%，群0為11.426%、群2為8.459%。",
+        "priority": "core_road_supplementary_width",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-3",
+        "research_question": "人車碰撞代理相對較高群是否有不同人口密度或行穿設施？",
+        "target_cluster_comparison": "2 vs0/1",
+        "external_variables": [
+          "population_density",
+          "crosswalk_area_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群2人車碰撞代理13.487%，群0為9.343%、群1為6.806%。",
+        "priority": "core_population_supplementary_facilities",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-4",
+        "research_question": "週末偏高群是否有不同已識別分區組成？",
+        "target_cluster_comparison": "2 vs0/1",
+        "external_variables": [
+          "residential_observed_share",
+          "commercial_observed_share",
+          "industrial_observed_share",
+          "educational_observed_share",
+          "park_green_observed_share"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群2週末25.981%，群0為19.760%、群1為21.811%。",
+        "priority": "supplementary",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-5",
+        "research_question": "三群觀測事故負擔是否不同？",
+        "target_cluster_comparison": "omnibus; all3pairs",
+        "external_variables": [
+          "observed_accident_count",
+          "injuries_observed_sum",
+          "mean_injuries_per_accident",
+          "mean_annual_observed_accidents_per_fixed_km2"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "事故比例不表示事故量；四項負擔以正式C契約衡量。",
+        "priority": "primary_C",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      {
+        "hypothesis_id": "H5-6",
+        "research_question": "三群戶籍人口年齡結構是否不同？",
+        "target_cluster_comparison": "omnibus; all3pairs",
+        "external_variables": [
+          "elderly_ratio",
+          "children_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "內部事故組成不足以推論人口年齡；此為外部待驗證問題。",
+        "priority": "primary_B",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      }
+    ],
+    "timing": "Formulated after Chapter4 accident-profile evidence, before this project executes external group comparisons; not a pre-data preregistration."
+  },
+  "original_sha256": "338f5f4a787eadf2dac31add085a34d852c7f260a576f2a5ca057e9c39e9d5ee",
+  "evidence": [
+    {
+      "hypothesis_id": "H5-1",
+      "original": {
+        "hypothesis_id": "H5-1",
+        "research_question": "側撞與路口的相對差異是否伴隨道路網／設施差異？",
+        "target_cluster_comparison": "0 vs1/2",
+        "external_variables": [
+          "osm_road_density",
+          "osm_major_road_ratio",
+          "observed_signal_location_density",
+          "crosswalk_area_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "側撞26.274%，群1為14.845%；路口是描述之一，主模型Location BSS僅9.01%。",
+        "priority": "core_road_supplementary_facilities",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      "evaluated_variables": [
+        "osm_road_density",
+        "osm_major_road_ratio"
+      ],
+      "comparisons": [
+        {
+          "model": "primary",
+          "variable": "osm_road_density",
+          "cluster_a": 0,
+          "cluster_b": 1,
+          "comparison": "0-1",
+          "n_a": 161,
+          "n_b": 132,
+          "mean_a": 24.545050331421493,
+          "mean_b": 27.457370125556228,
+          "sd_a": 9.21991705007995,
+          "sd_b": 10.219933208215378,
+          "mean_difference": -2.912319794134735,
+          "median_a": 25.095040944415324,
+          "median_b": 29.433352002003488,
+          "median_difference": -4.3383110575881645,
+          "pooled_sd": 9.682886171555236,
+          "signed_smd": -0.30076980587565527,
+          "absolute_smd": 0.30076980587565527,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7976661020139281,
+          "ecdf_sup_difference": 0.18868812347073216,
+          "iqr_intersection": true,
+          "mean_difference_display": -2.912319794134735,
+          "median_difference_display": -4.3383110575881645,
+          "difference_unit": "km/km²",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "osm_road_density",
+          "cluster_a": 0,
+          "cluster_b": 2,
+          "comparison": "0-2",
+          "n_a": 161,
+          "n_b": 163,
+          "mean_a": 24.545050331421493,
+          "mean_b": 26.000041596307796,
+          "sd_a": 9.21991705007995,
+          "sd_b": 10.183749819313608,
+          "mean_difference": -1.4549912648863028,
+          "median_a": 25.095040944415324,
+          "median_b": 27.586032864564977,
+          "median_difference": -2.4909919201496535,
+          "pooled_sd": 9.716784231421538,
+          "signed_smd": -0.1497399993900494,
+          "absolute_smd": 0.1497399993900494,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7404641237663377,
+          "ecdf_sup_difference": 0.13207331478870554,
+          "iqr_intersection": true,
+          "mean_difference_display": -1.4549912648863028,
+          "median_difference_display": -2.4909919201496535,
+          "difference_unit": "km/km²",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "osm_major_road_ratio",
+          "cluster_a": 0,
+          "cluster_b": 1,
+          "comparison": "0-1",
+          "n_a": 161,
+          "n_b": 132,
+          "mean_a": 0.06147308646304701,
+          "mean_b": 0.12960353688009973,
+          "sd_a": 0.10026209337395527,
+          "sd_b": 0.12155712733064425,
+          "mean_difference": -0.06813045041705273,
+          "median_a": 0.0,
+          "median_b": 0.10739149080838437,
+          "median_difference": -0.10739149080838437,
+          "pooled_sd": 0.11035823719951887,
+          "signed_smd": -0.6173571828071005,
+          "absolute_smd": 0.6173571828071005,
+          "undefined_reason": null,
+          "histogram_overlap": 0.6501035196687371,
+          "ecdf_sup_difference": 0.336721249764728,
+          "iqr_intersection": true,
+          "mean_difference_display": -6.813045041705274,
+          "median_difference_display": -10.739149080838436,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "osm_major_road_ratio",
+          "cluster_a": 0,
+          "cluster_b": 2,
+          "comparison": "0-2",
+          "n_a": 161,
+          "n_b": 163,
+          "mean_a": 0.06147308646304701,
+          "mean_b": 0.048281931678182476,
+          "sd_a": 0.10026209337395527,
+          "sd_b": 0.08230177892553606,
+          "mean_difference": 0.013191154784864531,
+          "median_a": 0.0,
+          "median_b": 0.0,
+          "median_difference": 0.0,
+          "pooled_sd": 0.09166707237401035,
+          "signed_smd": 0.14390286984451045,
+          "absolute_smd": 0.14390286984451045,
+          "undefined_reason": null,
+          "histogram_overlap": 0.8437297565064971,
+          "ecdf_sup_difference": 0.08855694851960516,
+          "iqr_intersection": true,
+          "mean_difference_display": 1.3191154784864532,
+          "median_difference_display": 0.0,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": true
+        }
+      ],
+      "comparison_orientation": "Fixed pair0-1/0-2/1-2; H-specific wording preserves signs; not repeated statistics",
+      "observed_evidence": "群0道路密度平均24.545，低於群1的27.457及群2的26.000 km/km²；SMD為−0.301／−0.150。群0主要道路比例高於群2但低於群1。",
+      "counter_evidence": "道路密度差異相對較有限；側撞或路口組成不必對應較密道路網，不能將道路密度當路口數。",
+      "required_followup": "號誌與行穿設施留待5.3；地理及有限敏感度留待5.5。",
+      "status": "descriptive_evidence_only_partial_scope",
+      "conclusion": "觀察到部分外部差異；不進行假說拒絕或接受。"
+    },
+    {
+      "hypothesis_id": "H5-2",
+      "original": {
+        "hypothesis_id": "H5-2",
+        "research_question": "追撞偏高群是否有不同主要道路及可觀測路寬？",
+        "target_cluster_comparison": "1 vs0/2",
+        "external_variables": [
+          "osm_major_road_ratio",
+          "median_annotated_road_width"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群1追撞18.949%，群0為11.426%、群2為8.459%。",
+        "priority": "core_road_supplementary_width",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      "evaluated_variables": [
+        "osm_major_road_ratio"
+      ],
+      "comparisons": [
+        {
+          "model": "primary",
+          "variable": "osm_major_road_ratio",
+          "cluster_a": 0,
+          "cluster_b": 1,
+          "comparison": "0-1",
+          "n_a": 161,
+          "n_b": 132,
+          "mean_a": 0.06147308646304701,
+          "mean_b": 0.12960353688009973,
+          "sd_a": 0.10026209337395527,
+          "sd_b": 0.12155712733064425,
+          "mean_difference": -0.06813045041705273,
+          "median_a": 0.0,
+          "median_b": 0.10739149080838437,
+          "median_difference": -0.10739149080838437,
+          "pooled_sd": 0.11035823719951887,
+          "signed_smd": -0.6173571828071005,
+          "absolute_smd": 0.6173571828071005,
+          "undefined_reason": null,
+          "histogram_overlap": 0.6501035196687371,
+          "ecdf_sup_difference": 0.336721249764728,
+          "iqr_intersection": true,
+          "mean_difference_display": -6.813045041705274,
+          "median_difference_display": -10.739149080838436,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "osm_major_road_ratio",
+          "cluster_a": 1,
+          "cluster_b": 2,
+          "comparison": "1-2",
+          "n_a": 132,
+          "n_b": 163,
+          "mean_a": 0.12960353688009973,
+          "mean_b": 0.048281931678182476,
+          "sd_a": 0.12155712733064425,
+          "sd_b": 0.08230177892553606,
+          "mean_difference": 0.08132160520191725,
+          "median_a": 0.10739149080838437,
+          "median_b": 0.0,
+          "median_difference": 0.10739149080838437,
+          "pooled_sd": 0.10174239919715035,
+          "signed_smd": 0.7992892426719475,
+          "absolute_smd": 0.7992892426719475,
+          "undefined_reason": null,
+          "histogram_overlap": 0.596765197992192,
+          "ecdf_sup_difference": 0.38445807770961143,
+          "iqr_intersection": true,
+          "mean_difference_display": 8.132160520191725,
+          "median_difference_display": 10.739149080838436,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        }
+      ],
+      "comparison_orientation": "Fixed pair0-1/0-2/1-2; H-specific wording preserves signs; not repeated statistics",
+      "observed_evidence": "群1主要道路比例平均12.960%，高於群0的6.147%及群2的4.828%，差6.813／8.132pp；對應反向固定比較SMD為−0.617／+0.799。",
+      "counter_evidence": "群1仍有38/132里主要道路比例為0；分布重疊，OSM主要道路非速度或交通量。",
+      "required_followup": "路寬待5.3，空間組成與分類可靠性敏感度待5.5。",
+      "status": "descriptive_evidence_only_partial_scope",
+      "conclusion": "觀察到部分外部差異；不進行假說拒絕或接受。"
+    },
+    {
+      "hypothesis_id": "H5-3",
+      "original": {
+        "hypothesis_id": "H5-3",
+        "research_question": "人車碰撞代理相對較高群是否有不同人口密度或行穿設施？",
+        "target_cluster_comparison": "2 vs0/1",
+        "external_variables": [
+          "population_density",
+          "crosswalk_area_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群2人車碰撞代理13.487%，群0為9.343%、群1為6.806%。",
+        "priority": "core_population_supplementary_facilities",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      "evaluated_variables": [
+        "population_density"
+      ],
+      "comparisons": [
+        {
+          "model": "primary",
+          "variable": "population_density",
+          "cluster_a": 0,
+          "cluster_b": 2,
+          "comparison": "0-2",
+          "n_a": 161,
+          "n_b": 163,
+          "mean_a": 23657.77876754061,
+          "mean_b": 33562.0750154524,
+          "sd_a": 15027.527682178446,
+          "sd_b": 19932.341997469317,
+          "mean_difference": -9904.296247911789,
+          "median_a": 22140.69920273842,
+          "median_b": 34652.34642176574,
+          "median_difference": -12511.64721902732,
+          "pooled_sd": 17666.20908920088,
+          "signed_smd": -0.5606350631254645,
+          "absolute_smd": 0.5606350631254645,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7163053004610753,
+          "ecdf_sup_difference": 0.3026330831078764,
+          "iqr_intersection": true,
+          "mean_difference_display": -9904.296247911789,
+          "median_difference_display": -12511.64721902732,
+          "difference_unit": "registered person / km²",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "population_density",
+          "cluster_a": 1,
+          "cluster_b": 2,
+          "comparison": "1-2",
+          "n_a": 132,
+          "n_b": 163,
+          "mean_a": 24041.331293073963,
+          "mean_b": 33562.0750154524,
+          "sd_a": 16481.57377647285,
+          "sd_b": 19932.341997469317,
+          "mean_difference": -9520.743722378436,
+          "median_a": 22340.982051448016,
+          "median_b": 34652.34642176574,
+          "median_difference": -12311.364370317722,
+          "pooled_sd": 18469.369128483213,
+          "signed_smd": -0.5154883015303253,
+          "absolute_smd": 0.5154883015303253,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7480014872652909,
+          "ecdf_sup_difference": 0.27941996653653095,
+          "iqr_intersection": true,
+          "mean_difference_display": -9520.743722378436,
+          "median_difference_display": -12311.364370317722,
+          "difference_unit": "registered person / km²",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        }
+      ],
+      "comparison_orientation": "Fixed pair0-1/0-2/1-2; H-specific wording preserves signs; not repeated statistics",
+      "observed_evidence": "群2人口密度平均33,562.075、中位34,652.346人/km²，均高於群0／1；固定比較SMD約−0.561／−0.515。",
+      "counter_evidence": "群內SD與分布重疊仍大；戶籍非行人流量或交通暴露，人車代理較高不等於人口密度造成事故。",
+      "required_followup": "行穿設施待5.3，地理敏感度待5.5。",
+      "status": "descriptive_evidence_only_partial_scope",
+      "conclusion": "觀察到部分外部差異；不進行假說拒絕或接受。"
+    },
+    {
+      "hypothesis_id": "H5-4",
+      "original": {
+        "hypothesis_id": "H5-4",
+        "research_question": "週末偏高群是否有不同已識別分區組成？",
+        "target_cluster_comparison": "2 vs0/1",
+        "external_variables": [
+          "residential_observed_share",
+          "commercial_observed_share",
+          "industrial_observed_share",
+          "educational_observed_share",
+          "park_green_observed_share"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "群2週末25.981%，群0為19.760%、群1為21.811%。",
+        "priority": "supplementary",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      "evaluated_variables": [],
+      "comparisons": [],
+      "comparison_orientation": "Fixed pair0-1/0-2/1-2; H-specific wording preserves signs; not repeated statistics",
+      "observed_evidence": "本單元未執行。",
+      "counter_evidence": "尚無本單元該範圍外部數值證據。",
+      "required_followup": "土地使用5.3／事故負擔5.4另行授權。",
+      "status": "not_evaluated",
+      "conclusion": "尚待指定後續單元。"
+    },
+    {
+      "hypothesis_id": "H5-5",
+      "original": {
+        "hypothesis_id": "H5-5",
+        "research_question": "三群觀測事故負擔是否不同？",
+        "target_cluster_comparison": "omnibus; all3pairs",
+        "external_variables": [
+          "observed_accident_count",
+          "injuries_observed_sum",
+          "mean_injuries_per_accident",
+          "mean_annual_observed_accidents_per_fixed_km2"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "事故比例不表示事故量；四項負擔以正式C契約衡量。",
+        "priority": "primary_C",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      "evaluated_variables": [],
+      "comparisons": [],
+      "comparison_orientation": "Fixed pair0-1/0-2/1-2; H-specific wording preserves signs; not repeated statistics",
+      "observed_evidence": "本單元未執行。",
+      "counter_evidence": "尚無本單元該範圍外部數值證據。",
+      "required_followup": "土地使用5.3／事故負擔5.4另行授權。",
+      "status": "not_evaluated",
+      "conclusion": "尚待指定後續單元。"
+    },
+    {
+      "hypothesis_id": "H5-6",
+      "original": {
+        "hypothesis_id": "H5-6",
+        "research_question": "三群戶籍人口年齡結構是否不同？",
+        "target_cluster_comparison": "omnibus; all3pairs",
+        "external_variables": [
+          "elderly_ratio",
+          "children_ratio"
+        ],
+        "expected_direction": "non-directional",
+        "rationale": "將已知事故組成對應可檢驗的外部描述問題；未有足夠依據指定單向效果。",
+        "accident_profile_evidence": "內部事故組成不足以推論人口年齡；此為外部待驗證問題。",
+        "priority": "primary_B",
+        "alternative_explanations": [
+          "來源年不一致",
+          "道路使用與交通量未觀測",
+          "樣本涵蓋及分母差異",
+          "群界重疊或分類方法依賴"
+        ],
+        "interpretation_limitations": [
+          "外部數值尚未比較",
+          "群組不是隨機處置",
+          "不是因果假說或接觸所有資料前事前註冊"
+        ]
+      },
+      "evaluated_variables": [
+        "elderly_ratio",
+        "children_ratio"
+      ],
+      "comparisons": [
+        {
+          "model": "primary",
+          "variable": "elderly_ratio",
+          "cluster_a": 0,
+          "cluster_b": 1,
+          "comparison": "0-1",
+          "n_a": 161,
+          "n_b": 132,
+          "mean_a": 0.22247839518203077,
+          "mean_b": 0.2434090128069102,
+          "sd_a": 0.03339376419631864,
+          "sd_b": 0.03339212983546432,
+          "mean_difference": -0.02093061762487944,
+          "median_a": 0.2240451074564981,
+          "median_b": 0.2464918778873349,
+          "median_difference": -0.022446770430836788,
+          "pooled_sd": 0.03339302846301573,
+          "signed_smd": -0.626796028639961,
+          "absolute_smd": 0.626796028639961,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7145209862601167,
+          "ecdf_sup_difference": 0.31653491436100134,
+          "iqr_intersection": true,
+          "mean_difference_display": -2.093061762487944,
+          "median_difference_display": -2.2446770430836787,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "elderly_ratio",
+          "cluster_a": 0,
+          "cluster_b": 2,
+          "comparison": "0-2",
+          "n_a": 161,
+          "n_b": 163,
+          "mean_a": 0.22247839518203077,
+          "mean_b": 0.2414091302290665,
+          "sd_a": 0.03339376419631864,
+          "sd_b": 0.032541907415212755,
+          "mean_difference": -0.018930735047035713,
+          "median_a": 0.2240451074564981,
+          "median_b": 0.24447459493471763,
+          "median_difference": -0.020429487478219516,
+          "pooled_sd": 0.03296794168137837,
+          "signed_smd": -0.5742164685315662,
+          "absolute_smd": 0.5742164685315662,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7109324391266243,
+          "ecdf_sup_difference": 0.3333079297336433,
+          "iqr_intersection": true,
+          "mean_difference_display": -1.8930735047035712,
+          "median_difference_display": -2.0429487478219515,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "elderly_ratio",
+          "cluster_a": 1,
+          "cluster_b": 2,
+          "comparison": "1-2",
+          "n_a": 132,
+          "n_b": 163,
+          "mean_a": 0.2434090128069102,
+          "mean_b": 0.2414091302290665,
+          "sd_a": 0.03339212983546432,
+          "sd_b": 0.032541907415212755,
+          "mean_difference": 0.0019998825778437257,
+          "median_a": 0.2464918778873349,
+          "median_b": 0.24447459493471763,
+          "median_difference": 0.002017282952617272,
+          "pooled_sd": 0.03292475481183708,
+          "signed_smd": 0.06074100139159517,
+          "absolute_smd": 0.06074100139159517,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7999163413273843,
+          "ecdf_sup_difference": 0.06878601970626508,
+          "iqr_intersection": true,
+          "mean_difference_display": 0.19998825778437257,
+          "median_difference_display": 0.2017282952617272,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "children_ratio",
+          "cluster_a": 0,
+          "cluster_b": 1,
+          "comparison": "0-1",
+          "n_a": 161,
+          "n_b": 132,
+          "mean_a": 0.12644558334181816,
+          "mean_b": 0.11861304884037968,
+          "sd_a": 0.03883588295221815,
+          "sd_b": 0.038967938766370204,
+          "mean_difference": 0.007832534501438476,
+          "median_a": 0.11591060707138091,
+          "median_b": 0.1089328421943257,
+          "median_difference": 0.0069777648770552175,
+          "pooled_sd": 0.038895386245759625,
+          "signed_smd": 0.20137438543350059,
+          "absolute_smd": 0.20137438543350059,
+          "undefined_reason": null,
+          "histogram_overlap": 0.8481084133258046,
+          "ecdf_sup_difference": 0.1318464144551101,
+          "iqr_intersection": true,
+          "mean_difference_display": 0.7832534501438476,
+          "median_difference_display": 0.6977764877055217,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "children_ratio",
+          "cluster_a": 0,
+          "cluster_b": 2,
+          "comparison": "0-2",
+          "n_a": 161,
+          "n_b": 163,
+          "mean_a": 0.12644558334181816,
+          "mean_b": 0.10985634138135493,
+          "sd_a": 0.03883588295221815,
+          "sd_b": 0.0338109281760263,
+          "mean_difference": 0.016589241960463227,
+          "median_a": 0.11591060707138091,
+          "median_b": 0.10341450675719789,
+          "median_difference": 0.012496100314183023,
+          "pooled_sd": 0.03639462389214388,
+          "signed_smd": 0.45581572733450254,
+          "absolute_smd": 0.45581572733450254,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7510574248370994,
+          "ecdf_sup_difference": 0.21857257173341463,
+          "iqr_intersection": true,
+          "mean_difference_display": 1.6589241960463228,
+          "median_difference_display": 1.2496100314183023,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        },
+        {
+          "model": "primary",
+          "variable": "children_ratio",
+          "cluster_a": 1,
+          "cluster_b": 2,
+          "comparison": "1-2",
+          "n_a": 132,
+          "n_b": 163,
+          "mean_a": 0.11861304884037968,
+          "mean_b": 0.10985634138135493,
+          "sd_a": 0.038967938766370204,
+          "sd_b": 0.0338109281760263,
+          "mean_difference": 0.008756707459024751,
+          "median_a": 0.1089328421943257,
+          "median_b": 0.10341450675719789,
+          "median_difference": 0.005518335437127805,
+          "pooled_sd": 0.03620752231541337,
+          "signed_smd": 0.24184774044306984,
+          "absolute_smd": 0.24184774044306984,
+          "undefined_reason": null,
+          "histogram_overlap": 0.7750511247443763,
+          "ecdf_sup_difference": 0.14045361591373862,
+          "iqr_intersection": true,
+          "mean_difference_display": 0.8756707459024751,
+          "median_difference_display": 0.5518335437127806,
+          "difference_unit": "pp",
+          "quality_limit": "Fixed estimates, overlapping distributions, source snapshots, geographic composition; no iid inference",
+          "mean_median_direction_disagreement": false
+        }
+      ],
+      "comparison_orientation": "Fixed pair0-1/0-2/1-2; H-specific wording preserves signs; not repeated statistics",
+      "observed_evidence": "群0高齡比例平均22.248%，群1／2為24.341%／24.141%，SMD約−0.627／−0.574；群0幼年比例12.645%亦高於群1／2的11.861%／10.986%。",
+      "counter_evidence": "群1與2高齡比例僅差0.200pp、SMD0.061；幼年最大SMD0.456且分布重疊。年齡結構不是事故當事人年齡。",
+      "required_followup": "來源及地理／分類敏感度待5.5，直接多變量關聯另待6.1授權。",
+      "status": "descriptive_evidence_only_partial_scope",
+      "conclusion": "觀察到部分外部差異；不進行假說拒絕或接受。"
+    }
+  ],
+  "no_iid_inference": true
+}

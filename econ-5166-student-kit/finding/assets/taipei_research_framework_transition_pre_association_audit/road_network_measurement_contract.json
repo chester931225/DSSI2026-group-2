@@ -1,0 +1,75 @@
+{
+  "original_schema_path": "data/processed/taipei_dataset_b3_schema.json",
+  "sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+  "length_fields": [
+    "osm_road_length_m",
+    "osm_road_length_km",
+    "osm_major_road_length_m",
+    "osm_major_road_length_km"
+  ],
+  "formula": "road density=L/A; major share=Lmajor/L",
+  "unit_conversion": "1000 m =1 km; 1e6m² =1km²",
+  "major_subset": true,
+  "positive_total_length": true,
+  "major_zero_villages": 238,
+  "snapshot": [
+    "2025-01-01T21:21:00Z"
+  ],
+  "source_metadata": {
+    "osm": {
+      "title": "Geofabrik OSM道路",
+      "provider": "Geofabrik／OpenStreetMap contributors",
+      "url": "https://download.geofabrik.de/asia/taiwan.html",
+      "publication": "歷史資源檔名250101；精確發布時間未認證",
+      "period": "包內README明示2025-01-01T21:21:00Z快照；非2024／2025逐年獨立路網",
+      "limitation": "僅讀道路及研究區外圍bbox；線表示密度非實體中心線、交通流量或VKT；免費格式欠完整OSM節點拓樸",
+      "license": "Open Database License 1.0；需OpenStreetMap contributors標示及遵守ODbL"
+    },
+    "signals": {
+      "title": "號誌路口位置",
+      "provider": "臺北市交通局交通管制工程處",
+      "url": "https://data.taipei/dataset/detail?id=4a599738-6550-448a-9a78-03b26c67e249",
+      "publication": "資源更新2025-07-15",
+      "period": "檔名20230706非每筆觀測／設置時間；實際快照時點仍未認證",
+      "limitation": "原檔為tab分隔；路口位置紀錄不等於燈頭或設備數，完整歷史號誌存量未證",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "crossings": {
+      "title": "行人穿越線圖資",
+      "provider": "臺北市交通局交通管制工程處",
+      "url": "https://data.taipei/dataset/detail?id=4d6bd0c6-9f56-408b-bb96-ac41134a95d5",
+      "publication": "目前資源頁更新2026-03-19；本機ZIP成員時間2024-07-12",
+      "period": "2024-07-12封裝標記，非全年有效或2025新增完整紀錄；RDDATE需排除1899占位",
+      "limitation": "六個明示行穿線圖層，Polygon構件不先假定完整設施；長寬欄0與單位未證，面積以有效幾何聯集診斷",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "road_width": {
+      "title": "道路路寬標註",
+      "provider": "臺北市都市發展局",
+      "url": "https://data.taipei/dataset/detail?id=068be2c7-eea1-4303-91f8-fbf50c9b2aec",
+      "publication": "資源2023-12-28；metadata2026-06-17",
+      "period": "ZIP內資料修改2023-12-28，XML製作2021；非2024／2025完整年度實測",
+      "limitation": "官方稱依都市計畫參酌地籍標註；線長與標註寬度相近，不能當道路縱向長度作權重或實測車行空間",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "sidewalk": {
+      "title": "標線型人行道來源候選",
+      "provider": "臺北市交通局交通管制工程處",
+      "url": "https://data.taipei/dataset/detail?id=d647b3af-4bbd-4e8f-b420-8f6c1bc1b597",
+      "publication": "資源2026-10-30",
+      "period": "2026-10-30快照；RDDATE僅現存紀錄歷史資格，不含拆除／遷移歷史",
+      "limitation": "實檔含多種LICODE並重現行穿線；缺確切人行道代碼篩選依據，不能全部43016面當人行道",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    },
+    "mrt": {
+      "title": "臺北捷運出入口",
+      "provider": "臺北大眾捷運股份有限公司",
+      "url": "https://data.taipei/dataset/detail?id=cfa4778c-62c1-497b-b704-756231de348b",
+      "publication": "資源2026-08-04",
+      "period": "1150804檔名及更新快照，無逐出入口設置／撤除日期",
+      "limitation": "固定設施快照，不證明研究年存在；站名與入口分開、保留跨市點，直線緩衝非實際步行可及性",
+      "license": "政府資料開放授權條款第1版；依官方頁，來源與版本須保留"
+    }
+  },
+  "limitations": "OSM line representation and original six major classes, no traffic flow, speed, capacity or VKT; fixed snapshot repeated, not annual observations."
+}

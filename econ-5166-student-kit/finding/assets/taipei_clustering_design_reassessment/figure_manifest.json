@@ -1,0 +1,354 @@
+{
+  "figures": [
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/01-concept.png",
+      "title": "原多面向分類與替代研究架構：測量概念不同，沒有預設勝者",
+      "required_content_types": [
+        1
+      ],
+      "numeric_sources": [
+        "conceptual_coherence_registry.json"
+      ],
+      "sha256": "936258afa8aaa6aa76db61291d382394e0fce7eedceec191353a3ba2542f623f",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/02-correlations.png",
+      "title": "八特徵的相關與側撞／深夜：里層級關係不等於事故層級共同機制",
+      "required_content_types": [
+        2,
+        3
+      ],
+      "numeric_sources": [
+        "original_feature_pearson.csv",
+        "original_feature_spearman.csv",
+        "original_cluster_narrative_audit.json"
+      ],
+      "sha256": "4e19c10eb14b746054d69cd72009b9f60172ab1e4e34566b5f6d9d2926802dc3",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/03-original-information.png",
+      "title": "原模型八項完整輪廓與資訊貢獻：設定權重與實際形成貢獻分開",
+      "required_content_types": [
+        4,
+        5
+      ],
+      "numeric_sources": [
+        "original_model_information_decomposition.json",
+        "original_cluster_narrative_audit.json"
+      ],
+      "sha256": "de47a7b262cb8b4fb8a665179bd5a4c78ad956c604321754db9fc1e3201c47c1",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/04-hourly-original.png",
+      "title": "完整時間分布：平日／週末曲線與原三群，非交通暴露或出行目的",
+      "required_content_types": [
+        6,
+        7
+      ],
+      "numeric_sources": [
+        "temporal_24hour_profiles.csv",
+        "calendar_observation_days.json"
+      ],
+      "sha256": "7a3ee2242b0d06da89bd3165eb422cc502ec99564dfce12c8e805fd3c16f2b72",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/05-joint-original.png",
+      "title": "原三群真實時間×碰撞分布：邊際平均不能代替條件比例",
+      "required_content_types": [
+        8,
+        9
+      ],
+      "numeric_sources": [
+        "time_collision_joint_profiles.csv",
+        "conditional_accident_relationships.csv"
+      ],
+      "sha256": "46fabbc6a675573b64ea5ecc7f30a9d09badd78c4dc17cf2f695e36b3baf0899",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/06-location-joints.png",
+      "title": "地點與時間／碰撞的共同分布：不同分母各自有效，不補未知",
+      "required_content_types": [
+        18
+      ],
+      "numeric_sources": [
+        "time_location_joint_profiles.csv",
+        "collision_location_joint_profiles.csv"
+      ],
+      "sha256": "a1d2ee57e10254e47169645a7586c6214fe2733c850f51b020706925be0424f3",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/07-sparsity.png",
+      "title": "T24與TC20的稀疏與有限分母限制：觀測零不等於母體機率零",
+      "required_content_types": [
+        10,
+        11
+      ],
+      "numeric_sources": [
+        "candidate_feature_quality.csv",
+        "joint_marginal_information_diagnostics.csv"
+      ],
+      "sha256": "32ea1f3609b51d0d5cd3241fc1edbe03a439682d3b878145c79e15e480ad31aa",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/08-T5-profiles.png",
+      "title": "T5完整五時段輪廓：時段長度不同，不能把占比當每小時強度",
+      "required_content_types": [
+        12
+      ],
+      "numeric_sources": [
+        "candidate_model_profiles.json"
+      ],
+      "sha256": "91850852535e68c9b38da2d4bd23dbcdc9f53bd5039787e274346f3d24c04724",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/09-T24-profiles.png",
+      "title": "T24保留細時間曲線，但群內重疊與年度弱證據須並列",
+      "required_content_types": [
+        13
+      ],
+      "numeric_sources": [
+        "candidate_full_hourly_profiles.csv"
+      ],
+      "sha256": "52e580a124c11d969c3005bbfbd71e3138736afe33c03b10e46f35809733d78c",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/10-C4-profiles.png",
+      "title": "C4四類互斥組成較直觀；其他有效型態仍是異質集合",
+      "required_content_types": [
+        14
+      ],
+      "numeric_sources": [
+        "candidate_model_profiles.json",
+        "accident_level_availability.json"
+      ],
+      "sha256": "14ff1aafa6b48e851f4df9e2d165aecd4ca8aedc0e477435da4528363685a019",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/11-TC20-profiles.png",
+      "title": "TC20全K與全群聯合輪廓：原始等里平均百分比（%），共同色階0–40",
+      "required_content_types": [
+        15
+      ],
+      "numeric_sources": [
+        "candidate_model_profiles.json"
+      ],
+      "sha256": "1d37e2f4b42b87804f31927f72daaf32cff42dbf3d389ea1534ba1c75af2df13",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation",
+      "visual_check": "0–40 shared scale includes all actual cells; percent units explicit"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/12-native-diagnostics.png",
+      "title": "區隔僅在各自原生空間評估；K2/3/4全部保留",
+      "required_content_types": [
+        16
+      ],
+      "numeric_sources": [
+        "candidate_model_metrics.csv"
+      ],
+      "sha256": "d2d499e655894d2efd332a53ecacdf9be3918df0128035bb50422dc126e3f4c1",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/13-reliability.png",
+      "title": "子樣本穩定不代表里內有限事故抽樣或年度穩定",
+      "required_content_types": [
+        17,
+        18
+      ],
+      "numeric_sources": [
+        "candidate_subsample_stability.csv",
+        "candidate_accident_sampling_stability.csv",
+        "candidate_village_reliability.csv"
+      ],
+      "sha256": "374899e723c9b3f286972c5fc016f17ae511115443c1a6193e23de6a2943e724",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/14-annual.png",
+      "title": "年度分類轉移弱：保留原共同有效分母與2025無事故未分配里",
+      "required_content_types": [
+        19
+      ],
+      "numeric_sources": [
+        "candidate_temporal_stability.json"
+      ],
+      "sha256": "5497f90970f10f5d541b6e0bbd53f444b7a0a1cc663c7f07d503fe8cfc7999c1",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/15-sensitivity.png",
+      "title": "平滑與低分母敏感度：樣本限制、重擬合規格與標籤對齊各自區分",
+      "required_content_types": [
+        17
+      ],
+      "numeric_sources": [
+        "candidate_smoothing_sensitivity.csv",
+        "raw_smoothing_alignment.csv",
+        "candidate_low_count_sensitivity.csv"
+      ],
+      "sha256": "864ea89600c629e0b90f4b78bc73284cbc4b777ea3c970f6d8bfbd9427429a23",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/16-crossviews.png",
+      "title": "時間與碰撞標籤對應弱：可揭露互補，不能自動支持分開視角",
+      "required_content_types": [
+        20,
+        21
+      ],
+      "numeric_sources": [
+        "cross_view_matrices.json"
+      ],
+      "sha256": "e8227508a409ab34960eb602fdc0a81ead7a42b7222b12b886a5d40d007e5369",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/17-common-information.png",
+      "title": "共同空間的資訊取捨：單面向分類失去路口與另一面向資訊",
+      "required_content_types": [
+        22
+      ],
+      "numeric_sources": [
+        "common_evaluation_space_registry.json",
+        "information_retention_matrix.csv"
+      ],
+      "sha256": "5b73c9b018633b7e4ce2448fa0c92423f6e78e8c52ee9e5052925347fb63d86d",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/18-feature-loss.png",
+      "title": "逐特徵資訊損失可為正或負：不以A8總量掩蓋路口損失",
+      "required_content_types": [
+        23
+      ],
+      "numeric_sources": [
+        "feature_level_information_retention.csv",
+        "information_loss_comparison.csv"
+      ],
+      "sha256": "9bfa2598a7e9aba637702b19aff100bebe66cbbd4ecd7d53b331ee8f788b2ec8",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/19-joint-tradeoff.png",
+      "title": "額外共同資訊與解釋取捨：不把更多維度或更多類別當優越證明",
+      "required_content_types": [
+        24,
+        27
+      ],
+      "numeric_sources": [
+        "information_retention_matrix.csv",
+        "candidate_model_metrics.csv"
+      ],
+      "sha256": "06d50ecf5dae14c40d3ec4a058c7e3010677a30f7103951adb20e3d5bbc4bb86",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/20-withheld.png",
+      "title": "未納入面向仍有大量群內異質；同來源比較不是獨立驗證",
+      "required_content_types": [
+        25
+      ],
+      "numeric_sources": [
+        "withheld_feature_descriptions.csv"
+      ],
+      "sha256": "c62b3f2df123896b5a4c383b0ff5ea3da64466715707eeced85bcf79fb61d82a",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/21-external-core.png",
+      "title": "短名單九項有限外部比較：完整分布、零值與極端值保留",
+      "required_content_types": [
+        26
+      ],
+      "numeric_sources": [
+        "limited_external_scope.json",
+        "limited_external_distributions.json"
+      ],
+      "sha256": "423ce07ca5f7530d4abae016d93b9cf60413f734c11ac4a95466e221f75e29d1",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/22-external-burden.png",
+      "title": "短名單九項有限外部比較：完整分布、零值與極端值保留",
+      "required_content_types": [
+        26
+      ],
+      "numeric_sources": [
+        "limited_external_scope.json",
+        "limited_external_distributions.json"
+      ],
+      "sha256": "3d1d280ea4f91482c1cce3d3d01d5f0078321c16105ee8c618322e065ec6738b",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/23-interpretability-cost.png",
+      "title": "可解釋性、資訊、可靠性及成本並列；不能以單指標決策",
+      "required_content_types": [
+        27
+      ],
+      "numeric_sources": [
+        "interpretability_assessment.csv",
+        "research_architecture_options.json"
+      ],
+      "sha256": "d153d957c27d996fab866b0f028215e38d6c58338c64a7962ad1630ecc0f33cf",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/24-decision.png",
+      "title": "建議與核准分開：Option F為研究建議，正式M03/M04與人工決策保持",
+      "required_content_types": [
+        28
+      ],
+      "numeric_sources": [
+        "unit57_final_recommendation.json",
+        "existing_research_impact.json"
+      ],
+      "sha256": "7d996f9ebc65c452af0f5198e2add2c08e3c2a4822c64423e75920920bc24ff8",
+      "layout": "actual-data multipanel; fixed native group colors; no risk or causal interpretation"
+    }
+  ],
+  "count": 24,
+  "all_required_content_types_covered": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "content18": "extra time/location joint plot supports task18 as well; content17 appears in figures13/15",
+  "real_data_not_schematic_results": true,
+  "no_errorbars_presented_as_CI": true
+}

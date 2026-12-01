@@ -1,0 +1,3495 @@
+{
+  "village_uncertainty_audit.csv": {
+    "rows": 456,
+    "variables": [
+      {
+        "variable": "village_id",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "6300100002": 1,
+          "6300100003": 1,
+          "6300100004": 1,
+          "6300100005": 1,
+          "6300100006": 1,
+          "6300100007": 1,
+          "6300100008": 1,
+          "6300100009": 1,
+          "6300100010": 1,
+          "6300100011": 1
+        },
+        "percentage_valid": {
+          "6300100002": 0.21929824561403508,
+          "6300100003": 0.21929824561403508,
+          "6300100004": 0.21929824561403508,
+          "6300100005": 0.21929824561403508,
+          "6300100006": 0.21929824561403508,
+          "6300100007": 0.21929824561403508,
+          "6300100008": 0.21929824561403508,
+          "6300100009": 0.21929824561403508,
+          "6300100010": 0.21929824561403508,
+          "6300100011": 0.21929824561403508
+        },
+        "category_denominator": 456,
+        "unique": 456
+      },
+      {
+        "variable": "boundary_code",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "6300100002": 1,
+          "6300100003": 1,
+          "6300100004": 1,
+          "6300100005": 1,
+          "6300100006": 1,
+          "6300100007": 1,
+          "6300100008": 1,
+          "6300100009": 1,
+          "6300100010": 1,
+          "6300100011": 1
+        },
+        "percentage_valid": {
+          "6300100002": 0.21929824561403508,
+          "6300100003": 0.21929824561403508,
+          "6300100004": 0.21929824561403508,
+          "6300100005": 0.21929824561403508,
+          "6300100006": 0.21929824561403508,
+          "6300100007": 0.21929824561403508,
+          "6300100008": 0.21929824561403508,
+          "6300100009": 0.21929824561403508,
+          "6300100010": 0.21929824561403508,
+          "6300100011": 0.21929824561403508
+        },
+        "category_denominator": 456,
+        "unique": 456
+      },
+      {
+        "variable": "district_name",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "大安區": 53,
+          "士林區": 51,
+          "文山區": 43,
+          "中山區": 42,
+          "北投區": 42,
+          "信義區": 41,
+          "內湖區": 39,
+          "萬華區": 36,
+          "松山區": 33,
+          "中正區": 31
+        },
+        "percentage_valid": {
+          "大安區": 11.62280701754386,
+          "士林區": 11.18421052631579,
+          "文山區": 9.429824561403509,
+          "中山區": 9.210526315789474,
+          "北投區": 9.210526315789474,
+          "信義區": 8.991228070175438,
+          "內湖區": 8.552631578947368,
+          "萬華區": 7.894736842105263,
+          "松山區": 7.2368421052631575,
+          "中正區": 6.798245614035087
+        },
+        "category_denominator": 456,
+        "unique": 12
+      },
+      {
+        "variable": "standard_village_name",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "中央里": 2,
+          "新安里": 2,
+          "莊敬里": 1,
+          "東榮里": 1,
+          "三民里": 1,
+          "新益里": 1,
+          "富錦里": 1,
+          "新東里": 1,
+          "富泰里": 1,
+          "介壽里": 1
+        },
+        "percentage_valid": {
+          "中央里": 0.43859649122807015,
+          "新安里": 0.43859649122807015,
+          "莊敬里": 0.21929824561403508,
+          "東榮里": 0.21929824561403508,
+          "三民里": 0.21929824561403508,
+          "新益里": 0.21929824561403508,
+          "富錦里": 0.21929824561403508,
+          "新東里": 0.21929824561403508,
+          "富泰里": 0.21929824561403508,
+          "介壽里": 0.21929824561403508
+        },
+        "category_denominator": 456,
+        "unique": 454
+      },
+      {
+        "variable": "verification_status",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "verified_exact_match": 455,
+          "provisional_match": 1
+        },
+        "percentage_valid": {
+          "verified_exact_match": 99.78070175438596,
+          "provisional_match": 0.21929824561403508
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "geometry_quality_flag",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "valid_original": 313,
+          "valid_original_overlap": 142,
+          "valid_original_holes_and_overlap": 1
+        },
+        "percentage_valid": {
+          "valid_original": 68.64035087719299,
+          "valid_original_overlap": 31.140350877192983,
+          "valid_original_holes_and_overlap": 0.21929824561403508
+        },
+        "category_denominator": 456,
+        "unique": 3
+      },
+      {
+        "variable": "fixed_village_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 588925.6224365094,
+        "min": 31743.936391195115,
+        "Q1": 134540.81623302362,
+        "median": 207945.63393665012,
+        "Q3": 424797.63535418967,
+        "max": 16324433.787935462,
+        "SD_ddof1": 1351749.2812489416
+      },
+      {
+        "variable": "fixed_village_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.5889256224365094,
+        "min": 0.03174393639119512,
+        "Q1": 0.1345408162330236,
+        "median": 0.2079456339366501,
+        "Q3": 0.4247976353541897,
+        "max": 16.32443378793546,
+        "SD_ddof1": 1.3517492812489416
+      },
+      {
+        "variable": "crosswalk_version",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "v2_unit25": 456
+        },
+        "percentage_valid": {
+          "v2_unit25": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "working_crs",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "EPSG:3826": 456
+        },
+        "percentage_valid": {
+          "EPSG:3826": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "crs_evidence_grade",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "B": 456
+        },
+        "percentage_valid": {
+          "B": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "snapshot_source_description",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "2025-01": 456
+        },
+        "percentage_valid": {
+          "2025-01": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "snapshot_resource_version",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "2026-04-09": 456
+        },
+        "percentage_valid": {
+          "2026-04-09": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "analysis_role",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "supplementary_external_zoning": 456
+        },
+        "percentage_valid": {
+          "supplementary_external_zoning": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "source_dbf_header_date",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "2026-04-09": 456
+        },
+        "percentage_valid": {
+          "2026-04-09": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "legal_snapshot_effective_date",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 0,
+        "missing": 456,
+        "mean": null,
+        "min": null,
+        "Q1": null,
+        "median": null,
+        "Q3": null,
+        "max": null,
+        "SD_ddof1": null
+      },
+      {
+        "variable": "year_specific_observation",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 456
+        },
+        "percentage_valid": {
+          "False": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "candidate_zoning_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 534384.6970323707,
+        "min": 25112.519874509697,
+        "Q1": 96577.3677187973,
+        "median": 159012.80708852824,
+        "Q3": 366536.96056687704,
+        "max": 16240207.173482936,
+        "SD_ddof1": 1342086.373432142
+      },
+      {
+        "variable": "candidate_zoning_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.5343846970323707,
+        "min": 0.025112519874509697,
+        "Q1": 0.0965773677187973,
+        "median": 0.15901280708852825,
+        "Q3": 0.366536960566877,
+        "max": 16.240207173482936,
+        "SD_ddof1": 1.3420863734321418
+      },
+      {
+        "variable": "candidate_zoning_coverage_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.7919261054096348,
+        "min": 0.42802257738696653,
+        "Q1": 0.7160396061029504,
+        "median": 0.7827438802254562,
+        "Q3": 0.8742959971537136,
+        "max": 0.9983904628961893,
+        "SD_ddof1": 0.10256435609320144
+      },
+      {
+        "variable": "classified_candidate_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 429284.9221608967,
+        "min": 0.0,
+        "Q1": 96318.5256332329,
+        "median": 158116.06366414024,
+        "Q3": 357609.0531252862,
+        "max": 7186278.369300547,
+        "SD_ddof1": 795125.6461848804
+      },
+      {
+        "variable": "classified_candidate_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.4292849221608967,
+        "min": 0.0,
+        "Q1": 0.0963185256332329,
+        "median": 0.15811606366414027,
+        "Q3": 0.35760905312528624,
+        "max": 7.186278369300547,
+        "SD_ddof1": 0.7951256461848805
+      },
+      {
+        "variable": "classified_candidate_coverage_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.7782280055072048,
+        "min": 0.0,
+        "Q1": 0.7044060836086705,
+        "median": 0.7768489386306019,
+        "Q3": 0.8630975793474664,
+        "max": 0.996706836894858,
+        "SD_ddof1": 0.12282761999326858
+      },
+      {
+        "variable": "identified_zoning_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 383613.03070489474,
+        "min": 0.0,
+        "Q1": 94218.73866631523,
+        "median": 154664.3956686199,
+        "Q3": 343681.4717205869,
+        "max": 7183912.775153495,
+        "SD_ddof1": 690154.7921684483
+      },
+      {
+        "variable": "identified_zoning_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.3836130307048948,
+        "min": 0.0,
+        "Q1": 0.09421873866631524,
+        "median": 0.1546643956686199,
+        "Q3": 0.3436814717205869,
+        "max": 7.1839127751534955,
+        "SD_ddof1": 0.6901547921684484
+      },
+      {
+        "variable": "identified_zoning_coverage_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.7559468842332506,
+        "min": 0.0,
+        "Q1": 0.6939847957709767,
+        "median": 0.7622939966114667,
+        "Q3": 0.8435130123902077,
+        "max": 0.9939718035922087,
+        "SD_ddof1": 0.1386258004297295
+      },
+      {
+        "variable": "uncertain_union_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 205312.59169269484,
+        "min": 6631.416516685393,
+        "Q1": 32755.7869003378,
+        "median": 46645.185153986284,
+        "Q3": 70623.67434168821,
+        "max": 16324433.787935426,
+        "SD_ddof1": 1070479.1440645533
+      },
+      {
+        "variable": "uncertain_union_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.20531259169269486,
+        "min": 0.006631416516685393,
+        "Q1": 0.0327557869003378,
+        "median": 0.04664518515398628,
+        "Q3": 0.07062367434168822,
+        "max": 16.324433787935426,
+        "SD_ddof1": 1.0704791440645531
+      },
+      {
+        "variable": "uncertain_union_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.24405311574267866,
+        "min": 0.006028196411073655,
+        "Q1": 0.15648698760966395,
+        "median": 0.23770600338853198,
+        "Q3": 0.30601520422902323,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.13862580041228126
+      },
+      {
+        "variable": "unclassified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 105099.87972547248,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 16240207.173482936,
+        "SD_ddof1": 988785.9739545481
+      },
+      {
+        "variable": "unclassified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.10509987972547247,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 16.240207173482936,
+        "SD_ddof1": 0.988785973954548
+      },
+      {
+        "variable": "unclassified_coverage_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.013698156595183976,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.9948404572221811,
+        "SD_ddof1": 0.09987647023969043
+      },
+      {
+        "variable": "cross_class_overlap_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.9964826618985603,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.37126894006459465,
+        "max": 161.65879690935984,
+        "SD_ddof1": 9.409448084376768
+      },
+      {
+        "variable": "cross_class_overlap_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.996482661898561e-06,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 3.7126894006459466e-07,
+        "max": 0.00016165879690935983,
+        "SD_ddof1": 9.409448084376768e-06
+      },
+      {
+        "variable": "cross_class_overlap_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 2.2621877546951463e-06,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 8.914157326707226e-07,
+        "max": 7.159523507963915e-05,
+        "SD_ddof1": 6.396254397629193e-06
+      },
+      {
+        "variable": "classified_unclassified_overlap_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.1048291639213238,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 35.15658773516995,
+        "SD_ddof1": 1.6964508642257892
+      },
+      {
+        "variable": "classified_unclassified_overlap_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.048291639213238e-07,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 3.515658773516995e-05,
+        "SD_ddof1": 1.6964508642257892e-06
+      },
+      {
+        "variable": "classified_unclassified_overlap_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 5.666879471379092e-08,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2.3551052801716794e-05,
+        "SD_ddof1": 1.1055476000860396e-06
+      },
+      {
+        "variable": "geometry_sensitive_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 45674.76748054329,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2942407.856451522,
+        "SD_ddof1": 260495.561847933
+      },
+      {
+        "variable": "geometry_sensitive_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.0456747674805433,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2.942407856451522,
+        "SD_ddof1": 0.260495561847933
+      },
+      {
+        "variable": "geometry_sensitive_coverage_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.022290016149575726,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.772609305403131,
+        "SD_ddof1": 0.09155027570393935
+      },
+      {
+        "variable": "uncovered_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 54540.92540384947,
+        "min": 6038.671015444081,
+        "Q1": 31436.94401563029,
+        "median": 44611.26133230127,
+        "Q3": 64101.910784656204,
+        "max": 468398.4163800559,
+        "SD_ddof1": 42510.549102548306
+      },
+      {
+        "variable": "uncovered_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.054540925403849465,
+        "min": 0.006038671015444081,
+        "Q1": 0.0314369440156303,
+        "median": 0.04461126133230127,
+        "Q3": 0.0641019107846562,
+        "max": 0.4683984163800559,
+        "SD_ddof1": 0.0425105491025483
+      },
+      {
+        "variable": "uncovered_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.20807389459075018,
+        "min": 0.001609537103809698,
+        "Q1": 0.1257040028462904,
+        "median": 0.2172561197745447,
+        "Q3": 0.28396039389707334,
+        "max": 0.5719774226130675,
+        "SD_ddof1": 0.10256435609268354
+      },
+      {
+        "variable": "non_zoning_boundary_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 582518.2512351886,
+        "min": 0.0,
+        "Q1": 134373.87747098733,
+        "median": 207209.5646303193,
+        "Q3": 423366.15382891276,
+        "max": 16324433.787935415,
+        "SD_ddof1": 1347585.44734238
+      },
+      {
+        "variable": "non_zoning_boundary_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.5825182512351886,
+        "min": 0.0,
+        "Q1": 0.13437387747098734,
+        "median": 0.20720956463031928,
+        "Q3": 0.4233661538289128,
+        "max": 16.324433787935416,
+        "SD_ddof1": 1.3475854473423798
+      },
+      {
+        "variable": "non_zoning_boundary_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.9978070175442532,
+        "min": 0.0,
+        "Q1": 0.9999999999999997,
+        "median": 1.0,
+        "Q3": 1.0000000000000002,
+        "max": 1.0000000006673901,
+        "SD_ddof1": 0.04682929057910318
+      },
+      {
+        "variable": "quality_share_roundoff_flag",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 271,
+          "True": 185
+        },
+        "percentage_valid": {
+          "False": 59.42982456140351,
+          "True": 40.57017543859649
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "quality_share_roundoff_max_excess_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 2.4669206093102204e-07,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 5.820766091346741e-11,
+        "max": 0.00011237026774324477,
+        "SD_ddof1": 5.262207607476243e-06
+      },
+      {
+        "variable": "agriculture_conservation_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 126948.37429763295,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 6442235.218363035,
+        "SD_ddof1": 527152.3519026613
+      },
+      {
+        "variable": "agriculture_conservation_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.12694837429763295,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 6.4422352183630345,
+        "SD_ddof1": 0.5271523519026614
+      },
+      {
+        "variable": "agriculture_conservation_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.07442865251002394,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.9679473504301705,
+        "SD_ddof1": 0.187737683184583
+      },
+      {
+        "variable": "commercial_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 19596.828157648502,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 9555.527390384646,
+        "Q3": 25257.889534357855,
+        "max": 219353.6284041452,
+        "SD_ddof1": 28390.509281763334
+      },
+      {
+        "variable": "commercial_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.019596828157648502,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.009555527390384646,
+        "Q3": 0.025257889534357855,
+        "max": 0.21935362840414518,
+        "SD_ddof1": 0.028390509281763333
+      },
+      {
+        "variable": "commercial_observed_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.10062074590932872,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.04042134276688644,
+        "Q3": 0.14279173268094608,
+        "max": 0.6938447616280922,
+        "SD_ddof1": 0.14130633830267778
+      },
+      {
+        "variable": "educational_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 23348.92020696901,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 1450.9437930566228,
+        "Q3": 25615.104343794228,
+        "max": 1335556.9822929134,
+        "SD_ddof1": 74240.72906834952
+      },
+      {
+        "variable": "educational_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.023348920206969014,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0014509437930566227,
+        "Q3": 0.02561510434379423,
+        "max": 1.3355569822929134,
+        "SD_ddof1": 0.07424072906834954
+      },
+      {
+        "variable": "educational_observed_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.058925953519347984,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0021022260027130342,
+        "Q3": 0.09043664466531418,
+        "max": 0.5844361868926857,
+        "SD_ddof1": 0.0960866671067673
+      },
+      {
+        "variable": "industrial_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 8454.048021772322,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 939100.2474254889,
+        "SD_ddof1": 54325.15324735232
+      },
+      {
+        "variable": "industrial_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.008454048021772324,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.9391002474254889,
+        "SD_ddof1": 0.05432515324735231
+      },
+      {
+        "variable": "industrial_observed_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.01186209988739008,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.44753677597949637,
+        "SD_ddof1": 0.0562379500448035
+      },
+      {
+        "variable": "mixed_special_use_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 6301.299399795591,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 189501.14808286354,
+        "SD_ddof1": 21116.019204215117
+      },
+      {
+        "variable": "mixed_special_use_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.006301299399795591,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.18950114808286353,
+        "SD_ddof1": 0.021116019204215113
+      },
+      {
+        "variable": "mixed_special_use_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.02003568837823155,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.6332489516967447,
+        "SD_ddof1": 0.06704951303043151
+      },
+      {
+        "variable": "other_classified_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 3642.2052361200444,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 468737.85988614435,
+        "SD_ddof1": 30334.149399417358
+      },
+      {
+        "variable": "other_classified_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.003642205236120044,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.46873785988614436,
+        "SD_ddof1": 0.030334149399417355
+      },
+      {
+        "variable": "other_classified_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.0037424203606034215,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.38979696081249,
+        "SD_ddof1": 0.024520893206310995
+      },
+      {
+        "variable": "other_public_facilities_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 34980.35248833156,
+        "min": 0.0,
+        "Q1": 168.87437521487016,
+        "median": 3708.168503421697,
+        "Q3": 13640.398153526081,
+        "max": 1608893.1596046225,
+        "SD_ddof1": 138981.9778624449
+      },
+      {
+        "variable": "other_public_facilities_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.03498035248833156,
+        "min": 0.0,
+        "Q1": 0.00016887437521487017,
+        "median": 0.003708168503421697,
+        "Q3": 0.01364039815352608,
+        "max": 1.6088931596046225,
+        "SD_ddof1": 0.1389819778624449
+      },
+      {
+        "variable": "other_public_facilities_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.04682778032257486,
+        "min": 0.0,
+        "Q1": 0.0010102109904134172,
+        "median": 0.01340039147549276,
+        "Q3": 0.04598470819309573,
+        "max": 0.7962933303812855,
+        "SD_ddof1": 0.09276133029209939
+      },
+      {
+        "variable": "park_green_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 27064.921690739488,
+        "min": 0.0,
+        "Q1": 1134.3890740749416,
+        "median": 3895.971981992,
+        "Q3": 16358.372701009775,
+        "max": 1914157.5473274605,
+        "SD_ddof1": 103997.80667751568
+      },
+      {
+        "variable": "park_green_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.02706492169073949,
+        "min": 0.0,
+        "Q1": 0.0011343890740749415,
+        "median": 0.0038959719819919997,
+        "Q3": 0.016358372701009778,
+        "max": 1.9141575473274606,
+        "SD_ddof1": 0.10399780667751567
+      },
+      {
+        "variable": "park_green_observed_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.05324125461621432,
+        "min": 0.0,
+        "Q1": 0.0032380466476430907,
+        "median": 0.01778044220874083,
+        "Q3": 0.04970849916501617,
+        "max": 0.6187448498301408,
+        "SD_ddof1": 0.09795800353427837
+      },
+      {
+        "variable": "residential_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 81953.6617775246,
+        "min": 0.0,
+        "Q1": 42061.00778441987,
+        "median": 63091.19441467045,
+        "Q3": 91767.71229034851,
+        "max": 1131721.2952471417,
+        "SD_ddof1": 101821.77903501563
+      },
+      {
+        "variable": "residential_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.08195366177752461,
+        "min": 0.0,
+        "Q1": 0.04206100778441987,
+        "median": 0.06309119441467045,
+        "Q3": 0.09176771229034851,
+        "max": 1.1317212952471418,
+        "SD_ddof1": 0.10182177903501563
+      },
+      {
+        "variable": "residential_observed_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.30690098231709695,
+        "min": 0.0,
+        "Q1": 0.13077483535912798,
+        "median": 0.30336354674093835,
+        "Q3": 0.4607686121380515,
+        "max": 0.9280695621288081,
+        "SD_ddof1": 0.2092205724936237
+      },
+      {
+        "variable": "transportation_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 17272.73888448302,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 269.2022043650909,
+        "Q3": 5399.79386664102,
+        "max": 2001616.9957219784,
+        "SD_ddof1": 106391.4241305026
+      },
+      {
+        "variable": "transportation_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.017272738884483017,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0002692022043650909,
+        "Q3": 0.005399793866641019,
+        "max": 2.0016169957219785,
+        "SD_ddof1": 0.1063914241305026
+      },
+      {
+        "variable": "transportation_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.020155398176411928,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0005545107668088109,
+        "Q3": 0.015506110420050769,
+        "max": 0.8670591998080489,
+        "SD_ddof1": 0.05722005996227357
+      },
+      {
+        "variable": "water_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 34049.680388701854,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 9566.445564066427,
+        "max": 1108391.7278666736,
+        "SD_ddof1": 109752.36904522033
+      },
+      {
+        "variable": "water_identified_area_km2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.03404968038870185,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.009566445564066427,
+        "max": 1.1083917278666735,
+        "SD_ddof1": 0.10975236904522032
+      },
+      {
+        "variable": "water_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.05920590758326691,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.005748743343417651,
+        "max": 0.8001734365500681,
+        "SD_ddof1": 0.13709640714838225
+      },
+      {
+        "variable": "core_five_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 160418.37985465393,
+        "min": 0.0,
+        "Q1": 75052.56178308852,
+        "median": 104152.64323459793,
+        "Q3": 168560.2456174026,
+        "max": 2089709.2473779852,
+        "SD_ddof1": 186290.67333621308
+      },
+      {
+        "variable": "core_five_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.531551036249378,
+        "min": 0.0,
+        "Q1": 0.38954917216073837,
+        "median": 0.6026533809411904,
+        "Q3": 0.6958718892095113,
+        "max": 0.9431737196146341,
+        "SD_ddof1": 0.22080782651728173
+      },
+      {
+        "variable": "other_noncore_identified_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 223194.65069506504,
+        "min": 0.0,
+        "Q1": 3657.501355044073,
+        "median": 26330.46737546991,
+        "Q3": 127977.23158624572,
+        "max": 7007190.599744191,
+        "SD_ddof1": 622673.724664898
+      },
+      {
+        "variable": "other_noncore_identified_share",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.22439584733111262,
+        "min": 0.0,
+        "Q1": 0.0243741671831836,
+        "median": 0.12530620915782445,
+        "Q3": 0.3646317385672696,
+        "max": 0.9766044977394784,
+        "SD_ddof1": 0.24759955426760327
+      },
+      {
+        "variable": "residential_conditional_lower_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.30690098231709695,
+        "min": 0.0,
+        "Q1": 0.13077483535912798,
+        "median": 0.30336354674093835,
+        "Q3": 0.4607686121380515,
+        "max": 0.9280695621288081,
+        "SD_ddof1": 0.2092205724936237
+      },
+      {
+        "variable": "residential_conditional_upper_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.5509540980597756,
+        "min": 0.0198694991496342,
+        "Q1": 0.3371152104124767,
+        "median": 0.5664043500543141,
+        "Q3": 0.7410785948494882,
+        "max": 1.0,
+        "SD_ddof1": 0.24410040683099754
+      },
+      {
+        "variable": "residential_conditional_bound_width",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.2440531157426786,
+        "min": 0.006028196411073654,
+        "Q1": 0.15648698760966395,
+        "median": 0.237706003388532,
+        "Q3": 0.30601520422902323,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.13862580041228126
+      },
+      {
+        "variable": "residential_observed_zero_flag",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 415,
+          "True": 41
+        },
+        "percentage_valid": {
+          "False": 91.00877192982456,
+          "True": 8.991228070175438
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "residential_interpretation_state",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "observed_positive_with_uncertainty": 415,
+          "observed_zero_not_confirmed_absent": 41
+        },
+        "percentage_valid": {
+          "observed_positive_with_uncertainty": 91.00877192982456,
+          "observed_zero_not_confirmed_absent": 8.991228070175438
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "commercial_conditional_lower_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.10062074590932872,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.04042134276688644,
+        "Q3": 0.14279173268094608,
+        "max": 0.6938447616280922,
+        "SD_ddof1": 0.14130633830267778
+      },
+      {
+        "variable": "commercial_conditional_upper_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.3446738616520073,
+        "min": 0.006028196411073655,
+        "Q1": 0.17990200170522747,
+        "median": 0.31961749784510923,
+        "Q3": 0.4669355448865483,
+        "max": 1.0,
+        "SD_ddof1": 0.21524140211533854
+      },
+      {
+        "variable": "commercial_conditional_bound_width",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.24405311574267866,
+        "min": 0.006028196411073655,
+        "Q1": 0.15648698760966395,
+        "median": 0.23770600338853198,
+        "Q3": 0.30601520422902323,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.13862580041228126
+      },
+      {
+        "variable": "commercial_observed_zero_flag",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 319,
+          "True": 137
+        },
+        "percentage_valid": {
+          "False": 69.95614035087719,
+          "True": 30.04385964912281
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "commercial_interpretation_state",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "observed_positive_with_uncertainty": 319,
+          "observed_zero_not_confirmed_absent": 137
+        },
+        "percentage_valid": {
+          "observed_positive_with_uncertainty": 69.95614035087719,
+          "observed_zero_not_confirmed_absent": 30.04385964912281
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "industrial_conditional_lower_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.01186209988739008,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.44753677597949637,
+        "SD_ddof1": 0.0562379500448035
+      },
+      {
+        "variable": "industrial_conditional_upper_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.25591521563006875,
+        "min": 0.006028196411073655,
+        "Q1": 0.1657907028538074,
+        "median": 0.24703738224180394,
+        "Q3": 0.31379172779979014,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.14556130200396883
+      },
+      {
+        "variable": "industrial_conditional_bound_width",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.24405311574267866,
+        "min": 0.006028196411073655,
+        "Q1": 0.15648698760966395,
+        "median": 0.23770600338853198,
+        "Q3": 0.30601520422902323,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.13862580041228126
+      },
+      {
+        "variable": "industrial_observed_zero_flag",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "True": 424,
+          "False": 32
+        },
+        "percentage_valid": {
+          "True": 92.98245614035088,
+          "False": 7.017543859649122
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "industrial_interpretation_state",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "observed_zero_not_confirmed_absent": 424,
+          "observed_positive_with_uncertainty": 32
+        },
+        "percentage_valid": {
+          "observed_zero_not_confirmed_absent": 92.98245614035088,
+          "observed_positive_with_uncertainty": 7.017543859649122
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "educational_conditional_lower_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.058925953519347984,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0021022260027130342,
+        "Q3": 0.09043664466531418,
+        "max": 0.5844361868926857,
+        "SD_ddof1": 0.0960866671067673
+      },
+      {
+        "variable": "educational_conditional_upper_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.3029790692620266,
+        "min": 0.006028196411073655,
+        "Q1": 0.19964972607450704,
+        "median": 0.28382537359301446,
+        "Q3": 0.38439255028770436,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.1604124465854467
+      },
+      {
+        "variable": "educational_conditional_bound_width",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.24405311574267866,
+        "min": 0.006028196411073655,
+        "Q1": 0.15648698760966395,
+        "median": 0.23770600338853198,
+        "Q3": 0.30601520422902323,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.13862580041228126
+      },
+      {
+        "variable": "educational_observed_zero_flag",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 237,
+          "True": 219
+        },
+        "percentage_valid": {
+          "False": 51.973684210526315,
+          "True": 48.026315789473685
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "educational_interpretation_state",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "observed_positive_with_uncertainty": 237,
+          "observed_zero_not_confirmed_absent": 219
+        },
+        "percentage_valid": {
+          "observed_positive_with_uncertainty": 51.973684210526315,
+          "observed_zero_not_confirmed_absent": 48.026315789473685
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "park_green_conditional_lower_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.05324125461621432,
+        "min": 0.0,
+        "Q1": 0.0032380466476430907,
+        "median": 0.01778044220874083,
+        "Q3": 0.04970849916501617,
+        "max": 0.6187448498301408,
+        "SD_ddof1": 0.09795800353427837
+      },
+      {
+        "variable": "park_green_conditional_upper_bound",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.297294370358893,
+        "min": 0.009554200178042474,
+        "Q1": 0.21462921904490695,
+        "median": 0.28923661710776455,
+        "Q3": 0.3467132909968119,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.14938417569076962
+      },
+      {
+        "variable": "park_green_conditional_bound_width",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.24405311574267866,
+        "min": 0.006028196411073655,
+        "Q1": 0.15648698760966395,
+        "median": 0.23770600338853196,
+        "Q3": 0.3060152042290233,
+        "max": 0.9999999999999978,
+        "SD_ddof1": 0.13862580041228126
+      },
+      {
+        "variable": "park_green_observed_zero_flag",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 374,
+          "True": 82
+        },
+        "percentage_valid": {
+          "False": 82.01754385964912,
+          "True": 17.982456140350877
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "park_green_interpretation_state",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "observed_positive_with_uncertainty": 374,
+          "observed_zero_not_confirmed_absent": 82
+        },
+        "percentage_valid": {
+          "observed_positive_with_uncertainty": 82.01754385964912,
+          "observed_zero_not_confirmed_absent": 17.982456140350877
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "area_partition_residual_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": -3.8919676283337156e-05,
+        "min": -0.010988633148372173,
+        "Q1": -4.096364136785269e-09,
+        "median": -1.4551915228366852e-11,
+        "Q3": 2.168235369026661e-09,
+        "max": 0.004362765699625015,
+        "SD_ddof1": 0.0005932815697949838
+      },
+      {
+        "variable": "classified_sum_residual_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": -0.00015517579796371712,
+        "min": -0.011514949379488826,
+        "Q1": -0.00016147844871738926,
+        "median": 0.0,
+        "Q3": 4.920418723486364e-05,
+        "max": 0.0046011642552912235,
+        "SD_ddof1": 0.001280736874170275
+      },
+      {
+        "variable": "candidate_uncovered_residual_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": -2.8908500513480565e-07,
+        "min": -0.00024330144515261054,
+        "Q1": -3.3905962482094765e-09,
+        "median": -7.275957614183426e-12,
+        "Q3": 2.255546860396862e-09,
+        "max": 0.00011237163562327623,
+        "SD_ddof1": 1.2560668801874325e-05
+      },
+      {
+        "variable": "identified_uncertain_overlap_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 5.323396976457102e-05,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.0076809643913220435,
+        "SD_ddof1": 0.0005050996562513107
+      },
+      {
+        "variable": "coverage_ge_50",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "True": 441,
+          "False": 15
+        },
+        "percentage_valid": {
+          "True": 96.71052631578948,
+          "False": 3.289473684210526
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "coverage_ge_70",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "True": 331,
+          "False": 125
+        },
+        "percentage_valid": {
+          "True": 72.58771929824562,
+          "False": 27.412280701754387
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "coverage_ge_80",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 294,
+          "True": 162
+        },
+        "percentage_valid": {
+          "False": 64.47368421052632,
+          "True": 35.526315789473685
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "coverage_ge_90",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 407,
+          "True": 49
+        },
+        "percentage_valid": {
+          "False": 89.25438596491227,
+          "True": 10.74561403508772
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "coverage_ge_95",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 440,
+          "True": 16
+        },
+        "percentage_valid": {
+          "False": 96.49122807017544,
+          "True": 3.508771929824561
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "coverage_ge_99",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 454,
+          "True": 2
+        },
+        "percentage_valid": {
+          "False": 99.56140350877193,
+          "True": 0.43859649122807015
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "invalid_source_reference_intersection_count",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.5657894736842105,
+        "min": 0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 1.0,
+        "max": 6,
+        "SD_ddof1": 1.012044297980956
+      },
+      {
+        "variable": "adopted_repair_intersection_count",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.39035087719298245,
+        "min": 0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 1.0,
+        "max": 6,
+        "SD_ddof1": 0.7907675279170359
+      },
+      {
+        "variable": "method_sensitive_intersection_count",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.17543859649122806,
+        "min": 0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 3,
+        "SD_ddof1": 0.4960612162699848
+      },
+      {
+        "variable": "overlay_failed_flag",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 456
+        },
+        "percentage_valid": {
+          "False": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "processing_status",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "success_retained_uncertainty": 456
+        },
+        "percentage_valid": {
+          "success_retained_uncertainty": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "processing_failure_reason",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "[]": 456
+        },
+        "percentage_valid": {
+          "[]": 100.0
+        },
+        "category_denominator": 456,
+        "unique": 1
+      },
+      {
+        "variable": "primary_label",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "2": 163,
+          "0": 161,
+          "1": 132
+        },
+        "percentage_valid": {
+          "2": 35.74561403508772,
+          "0": 35.30701754385965,
+          "1": 28.94736842105263
+        },
+        "category_denominator": 456,
+        "unique": 3
+      },
+      {
+        "variable": "comparison_label",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "1": 279,
+          "0": 177
+        },
+        "percentage_valid": {
+          "1": 61.18421052631579,
+          "0": 38.81578947368421
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "atomic_00_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.2404107636093737e-11,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 5.642618175561776e-09,
+        "SD_ddof1": 2.6423917450674414e-10
+      },
+      {
+        "variable": "atomic_01_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 2.427236333955254e-12,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 1.10681702053582e-09,
+        "SD_ddof1": 5.183145558990602e-11
+      },
+      {
+        "variable": "atomic_02_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 5.755749056411353e-06,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.0006768290159633355,
+        "SD_ddof1": 5.591920255717791e-05
+      },
+      {
+        "variable": "atomic_03_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 5.301725037301592e-14,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2.417586617009526e-11,
+        "SD_ddof1": 1.1321386618804541e-12
+      },
+      {
+        "variable": "atomic_04_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.1760321122029519e-11,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 5.362706431645461e-09,
+        "SD_ddof1": 2.5113173777785165e-10
+      },
+      {
+        "variable": "atomic_05_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 4.796982747330886,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 1216.9299636182318,
+        "SD_ddof1": 72.80251404814356
+      },
+      {
+        "variable": "atomic_06_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 54536.128407781536,
+        "min": 6038.668426807579,
+        "Q1": 31436.944015639274,
+        "median": 44611.26133230116,
+        "Q3": 63831.984100178124,
+        "max": 468398.41638005583,
+        "SD_ddof1": 42509.48443195793
+      },
+      {
+        "variable": "atomic_07_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.09441702030820616,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 34.68077617295549,
+        "SD_ddof1": 1.6699047601753172
+      },
+      {
+        "variable": "atomic_08_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.010397711004576031,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2.626258274615182,
+        "SD_ddof1": 0.1364420849699129
+      },
+      {
+        "variable": "atomic_09_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 9.757017926573534e-06,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.0034009658618611997,
+        "SD_ddof1": 0.00016655455778208445
+      },
+      {
+        "variable": "atomic_10_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 105099.7748588318,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 16240207.173482936,
+        "SD_ddof1": 988785.8076647597
+      },
+      {
+        "variable": "atomic_11_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.08614854165002353,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 15.599605369972924,
+        "SD_ddof1": 0.8226406974307442
+      },
+      {
+        "variable": "atomic_12_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.910324161413525,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.35223053133354015,
+        "max": 161.6587969093587,
+        "SD_ddof1": 9.317911051956557
+      },
+      {
+        "variable": "atomic_13_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.0543824295093598e-05,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.004510625961929072,
+        "SD_ddof1": 0.00021165737273360545
+      },
+      {
+        "variable": "atomic_14_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.8498788633059474e-06,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.0006332323849130902,
+        "SD_ddof1": 3.074611949658074e-05
+      },
+      {
+        "variable": "atomic_15_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 45669.78903349945,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2942407.1859958735,
+        "SD_ddof1": 260495.1148428111
+      },
+      {
+        "variable": "atomic_16_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.001107435621610773,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.05257027049276215,
+        "SD_ddof1": 0.004926190038238665
+      },
+      {
+        "variable": "U01_uncovered_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 54536.12840778167,
+        "min": 6038.668426807579,
+        "Q1": 31436.944015639267,
+        "median": 44611.261332301125,
+        "Q3": 63831.98410017818,
+        "max": 468398.41638005583,
+        "SD_ddof1": 42509.484431960496
+      },
+      {
+        "variable": "U02_unclassified_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 105099.7748588318,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 16240207.173482936,
+        "SD_ddof1": 988785.8076647597
+      },
+      {
+        "variable": "U03_unclassified_compound_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.0,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.0,
+        "SD_ddof1": 0.0
+      },
+      {
+        "variable": "U04_cross_class_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.9103241614135265,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.35223053133354015,
+        "max": 161.65879690936112,
+        "SD_ddof1": 9.317911051956639
+      },
+      {
+        "variable": "U05_known_unknown_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.8498788633043734e-06,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.0006332323849127775,
+        "SD_ddof1": 3.0746119496562236e-05
+      },
+      {
+        "variable": "U06_sensitive_geometry_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 45669.78903349945,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2942407.1859958735,
+        "SD_ddof1": 260495.1148428111
+      },
+      {
+        "variable": "U07_mixed_causes_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 4.987972069214672,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 1220.3422012630938,
+        "SD_ddof1": 73.04937389378068
+      },
+      {
+        "variable": "U07_unattributed_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.0011074356216057397,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 0.05257027049134279,
+        "SD_ddof1": 0.0049261900382007945
+      },
+      {
+        "variable": "attribution_residual_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": -1.2934231758583592e-05,
+        "min": -0.001552850124426186,
+        "Q1": -2.1827872842550278e-11,
+        "median": 0.0,
+        "Q3": 2.9103830456733704e-11,
+        "max": 0.00026849331334233284,
+        "SD_ddof1": 0.00011571175077781885
+      },
+      {
+        "variable": "U01_uncovered_flag_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 54540.925396813014,
+        "min": 6038.670898146362,
+        "Q1": 31436.94401563026,
+        "median": 44611.26133230115,
+        "Q3": 64101.9107846562,
+        "max": 468398.4163800558,
+        "SD_ddof1": 42510.549101023986
+      },
+      {
+        "variable": "U02_unclassified_flag_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 105099.87968910646,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 16240207.173482936,
+        "SD_ddof1": 988785.9738116288
+      },
+      {
+        "variable": "U04_cross_class_flag_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.9964727030703306,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.37126894006459443,
+        "max": 161.65879690935998,
+        "SD_ddof1": 9.409433496045652
+      },
+      {
+        "variable": "U05_known_unknown_flag_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.10482726078832734,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 35.15656721624137,
+        "SD_ddof1": 1.6964479637725032
+      },
+      {
+        "variable": "U06_sensitive_geometry_flag_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 45674.76659735443,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 2942407.8478506943,
+        "SD_ddof1": 260495.55945375442
+      }
+    ]
+  },
+  "limited_pilot_village_results.csv": {
+    "rows": 456,
+    "variables": [
+      {
+        "variable": "village_id",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "6300100002": 1,
+          "6300100003": 1,
+          "6300100004": 1,
+          "6300100005": 1,
+          "6300100006": 1,
+          "6300100007": 1,
+          "6300100008": 1,
+          "6300100009": 1,
+          "6300100010": 1,
+          "6300100011": 1
+        },
+        "percentage_valid": {
+          "6300100002": 0.21929824561403508,
+          "6300100003": 0.21929824561403508,
+          "6300100004": 0.21929824561403508,
+          "6300100005": 0.21929824561403508,
+          "6300100006": 0.21929824561403508,
+          "6300100007": 0.21929824561403508,
+          "6300100008": 0.21929824561403508,
+          "6300100009": 0.21929824561403508,
+          "6300100010": 0.21929824561403508,
+          "6300100011": 0.21929824561403508
+        },
+        "category_denominator": 456,
+        "unique": 456
+      },
+      {
+        "variable": "district_name",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "大安區": 53,
+          "士林區": 51,
+          "文山區": 43,
+          "中山區": 42,
+          "北投區": 42,
+          "信義區": 41,
+          "內湖區": 39,
+          "萬華區": 36,
+          "松山區": 33,
+          "中正區": 31
+        },
+        "percentage_valid": {
+          "大安區": 11.62280701754386,
+          "士林區": 11.18421052631579,
+          "文山區": 9.429824561403509,
+          "中山區": 9.210526315789474,
+          "北投區": 9.210526315789474,
+          "信義區": 8.991228070175438,
+          "內湖區": 8.552631578947368,
+          "萬華區": 7.894736842105263,
+          "松山區": 7.2368421052631575,
+          "中正區": 6.798245614035087
+        },
+        "category_denominator": 456,
+        "unique": 12
+      },
+      {
+        "variable": "standard_village_name",
+        "dtype": "str",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "中央里": 2,
+          "新安里": 2,
+          "莊敬里": 1,
+          "東榮里": 1,
+          "三民里": 1,
+          "新益里": 1,
+          "富錦里": 1,
+          "新東里": 1,
+          "富泰里": 1,
+          "介壽里": 1
+        },
+        "percentage_valid": {
+          "中央里": 0.43859649122807015,
+          "新安里": 0.43859649122807015,
+          "莊敬里": 0.21929824561403508,
+          "東榮里": 0.21929824561403508,
+          "三民里": 0.21929824561403508,
+          "新益里": 0.21929824561403508,
+          "富錦里": 0.21929824561403508,
+          "新東里": 0.21929824561403508,
+          "富泰里": 0.21929824561403508,
+          "介壽里": 0.21929824561403508
+        },
+        "category_denominator": 456,
+        "unique": 454
+      },
+      {
+        "variable": "primary_label",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "2": 163,
+          "0": 161,
+          "1": 132
+        },
+        "percentage_valid": {
+          "2": 35.74561403508772,
+          "0": 35.30701754385965,
+          "1": 28.94736842105263
+        },
+        "category_denominator": 456,
+        "unique": 3
+      },
+      {
+        "variable": "comparison_label",
+        "dtype": "int64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "1": 279,
+          "0": 177
+        },
+        "percentage_valid": {
+          "1": 61.18421052631579,
+          "0": 38.81578947368421
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "fixed_village_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 588925.6224365094,
+        "min": 31743.936391195115,
+        "Q1": 134540.81623302362,
+        "median": 207945.63393665012,
+        "Q3": 424797.63535418967,
+        "max": 16324433.787935462,
+        "SD_ddof1": 1351749.2812489416
+      },
+      {
+        "variable": "identified_zoning_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 383613.03070489474,
+        "min": 0.0,
+        "Q1": 94218.73866631523,
+        "median": 154664.3956686199,
+        "Q3": 343681.4717205869,
+        "max": 7183912.775153495,
+        "SD_ddof1": 690154.7921684483
+      },
+      {
+        "variable": "uncertain_union_area_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 205312.59169269484,
+        "min": 6631.416516685393,
+        "Q1": 32755.7869003378,
+        "median": 46645.185153986284,
+        "Q3": 70623.67434168821,
+        "max": 16324433.787935426,
+        "SD_ddof1": 1070479.1440645533
+      },
+      {
+        "variable": "detailed_pilot",
+        "dtype": "bool",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "category_top10": {
+          "False": 420,
+          "True": 36
+        },
+        "percentage_valid": {
+          "False": 92.10526315789474,
+          "True": 7.894736842105263
+        },
+        "category_denominator": 456,
+        "unique": 2
+      },
+      {
+        "variable": "main_Q_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 172431.26243509186,
+        "min": 98.20535245198558,
+        "Q1": 13618.6965988782,
+        "median": 20457.598249419774,
+        "Q3": 28685.89721973554,
+        "max": 16240207.173426751,
+        "SD_ddof1": 1068054.4488725855
+      },
+      {
+        "variable": "park_Q_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 105494.06895323141,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 16324433.787935363,
+        "SD_ddof1": 992806.7996430737
+      },
+      {
+        "variable": "potential_union_Q_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 172735.3706015961,
+        "min": 98.20535245198582,
+        "Q1": 13618.6965988782,
+        "median": 20457.59824941978,
+        "Q3": 28685.897219735543,
+        "max": 16324433.78794016,
+        "SD_ddof1": 1071660.4145339145
+      },
+      {
+        "variable": "conditional_verified_gain_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 690.8525324601129,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 31082.311127891648,
+        "SD_ddof1": 3206.1951223355913
+      },
+      {
+        "variable": "gain_agriculture_conservation_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 5.6266475696917935,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 1723.1474672751765,
+        "SD_ddof1": 84.3896906035703
+      },
+      {
+        "variable": "gain_mixed_special_use_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 92.34317859361099,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 29706.97282700795,
+        "SD_ddof1": 1442.116502924304
+      },
+      {
+        "variable": "gain_educational_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.5431599879135318,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 190.84661841624614,
+        "SD_ddof1": 12.222355017728592
+      },
+      {
+        "variable": "gain_other_classified_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 0.17882143503682635,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 75.88529858320051,
+        "SD_ddof1": 3.5629354949700964
+      },
+      {
+        "variable": "gain_other_public_facilities_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 2.7584233949774872,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 534.1563145563186,
+        "SD_ddof1": 28.450503016771137
+      },
+      {
+        "variable": "gain_park_green_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 1.3683208449754651,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 208.18137203350793,
+        "SD_ddof1": 14.669187299329744
+      },
+      {
+        "variable": "gain_transportation_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 3.0894562282474007,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 635.0923835606925,
+        "SD_ddof1": 33.00001519677933
+      },
+      {
+        "variable": "gain_water_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 42.20964872538771,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 7447.102351796603,
+        "SD_ddof1": 431.3507778257774
+      },
+      {
+        "variable": "gain_residential_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 541.7348756942714,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.0,
+        "Q3": 0.0,
+        "max": 22782.381007165703,
+        "SD_ddof1": 2587.1041063398343
+      },
+      {
+        "variable": "candidate_R_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 384303.88323735486,
+        "min": 0.0,
+        "Q1": 95473.24278231579,
+        "median": 154664.3956686199,
+        "Q3": 344088.2461905641,
+        "max": 7197917.356627445,
+        "SD_ddof1": 690723.3756477335
+      },
+      {
+        "variable": "candidate_Q_m2",
+        "dtype": "float64",
+        "N": 456,
+        "validN": 456,
+        "missing": 0,
+        "mean": 204621.73916023472,
+        "min": 4935.041129684055,
+        "Q1": 32498.97839020072,
+        "median": 46210.59535161403,
+        "Q3": 70623.67434168821,
+        "max": 16324433.787935426,
+        "SD_ddof1": 1070510.8088857608
+      }
+    ]
+  },
+  "feature_specific_uncertainty_and_bounds.csv": {
+    "rows": 2280,
+    "variables": [
+      {
+        "variable": "village_id",
+        "dtype": "str",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "category_top10": {
+          "6300100002": 5,
+          "6300100003": 5,
+          "6300100004": 5,
+          "6300100005": 5,
+          "6300100006": 5,
+          "6300100007": 5,
+          "6300100008": 5,
+          "6300100009": 5,
+          "6300100010": 5,
+          "6300100011": 5
+        },
+        "percentage_valid": {
+          "6300100002": 0.21929824561403508,
+          "6300100003": 0.21929824561403508,
+          "6300100004": 0.21929824561403508,
+          "6300100005": 0.21929824561403508,
+          "6300100006": 0.21929824561403508,
+          "6300100007": 0.21929824561403508,
+          "6300100008": 0.21929824561403508,
+          "6300100009": 0.21929824561403508,
+          "6300100010": 0.21929824561403508,
+          "6300100011": 0.21929824561403508
+        },
+        "category_denominator": 2280,
+        "unique": 456
+      },
+      {
+        "variable": "category",
+        "dtype": "str",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "category_top10": {
+          "residential": 456,
+          "commercial": 456,
+          "industrial": 456,
+          "educational": 456,
+          "park_green": 456
+        },
+        "percentage_valid": {
+          "residential": 20.0,
+          "commercial": 20.0,
+          "industrial": 20.0,
+          "educational": 20.0,
+          "park_green": 20.0
+        },
+        "category_denominator": 2280,
+        "unique": 5
+      },
+      {
+        "variable": "pilot",
+        "dtype": "bool",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "category_top10": {
+          "False": 2100,
+          "True": 180
+        },
+        "percentage_valid": {
+          "False": 92.10526315789474,
+          "True": 7.894736842105263
+        },
+        "category_denominator": 2280,
+        "unique": 2
+      },
+      {
+        "variable": "original_I_m2",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 32083.675970930788,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 5067.368622317334,
+        "Q3": 41751.399402348485,
+        "max": 1914157.5473274605,
+        "SD_ddof1": 82101.07016112872
+      },
+      {
+        "variable": "original_Q_m2",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 205312.5916926948,
+        "min": 6631.416516685393,
+        "Q1": 32755.7869003378,
+        "median": 46645.185153986284,
+        "Q3": 70623.67434168821,
+        "max": 16324433.787935426,
+        "SD_ddof1": 1069539.302668204
+      },
+      {
+        "variable": "candidate_I_m2",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 32192.60524223622,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 5067.368622317334,
+        "Q3": 41844.10618581896,
+        "max": 1914157.5473274605,
+        "SD_ddof1": 82174.62183162899
+      },
+      {
+        "variable": "candidate_Q_specific_m2",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 204621.73916023472,
+        "min": 4935.041129684055,
+        "Q1": 32498.97839020072,
+        "median": 46210.59535161403,
+        "Q3": 70623.67434168821,
+        "max": 16324433.787935426,
+        "SD_ddof1": 1069570.939688861
+      },
+      {
+        "variable": "L",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 0.10631020724987562,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.01679154735622546,
+        "Q3": 0.1436434471181852,
+        "max": 0.9280695621288081,
+        "SD_ddof1": 0.16724607111251766
+      },
+      {
+        "variable": "U",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 0.35036332299255424,
+        "min": 0.006028196411073655,
+        "Q1": 0.20563246567866425,
+        "median": 0.30345522488601734,
+        "Q3": 0.4478484655281466,
+        "max": 1.0,
+        "SD_ddof1": 0.21406409895750161
+      },
+      {
+        "variable": "candidate_L",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 0.10681781653894787,
+        "min": 0.0,
+        "Q1": 0.0,
+        "median": 0.016912617813011004,
+        "Q3": 0.14373463560870092,
+        "max": 0.9394539359764772,
+        "SD_ddof1": 0.16841946061741797
+      },
+      {
+        "variable": "candidate_U",
+        "dtype": "float64",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "mean": 0.3481002956978597,
+        "min": 0.0039054757402059914,
+        "Q1": 0.20338190672950385,
+        "median": 0.3021337039861974,
+        "Q3": 0.4446133141556212,
+        "max": 1.0,
+        "SD_ddof1": 0.21498413369498295
+      },
+      {
+        "variable": "information_status",
+        "dtype": "str",
+        "N": 2280,
+        "validN": 2280,
+        "missing": 0,
+        "category_top10": {
+          "untested_original_preserved": 2100,
+          "conditional_exact_main_mapping": 180
+        },
+        "percentage_valid": {
+          "untested_original_preserved": 92.10526315789474,
+          "conditional_exact_main_mapping": 7.894736842105263
+        },
+        "category_denominator": 2280,
+        "unique": 2
+      }
+    ]
+  },
+  "candidate_identification_bounds.csv": {
+    "rows": 20,
+    "variables": [
+      {
+        "variable": "model",
+        "dtype": "str",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "category_top10": {
+          "primary": 15,
+          "comparison": 5
+        },
+        "percentage_valid": {
+          "primary": 75.0,
+          "comparison": 25.0
+        },
+        "category_denominator": 20,
+        "unique": 2
+      },
+      {
+        "variable": "variable",
+        "dtype": "str",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "category_top10": {
+          "residential_observed_share": 4,
+          "commercial_observed_share": 4,
+          "industrial_observed_share": 4,
+          "educational_observed_share": 4,
+          "park_green_observed_share": 4
+        },
+        "percentage_valid": {
+          "residential_observed_share": 20.0,
+          "commercial_observed_share": 20.0,
+          "industrial_observed_share": 20.0,
+          "educational_observed_share": 20.0,
+          "park_green_observed_share": 20.0
+        },
+        "category_denominator": 20,
+        "unique": 5
+      },
+      {
+        "variable": "comparison",
+        "dtype": "str",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "category_top10": {
+          "0-1": 5,
+          "0-2": 5,
+          "1-2": 5,
+          "1-0": 5
+        },
+        "percentage_valid": {
+          "0-1": 25.0,
+          "0-2": 25.0,
+          "1-2": 25.0,
+          "1-0": 25.0
+        },
+        "category_denominator": 20,
+        "unique": 4
+      },
+      {
+        "variable": "variant",
+        "dtype": "str",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "category_top10": {
+          "limited_conditional_pilot_untested_kept": 20
+        },
+        "percentage_valid": {
+          "limited_conditional_pilot_untested_kept": 100.0
+        },
+        "category_denominator": 20,
+        "unique": 1
+      },
+      {
+        "variable": "n_a",
+        "dtype": "int64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 183.25,
+        "min": 132,
+        "Q1": 153.75,
+        "median": 161.0,
+        "Q3": 190.5,
+        "max": 279,
+        "SD_ddof1": 58.00351622735334
+      },
+      {
+        "variable": "n_b",
+        "dtype": "int64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 158.75,
+        "min": 132,
+        "Q1": 155.25,
+        "median": 163.0,
+        "Q3": 166.5,
+        "max": 177,
+        "SD_ddof1": 16.89557712289786
+      },
+      {
+        "variable": "lower_bound",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": -0.24525717455098572,
+        "min": -0.32324295436658385,
+        "Q1": -0.26127074817726925,
+        "median": -0.24432139056571311,
+        "Q3": -0.22552921244077268,
+        "max": -0.14559786953151765,
+        "SD_ddof1": 0.040640540877301734
+      },
+      {
+        "variable": "upper_bound",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 0.2383346364486844,
+        "min": 0.16008315137378004,
+        "Q1": 0.22313902033868419,
+        "median": 0.2394062192293958,
+        "Q3": 0.2568166202521225,
+        "max": 0.33895042239119955,
+        "SD_ddof1": 0.0393086692706639
+      },
+      {
+        "variable": "width",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 0.4835918109996702,
+        "min": 0.4645605984835749,
+        "Q1": 0.473452095422827,
+        "median": 0.48048210982931416,
+        "Q3": 0.4906218254061572,
+        "max": 0.5088424258564772,
+        "SD_ddof1": 0.0166400654481477
+      },
+      {
+        "variable": "direction_identifiable",
+        "dtype": "bool",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "category_top10": {
+          "False": 20
+        },
+        "percentage_valid": {
+          "False": 100.0
+        },
+        "category_denominator": 20,
+        "unique": 1
+      },
+      {
+        "variable": "conditional_not_CI",
+        "dtype": "bool",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "category_top10": {
+          "True": 20
+        },
+        "percentage_valid": {
+          "True": 100.0
+        },
+        "category_denominator": 20,
+        "unique": 1
+      },
+      {
+        "variable": "original_lower_bound",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": -0.24807799937720837,
+        "min": -0.325957920037737,
+        "Q1": -0.2645064567283425,
+        "median": -0.24675615949865726,
+        "Q3": -0.22872704147943473,
+        "max": -0.14946553728230838,
+        "SD_ddof1": 0.04061000555907383
+      },
+      {
+        "variable": "original_upper_bound",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 0.24096500162505455,
+        "min": 0.16192444733357853,
+        "Q1": 0.22594486908405192,
+        "median": 0.24212334658115786,
+        "Q3": 0.25976485817563444,
+        "max": 0.34015014724118636,
+        "SD_ddof1": 0.039217436633518045
+      },
+      {
+        "variable": "original_width",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 0.48904300100226283,
+        "min": 0.46953100959707145,
+        "Q1": 0.47862437461452534,
+        "median": 0.4856355904052524,
+        "Q3": 0.4960542167929899,
+        "max": 0.5153698136014755,
+        "SD_ddof1": 0.01723461986024896
+      },
+      {
+        "variable": "width_reduction",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 0.005451190002592793,
+        "min": 0.004970411113496442,
+        "Q1": 0.005043147228957268,
+        "median": 0.005153480575938174,
+        "Q3": 0.0055615233495737715,
+        "max": 0.006527387744998503,
+        "SD_ddof1": 0.0006451099468372802
+      },
+      {
+        "variable": "relative_width_reduction",
+        "dtype": "float64",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "mean": 0.011119833677458469,
+        "min": 0.010349735028830187,
+        "Q1": 0.010526863228162847,
+        "median": 0.01073207761586853,
+        "Q3": 0.011325048065164295,
+        "max": 0.012665444449266872,
+        "SD_ddof1": 0.0009354715133024198
+      },
+      {
+        "variable": "not_full_city_reclassification",
+        "dtype": "bool",
+        "N": 20,
+        "validN": 20,
+        "missing": 0,
+        "category_top10": {
+          "True": 20
+        },
+        "percentage_valid": {
+          "True": 100.0
+        },
+        "category_denominator": 20,
+        "unique": 1
+      }
+    ]
+  },
+  "identification_improvement_scenarios.csv": {
+    "rows": 120,
+    "variables": [
+      {
+        "variable": "model",
+        "dtype": "str",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "category_top10": {
+          "primary": 90,
+          "comparison": 30
+        },
+        "percentage_valid": {
+          "primary": 75.0,
+          "comparison": 25.0
+        },
+        "category_denominator": 120,
+        "unique": 2
+      },
+      {
+        "variable": "variable",
+        "dtype": "str",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "category_top10": {
+          "residential_observed_share": 24,
+          "commercial_observed_share": 24,
+          "industrial_observed_share": 24,
+          "educational_observed_share": 24,
+          "park_green_observed_share": 24
+        },
+        "percentage_valid": {
+          "residential_observed_share": 20.0,
+          "commercial_observed_share": 20.0,
+          "industrial_observed_share": 20.0,
+          "educational_observed_share": 20.0,
+          "park_green_observed_share": 20.0
+        },
+        "category_denominator": 120,
+        "unique": 5
+      },
+      {
+        "variable": "comparison",
+        "dtype": "str",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "category_top10": {
+          "0-1": 30,
+          "0-2": 30,
+          "1-2": 30,
+          "1-0": 30
+        },
+        "percentage_valid": {
+          "0-1": 25.0,
+          "0-2": 25.0,
+          "1-2": 25.0,
+          "1-0": 25.0
+        },
+        "category_denominator": 120,
+        "unique": 4
+      },
+      {
+        "variable": "variant",
+        "dtype": "str",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "category_top10": {
+          "hypothetical_Q_exclusion_I_unchanged": 120
+        },
+        "percentage_valid": {
+          "hypothetical_Q_exclusion_I_unchanged": 100.0
+        },
+        "category_denominator": 120,
+        "unique": 1
+      },
+      {
+        "variable": "n_a",
+        "dtype": "int64",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "mean": 183.25,
+        "min": 132,
+        "Q1": 153.75,
+        "median": 161.0,
+        "Q3": 190.5,
+        "max": 279,
+        "SD_ddof1": 56.77187876481978
+      },
+      {
+        "variable": "n_b",
+        "dtype": "int64",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "mean": 158.75,
+        "min": 132,
+        "Q1": 155.25,
+        "median": 163.0,
+        "Q3": 166.5,
+        "max": 177,
+        "SD_ddof1": 16.53681911839825
+      },
+      {
+        "variable": "lower_bound",
+        "dtype": "float64",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "mean": -0.09826357974092503,
+        "min": -0.29958320502316643,
+        "Q1": -0.18230112083884803,
+        "median": -0.08687011921331436,
+        "Q3": -0.02054034284356361,
+        "max": 0.09871637647645226,
+        "SD_ddof1": 0.09314190284880079
+      },
+      {
+        "variable": "upper_bound",
+        "dtype": "float64",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "mean": 0.10550433734335117,
+        "min": -0.06221076989203006,
+        "Q1": 0.03817296570296028,
+        "median": 0.10047789153799933,
+        "Q3": 0.17995704550599054,
+        "max": 0.31600677016471307,
+        "SD_ddof1": 0.08536350122848226
+      },
+      {
+        "variable": "width",
+        "dtype": "float64",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "mean": 0.20376791708427616,
+        "min": 0.0,
+        "Q1": 0.04876256374643735,
+        "median": 0.18180397909945228,
+        "Q3": 0.36273415750959837,
+        "max": 0.463832832241328,
+        "SD_ddof1": 0.16230042332718259
+      },
+      {
+        "variable": "direction_identifiable",
+        "dtype": "bool",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "category_top10": {
+          "False": 90,
+          "True": 30
+        },
+        "percentage_valid": {
+          "False": 75.0,
+          "True": 25.0
+        },
+        "category_denominator": 120,
+        "unique": 2
+      },
+      {
+        "variable": "conditional_not_CI",
+        "dtype": "bool",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "category_top10": {
+          "True": 120
+        },
+        "percentage_valid": {
+          "True": 100.0
+        },
+        "category_denominator": 120,
+        "unique": 1
+      },
+      {
+        "variable": "Q_reduction",
+        "dtype": "float64",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "mean": 0.5833333333333334,
+        "min": 0.1,
+        "Q1": 0.25,
+        "median": 0.625,
+        "Q3": 0.9,
+        "max": 1.0,
+        "SD_ddof1": 0.33136674783180564
+      },
+      {
+        "variable": "achievability_verified",
+        "dtype": "bool",
+        "N": 120,
+        "validN": 120,
+        "missing": 0,
+        "category_top10": {
+          "False": 120
+        },
+        "percentage_valid": {
+          "False": 100.0
+        },
+        "category_denominator": 120,
+        "unique": 1
+      }
+    ]
+  }
+}

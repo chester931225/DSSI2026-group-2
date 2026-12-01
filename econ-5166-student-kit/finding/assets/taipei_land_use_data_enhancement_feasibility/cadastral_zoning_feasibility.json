@@ -1,0 +1,27 @@
+{
+  "source": {
+    "title": "臺北市土地使用分區地號資料",
+    "publisher": "臺北市都市發展局",
+    "url": "https://data.gov.tw/dataset/145623",
+    "reference_date": "metadata2026-10-13；半年更新，個別生效時間不明",
+    "coverage": "地段地號屬性；未取得相容同期全市地籍面",
+    "format": "CSV地號，非面幾何",
+    "cost": "屬性免費；同期地籍圖取得條件未驗證",
+    "license": "屬性OGL1；地籍幾何另議",
+    "research_use": "不能以CSV直接計里內面積",
+    "redistribution": "地籍圖未取得，不推定授權",
+    "access": "metadata only",
+    "actual_pilot": "Not executed；缺同期面與key/多分區規則",
+    "time_compatibility": "地籍異動及時點配對未解"
+  },
+  "verdict": "Current limitedbenefit relativetohighcost; do notstartcityparcelreconstruction",
+  "missing": [
+    "same-datepublicparcelpolygons",
+    "stableparcelkeysincludingmother/subnumber",
+    "multiplezoningintersectionrules",
+    "temporalalignmentandredistributionrights"
+  ],
+  "GIS_pilot": "Not executed",
+  "actual_gain_m2": null,
+  "reason": "AttributeCSVcannotproduceunionarea; not used asTier1"
+}

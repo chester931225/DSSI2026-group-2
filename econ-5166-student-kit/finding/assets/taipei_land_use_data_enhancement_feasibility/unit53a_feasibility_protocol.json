@@ -1,0 +1,109 @@
+{
+  "unit": "5.3A",
+  "version": "1.0",
+  "date": "2026-12-01",
+  "parent_unit53_manifest_sha256": "da405081bc44ac89435b7e275a02575ccfe5fc61ed723087bae540bf954ee2f4",
+  "model_fingerprints": {
+    "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+    "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8"
+  },
+  "purpose": "audit original unknown area and independently evaluate legal zoning enhancement B and actual-use C; not effect-size optimization",
+  "original_contract": "GradeB working3826; original 1e-4 zoning overlay grid; village boundary never snapped/repaired; original105/38 repair policy; SchemeB preserved",
+  "area_tolerance_m2": 0.1,
+  "attribution": "Intersect original Q with source flags uncovered, unclassified, original cross-class, known-unknown, sensitive. Atomic membership combinations; more than one flag -> mixed cause, no forced priority. Unresolved residual retained. Compound flag only for actually unclassified compound source; 296 dictionary keys not296 unknown types. Nonexclusive areas never summed as disjoint causes.",
+  "pilot_geographic_scope": "all456 baseline; one simple main-plan union/coverage and one park union/coverage if legal reasonably small; detailed main/actual-use at most36 villages",
+  "selection": "Within each of12districts select lowestcoverage, closesttodistrictmedian, highestcoverage, ID tie-break; unique, never by cluster/effect. Purposive, no city extrapolation.",
+  "semantic_pilot": "Existing reliable detail unchanged. Main candidate exact(code,name) mapping only if original v2 unanimous classified mapping and official same target meaning; only original uncovered, non-sensitive unique main coverage, no competing main categories. Conditional coarse research compatibility B, not legal priority or annual certification. Other areas geometric Tier2 or unverifiedTier3. National park different legal regime notoriginal five; actual-use never fills legal zoning.",
+  "candidate_CRS": "Declared source PRJ/official metadata/control evidence required; if unsupported stop that overlay. Existing original GradeB main evidence can be reused explicitly, not upgraded toA.",
+  "download_limits": {
+    "per_file_MiB": 50,
+    "total_MiB": 150,
+    "sources": "Official, free, lawful localresearch, no login/payment/application; unclear license noacquisition; no circumvention"
+  },
+  "scenario_only": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9,
+    1.0
+  ],
+  "scenario_contract": "Keep observed I unchanged, hypothetically reduce admissible target Q; no claim of achievable improvement; label all scenarios. Partial measured pilot retains oldL/U in untested villages.",
+  "scoring": {
+    "scale": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "meanings": [
+      "none",
+      "verylimited",
+      "limited",
+      "moderate",
+      "high",
+      "veryhigh"
+    ],
+    "weights": [
+      0.3,
+      0.3,
+      0.25,
+      0.15
+    ],
+    "dimensions": [
+      "quality",
+      "relevance",
+      "newinformation",
+      "feasibility"
+    ],
+    "high_feasibility": "less work/lower cost",
+    "missing": "NA/range with justification, never fill3 or rank incomplete totals",
+    "noncompensatory": [
+      "source",
+      "license",
+      "clearconcept",
+      "access",
+      "timeknown",
+      "noarbitrarymapping",
+      "noresultselection",
+      "oldprotection"
+    ],
+    "sensitivity_weights": [
+      [
+        0.3,
+        0.3,
+        0.25,
+        0.15
+      ],
+      [
+        0.4,
+        0.25,
+        0.2,
+        0.15
+      ],
+      [
+        0.25,
+        0.4,
+        0.2,
+        0.15
+      ],
+      [
+        0.25,
+        0.25,
+        0.2,
+        0.3
+      ]
+    ]
+  },
+  "model_fit": false,
+  "GMM_external": false,
+  "DatasetC_analysis": false,
+  "TrackB": false,
+  "unit53b_authorized": false,
+  "unit53c_authorized": false,
+  "unit54_authorized": false,
+  "original_B2_modification": false,
+  "no_formal_new_dataset": true
+}

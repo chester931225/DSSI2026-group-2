@@ -1,0 +1,389 @@
+{
+  "original_core_cases": {
+    "source": "finding/assets/taipei_external_comparison_design_explainability/representative_village_cases.json",
+    "roles": [
+      {
+        "case_type": "typical",
+        "cluster": 0,
+        "village_id": "6300500029",
+        "district": "中正區",
+        "village": "文北里",
+        "external": {
+          "population_density": 33993.23790433243,
+          "elderly_ratio": 0.24431315466506837,
+          "children_ratio": 0.1783186345862945,
+          "osm_road_density": 38.086321054361974,
+          "osm_major_road_ratio": 0.0
+        }
+      },
+      {
+        "case_type": "clear",
+        "cluster": 0,
+        "village_id": "6301000039",
+        "district": "內湖區",
+        "village": "寶湖里",
+        "external": {
+          "population_density": 9474.996497331977,
+          "elderly_ratio": 0.16762310602119843,
+          "children_ratio": 0.14709468541537488,
+          "osm_road_density": 18.678913357079743,
+          "osm_major_road_ratio": 0.003635554770183063
+        }
+      },
+      {
+        "case_type": "boundary",
+        "cluster": 0,
+        "village_id": "6301200022",
+        "district": "北投區",
+        "village": "中央里",
+        "external": {
+          "population_density": 28379.793013809096,
+          "elderly_ratio": 0.2308853713315495,
+          "children_ratio": 0.10075007790923843,
+          "osm_road_density": 25.371947284887653,
+          "osm_major_road_ratio": 0.0
+        }
+      },
+      {
+        "case_type": "typical",
+        "cluster": 1,
+        "village_id": "6300100018",
+        "district": "松山區",
+        "village": "慈祐里",
+        "external": {
+          "population_density": 26365.85780737986,
+          "elderly_ratio": 0.23799131241565452,
+          "children_ratio": 0.0725581983805668,
+          "osm_road_density": 29.600266189013215,
+          "osm_major_road_ratio": 0.0839733713195725
+        }
+      },
+      {
+        "case_type": "clear",
+        "cluster": 1,
+        "village_id": "6300100018",
+        "district": "松山區",
+        "village": "慈祐里",
+        "external": {
+          "population_density": 26365.85780737986,
+          "elderly_ratio": 0.23799131241565452,
+          "children_ratio": 0.0725581983805668,
+          "osm_road_density": 29.600266189013215,
+          "osm_major_road_ratio": 0.0839733713195725
+        }
+      },
+      {
+        "case_type": "boundary",
+        "cluster": 1,
+        "village_id": "6300300054",
+        "district": "大安區",
+        "village": "華聲里",
+        "external": {
+          "population_density": 30487.36357450245,
+          "elderly_ratio": 0.2680554262001594,
+          "children_ratio": 0.13537818343630023,
+          "osm_road_density": 38.6026668279062,
+          "osm_major_road_ratio": 0.06359188852423817
+        }
+      },
+      {
+        "case_type": "typical",
+        "cluster": 2,
+        "village_id": "6300600006",
+        "district": "大同區",
+        "village": "朝陽里",
+        "external": {
+          "population_density": 41026.694220960635,
+          "elderly_ratio": 0.24447459493471763,
+          "children_ratio": 0.09006803523674689,
+          "osm_road_density": 35.53299184009891,
+          "osm_major_road_ratio": 0.0
+        }
+      },
+      {
+        "case_type": "clear",
+        "cluster": 2,
+        "village_id": "6300600006",
+        "district": "大同區",
+        "village": "朝陽里",
+        "external": {
+          "population_density": 41026.694220960635,
+          "elderly_ratio": 0.24447459493471763,
+          "children_ratio": 0.09006803523674689,
+          "osm_road_density": 35.53299184009891,
+          "osm_major_road_ratio": 0.0
+        }
+      },
+      {
+        "case_type": "boundary",
+        "cluster": 2,
+        "village_id": "6301100033",
+        "district": "士林區",
+        "village": "三玉里",
+        "external": {
+          "population_density": 10685.289439564836,
+          "elderly_ratio": 0.2534820568224954,
+          "children_ratio": 0.12714252343270943,
+          "osm_road_density": 18.698275129152137,
+          "osm_major_road_ratio": 0.0
+        }
+      }
+    ],
+    "selection_unchanged": true,
+    "not_group_representatives_by_external_selection": true
+  },
+  "cases": [
+    {
+      "case_type": "typical",
+      "cluster": 0,
+      "village_id": "6300500029",
+      "district": "中正區",
+      "village": "文北里",
+      "external": {
+        "population_density": 33993.23790433243,
+        "elderly_ratio": 0.24431315466506837,
+        "children_ratio": 0.1783186345862945,
+        "osm_road_density": 38.086321054361974,
+        "osm_major_road_ratio": 0.0
+      },
+      "supplementary": {
+        "residential_observed_share": 0.600885496455975,
+        "commercial_observed_share": 0.06415059712078579,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.0,
+        "park_green_observed_share": 0.0,
+        "observed_signal_location_density": 17.463774931586144,
+        "crosswalk_area_ratio": 0.009858348087125537,
+        "median_annotated_road_width": 7.27,
+        "mrt_entrance_buffer_500m_ratio": 0.7724499284514657,
+        "mrt_entrance_density": 0.0
+      },
+      "identified_coverage": 0.6712972413300172,
+      "uncertain_share": 0.3287027586700287
+    },
+    {
+      "case_type": "clear",
+      "cluster": 0,
+      "village_id": "6301000039",
+      "district": "內湖區",
+      "village": "寶湖里",
+      "external": {
+        "population_density": 9474.996497331977,
+        "elderly_ratio": 0.16762310602119843,
+        "children_ratio": 0.14709468541537488,
+        "osm_road_density": 18.678913357079743,
+        "osm_major_road_ratio": 0.003635554770183063
+      },
+      "supplementary": {
+        "residential_observed_share": 0.21195518736788757,
+        "commercial_observed_share": 0.044212698919316236,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.0,
+        "park_green_observed_share": 0.1696351205252581,
+        "observed_signal_location_density": 16.0873178676387,
+        "crosswalk_area_ratio": 0.004406552557002985,
+        "median_annotated_road_width": 10.0,
+        "mrt_entrance_buffer_500m_ratio": 0.0,
+        "mrt_entrance_density": 0.0
+      },
+      "identified_coverage": 0.8738624180008,
+      "uncertain_share": 0.126137581999077
+    },
+    {
+      "case_type": "boundary",
+      "cluster": 0,
+      "village_id": "6301200022",
+      "district": "北投區",
+      "village": "中央里",
+      "external": {
+        "population_density": 28379.793013809096,
+        "elderly_ratio": 0.2308853713315495,
+        "children_ratio": 0.10075007790923843,
+        "osm_road_density": 25.371947284887653,
+        "osm_major_road_ratio": 0.0
+      },
+      "supplementary": {
+        "residential_observed_share": 0.28687574905735047,
+        "commercial_observed_share": 0.13993768116167743,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.0,
+        "park_green_observed_share": 0.027282712319865402,
+        "observed_signal_location_density": 21.95799453017242,
+        "crosswalk_area_ratio": 0.00535217770084956,
+        "median_annotated_road_width": 8.0,
+        "mrt_entrance_buffer_500m_ratio": 0.8859316461229301,
+        "mrt_entrance_density": 3.659665755028737
+      },
+      "identified_coverage": 0.8257461149532244,
+      "uncertain_share": 0.17425388504794984
+    },
+    {
+      "case_type": "typical",
+      "cluster": 1,
+      "village_id": "6300100018",
+      "district": "松山區",
+      "village": "慈祐里",
+      "external": {
+        "population_density": 26365.85780737986,
+        "elderly_ratio": 0.23799131241565452,
+        "children_ratio": 0.0725581983805668,
+        "osm_road_density": 29.600266189013215,
+        "osm_major_road_ratio": 0.0839733713195725
+      },
+      "supplementary": {
+        "residential_observed_share": 0.0,
+        "commercial_observed_share": 0.3270544769885935,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.06221239572446227,
+        "park_green_observed_share": 0.0,
+        "observed_signal_location_density": 50.03642043404579,
+        "crosswalk_area_ratio": 0.009705126974657181,
+        "median_annotated_road_width": 10.0,
+        "mrt_entrance_buffer_500m_ratio": 0.8862288894887785,
+        "mrt_entrance_density": 16.678806811348597
+      },
+      "identified_coverage": 0.7322293265135345,
+      "uncertain_share": 0.26777067348635863
+    },
+    {
+      "case_type": "clear",
+      "cluster": 1,
+      "village_id": "6300100018",
+      "district": "松山區",
+      "village": "慈祐里",
+      "external": {
+        "population_density": 26365.85780737986,
+        "elderly_ratio": 0.23799131241565452,
+        "children_ratio": 0.0725581983805668,
+        "osm_road_density": 29.600266189013215,
+        "osm_major_road_ratio": 0.0839733713195725
+      },
+      "supplementary": {
+        "residential_observed_share": 0.0,
+        "commercial_observed_share": 0.3270544769885935,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.06221239572446227,
+        "park_green_observed_share": 0.0,
+        "observed_signal_location_density": 50.03642043404579,
+        "crosswalk_area_ratio": 0.009705126974657181,
+        "median_annotated_road_width": 10.0,
+        "mrt_entrance_buffer_500m_ratio": 0.8862288894887785,
+        "mrt_entrance_density": 16.678806811348597
+      },
+      "identified_coverage": 0.7322293265135345,
+      "uncertain_share": 0.26777067348635863
+    },
+    {
+      "case_type": "boundary",
+      "cluster": 1,
+      "village_id": "6300300054",
+      "district": "大安區",
+      "village": "華聲里",
+      "external": {
+        "population_density": 30487.36357450245,
+        "elderly_ratio": 0.2680554262001594,
+        "children_ratio": 0.13537818343630023,
+        "osm_road_density": 38.6026668279062,
+        "osm_major_road_ratio": 0.06359188852423817
+      },
+      "supplementary": {
+        "residential_observed_share": 0.4947685903283565,
+        "commercial_observed_share": 0.11711820432234944,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.0,
+        "park_green_observed_share": 0.01729498003078058,
+        "observed_signal_location_density": 37.859567942010436,
+        "crosswalk_area_ratio": 0.012711845613304363,
+        "median_annotated_road_width": 8.0,
+        "mrt_entrance_buffer_500m_ratio": 0.9999999999999372,
+        "mrt_entrance_density": 7.5719135884020865
+      },
+      "identified_coverage": 0.6913655751063031,
+      "uncertain_share": 0.3086344248936697
+    },
+    {
+      "case_type": "typical",
+      "cluster": 2,
+      "village_id": "6300600006",
+      "district": "大同區",
+      "village": "朝陽里",
+      "external": {
+        "population_density": 41026.694220960635,
+        "elderly_ratio": 0.24447459493471763,
+        "children_ratio": 0.09006803523674689,
+        "osm_road_density": 35.53299184009891,
+        "osm_major_road_ratio": 0.0
+      },
+      "supplementary": {
+        "residential_observed_share": 0.0,
+        "commercial_observed_share": 0.589487282348294,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.0,
+        "park_green_observed_share": 0.040994774862347066,
+        "observed_signal_location_density": 38.722693932006266,
+        "crosswalk_area_ratio": 0.010388529541559563,
+        "median_annotated_road_width": 6.0,
+        "mrt_entrance_buffer_500m_ratio": 0.22726329394864617,
+        "mrt_entrance_density": 0.0
+      },
+      "identified_coverage": 0.725681462842307,
+      "uncertain_share": 0.27431853715769305
+    },
+    {
+      "case_type": "clear",
+      "cluster": 2,
+      "village_id": "6300600006",
+      "district": "大同區",
+      "village": "朝陽里",
+      "external": {
+        "population_density": 41026.694220960635,
+        "elderly_ratio": 0.24447459493471763,
+        "children_ratio": 0.09006803523674689,
+        "osm_road_density": 35.53299184009891,
+        "osm_major_road_ratio": 0.0
+      },
+      "supplementary": {
+        "residential_observed_share": 0.0,
+        "commercial_observed_share": 0.589487282348294,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.0,
+        "park_green_observed_share": 0.040994774862347066,
+        "observed_signal_location_density": 38.722693932006266,
+        "crosswalk_area_ratio": 0.010388529541559563,
+        "median_annotated_road_width": 6.0,
+        "mrt_entrance_buffer_500m_ratio": 0.22726329394864617,
+        "mrt_entrance_density": 0.0
+      },
+      "identified_coverage": 0.725681462842307,
+      "uncertain_share": 0.27431853715769305
+    },
+    {
+      "case_type": "boundary",
+      "cluster": 2,
+      "village_id": "6301100033",
+      "district": "士林區",
+      "village": "三玉里",
+      "external": {
+        "population_density": 10685.289439564836,
+        "elderly_ratio": 0.2534820568224954,
+        "children_ratio": 0.12714252343270943,
+        "osm_road_density": 18.698275129152137,
+        "osm_major_road_ratio": 0.0
+      },
+      "supplementary": {
+        "residential_observed_share": 0.16294957328889734,
+        "commercial_observed_share": 0.009650395395478656,
+        "industrial_observed_share": 0.0,
+        "educational_observed_share": 0.3446313091782046,
+        "park_green_observed_share": 0.012365367396327997,
+        "observed_signal_location_density": 18.720394965220024,
+        "crosswalk_area_ratio": 0.006119789869058537,
+        "median_annotated_road_width": 12.0,
+        "mrt_entrance_buffer_500m_ratio": 0.0,
+        "mrt_entrance_density": 0.0
+      },
+      "identified_coverage": 0.8108583033384343,
+      "uncertain_share": 0.18914169666156505
+    }
+  ]
+}

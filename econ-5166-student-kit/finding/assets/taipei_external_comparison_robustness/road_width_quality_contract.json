@@ -1,0 +1,31 @@
+{
+  "valid_n": 453,
+  "missing_ids": [
+    "6301100048",
+    "6301200040",
+    "6301200042"
+  ],
+  "missing_villages": [
+    "平等里",
+    "湖山里",
+    "湖田里"
+  ],
+  "existing_sample_count_summary": {
+    "total_n": 456,
+    "n": 456,
+    "missing_n": 0,
+    "zero_n": 3,
+    "mean": 49.125,
+    "median": 46.0,
+    "sd": 24.7134734351683,
+    "q1": 34.0,
+    "q3": 62.25,
+    "iqr": 28.25,
+    "p5": 13.5,
+    "p95": 91.25,
+    "min": 0.0,
+    "max": 190.0
+  },
+  "new_threshold": false,
+  "reason": "No previously approved extra annotation-count threshold; retain original validity only"
+}

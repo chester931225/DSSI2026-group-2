@@ -1,0 +1,386 @@
+{
+  "population_density": {
+    "total_n": 456,
+    "eligible_n": 456,
+    "missing_n": 0,
+    "ineligible_n": 0,
+    "missing_rate": 0.0,
+    "zero_n": 0,
+    "negative_n": 0,
+    "nonfinite_n": 0,
+    "min": 52.12789272741774,
+    "max": 105636.97242864482,
+    "unit": "registered person / km²",
+    "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+    "source": [
+      {
+        "source_dataset": "data/processed/taipei_dataset_b1_pooled.csv",
+        "source_family": "b1_pooled",
+        "source_column": "population_density",
+        "source_sha256": "3b02fb7b338b59f2552972ccb98efa0d723e525826b301cdda021efa9ddd4e50",
+        "source_schema_sha256": "63f46e1ae0cba9c19549ee5f8b9ad39084a22f5d2d738b62567b1b3f5e86f340",
+        "source_primary_key": [
+          "village_id"
+        ],
+        "definition": "完整期間平均月設籍人口／固定行政里面積，非交通暴露",
+        "unit": "registered person / km²",
+        "dtype": "Float64",
+        "missing_rule": "總人口月資料不完整則NA",
+        "transformation": "identity; no numeric transform"
+      }
+    ],
+    "missing_rule": "總人口月資料不完整則NA",
+    "extremes_1_5_iqr_retained": [
+      {
+        "village_id": "6300100008",
+        "village_name": "富泰里",
+        "population_density": 77479.96252408675
+      },
+      {
+        "village_id": "6300200017",
+        "village_name": "四維里",
+        "population_density": 83282.10115709735
+      },
+      {
+        "village_id": "6300200020",
+        "village_name": "國業里",
+        "population_density": 80302.2499716964
+      },
+      {
+        "village_id": "6300300037",
+        "village_name": "群英里",
+        "population_density": 96854.76905238634
+      },
+      {
+        "village_id": "6300700034",
+        "village_name": "忠貞里",
+        "population_density": 85636.6719648609
+      },
+      {
+        "village_id": "6300700035",
+        "village_name": "凌霄里",
+        "population_density": 105636.97242864482
+      }
+    ],
+    "extremes_count": 6,
+    "invalid_ids": []
+  },
+  "elderly_ratio": {
+    "total_n": 456,
+    "eligible_n": 456,
+    "missing_n": 0,
+    "ineligible_n": 0,
+    "missing_rate": 0.0,
+    "zero_n": 0,
+    "negative_n": 0,
+    "nonfinite_n": 0,
+    "min": 0.13660676532769556,
+    "max": 0.34113496536591664,
+    "unit": "fraction",
+    "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+    "source": [
+      {
+        "source_dataset": "data/processed/taipei_dataset_b1_pooled.csv",
+        "source_family": "b1_pooled",
+        "source_column": "elderly_ratio",
+        "source_sha256": "3b02fb7b338b59f2552972ccb98efa0d723e525826b301cdda021efa9ddd4e50",
+        "source_schema_sha256": "63f46e1ae0cba9c19549ee5f8b9ad39084a22f5d2d738b62567b1b3f5e86f340",
+        "source_primary_key": [
+          "village_id"
+        ],
+        "definition": "65歲以上（含100歲以上）人口月和／總人口月和，不平均月／年度比例",
+        "unit": "fraction",
+        "dtype": "Float64",
+        "missing_rule": "相關月資料不完整或總人口分母0則NA",
+        "transformation": "identity; no numeric transform"
+      }
+    ],
+    "missing_rule": "相關月資料不完整或總人口分母0則NA",
+    "extremes_1_5_iqr_retained": [
+      {
+        "village_id": "6300300008",
+        "village_name": "昌隆里",
+        "elderly_ratio": 0.34113496536591664
+      },
+      {
+        "village_id": "6300500022",
+        "village_name": "建國里",
+        "elderly_ratio": 0.14078623523833178
+      },
+      {
+        "village_id": "6300800040",
+        "village_name": "政大里",
+        "elderly_ratio": 0.13660676532769556
+      },
+      {
+        "village_id": "6301000022",
+        "village_name": "五分里",
+        "elderly_ratio": 0.1388950631950885
+      },
+      {
+        "village_id": "6301000036",
+        "village_name": "明湖里",
+        "elderly_ratio": 0.1415615947235858
+      },
+      {
+        "village_id": "6301000040",
+        "village_name": "南湖里",
+        "elderly_ratio": 0.14102250313143383
+      }
+    ],
+    "extremes_count": 6,
+    "invalid_ids": []
+  },
+  "children_ratio": {
+    "total_n": 456,
+    "eligible_n": 456,
+    "missing_n": 0,
+    "ineligible_n": 0,
+    "missing_rate": 0.0,
+    "zero_n": 0,
+    "negative_n": 0,
+    "nonfinite_n": 0,
+    "min": 0.05626621079933978,
+    "max": 0.26782125680222185,
+    "unit": "fraction",
+    "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+    "source": [
+      {
+        "source_dataset": "data/processed/taipei_dataset_b1_pooled.csv",
+        "source_family": "b1_pooled",
+        "source_column": "children_ratio",
+        "source_sha256": "3b02fb7b338b59f2552972ccb98efa0d723e525826b301cdda021efa9ddd4e50",
+        "source_schema_sha256": "63f46e1ae0cba9c19549ee5f8b9ad39084a22f5d2d738b62567b1b3f5e86f340",
+        "source_primary_key": [
+          "village_id"
+        ],
+        "definition": "0–14歲（含0與14歲）人口月和／總人口月和，不平均月／年度比例",
+        "unit": "fraction",
+        "dtype": "Float64",
+        "missing_rule": "相關月資料不完整或總人口分母0則NA",
+        "transformation": "identity; no numeric transform"
+      }
+    ],
+    "missing_rule": "相關月資料不完整或總人口分母0則NA",
+    "extremes_1_5_iqr_retained": [
+      {
+        "village_id": "6300100026",
+        "village_name": "中正里",
+        "children_ratio": 0.22379408137589119
+      },
+      {
+        "village_id": "6300100027",
+        "village_name": "中崙里",
+        "children_ratio": 0.21845585207740847
+      },
+      {
+        "village_id": "6300300019",
+        "village_name": "光明里",
+        "children_ratio": 0.2205348090571139
+      },
+      {
+        "village_id": "6300300020",
+        "village_name": "錦泰里",
+        "children_ratio": 0.21670684259494205
+      },
+      {
+        "village_id": "6300300021",
+        "village_name": "錦華里",
+        "children_ratio": 0.21900025346458687
+      },
+      {
+        "village_id": "6300300039",
+        "village_name": "臥龍里",
+        "children_ratio": 0.20842726179741508
+      },
+      {
+        "village_id": "6300500013",
+        "village_name": "龍興里",
+        "children_ratio": 0.23111538952227415
+      },
+      {
+        "village_id": "6300500015",
+        "village_name": "廈安里",
+        "children_ratio": 0.23921693313953488
+      },
+      {
+        "village_id": "6300500016",
+        "village_name": "愛國里",
+        "children_ratio": 0.22597964874516902
+      },
+      {
+        "village_id": "6300500018",
+        "village_name": "龍光里",
+        "children_ratio": 0.2094071999383303
+      },
+      {
+        "village_id": "6300500019",
+        "village_name": "南福里",
+        "children_ratio": 0.22211299288765432
+      },
+      {
+        "village_id": "6300500021",
+        "village_name": "新營里",
+        "children_ratio": 0.2423703350423274
+      },
+      {
+        "village_id": "6300500022",
+        "village_name": "建國里",
+        "children_ratio": 0.26782125680222185
+      },
+      {
+        "village_id": "6300500030",
+        "village_name": "文祥里",
+        "children_ratio": 0.21399085988063354
+      }
+    ],
+    "extremes_count": 14,
+    "invalid_ids": []
+  },
+  "osm_road_density": {
+    "total_n": 456,
+    "eligible_n": 456,
+    "missing_n": 0,
+    "ineligible_n": 0,
+    "missing_rate": 0.0,
+    "zero_n": 0,
+    "negative_n": 0,
+    "nonfinite_n": 0,
+    "min": 2.469895300801538,
+    "max": 48.86821307189778,
+    "unit": "km/km²",
+    "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+    "source": [
+      {
+        "source_dataset": "data/processed/taipei_dataset_b3.csv",
+        "source_family": "b3",
+        "source_column": "osm_road_density",
+        "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+        "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+        "source_primary_key": [
+          "village_id"
+        ],
+        "definition": "已觀測指定道路線表示km／完整里面積km²；不是VKT或容量",
+        "unit": "km/km²",
+        "dtype": "Float64",
+        "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+        "transformation": "identity; no numeric transform"
+      }
+    ],
+    "missing_rule": "source-specific missing/zero rules; processing failure => NA",
+    "extremes_1_5_iqr_retained": [],
+    "extremes_count": 0,
+    "invalid_ids": []
+  },
+  "osm_major_road_ratio": {
+    "total_n": 456,
+    "eligible_n": 456,
+    "missing_n": 0,
+    "ineligible_n": 0,
+    "missing_rate": 0.0,
+    "zero_n": 238,
+    "negative_n": 0,
+    "nonfinite_n": 0,
+    "min": 0.0,
+    "max": 0.48823605569137174,
+    "unit": "fraction",
+    "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+    "source": [
+      {
+        "source_dataset": "data/processed/taipei_dataset_b3.csv",
+        "source_family": "b3",
+        "source_column": "osm_major_road_ratio",
+        "source_sha256": "36d6f42a86a54ba39552c611332c5185c89a3740e14f5e9e0268158ec8d9debe",
+        "source_schema_sha256": "440f6020e336990071a3492eba2f42ea36229f11948a8ea14f59427c9e25b8bf",
+        "source_primary_key": [
+          "village_id"
+        ],
+        "definition": "六類研究major線聯集長／相同全部候選線聯集長；不是官方等級或流量占比",
+        "unit": "fraction",
+        "dtype": "Float64",
+        "missing_rule": "zero road denominator => NA; processing failure => NA",
+        "transformation": "identity; no numeric transform"
+      }
+    ],
+    "missing_rule": "zero road denominator => NA; processing failure => NA",
+    "extremes_1_5_iqr_retained": [
+      {
+        "village_id": "6300100002",
+        "village_name": "莊敬里",
+        "osm_major_road_ratio": 0.3495279008705075
+      },
+      {
+        "village_id": "6300300013",
+        "village_name": "古風里",
+        "osm_major_road_ratio": 0.3452800882682198
+      },
+      {
+        "village_id": "6300400017",
+        "village_name": "大佳里",
+        "osm_major_road_ratio": 0.3617896148560008
+      },
+      {
+        "village_id": "6300400019",
+        "village_name": "新庄里",
+        "osm_major_road_ratio": 0.48823605569137174
+      },
+      {
+        "village_id": "6300500025",
+        "village_name": "梅花里",
+        "osm_major_road_ratio": 0.3591238805425644
+      },
+      {
+        "village_id": "6300600001",
+        "village_name": "玉泉里",
+        "osm_major_road_ratio": 0.41160181952482927
+      },
+      {
+        "village_id": "6300600024",
+        "village_name": "老師里",
+        "osm_major_road_ratio": 0.39811675394609464
+      },
+      {
+        "village_id": "6300600025",
+        "village_name": "重慶里",
+        "osm_major_road_ratio": 0.4120818016131749
+      },
+      {
+        "village_id": "6300700001",
+        "village_name": "福星里",
+        "osm_major_road_ratio": 0.4225918174166033
+      },
+      {
+        "village_id": "6300700019",
+        "village_name": "柳鄉里",
+        "osm_major_road_ratio": 0.3817187728894672
+      },
+      {
+        "village_id": "6300700036",
+        "village_name": "騰雲里",
+        "osm_major_road_ratio": 0.39882212255449107
+      },
+      {
+        "village_id": "6300800011",
+        "village_name": "萬和里",
+        "osm_major_road_ratio": 0.4046989456140232
+      },
+      {
+        "village_id": "6300800034",
+        "village_name": "博嘉里",
+        "osm_major_road_ratio": 0.34636644755610824
+      },
+      {
+        "village_id": "6301000028",
+        "village_name": "石潭里",
+        "osm_major_road_ratio": 0.3584420029242542
+      },
+      {
+        "village_id": "6301100014",
+        "village_name": "明勝里",
+        "osm_major_road_ratio": 0.3800994516438614
+      }
+    ],
+    "extremes_count": 15,
+    "invalid_ids": []
+  }
+}

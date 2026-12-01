@@ -1,0 +1,24 @@
+{
+  "unit54_technical_outputs_ready": true,
+  "core_C": [
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "mean_injuries_per_accident",
+    "mean_annual_observed_accidents_per_fixed_km2"
+  ],
+  "baseline_comparisons": 16,
+  "model_fingerprints": {
+    "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+    "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8",
+    "B-M04-K2": "f6259ef70904e66cbf46811d73768f6d664a54029d2003256f22e3d3e1f83c04"
+  },
+  "next_execution": "only after Gate54",
+  "B2_formal_unchanged": true,
+  "limits": [
+    "固定有限456里等權描述，非iid推論、自然群、因果或獨立預測驗證。",
+    "A與C同事故來源；C四指標有數學依存，不是四次獨立外部驗證。",
+    "戶籍非暴露，OSM非車流；B2方向未辨識；不同設施快照與MRT2026非事故前普查。",
+    "敏感度規格互相關聯，不能用通過比例當證據；行政區內與LODO不是控制地理混雜。",
+    "GMM OptionC僅診斷；M03 pooled不是年度驗證，RouteB既有年度證據限其原模型。"
+  ]
+}

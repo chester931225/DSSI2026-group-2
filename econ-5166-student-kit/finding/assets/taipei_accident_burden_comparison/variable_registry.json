@@ -1,0 +1,428 @@
+{
+  "observed_accident_count": {
+    "column_name": "observed_accident_count",
+    "dtype": "Int64",
+    "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+    "unit": "accident",
+    "missing_rule": "無觀測配對事故為0",
+    "missing_policy": "無觀測配對事故為0; preserve exact nullable source values, no imputation",
+    "source_dataset": [
+      "data/processed/taipei_dataset_a_annual.csv",
+      "data/processed/taipei_dataset_c_annual.csv",
+      "data/processed/taipei_dataset_a_pooled.csv",
+      "data/processed/taipei_dataset_c_pooled.csv"
+    ],
+    "source_column": [
+      "observed_accident_count"
+    ],
+    "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+    "temporal_reference": {
+      "a_annual": "2024/2025 separately; 12 months for B1",
+      "c_annual": "2024/2025 separately; 12 months for B1"
+    },
+    "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+    "interpretation_limitations": [
+      "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+      "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+      "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+      "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+      "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+      "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+      "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+      "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+      "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+      "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+      "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+    ],
+    "formal_analysis_selected": false,
+    "analytical_role": "burden_outcome",
+    "readiness": "Ready with explicit assumptions",
+    "recommended_use": "post-clustering burden and denominator; never automatically cluster on count",
+    "allowed_for_main_clustering": false,
+    "allowed_for_external_comparison": true,
+    "sensitivity_group": null,
+    "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled.",
+    "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+    "dataset_variants": {
+      "annual": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_a_annual.csv",
+            "source_family": "a_annual",
+            "source_column": "observed_accident_count",
+            "source_sha256": "4e264176c970263777eb4c564f427e1f839a45b31552a37bc4bdbfbed6b09422",
+            "source_schema_sha256": "4d0c5b7b307b1cca4261a9595cd1ca894f549d88e06bed1b0b071dcf7c40fb21",
+            "source_primary_key": [
+              "specification",
+              "village_id",
+              "year"
+            ],
+            "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+            "unit": "accident",
+            "dtype": "Int64",
+            "missing_rule": "無觀測配對事故為0",
+            "transformation": "identity; no numeric transform"
+          },
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_annual.csv",
+            "source_family": "c_annual",
+            "source_column": "observed_accident_count",
+            "source_sha256": "9ab1970ed0f790ebdf31e1726094493305da00ac4efaf84b8a554f7debfa560e",
+            "source_schema_sha256": "4a8151a9a5dcd716cc03312b303c4455cb47210192c43b86cf3a0e06d268cb6f",
+            "source_primary_key": [
+              "specification",
+              "village_id",
+              "year"
+            ],
+            "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+            "unit": "accident",
+            "dtype": "Int64",
+            "missing_rule": "無觀測配對事故為0",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+        "unit": "accident",
+        "missing_rule": "無觀測配對事故為0",
+        "temporal_reference": {
+          "a_annual": "2024/2025 separately; 12 months for B1",
+          "c_annual": "2024/2025 separately; 12 months for B1"
+        }
+      },
+      "pooled": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_a_pooled.csv",
+            "source_family": "a_pooled",
+            "source_column": "observed_accident_count",
+            "source_sha256": "081c7dd42c94e16a5684f27edaebd310a9c556bae7460783dd87fde8d26ea46a",
+            "source_schema_sha256": "7878146fac39d4bfabee965b6001d0cf5e101ca1d76778599fec4b480ad59b5a",
+            "source_primary_key": [
+              "specification",
+              "village_id"
+            ],
+            "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+            "unit": "accident",
+            "dtype": "Int64",
+            "missing_rule": "無觀測配對事故為0",
+            "transformation": "identity; no numeric transform"
+          },
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_pooled.csv",
+            "source_family": "c_pooled",
+            "source_column": "observed_accident_count",
+            "source_sha256": "caceea61ff906b3e2f0b4796a31af3373a929307a0c7f7094fb9373794f76bc6",
+            "source_schema_sha256": "44baac19975650d792e23e81c5463b84e00f299c9c606ef0f95abf8b3756d3ab",
+            "source_primary_key": [
+              "specification",
+              "village_id"
+            ],
+            "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+            "unit": "accident",
+            "dtype": "Int64",
+            "missing_rule": "無觀測配對事故為0",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "成功歸里之觀測事故數，非完整真實事故總數",
+        "unit": "accident",
+        "missing_rule": "無觀測配對事故為0",
+        "temporal_reference": {
+          "a_pooled": "pooled2024–2025; 24 population months, never mean annual ratios",
+          "c_pooled": "pooled2024–2025; 24 population months, never mean annual ratios"
+        }
+      }
+    }
+  },
+  "injuries_observed_sum": {
+    "column_name": "injuries_observed_sum",
+    "dtype": "Int64",
+    "definition": "主要原有效值口徑；受傷人數；已知有效值加總，部分缺失非完整總數",
+    "unit": "person",
+    "missing_rule": "無觀測事故=0（空集合）；有事故但全缺失=NA",
+    "missing_policy": "無觀測事故=0（空集合）；有事故但全缺失=NA; preserve exact nullable source values, no imputation",
+    "source_dataset": [
+      "data/processed/taipei_dataset_c_annual.csv",
+      "data/processed/taipei_dataset_c_pooled.csv"
+    ],
+    "source_column": [
+      "injuries_observed_sum"
+    ],
+    "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+    "temporal_reference": {
+      "c_annual": "2024/2025 separately; 12 months for B1"
+    },
+    "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+    "interpretation_limitations": [
+      "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+      "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+      "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+      "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+      "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+      "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+      "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+      "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+      "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+      "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+      "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+    ],
+    "formal_analysis_selected": false,
+    "analytical_role": "burden_outcome",
+    "readiness": "Ready with explicit assumptions",
+    "recommended_use": "post-clustering burden comparison; not exposure-adjusted risk or clustering feature",
+    "allowed_for_main_clustering": false,
+    "allowed_for_external_comparison": true,
+    "sensitivity_group": null,
+    "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled.",
+    "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+    "dataset_variants": {
+      "annual": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_annual.csv",
+            "source_family": "c_annual",
+            "source_column": "injuries_observed_sum",
+            "source_sha256": "9ab1970ed0f790ebdf31e1726094493305da00ac4efaf84b8a554f7debfa560e",
+            "source_schema_sha256": "4a8151a9a5dcd716cc03312b303c4455cb47210192c43b86cf3a0e06d268cb6f",
+            "source_primary_key": [
+              "specification",
+              "village_id",
+              "year"
+            ],
+            "definition": "主要原有效值口徑；受傷人數；已知有效值加總，部分缺失非完整總數",
+            "unit": "person",
+            "dtype": "Int64",
+            "missing_rule": "無觀測事故=0（空集合）；有事故但全缺失=NA",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "主要原有效值口徑；受傷人數；已知有效值加總，部分缺失非完整總數",
+        "unit": "person",
+        "missing_rule": "無觀測事故=0（空集合）；有事故但全缺失=NA",
+        "temporal_reference": {
+          "c_annual": "2024/2025 separately; 12 months for B1"
+        }
+      },
+      "pooled": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_pooled.csv",
+            "source_family": "c_pooled",
+            "source_column": "injuries_observed_sum",
+            "source_sha256": "caceea61ff906b3e2f0b4796a31af3373a929307a0c7f7094fb9373794f76bc6",
+            "source_schema_sha256": "44baac19975650d792e23e81c5463b84e00f299c9c606ef0f95abf8b3756d3ab",
+            "source_primary_key": [
+              "specification",
+              "village_id"
+            ],
+            "definition": "主要原有效值口徑；受傷人數；已知有效值加總，部分缺失非完整總數",
+            "unit": "person",
+            "dtype": "Int64",
+            "missing_rule": "無觀測事故=0（空集合）；有事故但全缺失=NA",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "主要原有效值口徑；受傷人數；已知有效值加總，部分缺失非完整總數",
+        "unit": "person",
+        "missing_rule": "無觀測事故=0（空集合）；有事故但全缺失=NA",
+        "temporal_reference": {
+          "c_pooled": "pooled2024–2025; 24 population months, never mean annual ratios"
+        }
+      }
+    }
+  },
+  "mean_injuries_per_accident": {
+    "column_name": "mean_injuries_per_accident",
+    "dtype": "Float64",
+    "definition": "有效受傷人數和／受傷欄有效事故數",
+    "unit": "person / valid accident",
+    "missing_rule": "受傷欄有效分母0則NA",
+    "missing_policy": "受傷欄有效分母0則NA; preserve exact nullable source values, no imputation",
+    "source_dataset": [
+      "data/processed/taipei_dataset_c_annual.csv",
+      "data/processed/taipei_dataset_c_pooled.csv"
+    ],
+    "source_column": [
+      "mean_injuries_per_accident"
+    ],
+    "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+    "temporal_reference": {
+      "c_annual": "2024/2025 separately; 12 months for B1"
+    },
+    "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+    "interpretation_limitations": [
+      "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+      "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+      "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+      "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+      "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+      "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+      "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+      "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+      "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+      "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+      "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+    ],
+    "formal_analysis_selected": false,
+    "analytical_role": "burden_outcome",
+    "readiness": "Ready with explicit assumptions",
+    "recommended_use": "post-clustering burden comparison; not exposure-adjusted risk or clustering feature",
+    "allowed_for_main_clustering": false,
+    "allowed_for_external_comparison": true,
+    "sensitivity_group": null,
+    "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled.",
+    "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+    "dataset_variants": {
+      "annual": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_annual.csv",
+            "source_family": "c_annual",
+            "source_column": "mean_injuries_per_accident",
+            "source_sha256": "9ab1970ed0f790ebdf31e1726094493305da00ac4efaf84b8a554f7debfa560e",
+            "source_schema_sha256": "4a8151a9a5dcd716cc03312b303c4455cb47210192c43b86cf3a0e06d268cb6f",
+            "source_primary_key": [
+              "specification",
+              "village_id",
+              "year"
+            ],
+            "definition": "有效受傷人數和／受傷欄有效事故數",
+            "unit": "person / valid accident",
+            "dtype": "Float64",
+            "missing_rule": "受傷欄有效分母0則NA",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "有效受傷人數和／受傷欄有效事故數",
+        "unit": "person / valid accident",
+        "missing_rule": "受傷欄有效分母0則NA",
+        "temporal_reference": {
+          "c_annual": "2024/2025 separately; 12 months for B1"
+        }
+      },
+      "pooled": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_pooled.csv",
+            "source_family": "c_pooled",
+            "source_column": "mean_injuries_per_accident",
+            "source_sha256": "caceea61ff906b3e2f0b4796a31af3373a929307a0c7f7094fb9373794f76bc6",
+            "source_schema_sha256": "44baac19975650d792e23e81c5463b84e00f299c9c606ef0f95abf8b3756d3ab",
+            "source_primary_key": [
+              "specification",
+              "village_id"
+            ],
+            "definition": "有效受傷人數和／受傷欄有效事故數",
+            "unit": "person / valid accident",
+            "dtype": "Float64",
+            "missing_rule": "受傷欄有效分母0則NA",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "有效受傷人數和／受傷欄有效事故數",
+        "unit": "person / valid accident",
+        "missing_rule": "受傷欄有效分母0則NA",
+        "temporal_reference": {
+          "c_pooled": "pooled2024–2025; 24 population months, never mean annual ratios"
+        }
+      }
+    }
+  },
+  "mean_annual_observed_accidents_per_fixed_km2": {
+    "column_name": "mean_annual_observed_accidents_per_fixed_km2",
+    "dtype": "Float64",
+    "definition": "觀測事故數／（固定面積×期間年數），pooled平均每年",
+    "unit": "accident / km² / year",
+    "missing_rule": "不補值；依欄定義保留NA",
+    "missing_policy": "不補值；依欄定義保留NA; preserve exact nullable source values, no imputation",
+    "source_dataset": [
+      "data/processed/taipei_dataset_c_annual.csv",
+      "data/processed/taipei_dataset_c_pooled.csv"
+    ],
+    "source_column": [
+      "mean_annual_observed_accidents_per_fixed_km2"
+    ],
+    "transformation": "identity / checked shared-field coalescence / explicit alias; deterministic quality flags only",
+    "temporal_reference": {
+      "c_annual": "2024/2025 separately; 12 months for B1"
+    },
+    "geographic_reference": "fixed456 CPTVID string; fixed area remains canonical; S2/S3 historical area-time separate; no geometry in Final CSV",
+    "interpretation_limitations": [
+      "D原版為主；S0 pooled為主要分群研究候選骨架，A1/A2尚未定案，S1必要穩健性、S2/S3地理配對敏感度，不是獨立樣本。",
+      "A九比例不是總和必為1的組成向量；各自分母／NA／覆蓋率保留，沒有低樣本排除、比例平滑或完整案例刪里。",
+      "2024/2025同里並非獨立實驗樣本；未來2024所有擬合／特徵選擇只可使用2024，不能以2025或pooled擬合Scaler／Imputer／PCA／分群中心。",
+      "B1設籍人口非交通暴露或當事人住地；人口存量跳動的直接機制未證實。",
+      "B2補充分區工作分類與條件式範圍，非完整分區或實際土地使用；B級工作CRS及Q/A、I/A保留，群間比較須同時報辨識與不確定比例。",
+      "B3來源混合日期、完整性未認證；線表示非流量／VKT，號誌位置非完整路口，行穿面非完整設施，路寬為計畫尺寸標註。",
+      "B2/B3只按village_id重複連接固定快照，不形成年度獨立觀測；MRT2026僅當期補充，不當2024/2025事前環境或主要分群特徵。",
+      "C為事故負擔／分群後比較；原死亡時間窗及R20限制保留，非真正暴露校正事故風險，不支持因果結論。",
+      "原固定幾何／孔洞／微重疊不改；固定與歷史面積用途分開，source_AREA_attribute不作正式分母。",
+      "微量GIS比例超界依既有分子／分母與0.1m²容忍核對，原值及旗標保留；本輪不需要analysis_safe副本，未clip或變更上游。",
+      "Codex協助；DE交付確認、DA驗收、PM審查及學生本人Git提交待完成；完成停止Unit2.7，不開始Chapter3。"
+    ],
+    "formal_analysis_selected": false,
+    "analytical_role": "burden_outcome",
+    "readiness": "Ready with explicit assumptions",
+    "recommended_use": "post-clustering burden comparison; not exposure-adjusted risk or clustering feature",
+    "allowed_for_main_clustering": false,
+    "allowed_for_external_comparison": true,
+    "sensitivity_group": null,
+    "leakage_warning": "No fitted preprocessing in Unit2.7. Fit future 2024 feature selection/scaler/smoothing/PCA/centres with 2024 only; never 2025 or pooled.",
+    "zero_policy": "Observed zero remains zero; never equate NA / False / empty string with zero. Source coverage may be incomplete.",
+    "dataset_variants": {
+      "annual": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_annual.csv",
+            "source_family": "c_annual",
+            "source_column": "mean_annual_observed_accidents_per_fixed_km2",
+            "source_sha256": "9ab1970ed0f790ebdf31e1726094493305da00ac4efaf84b8a554f7debfa560e",
+            "source_schema_sha256": "4a8151a9a5dcd716cc03312b303c4455cb47210192c43b86cf3a0e06d268cb6f",
+            "source_primary_key": [
+              "specification",
+              "village_id",
+              "year"
+            ],
+            "definition": "觀測事故數／（固定面積×期間年數），pooled平均每年",
+            "unit": "accident / km² / year",
+            "dtype": "Float64",
+            "missing_rule": "不補值；依欄定義保留NA",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "觀測事故數／（固定面積×期間年數），pooled平均每年",
+        "unit": "accident / km² / year",
+        "missing_rule": "不補值；依欄定義保留NA",
+        "temporal_reference": {
+          "c_annual": "2024/2025 separately; 12 months for B1"
+        }
+      },
+      "pooled": {
+        "source": [
+          {
+            "source_dataset": "data/processed/taipei_dataset_c_pooled.csv",
+            "source_family": "c_pooled",
+            "source_column": "mean_annual_observed_accidents_per_fixed_km2",
+            "source_sha256": "caceea61ff906b3e2f0b4796a31af3373a929307a0c7f7094fb9373794f76bc6",
+            "source_schema_sha256": "44baac19975650d792e23e81c5463b84e00f299c9c606ef0f95abf8b3756d3ab",
+            "source_primary_key": [
+              "specification",
+              "village_id"
+            ],
+            "definition": "觀測事故數／（固定面積×期間年數），pooled平均每年",
+            "unit": "accident / km² / year",
+            "dtype": "Float64",
+            "missing_rule": "不補值；依欄定義保留NA",
+            "transformation": "identity; no numeric transform"
+          }
+        ],
+        "definition": "觀測事故數／（固定面積×期間年數），pooled平均每年",
+        "unit": "accident / km² / year",
+        "missing_rule": "不補值；依欄定義保留NA",
+        "temporal_reference": {
+          "c_pooled": "pooled2024–2025; 24 population months, never mean annual ratios"
+        }
+      }
+    }
+  }
+}

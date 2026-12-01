@@ -1,0 +1,61 @@
+{
+  "entries": [
+    {
+      "indicator": "A-M03-K3 Joint_residual retention",
+      "conflicting_narrative": "0.284%",
+      "verified_value": 0.27679774561079,
+      "unit": "percent",
+      "source": "information_retention_matrix.csv",
+      "space": "Joint_residual",
+      "formula": "100 × sum(n_g ||mean_g−mean||²) / sum(||x−mean||²)",
+      "N": 456,
+      "cause": "舊敘述中殘留近似值；機器表與獨立平方和核對一致",
+      "impact": "數值引用修正；不改低保留／資訊取捨結論"
+    },
+    {
+      "indicator": "U57-TC20-K3 Joint_residual retention",
+      "conflicting_narrative": "1.249%",
+      "verified_value": 1.2543064512061461,
+      "unit": "percent",
+      "source": "information_retention_matrix.csv",
+      "space": "Joint_residual",
+      "formula": "100 × sum(n_g ||mean_g−mean||²) / sum(||x−mean||²)",
+      "N": 456,
+      "cause": "舊敘述中殘留近似值；機器表與獨立平方和核對一致",
+      "impact": "數值引用修正；不改低保留／資訊取捨結論"
+    },
+    {
+      "indicator": "T5 K3 loss Collision",
+      "conflicting_narrative": "24.932pp",
+      "verified_value": 24.94007557974132,
+      "unit": "pp",
+      "source": "information_loss_comparison.csv",
+      "space": "Collision",
+      "formula": "100 × (reference BSS/TSS − candidate BSS/TSS), same K3",
+      "N": 456,
+      "cause": "舊敘述中殘留近似值；機器表與獨立平方和核對一致",
+      "impact": "數值引用修正；不改重大碰撞／地點資訊損失結論"
+    },
+    {
+      "indicator": "T5 K3 loss Location",
+      "conflicting_narrative": "14.627pp",
+      "verified_value": 14.638940761712165,
+      "unit": "pp",
+      "source": "information_loss_comparison.csv",
+      "space": "Location",
+      "formula": "100 × (reference BSS/TSS − candidate BSS/TSS), same K3",
+      "N": 456,
+      "cause": "舊敘述中殘留近似值；機器表與獨立平方和核對一致",
+      "impact": "數值引用修正；不改重大碰撞／地點資訊損失結論"
+    }
+  ],
+  "historical_report": "report/taipei-clustering-design-reassessment-completion.md",
+  "historical_report_sha256": "de7428c68faba76b9585eafd4631e7c8fcb43a9d03a32b555c0a7b07e8ce5962",
+  "report_left_unchanged": true,
+  "array_sha256": "794deeba73581b37b5e9f9ba2565994564b22801b564d3516bd5cfbf91353d90",
+  "matrix_sha256": "5822be0b56643a3207ff32bb896577d11377f6edf7d797c9ce114f279fe9c023",
+  "loss_sha256": "7247eb0d6d9ed1a014df6d1a7ccebf93584c52f8bc8dbe9316d4a29359f4a91b",
+  "source_scale": "456 matched villages; U57 primary fixed raw evaluation spaces",
+  "refits": 0,
+  "original_conclusions_changed": false
+}

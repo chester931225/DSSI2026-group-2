@@ -1,0 +1,35 @@
+{
+  "unit": 55,
+  "stage": "started",
+  "completed": "Authorization and protected inputs verified",
+  "remaining": "Read only allowed data",
+  "next_allowed_work": "Read only allowed data",
+  "outputs": {},
+  "fixed_inputs_manifest_sha256": "79080e792634061f2509816d576c48f5584677d498ca05e2a80ac1fe3ba40fca",
+  "blocking_issues": [],
+  "state": {
+    "batch_id": "chapter5_overnight",
+    "student_authorized": true,
+    "execution_mode": "sequential",
+    "unit54": {
+      "status": "completed",
+      "execution_authorized": true
+    },
+    "unit55": {
+      "status": "running",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "unit56": {
+      "status": "pending",
+      "conditional_authorization": true,
+      "execution_authorized": false
+    },
+    "chapter5_final_student_approval": false,
+    "finding05_approved": false,
+    "finding06_approved": false,
+    "chapter6_execution_authorized": false,
+    "batch_execution_finished": false
+  },
+  "latest_safe_recovery_position": "checkpoint_55_started.json"
+}

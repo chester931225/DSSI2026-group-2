@@ -1,0 +1,104 @@
+{
+  "references": [
+    {
+      "path": "data/processed/taipei_feature_registry.json",
+      "sha256": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_population_road_network_comparison/unit52_variable_registry.json",
+      "sha256": "2a444faeff3c74a1265c5493be72067a5a8cd6abdbfd29489ff1bed4651daa83",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_variable_registry.json",
+      "sha256": "beb226ae532de18c4a923073bf94902b756fe901cf8a2c7d2b8c8bb6aa19d0c6",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_external_profiles_research_findings/variable_registry.json",
+      "sha256": "6b504ea3bea3f8b99798ab17d5f4db8ac6aed74da762a6f70f609d0f138fe1e1",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_feature_registry.json",
+      "sha256": "0fe391e86438c625a1d90e003f44298283065c3e4fbbb5529ca6a7971fc30391",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_feature_denominator_registry.csv",
+      "sha256": "0c709e1a17389977a39af23b93542f0f50794a14bdbc8688dec44274915e5e52",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_clustering_design_reassessment/common_evaluation_arrays.npz",
+      "sha256": "794deeba73581b37b5e9f9ba2565994564b22801b564d3516bd5cfbf91353d90",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_spatial_heterogeneity_analysis/spatial_weights.json",
+      "sha256": "67423c50a985ab476ae11331f46ffe21a7c468ee7788c0d6c55fef9dacbbf927",
+      "role": "complete original definitions/axes/conditioning; retained, not automatically materialized",
+      "restriction": "Original fixed ZIP and source rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/robustness_case_registry.json",
+      "sha256": "68f6445d399937e5c19026498a205e2a2c5cbe5c3341dbac6310c1e3058f4164",
+      "role": "Original complete sensitivity case registry; no recomputation",
+      "restriction": "Original source rights"
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_posterior_memberships.csv.gz",
+      "sha256": "20accff4248ef1e1bb91c39ccc2ec707607a2e04d933f232521124e8a3dd899f",
+      "role": "Complete original fitted model / preprocessing / membership diagnostics; no core association inclusion",
+      "restriction": "Original source/fixedZIP rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_classification_uncertainty.csv",
+      "sha256": "a26a9c379e154704865fb75b93c9b9f9631ffbcd76eaf6166f513554347733a8",
+      "role": "Complete original fitted model / preprocessing / membership diagnostics; no core association inclusion",
+      "restriction": "Original source/fixedZIP rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_kmeans_village_comparison.csv",
+      "sha256": "444b5d10b4c1c003c6ef5ceb693bf3cd12e9ddc81844da4b7a116b3ee63c7c60",
+      "role": "Complete original fitted model / preprocessing / membership diagnostics; no core association inclusion",
+      "restriction": "Original source/fixedZIP rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/gmm_membership_schema.json",
+      "sha256": "b69bd9a8a873e2e08c60cb1ec0964bab1823cfd52ce65ce1b56974746d6a01ae",
+      "role": "Complete original fitted model / preprocessing / membership diagnostics; no core association inclusion",
+      "restriction": "Original source/fixedZIP rights retained"
+    },
+    {
+      "path": "finding/assets/taipei_final_cluster_selection_delivery/final_cluster_model_registry.json",
+      "sha256": "f0630dab4cf90dcf961d0a576a7d4de0bd550e7d7f24bb95e48281f606f05432",
+      "role": "Complete original fitted model / preprocessing / membership diagnostics; no core association inclusion",
+      "restriction": "Original source/fixedZIP rights retained"
+    }
+  ],
+  "required_registry_expected": [
+    "data/processed/taipei_feature_registry.json",
+    "finding/assets/taipei_population_road_network_comparison/unit52_variable_registry.json",
+    "finding/assets/taipei_land_use_transportation_facilities_comparison/unit53_variable_registry.json",
+    "finding/assets/taipei_external_profiles_research_findings/variable_registry.json",
+    "finding/assets/taipei_external_comparison_robustness/robustness_case_registry.json",
+    "finding/assets/taipei_clustering_design_reassessment/candidate_feature_registry.json",
+    "finding/assets/taipei_clustering_design_reassessment/candidate_feature_denominator_registry.csv",
+    "finding/assets/taipei_clustering_design_reassessment/common_evaluation_arrays.npz",
+    "finding/assets/taipei_spatial_heterogeneity_analysis/spatial_weights.json"
+  ],
+  "missing_registry_paths": [],
+  "supplementary_accident_fields": "Full standardized source columns retained by reference, no new village-level summaries",
+  "matrix_features": "U57 common_evaluation_arrays.npz retains original signed joint residuals and fitted transformations as historical diagnostics only",
+  "original_substantive_deleted": 0,
+  "new_substantive_added": 0
+}

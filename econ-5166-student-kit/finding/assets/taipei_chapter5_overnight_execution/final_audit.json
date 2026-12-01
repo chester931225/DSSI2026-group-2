@@ -1,0 +1,26 @@
+{
+  "pass": true,
+  "all_three_gates_passed": true,
+  "technical_conditions": 62,
+  "historical_expected": 689,
+  "initial_protected_files": 1056,
+  "protected_now": 1191,
+  "new_sources": 0,
+  "model_fit_calls": 0,
+  "new_png": 33,
+  "reused_png_references": 11,
+  "notebook_count": 3,
+  "notebook_embedded_png_total": 44,
+  "all_artifacts_under_25MiB": true,
+  "human_approval": "Pending",
+  "Findings05_06_approved": false,
+  "Chapter6_execution": false,
+  "Git_write": false,
+  "final_review_STOP": true,
+  "repair_notes": [
+    "Within-district bounds enforce same N>=5 support rule",
+    "Common-support N and defined SMD separated; zero-variance SMD retains NA",
+    "Equal-district mean includes every N-supported district even when SMD is undefined"
+  ],
+  "fit_or_research_repeated": false
+}

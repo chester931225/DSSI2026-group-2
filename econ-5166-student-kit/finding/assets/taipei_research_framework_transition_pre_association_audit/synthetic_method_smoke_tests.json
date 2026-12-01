@@ -1,0 +1,189 @@
+{
+  "seed": 58052,
+  "synthetic_only": true,
+  "real_data_paths_loaded": [],
+  "fit_calls": 10,
+  "fit_call_names": [
+    "synthetic_OLS_HC1",
+    "synthetic_fractional_logit_equal_rows_boundaries",
+    "synthetic_grouped_binomial_success_failure",
+    "synthetic_binomial_freq_weights",
+    "synthetic_binomial_var_weights",
+    "synthetic_Pearson_scale_binomial",
+    "synthetic_Poisson_log_offset_HC1",
+    "synthetic_GLM_NB_fixed_alpha_HC1",
+    "synthetic_discrete_NB2_estimated_alpha_HC1",
+    "synthetic_categorical_MNLogit_simplex"
+  ],
+  "API_calls_not_fits": 4,
+  "tests": [
+    {
+      "test": "synthetic_OLS_HC1",
+      "status": "Pass",
+      "result": {
+        "N": 120,
+        "cov_type": "HC1",
+        "prediction_finite": true
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_fractional_logit_equal_rows_boundaries",
+      "status": "Pass",
+      "result": {
+        "converged": true,
+        "N": 120,
+        "cov_type": "HC1",
+        "prediction_min": 0.39564485506496544,
+        "prediction_max": 0.7144024445948486,
+        "params_count": 3
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_grouped_binomial_success_failure",
+      "status": "Pass",
+      "result": {
+        "converged": true,
+        "N": 120,
+        "cov_type": "HC1",
+        "prediction_min": 0.4122582624628108,
+        "prediction_max": 0.6914712019985605,
+        "params_count": 3
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_binomial_freq_weights",
+      "status": "Pass",
+      "result": {
+        "converged": true,
+        "N": 120,
+        "cov_type": "HC1",
+        "prediction_min": 0.4122582624628108,
+        "prediction_max": 0.6914712019985605,
+        "params_count": 3
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_binomial_var_weights",
+      "status": "Pass",
+      "result": {
+        "converged": true,
+        "N": 120,
+        "cov_type": "HC1",
+        "prediction_min": 0.4122582624628108,
+        "prediction_max": 0.6914712019985605,
+        "params_count": 3
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_Pearson_scale_binomial",
+      "status": "Pass",
+      "result": {
+        "scale": 1.115131128835318,
+        "implementation": "Binomial quasi-score with Pearson scale, not a distinct likelihood or universally interchangeable QuasiBinomial family",
+        "covariance": "Pearson scale only; formal robust and spatial contracts pending"
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_Poisson_log_offset_HC1",
+      "status": "Pass",
+      "result": {
+        "converged": true,
+        "N": 120,
+        "cov_type": "HC1",
+        "prediction_min": 0.4864256807605203,
+        "prediction_max": 7.120180890570815,
+        "params_count": 3
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_GLM_NB_fixed_alpha_HC1",
+      "status": "Pass",
+      "result": {
+        "converged": true,
+        "N": 120,
+        "cov_type": "HC1",
+        "prediction_min": 0.4914934276459393,
+        "prediction_max": 6.81032220120857,
+        "params_count": 3
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_discrete_NB2_estimated_alpha_HC1",
+      "status": "Pass",
+      "result": {
+        "converged": true,
+        "estimated_alpha": 0.42693752763652243,
+        "cov_type": "HC1",
+        "predictions_finite": true
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_categorical_MNLogit_simplex",
+      "status": "Pass",
+      "result": {
+        "input": "one categorical response per artificial observation",
+        "converged": true,
+        "prediction_max_sum_error": 2.220446049250313e-16,
+        "reference_category": "original synthetic category0; K−1 coefficients",
+        "does_not_certify_grouped_counts_or_equal_village_target": true
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_unweighted_fractional_AME",
+      "status": "Pass",
+      "result": {
+        "finite": true,
+        "average": "Unweighted empirical average of synthetic rows",
+        "warning": "get_margeff API support with weights must be checked separately; weighted API may ignore weights, so never infer weighted AME from this test"
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_district_cluster_covariance_API",
+      "status": "Pass",
+      "result": {
+        "shape": [
+          3,
+          3
+        ],
+        "finite": true,
+        "clusters": 12,
+        "limitation": "API success does not solve finite12-cluster inference; no actual district inference computed"
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_Poisson_Pearson_dispersion",
+      "status": "Pass",
+      "result": {
+        "Pearson_over_df": 1.1114688763051759,
+        "meaning": "diagnostic API only; not a data-driven research family choice"
+      },
+      "warnings": []
+    },
+    {
+      "test": "synthetic_Moran_input_format",
+      "status": "Pass",
+      "result": {
+        "I": 0.0,
+        "permutations": 0,
+        "synthetic_nodes": 4,
+        "no_research_residuals": true
+      },
+      "warnings": []
+    }
+  ],
+  "actual_research_fits": 0,
+  "clustering_refits": 0,
+  "not_method_approval": true
+}

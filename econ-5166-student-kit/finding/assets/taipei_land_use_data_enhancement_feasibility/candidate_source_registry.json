@@ -1,0 +1,62 @@
+{
+  "taipei_planning": {
+    "title": "臺北市都市計畫主要及細部計畫",
+    "publisher": "臺北市都市發展局",
+    "url": "https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda",
+    "reference_date": "2025-01內容說明；資源2026-04-09，法定生效日未證實",
+    "coverage": "全市主計畫3840面；原細計15518面",
+    "format": "SHP無PRJ",
+    "cost": "免費",
+    "license": "政府資料開放授權條款1.0",
+    "research_use": "允許附來源；Grade B測量限制保留",
+    "redistribution": "OGL1允許條件使用；本次原檔只存ignored temp",
+    "access": "既有Unit1.4證據包重用，非新取得",
+    "actual_pilot": "主計畫全市簡單覆蓋；最多36里語義試驗",
+    "time_compatibility": "非兩年歷史重建"
+  },
+  "national_park": {
+    "title": "陽明山國家公園第4次通盤檢討範圍及分區",
+    "publisher": "內政部國家公園署／陽明山國家公園管理處",
+    "url": "https://data.gov.tw/dataset/174421",
+    "reference_date": "2022-02-16核定／2022-04-08公告；XML2022-10-14",
+    "coverage": "完整公園範圍1面及27分區；與臺北固定界實際相交",
+    "format": "ZIP內RAR內SHP，XML明列3826",
+    "cost": "免費",
+    "license": "政府資料開放授權條款1.0，官方目錄連結TGOS",
+    "research_use": "本地研究具官方開放依據",
+    "redistribution": "本次不將原始圖資加入正式交付",
+    "access": "2026-12-01臺北時間實際取得",
+    "actual_pilot": "一次全市範圍覆蓋與分區語義診斷",
+    "time_compatibility": "第4次通盤檢討，非2024/25逐年觀測；另法定制度"
+  },
+  "cadastral": {
+    "title": "臺北市土地使用分區地號資料",
+    "publisher": "臺北市都市發展局",
+    "url": "https://data.gov.tw/dataset/145623",
+    "reference_date": "metadata2026-10-13；半年更新，個別生效時間不明",
+    "coverage": "地段地號屬性；未取得相容同期全市地籍面",
+    "format": "CSV地號，非面幾何",
+    "cost": "屬性免費；同期地籍圖取得條件未驗證",
+    "license": "屬性OGL1；地籍幾何另議",
+    "research_use": "不能以CSV直接計里內面積",
+    "redistribution": "地籍圖未取得，不推定授權",
+    "access": "metadata only",
+    "actual_pilot": "Not executed；缺同期面與key/多分區規則",
+    "time_compatibility": "地籍異動及時點配對未解"
+  },
+  "actual_land_use": {
+    "title": "國土利用現況調查成果數值資料／WFS",
+    "publisher": "內政部國土測繪中心",
+    "url": "https://www.nlsc.gov.tw/cp.aspx?n=16732",
+    "reference_date": "114年度第2批2026-01-13公告；臺北僅部分地區，2026-02-06供應",
+    "coverage": "全國產品；456里調查年與面圖涵蓋未逐片核驗",
+    "format": "詳細SHP／需申請WFS；開放CSV僅統計",
+    "cost": "免費圖台/WMS不等於免費向量；學術短期服務需申請；SHP首次非加值每幅150元（總幅數/最終報價待確認）",
+    "license": "WFS/API申請條件及成果再散布限制須逐項確認；不套用一般網站OGL到受管制向量",
+    "research_use": "學術短期申請管道存在，尚未獲核准",
+    "redistribution": "未確認，原圖不得加入公開Git",
+    "access": "Blocked：未授權申請/購買；無可直接取得之本研究向量",
+    "actual_pilot": "Not executed，並非GIS Pass",
+    "time_compatibility": "都市約2年更新、森林約5年；每面影像/調查/製作年待檔案確認"
+  }
+}

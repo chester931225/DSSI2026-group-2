@@ -1,0 +1,11 @@
+{
+  "status": "Conditional, actual vector unavailable",
+  "formula": "H=-sum(p_j ln p_j)/ln J; 0ln0=0; fixed J=9 officiallevel1classes01..09;J>1",
+  "full_village_contract": "mutuallyexclusive exhaustivecategoryareas/fixedA; identifiedsum=A withingeometrytolerance; unknown/missingcoverage -> fullH NA, no renormalization",
+  "built_environment_alternative": "separate predeclared subset and own denominator/J; conditional built-mix differentestimand; do not use entireforestasurbanpark",
+  "classification_granularity": "Keepfixedlevelacrossvillages/year; noJ=observedpresentclasscount",
+  "temporal": "Require observedyearcoverage; mixeddate fieldflagretained",
+  "entropy_zero": "oneclass ->0",
+  "entropy_one": "all9equal ->1",
+  "cannot_infer": "activitymix byfloorarea, daytimepopulation, trafficexposure orcausality"
+}

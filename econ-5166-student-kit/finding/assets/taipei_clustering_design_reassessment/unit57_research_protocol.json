@@ -1,0 +1,115 @@
+{
+  "phase": 1,
+  "frozen_before_accident_audit": true,
+  "research_question": "Conceptually coherent typologies: interpretability vs information/separation/stability; no assumption of improvement",
+  "families": {
+    "T5": 5,
+    "T24": 24,
+    "C4": 4,
+    "TC20": 20
+  },
+  "K": [
+    2,
+    3,
+    4
+  ],
+  "primary_alpha": 10,
+  "raw_alternative_alpha": 0,
+  "prior": "training-village equal mean composition only",
+  "transform": "sqrt composition; no cellwise Scaler; Euclidean distance=sqrt(2)*Hellinger",
+  "T5_hour_sets": [
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      19,
+      20,
+      21
+    ],
+    [
+      22,
+      23,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "collision_contract": "13 rear;16 side;1-9 pedestrian proxy;other known valid codes; unknown not Other",
+  "sample": "Saved S0 unique first-party record IDs; original R20 include; 456 fixed villages; no GIS rematch",
+  "fit_budget": {
+    "main": 12,
+    "alpha0": 12,
+    "subsample30": 360,
+    "2024_train": 12,
+    "total": 396,
+    "n_init_per_fit": 20
+  },
+  "K1": "analytic mean, no fitting",
+  "bootstrap20": "within-village empirical records with replacement; equivalent joint categorical resampling; fixed centers/pi, no fit",
+  "annual": "2024 training and pi only;2025 prediction no fit",
+  "subsample30": "80% without replacement; seed57001..57030; pi from sample only; positive-overlap alignment; preserve unmatched",
+  "lowN": [
+    10,
+    20
+  ],
+  "evaluation_spaces": [
+    "Original frozen standardized A8",
+    "sqrt raw T5",
+    "sqrt raw C4",
+    "sqrt raw TC20",
+    "original intersection ratio",
+    "raw joint minus product margins"
+  ],
+  "common_sample": "intersection positive family denominators and finite frozen A8/location; same IDs/scales for every model; report native separately",
+  "evaluation_alpha10_supplement": true,
+  "shortlist": "One per family; a second only if unresolved trade-off, no external selection. Primary recommendation minimizes K among technically valid models with min cluster>=max(10,2%N), native Silhouette within .02 of family best and subsample medianARI within .05 of family best; if none jointly qualifies, retain explicit Pareto candidates max2. Describe profiles/heterogeneity before any external comparison. Numerical windows are transparent exploratory screening, not human approval.",
+  "representative_cases": "closest own centroid and smallest absolute distance margin per cluster, ties village_id; provisional labels only",
+  "external": "shortlist only; 5 coreB+4burden; no B2/B3full/Chapter6 relation; all group pairs ddof1 pooledSMD, common20 bins ECDF",
+  "weights_priority": {
+    "concept": 0.25,
+    "interpretability": 0.25,
+    "stability": 0.2,
+    "information": 0.15,
+    "separation": 0.1,
+    "external": 0.05
+  },
+  "no_weighted_total_score": true,
+  "rubric": [
+    "Strong",
+    "Moderate",
+    "Limited",
+    "Not assessable"
+  ],
+  "noncompensatory": "verifiable concept/denominators, interpretable full profiles, reliable enough for claim, no causal labels, explicit losses, allresults saved, preserve originals",
+  "forbidden": [
+    "refit original models",
+    "new feature family",
+    "K5+",
+    "external clustering",
+    "external tuning",
+    "independence test/pvalues/CI",
+    "Chapter6",
+    "fullChapter5rerun",
+    "newdata/GIS",
+    "Gitwrite"
+  ]
+}

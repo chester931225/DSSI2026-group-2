@@ -1,0 +1,71 @@
+{
+  "families": {
+    "T5": 5,
+    "T24": 24,
+    "C4": 4,
+    "TC20": 20
+  },
+  "T5_hours": [
+    [
+      6,
+      7,
+      8
+    ],
+    [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    [
+      17,
+      18
+    ],
+    [
+      19,
+      20,
+      21
+    ],
+    [
+      22,
+      23,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  ],
+  "collision_codes": {
+    "rear": [
+      13
+    ],
+    "side": [
+      16
+    ],
+    "pedestrian_proxy": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "other": "known valid not previous; never missing/unknown"
+  },
+  "joint_common_denominator": true,
+  "prepared_file": "data/processed/unit57_village_feature_counts.csv",
+  "prepared_sha256": "f6d03c19cd1379e81eb6365d003c50fa5ec875c44d251137b5a727480e6b538a",
+  "events_file": "data/temp/unit57/unit57_accident_events.csv.gz",
+  "events_sha256": "800decc5ac7bbc7be46c493328a92fce93c5c55ab2e65f64041bbaa4b9480dd8",
+  "statistical_fit": false,
+  "events_distribution": "local ignored dependency only; not public delivery"
+}

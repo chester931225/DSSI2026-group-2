@@ -1,0 +1,180 @@
+{
+  "figures": [
+    {
+      "path": "finding/assets/taipei_external_profiles_research_findings/01-evidence-hierarchy.png",
+      "title": "五層證據分開呈現，不合成分數或宣稱四次獨立驗證",
+      "sha256": "ef85d95cce47cd7aecc7b3b2d7d09cfe1de31c9f46e6fd4458ca9ce2157cce0d",
+      "source": "integration_source_provenance.json; all76 comparisons",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_profiles_research_findings/02-original-A8-profiles.png",
+      "title": "原事故命名、raw／平滑／事故分母加權輪廓完整保留",
+      "sha256": "cdb55b706aeb39983eb1dddd4fdb7eb9e9402d9d1930f4c0a3640a03c930fabc",
+      "source": "final_cluster_profiles.json; integrated_cluster_research_cards.json",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_profiles_research_findings/03-nineteen-profiles.png",
+      "title": "19項分層輪廓：數值可並列，來源品質與研究意義不可等同",
+      "sha256": "c6bc4e81cdcdfb2eee25adcf7284f1a1e2a125093dbb176aee8e93aab5447bfa",
+      "source": "integrated_nineteen_variable_matrix.csv;unit56_analytical_dataset.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_profiles_research_findings/04-all-seventy-six-SMD.png",
+      "title": "完整76比較：弱差、反向與兩種分類目的均保留",
+      "sha256": "4b280e98498d91e2759facbcd2d491ba6b9e5d233bf29ba8e4fdec1eb93a7ae3",
+      "source": "all_seventy_six_comparisons.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_external_profiles_research_findings/05-fixed-cases-nineteen.png",
+      "title": "個別里可不符合群平均；保留原A8、距離、margin及全部19外部值",
+      "sha256": "a1b796c9ca0e4ff2844c486bed551507bd9eaa708b044679b47557fd40c8f5ca",
+      "source": "integrated_representative_village_cases.json",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_final_cluster_selection_delivery/04-proposed-pooled-cluster-maps.png",
+      "title": "原M03／M04 pooled地理分布；原名稱沿後續核准保持",
+      "sha256": "ed4ed17dba2e655e6b549c6515f1fad56bf71b5bb4235f1f7ac95747913d5da2",
+      "source": "final_pooled_cluster_assignments.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "群組地理組成",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/06-aggregate-and-share.png",
+      "title": "四C：群總量與等里目標不同",
+      "sha256": "d0b0c91f4551294c38d77d377f2d97e434e208e73871f313a743e6055f427201",
+      "source": "group_aggregates.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "觀測負擔聚合",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/08-four-burden-maps.png",
+      "title": "四項觀測負擔地圖；非風險",
+      "sha256": "db5242670759b74b10478ea4a399782021d021a3823a0a3ffd378acd971129e0",
+      "source": "unit54_analytical_dataset.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "四C空間分布",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/05-all-twelve-LODO.png",
+      "title": "十二區逐區排除的完整證據",
+      "sha256": "364c333de5e1b0179125b18dc6ebd6c40014228067f5ba405d23f93521ef9dea",
+      "source": "sensitivity_effect_sizes.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "地理組成敏感度",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/07-within-district.png",
+      "title": "區內共同支持與不同方向；零變異SMD另列",
+      "sha256": "0a45dbfee535b3048ea3207a40a3134c7dbaa916cff7aad657cc9bae4e8339b1",
+      "source": "within_district_summary.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "區內異質",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_land_use_transportation_facilities_comparison/05-pair-identification-bounds.png",
+      "title": "原20分區差異界限全含0；非CI",
+      "sha256": "07ec419ee0b7cf2d1d4c7d82cdabb5184d9cdc3be36c495f688503cbb349fada",
+      "source": "zoning_pairwise_identification_bounds.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "分區辨識限制",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_land_use_data_enhancement_feasibility/03-uncertainty-attribution.png",
+      "title": "原Q互斥來源；5.3A原B2未修改",
+      "sha256": "8cc4f9b6ea7f30f5189855c1ff0f78878bf7aeb8e415aef0c3409da88d2e6cd2",
+      "source": "unknown_area_attribution.json",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "土地改善決策",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_gmm_probabilistic_clustering/20-integrated-GMM-evidence.png",
+      "title": "GMM OptionC診斷，不能當主模型或外部比較",
+      "sha256": "a2d9fb706be6b4143902826b9ea88a6ae1b6010afb473929a4859974a3894dee",
+      "source": "gmm_model_recommendation.json",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "分類不確定性",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_cross_year_temporal_stability/13-annual-map-B-M04-K2.png",
+      "title": "僅RouteB B-M04固定2024→2025；不代表Pooled M03年度驗證",
+      "sha256": "604928602eca37d1c5f7d0c604db0d14569a1ee120c961d848e29b824acea20f",
+      "source": "final_temporal_cluster_assignments.csv.gz",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "既有年度範圍",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_land_use_transportation_facilities_comparison/12-M04-comparison.png",
+      "title": "M04路口導向與M03目的不同，原主模型不替換",
+      "sha256": "19e64144346e4ab6fd1b865a429c0259d7f79e44773ccf485dac99ac2390c82d",
+      "source": "comparison_model_pairwise_effect_sizes.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "對照模型定位",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    },
+    {
+      "path": "finding/assets/taipei_external_comparison_robustness/14-spatial-weights.png",
+      "title": "三個原權重的描述I，沒有空間推論",
+      "sha256": "cd4f00795a6830003f5b7fe3107ba5830d5893c1658c128dbd6be826fa32acf6",
+      "source": "spatial_weight_diagnostics.csv",
+      "actual_research_data": true,
+      "newly_rendered": false,
+      "reused_existing_verified": true,
+      "purpose": "空間相依限制",
+      "layout_changed": false,
+      "scope_caption_added_in_notebook": true
+    }
+  ],
+  "count": 16,
+  "new_figures": 5,
+  "reused_figures": 11,
+  "reuse_policy": "Original path/hash and numeric source/purpose preserved; no redundant redraw; source scope captions explicit"
+}

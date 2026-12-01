@@ -1,0 +1,97 @@
+{
+  "population_density": {
+    "variable": "population_density",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.39623319381781563,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  "elderly_ratio": {
+    "variable": "elderly_ratio",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.5098731424342442,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  "children_ratio": {
+    "variable": "children_ratio",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.5746722248551062,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  "osm_road_density": {
+    "variable": "osm_road_density",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.5775359811604186,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  "osm_major_road_ratio": {
+    "variable": "osm_major_road_ratio",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.3549866272324981,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  }
+}

@@ -1,0 +1,192 @@
+[
+  {
+    "variable": "residential_observed_share",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.3692723036484169,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "commercial_observed_share",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.5038039455044406,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "industrial_observed_share",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.27203999412720664,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "educational_observed_share",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.04935611623028406,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "park_green_observed_share",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.19891287647720124,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "observed_signal_location_density",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.25196970302158417,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "crosswalk_area_ratio",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.5136532711861003,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "median_annotated_road_width",
+    "eligible_n": 453,
+    "spatial_n": 450,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1209,
+    "directed_links": 2418,
+    "weight_sum": 450,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.09158969220463864,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "mrt_entrance_buffer_500m_ratio",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.6003965318017547,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  },
+  {
+    "variable": "mrt_entrance_density",
+    "eligible_n": 456,
+    "spatial_n": 453,
+    "isolates": [
+      "6300300008",
+      "6301100034",
+      "6301100037"
+    ],
+    "undirected_edges": 1221,
+    "directed_links": 2442,
+    "weight_sum": 453,
+    "weight_standardization": "row-standardized on active valid induced Queen; isolates excluded only from statistic",
+    "I": 0.2350609602176698,
+    "reason": null,
+    "permutations": 0,
+    "p_value": null,
+    "limitation": "Descriptive raw-scale autocorrelation; not significant clustering, causation, or removal from analysis sample."
+  }
+]

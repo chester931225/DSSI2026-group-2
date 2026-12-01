@@ -1,0 +1,39 @@
+{
+  "version": "1.0-5.3",
+  "unit": "5.3",
+  "parent_protocol": "finding/assets/taipei_population_road_network_comparison/chapter5_external_comparison_protocol_approved_v1_0.json",
+  "parent_sha256": "d8e38b240ca3316179a535fd5827e7c836da171c92b2da79e12dc131d44d0041",
+  "models": {
+    "A-M03-K3": "7939b174034c488e651596a772f1a0fa811b8482543f0846403536cfb2a55a3d",
+    "A-M04-K2": "afd07b8b11be16ff61bed3b99cba8684946f83b80ee232e6b6bece38be5b5ed8"
+  },
+  "variables": [
+    "residential_observed_share",
+    "commercial_observed_share",
+    "industrial_observed_share",
+    "educational_observed_share",
+    "park_green_observed_share",
+    "observed_signal_location_density",
+    "crosswalk_area_ratio",
+    "median_annotated_road_width",
+    "mrt_entrance_buffer_500m_ratio",
+    "mrt_entrance_density"
+  ],
+  "sample": "S0 Pooled complete456 skeleton, variable-specific finite valid denominator; width positive sample_count; no global deletion/imputation",
+  "summary": "equal village; SD ddof1; linear quantile; full primary30 and comparison10; high1-low0 comparison; same SMD and overlap as parent",
+  "bins": "20 common city minmax equal-width; constant -> histogram mass single bin and overlap1 if both nonempty; empty -> NA with reason",
+  "zoning": "Observed identified area/full fixed area; five not normalized. Observed zero is not confirmed absence. No new coverage exclusion. Existing coverage50/70/80/90/95/99 are diagnostic only.",
+  "bounds": "Reuse saved L/U/width, verify L=I/A,U=min(1,L+Q/A); same joint valid L/U set for group means and observed-on-common mean. Pair interval meanL_g-meanU_h to meanU_g-meanL_h. Conditional identification, not CI/sharp/actual land use; no midpoint or bound SMD.",
+  "fractions": "Core zoning and bounds strictly0..1; existing quality/geometry ratio micro-excess allowed only with original roundoff flag and <=0.1m2 excess, retain exact raw values; no clipping.",
+  "spatial": "Original Queen; variable valid induced graph; active-node mean,row standardize; isolates kept in full dataset, excluded only from statistic; no permutations",
+  "allowed_quality": "coverage, uncertain union and pre-existing bounds/numerators/denominators/source-quality; never become main extra research variables",
+  "integration": "Read saved Unit5.2 core five results unchanged; no reestimate or recluster15 features",
+  "GMM_external": false,
+  "DatasetC_values": false,
+  "fit": false,
+  "iid_inference": false,
+  "full_unit55": false,
+  "Finding05_approved": false,
+  "unit54_authorized": false,
+  "frozen_before_external_values": true
+}

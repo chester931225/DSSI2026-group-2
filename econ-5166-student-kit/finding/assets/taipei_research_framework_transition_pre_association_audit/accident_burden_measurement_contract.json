@@ -1,0 +1,37 @@
+{
+  "counts": [
+    {
+      "measurement": "observed_accident_count",
+      "2024": 21920.0,
+      "2025": 22292.0,
+      "Pooled": 44212.0,
+      "max_per_village_sum_error": 0.0,
+      "validation": "Pass"
+    },
+    {
+      "measurement": "injuries_observed_sum",
+      "2024": 29153.0,
+      "2025": 29510.0,
+      "Pooled": 58663.0,
+      "max_per_village_sum_error": 0.0,
+      "validation": "Pass"
+    },
+    {
+      "measurement": "injuries_valid_accident_count",
+      "2024": 21920.0,
+      "2025": 22291.0,
+      "Pooled": 44211.0,
+      "max_per_village_sum_error": 0.0,
+      "validation": "Pass"
+    }
+  ],
+  "J": "Known valid injury partial sum; not distinct injured people",
+  "valid_N": "44211, one missing injury among44212; not total accidents",
+  "mean": "J/N_valid, not J/N_all",
+  "density": "N/(t × original fixed area), t=1 annual/2 pooled; aggregate and equal-village differ",
+  "deaths": "Original source and2–30d scopes separate, never add; not normalized severity",
+  "historical_density": "Original historical area-time separate; applicability flags retained",
+  "R20": "Original include all; alternate removes explicitly True only, Unknown retained",
+  "area": "EPSG3826 frozen original geometry area, not source AREA; no repair/GIS",
+  "actual_research_fits": 0
+}

@@ -1,0 +1,145 @@
+{
+  "clusters": [
+    {
+      "original_cluster": 0,
+      "name": "側撞偏高、深夜偏低型",
+      "raw_feature_means": {
+        "morning_peak_ratio": 0.17094635161442437,
+        "evening_peak_ratio": 0.1601373671971362,
+        "late_night_ratio": 0.061603760195097126,
+        "weekend_ratio": 0.19759845139583943,
+        "intersection_ratio": 0.6528880703863077,
+        "rear_end_ratio": 0.1142585392080979,
+        "side_collision_ratio": 0.26274020031856976,
+        "pedestrian_collision_ratio": 0.09343394552368511
+      },
+      "raw_feature_medians": {
+        "morning_peak_ratio": 0.16216216216216217,
+        "evening_peak_ratio": 0.15853658536585366,
+        "late_night_ratio": 0.06172839506172839,
+        "weekend_ratio": 0.2,
+        "intersection_ratio": 0.6666666666666666,
+        "rear_end_ratio": 0.11940298507462686,
+        "side_collision_ratio": 0.26256983240223464,
+        "pedestrian_collision_ratio": 0.08641975308641975
+      },
+      "fraction_side_above_city": 0.8322981366459627,
+      "fraction_late_below_city": 0.8074534161490683,
+      "fraction_joint_side_high_late_low": 0.6708074534161491,
+      "joint_N": 15565,
+      "P_side_and_late": 0.017475104400899454,
+      "P_side_given_late": 0.26153846153846155,
+      "P_late_given_side": 0.06663400293973543,
+      "independence_reference_side_and_late": 0.017522985018010438,
+      "supported": "邊際比例共同輪廓與實際條件比例可描述；須分開比較",
+      "unsupported": "同一群平均高低不證明側撞集中非深夜的共同機制，也非行為目的／因果"
+    },
+    {
+      "original_cluster": 1,
+      "name": "追撞偏高、路口比例偏低型",
+      "raw_feature_means": {
+        "morning_peak_ratio": 0.14149558936713053,
+        "evening_peak_ratio": 0.14739599012197294,
+        "late_night_ratio": 0.10063957379186965,
+        "weekend_ratio": 0.21811137794747087,
+        "intersection_ratio": 0.5390413862878194,
+        "rear_end_ratio": 0.18949061694558506,
+        "side_collision_ratio": 0.14845412639780142,
+        "pedestrian_collision_ratio": 0.06806117202217712
+      },
+      "raw_feature_medians": {
+        "morning_peak_ratio": 0.14415584415584415,
+        "evening_peak_ratio": 0.14799749687108887,
+        "late_night_ratio": 0.09788162657015116,
+        "weekend_ratio": 0.2154372252076209,
+        "intersection_ratio": 0.5594117647058824,
+        "rear_end_ratio": 0.1821953979630328,
+        "side_collision_ratio": 0.15108695652173915,
+        "pedestrian_collision_ratio": 0.06560501721593703
+      },
+      "fraction_side_above_city": 0.2196969696969697,
+      "fraction_late_below_city": 0.4015151515151515,
+      "fraction_joint_side_high_late_low": 0.07575757575757576,
+      "joint_N": 16950,
+      "P_side_and_late": 0.016814159292035398,
+      "P_side_given_late": 0.16351118760757316,
+      "P_late_given_side": 0.10367406329574391,
+      "independence_reference_side_and_late": 0.01667756806849923,
+      "supported": "邊際比例共同輪廓與實際條件比例可描述；須分開比較",
+      "unsupported": "同一群平均高低不證明側撞集中非深夜的共同機制，也非行為目的／因果"
+    },
+    {
+      "original_cluster": 2,
+      "name": "追撞偏低、週末偏高型",
+      "raw_feature_means": {
+        "morning_peak_ratio": 0.13464562063271482,
+        "evening_peak_ratio": 0.12288319980451101,
+        "late_night_ratio": 0.1083362492270803,
+        "weekend_ratio": 0.25981110607230146,
+        "intersection_ratio": 0.6287901689572195,
+        "rear_end_ratio": 0.08458991881630083,
+        "side_collision_ratio": 0.15559813144581278,
+        "pedestrian_collision_ratio": 0.13487193810816503
+      },
+      "raw_feature_medians": {
+        "morning_peak_ratio": 0.13114754098360656,
+        "evening_peak_ratio": 0.12258064516129032,
+        "late_night_ratio": 0.09836065573770492,
+        "weekend_ratio": 0.25833333333333336,
+        "intersection_ratio": 0.6428571428571429,
+        "rear_end_ratio": 0.08928571428571429,
+        "side_collision_ratio": 0.14705882352941177,
+        "pedestrian_collision_ratio": 0.125
+      },
+      "fraction_side_above_city": 0.26993865030674846,
+      "fraction_late_below_city": 0.39263803680981596,
+      "fraction_joint_side_high_late_low": 0.09815950920245399,
+      "joint_N": 11682,
+      "P_side_and_late": 0.017890772128060263,
+      "P_side_given_late": 0.15714285714285714,
+      "P_late_given_side": 0.10994213571804314,
+      "independence_reference_side_and_late": 0.01852675481378484,
+      "supported": "邊際比例共同輪廓與實際條件比例可描述；須分開比較",
+      "unsupported": "同一群平均高低不證明側撞集中非深夜的共同機制，也非行為目的／因果"
+    }
+  ],
+  "original_feature_correlations": {
+    "side_late_Pearson": -0.20984170351304246,
+    "side_late_Spearman": -0.20028756324219368
+  },
+  "city_joint_P": [
+    [
+      0.02789782111908048,
+      0.03303391632916261,
+      0.011290359074145304,
+      0.09532321198271376
+    ],
+    [
+      0.06416725117089395,
+      0.09568522750412924,
+      0.03595266647057493,
+      0.26680543928320927
+    ],
+    [
+      0.022218702626875128,
+      0.028146706790053624,
+      0.015770301151661878,
+      0.08450799828042627
+    ],
+    [
+      0.0180555241305971,
+      0.02337262710138697,
+      0.015544041450777202,
+      0.06916759056044527
+    ],
+    [
+      0.012082268027241667,
+      0.017331493087766138,
+      0.01049845012104894,
+      0.05314840373781026
+    ]
+  ],
+  "city_P_side_given_late": 0.1862387551665451,
+  "city_P_late_given_side": 0.08772331653687586,
+  "no_independence_or_mechanism_test": true
+}

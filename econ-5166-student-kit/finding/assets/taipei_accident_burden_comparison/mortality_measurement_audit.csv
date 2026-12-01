@@ -1,0 +1,13 @@
+measure,model,cluster,villages,valid_sum,missing_accidents,observed_sum,zero_villages,missing_villages,positive_villages,window
+fatalities_source_observed_sum,city,,456,44200,12,124,362,0,94,source field time window unconfirmed
+fatalities_source_observed_sum,primary,0,161,15568,6,40,132,0,29,source field time window unconfirmed
+fatalities_source_observed_sum,primary,1,132,16950,3,48,96,0,36,source field time window unconfirmed
+fatalities_source_observed_sum,primary,2,163,11682,3,36,134,0,29,source field time window unconfirmed
+fatalities_source_observed_sum,comparison,0,177,19187,4,60,134,0,43,source field time window unconfirmed
+fatalities_source_observed_sum,comparison,1,279,25013,8,64,228,0,51,source field time window unconfirmed
+fatalities_2_30d_observed_sum,city,,456,44197,15,7,449,0,7,2-30 days reported source field; do not add to source fatalities
+fatalities_2_30d_observed_sum,primary,0,161,15565,9,3,158,0,3,2-30 days reported source field; do not add to source fatalities
+fatalities_2_30d_observed_sum,primary,1,132,16950,3,3,129,0,3,2-30 days reported source field; do not add to source fatalities
+fatalities_2_30d_observed_sum,primary,2,163,11682,3,1,162,0,1,2-30 days reported source field; do not add to source fatalities
+fatalities_2_30d_observed_sum,comparison,0,177,19186,5,3,174,0,3,2-30 days reported source field; do not add to source fatalities
+fatalities_2_30d_observed_sum,comparison,1,279,25011,10,4,275,0,4,2-30 days reported source field; do not add to source fatalities

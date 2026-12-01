@@ -1,0 +1,35 @@
+{
+  "stage": "01_preflight",
+  "completed_tasks": "01_preflight",
+  "remaining_tasks": [
+    "historical freeze",
+    "framework",
+    "data audits",
+    "methods",
+    "verification",
+    "handoff"
+  ],
+  "fixed_input_SHA": {
+    "data/processed/taipei_final_analytical_annual.csv": "b2a6e14d945555b1fa3c4f01d7eadbe38cda4b537cd4327fb16e368fa29d74e6",
+    "data/processed/taipei_final_analytical_pooled.csv": "ce31390a3af8d941e93b0f150f377f01772b7d748aa75756ef66c8d55a4022e2",
+    "data/processed/taipei_final_analytical_annual_schema.json": "06c3979a676d6124a4fa2db8d7e0cea8129ccec1211947d15750408ee952d8ca",
+    "data/processed/taipei_final_analytical_pooled_schema.json": "471c04ca171adc5d49e2a2647460b9d3e896acb1a5088ccccb86bfe5ea95227e",
+    "data/processed/taipei_feature_registry.json": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c",
+    "finding/assets/taipei_clustering_design_reassessment/delivery_manifest.json": "95550b9290a49242ce1491697b9de320bc157e85675ba8cb0322ac419bf2efa2"
+  },
+  "completed_artifact_SHA": {
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/execution_readiness.json": "c269f8ee10ad4cb51af25801f41e49aeefce6d7ddc59a71d9a5bdaa90020b38d",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/protected_artifact_registry.json": "cf049e6537a7d5caea0d730a93b18ec13ebb88edef34be5dc3daf872088ab0ee",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_final_student_review.json": "7863baec8b61383074a2c6ec11352b78dfba1ea8294ebe7db0116c191d494f1a",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_research_protocol.json": "e20916078fcb592049b6a31a277edfc4338909baaa8b2d711840cd5ff67efbaa",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_student_approval.json": "54c32e2ffa7099b5043e98f54bce89b9f7f3a78c0662f9bfc0499fb146ce94dd",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/workspace_preflight.json": "4e214429c88cb4ef6c5d812c45c5fcdaf8474753975125974528fa562604eed3"
+  },
+  "original_clustering_refits": 0,
+  "actual_research_model_fits": 0,
+  "synthetic_api_fit_calls": 0,
+  "blocking_issues": [],
+  "next_allowed_task": "historical freeze",
+  "recovery": "Verify hashes; do not repeat completed successful work",
+  "time": "2026-12-01T11:41:08.932553"
+}

@@ -1,0 +1,165 @@
+{
+  "methods": [
+    {
+      "method": "OLS",
+      "required_inputs": "raw continuous response; X; sample",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "statsmodels OLS / HC1 artificial test",
+      "status": "Available with limitations",
+      "inference_limitation": "Bounded fitted values not guaranteed; HC1 not spatial robust",
+      "pending_decision": "baseline role/sample/functional form",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Fractional Logit",
+      "required_inputs": "raw T/N with N>0, including0/1; equal village rows",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "GLM Binomial logit, artificial boundary / HC1 / AME tests",
+      "status": "Available with limitations",
+      "inference_limitation": "Quasi-mean estimating equations, not Bernoulli event independence; HC1 not spatial; AME average must match target",
+      "pending_decision": "equal-village vs denominator weighting; district FE; finite/spatial inference",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Grouped Binomial",
+      "required_inputs": "[T,N−T], integer0≤T≤N; N>0",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "GLM two-column artificial test",
+      "status": "Available with limitations",
+      "inference_limitation": "Trials weight the score; not equal-village fractional objective; overdispersion/dependence",
+      "pending_decision": "trial likelihood/working mean; robust variance; effective denominators",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Quasi-Binomial",
+      "required_inputs": "T/N,N; variance/scale contract",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "Binomial GLM Pearson scale API; no distinct family selection",
+      "status": "Available with limitations",
+      "inference_limitation": "Scale estimate is not a separate true likelihood; HC/spatial/finite-sample implications require validation",
+      "pending_decision": "dispersion treatment and compatible weights",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "T5/C4 categorical Multinomial Logit",
+      "required_inputs": "mutually exclusive full categories; reference; count and own common N",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "MNLogit categorical artificial prediction simplex passed",
+      "status": "Requires further validation",
+      "inference_limitation": "API for categorical observations does not establish grouped count matrix or equal-village composition objective",
+      "pending_decision": "grouped likelihood / village weighting / inference / zero-count cases",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Grouped multinomial / equal-village composition",
+      "required_inputs": "K counts summing own N, common X, K−1 parameters",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "No validated production grouped likelihood / village-equal weighted implementation in this unit",
+      "status": "Requires further validation",
+      "inference_limitation": "Event-expanded categorical likelihood targets trial-weighted objective; cannot infer village-equal estimator support",
+      "pending_decision": "Select/validate implementation in6.1; do not expand real events now",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Poisson / PPML",
+      "required_inputs": "nonnegative observed N or J; positive compatible exposure",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "GLM Poisson, log-offset / HC1 artificial tests",
+      "status": "Available with limitations",
+      "inference_limitation": "PPML robust mean conditions differ from Poisson full distribution; overdispersion diagnostic not an automatic switch; non-traffic offset",
+      "pending_decision": "outcome count scope; offset; sandwich/spatial inference",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Negative Binomial GLM fixed alpha",
+      "required_inputs": "nonnegative count, X, optional offset; alpha fixed",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "GLM NB alpha1 artificial test",
+      "status": "Available with limitations",
+      "inference_limitation": "Fixed alpha is assumed, not estimated by this implementation",
+      "pending_decision": "whether justified alpha and estimand / inference",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Negative Binomial NB2 estimated alpha",
+      "required_inputs": "nonnegative count, X, optional offset",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "discrete NB2 estimated-alpha artificial test",
+      "status": "Available with limitations",
+      "inference_limitation": "Distinct likelihood/dispersion estimator; convergence alone not adequacy",
+      "pending_decision": "distribution; alpha; dependence; marginal predictions",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Area / valid accident / time offset",
+      "required_inputs": "positive A×t / Nvalid / t matched numerator",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "GLM offset API artificial; actual domains audited separately",
+      "status": "Available with limitations",
+      "inference_limitation": "log0 undefined; coefficient fixed1 is substantive; area is not traffic exposure",
+      "pending_decision": "offset meaning; zero denominator exclusions matched-sample comparisons",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Residual Moran I",
+      "required_inputs": "model-compatible residuals + original order / weights",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "esda/libpysal available",
+      "status": "Requires further validation",
+      "inference_limitation": "No model residuals yet; finite/spatial inference undecided",
+      "pending_decision": "residual type / original W / zero isolates handling",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "Spatial HAC / Conley",
+      "required_inputs": "model scores, bread, projected distances, kernel/cutoff",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "No validated compatible estimator under current approved scope",
+      "status": "Requires further validation",
+      "inference_limitation": "Generic HAC or spatial regression API insufficient; no threshold chosen",
+      "pending_decision": "implementation validation; estimand and bandwidth",
+      "research_approved": false,
+      "actual_research_fits": 0
+    },
+    {
+      "method": "District clustered covariance / FE / LODO",
+      "required_inputs": "12 district labels; model score and design",
+      "data_available": "Existing numerators / denominators and raw variables; eligibility per outcome",
+      "package_support": "artificial OLS cluster API / fixed categorical design; no true-data fit",
+      "status": "Requires further validation",
+      "inference_limitation": "Only12 clusters; FE does not remove all within-district spatial dependence",
+      "pending_decision": "finite-cluster inference and spatial residual strategy",
+      "research_approved": false,
+      "actual_research_fits": 0
+    }
+  ],
+  "smoke_results": {
+    "synthetic_OLS_HC1": "Pass",
+    "synthetic_fractional_logit_equal_rows_boundaries": "Pass",
+    "synthetic_grouped_binomial_success_failure": "Pass",
+    "synthetic_binomial_freq_weights": "Pass",
+    "synthetic_binomial_var_weights": "Pass",
+    "synthetic_Pearson_scale_binomial": "Pass",
+    "synthetic_Poisson_log_offset_HC1": "Pass",
+    "synthetic_GLM_NB_fixed_alpha_HC1": "Pass",
+    "synthetic_discrete_NB2_estimated_alpha_HC1": "Pass",
+    "synthetic_categorical_MNLogit_simplex": "Pass",
+    "synthetic_unweighted_fractional_AME": "Pass",
+    "synthetic_district_cluster_covariance_API": "Pass",
+    "synthetic_Poisson_Pearson_dispersion": "Pass"
+  },
+  "formal_method_selection": false,
+  "weights_equivalence": "freq / var / trial inputs and equal-village scores are not freely interchangeable; AME averaging weights separate",
+  "data_roles_and_inference_contract_pending": true
+}

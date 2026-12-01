@@ -1,0 +1,33 @@
+{
+  "version": "1.0 before materialization",
+  "allowed": [
+    "versioned framework and qualified approvals",
+    "all existing variable inventory",
+    "S0 456/912 association layers; exact existing definitions",
+    "numerator/denominator/scale audits",
+    "descriptive gaps; no B to A/C association",
+    "installed API inspection and synthetic-only tests"
+  ],
+  "forbidden": [
+    "new substantive variables",
+    "GIS/download/install",
+    "new clustering/refit",
+    "real research regression",
+    "B to A/C correlations/VIF/scatter",
+    "formal method selection",
+    "Chapter6 execution",
+    "Git writes"
+  ],
+  "fixed_sources": {
+    "data/processed/taipei_final_analytical_annual.csv": "b2a6e14d945555b1fa3c4f01d7eadbe38cda4b537cd4327fb16e368fa29d74e6",
+    "data/processed/taipei_final_analytical_pooled.csv": "ce31390a3af8d941e93b0f150f377f01772b7d748aa75756ef66c8d55a4022e2",
+    "data/processed/taipei_final_analytical_annual_schema.json": "06c3979a676d6124a4fa2db8d7e0cea8129ccec1211947d15750408ee952d8ca",
+    "data/processed/taipei_final_analytical_pooled_schema.json": "471c04ca171adc5d49e2a2647460b9d3e896acb1a5088ccccb86bfe5ea95227e",
+    "data/processed/taipei_feature_registry.json": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c",
+    "finding/assets/taipei_clustering_design_reassessment/delivery_manifest.json": "95550b9290a49242ce1491697b9de320bc157e85675ba8cb0322ac419bf2efa2"
+  },
+  "all_model_inclusion_approved": false,
+  "synthetic_data_separate": true,
+  "no_effect_or_significance_selection": true,
+  "stop": "Unit5.8 completion then STOP"
+}

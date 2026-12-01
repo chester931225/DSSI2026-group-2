@@ -1,0 +1,82 @@
+{
+  "fields": [
+    {
+      "field": "mean_monthly_population",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "elderly_ratio_numerator",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "elderly_ratio_denominator",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "children_ratio_numerator",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "children_ratio_denominator",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "osm_road_length_km",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "osm_major_road_length_km",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "fixed_village_area_km2",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "observed_accident_count",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "injuries_observed_sum",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "injuries_valid_accident_count",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    },
+    {
+      "field": "period_years",
+      "pooled_valid_N": 456,
+      "annual_valid_N": 912,
+      "original_not_reverse_from_rounded": true
+    }
+  ],
+  "original_population_person_month_fields": {
+    "total_population_month_sum": "pooled_total_population_month_sum",
+    "elderly_population_month_sum": "pooled_elderly_population_month_sum",
+    "children_population_month_sum": "pooled_children_population_month_sum"
+  },
+  "new_substantive_proxies": 0
+}

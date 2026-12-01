@@ -1,0 +1,32 @@
+{
+  "annual_totals": [
+    {
+      "period": 2024,
+      "villages": 456,
+      "accidents": 21920,
+      "injuries": 29153,
+      "valid_injury_accidents": 21920
+    },
+    {
+      "period": 2025,
+      "villages": 456,
+      "accidents": 22292,
+      "injuries": 29510,
+      "valid_injury_accidents": 22291
+    }
+  ],
+  "pooled_accidents": 44212,
+  "pooled_injuries": 58663.0,
+  "pooled_valid_injury_accidents": 44211,
+  "per_village_additive_columns": [
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "injuries_valid_accident_count",
+    "injuries_missing_accident_count",
+    "fatalities_source_observed_sum",
+    "fatalities_2_30d_observed_sum"
+  ],
+  "pooled_ratio": "sum observed injuries / sum valid injury accidents, not mean annual ratios",
+  "density": "pooled count / (2*fixed km2)",
+  "all_reconciled": true
+}

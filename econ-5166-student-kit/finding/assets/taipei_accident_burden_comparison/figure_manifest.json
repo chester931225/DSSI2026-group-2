@@ -1,0 +1,101 @@
+{
+  "figures": [
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/01-burden-1.png",
+      "title": "事故數：群內異質與重疊完整呈現",
+      "sha256": "18ccd782df40ac8887749cc7e2db4133ef613254c16d14822908e7cc8708c067",
+      "source": "unit54_analytical_dataset.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/02-burden-2.png",
+      "title": "受傷觀測總數：群內異質與重疊完整呈現",
+      "sha256": "503a77d2181eca61ad1880ff5b411f62b2b7684c5558b6783bd2f7fb29927419",
+      "source": "unit54_analytical_dataset.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/03-burden-3.png",
+      "title": "每有效事故受傷數：群內異質與重疊完整呈現",
+      "sha256": "d8e7de1b00cde9e0badf900b421664e5c418cbdbe52437447e2aa5d6af7793c0",
+      "source": "unit54_analytical_dataset.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/04-burden-4.png",
+      "title": "每年每km²事故數：群內異質與重疊完整呈現",
+      "sha256": "a11d2866d49a8c6fe65e5c7f3f5d4ecaff80176d6d4ce7133683710b16d5bc33",
+      "source": "unit54_analytical_dataset.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/05-signed-SMD.png",
+      "title": "事故數與受傷總數較分離；平均每事故受傷數差較小",
+      "sha256": "2bc140c963974f6b07a9d5276ea084255a2d8f3be92902468b4136a69d405ec5",
+      "source": "pairwise_effect_sizes.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/06-aggregate-and-share.png",
+      "title": "群總量占比與等里／事故聚合比率回答不同問題",
+      "sha256": "d0b0c91f4551294c38d77d377f2d97e434e208e73871f313a743e6055f427201",
+      "source": "group_aggregates.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/07-density-estimands.png",
+      "title": "面積異質使等里密度平均與聚合密度不同；均非暴露校正風險",
+      "sha256": "f8dcf4332a5d73ff90ed6622a67159cb63d44deae8ec96c47172baf77adb0acd",
+      "source": "group_aggregates.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/08-four-burden-maps.png",
+      "title": "2024–2025觀測負擔：固定456里／EPSG3826；非風險圖",
+      "sha256": "db5242670759b74b10478ea4a399782021d021a3823a0a3ffd378acd971129e0",
+      "source": "unit54_analytical_dataset.csv; original fixed geography",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/09-district-burden.png",
+      "title": "十二區觀測總量：地理構成可能共同反映群差",
+      "sha256": "851268bb53bad27fb6891a85320d4f6a7be8ec37e377738aa000cd634a8ba045",
+      "source": "district_burden_diagnostics.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/10-spatial-M04.png",
+      "title": "空間相依與路口導向對照：不調整混雜、不替換主模型",
+      "sha256": "d33c8ffb8f72e78feb4745af2444707ec48beb3d8e8452bad2e2667d536d6d4f",
+      "source": "spatial_diagnostics.csv;pairwise_effect_sizes.csv",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/11-fixed-cases.png",
+      "title": "既定代表與邊界里可不符合群平均",
+      "sha256": "11d637fea051d6d644a8824fe2ba3c7978f61fa8de8764ae806874cd0f022ccb",
+      "source": "representative_village_burden_profiles.json",
+      "actual_research_data": true,
+      "newly_rendered": true
+    },
+    {
+      "path": "finding/assets/taipei_accident_burden_comparison/12-hypothesis-evidence.png",
+      "title": "負擔證據不等於事故風險、因果或獨立外部驗證",
+      "sha256": "b00f5ffc9966193ef6c8f7ef1150264bdabd23c7b0d9388bf6fcdce0ee5d8933",
+      "source": "hypothesis_evidence_registry.json; all16 comparisons",
+      "actual_research_data": true,
+      "newly_rendered": true
+    }
+  ],
+  "count": 12
+}

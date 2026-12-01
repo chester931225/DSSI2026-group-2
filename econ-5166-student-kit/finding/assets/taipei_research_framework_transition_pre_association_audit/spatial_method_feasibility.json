@@ -1,0 +1,138 @@
+{
+  "original_weight_source": "finding/assets/taipei_spatial_heterogeneity_analysis/spatial_weights.json",
+  "sha256": "67423c50a985ab476ae11331f46ffe21a7c468ee7788c0d6c55fef9dacbbf927",
+  "CRS": "EPSG3826",
+  "distance_unit": "metre",
+  "coordinate_source": "saved interior representative_points_m; no new geometry or search",
+  "diagnostics": {
+    "Queen": {
+      "villages": 456,
+      "directed_links": 2442,
+      "edges": 1221,
+      "degree_min": 0,
+      "degree_median": 5.0,
+      "degree_mean": 5.355263157894737,
+      "degree_max": 14,
+      "isolates": [
+        "6300300008",
+        "6301100034",
+        "6301100037"
+      ],
+      "component_count": 4,
+      "component_sizes": [
+        453,
+        1,
+        1,
+        1
+      ],
+      "self_links": 0,
+      "symmetric": true,
+      "weight_sum": 453,
+      "definition": "Exact touches: shared line or point",
+      "distance_m": {
+        "min": 140.56172931189406,
+        "median": 596.4529949830644,
+        "mean": 760.3482970503264,
+        "p95": 1802.3033292654375,
+        "max": 5092.650521639693
+      },
+      "directed_before_union": null,
+      "cutoff_tied_ids": []
+    },
+    "Queen-like": {
+      "villages": 456,
+      "directed_links": 2760,
+      "edges": 1380,
+      "degree_min": 2,
+      "degree_median": 6.0,
+      "degree_mean": 6.052631578947368,
+      "degree_max": 14,
+      "isolates": [],
+      "component_count": 1,
+      "component_sizes": [
+        456
+      ],
+      "self_links": 0,
+      "symmetric": true,
+      "weight_sum": 456,
+      "definition": "Intersects: includes overlaps and numerical zero-area intersections",
+      "distance_m": {
+        "min": 140.56172931189406,
+        "median": 595.2264865526181,
+        "mean": 753.256887727495,
+        "p95": 1782.2302823209802,
+        "max": 5092.650521639693
+      },
+      "directed_before_union": null,
+      "cutoff_tied_ids": []
+    },
+    "KNN4": {
+      "villages": 456,
+      "directed_links": 2296,
+      "edges": 1148,
+      "degree_min": 4,
+      "degree_median": 5.0,
+      "degree_mean": 5.035087719298246,
+      "degree_max": 8,
+      "isolates": [],
+      "component_count": 1,
+      "component_sizes": [
+        456
+      ],
+      "self_links": 0,
+      "symmetric": true,
+      "weight_sum": 456,
+      "definition": "4 EPSG:3826 Euclidean nearest interior representative points, stable ID tie break; union symmetrization",
+      "distance_m": {
+        "min": 140.56172931189406,
+        "median": 526.3361640173042,
+        "mean": 664.289171869412,
+        "p95": 1643.2993484701758,
+        "max": 4627.315701462043
+      },
+      "directed_before_union": 1824,
+      "cutoff_tied_ids": []
+    },
+    "KNN8": {
+      "villages": 456,
+      "directed_links": 4416,
+      "edges": 2208,
+      "degree_min": 8,
+      "degree_median": 9.0,
+      "degree_mean": 9.68421052631579,
+      "degree_max": 17,
+      "isolates": [],
+      "component_count": 1,
+      "component_sizes": [
+        456
+      ],
+      "self_links": 0,
+      "symmetric": true,
+      "weight_sum": 456,
+      "definition": "8 EPSG:3826 Euclidean nearest interior representative points, stable ID tie break; union symmetrization",
+      "distance_m": {
+        "min": 140.56172931189406,
+        "median": 682.6333919069898,
+        "mean": 845.5447041256825,
+        "p95": 1967.493312566415,
+        "max": 5809.874710071509
+      },
+      "directed_before_union": 3648,
+      "cutoff_tied_ids": []
+    }
+  },
+  "district_fixed_effects": "Design matrix dummies / omitted category available; no actual design matrix or model fitted",
+  "residual_Moran": "Need fitted model residual definition + exact ID order; original variable Moran not residual evidence",
+  "LODO": "Finite12 districts, geography sensitivity, not spatial adjustment",
+  "district_cluster_covariance": "Statsmodels artificial covariance API inspected; only12 clusters, correction/estimand unresolved",
+  "spatial_HAC": "Conley-type estimator not validated for fractional/binomial/count score sandwich; statsmodels generic time-series HAC is not distance Conley",
+  "distance_threshold_selected": false,
+  "SpatialLag_Error": "Not necessary/selected; package presence does not certify GLM compatibility",
+  "packages": {
+    "libpysal": true,
+    "esda": true,
+    "spreg": false,
+    "linearmodels": false
+  },
+  "formal_inference_approved": false
+}

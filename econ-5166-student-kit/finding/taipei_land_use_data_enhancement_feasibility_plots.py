@@ -1,0 +1,48 @@
+"""Actual Unit5.3A audit figures; unperformed/vector-pending stages labeled."""
+from pathlib import Path
+import sys,json
+import numpy as np,pandas as pd,matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.patches import Patch
+import geopandas as gpd
+import taipei_land_use_data_enhancement_feasibility_support as s
+plt.rcParams.update({'font.family':'Microsoft JhengHei','axes.unicode_minus':False,'font.size':10,'figure.dpi':120})
+COL=['#4477AA','#EE6677','#228833'];names={'U01_uncovered':'原圖未涵蓋','U02_unclassified':'單一未分類來源','U03_unclassified_compound':'未分類複合分區','U04_cross_class':'跨類重疊','U05_known_unknown':'已知未知重疊','U06_sensitive_geometry':'敏感幾何','U07_mixed_causes':'多重原因','U07_unattributed':'未歸因'}
+
+def make(root=s.ROOT):
+ out=root/s.OUT;f=pd.read_csv(out/'village_uncertainty_audit.csv',dtype={'village_id':str});p=pd.read_csv(out/'limited_pilot_village_results.csv',dtype={'village_id':str});b=s.read(root,'baseline_coverage_reconciliation.json');u=s.read(root,'unknown_area_attribution.json');e=s.read(root,'option_b_improvement_evidence.json');park=s.read(root,'national_park_geometry_diagnostics.json');figures=[]
+ def finish(fig,n,title,note):
+  fig.suptitle(title,fontsize=14);fig.text(.02,.015,note,fontsize=8,wrap=True);fig.tight_layout(rect=[0,.07,1,.93]);name=f'{n:02d}-'+['measurement-workflow','identified-uncertain-area','uncertainty-attribution','district-unknown-area','village-coverage-map','uncertainty-concentration','classification-area-priority','main-detail-coverage','national-park-overlap','verified-geometric-potential','dictionary-review','baseline-pilot-coverage','conditional-bounds','hypothetical-scenarios','actual-use-acquisition','actual-use-classes','option-comparison','decision-sensitivity'][n-1]+'.png';fig.savefig(out/name);plt.close(fig);figures.append({'file':name,'title':title,'note':note,'sha256':s.a.gate.sha(out/name)})
+ fig,ax=plt.subplots(figsize=(11,5));ax.axis('off');ax.text(.05,.9,'原細計15518面 → 五欄複合鍵296組 → 研究分類v2',fontsize=16);ax.text(.05,.66,'原工作修復：105一致／38敏感包絡保留於Q\n同類聯集；跨類／已知未知／敏感區域不設優先順序',fontsize=13);ax.text(.05,.35,'固定456里原界線、EPSG3826 Grade B、完整里面積A\nR：可辨識全部類別　Q：未知聯集＋未涵蓋\n五核心類別 I/A；L=I/A；U=min(1,L+Q/A)，非CI',fontsize=13);finish(fig,1,'原 B2 測量流程與固定契約','流程示意；研究數量來自實際原檔稽核，沒有改正式資料或重新擬合。')
+ fig,ax=plt.subplots(1,2,figsize=(10,4));ax[0].bar(['可辨識R','不確定Q'],[b['recognized_village_sum_km2'],b['unknown_village_sum_km2']],color=COL[:2]);ax[0].set_ylabel('固定里面積加總 km²');ax[1].bar(['面積加權','等里平均'],[100*b['area_weighted_coverage'],100*b['equal_village_coverage']],color=COL[:2]);ax[1].set_ylim(0,100);ax[1].set_ylabel('原辨識覆蓋率 %');finish(fig,2,'同一資料，面積加權與等里平均回答不同問題','原正式B2；里界微重疊使里加總與全市幾何聯集略異，不能混用分母。')
+ sources=u['sources_exclusive'];fig,ax=plt.subplots(figsize=(10,5));ax.barh([names[x['source']] for x in sources],[x['village_sum_km2'] for x in sources],color=COL[0]);ax.set_xlabel('互斥歸因 km²（多旗標另列多重原因）');finish(fig,3,'不確定面積來源：互斥加總與非互斥旗標分開','實際原幾何交集；未歸因與數值殘差保留，不把旗標面積直接相加。')
+ ds=s.read(root,'district_uncertainty_audit.json');fig,ax=plt.subplots(figsize=(11,5));left=np.zeros(12)
+ for key in names:
+  y=np.array([d['source_km2'][key] for d in ds]);ax.barh([d['district'] for d in ds],y,left=left,label=names[key]);left+=y
+ ax.set_xlabel('互斥不確定面積 km²');ax.legend(fontsize=8,ncol=2);finish(fig,4,'十二行政區不確定面積及來源','原固定456里；地理構成診斷，非事故負擔或風險。')
+ geo=s.a.previous.prior.geography(root);geo=geo.loc[f.village_id].copy();geo['coverage']=f.identified_zoning_coverage_share.to_numpy()*100
+ fig,ax=plt.subplots(figsize=(8,8));geo.plot(column='coverage',ax=ax,cmap='viridis',vmin=0,vmax=100,legend=True,legend_kwds={'label':'原辨識覆蓋率 %'},linewidth=.1,edgecolor='white');ax.axis('off');finish(fig,5,'原456里辨識覆蓋率：固定0–100%色階','固定EPSG3826；本圖只呈現資料品質，不修復里界、不表示事故風險。')
+ fig,ax=plt.subplots(figsize=(9,4));q=np.sort(f.uncertain_union_area_m2.to_numpy())[::-1];ax.plot(np.arange(1,457),np.cumsum(q)/q.sum()*100);ax.set_xlabel('依不確定面積遞減之里數');ax.set_ylabel('累積Q占比 %');ax.axvline(10,color='grey',ls='--');finish(fig,6,'不確定面積是否集中在少數大型行政里','原Q實測排序；排序只診斷資料品質，詳細樣本另按區內覆蓋率選取。')
+ rev=s.read(root,'classification_review_priorities.json')['review'];fig,ax=plt.subplots(figsize=(11,5));top=rev[:10];ax.barh([x['original_zoning_name']+' '+x['original_zoning_code'] for x in top],[x['original_Q_intersection_m2']/1e6 for x in top]);ax.set_xlabel('各鍵與原Q交集 km²（鍵間可重疊）');finish(fig,7,'未分類／特殊類別檢討按實際Q交集排序','296為五欄鍵數，不是296個未知類型；各鍵交集不可相加當改善。')
+ main=s.read(root,'main_plan_geometry_diagnostics.json');fig,ax=plt.subplots(figsize=(9,4));ax.bar(['原R','原Q','主計∩Q','主計∩未涵蓋'],[b['recognized_city_union_km2'],b['unknown_city_union_km2'],main['Q_overlap_m2']/1e6,main['uncovered_overlap_m2']/1e6],color=[COL[0],COL[1],COL[2],COL[2]]);ax.set_ylabel('全市幾何聯集 km²');finish(fig,8,'主要計畫補充幾何不等於可相容分類','原B2細計與主計實際聯集；已排除範圍界線及無使用分區圖徵；Grade B。')
+ fig,ax=plt.subplots(figsize=(9,8));geo.plot(ax=ax,color='#eeeeee',edgecolor='#cccccc',linewidth=.15);gm=s.read(root,'candidate_pilot_geometry_manifest.json');pq=s.a.geom_read(root,gm['park_Q']);gpd.GeoSeries([pq],crs=3826).plot(ax=ax,color=COL[1]);ax.axis('off');finish(fig,9,'國家公園第4次通盤檢討與原Q的實際重疊','紅：公園範圍∩原Q，屬另一法定制度；不能直接算成原五分區的辨識改善。')
+ fig,ax=plt.subplots(1,2,figsize=(11,4));ax[0].bar(['主計∩Q','公園∩Q','兩者聯集'],[e['Tier2_main_geometric_m2']/1e6,e['Tier2_park_geometric_m2']/1e6,e['Tier2_union_geometric_m2']/1e6],color=COL);ax[0].set_ylabel('Tier2 幾何潛力 km²');ax[1].bar(['字典','條件主計試驗','公園相容'],[0,e['Tier1_conditional_verified_pilot_m2'],0],color=COL);ax[1].set_ylabel('Tier1 條件試驗 m²');finish(fig,10,'實測語義條件增益與幾何潛力使用不同尺度','Tier1限<=36里、原精度及粗研究語義；未正式採用。Tier2不可直接列入原變數改善。')
+ inv=s.read(root,'original_classification_inventory.json');fig,ax=plt.subplots(figsize=(9,4));counts=pd.Series([x['research_zoning_category'] for x in inv['keys']]).value_counts();ax.barh(counts.index,counts.values);ax.set_xlabel('原v2複合鍵組數');finish(fig,11,'原分類字典：已辨識其他類別仍是有效資訊','農業保護、水域、公共設施等不硬塞五類；未知陽明山公園不以名稱改公園綠地。')
+ fig,ax=plt.subplots(1,2,figsize=(11,4));a0=f.identified_zoning_area_m2/f.fixed_village_area_m2*100;a1=p.candidate_R_m2/p.fixed_village_area_m2*100;idx=np.flatnonzero(p.detailed_pilot);ax[0].scatter(a0.iloc[idx],a1.iloc[idx],c=COL[0]);ax[0].plot([0,100],[0,100],ls='--',color='grey');ax[0].set(xlabel='原覆蓋率 %',ylabel='條件試驗覆蓋率 %');ax[1].bar(['原等里','條件資訊更新等里'],[a0.mean(),a1.mean()]);ax[1].set_ylabel('全456里 %');finish(fig,12,'目的性樣本試驗與未試驗里原資訊保留','未試驗里增益為0；全456的有限資訊更新不是全市完成新分類，也非樣本外推。')
+ cb=pd.read_csv(out/'candidate_identification_bounds.csv');fig,ax=plt.subplots(figsize=(12,9));labels=cb.model.str[0]+':'+cb.variable.str.replace('_observed_share','',regex=False)+':'+cb.comparison
+ for i,r in cb.iterrows():ax.plot([r.original_lower_bound*100,r.original_upper_bound*100],[i+.13]*2,color='grey',lw=3);ax.plot([r.lower_bound*100,r.upper_bound*100],[i-.13]*2,color=COL[0],lw=2)
+ ax.set_yticks(range(20),labels,fontsize=8);ax.axvline(0,color='black',lw=.7);ax.set_xlabel('群平均差異條件辨識界限 pp；灰原／藍有限條件更新');finish(fig,13,'完整20組原與試驗辨識界限：非信賴區間','原0–1/0–2/1–2及M04高1–低0；原有效群全部保留，沒有bounds SMD或中點插補。')
+ sc=pd.read_csv(out/'identification_improvement_scenarios.csv');fig,ax=plt.subplots(1,2,figsize=(11,4));g=sc.groupby('Q_reduction');ax[0].plot(g.width.mean().index*100,g.width.mean().values*100,marker='o');ax[0].set(xlabel='假設Q排除 %',ylabel='20組平均界限寬度 pp');ax[1].plot(g.direction_identifiable.sum().index*100,g.direction_identifiable.sum().values,marker='o');ax[1].set(xlabel='假設Q排除 %',ylabel='方向可辨識組數 /20');finish(fig,14,'假設情境：I固定、Q減10/25/50/75/90/100%','情境不是取得資料後實現的改善，不作採用目標或統計顯著性。')
+ fig,ax=plt.subplots(figsize=(12,5));ax.axis('off');ax.text(.02,.9,'國土利用：實際利用 ≠ 都市計畫法定分區',fontsize=17);ax.text(.02,.65,'114年度第2批：2026-01-13公告，臺北部分地區\n公告年、影像年、調查年、製作年不可互換；456里逐片年份尚未核驗',fontsize=13);ax.text(.02,.28,'圖台／多數WMS：免費瀏覽\n詳細WFS/API：學術短期須申請；SHP：付費管道\n本次無向量取得、無實際利用GIS試驗 → Blocked',fontsize=13);finish(fig,15,'方案C取得及時間證據：未製作虛構全市年份地圖','官方metadata可行性結果；沒有送申請、付費、登入或繞過限制。')
+ v=s.read(root,'candidate_actual_land_use_variable_registry.json')['variables'];fig,ax=plt.subplots(figsize=(12,5));ax.axis('off');table=ax.table(cellText=[[x['variable'],','.join(x['official_prefixes']),x['research_value']] for x in v],colLabels=['獨立候選命名','官方分類前綴','研究口徑限制'],loc='center',cellLoc='left',colWidths=[.38,.12,.5]);table.auto_set_font_size(False);table.set_fontsize(9);table.scale(1,1.8);finish(fig,16,'八項實際利用候選變數：依官方分類，不混入原B2','全數尚待取得向量及年份／完整面積核對；森林另列，不將混合住宅算純住宅。')
+ cost=s.read(root,'land_use_cost_benefit_assessment.json');fig,ax=plt.subplots(figsize=(10,4));dims=cost['dimensions'];mat=np.array([[cost['scores'][o][d] if cost['scores'][o][d] is not None else np.nan for d in dims] for o in cost['scores']]);im=ax.imshow(np.ma.masked_invalid(mat),vmin=0,vmax=5,cmap='Blues');ax.set_xticks(range(4),['品質','契合','新資訊','可行性']);ax.set_yticks(range(4),list(cost['scores']))
+ for i in range(4):
+  for j in range(4):ax.text(j,i,'NA' if np.isnan(mat[i,j]) else str(int(mat[i,j])),ha='center',va='center')
+ fig.colorbar(im,ax=ax,label='決策輔助分數0–5，高可行性=低成本');finish(fig,17,'方案A/B/C/B+C：未知項目保持NA，不作不完整排名','主觀透明評估，非模型、教師標準或研究結果；B+C不等於兩分數相加。')
+ sen=s.read(root,'land_use_decision_sensitivity.json')['rows'];fig,ax=plt.subplots(figsize=(10,6))
+ for i,r in enumerate(sen):
+  lo,hi=r['mathematical_range_not_estimated_value'];ax.plot([lo,hi],[i,i],color='grey' if r['complete_score'] is None else COL[0],marker='o');ax.text(hi+.03,i,'未評分界' if r['complete_score'] is None else '完整A',fontsize=8,va='center')
+ ax.set_yticks(range(16),[str(r['scenario'])+' '+r['option'] for r in sen]);ax.set_xlim(0,5.5);ax.set_xlabel('完整分數或未知分數取0–5的數學範圍（不是估計或CI）');finish(fig,18,'四組權重均不能消除來源取得與年份限制','只有A有完整評分；不依範圍上限排序，必要條件不能靠其他面向抵銷。')
+ s.save(root,'figure_manifest.json',{'figures':figures,'required_types':18,'actual_figures':18});return figures
+if __name__=='__main__':print('Figures',len(make()))

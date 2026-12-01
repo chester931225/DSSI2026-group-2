@@ -1,0 +1,38 @@
+{
+  "unit": 56,
+  "stage": "notebook_executed",
+  "completed": "Clean kernel completed",
+  "remaining": "Technical gate and freeze",
+  "next_allowed_work": "Technical gate and freeze",
+  "outputs": {
+    "finding/taipei_external_profiles_research_findings.ipynb": "b1bdc4be700d8778030f4fee2b3c5a3e6db0b6675427289a6a4abe0f30caccd8",
+    "finding/assets/taipei_external_profiles_research_findings/notebook_execution_validation.json": "55e722d0cee3d7f4dffffee829b4ad9f5be1e390a69b798368116e5d937101fe"
+  },
+  "fixed_inputs_manifest_sha256": "83895e9a6ff9e15125e8d1251ccfe09b6c11b10fed4172ade6e6c108cf219310",
+  "blocking_issues": [],
+  "state": {
+    "batch_id": "chapter5_overnight",
+    "student_authorized": true,
+    "execution_mode": "sequential",
+    "unit54": {
+      "status": "completed",
+      "execution_authorized": true
+    },
+    "unit55": {
+      "status": "completed",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "unit56": {
+      "status": "running",
+      "conditional_authorization": true,
+      "execution_authorized": true
+    },
+    "chapter5_final_student_approval": false,
+    "finding05_approved": false,
+    "finding06_approved": false,
+    "chapter6_execution_authorized": false,
+    "batch_execution_finished": false
+  },
+  "latest_safe_recovery_position": "checkpoint_56_notebook_executed.json"
+}

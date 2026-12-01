@@ -1,0 +1,120 @@
+{
+  "geometries": {
+    "city": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/city.wkb",
+      "bytes": 147961,
+      "sha256": "8d0b7c19868afb130db26e231d84afceaa2d8895971c97abee0c07bb30bd44a1",
+      "area_m2": 268550082.6693036,
+      "valid": true
+    },
+    "R": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/R.wkb",
+      "bytes": 5369791,
+      "sha256": "4b5b8f5b541b953340596927b7a4c50c792e2b8b8b5445f0777a018f80f91683",
+      "area_m2": 174927541.99526006,
+      "valid": true
+    },
+    "Q": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/Q.wkb",
+      "bytes": 5388309,
+      "sha256": "cdea60ca1d73a276f3e9ce5b1fb1ee933d240a6246a4e6984152fa93e4164612",
+      "area_m2": 93622540.65638003,
+      "valid": true
+    },
+    "candidate": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/candidate.wkb",
+      "bytes": 5114551,
+      "sha256": "a876c1e964a688fc5753cfa813905429653dce69f303fdf272d778cb485260d2",
+      "area_m2": 243679421.84045658,
+      "valid": true
+    },
+    "uncovered": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/uncovered.wkb",
+      "bytes": 5070173,
+      "sha256": "6351b40b0d681836e467b80168064183784fea57994e5602b829d15ace14f54a",
+      "area_m2": 24870660.82898707,
+      "valid": true
+    },
+    "sensitive": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/sensitive.wkb",
+      "bytes": 104577,
+      "sha256": "bba30fdaf1f45e5f2abd8124486cccc96fbc3d606e17f8ddbbe20e43eb3d5f4e",
+      "area_m2": 20827693.970921934,
+      "valid": true
+    },
+    "unclassified": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/unclassified.wkb",
+      "bytes": 29645,
+      "sha256": "2a91a93e009d5e6d6a02cb3e340afd97c35aa3bf5fcb5f22e8ac3d52f3080c8e",
+      "area_m2": 47925545.15481548,
+      "valid": true
+    },
+    "cross_class": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/cross_class.wkb",
+      "bytes": 313642,
+      "sha256": "dc4b04c3e8b427b39bbbffae501cf7950c08f99e5716a7e2ccbf3feded9e774f",
+      "area_m2": 910.3960938233575,
+      "valid": true
+    },
+    "known_unknown": {
+      "path": "data/temp/unit53a_land_use_feasibility/pilot_geometry/known_unknown.wkb",
+      "bytes": 4205,
+      "sha256": "41b3ac3c70f3ede37e8a2ab41720b37796fa219552c09f9116be2054e292b7f4",
+      "area_m2": 47.802098748115796,
+      "valid": true
+    }
+  },
+  "formal_raw_or_GIS_modified": false,
+  "source_helper": {
+    "path": "data/code/unit25_zoning_support.py",
+    "sha256": "a5d1a8bbc8b0473921340b01af09506902123030502a61035def77c83af7b2a4"
+  },
+  "reconstruction_assumptions": {
+    "raw_records": 15518,
+    "raw_types": {
+      "Polygon": 15508,
+      "MultiPolygon": 10
+    },
+    "raw_invalid": 143,
+    "shapely_version": "2.2.0",
+    "GEOS_version": "3.14.1",
+    "zoning_overlay_precision_grid_m": 0.0001,
+    "raw_crs": null,
+    "working_crs": "EPSG:3826",
+    "crs_evidence": "B; working convention, not official grade A",
+    "raw_bounds": [
+      294770.7945411203,
+      2759513.0537095997,
+      319674.6296441348,
+      2790592.095445449
+    ],
+    "fixed_villages": 456,
+    "districts": 12,
+    "city_original_union_km2": 268.5500826693036,
+    "village_area_sum_km2": 268.55008383104825,
+    "city_partition_aggregate_tolerance_m2": 0.1,
+    "old_crosswalk_shape": [
+      296,
+      12
+    ],
+    "all_raw_compound_keys_matched": true,
+    "area_tolerance_m2": 0.1,
+    "repair_agreement_tolerance_m2": 1e-06,
+    "positive_overlap_rule": "strict source area > 0; no threshold dropping",
+    "derived_city_overlap_tolerance_m2": 0.01,
+    "human_acceptance": "Codex assisted; DE / DA / PM pending",
+    "adopted_invalid_linework_candidates": 105,
+    "withheld_method_sensitive": 38,
+    "linework_nonpolygon_records": 68,
+    "linework_nonpolygon_parts": 80,
+    "sensitive_candidate_union_city_km2": 20.827693970921935,
+    "exact_WKB_duplicate_groups": 5,
+    "exact_WKB_duplicate_records": 11,
+    "classification_revision": {
+      "keys": 2,
+      "records": 3,
+      "reference_union_m2": 72611.00920758856,
+      "research_only": true
+    }
+  }
+}

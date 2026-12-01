@@ -1,0 +1,1733 @@
+{
+  "datasets": [
+    {
+      "file": "village_uncertainty_audit.csv",
+      "rows": 456,
+      "columns": [
+        {
+          "name": "village_id",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "boundary_code",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "district_name",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "standard_village_name",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "verification_status",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "geometry_quality_flag",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "fixed_village_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "fixed_village_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "crosswalk_version",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "working_crs",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "crs_evidence_grade",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "snapshot_source_description",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "snapshot_resource_version",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "analysis_role",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "source_dbf_header_date",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "legal_snapshot_effective_date",
+          "dtype": "float64",
+          "missing": 456,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "year_specific_observation",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_zoning_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_zoning_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_zoning_coverage_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "classified_candidate_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "classified_candidate_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "classified_candidate_coverage_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "identified_zoning_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "identified_zoning_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "identified_zoning_coverage_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "uncertain_union_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "uncertain_union_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "uncertain_union_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "unclassified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "unclassified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "unclassified_coverage_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "cross_class_overlap_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "cross_class_overlap_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "cross_class_overlap_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "classified_unclassified_overlap_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "classified_unclassified_overlap_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "classified_unclassified_overlap_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "geometry_sensitive_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "geometry_sensitive_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "geometry_sensitive_coverage_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "uncovered_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "uncovered_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "uncovered_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "non_zoning_boundary_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "non_zoning_boundary_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "non_zoning_boundary_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "quality_share_roundoff_flag",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "quality_share_roundoff_max_excess_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "agriculture_conservation_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "agriculture_conservation_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "agriculture_conservation_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_observed_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_observed_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_observed_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "mixed_special_use_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "mixed_special_use_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "mixed_special_use_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_classified_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_classified_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_classified_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_public_facilities_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_public_facilities_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_public_facilities_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_observed_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_observed_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "transportation_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "transportation_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "transportation_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "water_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "water_identified_area_km2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "water_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "core_five_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "core_five_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_noncore_identified_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "other_noncore_identified_share",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_conditional_lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_conditional_upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_conditional_bound_width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_observed_zero_flag",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "residential_interpretation_state",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_conditional_lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_conditional_upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_conditional_bound_width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_observed_zero_flag",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "commercial_interpretation_state",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_conditional_lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_conditional_upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_conditional_bound_width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_observed_zero_flag",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "industrial_interpretation_state",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_conditional_lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_conditional_upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_conditional_bound_width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_observed_zero_flag",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "educational_interpretation_state",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_conditional_lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_conditional_upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_conditional_bound_width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_observed_zero_flag",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_green_interpretation_state",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "area_partition_residual_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "classified_sum_residual_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_uncovered_residual_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "identified_uncertain_overlap_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "coverage_ge_50",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "coverage_ge_70",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "coverage_ge_80",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "coverage_ge_90",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "coverage_ge_95",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "coverage_ge_99",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "invalid_source_reference_intersection_count",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "adopted_repair_intersection_count",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "method_sensitive_intersection_count",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "overlay_failed_flag",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "processing_status",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "processing_failure_reason",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Directly named original B2 variable unchanged",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "primary_label",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "comparison_label",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_00_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_01_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_02_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_03_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_04_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_05_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_06_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_07_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_08_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_09_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_10_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_11_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_12_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_13_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_14_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_15_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "atomic_16_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U01_uncovered_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U02_unclassified_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U03_unclassified_compound_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U04_cross_class_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U05_known_unknown_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U06_sensitive_geometry_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U07_mixed_causes_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U07_unattributed_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "attribution_residual_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U01_uncovered_flag_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U02_unclassified_flag_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U04_cross_class_flag_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U05_known_unknown_flag_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U06_sensitive_geometry_flag_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        }
+      ],
+      "role": "isolated_feasibility_diagnostic",
+      "original_processed_changed": false
+    },
+    {
+      "file": "limited_pilot_village_results.csv",
+      "rows": 456,
+      "columns": [
+        {
+          "name": "village_id",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "district_name",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "standard_village_name",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "primary_label",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "comparison_label",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "fixed_village_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "identified_zoning_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "uncertain_union_area_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "detailed_pilot",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "main_Q_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "park_Q_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "potential_union_Q_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "conditional_verified_gain_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_agriculture_conservation_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_mixed_special_use_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_educational_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_other_classified_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_other_public_facilities_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_park_green_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_transportation_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_water_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "gain_residential_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_R_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_Q_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        }
+      ],
+      "role": "isolated_feasibility_diagnostic",
+      "original_processed_changed": false
+    },
+    {
+      "file": "candidate_classification_dictionary.csv",
+      "rows": 296,
+      "columns": [
+        {
+          "name": "source_layer_code",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_zoning_code",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_zoning_name",
+          "dtype": "str",
+          "missing": 3,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_zoning_description",
+          "dtype": "str",
+          "missing": 260,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_zoning_abbreviation",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_category",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_category",
+          "dtype": "str",
+          "missing": 1,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "confidence",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "reviewed",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "proposal",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "basis",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "Q_intersection_m2_nonadditive",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "verified_dictionary_gain_m2",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "formal_adoption",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        }
+      ],
+      "role": "isolated_feasibility_diagnostic",
+      "original_processed_changed": false
+    },
+    {
+      "file": "feature_specific_uncertainty_and_bounds.csv",
+      "rows": 2280,
+      "columns": [
+        {
+          "name": "village_id",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "category",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "pilot",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_I_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_Q_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_I_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_Q_specific_m2",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "L",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "U",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_L",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "candidate_U",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "information_status",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        }
+      ],
+      "role": "isolated_feasibility_diagnostic",
+      "original_processed_changed": false
+    },
+    {
+      "file": "candidate_identification_bounds.csv",
+      "rows": 20,
+      "columns": [
+        {
+          "name": "model",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "variable",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "comparison",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "variant",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "n_a",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "n_b",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "direction_identifiable",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "conditional_not_CI",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "original_width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "width_reduction",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "relative_width_reduction",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "not_full_city_reclassification",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        }
+      ],
+      "role": "isolated_feasibility_diagnostic",
+      "original_processed_changed": false
+    },
+    {
+      "file": "identification_improvement_scenarios.csv",
+      "rows": 120,
+      "columns": [
+        {
+          "name": "model",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "variable",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "comparison",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "variant",
+          "dtype": "str",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "n_a",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "n_b",
+          "dtype": "int64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "lower_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "upper_bound",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "width",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "direction_identifiable",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "conditional_not_CI",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "Q_reduction",
+          "dtype": "float64",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        },
+        {
+          "name": "achievability_verified",
+          "dtype": "bool",
+          "missing": 0,
+          "definition": "Isolated feasibility diagnostic, units indicated by suffix m2/km2/share or bounds as fraction; categorical IDs retained",
+          "NA": "not verified/not applicable, never numeric zero substitution"
+        }
+      ],
+      "role": "hypothetical_scenario_not_observed",
+      "original_processed_changed": false
+    }
+  ],
+  "shared": "No formal B2 or actual-use dataset; all original units/definitions preserved. Primary/comparison labels categorical; candidate dictionaries not adopted. Scenarios hypothetical. Full variable summaries in analysis_variable_summary.json; source gate and source registry preserve licenses/version."
+}

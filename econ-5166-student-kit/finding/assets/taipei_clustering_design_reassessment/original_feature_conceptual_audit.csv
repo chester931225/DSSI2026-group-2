@@ -1,0 +1,9 @@
+feature,dimension,measurement,common_concept,potential_overlap,research_justification,limitation
+morning_peak_ratio,Time,original numerator / own valid denominator,事故時間邊際,週末與時段交疊；早/晚/深夜不是完整24h,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制
+evening_peak_ratio,Time,original numerator / own valid denominator,事故時間邊際,週末與時段交疊；早/晚/深夜不是完整24h,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制
+late_night_ratio,Time,original numerator / own valid denominator,事故時間邊際,週末與時段交疊；早/晚/深夜不是完整24h,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制
+weekend_ratio,Time,original numerator / own valid denominator,事故時間邊際,週末與時段交疊；早/晚/深夜不是完整24h,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制
+intersection_ratio,Location,original numerator / own valid denominator,事故地點背景,地點與任何時段碰撞可交疊,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制
+rear_end_ratio,Collision,original numerator / own valid denominator,部分互斥碰撞類別邊際,追撞13、側撞16、人車1–9互斥，但原三類未涵蓋其他有效型態,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制
+side_collision_ratio,Collision,original numerator / own valid denominator,部分互斥碰撞類別邊際,追撞13、側撞16、人車1–9互斥，但原三類未涵蓋其他有效型態,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制
+pedestrian_collision_ratio,Collision,original numerator / own valid denominator,部分互斥碰撞類別邊際,追撞13、側撞16、人車1–9互斥，但原三類未涵蓋其他有效型態,以指定尺度壓縮事故多面向邊際輪廓；非要求高度相關,共同分母／閉合約束／不同有效分母／有限數及平滑影響；非共同形成機制

@@ -1,0 +1,41 @@
+{
+  "stage": "03_f_plus_direction",
+  "completed_tasks": "03_f_plus_direction",
+  "remaining_tasks": [
+    "qualified approvals and errata",
+    "inventory and data",
+    "methods",
+    "verification",
+    "handoff"
+  ],
+  "fixed_input_SHA": {
+    "data/processed/taipei_final_analytical_annual.csv": "b2a6e14d945555b1fa3c4f01d7eadbe38cda4b537cd4327fb16e368fa29d74e6",
+    "data/processed/taipei_final_analytical_pooled.csv": "ce31390a3af8d941e93b0f150f377f01772b7d748aa75756ef66c8d55a4022e2",
+    "data/processed/taipei_final_analytical_annual_schema.json": "06c3979a676d6124a4fa2db8d7e0cea8129ccec1211947d15750408ee952d8ca",
+    "data/processed/taipei_final_analytical_pooled_schema.json": "471c04ca171adc5d49e2a2647460b9d3e896acb1a5088ccccb86bfe5ea95227e",
+    "data/processed/taipei_feature_registry.json": "57c36e5572be721de86dabe992be2a0e0828893bab493c6ae104884cd062309c",
+    "finding/assets/taipei_clustering_design_reassessment/delivery_manifest.json": "95550b9290a49242ce1491697b9de320bc157e85675ba8cb0322ac419bf2efa2"
+  },
+  "completed_artifact_SHA": {
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/dataset_role_amendment.json": "f1da18e51696fe5808dc9882924039de4766c28ab18f315dd38ed1a1c32f1172",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/execution_readiness.json": "c269f8ee10ad4cb51af25801f41e49aeefce6d7ddc59a71d9a5bdaa90020b38d",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/original_model_fingerprint_audit.json": "606c3539478e89d896c4654ee5248266d18c53f87c916926b54578625c4ee0a5",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/proposed_research_questions.json": "c20f5d6408c7ed8b12a36074d5c93736952c7ce60cdab508f69f417e16d71fa6",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/protected_artifact_registry.json": "cf049e6537a7d5caea0d730a93b18ec13ebb88edef34be5dc3daf872088ab0ee",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/research_framework_revision_3_0.json": "3a9ac4dea745393f2202c687976b78a759d870e3d910464113f4628efb04fcdb",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/research_question_crosswalk.csv": "7a12cf87f5c94bab2c64bb4df29745a8756fb27f975cb62ff06ecb30541c9b0d",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/research_title_proposals.json": "f71659f0ffd2749e0a7f558d1696a49a455fbeb23d1753319cbaaae9e70b389d",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/research_track_role_amendment.json": "1e11d0218303929706a8c83b12cd5a60fdbf2f5191aaaa7723f8c9d348e9f40d",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_final_student_review.json": "7863baec8b61383074a2c6ec11352b78dfba1ea8294ebe7db0116c191d494f1a",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_research_protocol.json": "e20916078fcb592049b6a31a277edfc4338909baaa8b2d711840cd5ff67efbaa",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/unit58_student_approval.json": "54c32e2ffa7099b5043e98f54bce89b9f7f3a78c0662f9bfc0499fb146ce94dd",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/workspace_preflight.json": "4e214429c88cb4ef6c5d812c45c5fcdaf8474753975125974528fa562604eed3"
+  },
+  "original_clustering_refits": 0,
+  "actual_research_model_fits": 0,
+  "synthetic_api_fit_calls": 0,
+  "blocking_issues": [],
+  "next_allowed_task": "qualified approvals and errata",
+  "recovery": "Verify hashes; do not repeat completed successful work",
+  "time": "2026-12-01T11:43:49.487591"
+}
