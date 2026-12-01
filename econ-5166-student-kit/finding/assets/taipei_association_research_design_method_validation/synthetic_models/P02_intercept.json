@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": -541.3332358352022,
+    "diagnostics": {
+      "optimizer_success": true,
+      "score_max_per_weight": 1.6342482922482303e-14,
+      "minimum_H_eigen_per_weight": 5.206249999999984,
+      "H_condition": 1.0,
+      "max_abs_parameter": 1.6498598269330127,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Optimization terminated successfully.",
+      "iterations": 7
+    },
+    "kind": "poisson"
+  },
+  "array_sha256": "2eb427acab68513350624f684c5274d54c20dc860e5a0236c2f5e9feccc79d50",
+  "case": "Count intercept only",
+  "warnings": [],
+  "seconds": 0.014775199932046235
+}

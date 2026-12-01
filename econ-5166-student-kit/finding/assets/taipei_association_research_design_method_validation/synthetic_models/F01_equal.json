@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": 81.02255750645855,
+    "diagnostics": {
+      "optimizer_success": true,
+      "score_max_per_weight": 4.947523872071239e-14,
+      "minimum_H_eigen_per_weight": 0.13615559594434928,
+      "H_condition": 1.776153418329879,
+      "max_abs_parameter": 0.4558113600296075,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Optimization terminated successfully.",
+      "iterations": 7
+    },
+    "kind": "fractional"
+  },
+  "array_sha256": "cd3e6f5864977dd1604c493a7e2d421176e4f8226fb740edd4f28c3d2eca5dcf",
+  "case": "Fractional equal rows with0/1",
+  "warnings": [],
+  "seconds": 0.03962900000624359
+}

@@ -1,0 +1,57 @@
+{
+  "id": "Finding07",
+  "title": "分群特徵的概念一致性與跨面向資訊保留存在取捨，有限事故觀測及年度分類不穩定限制行政里固定事故類型的辨識。",
+  "approved": true,
+  "approval": "Qualified student adoption from current attachment; professor/team unconfirmed",
+  "scope": "Original U57 M03/M04 and all12 T5/T24/C4/TC20 K2/3/4 candidates; fixed456 Taipei villages, 2024–2025, original preprocessing and diagnostics",
+  "evidence": {
+    "information_retention_matrix.csv": {
+      "path": "finding/assets/taipei_clustering_design_reassessment/information_retention_matrix.csv",
+      "sha256": "5822be0b56643a3207ff32bb896577d11377f6edf7d797c9ce114f279fe9c023"
+    },
+    "information_loss_comparison.csv": {
+      "path": "finding/assets/taipei_clustering_design_reassessment/information_loss_comparison.csv",
+      "sha256": "7247eb0d6d9ed1a014df6d1a7ccebf93584c52f8bc8dbe9316d4a29359f4a91b"
+    },
+    "candidate_overview.csv": {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_overview.csv",
+      "sha256": "acb6fbca5a38d87fb2ebeee9ef630f74eb43c0a4403a5ca51f53958fd02984fb"
+    },
+    "candidate_subsample_stability.csv": {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_subsample_stability.csv",
+      "sha256": "a5791e499f586077cb1e0fd12dc3ec893525c239e1854077a33dcf860182eed9"
+    },
+    "candidate_accident_sampling_stability.csv": {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_accident_sampling_stability.csv",
+      "sha256": "9ff87cdb1a0f793f0b3c3aaa26a6d1b935269b6b4ed8b4d3d908af961dfd37f0"
+    },
+    "candidate_temporal_stability.json": {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_temporal_stability.json",
+      "sha256": "41636a03cdf0fd4374930597738f04bb88c25e88f706b7ea1f3e7f5086ddb12a"
+    },
+    "candidate_smoothing_sensitivity.csv": {
+      "path": "finding/assets/taipei_clustering_design_reassessment/candidate_smoothing_sensitivity.csv",
+      "sha256": "2ea174a1a82822629f88c0ef72802247f74b479eaabf73d014fa272426584eb2"
+    }
+  },
+  "errata": {
+    "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/unit57_numerical_errata.json",
+    "sha256": "f3b0eb4b5b52b99d0e08f385b760a2d27acf890e42406c2d21ef8cb9e5699b96"
+  },
+  "corrected_values": {
+    "M03_residual_percent": 0.276797746,
+    "TC20_K3_residual_percent": 1.254306451,
+    "T5_K3_collision_loss_pp": 24.94007558,
+    "T5_K3_location_loss_pp": 14.638940762
+  },
+  "interpretation": "Conceptual clarity, common-scale retention, village subsampling, event perturbation, annual prediction and smoothing measure different properties. Simpler names incur information loss; observed annual weakness limits fixed-type interpretation.",
+  "counterevidence": "K2 subsample stability and C4/T5 conceptual clarity; original models still compress information",
+  "prohibited": [
+    "all clustering fails",
+    "annual instability solely finite records or solely real temporal change",
+    "reader understanding established",
+    "U57 annual results transferred to M03",
+    "causal or predictive validation"
+  ],
+  "new_finding08_created": false
+}

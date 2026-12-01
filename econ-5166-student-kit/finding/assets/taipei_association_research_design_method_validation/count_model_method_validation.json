@@ -1,0 +1,157 @@
+{
+  "tests": [
+    {
+      "test": "Poisson intercept equals sample mean",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.5987211554602254e-14,
+        "standardized_max": 3.0707729276546947e-15
+      }
+    },
+    {
+      "test": "PPML independent package prediction",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.785020628148231e-09,
+        "standardized_max": 6.160056929218939e-10
+      }
+    },
+    {
+      "test": "Offset units preserve fitted expected counts",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.840968763161982e-09,
+        "standardized_max": 6.204327036291257e-10
+      }
+    },
+    {
+      "test": "Offset intercept shifts correctly",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.34802408019641e-10,
+        "standardized_max": 2.4233806388475187e-11
+      }
+    },
+    {
+      "test": "Valid accident offset legal",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "PPML objective score",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.485216085318825e-09,
+        "standardized_max": 3.4193429573068656e-11
+      }
+    },
+    {
+      "test": "PPML Hessian",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.879378927100333e-09,
+        "standardized_max": 1.3472556798607982e-11
+      }
+    },
+    {
+      "test": "Offset zero rejected",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Negative count rejected",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Rank deficiency rejected",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "NB2 alpha part of parameter vector",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "alpha_positive": true,
+        "H_condition": 3.394483197885742,
+        "inference_eligible_curvature": false
+      }
+    },
+    {
+      "test": "NB2 full score incl alpha",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.064997097386609e-09,
+        "standardized_max": 5.064997097386609e-09
+      }
+    },
+    {
+      "test": "NB2 full Hessian incl mean-dispersion cross-block",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.5917279938548745e-08,
+        "standardized_max": 1.0912435034745503e-10
+      }
+    },
+    {
+      "test": "NB2 per-row score sum",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.950893705189183e-14,
+        "standardized_max": 6.950893705189183e-14
+      }
+    },
+    {
+      "test": "Nonfinite / nonconvergence handling",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 0.0,
+        "minimum_H_eigen_per_weight": 1.0,
+        "H_condition": null,
+        "max_abs_parameter": null,
+        "stationary": true,
+        "finite_reliable_point": false,
+        "inference_eligible_curvature": false,
+        "failure_reason": "nonstationarity / separation candidate / weak curvature / rank or parameter growth; retain failure, no silent remedy"
+      }
+    },
+    {
+      "test": "Count conditional mean ratio",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.661338147750939e-16,
+        "standardized_max": 5.699292655521342e-16
+      }
+    }
+  ],
+  "NB2_estimated_alpha": 0.8323328831150604,
+  "NB_GLM_fixed_alpha": 1.0,
+  "NB2_parameter_order": "mean beta then alpha (reported natural alpha, not logalpha)",
+  "NB2_spatial_inference": "Requires full-score covariance and Delta validation below; no automatic extrapolation to alpha-boundary or failed fit",
+  "PPML_mean_not_variance_assumption": true,
+  "real_data_fits": 0,
+  "NB2_estimation_status": {
+    "converged": false,
+    "natural_alpha_derivatives": "Pass",
+    "spatial_AME_inference": "Withheld; requires further validation",
+    "no_restart_or_extra_fit": true
+  }
+}

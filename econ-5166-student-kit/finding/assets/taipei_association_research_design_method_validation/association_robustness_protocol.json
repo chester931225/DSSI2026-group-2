@@ -1,0 +1,86 @@
+{
+  "matrix": [
+    {
+      "dimension": "Annual",
+      "spec": "2024 and2025 separate",
+      "models": 7,
+      "refits": 14,
+      "sample_change": true,
+      "estimand_change": "different period; B1 annual, B2/B3 repeated fixed sources",
+      "interpretation": "Not panel912 independent; compare effect values and intervals, not difference of significance"
+    },
+    {
+      "dimension": "LODO",
+      "spec": "12 fixed districts once each",
+      "models": 7,
+      "refits": 84,
+      "sample_change": true,
+      "estimand_change": "retained-city projection",
+      "interpretation": "fixed core spec, rebuild dummies; influence, not predictive CV or12 independent CI"
+    },
+    {
+      "dimension": "low denominator",
+      "spec": "own N>=10 /20",
+      "models": 4,
+      "refits": 8,
+      "sample_change": true,
+      "estimand_change": "restricted supported villages",
+      "interpretation": "No outcome-effect-selected threshold"
+    },
+    {
+      "dimension": "spatial source",
+      "spec": "S1/S2/S3 available3A+3counts only",
+      "models": 6,
+      "refits": 18,
+      "sample_change": true,
+      "estimand_change": "assignment/measurement population; canonical vs historical area qualified",
+      "interpretation": "Conditional18 ceiling; full T5/C4 alternatives unavailable, no newGIS"
+    },
+    {
+      "dimension": "R20",
+      "spec": "only explicitTrue10 excluded,Unknown418 kept",
+      "models": 3,
+      "refits": 3,
+      "sample_change": true,
+      "estimand_change": "record inclusion policy",
+      "interpretation": "Existing C counts only; no allpotentialR20 claim"
+    },
+    {
+      "dimension": "covariance only",
+      "spec": "2kernels×3bands×7primary=42; HC0/HC1×7=14; districtcluster×7=7",
+      "models": 7,
+      "refits": 0,
+      "sample_change": false,
+      "estimand_change": false,
+      "interpretation": "63covariance runs ceiling includes base; no beta changes. Invalid matrices retained without inferred p"
+    },
+    {
+      "dimension": "matched facilities / weighting / form",
+      "spec": "bounded6.3/6.4 supplementary registries",
+      "models": "41supplementary base fits",
+      "refits": "included base48; not extra",
+      "sample_change": "S4 matched sample; weighted objective distinct target",
+      "estimand_change": "explicit per spec",
+      "interpretation": "No Cartesian combinations or all-pairs models"
+    }
+  ],
+  "counts": {
+    "base48": 48,
+    "sensitivity127": 127,
+    "conditional_subset18": 18,
+    "total175": 175,
+    "covariance_only63": 63
+  },
+  "comparison": "Compare magnitude/direction/full uncertainty/source qualifications and counterevidence. Not independent success percentages.",
+  "residual_Moran": {
+    "weights": "originalQueen primary;Queen-like,KNN4,KNN8 sensitivity",
+    "residuals": "fractional raw response residual; countPearson; T5 full5 response residuals sum0; no5 independent tests",
+    "planned_diagnostics": 44,
+    "sample": "induced sample graph, re-row-standardize active neighbors; preserve fullID mapping, isolates zero-weight and component counts; denominator/sumw disclose; no invented neighbors",
+    "permutations": "No automatic iid residual permutation inference; assumptions/number/seed require protocol approval",
+    "interpretation": "Diagnostic not proof correct model; not automatic covariance/model switch"
+  },
+  "no_actual_residuals": true,
+  "no_factorial_grid": true,
+  "status": "Proposed; final statistical protocol and empirical execution NOT approved"
+}

@@ -1,0 +1,14 @@
+{
+  "label": "Synthetic Data — Not Taipei Empirical Results",
+  "seed_response": 61040,
+  "n_response": 120,
+  "X": "intercept,Uniform(-1.4,1.4),Normal(0,.7)",
+  "N": "integer6..54",
+  "T": "Binomial(N,logistic(.1+.45x1−.25x2)); first0,lastN artificial boundary fixtures",
+  "seed_composition": 61041,
+  "composition_N": "integers5..59",
+  "seed_count": 61049,
+  "seed_coordinates": 61055,
+  "real_data_inputs": [],
+  "no_true_empirical_inference": true
+}

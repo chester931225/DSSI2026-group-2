@@ -1,0 +1,50 @@
+{
+  "references": [
+    {
+      "author": "Papke & Wooldridge",
+      "year": "1993 working paper;1996 journal article distinction retained",
+      "title": "Econometric Methods for Fractional Response Variables",
+      "url": "https://www.nber.org/system/files/working_papers/t0147/t0147.pdf",
+      "access": "Primary abstract/search-indexed PDF; landing403, not claimed full paper read",
+      "use": "Fractional conditional mean with observed0/1; no ad hoc boundary transformation"
+    },
+    {
+      "author": "Mullahy",
+      "year": 2015,
+      "title": "Multivariate Fractional Regression Estimation of Econometric Share Models",
+      "DOI": "10.1515/jem-2012-0006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30079291/",
+      "access": "Primary bibliographic abstract; PMC recaptcha, not full text read",
+      "use": "Conditional means for complete share vectors with boundaries; implementation independently numerically verified"
+    },
+    {
+      "author": "Conley",
+      "year": 1999,
+      "title": "GMM estimation with cross sectional dependence",
+      "DOI": "10.1016/S0304-4076(98)00084-0",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0304407698000840",
+      "access": "Primary publisher metadata and abstract",
+      "use": "Spatial distance / model-based asymptotic moment inference; not proof of finite-city validity or arbitrary kernel PSD"
+    },
+    {
+      "author": "Holm",
+      "year": 1979,
+      "title": "A simple sequentially rejective multiple test procedure",
+      "url": "https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf",
+      "access": "Original paper search-indexed text; direct403, not full paper read",
+      "use": "Sequential FWER adjustment given valid marginal p-values; no independence requirement"
+    },
+    {
+      "author": "Wendland",
+      "year": 1995,
+      "title": "Piecewise polynomial, positive definite and compactly supported radial functions of minimal degree",
+      "DOI": "10.1007/BF02123482",
+      "url": "https://eref.uni-bayreuth.de/id/eprint/55365/",
+      "access": "Author institution bibliographic record",
+      "use": "Compact radial kernel provenance; chosen explicit function and arithmetic tested, no claim all kernels PSD"
+    }
+  ],
+  "local_source": "Installed scipy/statsmodels numerical APIs inspected; NB2 _transparams source and internal Poisson initialization recorded",
+  "equations": "User supplied formulas + explicit derivation and independent finite-difference validation",
+  "limitations": "No fabricated full-text access, page quotes or literature-backed finite-sample coverage claim"
+}

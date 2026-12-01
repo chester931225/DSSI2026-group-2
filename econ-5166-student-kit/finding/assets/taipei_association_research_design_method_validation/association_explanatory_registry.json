@@ -1,0 +1,159 @@
+{
+  "variables": [
+    {
+      "variable": "population_density",
+      "unit": "persons/km²",
+      "reporting_increment": 10000,
+      "role": "core candidate",
+      "transform": "x/reporting_increment, no standardization or new research field",
+      "period": "B1 true2024/2025; B3 fixed snapshot",
+      "limitation": "registered monthly population, not people flow",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "elderly_ratio",
+      "unit": "fraction",
+      "reporting_increment": 0.1,
+      "role": "core candidate",
+      "transform": "x/reporting_increment, no standardization or new research field",
+      "period": "B1 true2024/2025; B3 fixed snapshot",
+      "limitation": "person-month age stock; omitted middle-age composition",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "children_ratio",
+      "unit": "fraction",
+      "reporting_increment": 0.05,
+      "role": "core candidate",
+      "transform": "x/reporting_increment, no standardization or new research field",
+      "period": "B1 true2024/2025; B3 fixed snapshot",
+      "limitation": "person-month age stock; shared denominator",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "osm_road_density",
+      "unit": "km/km²",
+      "reporting_increment": 5,
+      "role": "core candidate",
+      "transform": "x/reporting_increment, no standardization or new research field",
+      "period": "B1 true2024/2025; B3 fixed snapshot",
+      "limitation": "OSM2025-01-01 network length, not VKT",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "osm_major_road_ratio",
+      "unit": "fraction",
+      "reporting_increment": 0.1,
+      "role": "core candidate",
+      "transform": "x/reporting_increment, no standardization or new research field",
+      "period": "B1 true2024/2025; B3 fixed snapshot",
+      "limitation": "nested Lmajor/L, six original major classes; not speed",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "observed_signal_location_density",
+      "unit": "locations/km²",
+      "reporting_increment": "1 original unit; finite changes within observed support only",
+      "role": "conditional supplementary; MRT2026 descriptive only",
+      "period": "signal filename2023; crosswalk package2024; width mixed; MRT2026",
+      "limitation": "metadata/acquisition dates not observation dates; source coverage incomplete; width3NA; MRT after accident period",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "crosswalk_area_ratio",
+      "unit": "fraction",
+      "reporting_increment": "1 original unit; finite changes within observed support only",
+      "role": "conditional supplementary; MRT2026 descriptive only",
+      "period": "signal filename2023; crosswalk package2024; width mixed; MRT2026",
+      "limitation": "metadata/acquisition dates not observation dates; source coverage incomplete; width3NA; MRT after accident period",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "median_annotated_road_width",
+      "unit": "m",
+      "reporting_increment": "1 original unit; finite changes within observed support only",
+      "role": "conditional supplementary; MRT2026 descriptive only",
+      "period": "signal filename2023; crosswalk package2024; width mixed; MRT2026",
+      "limitation": "metadata/acquisition dates not observation dates; source coverage incomplete; width3NA; MRT after accident period",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "mrt_entrance_buffer_500m_ratio",
+      "unit": "fraction",
+      "reporting_increment": "1 original unit; finite changes within observed support only",
+      "role": "conditional supplementary; MRT2026 descriptive only",
+      "period": "signal filename2023; crosswalk package2024; width mixed; MRT2026",
+      "limitation": "metadata/acquisition dates not observation dates; source coverage incomplete; width3NA; MRT after accident period",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "mrt_entrance_density",
+      "unit": "locations/km²",
+      "reporting_increment": "1 original unit; finite changes within observed support only",
+      "role": "conditional supplementary; MRT2026 descriptive only",
+      "period": "signal filename2023; crosswalk package2024; width mixed; MRT2026",
+      "limitation": "metadata/acquisition dates not observation dates; source coverage incomplete; width3NA; MRT after accident period",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "residential_observed_share",
+      "unit": "observed fraction of known zoning partition",
+      "reporting_increment": 0.1,
+      "role": "restricted descriptive / bounds; excluded primary conditional regressions",
+      "period": "fixed source; legal historical applicability unknown",
+      "limitation": "GradeB / unknown Q /20 bounds include0; not full actual-use composition, no renormalizing five shares or NA-to0; group bounds not regression bounds",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "commercial_observed_share",
+      "unit": "observed fraction of known zoning partition",
+      "reporting_increment": 0.1,
+      "role": "restricted descriptive / bounds; excluded primary conditional regressions",
+      "period": "fixed source; legal historical applicability unknown",
+      "limitation": "GradeB / unknown Q /20 bounds include0; not full actual-use composition, no renormalizing five shares or NA-to0; group bounds not regression bounds",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "industrial_observed_share",
+      "unit": "observed fraction of known zoning partition",
+      "reporting_increment": 0.1,
+      "role": "restricted descriptive / bounds; excluded primary conditional regressions",
+      "period": "fixed source; legal historical applicability unknown",
+      "limitation": "GradeB / unknown Q /20 bounds include0; not full actual-use composition, no renormalizing five shares or NA-to0; group bounds not regression bounds",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "educational_observed_share",
+      "unit": "observed fraction of known zoning partition",
+      "reporting_increment": 0.1,
+      "role": "restricted descriptive / bounds; excluded primary conditional regressions",
+      "period": "fixed source; legal historical applicability unknown",
+      "limitation": "GradeB / unknown Q /20 bounds include0; not full actual-use composition, no renormalizing five shares or NA-to0; group bounds not regression bounds",
+      "formal_inclusion_approved": false
+    },
+    {
+      "variable": "park_green_observed_share",
+      "unit": "observed fraction of known zoning partition",
+      "reporting_increment": 0.1,
+      "role": "restricted descriptive / bounds; excluded primary conditional regressions",
+      "period": "fixed source; legal historical applicability unknown",
+      "limitation": "GradeB / unknown Q /20 bounds include0; not full actual-use composition, no renormalizing five shares or NA-to0; group bounds not regression bounds",
+      "formal_inclusion_approved": false
+    }
+  ],
+  "core5_source_contracts": [
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/population_measurement_contract.json",
+      "sha256": "8f19803a95e8c1de42a4e2bcc9751e8df6bee3d2889a5c5067122b9a9b7e2bc8"
+    },
+    {
+      "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/road_network_measurement_contract.json",
+      "sha256": "d28debd26ca3d7be36da78485219e7fbe00e1b36549d3dfc6a5c0fb05f861f3f"
+    }
+  ],
+  "supplementary_original_quantities": "P,L,Lmajor,A exactly retained; R3 count parametrization separate, no new proxies",
+  "all1357entries": {
+    "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/full_variable_inventory.csv",
+    "sha256": "1d3e2b6a02995cda0603dc5ccb9a8e5f4b7b8a7bd005662029095730c6bcde13"
+  }
+}

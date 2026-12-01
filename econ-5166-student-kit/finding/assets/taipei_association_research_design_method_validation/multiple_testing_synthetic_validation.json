@@ -1,0 +1,124 @@
+{
+  "tests": [
+    {
+      "test": "Holm against independent installed implementation",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Unavailable test preserves11 family slots",
+      "family": "Holm",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Holm boundary/ties [0.0, 0.0, 0.0, 0.0]",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Holm boundary/ties [1.0, 1.0, 1.0, 1.0]",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Holm boundary/ties [0.02, 0.02, 0.03, 0.4]",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Holm illegal p rejected",
+      "family": "Holm",
+      "status": "Pass",
+      "details": null
+    }
+  ],
+  "artificial_example": {
+    "actual_raw": [
+      0.001,
+      0.02,
+      0.04,
+      0.005,
+      0.4,
+      null,
+      0.9,
+      0.2,
+      0.015,
+      0.07,
+      0.01
+    ],
+    "adjustment_inputs": [
+      0.001,
+      0.02,
+      0.04,
+      0.005,
+      0.4,
+      1.0,
+      0.9,
+      0.2,
+      0.015,
+      0.07,
+      0.01
+    ],
+    "adjusted_actual": [
+      0.011,
+      0.14,
+      0.24,
+      0.05,
+      1.0,
+      null,
+      1.0,
+      0.8,
+      0.12,
+      0.35000000000000003,
+      0.09
+    ],
+    "adjusted_with_placeholders": [
+      0.011,
+      0.14,
+      0.24,
+      0.05,
+      1.0,
+      1.0,
+      1.0,
+      0.8,
+      0.12,
+      0.35000000000000003,
+      0.09
+    ],
+    "unavailable": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "family_size": 11,
+    "placeholder_is_not_empirical_p": true
+  },
+  "NA_serialization": "Unavailable actual p and adjusted p are JSON null; adjustment placeholders remain explicit1",
+  "real_pvalues": 0,
+  "does_not_repair_invalid_spatial_p": true
+}

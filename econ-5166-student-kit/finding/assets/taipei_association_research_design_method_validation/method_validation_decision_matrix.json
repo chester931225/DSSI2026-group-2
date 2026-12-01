@@ -1,0 +1,141 @@
+{
+  "methods": [
+    {
+      "method": "OLS",
+      "point_estimation": "Validated on synthetic fixtures",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "bounded baseline only",
+      "limitation": "linear fractions may predict outside[0,1]",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "Fractional Logit",
+      "point_estimation": "Validated on synthetic fixtures",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "primary original scalar fractions",
+      "limitation": "equal-village QMLE; original ratio not event Bernoulli iid",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "Grouped Binomial",
+      "point_estimation": "Validated on synthetic fixtures",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "denominator-weighted supplement",
+      "limitation": "different estimand; trials not proof independence",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "Quasi-Binomial",
+      "point_estimation": "Not separate point estimator",
+      "numerical_inference": "Scale API only; not independent spatial estimator",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "dispersion diagnostic only",
+      "limitation": "Pearson scale is not a distinct true likelihood / spatial correction",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "Multivariate fractional softmax",
+      "point_estimation": "Validated on synthetic fixtures",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "primary T5 age globals; supplementaryC4",
+      "limitation": "fullscore/H/AME validated on artificial cases, not finite-city coverage",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "PPML",
+      "point_estimation": "Validated on synthetic fixtures",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "primary burden and concentration",
+      "limitation": "mean conditions; variance need not equal mean; area not exposure",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "NB2 estimated alpha",
+      "point_estimation": "Not reliably converged; deferred",
+      "numerical_inference": "Blocked by optimizer nonconvergence; no NB2 spatial/AME claim",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "deferred sensitivity candidate; no reliable inference in current fixture",
+      "limitation": "joint natural-alpha score/H derivatives passed, but saved optimizer did NOT converge; spatial/AME validation withheld, no extra optimizer search",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "GLM NB fixed alpha",
+      "point_estimation": "Validated on synthetic fixtures",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "artificial reference only",
+      "limitation": "fixed assumption not estimated dispersion",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "SpatialHAC Wendland",
+      "point_estimation": "Not separate point estimator",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "proposed covariance primary",
+      "limitation": "matrix arithmetic valid on fixtures, model/process asymptotic conditions unproven",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "SpatialHAC Bartlett",
+      "point_estimation": "Not separate point estimator",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "bounded covariance comparison",
+      "limitation": "radial matrix may fail PSD; block affected inference",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    },
+    {
+      "method": "District cluster12",
+      "point_estimation": "Not separate point estimator",
+      "numerical_inference": "Score sandwich / Delta / Wald fixtures validated where covariance admissible",
+      "substantive_inference": "Conditional and pending; not established by synthetic tests",
+      "role": "limited covariance sensitivity",
+      "limitation": "few clusters; no validated small-cluster correction",
+      "student_specific_method_approved": false,
+      "recommendation": "candidate within qualified scope"
+    }
+  ],
+  "composition_gate": "A numerical point+AME+fullscore covariance fixtures passed; adoption pending. Does not assert general existence or empirical valid inference.",
+  "spatial_gate": "A compatible sumscore arithmetic+Delta/Wald fixtures passed for listed models; NB2 withheld; admissibility and process assumptions checked anew for each actual fit, adoption pending",
+  "numerical_checks": 139,
+  "synthetic_charged_attempts": 34,
+  "actual_estimator_calls": 32,
+  "real_data_fits": 0,
+  "recommended": "Equal-village fractional scalar + full T5 softmax; C4 supplementary; PPML counts with declared free-area / area-time / validN targets; Wendland1000 candidate covariance,500/2000 bounded sensitivity; Holm11; descriptive fallback when inference fails",
+  "not_recommended": [
+    "all15X in every model",
+    "trial weighting substituted for equal-village primary",
+    "B2 primary conditional regression",
+    "T24/TC20 high-dimensional formal models now",
+    "HC1 labeled spatial",
+    "outcome-selected kernels, variables or cutoffs"
+  ],
+  "pending": [
+    "specific outcome/X and primary11 tests",
+    "REG-S3 FE and matched sample",
+    "full T5/C4 method adoption and references",
+    "PPML/NB and offset/free area roles",
+    "SpatialHAC kernel and bandwidths / covariance fallback",
+    "process inference assumptions and CI/Wald",
+    "Holm fixed11 and NA policy",
+    "175futurefit ceiling /63covruns",
+    "final protocol proposed_v1_0",
+    "explicit Unit6.2 execution authorization"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "version": "proposed_v1_0",
+  "status": "Proposed; final statistical protocol and empirical execution NOT approved",
+  "approved": false,
+  "created": "2026-12-01",
+  "seen_information": "Chapter3–5/U57/U58 descriptive evidence and Unit61 synthetic validation; no new real association coefficients or tests",
+  "approval_source": "fa202d00396c7a5daedcc180436005a67a58734fa100b4198451f2e6949ced5e",
+  "framework": "research_framework_revision_3_0_approved.json",
+  "primary_models": [
+    "F-intersection_ratio-S3-E",
+    "F-rear_end_ratio-S3-E",
+    "F-pedestrian_collision_ratio-S3-E",
+    "M-T5-S3-E",
+    "P-N-freeA-S3",
+    "P-J-freeA-S3",
+    "P-N-areaTime-S3"
+  ],
+  "primary11": [
+    "PC01",
+    "PC02",
+    "PC03",
+    "PC04",
+    "PC05",
+    "PC06",
+    "PC07",
+    "PC08",
+    "PC09",
+    "PC10",
+    "PC11"
+  ],
+  "unit_sequence": "6.1 completed -> human statistical review -> separately authorized6.2 exploration ->6.3 fractions/composition ->6.4burden ->6.5spatial/annual/robustness",
+  "core_contracts": {
+    "association_estimand_registry.json": "7186254de6a476e78b05487b1eb6659dbb9b3c74c174fa3eadd73a0bc3c65392",
+    "association_outcome_registry.json": "9e17b08226109bbc5efa92942fda48a90514c533f0621c4c4852011af5e0b24b",
+    "association_explanatory_registry.json": "69b6e9d2336ccf44dfee00aae3001dc0a87742d36b9f6cff61180619e965b958",
+    "association_sample_contract.json": "d5df02ea558a94da7575069300ffef4bf961aa1994735f63c187e49e55b45d9f",
+    "association_hypothesis_registry.json": "abeba7250aedc85bd164fe9b0cd134b3bb6064e1f2dc63351b98c3152177f62d",
+    "exploratory_association_protocol.json": "e7ac2e5967b83ea51fd580b14ce015c84966aa59775537b0213c920b037b25c0",
+    "association_model_specification_registry.json": "619b77e91cc94f045df79c8c85c8bcde9e799aee201930e19f3fe40cd5915d74",
+    "spatial_hac_method_protocol.json": "a9740e7b377e32eb2cba8b876b8179502528f2d12e305b37681cd71c404ec4fa",
+    "statistical_inference_protocol.json": "4edeba46501fe83895da12e822288f1fd191f54e0e93f956b7ff2377d83bd184",
+    "multiple_testing_protocol.json": "27dc0f6c72e72f343cd4557fcc57fdd5df9656c3ff07dac730d63e99e2214f6b",
+    "common_denominator_model_protocol.json": "fd9069d6e9885c0304dab06d2599fa448ee8fe2077161ed82eead529f403617e",
+    "association_robustness_protocol.json": "bfc2a396dc12d8ca4b62ced4da29d69611dd63eb46e2935c319a120cc7b69bea",
+    "model_failure_policy.json": "506b62b9063fbc4e46a8ddec91507a1bbdbca133188ba5c476923d1368d4ee05",
+    "chapter6_model_budget.csv": "8c36acd221b426e6ae61526f512512c1a1cec133ebd478536bca281d47a52690"
+  },
+  "change_rule": "After viewing real outcomes/associations, any change versioned with timestamp, reason, seen evidence, scope and student approval; no retrospective preregistration",
+  "no_automatic_fallback_tests": "Unidentifiable or invalid covariance tests remain NA in fixed family; descriptive point only if valid",
+  "execution_authorized": {
+    "6.2": false,
+    "6.3": false,
+    "6.4": false,
+    "6.5": false
+  },
+  "STOP": true,
+  "NB2_status": "Deferred inference due to failed synthetic convergence; derivative checks passed. Reuse matched PPML starting beta to avoid extra initialization fits within175 ceiling.",
+  "implementation_SHA": {
+    "finding/association_methods/__init__.py": "b6f9d66920d911cfb790e4f51342c8e08ef691ada643e62cecc32302f7530858",
+    "finding/association_methods/association_marginal_effects.py": "c381c9767582b409b6198d58efc384ef3d6b3fae3e6c12f256efe0eb3df61020",
+    "finding/association_methods/association_multiple_testing.py": "96e2cd704c9344056457a6bcc3d5e942a4d7ad08ab49376e1843560b01298561",
+    "finding/association_methods/count_association_methods.py": "18e54acfa293c666c6dcbb5edcfd9afcf5f76af5482b78ab89144cb3e9055c8d",
+    "finding/association_methods/fractional_response_methods.py": "398d833490f82cc437302869af3f9c19e15ba1c7f0fb3ac19c027f0c0809262d",
+    "finding/association_methods/multivariate_fractional_methods.py": "82c48a612b35aad6e2060dfa010f42501f55955ce757d1021cdbd57c9fd57f3c",
+    "finding/association_methods/spatial_score_covariance.py": "4cd7993a5a0d0bd5a979ad690aedda465a412866030cff0f56ec73ad91d49016"
+  },
+  "validation_tolerance_SHA": "4f709079bfa9c9757015e1d47677d27e583df18bdfe7230dfe40003d94dd5f0f",
+  "validation_evidence_SHA": {
+    "unit61_independent_numerical_verification.json": "541e67262849a5926345621d26122fc2b21c53a84bf8f5a309d27dc911914bc9",
+    "spatial_hac_synthetic_validation.json": "b5b14b3c7cb81a2c01df52830aedc7751790e5dcdf20e4845483ae7622fbeae1",
+    "multivariate_fractional_method_validation.json": "a3e960704a64bb995c6c34489a8ceba2327a939788c35b1439fbec7893521fe2",
+    "count_model_method_validation.json": "d2be687e45332f8d0ecb446e624f48b64ad17b94d5fff9f89328fb680007284a",
+    "synthetic_experiment_registry.json": "eee243f5bb82bd8acebd563002ccd0ad634476cbc3a828457f657a8d01eed77b"
+  }
+}

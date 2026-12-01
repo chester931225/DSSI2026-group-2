@@ -1,0 +1,379 @@
+{
+  "tests": [
+    {
+      "test": "fractional AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.980227176152539e-12,
+        "standardized_max": 2.980227176152539e-12
+      }
+    },
+    {
+      "test": "fractional Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.9636937435434385e-15,
+        "standardized_max": 2.9636937435434385e-15
+      }
+    },
+    {
+      "test": "grouped AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.971450780402506e-12,
+        "standardized_max": 1.971450780402506e-12
+      }
+    },
+    {
+      "test": "grouped Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6262219435653202e-15,
+        "standardized_max": 1.6262219435653202e-15
+      }
+    },
+    {
+      "test": "OLS AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.878009025015672e-13,
+        "standardized_max": 3.878009025015672e-13
+      }
+    },
+    {
+      "test": "OLS Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 9.839134715305953e-17,
+        "standardized_max": 9.839134715305953e-17
+      }
+    },
+    {
+      "test": "composition4 AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.57522908448027e-12,
+        "standardized_max": 4.57522908448027e-12
+      }
+    },
+    {
+      "test": "composition4 AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition4 AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.799771691210708e-13,
+        "standardized_max": 4.799771691210708e-13
+      }
+    },
+    {
+      "test": "composition4 Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.648273511572489e-15,
+        "standardized_max": 6.648273511572489e-15
+      }
+    },
+    {
+      "test": "composition4_weighted AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.918015213822846e-12,
+        "standardized_max": 4.918015213822846e-12
+      }
+    },
+    {
+      "test": "composition4_weighted AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition4_weighted AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3308798507694064e-13,
+        "standardized_max": 1.3308798507694064e-13
+      }
+    },
+    {
+      "test": "composition4_weighted Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.7249832396130805e-15,
+        "standardized_max": 3.7249832396130805e-15
+      }
+    },
+    {
+      "test": "composition5 AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.3604174170799297e-12,
+        "standardized_max": 2.3604174170799297e-12
+      }
+    },
+    {
+      "test": "composition5 AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition5 AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.6334490144108713e-13,
+        "standardized_max": 2.6334490144108713e-13
+      }
+    },
+    {
+      "test": "composition5 Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.708798134056945e-15,
+        "standardized_max": 3.708798134056945e-15
+      }
+    },
+    {
+      "test": "PPML AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.72573124865994e-11,
+        "standardized_max": 1.586907578840757e-11
+      }
+    },
+    {
+      "test": "PPML Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.188818570836304e-12,
+        "standardized_max": 2.188818570836304e-12
+      }
+    },
+    {
+      "test": "composition5_weighted AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.560993084266272e-12,
+        "standardized_max": 2.560993084266272e-12
+      }
+    },
+    {
+      "test": "composition5_weighted AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition5_weighted AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.101997825272207e-13,
+        "standardized_max": 3.101997825272207e-13
+      }
+    },
+    {
+      "test": "composition5_weighted Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.1088194910315562e-15,
+        "standardized_max": 1.1088194910315562e-15
+      }
+    },
+    {
+      "test": "fractional explicit denominator-weighted AME average",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3877787807814457e-17,
+        "standardized_max": 1.3877787807814457e-17
+      }
+    },
+    {
+      "test": "composition4 explicit denominator-weighted AME average",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.551115123125783e-17,
+        "standardized_max": 5.551115123125783e-17
+      }
+    }
+  ],
+  "model_results": [
+    {
+      "model": "fractional",
+      "analytical_AME": [
+        0.1099146530511758
+      ],
+      "numerical_error": {
+        "absolute_max": 2.980227176152539e-12,
+        "standardized_max": 2.980227176152539e-12
+      },
+      "Delta_variance": [
+        0.00012057110536144485
+      ],
+      "closure": null,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    },
+    {
+      "model": "grouped",
+      "analytical_AME": [
+        0.11542728623262963
+      ],
+      "numerical_error": {
+        "absolute_max": 1.971450780402506e-12,
+        "standardized_max": 1.971450780402506e-12
+      },
+      "Delta_variance": [
+        0.00010574395832223937
+      ],
+      "closure": null,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    },
+    {
+      "model": "OLS",
+      "analytical_AME": [
+        0.11099079871763019
+      ],
+      "numerical_error": {
+        "absolute_max": 3.878009025015672e-13,
+        "standardized_max": 3.878009025015672e-13
+      },
+      "Delta_variance": [
+        0.00012686833853609643
+      ],
+      "closure": null,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    },
+    {
+      "model": "composition4",
+      "analytical_AME": [
+        0.00889447875433395,
+        -0.1466681935804051,
+        0.14156408901485135,
+        -0.003790374188780239
+      ],
+      "numerical_error": {
+        "absolute_max": 4.799771691210708e-13,
+        "standardized_max": 4.799771691210708e-13
+      },
+      "Delta_variance": [
+        0.0001346283485908152,
+        0.00015398442282964935,
+        0.00010890438490965811,
+        7.804777472852025e-05
+      ],
+      "closure": -3.9898639947466563e-17,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    },
+    {
+      "model": "composition4_weighted",
+      "analytical_AME": [
+        0.017536282286480905,
+        -0.15335654877473848,
+        0.14298368230765302,
+        -0.007163415819395438
+      ],
+      "numerical_error": {
+        "absolute_max": 1.3308798507694064e-13,
+        "standardized_max": 1.3308798507694064e-13
+      },
+      "Delta_variance": [
+        7.72375920971229e-05,
+        9.439936865259253e-05,
+        8.311838241874423e-05,
+        6.212742678102145e-05
+      ],
+      "closure": 8.673617379884035e-18,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    },
+    {
+      "model": "composition5",
+      "analytical_AME": [
+        -0.037364272099734884,
+        0.03734193866660213,
+        0.030743320610238652,
+        -0.07715506526865476,
+        0.046434078091548835
+      ],
+      "numerical_error": {
+        "absolute_max": 2.6334490144108713e-13,
+        "standardized_max": 2.6334490144108713e-13
+      },
+      "Delta_variance": [
+        8.286572622403426e-05,
+        6.210725531156591e-05,
+        0.00010088816032240345,
+        0.00011984728091802069,
+        5.7483117156152955e-05
+      ],
+      "closure": -2.0816681711721685e-17,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    },
+    {
+      "model": "PPML",
+      "analytical_AME": [
+        1.6241242136010243
+      ],
+      "numerical_error": {
+        "absolute_max": 8.72573124865994e-11,
+        "standardized_max": 1.586907578840757e-11
+      },
+      "Delta_variance": [
+        0.06882745695804918
+      ],
+      "closure": null,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    },
+    {
+      "model": "composition5_weighted",
+      "analytical_AME": [
+        -0.042738538744330805,
+        0.03877308012456537,
+        0.02940547600552547,
+        -0.06790479704633405,
+        0.04246477966057401
+      ],
+      "numerical_error": {
+        "absolute_max": 3.101997825272207e-13,
+        "standardized_max": 3.101997825272207e-13
+      },
+      "Delta_variance": [
+        9.235000198035103e-05,
+        4.341747891988108e-05,
+        7.163371376680222e-05,
+        5.70033945451328e-05,
+        5.0467653317296986e-05
+      ],
+      "closure": 0.0,
+      "averaging_weights": "equal rows for this check; objective weights independent"
+    }
+  ],
+  "weights": "Fit objective weights and AME averaging weights specified separately",
+  "finite_changes": "Derivative ×increment need not equal nonlinear finite prediction difference; support restrictions before true-data finite changes",
+  "real_data_effects": 0
+}

@@ -1,0 +1,33 @@
+{
+  "score_convention": "un-normalized sum score per observation, including actual objective weights",
+  "formula": "H=sum(-d score_i/dtheta); M=sum_i sum_j K(d_ij/h) score_i score_jtranspose; V=solve(H,I) M solve(H,I)transpose; no extra N factor",
+  "bread": "exact model H; full joint-category blocks; full mean/alpha NB2 blocks if validated",
+  "kernels": {
+    "Bartlett": "max(1-d/h,0); compact support / diag1; radial Euclidean kernel need not be PSD in2D",
+    "Wendland": "(1-r)_+^4(1+4r), r=d/h; fixed positive-definite technical alternative, not result-selected correction"
+  },
+  "bandwidths_m": [
+    500,
+    1000,
+    2000
+  ],
+  "proposed_primary": {
+    "kernel": "Wendland",
+    "bandwidth_m": 1000,
+    "approval": false,
+    "reason": "Predeclared compact positive-definite alternative avoids material Bartlett covariance failures; no empirical SE or significance used"
+  },
+  "Bartlett_role": "bounded comparison with validity diagnostics; invalid covariance blocks inferential output, never clipped",
+  "coordinates": "existing EPSG3826 representative_points_m only; no boundary/GIS refit; representative distance != full polygon distance",
+  "matrix_policy": "Check dimensions, finite, symmetry1e-10, variance nonnegative, eigenvalue relative tolerance1e-10, rank and condition<=1e12; no pinv, eigen clipping or replacing negative variances with0. Preserve original matrix. Tiny floating negative eigen roundoff may be recorded but any inadmissible restriction blocks Wald.",
+  "small_sample": "Single fixed city456,12 districts; compact kernel tests establish arithmetic only, not consistency/coverage, independence, stationarity or optimal bandwidth. HC1 not spatial;12-cluster asymptotics fragile.",
+  "score_compatibility": [
+    "OLS X residual",
+    "fractional X(y-mu)",
+    "grouped N X(y-mu)",
+    "softmax weighted category-stacked X(p-pi)",
+    "PPML X(Y-mu)",
+    "NB2 full mean+alpha score"
+  ],
+  "adoption": "Proposed; final statistical protocol and empirical execution NOT approved"
+}

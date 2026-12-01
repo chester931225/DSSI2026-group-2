@@ -1,0 +1,468 @@
+{
+  "checks": [
+    {
+      "check": "1937historical observed /689expected preserved",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json"
+    },
+    {
+      "check": "pinned data/processed/association/taipei_association_pooled.csv",
+      "status": "Pass",
+      "evidence": "original expected SHA"
+    },
+    {
+      "check": "pinned data/processed/association/taipei_association_annual.csv",
+      "status": "Pass",
+      "evidence": "original expected SHA"
+    },
+    {
+      "check": "pinned data/code/validate_taipei_association_ready.py",
+      "status": "Pass",
+      "evidence": "original expected SHA"
+    },
+    {
+      "check": "pinned finding/assets/taipei_research_framework_transition_pre_association_audit/delivery_manifest.json",
+      "status": "Pass",
+      "evidence": "original expected SHA"
+    },
+    {
+      "check": "durable unique34 attempts",
+      "status": "Pass",
+      "evidence": "synthetic_experiment_registry.json"
+    },
+    {
+      "check": "family caps",
+      "status": "Pass",
+      "evidence": "frozen40/80/40/40 total200"
+    },
+    {
+      "check": "no unfinished calls",
+      "status": "Pass",
+      "evidence": "durable status"
+    },
+    {
+      "check": "32 actual estimator calls and2prechecks",
+      "status": "Pass",
+      "evidence": "ledger"
+    },
+    {
+      "check": "hidden NB initialization charged",
+      "status": "Pass",
+      "evidence": "installed source, cached parent call"
+    },
+    {
+      "check": "cached C01_intercept_equal",
+      "status": "Pass",
+      "evidence": "C01_intercept_equal.json"
+    },
+    {
+      "check": "cached C02_intercept_weighted",
+      "status": "Pass",
+      "evidence": "C02_intercept_weighted.json"
+    },
+    {
+      "check": "cached C2E",
+      "status": "Pass",
+      "evidence": "C2E.json"
+    },
+    {
+      "check": "cached C2W",
+      "status": "Pass",
+      "evidence": "C2W.json"
+    },
+    {
+      "check": "cached C3E",
+      "status": "Pass",
+      "evidence": "C3E.json"
+    },
+    {
+      "check": "cached C3W",
+      "status": "Pass",
+      "evidence": "C3W.json"
+    },
+    {
+      "check": "cached C4E",
+      "status": "Pass",
+      "evidence": "C4E.json"
+    },
+    {
+      "check": "cached C4EXPANDED",
+      "status": "Pass",
+      "evidence": "C4EXPANDED.json"
+    },
+    {
+      "check": "cached C4NEWTON",
+      "status": "Pass",
+      "evidence": "C4NEWTON.json"
+    },
+    {
+      "check": "cached C4PERM",
+      "status": "Pass",
+      "evidence": "C4PERM.json"
+    },
+    {
+      "check": "cached C4REF",
+      "status": "Pass",
+      "evidence": "C4REF.json"
+    },
+    {
+      "check": "cached C4W",
+      "status": "Pass",
+      "evidence": "C4W.json"
+    },
+    {
+      "check": "cached C5E",
+      "status": "Pass",
+      "evidence": "C5E.json"
+    },
+    {
+      "check": "cached C5W",
+      "status": "Pass",
+      "evidence": "C5W.json"
+    },
+    {
+      "check": "cached CFAIL_SEPARATION",
+      "status": "Pass",
+      "evidence": "CFAIL_SEPARATION.json"
+    },
+    {
+      "check": "cached F01_equal",
+      "status": "Pass",
+      "evidence": "F01_equal.json"
+    },
+    {
+      "check": "cached F02_weighted",
+      "status": "Pass",
+      "evidence": "F02_weighted.json"
+    },
+    {
+      "check": "cached F03_OLS",
+      "status": "Pass",
+      "evidence": "F03_OLS.json"
+    },
+    {
+      "check": "cached F04_SM_fractional",
+      "status": "Pass",
+      "evidence": "F04_SM_fractional.json"
+    },
+    {
+      "check": "cached F05_SM_grouped",
+      "status": "Pass",
+      "evidence": "F05_SM_grouped.json"
+    },
+    {
+      "check": "cached F06_SM_freq",
+      "status": "Pass",
+      "evidence": "F06_SM_freq.json"
+    },
+    {
+      "check": "cached F07_SM_var",
+      "status": "Pass",
+      "evidence": "F07_SM_var.json"
+    },
+    {
+      "check": "cached F08_binary_equal",
+      "status": "Pass",
+      "evidence": "F08_binary_equal.json"
+    },
+    {
+      "check": "cached F09_binary_weighted",
+      "status": "Pass",
+      "evidence": "F09_binary_weighted.json"
+    },
+    {
+      "check": "cached P01_PPML",
+      "status": "Pass",
+      "evidence": "P01_PPML.json"
+    },
+    {
+      "check": "cached P02_intercept",
+      "status": "Pass",
+      "evidence": "P02_intercept.json"
+    },
+    {
+      "check": "cached P03_SM_PPML",
+      "status": "Pass",
+      "evidence": "P03_SM_PPML.json"
+    },
+    {
+      "check": "cached P04_units",
+      "status": "Pass",
+      "evidence": "P04_units.json"
+    },
+    {
+      "check": "cached P05_valid_offset",
+      "status": "Pass",
+      "evidence": "P05_valid_offset.json"
+    },
+    {
+      "check": "cached P06_NB2",
+      "status": "Pass",
+      "evidence": "P06_NB2.json"
+    },
+    {
+      "check": "cached P07_NB_fixed",
+      "status": "Pass",
+      "evidence": "P07_NB_fixed.json"
+    },
+    {
+      "check": "clean Notebook receipt",
+      "status": "Pass",
+      "evidence": "notebook_execution_analysis.json"
+    },
+    {
+      "check": "30code /20PNG",
+      "status": "Pass",
+      "evidence": "finding/taipei_association_research_design_method_validation.ipynb"
+    },
+    {
+      "check": "Notebook contains no estimator / association calls",
+      "status": "Pass",
+      "evidence": "finding/taipei_association_research_design_method_validation.ipynb"
+    },
+    {
+      "check": "pure helper association_marginal_effects.py",
+      "status": "Pass",
+      "evidence": "No import-time file I/O, optimizer, data load or fit"
+    },
+    {
+      "check": "pure helper association_multiple_testing.py",
+      "status": "Pass",
+      "evidence": "No import-time file I/O, optimizer, data load or fit"
+    },
+    {
+      "check": "pure helper count_association_methods.py",
+      "status": "Pass",
+      "evidence": "No import-time file I/O, optimizer, data load or fit"
+    },
+    {
+      "check": "pure helper fractional_response_methods.py",
+      "status": "Pass",
+      "evidence": "No import-time file I/O, optimizer, data load or fit"
+    },
+    {
+      "check": "pure helper multivariate_fractional_methods.py",
+      "status": "Pass",
+      "evidence": "No import-time file I/O, optimizer, data load or fit"
+    },
+    {
+      "check": "pure helper spatial_score_covariance.py",
+      "status": "Pass",
+      "evidence": "No import-time file I/O, optimizer, data load or fit"
+    },
+    {
+      "check": "pure helper __init__.py",
+      "status": "Pass",
+      "evidence": "No import-time file I/O, optimizer, data load or fit"
+    },
+    {
+      "check": "synthetic runner no real analytical path",
+      "status": "Pass",
+      "evidence": "AST literal / dataflow boundary review; not sandbox security proof"
+    },
+    {
+      "check": "139 independent numeric checks",
+      "status": "Pass",
+      "evidence": "includes expected failure recognition; not all estimators converged"
+    },
+    {
+      "check": "NB failure kept",
+      "status": "Pass",
+      "evidence": "NB2 spatial/AME inference deferred"
+    },
+    {
+      "check": "NB not claimed spatial validated",
+      "status": "Pass",
+      "evidence": "spatial_hac_synthetic_validation.json"
+    },
+    {
+      "check": "175 unique futureIDs",
+      "status": "Pass",
+      "evidence": "association_model_specification_registry.json"
+    },
+    {
+      "check": "7 primary /11 contrasts",
+      "status": "Pass",
+      "evidence": "no per-contrast refits"
+    },
+    {
+      "check": "all future fits unauthorized",
+      "status": "Pass",
+      "evidence": "model registry"
+    },
+    {
+      "check": "15 retained X",
+      "status": "Pass",
+      "evidence": "explanatory registry"
+    },
+    {
+      "check": "original variables preserved",
+      "status": "Pass",
+      "evidence": "unchanged inventory+source checks"
+    },
+    {
+      "check": "proposal not approved",
+      "status": "Pass",
+      "evidence": "proposed_v1_0 only"
+    },
+    {
+      "check": "all proposal registry hashes current",
+      "status": "Pass",
+      "evidence": "core_contracts"
+    },
+    {
+      "check": "no6.2–6.5",
+      "status": "Pass",
+      "evidence": "proposal"
+    },
+    {
+      "check": "456 coordinates / no GIS mutation",
+      "status": "Pass",
+      "evidence": "spatial_geometry_readiness.json"
+    },
+    {
+      "check": "TL10 directsource44197",
+      "status": "Pass",
+      "evidence": "original time & location valid flags; coincident collision subset"
+    },
+    {
+      "check": "21 negativeauth tests",
+      "status": "Pass",
+      "evidence": "local guards, no actual forbidden action"
+    },
+    {
+      "check": "figure 1",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 2",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 3",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 4",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 5",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 6",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 7",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 8",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 9",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 10",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 11",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 12",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 13",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 14",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 15",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 16",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 17",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 18",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 19",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "figure 20",
+      "status": "Pass",
+      "evidence": "20PNG actual outputs and visual contact review"
+    },
+    {
+      "check": "Git HEAD/cache/branch preserved",
+      "status": "Pass",
+      "evidence": "read-only current Git"
+    },
+    {
+      "check": "stage empty",
+      "status": "Pass",
+      "evidence": "Git diff --cached"
+    },
+    {
+      "check": "only PROJECT tracked diff",
+      "status": "Pass",
+      "evidence": "Git diff --name-only"
+    }
+  ],
+  "count": 89,
+  "data_and_numerical_checks_separate": true,
+  "true_data_correlations_fits": 0,
+  "prior_integrity": {
+    "previous_observed_files": 1937,
+    "historical_expected": 689,
+    "unchanged_except_authorized_PROJECT": true
+  },
+  "git": {
+    "branch": "main",
+    "HEAD": "f5ccbd666e4e8da9cc443bef6c3414f291f7c277",
+    "cached_origin_main": "f5ccbd666e4e8da9cc443bef6c3414f291f7c277",
+    "stage": "",
+    "tracked_diff": "econ-5166-student-kit/PROJECT.md",
+    "status": "M PROJECT.md\n?? finding/assets/taipei_association_research_design_method_validation/\n?? finding/association_methods/\n?? finding/finalize_unit61.py\n?? finding/taipei_association_research_design_method_validation.ipynb\n?? finding/unit61_control.py\n?? finding/unit61_delivery.py\n?? finding/unit61_design.py\n?? finding/validate_association_methods.py\n?? report/taipei-association-research-design-method-validation-completion.md",
+    "git_write_operations": 0,
+    "live_remote": "Unverified; no fetch"
+  },
+  "proof_limits": "Static execution-boundary review and hashes, not proof arbitrary programs cannot bypass local authorization. Model arithmetic tests do not prove empirical inference assumptions."
+}

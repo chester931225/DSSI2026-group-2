@@ -1,0 +1,47 @@
+{
+  "version": "Revision3.0 student adopted in Unit6.1",
+  "title_zh": "都市空間異質性與交通事故型態之關聯：以臺北市行政里為例",
+  "title_en": "Urban Spatial Heterogeneity and Traffic Accident Patterns: A Village-Level Analysis of Taipei City",
+  "student_title_approved": true,
+  "teacher_whole_team_title_approval": "Unconfirmed",
+  "architecture": "F+: continuous accident features and environment association primary; clustering secondary descriptive",
+  "RQs": [
+    {
+      "id": "R3-RQ1",
+      "question": "臺北市行政里的交通事故組成具有何種空間異質性？"
+    },
+    {
+      "id": "R3-RQ2",
+      "question": "都市環境與事故發生時間分布具有何種關聯？"
+    },
+    {
+      "id": "R3-RQ3",
+      "question": "都市環境與事故地點及碰撞方式具有何種關聯？"
+    },
+    {
+      "id": "R3-RQ4",
+      "question": "都市環境與事故數量、受傷負擔及空間集中程度具有何種關聯？"
+    },
+    {
+      "id": "R3-RQ5",
+      "question": "行政里事故特徵能否建立具有研究意義的描述性事故型態？不同型態具有何種都市環境及事故負擔差異，其分類可靠性又受到哪些限制？"
+    },
+    {
+      "id": "R3-RQ6",
+      "question": "上述研究結果對空間差異、年度變化及資料處理規格是否具有穩健性？"
+    }
+  ],
+  "old_RQ_crosswalk": {
+    "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/research_question_crosswalk.csv",
+    "sha256": "7a12cf87f5c94bab2c64bb4df29745a8756fb27f975cb62ff06ecb30541c9b0d"
+  },
+  "TrackA": "All original fixed models, labels, names and findings retained; sub-study primary/comparison is distinct from whole-study method priority",
+  "TrackB": "No dependence on cluster labels; shared data are not independent validation",
+  "deferred": [
+    "independent environment clustering",
+    "prediction",
+    "causal identification"
+  ],
+  "direction_and_RQ_approved": true,
+  "final_statistical_contract_approved": false
+}

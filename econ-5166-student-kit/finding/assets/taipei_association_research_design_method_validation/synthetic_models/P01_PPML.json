@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": -657.2928262789645,
+    "diagnostics": {
+      "optimizer_success": false,
+      "score_max_per_weight": 1.172459644128987e-09,
+      "minimum_H_eigen_per_weight": 1.5147878742301661,
+      "H_condition": 3.6076959972174234,
+      "max_abs_parameter": 0.435058185254766,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Desired error not necessarily achieved due to precision loss.",
+      "iterations": 9
+    },
+    "kind": "poisson"
+  },
+  "array_sha256": "e915a20bec71597a6b34e34ed9b81da3b039cf888e10acb386768bdf684bafb4",
+  "case": "Artificial area-time offset",
+  "warnings": [],
+  "seconds": 0.0221099000191316
+}

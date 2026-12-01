@@ -1,0 +1,497 @@
+{
+  "budget": {
+    "fractional": 40,
+    "composition": 80,
+    "count": 40,
+    "spatial_fit": 40
+  },
+  "calls": [
+    {
+      "id": "F01_equal",
+      "family": "fractional",
+      "case": "Fractional equal rows with0/1",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.656681",
+      "details": {
+        "array_sha256": "cd3e6f5864977dd1604c493a7e2d421176e4f8226fb740edd4f28c3d2eca5dcf",
+        "seconds": 0.03962900000624359,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F02_weighted",
+      "family": "fractional",
+      "case": "Denominator objective",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.720663",
+      "details": {
+        "array_sha256": "7970cb302186763b8558f146c25a77f4a187e710a6b97cb17c6c9713ea322a8a",
+        "seconds": 0.0188562999246642,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F03_OLS",
+      "family": "fractional",
+      "case": "OLS closed-form fit",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.760661",
+      "details": {
+        "array_sha256": "cdb8676297d836feaca4250f7788e8e7b5e11bc19f64bd9614ffe9657db84ab5",
+        "seconds": 0.014118800056166947,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F04_SM_fractional",
+      "family": "fractional",
+      "case": "Independent package equal-row",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.797250",
+      "details": {
+        "array_sha256": "c5ebc803e504534a8094f996c06b11dd6f0e0ecd10f373e868fc8c7ff5f5f36d",
+        "seconds": 0.019873699988238513,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F05_SM_grouped",
+      "family": "fractional",
+      "case": "Independent two-column trials",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.838036",
+      "details": {
+        "array_sha256": "53ce01bced66bde1ecdb61bb0c4418651376d3d0cc1f2f8aea20e3bad8bd18af",
+        "seconds": 0.013844700064510107,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F06_SM_freq",
+      "family": "fractional",
+      "case": "Package frequency weights",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.874321",
+      "details": {
+        "array_sha256": "87dac81a1de42a5208eef7572c4440e3c49b93a733a4bb2b2137622e66ac41c4",
+        "seconds": 0.01497160003054887,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F07_SM_var",
+      "family": "fractional",
+      "case": "Package variance weights",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.911759",
+      "details": {
+        "array_sha256": "2fc375d7665604f9857da8d8a4ebd37e919c3788c658986c05754f199291048b",
+        "seconds": 0.014371400000527501,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C01_intercept_equal",
+      "family": "composition",
+      "case": "Intercept-only equal village",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:35.998838",
+      "details": {
+        "array_sha256": "763bee262b3a3ab0a03de388c9540b94d4668d4dde62942ae069a92dfa96050c",
+        "seconds": 0.022445500013418496,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C02_intercept_weighted",
+      "family": "composition",
+      "case": "Intercept-only weighted",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.046744",
+      "details": {
+        "array_sha256": "5e434b665257b605b0d101b04675f0a032115e4f30247f906253346866dad64a",
+        "seconds": 0.0360458999639377,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C2E",
+      "family": "composition",
+      "case": "2 categories equal village incl empirical zeros",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.106767",
+      "details": {
+        "array_sha256": "95ac937a4cc9b4f2c2692b0ab1139f092343b4b9f4b85a4d831d14ca8f2da544",
+        "seconds": 0.022286999970674515,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C2W",
+      "family": "composition",
+      "case": "2 categories count weighted",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.153429",
+      "details": {
+        "array_sha256": "7d8e86a44c6cdfaac3bc7d8e58db806fc46a3f0f84275d4c256963ec9f327eea",
+        "seconds": 0.026177400024607778,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F08_binary_equal",
+      "family": "fractional",
+      "case": "Binary composition independent fractional",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.204530",
+      "details": {
+        "array_sha256": "15bb4d858e820e473e7645e0ace1102857e164cc7b518ad610c9c9b804263d8a",
+        "seconds": 0.018202100065536797,
+        "warnings": []
+      }
+    },
+    {
+      "id": "F09_binary_weighted",
+      "family": "fractional",
+      "case": "Binary composition independent grouped",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.246801",
+      "details": {
+        "array_sha256": "829b44139ef2bb59e5d57b64d831420596ebed5e2d7e7fbd8287f5a0849d8a88",
+        "seconds": 0.018229199922643602,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C3E",
+      "family": "composition",
+      "case": "3 categories equal village incl empirical zeros",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.289826",
+      "details": {
+        "array_sha256": "fc46c9a64ee011e19e4c9e69c44935502a6589cdcf46b1b1e45a2dd234a9193e",
+        "seconds": 0.03579700004775077,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C3W",
+      "family": "composition",
+      "case": "3 categories count weighted",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.352056",
+      "details": {
+        "array_sha256": "e8fe25af7151dc4cfed89f72533790940b36e2e09d89b3bbe7bd693d733b36b4",
+        "seconds": 0.03578949999064207,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C4E",
+      "family": "composition",
+      "case": "4 categories equal village incl empirical zeros",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.411227",
+      "details": {
+        "array_sha256": "ef42448559b969c676d3dcb07254ea2c967a848f4f8e55998979e2f0901e6380",
+        "seconds": 0.036664400016888976,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C4W",
+      "family": "composition",
+      "case": "4 categories count weighted",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.473198",
+      "details": {
+        "array_sha256": "8352c0075b711a16860e34a69b7ed79aff97003540c4bc91305c7fcdb81767fd",
+        "seconds": 0.038910500006750226,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C4REF",
+      "family": "composition",
+      "case": "Reference category change",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.537454",
+      "details": {
+        "array_sha256": "f30228a7138520525de894bd31a40416beef1048cad03ebe3e57feb1d980e373",
+        "seconds": 0.0357854999601841,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C4PERM",
+      "family": "composition",
+      "case": "Category permutation",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.597456",
+      "details": {
+        "array_sha256": "f68c8d9339c25e9e279886f43c937c8c32eb60d34d5257b667d89d3773a57c32",
+        "seconds": 0.03421370009891689,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C4NEWTON",
+      "family": "composition",
+      "case": "One bounded Newton-CG optimizer comparison",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.656111",
+      "details": {
+        "array_sha256": "e6473f840c5d5fd7545f4f69129a582b1675b20f7b2b03b1e15d79f468d91ba0",
+        "seconds": 0.03337859991006553,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C4EXPANDED",
+      "family": "composition",
+      "case": "Independent synthetic event-expanded categorical likelihood",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.715931",
+      "details": {
+        "array_sha256": "89de40af3ced0c45e0214c69f7911585f9552531f85124047950004b74ed7519",
+        "seconds": 0.05989039991982281,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C5E",
+      "family": "composition",
+      "case": "5 categories equal village incl empirical zeros",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.819294",
+      "details": {
+        "array_sha256": "d66061083051b5dba55da29548beed2aee6fe84c47d918f2e9e93478d55e6223",
+        "seconds": 0.05912990006618202,
+        "warnings": []
+      }
+    },
+    {
+      "id": "C5W",
+      "family": "composition",
+      "case": "5 categories count weighted",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:36.905997",
+      "details": {
+        "array_sha256": "68ec2937d027f2bd1959b83e5854aa751cf8e394bc2ceae03e8bb63dbd1fc49d",
+        "seconds": 0.05882849998306483,
+        "warnings": []
+      }
+    },
+    {
+      "id": "CFAIL_ABSENT",
+      "family": "composition",
+      "case": "expected_failure:Absent category",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "expected_rejection",
+      "time": "2026-12-01T13:03:36.994218",
+      "details": {
+        "status": "expected_rejection",
+        "reason": "Entirely absent category; no finite identified estimate",
+        "case": "expected_failure:Absent category",
+        "seconds": 0.00035200000274926424
+      }
+    },
+    {
+      "id": "CFAIL_RANK",
+      "family": "composition",
+      "case": "expected_failure:Rank deficiency",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "expected_rejection",
+      "time": "2026-12-01T13:03:37.018860",
+      "details": {
+        "status": "expected_rejection",
+        "reason": "Rank-deficient / invalid design",
+        "case": "expected_failure:Rank deficiency",
+        "seconds": 0.00023470004089176655
+      }
+    },
+    {
+      "id": "CFAIL_SEPARATION",
+      "family": "composition",
+      "case": "Known separated artificial binary composition",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.041431",
+      "details": {
+        "array_sha256": "004aa130728a7134d554667646af572038704a755764bc11237864d196f81978",
+        "seconds": 0.03813520004041493,
+        "warnings": []
+      }
+    },
+    {
+      "id": "P01_PPML",
+      "family": "count",
+      "case": "Artificial area-time offset",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.156302",
+      "details": {
+        "array_sha256": "e915a20bec71597a6b34e34ed9b81da3b039cf888e10acb386768bdf684bafb4",
+        "seconds": 0.0221099000191316,
+        "warnings": []
+      }
+    },
+    {
+      "id": "P02_intercept",
+      "family": "count",
+      "case": "Count intercept only",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.201465",
+      "details": {
+        "array_sha256": "2eb427acab68513350624f684c5274d54c20dc860e5a0236c2f5e9feccc79d50",
+        "seconds": 0.014775199932046235,
+        "warnings": []
+      }
+    },
+    {
+      "id": "P03_SM_PPML",
+      "family": "count",
+      "case": "Independent package Poisson reference",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.239579",
+      "details": {
+        "array_sha256": "5318267f16d69ffa33163af3a7849eab45404d0f8c83da3d01ab0e05570aebe5",
+        "seconds": 0.014244599966332316,
+        "warnings": []
+      }
+    },
+    {
+      "id": "P04_units",
+      "family": "count",
+      "case": "Offset unit change same target up to intercept",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.278325",
+      "details": {
+        "array_sha256": "bd4d29bd82984decfa30d9d7047909768239c79abbc5c7a9f21502af510181e1",
+        "seconds": 0.04148369992617518,
+        "warnings": []
+      }
+    },
+    {
+      "id": "P05_valid_offset",
+      "family": "count",
+      "case": "Artificial valid-accident injury offset",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.342722",
+      "details": {
+        "array_sha256": "98868003a01344e7d597611d9a631d522b2b7f6c6dc33df71ce63dc780ddf2e6",
+        "seconds": 0.020510499947704375,
+        "warnings": []
+      }
+    },
+    {
+      "id": "P06_NB2",
+      "family": "count",
+      "case": "NB2 estimated dispersion",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.390875",
+      "details": {
+        "array_sha256": "388f0e21353d2c109728efea2ddc7c63f71160b8be5450bcc2f3cef622cd8f0a",
+        "seconds": 0.026090599945746362,
+        "warnings": [
+          "Maximum Likelihood optimization failed to converge. Check mle_retvals"
+        ]
+      }
+    },
+    {
+      "id": "P07_NB_fixed",
+      "family": "count",
+      "case": "GLM NB fixed dispersion1",
+      "operation": "optimizer / estimator call",
+      "input_domain": "Synthetic Data — Not Taipei Empirical Results",
+      "status": "completed",
+      "time": "2026-12-01T13:03:37.442130",
+      "details": {
+        "array_sha256": "b07fd4256d12bef2a3ba2502108d0308a2bc9b6be8cf5922d288d7f9995ed9a4",
+        "seconds": 0.016447200090624392,
+        "warnings": []
+      }
+    },
+    {
+      "id": "P06_NB2_internal_Poisson",
+      "family": "count",
+      "case": "Installed statsmodels NegativeBinomial.fit without start_params invokes one preliminary Poisson.fit",
+      "operation": "internal initialization estimator call",
+      "status": "completed_internal",
+      "parent": "P06_NB2",
+      "recording": "Recognized from installed source after fit; retroactively counted explicitly, not claimed separately instrumented",
+      "source": "statsmodels/discrete/discrete_model.py fit block4061-4080",
+      "input_domain": "Synthetic Data - Not Taipei Empirical Results",
+      "additional_execution_now": false
+    }
+  ],
+  "true_data_fits": 0,
+  "counts_definition": {
+    "charged_attempts": 34,
+    "precheck_rejections_before_estimation": 2,
+    "actual_estimator_calls_including_closed_form_OLS_and_NB_internal": 32,
+    "numerical_optimizer_invocations_excluding_closed_form_OLS": 31,
+    "successful_convergence_not_implied_by_completed_status": true,
+    "real_data_fits": 0
+  }
+}

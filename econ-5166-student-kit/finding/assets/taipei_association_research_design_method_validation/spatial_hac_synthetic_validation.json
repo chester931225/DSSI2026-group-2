@@ -1,0 +1,817 @@
+{
+  "tests": [
+    {
+      "test": "fractional dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.938893903907228e-18,
+        "standardized_max": 6.938893903907228e-18
+      }
+    },
+    {
+      "test": "fractional spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 3.2526065174565133e-19,
+        "eigenvalues": [
+          0.0013097827221451315,
+          0.002483737145370859,
+          0.003195030464849908
+        ],
+        "minimum_eigenvalue": 0.0013097827221451315,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 2.4393591477654883,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "fractional row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.673617379884035e-19,
+        "standardized_max": 8.673617379884035e-19
+      }
+    },
+    {
+      "test": "fractional coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "grouped dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.0357660829594124e-18,
+        "standardized_max": 3.0357660829594124e-18
+      }
+    },
+    {
+      "test": "grouped spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.981555974335137e-19,
+        "eigenvalues": [
+          0.0008379944374127373,
+          0.001736530942273181,
+          0.002535177169325664
+        ],
+        "minimum_eigenvalue": 0.0008379944374127373,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 3.025291166792095,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "grouped row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.673617379884035e-19,
+        "standardized_max": 8.673617379884035e-19
+      }
+    },
+    {
+      "test": "grouped coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "OLS dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.0657581468206416e-19,
+        "standardized_max": 4.0657581468206416e-19
+      }
+    },
+    {
+      "test": "OLS spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 1.0164395367051604e-20,
+        "eigenvalues": [
+          7.547789507225717e-05,
+          0.00013969808194020086,
+          0.0001796256299367872
+        ],
+        "minimum_eigenvalue": 7.547789507225717e-05,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 2.3798441883524495,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "OLS row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.421010862427522e-20,
+        "standardized_max": 5.421010862427522e-20
+      }
+    },
+    {
+      "test": "OLS coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "composition4 dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.0816681711721685e-17,
+        "standardized_max": 2.0816681711721685e-17
+      }
+    },
+    {
+      "test": "composition4 spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.4936649967166602e-18,
+        "eigenvalues": [
+          0.0008910294547808674,
+          0.0014184546185174419,
+          0.0014982489213733567,
+          0.001691284283859533,
+          0.003541967035431366,
+          0.004176146391764276,
+          0.007587673272344971,
+          0.009210135201156126,
+          0.013378140406328851
+        ],
+        "minimum_eigenvalue": 0.0008910294547808674,
+        "PSD_tolerance": 1e-10,
+        "rank": 9,
+        "condition": 15.014251587921958,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition4 row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.938893903907228e-18,
+        "standardized_max": 6.938893903907228e-18
+      }
+    },
+    {
+      "test": "composition4 coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "composition4_weighted dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.382710778154774e-17,
+        "standardized_max": 3.382710778154774e-17
+      }
+    },
+    {
+      "test": "composition4_weighted spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.4936649967166602e-18,
+        "eigenvalues": [
+          0.0004290387099991835,
+          0.0006075508935635482,
+          0.0011298962771451582,
+          0.0018528183633512605,
+          0.0022223832047336013,
+          0.0031775510033127522,
+          0.004104290566497703,
+          0.008046700539485932,
+          0.009844080560680372
+        ],
+        "minimum_eigenvalue": 0.0004290387099991835,
+        "PSD_tolerance": 1e-10,
+        "rank": 9,
+        "condition": 22.944504379800776,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition4_weighted row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.366800753803247e-18,
+        "standardized_max": 5.366800753803247e-18
+      }
+    },
+    {
+      "test": "composition4_weighted coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "composition5 dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.0357660829594124e-17,
+        "standardized_max": 3.0357660829594124e-17
+      }
+    },
+    {
+      "test": "composition5 spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 5.204170427930421e-18,
+        "eigenvalues": [
+          0.0005032486460952563,
+          0.000867275176592005,
+          0.0010699824698424574,
+          0.0011315504688560862,
+          0.0016774587258861452,
+          0.0017753434151117724,
+          0.00244230925650373,
+          0.003441674916924298,
+          0.005715020825380536,
+          0.00808527889719029,
+          0.013357294776159169,
+          0.020683021415243946
+        ],
+        "minimum_eigenvalue": 0.0005032486460952563,
+        "PSD_tolerance": 1e-10,
+        "rank": 12,
+        "condition": 41.09901055020218,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition5 row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.806255641895632e-18,
+        "standardized_max": 7.806255641895632e-18
+      }
+    },
+    {
+      "test": "composition5 coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "PPML dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.8731357570865868e-18,
+        "standardized_max": 2.8731357570865868e-18
+      }
+    },
+    {
+      "test": "PPML spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.168404344971009e-19,
+        "eigenvalues": [
+          0.0009104039634675558,
+          0.002371695818272857,
+          0.003091362148109356
+        ],
+        "minimum_eigenvalue": 0.0009104039634675558,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 3.395593903540299,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "PPML row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.336808689942018e-19,
+        "standardized_max": 4.336808689942018e-19
+      }
+    },
+    {
+      "test": "PPML coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.1102230246251565e-15,
+        "standardized_max": 1.1102230246251565e-15
+      }
+    },
+    {
+      "test": "composition5_weighted dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.0791341698588326e-17,
+        "standardized_max": 3.0791341698588326e-17
+      }
+    },
+    {
+      "test": "composition5_weighted spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.168404344971009e-18,
+        "eigenvalues": [
+          0.0004019142336558724,
+          0.0006237876681616738,
+          0.0007354322386963651,
+          0.000860873781484266,
+          0.0011541003420569233,
+          0.001408999870917375,
+          0.0017602323815965658,
+          0.0025702608053744685,
+          0.0031049111397469568,
+          0.005106278218114264,
+          0.009815259136823289,
+          0.010774872726139388
+        ],
+        "minimum_eigenvalue": 0.0004019142336558724,
+        "PSD_tolerance": 1e-10,
+        "rank": 12,
+        "condition": 26.808885637439396,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition5_weighted row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 9.974659986866641e-18,
+        "standardized_max": 9.974659986866641e-18
+      }
+    },
+    {
+      "test": "composition5_weighted coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "Diagonal kernel equals HC0 independent formula",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3010426069826053e-18,
+        "standardized_max": 1.3010426069826053e-18
+      }
+    },
+    {
+      "test": "OLS HC0 independent lstsq sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.710505431213761e-20,
+        "standardized_max": 2.710505431213761e-20
+      }
+    },
+    {
+      "test": "bartlett self/same coordinate/cutoff/distant",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "wendland self/same coordinate/cutoff/distant",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Two-neighbor offdiagonal cross-products",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Substantive negative eigenvalue blocks inference without clipping",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "singular covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "ill_conditioned covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "negative_variance covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "asymmetric covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Singular Wald restriction blocks p-value without pseudo-inverse",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Common objective scale cancels sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3010426069826053e-18,
+        "standardized_max": 1.3010426069826053e-18
+      }
+    }
+  ],
+  "models": [
+    {
+      "model": "fractional",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        120,
+        3
+      ],
+      "H_dimension": [
+        3,
+        3
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 0.0013097827221451315,
+      "H_condition": 1.776153418329879,
+      "HC0_diag": [
+        0.0018467916386837129,
+        0.0023301205289369843,
+        0.003076791293511572
+      ],
+      "SHAC_diag": [
+        0.0021026512896402906,
+        0.002357948275644445,
+        0.0025279507670811613
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": null,
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    },
+    {
+      "model": "grouped",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        120,
+        3
+      ],
+      "H_dimension": [
+        3,
+        3
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 0.0008379944374127373,
+      "H_condition": 1.8174798806724228,
+      "HC0_diag": [
+        0.0013161120227775224,
+        0.0017132956835762335,
+        0.002025328233490967
+      ],
+      "SHAC_diag": [
+        0.0012496308849769657,
+        0.0021246632530881704,
+        0.0017354084109464476
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": null,
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    },
+    {
+      "model": "OLS",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        120,
+        3
+      ],
+      "H_dimension": [
+        3,
+        3
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 7.547789507225717e-05,
+      "H_condition": 1.7772301123597245,
+      "HC0_diag": [
+        0.0001065524591742662,
+        0.0001256702318671402,
+        0.00017652316107332914
+      ],
+      "SHAC_diag": [
+        0.00012106404614165219,
+        0.00012686833853609643,
+        0.00014686922227149645
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": null,
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    },
+    {
+      "model": "composition4",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        120,
+        9
+      ],
+      "H_dimension": [
+        9,
+        9
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 0.0008910294547808674,
+      "H_condition": 8.592677962729493,
+      "HC0_diag": [
+        0.0034432602471653473,
+        0.006979942659421366,
+        0.0033104930474772854,
+        0.003815300900395852,
+        0.007931102374203592,
+        0.005663800232199962,
+        0.0033164832646851374,
+        0.005376736593191911,
+        0.005276751394803582
+      ],
+      "SHAC_diag": [
+        0.002873475663085714,
+        0.007645302742750483,
+        0.0022177354753722023,
+        0.005048254074362002,
+        0.006994775944237518,
+        0.00434450004857891,
+        0.004749417343703286,
+        0.003924890014195585,
+        0.005594728279271087
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": {
+        "W": 145.36740029608444,
+        "df": 3,
+        "p_value": 2.6302740830681153e-31,
+        "inference": "asymptotic model-based, subject to covariance assumptions"
+      },
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    },
+    {
+      "model": "composition4_weighted",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        120,
+        9
+      ],
+      "H_dimension": [
+        9,
+        9
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 0.0004290387099991835,
+      "H_condition": 9.335510890667049,
+      "HC0_diag": [
+        0.0029488724775193426,
+        0.006142850129210219,
+        0.0036819571057865384,
+        0.002552328710040527,
+        0.004684713352131848,
+        0.003919246356194377,
+        0.0026059434601127993,
+        0.004463717634301601,
+        0.0034812894650594482
+      ],
+      "SHAC_diag": [
+        0.002219496317691297,
+        0.005739196733531957,
+        0.002503978600194741,
+        0.0032957223960390367,
+        0.004305481449317532,
+        0.002761605979592337,
+        0.0034723748264820268,
+        0.004230344656282025,
+        0.002886109159638555
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": {
+        "W": 180.1775937210394,
+        "df": 3,
+        "p_value": 8.074464160472841e-39,
+        "inference": "asymptotic model-based, subject to covariance assumptions"
+      },
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    },
+    {
+      "model": "composition5",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        120,
+        12
+      ],
+      "H_dimension": [
+        12,
+        12
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 0.0005032486460952563,
+      "H_condition": 11.418677175501168,
+      "HC0_diag": [
+        0.003713803896351142,
+        0.005506307019965832,
+        0.005568589958201723,
+        0.003935861659425184,
+        0.006876875422928708,
+        0.0054362864475999435,
+        0.004120896909897464,
+        0.007023922563569524,
+        0.006851097779701011,
+        0.003820616654825369,
+        0.007081041962398589,
+        0.004442861643427711
+      ],
+      "SHAC_diag": [
+        0.00411346219865046,
+        0.0046840646663888295,
+        0.006598956912388559,
+        0.005862389580500972,
+        0.005857311196119813,
+        0.005446454109241098,
+        0.0025882355430823403,
+        0.006244420648457243,
+        0.008457346459190771,
+        0.002730538317992206,
+        0.004164321636159746,
+        0.004001957721613653
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": {
+        "W": 114.98591273120854,
+        "df": 4,
+        "p_value": 6.2839088125406936e-24,
+        "inference": "asymptotic model-based, subject to covariance assumptions"
+      },
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    },
+    {
+      "model": "PPML",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        160,
+        3
+      ],
+      "H_dimension": [
+        3,
+        3
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 0.0009104039634675558,
+      "H_condition": 3.6076959972174234,
+      "HC0_diag": [
+        0.0010771717753905643,
+        0.0034231541981577475,
+        0.002634582167485337
+      ],
+      "SHAC_diag": [
+        0.001073529233204304,
+        0.0024753631997757,
+        0.002824569496869765
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": null,
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    },
+    {
+      "model": "NB2",
+      "status": "Requires further validation",
+      "reason": "NB2 curvature/convergence failure"
+    },
+    {
+      "model": "composition5_weighted",
+      "status": "Validated with limitations",
+      "score_dimension": [
+        120,
+        12
+      ],
+      "H_dimension": [
+        12,
+        12
+      ],
+      "kernel": "Wendland; artificial cutoff1000m",
+      "minimum_eigenvalue": 0.0004019142336558724,
+      "H_condition": 10.96255906563566,
+      "HC0_diag": [
+        0.0025400366641641497,
+        0.0037392021640488405,
+        0.004054477091038275,
+        0.0026443144199929697,
+        0.0045458358323816565,
+        0.003695487981284317,
+        0.0021021042677508233,
+        0.0036767202120296183,
+        0.003058688771928746,
+        0.002405937212267129,
+        0.004280041087011198,
+        0.0032707672672308277
+      ],
+      "SHAC_diag": [
+        0.0020596995585865497,
+        0.0038525703495514815,
+        0.0038097931850281106,
+        0.003775140181860716,
+        0.004485531886297684,
+        0.003776894484590783,
+        0.0015462286496537988,
+        0.0039267133787760835,
+        0.0033993937169469776,
+        0.001963997023154181,
+        0.003096259494837776,
+        0.002624700633483266
+      ],
+      "sum_score_no_extra_n": true,
+      "wald_artificial": {
+        "W": 150.13080228063387,
+        "df": 4,
+        "p_value": 1.9085241633818073e-31,
+        "inference": "asymptotic model-based, subject to covariance assumptions"
+      },
+      "inference_limitation": "Matrix and propagation validation only; finite city asymptotic assumptions not established"
+    }
+  ],
+  "no_extra_spatial_fit_calls": true,
+  "real_coordinates_or_outcomes_used": false,
+  "no_PSD_clipping": true,
+  "covariance_choice_pending": true
+}

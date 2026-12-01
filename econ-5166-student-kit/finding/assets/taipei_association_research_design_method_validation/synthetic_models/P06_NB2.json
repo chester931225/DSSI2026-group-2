@@ -1,0 +1,19 @@
+{
+  "status": "completed",
+  "metadata": {
+    "alpha": 0.8323328831150604,
+    "parameter_order": "mean beta then alpha (reported natural alpha, not logalpha)",
+    "diagnostics": {
+      "optimizer_success": false,
+      "alpha_positive": true,
+      "H_condition": 3.394483197885742,
+      "inference_eligible_curvature": false
+    }
+  },
+  "array_sha256": "388f0e21353d2c109728efea2ddc7c63f71160b8be5450bcc2f3cef622cd8f0a",
+  "case": "NB2 estimated dispersion",
+  "warnings": [
+    "Maximum Likelihood optimization failed to converge. Check mle_retvals"
+  ],
+  "seconds": 0.026090599945746362
+}

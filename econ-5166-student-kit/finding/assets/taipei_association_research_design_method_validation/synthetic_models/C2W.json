@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": 2429.26152563949,
+    "diagnostics": {
+      "optimizer_success": false,
+      "score_max_per_weight": 1.5017085682671845e-12,
+      "minimum_H_eigen_per_weight": 0.12293783581045654,
+      "H_condition": 1.9245291106355502,
+      "max_abs_parameter": 0.5812200290508351,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Desired error not necessarily achieved due to precision loss.",
+      "iterations": 10
+    },
+    "reference": 1,
+    "J": 2,
+    "parameter_order": "category-major nonreference, C reshape(J−1,q)"
+  },
+  "array_sha256": "7d8e86a44c6cdfaac3bc7d8e58db806fc46a3f0f84275d4c256963ec9f327eea",
+  "case": "2 categories count weighted",
+  "warnings": [],
+  "seconds": 0.026177400024607778
+}

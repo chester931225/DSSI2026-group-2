@@ -1,0 +1,26 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": 188.78945983285962,
+    "diagnostics": {
+      "optimizer_success": true,
+      "score_max_per_weight": 1.9359134665701086e-12,
+      "minimum_H_eigen_per_weight": 0.021306583409505628,
+      "H_condition": 11.418677175501168,
+      "max_abs_parameter": 0.547292349521419,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Optimization terminated successfully.",
+      "iterations": 18
+    },
+    "reference": 1,
+    "J": 5,
+    "parameter_order": "category-major nonreference, C reshape(J−1,q)"
+  },
+  "array_sha256": "d66061083051b5dba55da29548beed2aee6fe84c47d918f2e9e93478d55e6223",
+  "case": "5 categories equal village incl empirical zeros",
+  "warnings": [],
+  "seconds": 0.05912990006618202
+}

@@ -1,0 +1,62 @@
+{
+  "unit58_technical_acceptance": true,
+  "chapter5_final_student_approval": true,
+  "framework_revision_3_0_direction_approved": true,
+  "revision_3_0_research_questions_approved": true,
+  "research_title_student_approved": true,
+  "finding07_student_approved": true,
+  "finding07_approval_scope": "qualified_original_experiment_scope",
+  "all_existing_research_variables_preserved": true,
+  "unit61_execution_authorized": true,
+  "unit61_technical_completion": true,
+  "chapter6_final_statistical_protocol_approved": false,
+  "unit62_execution_authorized": false,
+  "unit63_execution_authorized": false,
+  "unit64_execution_authorized": false,
+  "unit65_execution_authorized": false,
+  "real_data_correlation_authorized": false,
+  "real_data_model_fitting_authorized": false,
+  "new_substantive_variables_authorized": false,
+  "additional_clustering_authorized": false,
+  "git_write_authorized": false,
+  "human_review_required": true,
+  "teacher_and_whole_team_acceptance": "Unconfirmed",
+  "fixed_inputs": {
+    "data/processed/association/taipei_association_pooled.csv": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17",
+    "data/processed/association/taipei_association_annual.csv": "8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a",
+    "data/code/validate_taipei_association_ready.py": "9bc5d0a644ba714c64c181dc0cb2d927e08292217ed2e46a1aab453a867176c5",
+    "finding/assets/taipei_research_framework_transition_pre_association_audit/delivery_manifest.json": "0768e0bdf8a513d0e2a120b251682d9815a761862e995927021f6f914c0208da"
+  },
+  "framework": "research_framework_revision_3_0_approved.json",
+  "finding_scopes": "01–06 preserved;07qualified originalU57 experiment only",
+  "Outcome_registry": "association_outcome_registry.json",
+  "X_registry": "association_explanatory_registry.json",
+  "primaryH_proposal": "association_hypothesis_registry.json + primary_contrast_registry.csv",
+  "validation": "method_validation_decision_matrix.json",
+  "spatial_validation": "spatial_hac_synthetic_validation.json",
+  "composition_validation": "multivariate_fractional_method_validation.json",
+  "exploration": "15X×12outcome=180pairs,360Pearson/Spearman coefficient summaries; descriptive, not executed",
+  "model_budget": "175ceiling;18source-conditional,4NBmethod-conditional;63cov-only; all unauthorized",
+  "pending": [
+    "specific outcome/X and primary11 tests",
+    "REG-S3 FE and matched sample",
+    "full T5/C4 method adoption and references",
+    "PPML/NB and offset/free area roles",
+    "SpatialHAC kernel and bandwidths / covariance fallback",
+    "process inference assumptions and CI/Wald",
+    "Holm fixed11 and NA policy",
+    "175futurefit ceiling /63covruns",
+    "final protocol proposed_v1_0",
+    "explicit Unit6.2 execution authorization"
+  ],
+  "blocking_for_actual_models": [
+    "Final statistical protocol and actual execution not authorized",
+    "NB2 artificial nonconvergence blocks NB2 inference; does not block6.2 design/exploration if separately authorized"
+  ],
+  "nonblocking_limits": [
+    "Single finite city456 and12districts: spatial process assumptions require substantive judgment",
+    "B2unknown / fixed snapshot timing / missing traffic exposure / source licensing and fixedZIP / FullModeB unverified"
+  ],
+  "next_authorized_task": "STOP; present concrete proposal for human review. Do not run6.2 on automatic continuation.",
+  "final_state": "completed_pending_human_method_review"
+}

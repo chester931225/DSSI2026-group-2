@@ -1,0 +1,17 @@
+{
+  "fractional": "dmu/dx_k=mu(1-mu) beta_k; mean across specified eligible villages. Report AME×reporting increment×100 in pp as local derivative; finite nonlinear changes separately.",
+  "composition": "dpi_j/dx_k=pi_j(beta_jk-sum_l pi_l beta_lk); reference beta0; allJ effects sum0; full cross-category Jacobian and covariance",
+  "count": "dmu/dx_k=mu beta_k at fixed offset/area; conditional expected-count ratio exp(beta_k Delta), percent=100(exp(beta Delta)-1), not personal risk",
+  "validN_injury": "J mean per valid accident is model-implied exp(Xb); AME offset target explicitly declared; observed J/N unchanged",
+  "averaging": "Equal-village average primary even when objective weights differ; denominator-weighted averaging is separately labeled. No silent use of trial weights as AME weights.",
+  "units": {
+    "population_density": 10000,
+    "elderly_ratio": 0.1,
+    "children_ratio": 0.05,
+    "osm_road_density": 5,
+    "osm_major_road_ratio": 0.1
+  },
+  "finite_changes": "Compare x and x+Delta at same covariates/FE/offset; flag outside observed and within-district support. No causal intervention interpretation.",
+  "uncertainty": "Full parameter Delta G V Gtranspose, retaining cross-category and mean-alpha covariance; alpha derivative0 for NB mean if alpha variation not in mean; no independent-category SE approximation",
+  "status": "Proposed; final statistical protocol and empirical execution NOT approved"
+}

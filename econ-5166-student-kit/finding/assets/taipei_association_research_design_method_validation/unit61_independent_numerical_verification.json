@@ -1,0 +1,1423 @@
+{
+  "tests": [
+    {
+      "test": "equal finite/stationary",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 4.947523872071239e-14,
+        "minimum_H_eigen_per_weight": 0.13615559594434928,
+        "H_condition": 1.776153418329879,
+        "max_abs_parameter": 0.4558113600296075,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 7
+      }
+    },
+    {
+      "test": "weighted finite/stationary",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 1.9184488568266442e-11,
+        "minimum_H_eigen_per_weight": 0.1328629555882084,
+        "H_condition": 1.8174798806724228,
+        "max_abs_parameter": 0.4809262607354731,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 11
+      }
+    },
+    {
+      "test": "OLS finite/stationary",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 5.088522196198634e-17,
+        "minimum_H_eigen_per_weight": 0.5644561928201779,
+        "H_condition": 1.7772301123597245,
+        "max_abs_parameter": 0.511982612441788,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "closed-form weighted OLS",
+        "iterations": 0
+      }
+    },
+    {
+      "test": "Fractional vs package predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.9533263895255004e-12,
+        "standardized_max": 1.9533263895255004e-12
+      }
+    },
+    {
+      "test": "Grouped vs two-column predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.689792832910598e-11,
+        "standardized_max": 2.689792832910598e-11
+      }
+    },
+    {
+      "test": "Grouped vs frequency predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.689792832910598e-11,
+        "standardized_max": 2.689792832910598e-11
+      }
+    },
+    {
+      "test": "Grouped vs variance predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.689792832910598e-11,
+        "standardized_max": 2.689792832910598e-11
+      }
+    },
+    {
+      "test": "Grouped score scale vs package",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.799031146276775e-09,
+        "standardized_max": 1.266581716408145e-10
+      }
+    },
+    {
+      "test": "Fractional objective derivative",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 9.877254569801153e-10,
+        "standardized_max": 7.111830045595075e-11
+      }
+    },
+    {
+      "test": "Fractional analytical Hessian",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.033928663853658e-10,
+        "standardized_max": 1.0567131741531723e-11
+      }
+    },
+    {
+      "test": "Grouped score numeric derivative",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.951197413698537e-08,
+        "standardized_max": 8.769133782833904e-11
+      }
+    },
+    {
+      "test": "OLS closed form independent lstsq",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.1102230246251565e-16,
+        "standardized_max": 1.1102230246251565e-16
+      }
+    },
+    {
+      "test": "Boundary0/1 retained without pseudo-count",
+      "family": "fractional",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Grouped village HC0 vs package group covariance",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.382592800975196e-14,
+        "standardized_max": 7.382592800975196e-14
+      }
+    },
+    {
+      "test": "Grouped Pearson dispersion",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Intercept equal mean composition",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.057443601217074e-13,
+        "standardized_max": 8.057443601217074e-13
+      }
+    },
+    {
+      "test": "Intercept weighted aggregate composition",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.3614998845289392e-11,
+        "standardized_max": 2.3614998845289392e-11
+      }
+    },
+    {
+      "test": "Unequal denominators distinct estimands",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J2 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 1.8294981270668606e-12,
+        "minimum_H_eigen_per_weight": 0.12847624066235588,
+        "H_condition": 1.8445416850895864,
+        "max_abs_parameter": 0.5275495479667293,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 10
+      }
+    },
+    {
+      "test": "J2 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J2 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 1.5017085682671845e-12,
+        "minimum_H_eigen_per_weight": 0.12293783581045654,
+        "H_condition": 1.9245291106355502,
+        "max_abs_parameter": 0.5812200290508351,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 10
+      }
+    },
+    {
+      "test": "J2 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Binary composition / fractional",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.220446049250313e-16,
+        "standardized_max": 2.220446049250313e-16
+      }
+    },
+    {
+      "test": "Binary weighted / grouped",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.007194741641797e-12,
+        "standardized_max": 6.007194741641797e-12
+      }
+    },
+    {
+      "test": "J3 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 7.961254340956477e-12,
+        "minimum_H_eigen_per_weight": 0.05112913202625237,
+        "H_condition": 7.10581842314964,
+        "max_abs_parameter": 0.4647766168020924,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 12
+      }
+    },
+    {
+      "test": "J3 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J3 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 2.6999147362261054e-12,
+        "minimum_H_eigen_per_weight": 0.05112913202666887,
+        "H_condition": 7.105818423048642,
+        "max_abs_parameter": 0.4647766168175002,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 13
+      }
+    },
+    {
+      "test": "J3 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Equal denominators equivalent predictions",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6631140908884845e-11,
+        "standardized_max": 1.6631140908884845e-11
+      }
+    },
+    {
+      "test": "J4 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 2.832084104268754e-13,
+        "minimum_H_eigen_per_weight": 0.03266103440480858,
+        "H_condition": 8.592677962729493,
+        "max_abs_parameter": 0.6469232979907938,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 17
+      }
+    },
+    {
+      "test": "J4 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J4 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 4.1535885730469036e-11,
+        "minimum_H_eigen_per_weight": 0.029682146077777263,
+        "H_condition": 9.335510890667049,
+        "max_abs_parameter": 0.6608353380492974,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 16
+      }
+    },
+    {
+      "test": "J4 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Reference prediction invariance",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.2656472798441314e-10,
+        "standardized_max": 4.2656472798441314e-10
+      }
+    },
+    {
+      "test": "Category permutation invariance",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6653345369377348e-16,
+        "standardized_max": 1.6653345369377348e-16
+      }
+    },
+    {
+      "test": "Single alternate optimizer",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.235153811509406e-10,
+        "standardized_max": 3.235153811509406e-10
+      }
+    },
+    {
+      "test": "Grouped multinomial vs expanded events",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.4051637348421195e-09,
+        "standardized_max": 2.4051637348421195e-09
+      }
+    },
+    {
+      "test": "Composition objective gradient",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6354629872594728e-09,
+        "standardized_max": 1.5397518370505953e-10
+      }
+    },
+    {
+      "test": "Composition Hessian cross-category blocks",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.1460878346933896e-10,
+        "standardized_max": 1.2777729871181956e-11
+      }
+    },
+    {
+      "test": "Observed zero cells retained",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J5 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 1.9359134665701086e-12,
+        "minimum_H_eigen_per_weight": 0.021306583409505628,
+        "H_condition": 11.418677175501168,
+        "max_abs_parameter": 0.547292349521419,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 18
+      }
+    },
+    {
+      "test": "J5 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J5 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 1.9413696524123144e-12,
+        "minimum_H_eigen_per_weight": 0.021529384967708624,
+        "H_condition": 10.96255906563566,
+        "max_abs_parameter": 0.5210829920409096,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 22
+      }
+    },
+    {
+      "test": "J5 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Absent category rejected",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "rejected": true,
+        "reason": "Entirely absent category; no finite identified estimate"
+      }
+    },
+    {
+      "test": "Rank deficiency rejected",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "rejected": true,
+        "reason": "Rank-deficient / invalid design"
+      }
+    },
+    {
+      "test": "Known separation not marked reliable finite estimate",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 2.3384031793812387e-11,
+        "minimum_H_eigen_per_weight": 2.3383961433864897e-11,
+        "H_condition": 1.0000060177719912,
+        "max_abs_parameter": 24.478964719572787,
+        "stationary": true,
+        "finite_reliable_point": false,
+        "inference_eligible_curvature": false,
+        "failure_reason": "nonstationarity / separation candidate / weak curvature / rank or parameter growth; retain failure, no silent remedy",
+        "message": "Optimization terminated successfully.",
+        "iterations": 34
+      }
+    },
+    {
+      "test": "Poisson intercept equals sample mean",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.5987211554602254e-14,
+        "standardized_max": 3.0707729276546947e-15
+      }
+    },
+    {
+      "test": "PPML independent package prediction",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.785020628148231e-09,
+        "standardized_max": 6.160056929218939e-10
+      }
+    },
+    {
+      "test": "Offset units preserve fitted expected counts",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.840968763161982e-09,
+        "standardized_max": 6.204327036291257e-10
+      }
+    },
+    {
+      "test": "Offset intercept shifts correctly",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.34802408019641e-10,
+        "standardized_max": 2.4233806388475187e-11
+      }
+    },
+    {
+      "test": "Valid accident offset legal",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "PPML objective score",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.485216085318825e-09,
+        "standardized_max": 3.4193429573068656e-11
+      }
+    },
+    {
+      "test": "PPML Hessian",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.879378927100333e-09,
+        "standardized_max": 1.3472556798607982e-11
+      }
+    },
+    {
+      "test": "Offset zero rejected",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Negative count rejected",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Rank deficiency rejected",
+      "family": "count",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "NB2 alpha part of parameter vector",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "alpha_positive": true,
+        "H_condition": 3.394483197885742,
+        "inference_eligible_curvature": false
+      }
+    },
+    {
+      "test": "NB2 full score incl alpha",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.064997097386609e-09,
+        "standardized_max": 5.064997097386609e-09
+      }
+    },
+    {
+      "test": "NB2 full Hessian incl mean-dispersion cross-block",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.5917279938548745e-08,
+        "standardized_max": 1.0912435034745503e-10
+      }
+    },
+    {
+      "test": "NB2 per-row score sum",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.950893705189183e-14,
+        "standardized_max": 6.950893705189183e-14
+      }
+    },
+    {
+      "test": "Nonfinite / nonconvergence handling",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 0.0,
+        "minimum_H_eigen_per_weight": 1.0,
+        "H_condition": null,
+        "max_abs_parameter": null,
+        "stationary": true,
+        "finite_reliable_point": false,
+        "inference_eligible_curvature": false,
+        "failure_reason": "nonstationarity / separation candidate / weak curvature / rank or parameter growth; retain failure, no silent remedy"
+      }
+    },
+    {
+      "test": "Count conditional mean ratio",
+      "family": "count",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.661338147750939e-16,
+        "standardized_max": 5.699292655521342e-16
+      }
+    },
+    {
+      "test": "fractional dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.938893903907228e-18,
+        "standardized_max": 6.938893903907228e-18
+      }
+    },
+    {
+      "test": "fractional spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 3.2526065174565133e-19,
+        "eigenvalues": [
+          0.0013097827221451315,
+          0.002483737145370859,
+          0.003195030464849908
+        ],
+        "minimum_eigenvalue": 0.0013097827221451315,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 2.4393591477654883,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "fractional row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.673617379884035e-19,
+        "standardized_max": 8.673617379884035e-19
+      }
+    },
+    {
+      "test": "fractional coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "fractional AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.980227176152539e-12,
+        "standardized_max": 2.980227176152539e-12
+      }
+    },
+    {
+      "test": "fractional Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.9636937435434385e-15,
+        "standardized_max": 2.9636937435434385e-15
+      }
+    },
+    {
+      "test": "grouped dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.0357660829594124e-18,
+        "standardized_max": 3.0357660829594124e-18
+      }
+    },
+    {
+      "test": "grouped spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.981555974335137e-19,
+        "eigenvalues": [
+          0.0008379944374127373,
+          0.001736530942273181,
+          0.002535177169325664
+        ],
+        "minimum_eigenvalue": 0.0008379944374127373,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 3.025291166792095,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "grouped row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.673617379884035e-19,
+        "standardized_max": 8.673617379884035e-19
+      }
+    },
+    {
+      "test": "grouped coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "grouped AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.971450780402506e-12,
+        "standardized_max": 1.971450780402506e-12
+      }
+    },
+    {
+      "test": "grouped Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6262219435653202e-15,
+        "standardized_max": 1.6262219435653202e-15
+      }
+    },
+    {
+      "test": "OLS dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.0657581468206416e-19,
+        "standardized_max": 4.0657581468206416e-19
+      }
+    },
+    {
+      "test": "OLS spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 1.0164395367051604e-20,
+        "eigenvalues": [
+          7.547789507225717e-05,
+          0.00013969808194020086,
+          0.0001796256299367872
+        ],
+        "minimum_eigenvalue": 7.547789507225717e-05,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 2.3798441883524495,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "OLS row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.421010862427522e-20,
+        "standardized_max": 5.421010862427522e-20
+      }
+    },
+    {
+      "test": "OLS coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "OLS AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.878009025015672e-13,
+        "standardized_max": 3.878009025015672e-13
+      }
+    },
+    {
+      "test": "OLS Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 9.839134715305953e-17,
+        "standardized_max": 9.839134715305953e-17
+      }
+    },
+    {
+      "test": "composition4 dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.0816681711721685e-17,
+        "standardized_max": 2.0816681711721685e-17
+      }
+    },
+    {
+      "test": "composition4 spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.4936649967166602e-18,
+        "eigenvalues": [
+          0.0008910294547808674,
+          0.0014184546185174419,
+          0.0014982489213733567,
+          0.001691284283859533,
+          0.003541967035431366,
+          0.004176146391764276,
+          0.007587673272344971,
+          0.009210135201156126,
+          0.013378140406328851
+        ],
+        "minimum_eigenvalue": 0.0008910294547808674,
+        "PSD_tolerance": 1e-10,
+        "rank": 9,
+        "condition": 15.014251587921958,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition4 row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.938893903907228e-18,
+        "standardized_max": 6.938893903907228e-18
+      }
+    },
+    {
+      "test": "composition4 coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "composition4 AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.57522908448027e-12,
+        "standardized_max": 4.57522908448027e-12
+      }
+    },
+    {
+      "test": "composition4 AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition4 AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.799771691210708e-13,
+        "standardized_max": 4.799771691210708e-13
+      }
+    },
+    {
+      "test": "composition4 Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.648273511572489e-15,
+        "standardized_max": 6.648273511572489e-15
+      }
+    },
+    {
+      "test": "composition4_weighted dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.382710778154774e-17,
+        "standardized_max": 3.382710778154774e-17
+      }
+    },
+    {
+      "test": "composition4_weighted spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.4936649967166602e-18,
+        "eigenvalues": [
+          0.0004290387099991835,
+          0.0006075508935635482,
+          0.0011298962771451582,
+          0.0018528183633512605,
+          0.0022223832047336013,
+          0.0031775510033127522,
+          0.004104290566497703,
+          0.008046700539485932,
+          0.009844080560680372
+        ],
+        "minimum_eigenvalue": 0.0004290387099991835,
+        "PSD_tolerance": 1e-10,
+        "rank": 9,
+        "condition": 22.944504379800776,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition4_weighted row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.366800753803247e-18,
+        "standardized_max": 5.366800753803247e-18
+      }
+    },
+    {
+      "test": "composition4_weighted coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "composition4_weighted AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.918015213822846e-12,
+        "standardized_max": 4.918015213822846e-12
+      }
+    },
+    {
+      "test": "composition4_weighted AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition4_weighted AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3308798507694064e-13,
+        "standardized_max": 1.3308798507694064e-13
+      }
+    },
+    {
+      "test": "composition4_weighted Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.7249832396130805e-15,
+        "standardized_max": 3.7249832396130805e-15
+      }
+    },
+    {
+      "test": "composition5 dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.0357660829594124e-17,
+        "standardized_max": 3.0357660829594124e-17
+      }
+    },
+    {
+      "test": "composition5 spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 5.204170427930421e-18,
+        "eigenvalues": [
+          0.0005032486460952563,
+          0.000867275176592005,
+          0.0010699824698424574,
+          0.0011315504688560862,
+          0.0016774587258861452,
+          0.0017753434151117724,
+          0.00244230925650373,
+          0.003441674916924298,
+          0.005715020825380536,
+          0.00808527889719029,
+          0.013357294776159169,
+          0.020683021415243946
+        ],
+        "minimum_eigenvalue": 0.0005032486460952563,
+        "PSD_tolerance": 1e-10,
+        "rank": 12,
+        "condition": 41.09901055020218,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition5 row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.806255641895632e-18,
+        "standardized_max": 7.806255641895632e-18
+      }
+    },
+    {
+      "test": "composition5 coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "composition5 AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.3604174170799297e-12,
+        "standardized_max": 2.3604174170799297e-12
+      }
+    },
+    {
+      "test": "composition5 AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition5 AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.6334490144108713e-13,
+        "standardized_max": 2.6334490144108713e-13
+      }
+    },
+    {
+      "test": "composition5 Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.708798134056945e-15,
+        "standardized_max": 3.708798134056945e-15
+      }
+    },
+    {
+      "test": "PPML dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.8731357570865868e-18,
+        "standardized_max": 2.8731357570865868e-18
+      }
+    },
+    {
+      "test": "PPML spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.168404344971009e-19,
+        "eigenvalues": [
+          0.0009104039634675558,
+          0.002371695818272857,
+          0.003091362148109356
+        ],
+        "minimum_eigenvalue": 0.0009104039634675558,
+        "PSD_tolerance": 1e-10,
+        "rank": 3,
+        "condition": 3.395593903540299,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "PPML row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.336808689942018e-19,
+        "standardized_max": 4.336808689942018e-19
+      }
+    },
+    {
+      "test": "PPML coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.1102230246251565e-15,
+        "standardized_max": 1.1102230246251565e-15
+      }
+    },
+    {
+      "test": "PPML AME Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.72573124865994e-11,
+        "standardized_max": 1.586907578840757e-11
+      }
+    },
+    {
+      "test": "PPML Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.188818570836304e-12,
+        "standardized_max": 2.188818570836304e-12
+      }
+    },
+    {
+      "test": "composition5_weighted dense vs independent loop sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.0791341698588326e-17,
+        "standardized_max": 3.0791341698588326e-17
+      }
+    },
+    {
+      "test": "composition5_weighted spatial covariance PSD/finite",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "valid": true,
+        "asymmetry": 2.168404344971009e-18,
+        "eigenvalues": [
+          0.0004019142336558724,
+          0.0006237876681616738,
+          0.0007354322386963651,
+          0.000860873781484266,
+          0.0011541003420569233,
+          0.001408999870917375,
+          0.0017602323815965658,
+          0.0025702608053744685,
+          0.0031049111397469568,
+          0.005106278218114264,
+          0.009815259136823289,
+          0.010774872726139388
+        ],
+        "minimum_eigenvalue": 0.0004019142336558724,
+        "PSD_tolerance": 1e-10,
+        "rank": 12,
+        "condition": 26.808885637439396,
+        "diagonal_nonnegative": true,
+        "clipped": false,
+        "limitation": "Full parameter covariance rank/condition/PSD technical check only; composition AME covariance may have known closure rank deficiency and is not inverted."
+      }
+    },
+    {
+      "test": "composition5_weighted row permutation invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 9.974659986866641e-18,
+        "standardized_max": 9.974659986866641e-18
+      }
+    },
+    {
+      "test": "composition5_weighted coordinate/cutoff units invariance",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.0547118733938987e-15,
+        "standardized_max": 1.0547118733938987e-15
+      }
+    },
+    {
+      "test": "composition5_weighted AME parameter Jacobian",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.560993084266272e-12,
+        "standardized_max": 2.560993084266272e-12
+      }
+    },
+    {
+      "test": "composition5_weighted AME closure",
+      "family": "AME",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "composition5_weighted AME x derivative",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.101997825272207e-13,
+        "standardized_max": 3.101997825272207e-13
+      }
+    },
+    {
+      "test": "composition5_weighted Delta independent Jacobian propagation",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.1088194910315562e-15,
+        "standardized_max": 1.1088194910315562e-15
+      }
+    },
+    {
+      "test": "Diagonal kernel equals HC0 independent formula",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3010426069826053e-18,
+        "standardized_max": 1.3010426069826053e-18
+      }
+    },
+    {
+      "test": "OLS HC0 independent lstsq sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.710505431213761e-20,
+        "standardized_max": 2.710505431213761e-20
+      }
+    },
+    {
+      "test": "bartlett self/same coordinate/cutoff/distant",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "wendland self/same coordinate/cutoff/distant",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Two-neighbor offdiagonal cross-products",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Substantive negative eigenvalue blocks inference without clipping",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "singular covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "ill_conditioned covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "negative_variance covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "asymmetric covariance blocks inference",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Singular Wald restriction blocks p-value without pseudo-inverse",
+      "family": "spatial",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Common objective scale cancels sandwich",
+      "family": "spatial",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3010426069826053e-18,
+        "standardized_max": 1.3010426069826053e-18
+      }
+    },
+    {
+      "test": "fractional explicit denominator-weighted AME average",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.3877787807814457e-17,
+        "standardized_max": 1.3877787807814457e-17
+      }
+    },
+    {
+      "test": "composition4 explicit denominator-weighted AME average",
+      "family": "AME",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 5.551115123125783e-17,
+        "standardized_max": 5.551115123125783e-17
+      }
+    },
+    {
+      "test": "Holm against independent installed implementation",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Unavailable test preserves11 family slots",
+      "family": "Holm",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Holm boundary/ties [0.0, 0.0, 0.0, 0.0]",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Holm boundary/ties [1.0, 1.0, 1.0, 1.0]",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Holm boundary/ties [0.02, 0.02, 0.03, 0.4]",
+      "family": "Holm",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    },
+    {
+      "test": "Holm illegal p rejected",
+      "family": "Holm",
+      "status": "Pass",
+      "details": null
+    }
+  ],
+  "test_count": 139,
+  "passed": 139,
+  "separate_implementations": [
+    "centered objective and gradient derivatives",
+    "closed-form composition means and OLS",
+    "statsmodels GLM and artificial event-expanded categorical",
+    "nested distance/score outer-product loops",
+    "independent x and parameter derivatives for AME/Delta",
+    "statsmodels Holm reference"
+  ],
+  "tolerances_frozen_before_calls": true,
+  "real_data_fits_correlations": 0
+}

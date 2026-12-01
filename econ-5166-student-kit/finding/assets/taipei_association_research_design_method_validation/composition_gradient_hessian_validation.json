@@ -1,0 +1,22 @@
+{
+  "errors": [
+    {
+      "target": "objective gradient",
+      "absolute_max": 1.6354629872594728e-09,
+      "standardized_max": 1.5397518370505953e-10
+    },
+    {
+      "target": "negative Hessian",
+      "absolute_max": 3.1460878346933896e-10,
+      "standardized_max": 1.2777729871181956e-11
+    }
+  ],
+  "tolerance": {
+    "score": 1e-06,
+    "H": 1e-05
+  },
+  "nearzero_error_denominator": "max(1,maxabs analytic,maxabs numeric)",
+  "step": 1e-05,
+  "parameter_order": "category-major; reference omitted",
+  "no_tolerance_relaxation": true
+}

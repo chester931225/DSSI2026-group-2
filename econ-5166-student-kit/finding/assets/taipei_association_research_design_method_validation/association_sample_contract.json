@@ -1,0 +1,17 @@
+{
+  "primary": "S0 pooled fixed456; own outcome N>0 / legal counts; coreX nonmissing; offset positive finite; no global complete-case filter",
+  "missing": "No imputation; injury NA distinct0; N0 ratios NA; zero counts retained",
+  "annual": "2024/2025 separate456; one2025 zero-accident village kept in count sample, excluded only own ratio or valid-N offset",
+  "low_N": "All positive denominators primary; N>=10 and>=20 own effective N sensitivity; not selecting by results",
+  "REG-S4_matched": "Save original REG-S3; on REG-S4 valid sample estimate both REG-S3 and REG-S4, plus original baseline. No comparison of different samples as pure adjustment.",
+  "weights": "Equal row fractional/softmax primary, own denominator weighted supplemental; count rows1; AME averaging explicitly separate",
+  "district_FE": "Sorted original population_district_code first reference; intercept+11 dummies, no all12 with intercept; absent district drop only its dummy; retain model concept on LODO. Save design columns, codes, rank and within-district constant flags before fit. Rank failure blocks, no arbitrary variable deletion.",
+  "district_reference": {
+    "population_district_code": "63000010",
+    "district_name": "松山區"
+  },
+  "within_district_constant_check": "Each coreX min=max by district saved below; no VIF or outcome association",
+  "causal": "FE does not remove all spatial dependence or unmeasured confounding",
+  "model_specific_samples": true,
+  "status": "Proposed; final statistical protocol and empirical execution NOT approved"
+}

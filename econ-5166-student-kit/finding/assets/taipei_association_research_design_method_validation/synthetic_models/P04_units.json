@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": -657.2928262789644,
+    "diagnostics": {
+      "optimizer_success": false,
+      "score_max_per_weight": 5.564114252676333e-10,
+      "minimum_H_eigen_per_weight": 1.5147878750385795,
+      "H_condition": 3.6076959952920156,
+      "max_abs_parameter": 13.380452372374705,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Desired error not necessarily achieved due to precision loss.",
+      "iterations": 71
+    },
+    "kind": "poisson"
+  },
+  "array_sha256": "bd4d29bd82984decfa30d9d7047909768239c79abbc5c7a9f21502af510181e1",
+  "case": "Offset unit change same target up to intercept",
+  "warnings": [],
+  "seconds": 0.04148369992617518
+}

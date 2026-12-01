@@ -1,0 +1,188 @@
+{
+  "figures": [
+    {
+      "number": 1,
+      "path": "finding/assets/taipei_association_research_design_method_validation/01-framework.png",
+      "title": "Revision3.0 F+：主要直接關聯與次要分類",
+      "domain": "Design / readiness evidence — No Taipei association estimates",
+      "source": "framework",
+      "sha256": "457e6f1ade6c2a8879c20a1473742ddb2ab55e438542fc28f3b74a9351bd4d85",
+      "new_figure": true
+    },
+    {
+      "number": 2,
+      "path": "finding/assets/taipei_association_research_design_method_validation/02-RQ-methods.png",
+      "title": "六個正式RQ與候選方法對照；方法採用仍待核准",
+      "domain": "Design / readiness evidence — No Taipei association estimates",
+      "source": "RQ-methods",
+      "sha256": "bee75d7b8260b42dd475b945734489a6c4715813b9f2472f25556029ea2497c7",
+      "new_figure": true
+    },
+    {
+      "number": 3,
+      "path": "finding/assets/taipei_association_research_design_method_validation/03-estimands.png",
+      "title": "相同人工組成，兩種估計目標產生不同截距",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "estimands",
+      "sha256": "427849b82b4a750ec9c7cfa92e59d1ac9ee21cc58d76bb338dec713d8ecdf32d",
+      "new_figure": true
+    },
+    {
+      "number": 4,
+      "path": "finding/assets/taipei_association_research_design_method_validation/04-outcome-types.png",
+      "title": "比例、計數、面積集中與每事故受傷：不同研究目標",
+      "domain": "Design / readiness evidence — No Taipei association estimates",
+      "source": "outcome-types",
+      "sha256": "9227388ffce1cd35a8978035fe4f15635aba2970b090ecf39dacab90756a6e90",
+      "new_figure": true
+    },
+    {
+      "number": 5,
+      "path": "finding/assets/taipei_association_research_design_method_validation/05-fractional.png",
+      "title": "Fractional Logit：保留0與1，不加偽計數",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "fractional",
+      "sha256": "56d620f0e49f58620e3bdff9fef656a3d93254bf2f7e1d4b39b648eb3dd1a9f8",
+      "new_figure": true
+    },
+    {
+      "number": 6,
+      "path": "finding/assets/taipei_association_research_design_method_validation/06-grouped-weights.png",
+      "title": "人工例點估計相容，不代表權重的covariance可互換",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "grouped-weights",
+      "sha256": "3fb6b46b9528a04d1a40679c2d55d2836ca38c5c729d545f651d939851516075",
+      "new_figure": true
+    },
+    {
+      "number": 7,
+      "path": "finding/assets/taipei_association_research_design_method_validation/07-composition5.png",
+      "title": "完整T5人工預測：五類閉合",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "composition5",
+      "sha256": "df40656afd47b2a0478122d0d225f95be49698c8ddade31222487fbdd2a8af90",
+      "new_figure": true
+    },
+    {
+      "number": 8,
+      "path": "finding/assets/taipei_association_research_design_method_validation/08-composition4.png",
+      "title": "完整C4人工預測：四類閉合",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "composition4",
+      "sha256": "db8a69e1787248a45f765f7241f282b455cbd31474bf76c08660751ea34317b1",
+      "new_figure": true
+    },
+    {
+      "number": 9,
+      "path": "finding/assets/taipei_association_research_design_method_validation/09-composition-weighting.png",
+      "title": "等里與分母加權組成：相同資料、不同目標",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "composition-weighting",
+      "sha256": "2ffdb222c9f6ffae69b6752fb7ccf4a114211de641f5457099d88af85b6619fa",
+      "new_figure": true
+    },
+    {
+      "number": 10,
+      "path": "finding/assets/taipei_association_research_design_method_validation/10-AME-closure.png",
+      "title": "組成AME加總為0；使用完整跨類別Delta covariance",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "AME-closure",
+      "sha256": "65697d6230d825a50b21e378ac5fd5fe1b042bc361cc07335c3fd20209338bb3",
+      "new_figure": true
+    },
+    {
+      "number": 11,
+      "path": "finding/assets/taipei_association_research_design_method_validation/11-PPML.png",
+      "title": "PPML人工非負計數與固定offset；非臺北擬合",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "PPML",
+      "sha256": "934bba36d74b67be14f8f75fa09b302bb51eb311bd5df3003c54e31428335b2f",
+      "new_figure": true
+    },
+    {
+      "number": 12,
+      "path": "finding/assets/taipei_association_research_design_method_validation/12-offsets.png",
+      "title": "Offset固定係數1；不等於觀測權重或交通暴露",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "offsets",
+      "sha256": "6996a8b65985b8bfff9c3677bc12e34091667b0848dda8aca1ab29b87a9e9520",
+      "new_figure": true
+    },
+    {
+      "number": 13,
+      "path": "finding/assets/taipei_association_research_design_method_validation/13-kernels.png",
+      "title": "固定兩種核函數；不按研究效果或SE選擇",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "kernels",
+      "sha256": "37bda52365ddd511027cdace9772df27b13e17158353128314eba04476778d98",
+      "new_figure": true
+    },
+    {
+      "number": 14,
+      "path": "finding/assets/taipei_association_research_design_method_validation/14-full-score-covariance.png",
+      "title": "完整組成score sandwich保留跨類別共變異",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "full-score-covariance",
+      "sha256": "f96d64fe6ae47e7177c396e768b7c497247e186e5eaa0067145391a0e0ac62dd",
+      "new_figure": true
+    },
+    {
+      "number": 15,
+      "path": "finding/assets/taipei_association_research_design_method_validation/15-covariance-comparison.png",
+      "title": "相同人工點估計：HC0與空間score covariance比較",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "covariance-comparison",
+      "sha256": "67c90ef413d61645764af1106dab38a8f7148da3e7ab908cd2988da5a812aed3",
+      "new_figure": true
+    },
+    {
+      "number": 16,
+      "path": "finding/assets/taipei_association_research_design_method_validation/16-Holm.png",
+      "title": "Holm固定11位置；未定義檢定保留NA，不縮小家族",
+      "domain": "Synthetic Data — Not Taipei Empirical Results",
+      "source": "Holm",
+      "sha256": "a7f8e0d04953feadaa05192463f5c748526ac8445ae4363abbaa801b6e331737",
+      "new_figure": true
+    },
+    {
+      "number": 17,
+      "path": "finding/assets/taipei_association_research_design_method_validation/17-primary-contrasts.png",
+      "title": "六個H家族、十一核心比較：同模型可共享不同限制",
+      "domain": "Design / readiness evidence — No Taipei association estimates",
+      "source": "primary-contrasts",
+      "sha256": "159ef4824d9ec1358e48eac8d0ee6303189e4ad82f4f02221ee9e7eba429da32",
+      "new_figure": true
+    },
+    {
+      "number": 18,
+      "path": "finding/assets/taipei_association_research_design_method_validation/18-robustness-budget.png",
+      "title": "有限單因子敏感度：84次LODO是主要運算與解讀成本",
+      "domain": "Design / readiness evidence — No Taipei association estimates",
+      "source": "robustness-budget",
+      "sha256": "0eb36d954391b7c5a4b703f88bb20da0511ab526fa08829c304159c825cf958a",
+      "new_figure": true
+    },
+    {
+      "number": 19,
+      "path": "finding/assets/taipei_association_research_design_method_validation/19-failure-policy.png",
+      "title": "方法失敗時保存原因與降級；不做結果導向補救",
+      "domain": "Design / readiness evidence — No Taipei association estimates",
+      "source": "failure-policy",
+      "sha256": "7f1f27d4f028a5ad2dc81b901d8afc2dd2546589751aa770d315be4474b95f17",
+      "new_figure": true
+    },
+    {
+      "number": 20,
+      "path": "finding/assets/taipei_association_research_design_method_validation/20-roadmap.png",
+      "title": "新版工作量：權重不是評分、工時或人工驗收比例",
+      "domain": "Design / readiness evidence — No Taipei association estimates",
+      "source": "roadmap",
+      "sha256": "c59703fd400291bc47edd99bcbe4d88cdd6cef3d11a07bd0f662d90997e1bdb4",
+      "new_figure": true
+    }
+  ],
+  "count": 20,
+  "new_png": 20,
+  "real_association_plots": 0,
+  "model_figures_explicitly_synthetic": true
+}

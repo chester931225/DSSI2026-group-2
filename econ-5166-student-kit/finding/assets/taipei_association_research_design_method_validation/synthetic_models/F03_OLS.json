@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": 0.7605553122067041,
+    "diagnostics": {
+      "optimizer_success": true,
+      "score_max_per_weight": 5.088522196198634e-17,
+      "minimum_H_eigen_per_weight": 0.5644561928201779,
+      "H_condition": 1.7772301123597245,
+      "max_abs_parameter": 0.511982612441788,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "closed-form weighted OLS",
+      "iterations": 0
+    },
+    "kind": "ols"
+  },
+  "array_sha256": "cdb8676297d836feaca4250f7788e8e7b5e11bc19f64bd9614ffe9657db84ab5",
+  "case": "OLS closed-form fit",
+  "warnings": [],
+  "seconds": 0.014118800056166947
+}

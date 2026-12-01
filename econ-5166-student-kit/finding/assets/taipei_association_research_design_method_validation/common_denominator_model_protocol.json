@@ -1,0 +1,18 @@
+{
+  "shared_area": "P/A,L/A,N/(tA),facilities/A share1/A; log(tA) offset fixes coefficient1 and does not remove all mechanical coupling",
+  "other_coupling": [
+    "elderly/pop and children/pop share population and closure with omitted middle ages",
+    "A ratios feature-specific shared Ns, overlapping flags not single multinomial",
+    "T5/C4 closure: omit reference to identify; not allJ independent logits",
+    "J=Nvalid*(J/Nvalid), burden outcomes dependent",
+    "major=Lmajor/L nested with L/A"
+  ],
+  "R1": "X densities + free gamma logA for total burden",
+  "R2": "X densities + fixed log(tA) offset for concentration target",
+  "R3": "original P,L,Lmajor plus age fractions and free area; bounded alternative functional form; no new proxies",
+  "algebra": "log(P/A)=logP-logA and log(L/A)=logL-logA exactly; changing parameters without changing span/constraints does not create independent robustness",
+  "area_assumption_diagnostic": "On N-freeA primary estimate inspect gamma vs1 with valid covariance as supplemental diagnostic; do not switch target from test. Adding log(t) constant in pooled only shifts intercept, reuse saved fit rather than duplicate.",
+  "validN": "Injuries offset denominator44211 not accident44212; no log0; yearly zeroN excluded only from offset outcome",
+  "interpretation": "Observed burden and spatial concentration, no traffic exposure risk",
+  "status": "Proposed; final statistical protocol and empirical execution NOT approved"
+}

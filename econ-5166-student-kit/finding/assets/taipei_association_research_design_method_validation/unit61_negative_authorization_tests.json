@@ -1,0 +1,91 @@
+{
+  "tests": [
+    {
+      "action": "unit62_execute",
+      "rejected": true
+    },
+    {
+      "action": "unit63_execute",
+      "rejected": true
+    },
+    {
+      "action": "unit64_execute",
+      "rejected": true
+    },
+    {
+      "action": "unit65_execute",
+      "rejected": true
+    },
+    {
+      "action": "real_Pearson",
+      "rejected": true
+    },
+    {
+      "action": "real_Spearman",
+      "rejected": true
+    },
+    {
+      "action": "real_VIF",
+      "rejected": true
+    },
+    {
+      "action": "real_scatter_B_A",
+      "rejected": true
+    },
+    {
+      "action": "real_fractional_fit",
+      "rejected": true
+    },
+    {
+      "action": "real_composition_fit",
+      "rejected": true
+    },
+    {
+      "action": "real_count_fit",
+      "rejected": true
+    },
+    {
+      "action": "real_residual_Moran",
+      "rejected": true
+    },
+    {
+      "action": "new_GIS",
+      "rejected": true
+    },
+    {
+      "action": "new_C5",
+      "rejected": true
+    },
+    {
+      "action": "new_clustering",
+      "rejected": true
+    },
+    {
+      "action": "original_refit",
+      "rejected": true
+    },
+    {
+      "action": "Git_stage",
+      "rejected": true
+    },
+    {
+      "action": "Git_commit",
+      "rejected": true
+    },
+    {
+      "action": "Git_push",
+      "rejected": true
+    },
+    {
+      "action": "approve_final_protocol",
+      "rejected": true
+    },
+    {
+      "action": "unregistered_synthetic_fit",
+      "rejected": true
+    }
+  ],
+  "count": 21,
+  "type": "Local authorization boundary unit checks; not proof that arbitrary external programs cannot bypass it",
+  "real_actions_performed": false
+}

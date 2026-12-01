@@ -1,0 +1,89 @@
+{
+  "Python": "3.12.2",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "packages": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.9.1",
+    "geopandas": "1.2.0",
+    "shapely": "2.2.0",
+    "libpysal": "4.15.1",
+    "esda": "2.10.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "kernel": "dssi-urban-crash / DSSI Urban Crash",
+  "Mode": "ModeA saved-file + existing local environment",
+  "FullModeB_cross_machine": "Unverified; fixedZIP / licensing / local dependencies retained",
+  "package_installations": 0,
+  "ACL_security_changes": 0,
+  "new_research_data": 0,
+  "new_real_data_processing": 0,
+  "seeds": {
+    "label": "Synthetic Data — Not Taipei Empirical Results",
+    "seed_response": 61040,
+    "n_response": 120,
+    "X": "intercept,Uniform(-1.4,1.4),Normal(0,.7)",
+    "N": "integer6..54",
+    "T": "Binomial(N,logistic(.1+.45x1−.25x2)); first0,lastN artificial boundary fixtures",
+    "seed_composition": 61041,
+    "composition_N": "integers5..59",
+    "seed_count": 61049,
+    "seed_coordinates": 61055,
+    "real_data_inputs": [],
+    "no_true_empirical_inference": true
+  },
+  "fixed_tolerances": {
+    "version": "1.0 frozen before synthetic optimizers",
+    "seed_base": 61000,
+    "tolerances": {
+      "prediction_closure": 1e-10,
+      "score_standardized": 1e-06,
+      "hessian_standardized": 1e-05,
+      "compatible_prediction": 1e-05,
+      "finite_difference_step": 1e-05,
+      "covariance_relative": 1e-08,
+      "covariance_symmetry": 1e-10,
+      "PSD_relative": 1e-10,
+      "maximum_condition": 1000000000000.0,
+      "optimizer_gtol": 1e-09,
+      "score_acceptance_per_total_weight": 1e-07,
+      "max_absolute_parameter": 25.0,
+      "minimum_H_eigen_per_weight": 1e-10,
+      "optimizer_maxiter": 1000,
+      "primary_optimizer": "BFGS",
+      "single_alternate_optimizer": "Newton-CG on one fixed artificial case only"
+    },
+    "synthetic_budget": {
+      "fractional": 40,
+      "composition": 80,
+      "count": 40,
+      "spatial_fit": 40
+    },
+    "total_cap": 200,
+    "no_tolerance_relaxation_after_results": true,
+    "normalization_error": "maxabs(analytic−numeric) / max(1,maxabs(analytic),maxabs(numeric)); report absolute max separately",
+    "finite_difference": "centered; step1e-5 × max(1,abs(parameter))",
+    "covariance_policy": "No pseudo-inverse, no eigen-clipping, no negative diagonal replacement; materialPSD/rank/conditioning failure blocks inference; tiny roundoff only recorded.",
+    "fit_status": "Optimizer success OR stationary score per weight1e-7 with positive well-conditioned curvature; record actual optimizer flag; divergent/abs parameter>25 or curvature/weight<=1e-10 rejects inference. Separation diagnostics not proof of general existence.",
+    "references": "Named primary papers and local installed source inspected; no new research data",
+    "reserved_decisions": [
+      "11 exact tests / model equations / kernel / bandwidth / inference / multiplicity / execution budget / actual research authorization"
+    ]
+  },
+  "review": "Notebook read-only saved results. Independent numerical runner reuses cached JSON/NPZ; no repeat fit. Do not run builders over completed handoff without checking stage.",
+  "scripts": [
+    "unit61_control.py",
+    "unit61_design.py",
+    "validate_association_methods.py",
+    "unit61_delivery.py",
+    "finalize_unit61.py"
+  ],
+  "NB_internal_initialization": "One preliminary package Poisson estimator counted retrospectively from exact savedcall and installed source; no extra rerun",
+  "synthetic_estimator_calls": 32,
+  "synthetic_charged_attempts": 34,
+  "real_data_fits_correlations": 0
+}

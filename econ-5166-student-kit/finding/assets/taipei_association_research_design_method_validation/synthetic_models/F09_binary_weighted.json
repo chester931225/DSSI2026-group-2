@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": 2429.26152563949,
+    "diagnostics": {
+      "optimizer_success": true,
+      "score_max_per_weight": 2.76018073924187e-14,
+      "minimum_H_eigen_per_weight": 0.12293783581130933,
+      "H_condition": 1.9245291106267621,
+      "max_abs_parameter": 0.5812200290409005,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Optimization terminated successfully.",
+      "iterations": 11
+    },
+    "kind": "fractional"
+  },
+  "array_sha256": "829b44139ef2bb59e5d57b64d831420596ebed5e2d7e7fbd8287f5a0849d8a88",
+  "case": "Binary composition independent grouped",
+  "warnings": [],
+  "seconds": 0.018229199922643602
+}

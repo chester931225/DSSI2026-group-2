@@ -1,0 +1,176 @@
+{
+  "tests": [
+    {
+      "test": "equal finite/stationary",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 4.947523872071239e-14,
+        "minimum_H_eigen_per_weight": 0.13615559594434928,
+        "H_condition": 1.776153418329879,
+        "max_abs_parameter": 0.4558113600296075,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 7
+      }
+    },
+    {
+      "test": "weighted finite/stationary",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 1.9184488568266442e-11,
+        "minimum_H_eigen_per_weight": 0.1328629555882084,
+        "H_condition": 1.8174798806724228,
+        "max_abs_parameter": 0.4809262607354731,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 11
+      }
+    },
+    {
+      "test": "OLS finite/stationary",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 5.088522196198634e-17,
+        "minimum_H_eigen_per_weight": 0.5644561928201779,
+        "H_condition": 1.7772301123597245,
+        "max_abs_parameter": 0.511982612441788,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "closed-form weighted OLS",
+        "iterations": 0
+      }
+    },
+    {
+      "test": "Fractional vs package predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.9533263895255004e-12,
+        "standardized_max": 1.9533263895255004e-12
+      }
+    },
+    {
+      "test": "Grouped vs two-column predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.689792832910598e-11,
+        "standardized_max": 2.689792832910598e-11
+      }
+    },
+    {
+      "test": "Grouped vs frequency predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.689792832910598e-11,
+        "standardized_max": 2.689792832910598e-11
+      }
+    },
+    {
+      "test": "Grouped vs variance predictions",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.689792832910598e-11,
+        "standardized_max": 2.689792832910598e-11
+      }
+    },
+    {
+      "test": "Grouped score scale vs package",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.799031146276775e-09,
+        "standardized_max": 1.266581716408145e-10
+      }
+    },
+    {
+      "test": "Fractional objective derivative",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 9.877254569801153e-10,
+        "standardized_max": 7.111830045595075e-11
+      }
+    },
+    {
+      "test": "Fractional analytical Hessian",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.033928663853658e-10,
+        "standardized_max": 1.0567131741531723e-11
+      }
+    },
+    {
+      "test": "Grouped score numeric derivative",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.951197413698537e-08,
+        "standardized_max": 8.769133782833904e-11
+      }
+    },
+    {
+      "test": "OLS closed form independent lstsq",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.1102230246251565e-16,
+        "standardized_max": 1.1102230246251565e-16
+      }
+    },
+    {
+      "test": "Boundary0/1 retained without pseudo-count",
+      "family": "fractional",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Grouped village HC0 vs package group covariance",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 7.382592800975196e-14,
+        "standardized_max": 7.382592800975196e-14
+      }
+    },
+    {
+      "test": "Grouped Pearson dispersion",
+      "family": "fractional",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 0.0,
+        "standardized_max": 0.0
+      }
+    }
+  ],
+  "point_estimation": "Validated with limitations",
+  "weights": "Equal-row fractional vs trial-weighted score differ; freq/var/trials points agree on synthetic fixture, not universal covariance equivalence",
+  "covariance_differences": {
+    "group_vs_freq_HC0_max": 0.001958531088793249,
+    "group_vs_var_HC0_max": 0.0
+  },
+  "quasi_binomial": {
+    "Pearson_dispersion": 1.2481026078339152,
+    "validated_against_package": true,
+    "not_separate_full_likelihood": true,
+    "do_not_double_scale_robust_sandwich": true
+  },
+  "real_data_fits": 0
+}

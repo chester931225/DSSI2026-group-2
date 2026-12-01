@@ -1,0 +1,20 @@
+{
+  "incidents": [
+    {
+      "test": "NB2 full Hessian",
+      "initial_absolute_error": 84.4946430016553,
+      "initial_standardized_error": 0.5792712737983651,
+      "cause": "Fresh statsmodels NB2 object defaults _transparams=True (log alpha); fitted result uses natural alpha after fit. Independent check initially compared different coordinates.",
+      "source": "Installed discrete_model.py _initialize and fit lines3674 and4107",
+      "correction": "Set independent fresh model _transparams=False for natural-alpha numerical derivatives; saved fit/score/H unchanged.",
+      "tolerance_changed": false,
+      "additional_fit": false
+    },
+    {
+      "test": "Nonfinite failure diagnostics JSON",
+      "cause": "Infinity in diagnostic metadata cannot be strict JSON",
+      "correction": "Nonfinite max parameter is null; rejection criteria unchanged",
+      "additional_fit": false
+    }
+  ]
+}

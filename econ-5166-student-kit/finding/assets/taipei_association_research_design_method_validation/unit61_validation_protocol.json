@@ -1,0 +1,38 @@
+{
+  "version": "1.0 frozen before synthetic optimizers",
+  "seed_base": 61000,
+  "tolerances": {
+    "prediction_closure": 1e-10,
+    "score_standardized": 1e-06,
+    "hessian_standardized": 1e-05,
+    "compatible_prediction": 1e-05,
+    "finite_difference_step": 1e-05,
+    "covariance_relative": 1e-08,
+    "covariance_symmetry": 1e-10,
+    "PSD_relative": 1e-10,
+    "maximum_condition": 1000000000000.0,
+    "optimizer_gtol": 1e-09,
+    "score_acceptance_per_total_weight": 1e-07,
+    "max_absolute_parameter": 25.0,
+    "minimum_H_eigen_per_weight": 1e-10,
+    "optimizer_maxiter": 1000,
+    "primary_optimizer": "BFGS",
+    "single_alternate_optimizer": "Newton-CG on one fixed artificial case only"
+  },
+  "synthetic_budget": {
+    "fractional": 40,
+    "composition": 80,
+    "count": 40,
+    "spatial_fit": 40
+  },
+  "total_cap": 200,
+  "no_tolerance_relaxation_after_results": true,
+  "normalization_error": "maxabs(analytic−numeric) / max(1,maxabs(analytic),maxabs(numeric)); report absolute max separately",
+  "finite_difference": "centered; step1e-5 × max(1,abs(parameter))",
+  "covariance_policy": "No pseudo-inverse, no eigen-clipping, no negative diagonal replacement; materialPSD/rank/conditioning failure blocks inference; tiny roundoff only recorded.",
+  "fit_status": "Optimizer success OR stationary score per weight1e-7 with positive well-conditioned curvature; record actual optimizer flag; divergent/abs parameter>25 or curvature/weight<=1e-10 rejects inference. Separation diagnostics not proof of general existence.",
+  "references": "Named primary papers and local installed source inspected; no new research data",
+  "reserved_decisions": [
+    "11 exact tests / model equations / kernel / bandwidth / inference / multiplicity / execution budget / actual research authorization"
+  ]
+}

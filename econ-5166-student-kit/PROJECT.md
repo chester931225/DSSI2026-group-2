@@ -174,8 +174,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Unit5.8本地技術完成：明示採F+方向、05/06原模型限定採用；S0 Pooled456×829／Annual912×829、完整變數與分母／方法稽核；STOP人工審查，不自動執行6.1。 |
-| Assignment constraints | 原M03/M04與名稱僅在分群子研究保留；原B2/C4及01–04不改。F+方向核准，完整Revision3.0方法、題目、H6、Chapter5最終人工驗收及Unit6.1/Chapter6執行未核准；實質變數新增/刪除0，真實研究fit0，無新分群／GIS／套件／Git寫入。 |
+| Current task / target variables | Unit6.1本地技術完成：Revision3.0／六RQ／新題目及Chapter5學生驗收登錄，Finding07限定採用；等里／加權／完整組成／PPML與SpatialHAC人工方法驗證、11比較與175模型提案完成。正式統計協定與Unit6.2–6.5未核准；交付即STOP。 |
+| Assignment constraints | 原資料／1357來源欄位、B2/C4、原M03/M04與名稱及01–06範圍保持；研究變數新增/刪除0，真實相關/模型/殘差0，原模型重fit0，無新GIS／分群／套件／Git寫入。具體H6／方程／樣本／完整組成／空間核與頻寬／推論／Holm／預算仍人工Pending；教授／全組核准未確認。 |
 
 ### Known Data Issues and Verification Status
 
@@ -1212,3 +1212,45 @@ ModeA本地驗證；FullModeB／跨機器及固定ZIP／授權限制未解除。
 | 詹明翰／謝子詮／曾翊涵（個別人工工作待確認） | Unit5.8已授權本地技術成果；Codex協助，不能從角色或Git作者推定個別工作 | 待提交；學生自行VS Code檢閱、stage、commit、push |
 
 **STOP：Unit5.8完成；不因Auto Resume自行開始Unit6.1、Chapter6–9或Git寫入。**
+
+
+## Unit 6.1 — Association Research Design & Statistical Method Validation（2026-12-01）
+
+本次學生明示接受Unit5.8技術、Chapter5最終學生驗收，正式採Revision3.0 F+、六RQ（含修訂RQ5）與中文題目「都市空間異質性與交通事故型態之關聯：以臺北市行政里為例」。教授／全組驗收仍未確認；完整統計方程／H6檢定／樣本／推論及6.2–6.5執行仍False。原歷史題目、核准及Pending保持，不覆寫舊文件。
+
+Finding07限定原U57固定456里、2024–2025、M03/M04及全12候選實驗：概念一致性、資訊保留與村里子樣本／事件擾動／年度／平滑可靠性各自解讀，保留K2穩定反證；無讀者實驗、不推廣為所有分群失敗或把年度弱單歸有限N／真實改變。Findings01–06保持原範圍；新Finding08未建立。U58四勘誤正確值：M03 residual0.276797746%、TC20K3 residual1.254306451%、T5K3collisionloss24.940075580pp、locationloss14.638940762pp。
+
+主目標等里比例／完整組成；分母加權僅補充，count每里一列不另加事故權重。5核心X尺度固定為人口10000人/km²、高齡10pp、幼年5pp、道路5km/km²、major10pp；保留原15X全部探索與B2／設施／MRT時點限制，未選入所有條件模型。完整原1357來源欄位條目、833欄union／兩表829欄及分子分母保持；新增／刪除實質與技術研究欄0。TL10原時間與地點共同有效、與碰撞有效子集本次恰同；直接原旗標核對44212／44197，不改定義。
+
+已完成139項獨立人工數值核對（中心差分、closed form、獨立套件及雙迴圈）與93項資料／授權核對（含21負向授權案例）。完整T5/C4等里與加權softmax、Fractional／Grouped／OLS／PPML以及8種相容score covariance／AME算式通過列明案例。數值通過不證明單市456里之模型式空間漸近推論成立。NB2自然alpha導數核對通過，但人工估計未收斂，NB2 SpatialHAC／AME推論保持Blocked；固定alpha GLM不能代替。未搜索新優化器、未放寬容許值。
+
+人工ledger計34保守嘗試＝32實際估計（含解析OLS1、statsmodels NB2內部Poisson初始化1）＋2估計前拒絕，數值優化31；額外Spatialfit0，真實相關／VIF／散點／regression／composition／residual0，原fit0。NB內部呼叫事後由原始碼與保存呼叫確認補登，未假稱另有事前instrument。保存case／warnings／score／H／參數／NPZ，後續恢復重用，未重做已完成擬合。
+
+研究提案含6家族11主限制（7共享主模型）、180探索配對／360係數摘要、REG-S1–4與地理S0–3分開、S4 matched baseline、ownN≥10/20、完整offset／共同分母／FE／失敗停止政策。Wendland1000m與500/2000m對照、Bartlett合法性比較、95%漸近CI／完整Delta／Wald／Holm11固定NA位置均仍待人工採決；不clip eigen／負variance歸0／pinv。有限12區cluster不自動當可靠替代。
+
+未來模型有界提案175：6.3=32（4主28補）、6.4=16（3主13補）、6.5≤127（年度14、LODO84、低N8、S1–S3條件式18、R20現有C3）；含4需再驗證NB2，未來起始值必須重用matched PPML避免隱藏初始化fit。covariance-only≤63，殘差Moran≤44；皆未執行，不作全排列。核准Chapter0–9權重5/12/15/12/9/15/20/5/0/7；原0–5規劃68%，71%只在另採6.1內部3%權重後，非工時／評分／人工比例。
+
+正式[分析Notebook](finding/taipei_association_research_design_method_validation.ipynb)保留教師Background、套件、實際前十筆及全部用變數摘要；乾淨DSSI kernel30 code cells／20PNG／0error／reviewfit0，28研究章節。新20PNG均直接來自已保存人工／設計結果，明示非臺北實證；無HTML。既有Windows kernel連線流程，未改ACL／套件／安全／環境。ModeA；FullModeB／跨機器未驗證，原固定ZIP／權利依賴保持。
+
+1937前序觀測檔、689歷史expected、U58manifest121筆及來源pins不變；PROJECT唯一例外，只替換首組兩列與追加此段，原歷史完整。原Validator不改，3033資料斷言通過後僅歷史HEADguard因學生U58新提交觸發；以本次合法main/HEAD/cachedorigin `f5ccbd666e4e8da9cc443bef6c3414f291f7c277`另核對，無reset/fetch/stage/commit/push，cachedref非即時push證據。本單元均待學生檢閱提交。
+
+### Unit6.1 Data Artifacts（方法與規格資料；不是新增實質研究變數）
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Primary contrasts | 11planned restrictions | [primary_contrast_registry.csv](finding/assets/taipei_association_research_design_method_validation/primary_contrast_registry.csv) | [association_hypothesis_registry.json](finding/assets/taipei_association_research_design_method_validation/association_hypothesis_registry.json) | [處理／驗證程式](finding/unit61_design.py)；[分析Notebook](finding/taipei_association_research_design_method_validation.ipynb) | 11rows; no true tests；本地技術，方法與實證待核准 | `7a37f16bd089abfc17e8ca21de1fb064ef6d14cae972f11bc95ee91cf8257ed6` |
+| Future model budget | 175fit ceiling, not executed | [chapter6_model_budget.csv](finding/assets/taipei_association_research_design_method_validation/chapter6_model_budget.csv) | [association_model_specification_registry.json](finding/assets/taipei_association_research_design_method_validation/association_model_specification_registry.json) | [處理／驗證程式](finding/unit61_design.py)；[分析Notebook](finding/taipei_association_research_design_method_validation.ipynb) | 3unit rows;175unique modelIDs;63cov-only；本地技術，方法與實證待核准 | `8c36acd221b426e6ae61526f512512c1a1cec133ebd478536bca281d47a52690` |
+| District design readiness | outcome-blind within-X constant flags | [district_design_readiness.csv](finding/assets/taipei_association_research_design_method_validation/district_design_readiness.csv) | [association_sample_contract.json](finding/assets/taipei_association_research_design_method_validation/association_sample_contract.json) | [處理／驗證程式](finding/unit61_design.py)；[分析Notebook](finding/taipei_association_research_design_method_validation.ipynb) | 12district×5coreX=60rows; no VIF；本地技術，方法與實證待核准 | `b06d2d61bd69e54e02fe9dea189ae641c9817df0d654b639a4175bb37b31abe2` |
+| Composition artificial reference | independent numerical comparison | [composition_reference_comparison.csv](finding/assets/taipei_association_research_design_method_validation/composition_reference_comparison.csv) | [multivariate_fractional_method_validation.json](finding/assets/taipei_association_research_design_method_validation/multivariate_fractional_method_validation.json) | [處理／驗證程式](finding/unit61_design.py)；[分析Notebook](finding/taipei_association_research_design_method_validation.ipynb) | 1artificial grouped/expanded comparison; no real events published；本地技術，方法與實證待核准 | `9d6255835679140f89f372df5e00b0b1353e40f93970199d9ea9293de87e1872` |
+
+完整人工NPZ及相應JSON逐筆列於[delivery_manifest](finding/assets/taipei_association_research_design_method_validation/delivery_manifest.json)與synthetic_experiment_registry，皆為人工fixtures，不冒稱新的臺北資料；原兩份association資料bytes／SHA保持，既有Data Artifacts行不改。
+
+### Unit6.1預定分工與實際協助
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰（DA，預定主責） | 研究假說／估計目標／規格／效果量之預定責任；個別人工完成待確認。Codex本輪完成程式／統計／圖／驗證協助，非推定DA人工完成。 | 本單元待學生自行檢閱提交；U58本機提交f5ccbd6已唯讀核對，不據此推定個人工作或即時遠端。 |
+| 謝子詮（DE，預定協作） | 資料契約／方法實作／測試與重現之預定責任；個別人工完成待確認。 | 本單元待提交；不由Git作者推定。 |
+| 曾翊涵（PM，預定審查） | 研究定位／目的／範圍／報告之預定審查；人工審查未確認。 | 本單元待提交；不推定已審查。 |
+
+正式協定僅[proposed_v1_0](finding/assets/taipei_association_research_design_method_validation/chapter6_association_protocol_proposed_v1_0.json)，無approved統計協定；[完成報告](report/taipei-association-research-design-method-validation-completion.md)、[unit62_handoff](finding/assets/taipei_association_research_design_method_validation/unit62_handoff.json)列人工待決事項。**本單元完成即STOP，不自行開始Unit6.2。**

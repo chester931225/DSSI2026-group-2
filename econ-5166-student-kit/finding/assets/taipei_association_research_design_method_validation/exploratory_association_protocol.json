@@ -1,0 +1,57 @@
+{
+  "unit": "6.2 ONLY after new authorization",
+  "variables_X": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio",
+    "observed_signal_location_density",
+    "crosswalk_area_ratio",
+    "median_annotated_road_width",
+    "mrt_entrance_buffer_500m_ratio",
+    "mrt_entrance_density",
+    "residential_observed_share",
+    "commercial_observed_share",
+    "industrial_observed_share",
+    "educational_observed_share",
+    "park_green_observed_share"
+  ],
+  "outcomes": [
+    "morning_peak_ratio",
+    "evening_peak_ratio",
+    "late_night_ratio",
+    "weekend_ratio",
+    "intersection_ratio",
+    "rear_end_ratio",
+    "side_collision_ratio",
+    "pedestrian_collision_ratio",
+    "observed_accident_count",
+    "injuries_observed_sum",
+    "mean_injuries_per_accident",
+    "mean_annual_observed_accidents_per_fixed_km2"
+  ],
+  "pairs": 180,
+  "two_coefficients": [
+    "Pearson",
+    "Spearman"
+  ],
+  "coefficient_summaries": 360,
+  "independent_questions": 180,
+  "future_N": "Pair-specific legal N, outcome effective denominators, missing/zero/extreme and source quality",
+  "other_scope": [
+    "15X collinearity105pairs; VIF only if later explicitly chosen",
+    "shared-denominator structural review",
+    "district between/within summaries without claiming causal adjustment",
+    "full T5/C4 distributions, closure and sparse cells"
+  ],
+  "scatter_budget": "9 unique scalar core X/outcome pairs plus2 ages×5 T5 shares =19 descriptive panels maximum; no graphs produced now",
+  "not_allowed": [
+    "automatic variable screening",
+    "coreH selected by correlation",
+    "all180 pairs treated as confirmatory p family",
+    "unplanned model search"
+  ],
+  "actual_correlations_and_scatter": 0,
+  "execution_authorized": false
+}

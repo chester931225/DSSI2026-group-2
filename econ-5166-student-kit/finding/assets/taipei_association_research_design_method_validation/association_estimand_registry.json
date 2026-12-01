@@ -1,0 +1,60 @@
+{
+  "estimands": [
+    {
+      "id": "E1",
+      "unit": "fixed village",
+      "weight": "1 per eligible village",
+      "outcome": "raw fraction / full composition",
+      "target": "finite observed-period distribution and model projection with equal village objective",
+      "interpretation": "Typical administrative village, not typical accident",
+      "limitation": "Observed records / denominators / finite count; 456 fixed villages are not an iid random sample"
+    },
+    {
+      "id": "E2",
+      "unit": "village with valid accident trials",
+      "weight": "own effective N in objective",
+      "outcome": "same raw fraction / composition",
+      "target": "denominator-weighted process mean / working grouped likelihood",
+      "interpretation": "More recorded trials contribute more to score",
+      "limitation": "Different target from E1; event independence not implied; dependence and dispersion remain"
+    },
+    {
+      "id": "E3",
+      "unit": "village count",
+      "weight": "one row; no additional accident weights",
+      "outcome": "N or J",
+      "target": "conditional expected observed burden",
+      "interpretation": "PPML mean with optional area/time/valid-N offset; score magnitude naturally varies with mean",
+      "limitation": "Offset is a coefficient constraint, not observation weight or traffic exposure"
+    },
+    {
+      "id": "I1",
+      "unit": "fixed finite observations",
+      "weight": "as above",
+      "outcome": "descriptive summaries",
+      "target": "Observed period only",
+      "interpretation": "No sampling-design SE required",
+      "limitation": "Not population sampling inference"
+    },
+    {
+      "id": "I2",
+      "unit": "model-based spatial process",
+      "weight": "specified estimating equation",
+      "outcome": "conditional association",
+      "target": "Process association subject to correct mean and spatial/asymptotic conditions",
+      "interpretation": "95% asymptotic CI / Wald / adjusted p are candidates only after validation and approval",
+      "limitation": "One finite city, 456 locations,12 districts; numerical tests do not prove inferential assumptions"
+    },
+    {
+      "id": "I3",
+      "unit": "causal intervention",
+      "weight": "not defined",
+      "outcome": "causal effect / risk",
+      "target": "Not identified or executed",
+      "interpretation": "No causal or personal exposure interpretation",
+      "limitation": "Missing traffic exposure and identification"
+    }
+  ],
+  "approved_direction": "equal-village primary / denominator-weighted supplement",
+  "specific_estimator_and_inference": "Proposed; final statistical protocol and empirical execution NOT approved"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "completed",
+  "metadata": {
+    "objective": 79.87436930106604,
+    "diagnostics": {
+      "optimizer_success": true,
+      "score_max_per_weight": 1.829509691890034e-12,
+      "minimum_H_eigen_per_weight": 0.12847624066235588,
+      "H_condition": 1.8445416850895864,
+      "max_abs_parameter": 0.5275495479667294,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Optimization terminated successfully.",
+      "iterations": 10
+    },
+    "kind": "fractional"
+  },
+  "array_sha256": "15bb4d858e820e473e7645e0ace1102857e164cc7b518ad610c9c9b804263d8a",
+  "case": "Binary composition independent fractional",
+  "warnings": [],
+  "seconds": 0.018202100065536797
+}

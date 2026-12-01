@@ -1,0 +1,25 @@
+{
+  "definition": "time valid AND location valid; not an explicit collision filter",
+  "observed_S0": 44212,
+  "valid_time": 44212,
+  "valid_location": 44197,
+  "valid_collision": 44197,
+  "time_location_common": 44197,
+  "time_collision_location_common": 44197,
+  "location_collision_validity_mismatches": 0,
+  "qualification": "Source valid subsets happen to coincide in this dataset. Coincident counts do not redefine TL10.",
+  "source_validation": "Unchanged previous Validator direct source/flag checks; original unit57 feature_preparation inspected; independent subset audit recorded in this session",
+  "independent_direct_source_flag_recheck": {
+    "N": 44212,
+    "valid_time": 44212,
+    "valid_location": 44197,
+    "valid_collision": 44197,
+    "TL_common": 44197,
+    "TCL_common": 44197,
+    "location_collision_validity_mismatches": 0
+  },
+  "source_SHA": {
+    "data/processed/taipei_crashes_2024_2025_standardized.csv": "b2ac0704068319b74f9aef2a28ad810d0cef473894a2a5cd23976f3fa7d2c252",
+    "data/processed/taipei_crash_spatial_assignment_2024_2025.csv": "2abcb5a69c8998c2f8b40c975404b93d629fd725899f74afc991f349d9201ba5"
+  }
+}

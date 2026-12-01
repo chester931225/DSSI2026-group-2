@@ -1,0 +1,120 @@
+{
+  "rules": [
+    {
+      "failure": "missing or0 own N",
+      "detection": "record ownT/N/sample eligibility",
+      "authorized_response": "exclude only outcome/spec-specific invalid row; keep dataset row",
+      "human_approval": "new imputation/threshold requires approval"
+    },
+    {
+      "failure": "nonpositive offset",
+      "detection": "positive finite domain before log",
+      "authorized_response": "do not log0; retain count-zero where offsetpositive",
+      "human_approval": "new offset or adding pseudocount requires approval"
+    },
+    {
+      "failure": "rank / within constant / absent category",
+      "detection": "design rank and grouped category support",
+      "authorized_response": "return blocked; record full proposed design, no automatic variable/category deletion",
+      "human_approval": "revision required"
+    },
+    {
+      "failure": "separation / nonconvergence / parameter growth",
+      "detection": "optimizer flags, stationary score, curvature, parameter limit",
+      "authorized_response": "preserve failure and diagnostic; no result-based restarts",
+      "human_approval": "new optimizer/regularization requires new plan"
+    },
+    {
+      "failure": "ill-conditioned H",
+      "detection": "min eigen and condition limit",
+      "authorized_response": "no inverse/pinv or inference; qualified points only if legal",
+      "human_approval": "method revision"
+    },
+    {
+      "failure": "invalid covariance",
+      "detection": "finite/symmetric/diag/eigen/rank checks",
+      "authorized_response": "block CI/p/AME uncertainty; no clipping/SE0",
+      "human_approval": "kernel/bandwidth change beyond frozen comparison requires approval"
+    },
+    {
+      "failure": "singular restriction",
+      "detection": "RVR rank / positive eigen",
+      "authorized_response": "NA Wald and family slot retained",
+      "human_approval": "do not replace hypothesis"
+    },
+    {
+      "failure": "invalid predictions / closure",
+      "detection": "range/finite/simplex tolerance",
+      "authorized_response": "block model; retain outputs and error",
+      "human_approval": "implementation fix versioned, no tolerance relaxation"
+    },
+    {
+      "failure": "unauthorized model/spec/budget",
+      "detection": "scope gate and exact modelID + fit ledger",
+      "authorized_response": "reject before fit; checkpoint and stop dependent action",
+      "human_approval": "explicit authorization"
+    },
+    {
+      "failure": "source/hash mismatch",
+      "detection": "fixedpins and expected hashes",
+      "authorized_response": "stop dependent processing; preserve old expected",
+      "human_approval": "investigate before revision"
+    },
+    {
+      "failure": "actual fit/result-dependent change",
+      "detection": "version/history/seen-data record",
+      "authorized_response": "no new models without revised protocol",
+      "human_approval": "required"
+    }
+  ],
+  "frozen_numerical_tolerances": {
+    "version": "1.0 frozen before synthetic optimizers",
+    "seed_base": 61000,
+    "tolerances": {
+      "prediction_closure": 1e-10,
+      "score_standardized": 1e-06,
+      "hessian_standardized": 1e-05,
+      "compatible_prediction": 1e-05,
+      "finite_difference_step": 1e-05,
+      "covariance_relative": 1e-08,
+      "covariance_symmetry": 1e-10,
+      "PSD_relative": 1e-10,
+      "maximum_condition": 1000000000000.0,
+      "optimizer_gtol": 1e-09,
+      "score_acceptance_per_total_weight": 1e-07,
+      "max_absolute_parameter": 25.0,
+      "minimum_H_eigen_per_weight": 1e-10,
+      "optimizer_maxiter": 1000,
+      "primary_optimizer": "BFGS",
+      "single_alternate_optimizer": "Newton-CG on one fixed artificial case only"
+    },
+    "synthetic_budget": {
+      "fractional": 40,
+      "composition": 80,
+      "count": 40,
+      "spatial_fit": 40
+    },
+    "total_cap": 200,
+    "no_tolerance_relaxation_after_results": true,
+    "normalization_error": "maxabs(analytic−numeric) / max(1,maxabs(analytic),maxabs(numeric)); report absolute max separately",
+    "finite_difference": "centered; step1e-5 × max(1,abs(parameter))",
+    "covariance_policy": "No pseudo-inverse, no eigen-clipping, no negative diagonal replacement; materialPSD/rank/conditioning failure blocks inference; tiny roundoff only recorded.",
+    "fit_status": "Optimizer success OR stationary score per weight1e-7 with positive well-conditioned curvature; record actual optimizer flag; divergent/abs parameter>25 or curvature/weight<=1e-10 rejects inference. Separation diagnostics not proof of general existence.",
+    "references": "Named primary papers and local installed source inspected; no new research data",
+    "reserved_decisions": [
+      "11 exact tests / model equations / kernel / bandwidth / inference / multiplicity / execution budget / actual research authorization"
+    ]
+  },
+  "one_factor_only": true,
+  "no_hidden_remedies": [
+    "pseudocounts",
+    "merging C4 categories",
+    "automatic penalization",
+    "dropping unhelpfulX",
+    "kernel/threshold searching",
+    "unregistered fits"
+  ],
+  "synthetic_total_cap": 200,
+  "future_model_ceiling": 175,
+  "actual_execution": false
+}

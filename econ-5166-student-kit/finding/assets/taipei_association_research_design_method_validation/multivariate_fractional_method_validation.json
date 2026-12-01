@@ -1,0 +1,359 @@
+{
+  "tests": [
+    {
+      "test": "Intercept equal mean composition",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 8.057443601217074e-13,
+        "standardized_max": 8.057443601217074e-13
+      }
+    },
+    {
+      "test": "Intercept weighted aggregate composition",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.3614998845289392e-11,
+        "standardized_max": 2.3614998845289392e-11
+      }
+    },
+    {
+      "test": "Unequal denominators distinct estimands",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J2 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 1.8294981270668606e-12,
+        "minimum_H_eigen_per_weight": 0.12847624066235588,
+        "H_condition": 1.8445416850895864,
+        "max_abs_parameter": 0.5275495479667293,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 10
+      }
+    },
+    {
+      "test": "J2 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J2 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 1.5017085682671845e-12,
+        "minimum_H_eigen_per_weight": 0.12293783581045654,
+        "H_condition": 1.9245291106355502,
+        "max_abs_parameter": 0.5812200290508351,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 10
+      }
+    },
+    {
+      "test": "J2 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Binary composition / fractional",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.220446049250313e-16,
+        "standardized_max": 2.220446049250313e-16
+      }
+    },
+    {
+      "test": "Binary weighted / grouped",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 6.007194741641797e-12,
+        "standardized_max": 6.007194741641797e-12
+      }
+    },
+    {
+      "test": "J3 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 7.961254340956477e-12,
+        "minimum_H_eigen_per_weight": 0.05112913202625237,
+        "H_condition": 7.10581842314964,
+        "max_abs_parameter": 0.4647766168020924,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 12
+      }
+    },
+    {
+      "test": "J3 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J3 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 2.6999147362261054e-12,
+        "minimum_H_eigen_per_weight": 0.05112913202666887,
+        "H_condition": 7.105818423048642,
+        "max_abs_parameter": 0.4647766168175002,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 13
+      }
+    },
+    {
+      "test": "J3 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Equal denominators equivalent predictions",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6631140908884845e-11,
+        "standardized_max": 1.6631140908884845e-11
+      }
+    },
+    {
+      "test": "J4 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 2.832084104268754e-13,
+        "minimum_H_eigen_per_weight": 0.03266103440480858,
+        "H_condition": 8.592677962729493,
+        "max_abs_parameter": 0.6469232979907938,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 17
+      }
+    },
+    {
+      "test": "J4 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J4 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 4.1535885730469036e-11,
+        "minimum_H_eigen_per_weight": 0.029682146077777263,
+        "H_condition": 9.335510890667049,
+        "max_abs_parameter": 0.6608353380492974,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 16
+      }
+    },
+    {
+      "test": "J4 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Reference prediction invariance",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 4.2656472798441314e-10,
+        "standardized_max": 4.2656472798441314e-10
+      }
+    },
+    {
+      "test": "Category permutation invariance",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6653345369377348e-16,
+        "standardized_max": 1.6653345369377348e-16
+      }
+    },
+    {
+      "test": "Single alternate optimizer",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.235153811509406e-10,
+        "standardized_max": 3.235153811509406e-10
+      }
+    },
+    {
+      "test": "Grouped multinomial vs expanded events",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 2.4051637348421195e-09,
+        "standardized_max": 2.4051637348421195e-09
+      }
+    },
+    {
+      "test": "Composition objective gradient",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 1.6354629872594728e-09,
+        "standardized_max": 1.5397518370505953e-10
+      }
+    },
+    {
+      "test": "Composition Hessian cross-category blocks",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "absolute_max": 3.1460878346933896e-10,
+        "standardized_max": 1.2777729871181956e-11
+      }
+    },
+    {
+      "test": "Observed zero cells retained",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J5 equal finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 1.9359134665701086e-12,
+        "minimum_H_eigen_per_weight": 0.021306583409505628,
+        "H_condition": 11.418677175501168,
+        "max_abs_parameter": 0.547292349521419,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Optimization terminated successfully.",
+        "iterations": 18
+      }
+    },
+    {
+      "test": "J5 equal prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "J5 weighted finite stationary",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": false,
+        "score_max_per_weight": 1.9413696524123144e-12,
+        "minimum_H_eigen_per_weight": 0.021529384967708624,
+        "H_condition": 10.96255906563566,
+        "max_abs_parameter": 0.5210829920409096,
+        "stationary": true,
+        "finite_reliable_point": true,
+        "inference_eligible_curvature": true,
+        "failure_reason": null,
+        "message": "Desired error not necessarily achieved due to precision loss.",
+        "iterations": 22
+      }
+    },
+    {
+      "test": "J5 weighted prediction closure",
+      "family": "composition",
+      "status": "Pass",
+      "details": null
+    },
+    {
+      "test": "Absent category rejected",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "rejected": true,
+        "reason": "Entirely absent category; no finite identified estimate"
+      }
+    },
+    {
+      "test": "Rank deficiency rejected",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "rejected": true,
+        "reason": "Rank-deficient / invalid design"
+      }
+    },
+    {
+      "test": "Known separation not marked reliable finite estimate",
+      "family": "composition",
+      "status": "Pass",
+      "details": {
+        "optimizer_success": true,
+        "score_max_per_weight": 2.3384031793812387e-11,
+        "minimum_H_eigen_per_weight": 2.3383961433864897e-11,
+        "H_condition": 1.0000060177719912,
+        "max_abs_parameter": 24.478964719572787,
+        "stationary": true,
+        "finite_reliable_point": false,
+        "inference_eligible_curvature": false,
+        "failure_reason": "nonstationarity / separation candidate / weak curvature / rank or parameter growth; retain failure, no silent remedy",
+        "message": "Optimization terminated successfully.",
+        "iterations": 34
+      }
+    }
+  ],
+  "reference_categories": {
+    "synthetic_T5": "Daytime index1",
+    "synthetic_C4": "Other index3"
+  },
+  "closed_form_equal": [
+    0.4374999999993107,
+    0.3499999999998835,
+    0.21250000000080577
+  ],
+  "closed_form_weighted": [
+    0.3220338983269986,
+    0.4802259887022662,
+    0.1977401129707353
+  ],
+  "point_prediction_AME_gate": "A numerical fixtures including equal/weighted T5 and C4 fullscore SpatialHAC/AME passed; substantive inference and adoption pending",
+  "real_data_fits": 0
+}
