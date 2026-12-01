@@ -1,0 +1,13 @@
+﻿X,Y,threshold,N,excluded_N,pearson,spearman,delta_r,NA_reason,denominator
+osm_major_road_ratio,rear_end_ratio,1,456,0,0.28806636378227,0.33229813569256256,0.0,,rear_end_denominator
+osm_major_road_ratio,rear_end_ratio,10,450,6,0.2891148066343129,0.33438651816503245,0.0010484428520428635,,rear_end_denominator
+osm_major_road_ratio,rear_end_ratio,20,434,22,0.281834747446271,0.3275100831475322,-0.006231616335999002,,rear_end_denominator
+osm_major_road_ratio,intersection_ratio,1,456,0,-0.13979382616468705,-0.1602925845497778,0.0,,intersection_denominator
+osm_major_road_ratio,intersection_ratio,10,450,6,-0.1711775682156446,-0.17761229562928962,-0.031383742050957536,,intersection_denominator
+osm_major_road_ratio,intersection_ratio,20,434,22,-0.17602368304375487,-0.1876303308632133,-0.03622985687906782,,intersection_denominator
+osm_road_density,intersection_ratio,1,456,0,0.4046369502498177,0.33297139592581876,0.0,,intersection_denominator
+osm_road_density,intersection_ratio,10,450,6,0.384511114926445,0.31902679101500075,-0.0201258353233727,,intersection_denominator
+osm_road_density,intersection_ratio,20,434,22,0.3876826368917845,0.3203110753328154,-0.016954313358033213,,intersection_denominator
+population_density,pedestrian_collision_ratio,1,456,0,0.2603023991575692,0.303918610355946,0.0,,pedestrian_collision_denominator
+population_density,pedestrian_collision_ratio,10,450,6,0.2855894030802289,0.3197161786146431,0.0252870039226597,,pedestrian_collision_denominator
+population_density,pedestrian_collision_ratio,20,434,22,0.29822634358205186,0.332738372248441,0.03792394442448266,,pedestrian_collision_denominator

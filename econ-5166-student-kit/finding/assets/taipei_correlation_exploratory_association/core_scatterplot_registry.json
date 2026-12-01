@@ -1,0 +1,152 @@
+{
+  "core": [
+    {
+      "X": "osm_major_road_ratio",
+      "Y": "rear_end_ratio",
+      "H": "H6-1",
+      "role": "prespecified core",
+      "pair_id": "P054"
+    },
+    {
+      "X": "osm_major_road_ratio",
+      "Y": "intersection_ratio",
+      "H": "H6-1",
+      "role": "prespecified core",
+      "pair_id": "P053"
+    },
+    {
+      "X": "osm_road_density",
+      "Y": "intersection_ratio",
+      "H": "H6-2",
+      "role": "prespecified core",
+      "pair_id": "P041"
+    },
+    {
+      "X": "population_density",
+      "Y": "pedestrian_collision_ratio",
+      "H": "H6-3",
+      "role": "prespecified core",
+      "pair_id": "P008"
+    },
+    {
+      "X": "osm_road_density",
+      "Y": "observed_accident_count",
+      "H": "H6-5",
+      "role": "prespecified core",
+      "pair_id": "P045"
+    },
+    {
+      "X": "osm_major_road_ratio",
+      "Y": "observed_accident_count",
+      "H": "H6-5",
+      "role": "prespecified core",
+      "pair_id": "P057"
+    },
+    {
+      "X": "osm_road_density",
+      "Y": "injuries_observed_sum",
+      "H": "H6-5",
+      "role": "prespecified core",
+      "pair_id": "P046"
+    },
+    {
+      "X": "osm_major_road_ratio",
+      "Y": "injuries_observed_sum",
+      "H": "H6-5",
+      "role": "prespecified core",
+      "pair_id": "P058"
+    },
+    {
+      "X": "population_density",
+      "Y": "mean_annual_observed_accidents_per_fixed_km2",
+      "H": "H6-6",
+      "role": "prespecified core",
+      "pair_id": "P012"
+    }
+  ],
+  "supplementary": [
+    {
+      "X": "observed_accident_count",
+      "Y": "injuries_observed_sum",
+      "role": "Exploratory diagnostic",
+      "selection": "predefined measurement / scale / dependence example"
+    },
+    {
+      "X": "mean_monthly_population",
+      "Y": "observed_accident_count",
+      "role": "Exploratory diagnostic",
+      "selection": "predefined measurement / scale / dependence example"
+    },
+    {
+      "X": "osm_road_length_km",
+      "Y": "observed_accident_count",
+      "role": "Exploratory diagnostic",
+      "selection": "predefined measurement / scale / dependence example"
+    },
+    {
+      "X": "residential_observed_share",
+      "Y": "intersection_ratio",
+      "role": "Exploratory diagnostic",
+      "selection": "predefined measurement / scale / dependence example"
+    },
+    {
+      "X": "mrt_entrance_buffer_500m_ratio",
+      "Y": "pedestrian_collision_ratio",
+      "role": "Exploratory diagnostic",
+      "selection": "predefined measurement / scale / dependence example"
+    },
+    {
+      "X": "observed_signal_location_density",
+      "Y": "injuries_observed_sum",
+      "role": "Exploratory diagnostic",
+      "selection": "pre-frozen method-discrepancy ordering",
+      "pair_id": "P070"
+    },
+    {
+      "X": "observed_signal_location_density",
+      "Y": "observed_accident_count",
+      "role": "Exploratory diagnostic",
+      "selection": "pre-frozen method-discrepancy ordering",
+      "pair_id": "P069"
+    },
+    {
+      "X": "commercial_observed_share",
+      "Y": "observed_accident_count",
+      "role": "Exploratory diagnostic",
+      "selection": "pre-frozen method-discrepancy ordering",
+      "pair_id": "P141"
+    },
+    {
+      "X": "commercial_observed_share",
+      "Y": "injuries_observed_sum",
+      "role": "Exploratory diagnostic",
+      "selection": "pre-frozen method-discrepancy ordering",
+      "pair_id": "P142"
+    },
+    {
+      "X": "median_annotated_road_width",
+      "Y": "injuries_observed_sum",
+      "role": "Exploratory diagnostic",
+      "selection": "pre-frozen method-discrepancy ordering",
+      "pair_id": "P094"
+    },
+    {
+      "X": "median_annotated_road_width",
+      "Y": "observed_accident_count",
+      "role": "Exploratory diagnostic",
+      "selection": "pre-frozen method-discrepancy ordering",
+      "pair_id": "P093"
+    },
+    {
+      "X": "mrt_entrance_density",
+      "Y": "observed_accident_count",
+      "role": "Exploratory diagnostic",
+      "selection": "pre-frozen method-discrepancy ordering",
+      "pair_id": "P117"
+    }
+  ],
+  "core9_all_retained": true,
+  "extra_cap12": 12,
+  "selection_changes_primary_hypotheses": false,
+  "selection_rule_pre_frozen": true
+}

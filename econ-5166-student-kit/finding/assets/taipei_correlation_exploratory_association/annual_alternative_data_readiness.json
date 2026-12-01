@@ -1,0 +1,37 @@
+{
+  "annual": [
+    {
+      "year": 2024,
+      "rows": 456,
+      "villages": 456,
+      "count_zero_rows": 0,
+      "T5_positiveN": 456,
+      "C4_positiveN": 456,
+      "validN_offset_positive": 456,
+      "area_time_offset_positive": 456,
+      "B1": "true yearly12-month measurements",
+      "B2_B3": "fixed snapshots repeated; MRT2026 late"
+    },
+    {
+      "year": 2025,
+      "rows": 456,
+      "villages": 456,
+      "count_zero_rows": 1,
+      "T5_positiveN": 455,
+      "C4_positiveN": 455,
+      "validN_offset_positive": 455,
+      "area_time_offset_positive": 456,
+      "B1": "true yearly12-month measurements",
+      "B2_B3": "fixed snapshots repeated; MRT2026 late"
+    }
+  ],
+  "annual_correlations_run": false,
+  "S1_S3": "Original per-feature A8 and C alternatives retained;18model ceiling conditional on sample/area/environment compatibility",
+  "U57_full_compositions": "S0only; no S1–S3 T5/C4 arrays generated",
+  "R20": "Existing C only; excludeTrue10 retainUnknown418",
+  "source_registry": {
+    "path": "finding/assets/taipei_research_framework_transition_pre_association_audit/association_sensitivity_source_registry.json",
+    "sha256": "4bfd6d43399158f02a02b00acc64bffa4a27b5366e1a4bf51fca4de2f68ef5ea"
+  },
+  "Unit65_models_executed": 0
+}

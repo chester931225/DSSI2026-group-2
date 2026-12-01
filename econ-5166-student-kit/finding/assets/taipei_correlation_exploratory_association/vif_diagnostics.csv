@@ -1,0 +1,40 @@
+﻿design,design_id,variable,N,VIF,R_squared,flag_ge5,flag_ge10,within_VIF,reason,dependent_variable_is_X
+REG-S2 full456,a5f208797f4066b0230a1de79ba633ef7264ba67a0dcf6dcb267762126b5486a,population_density,456,2.02350152195556,0.5058071421495269,False,False,False,,True
+REG-S2 full456,a5f208797f4066b0230a1de79ba633ef7264ba67a0dcf6dcb267762126b5486a,elderly_ratio,456,1.814634225505574,0.4489247552236646,False,False,False,,True
+REG-S2 full456,a5f208797f4066b0230a1de79ba633ef7264ba67a0dcf6dcb267762126b5486a,children_ratio,456,1.7778673931105378,0.43752835342212404,False,False,False,,True
+REG-S2 full456,a5f208797f4066b0230a1de79ba633ef7264ba67a0dcf6dcb267762126b5486a,osm_road_density,456,2.0735946340948814,0.5177456656389847,False,False,False,,True
+REG-S2 full456,a5f208797f4066b0230a1de79ba633ef7264ba67a0dcf6dcb267762126b5486a,osm_major_road_ratio,456,1.2538154869602225,0.2024344806711379,False,False,False,,True
+REG-S3 full456,3f6492f25d7378dd999e5853b772a2b4eab851ffd3536f9a65df4bb64adbbf61,population_density,456,2.233001089319251,0.552172184427882,False,False,False,,True
+REG-S3 full456,3f6492f25d7378dd999e5853b772a2b4eab851ffd3536f9a65df4bb64adbbf61,elderly_ratio,456,2.9792948732425186,0.6643501088189874,False,False,False,,True
+REG-S3 full456,3f6492f25d7378dd999e5853b772a2b4eab851ffd3536f9a65df4bb64adbbf61,children_ratio,456,2.790166255041636,0.6415984179462175,False,False,False,,True
+REG-S3 full456,3f6492f25d7378dd999e5853b772a2b4eab851ffd3536f9a65df4bb64adbbf61,osm_road_density,456,2.365226531158202,0.577207516139978,False,False,False,,True
+REG-S3 full456,3f6492f25d7378dd999e5853b772a2b4eab851ffd3536f9a65df4bb64adbbf61,osm_major_road_ratio,456,1.3607794614888236,0.265127062613141,False,False,False,,True
+Within-district coreX VIF,4f3519c36815be573e46ab1027b48776508a5e30a37d380ceb2365f31e70dc20,population_density,456,1.8730364114960638,0.46610754929144016,False,False,True,,True
+Within-district coreX VIF,4f3519c36815be573e46ab1027b48776508a5e30a37d380ceb2365f31e70dc20,elderly_ratio,456,2.1274755150528954,0.5299593377575784,False,False,True,,True
+Within-district coreX VIF,4f3519c36815be573e46ab1027b48776508a5e30a37d380ceb2365f31e70dc20,children_ratio,456,2.123058668295762,0.5289814573034255,False,False,True,,True
+Within-district coreX VIF,4f3519c36815be573e46ab1027b48776508a5e30a37d380ceb2365f31e70dc20,osm_road_density,456,1.6575285868937726,0.3966921548701544,False,False,True,,True
+Within-district coreX VIF,4f3519c36815be573e46ab1027b48776508a5e30a37d380ceb2365f31e70dc20,osm_major_road_ratio,456,1.2335295085084752,0.189318137018747,False,False,True,,True
+REG-S3 count free logA,41ff18fe11623505e16e00d548a26a793f85f364a05dcefceae8a527a359fb0d,population_density,456,3.5029111326553073,0.714523160271562,False,False,False,,True
+REG-S3 count free logA,41ff18fe11623505e16e00d548a26a793f85f364a05dcefceae8a527a359fb0d,elderly_ratio,456,2.9795900556296213,0.6643833610229013,False,False,False,,True
+REG-S3 count free logA,41ff18fe11623505e16e00d548a26a793f85f364a05dcefceae8a527a359fb0d,children_ratio,456,2.7902379190805657,0.6416076230769889,False,False,False,,True
+REG-S3 count free logA,41ff18fe11623505e16e00d548a26a793f85f364a05dcefceae8a527a359fb0d,osm_road_density,456,3.389034874381825,0.7049307436877867,False,False,False,,True
+REG-S3 count free logA,41ff18fe11623505e16e00d548a26a793f85f364a05dcefceae8a527a359fb0d,osm_major_road_ratio,456,1.4113842176275762,0.2914757105043162,False,False,False,,True
+REG-S3 count free logA,41ff18fe11623505e16e00d548a26a793f85f364a05dcefceae8a527a359fb0d,log_fixed_area,456,5.1783525832343305,0.8068883908682376,True,False,False,,True
+REG-S3 matched width453,7fc8f9d2feeda5e71accacda16e0e9188cbcc6e158a4af7c191e01bb58a84b56,population_density,453,2.2044928901217813,0.5463809366403729,False,False,False,,True
+REG-S3 matched width453,7fc8f9d2feeda5e71accacda16e0e9188cbcc6e158a4af7c191e01bb58a84b56,elderly_ratio,453,2.992936891273713,0.6658800247624241,False,False,False,,True
+REG-S3 matched width453,7fc8f9d2feeda5e71accacda16e0e9188cbcc6e158a4af7c191e01bb58a84b56,children_ratio,453,2.761583469691461,0.6378889101216537,False,False,False,,True
+REG-S3 matched width453,7fc8f9d2feeda5e71accacda16e0e9188cbcc6e158a4af7c191e01bb58a84b56,osm_road_density,453,2.3361078137800697,0.5719375646529369,False,False,False,,True
+REG-S3 matched width453,7fc8f9d2feeda5e71accacda16e0e9188cbcc6e158a4af7c191e01bb58a84b56,osm_major_road_ratio,453,1.3668370773022722,0.26838390865595996,False,False,False,,True
+REG-S4 rear matched width453,bad09e0a8229f2f2bc9b5bbaaa73227c6657e7dc81168dcc517a5c3488a918ac,population_density,453,2.2095364077404906,0.5474163736353106,False,False,False,,True
+REG-S4 rear matched width453,bad09e0a8229f2f2bc9b5bbaaa73227c6657e7dc81168dcc517a5c3488a918ac,elderly_ratio,453,2.9954774583275214,0.6661634033599657,False,False,False,,True
+REG-S4 rear matched width453,bad09e0a8229f2f2bc9b5bbaaa73227c6657e7dc81168dcc517a5c3488a918ac,children_ratio,453,2.7643204809648103,0.6382474438524662,False,False,False,,True
+REG-S4 rear matched width453,bad09e0a8229f2f2bc9b5bbaaa73227c6657e7dc81168dcc517a5c3488a918ac,osm_road_density,453,2.3393201483224257,0.5725253763504237,False,False,False,,True
+REG-S4 rear matched width453,bad09e0a8229f2f2bc9b5bbaaa73227c6657e7dc81168dcc517a5c3488a918ac,osm_major_road_ratio,453,1.3783572751863056,0.2744986963812883,False,False,False,,True
+REG-S4 rear matched width453,bad09e0a8229f2f2bc9b5bbaaa73227c6657e7dc81168dcc517a5c3488a918ac,median_annotated_road_width,453,1.0636840912838834,0.05987124542496036,False,False,False,,True
+REG-S4 signal+crosswalk,a465fee0cbbc82d0837b7989a62591bc13d766eb61f3619060fb372dc4ec089b,population_density,456,2.239371410635673,0.553446116508142,False,False,False,,True
+REG-S4 signal+crosswalk,a465fee0cbbc82d0837b7989a62591bc13d766eb61f3619060fb372dc4ec089b,elderly_ratio,456,3.0617946088390844,0.6733941600415967,False,False,False,,True
+REG-S4 signal+crosswalk,a465fee0cbbc82d0837b7989a62591bc13d766eb61f3619060fb372dc4ec089b,children_ratio,456,2.8464266527730357,0.6486823227903015,False,False,False,,True
+REG-S4 signal+crosswalk,a465fee0cbbc82d0837b7989a62591bc13d766eb61f3619060fb372dc4ec089b,osm_road_density,456,3.3821653505104416,0.7043314278383586,False,False,False,,True
+REG-S4 signal+crosswalk,a465fee0cbbc82d0837b7989a62591bc13d766eb61f3619060fb372dc4ec089b,osm_major_road_ratio,456,1.4227781295748756,0.2971497247439424,False,False,False,,True
+REG-S4 signal+crosswalk,a465fee0cbbc82d0837b7989a62591bc13d766eb61f3619060fb372dc4ec089b,observed_signal_location_density,456,2.1885512116515193,0.543076719120782,False,False,False,,True
+REG-S4 signal+crosswalk,a465fee0cbbc82d0837b7989a62591bc13d766eb61f3619060fb372dc4ec089b,crosswalk_area_ratio,456,3.467086055066925,0.7115733546507841,False,False,False,,True

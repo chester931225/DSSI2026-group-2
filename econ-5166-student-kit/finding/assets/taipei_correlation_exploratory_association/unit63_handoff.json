@@ -1,0 +1,75 @@
+{
+  "unit61_final_student_approval": true,
+  "chapter6_statistical_protocol_approved": true,
+  "unit62_execution_authorized": true,
+  "unit62_technical_completion": true,
+  "unit62_final_student_approval": false,
+  "primary_hypotheses_modified": false,
+  "additional_clustering_authorized": false,
+  "new_substantive_variables_authorized": false,
+  "real_data_exploratory_association_authorized": true,
+  "real_data_accident_outcome_model_fitting_authorized": false,
+  "formal_primary_hypothesis_testing_authorized": false,
+  "unit63_execution_authorized": false,
+  "unit64_execution_authorized": false,
+  "unit65_execution_authorized": false,
+  "finding08_student_approved": false,
+  "git_write_authorized": false,
+  "human_review_required": true,
+  "teacher_whole_team_acceptance": "Unconfirmed",
+  "fixed_inputs": {
+    "data/processed/association/taipei_association_pooled.csv": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17",
+    "data/processed/association/taipei_association_annual.csv": "8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a",
+    "finding/assets/taipei_association_research_design_method_validation/chapter6_association_protocol_proposed_v1_0.json": "ac7b783cd695163b1c3dbea80921b5f713c432ecae6767173558b435dc313941",
+    "finding/assets/taipei_association_research_design_method_validation/delivery_manifest.json": "300db7309999e56fdb3dd58e267b4dda531381c8760bc88b142953511079ca85",
+    "data/code/validate_taipei_association_ready.py": "9bc5d0a644ba714c64c181dc0cb2d927e08292217ed2e46a1aab453a867176c5"
+  },
+  "approved_protocol": {
+    "path": "chapter6_association_protocol_approved_v1_0.json",
+    "sha256": "0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf"
+  },
+  "primary_hypotheses": "Original6 families /11contrasts; immutable approved protocol",
+  "primary_models": "Original7; REG-S3 design adopted, execution separate",
+  "unit62_results": {
+    "primary_pairs": 180,
+    "valid_pairs": 180,
+    "environment_pairs": 105,
+    "component_pairs": 45,
+    "H4_within_components_subset": 10,
+    "weighted_pairs": 40,
+    "X_only_projections": 39,
+    "accident_outcome_fits": 0,
+    "formal_tests": 0
+  },
+  "model_eligibility": "primary_model_sample_eligibility.csv",
+  "composition_model_readiness": "unit63_model_readiness.json",
+  "samples": "Own valid N +coreX +offset; no globalCC; S4width matched453 and baseline456 both retained",
+  "VIF": "vif_diagnostics.csv; coreS3max2.9793 / countfreeAmax5.1784; fullFE vswithin distinct",
+  "lowN": "low_denominator_diagnostics.csv +T5_low_denominator_summary.csv +geographicexclusions; main sample retained",
+  "shared_denominator": "shared_denominator_diagnostics.csv; no coefficient/offset tests yet",
+  "spatial_support": "spatial_neighborhood_support.json; Wendland1000retained;23isolates and207nonselfweight<1 require substantive inference review",
+  "required_high_dimensional_synthetic_tests": {
+    "REGS3_fractional": 17,
+    "C4": 51,
+    "T5": 68,
+    "actual_tests_this_unit": 0,
+    "execution": "First task after separateUnit63 authorization; bounded tests only, not retry search"
+  },
+  "method_amendments": "protocol_amendment_candidates.json; no rank/denominator/category blocker requiring automatic revision; neighborhood inference caution retained",
+  "future_fit_budget": 171,
+  "deferred_NB2": 4,
+  "conditional_spatial_subset": 18,
+  "LODO": 84,
+  "covariance_only": 63,
+  "blocking_for_actual_models": [
+    "Unit63/64/65 execution not authorized",
+    "High-dimensional nonlinear point/inference stress tests still pending; fullrank not convergence proof"
+  ],
+  "nonblocking_limits": [
+    "B2measurement unknown / MRT2026 timing / missing traffic exposure / spatial dependence / ties and finite denominators / ModeA licensing and fixedZIP"
+  ],
+  "approved_progress_percent": 71,
+  "next_authorized_task": "STOP; human review of Unit62 and separate authorization for Unit63",
+  "status": "completed_pending_student_review",
+  "annual_and_alternative_domain_readiness": "alternative_data_eligibility.csv;144domain rows, no alternative correlations or models"
+}

@@ -1,0 +1,436 @@
+{
+  "criteria": [
+    {
+      "number": 1,
+      "criterion": "Unit 6.1 最終學生核准正確登錄",
+      "status": "Pass",
+      "evidence": "unit61_final_student_review.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 2,
+      "criterion": "Chapter 6 正式核准契約完成",
+      "status": "Pass",
+      "evidence": "chapter6_association_protocol_approved_v1_0.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 3,
+      "criterion": "原 Protocol 歷史版本保留",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 4,
+      "criterion": "契約於新實證分析前凍結",
+      "status": "Pass",
+      "evidence": "approved_protocol_binding.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 5,
+      "criterion": "171次模型上限正確核對",
+      "status": "Pass",
+      "evidence": "chapter6_model_budget_approved.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 6,
+      "criterion": "NB2 正確暫緩",
+      "status": "Pass",
+      "evidence": "chapter6_protocol_approval_amendment.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 7,
+      "criterion": "前序研究成果保持",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 8,
+      "criterion": "原資料 SHA 核對",
+      "status": "Pass",
+      "evidence": "unit62_independent_verification.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 9,
+      "criterion": "B2 定義核對",
+      "status": "Pass",
+      "evidence": "measurement_limitations.json",
+      "qualification": "原定義／品質與限制完整揭露；B2／後期MRT／有限空間支持限制未解除。"
+    },
+    {
+      "number": 10,
+      "criterion": "TL10 有效分母核對",
+      "status": "Pass",
+      "evidence": "measurement_limitations.json",
+      "qualification": "原定義／品質與限制完整揭露；B2／後期MRT／有限空間支持限制未解除。"
+    },
+    {
+      "number": 11,
+      "criterion": "變數展示尺度完成",
+      "status": "Pass",
+      "evidence": "chapter6_association_protocol_approved_v1_0.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 12,
+      "criterion": "空間門檻鄰域支持度核對",
+      "status": "Pass",
+      "evidence": "spatial_neighborhood_support.json",
+      "qualification": "原定義／品質與限制完整揭露；B2／後期MRT／有限空間支持限制未解除。"
+    },
+    {
+      "number": 13,
+      "criterion": "15項環境變數完整",
+      "status": "Pass",
+      "evidence": "exploratory_variable_registry.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 14,
+      "criterion": "12項主要探索 Outcomes 完整",
+      "status": "Pass",
+      "evidence": "exploratory_variable_registry.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 15,
+      "criterion": "180組相關配對完整保留",
+      "status": "Pass",
+      "evidence": "primary_cross_dataset_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 16,
+      "criterion": "Pearson 計算正確",
+      "status": "Pass",
+      "evidence": "unit62_independent_verification.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 17,
+      "criterion": "Spearman 計算正確",
+      "status": "Pass",
+      "evidence": "unit62_independent_verification.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 18,
+      "criterion": "Ties 處理正確",
+      "status": "Pass",
+      "evidence": "unit62_synthetic_diagnostic_tests.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 19,
+      "criterion": "Pairwise valid N 正確",
+      "status": "Pass",
+      "evidence": "pairwise_valid_n_matrix.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 20,
+      "criterion": "Pearson Heatmap",
+      "status": "Pass",
+      "evidence": "01-matrix-pearson.png",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 21,
+      "criterion": "Spearman Heatmap",
+      "status": "Pass",
+      "evidence": "02-matrix-spearman.png",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 22,
+      "criterion": "相關方法差異診斷",
+      "status": "Pass",
+      "evidence": "pearson_spearman_diagnostics.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 23,
+      "criterion": "九組核心散布圖",
+      "status": "Pass",
+      "evidence": "core_scatterplot_registry.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 24,
+      "criterion": "分位組描述",
+      "status": "Pass",
+      "evidence": "quantile_group_descriptive_profiles.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 25,
+      "criterion": "全市關聯分析",
+      "status": "Pass",
+      "evidence": "primary_cross_dataset_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 26,
+      "criterion": "行政區內關聯分析",
+      "status": "Pass",
+      "evidence": "within_district_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 27,
+      "criterion": "行政區間關聯分析",
+      "status": "Pass",
+      "evidence": "between_district_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 28,
+      "criterion": "共變異數分解",
+      "status": "Pass",
+      "evidence": "within_between_covariance_decomposition.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 29,
+      "criterion": "地理敏感度描述",
+      "status": "Pass",
+      "evidence": "core_district_specific_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 30,
+      "criterion": "105組環境配對",
+      "status": "Pass",
+      "evidence": "environmental_variable_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 31,
+      "criterion": "REG-S2 VIF",
+      "status": "Pass",
+      "evidence": "vif_diagnostics.csv",
+      "qualification": "X-only及資料設計資格；滿秩不保證非線性模型存在／收斂，高維人工測試仍待6.3授權。"
+    },
+    {
+      "number": 32,
+      "criterion": "REG-S3 VIF",
+      "status": "Pass",
+      "evidence": "vif_diagnostics.csv",
+      "qualification": "X-only及資料設計資格；滿秩不保證非線性模型存在／收斂，高維人工測試仍待6.3授權。"
+    },
+    {
+      "number": 33,
+      "criterion": "設計矩陣 rank",
+      "status": "Pass",
+      "evidence": "design_matrix_diagnostics.json",
+      "qualification": "X-only及資料設計資格；滿秩不保證非線性模型存在／收斂，高維人工測試仍待6.3授權。"
+    },
+    {
+      "number": 34,
+      "criterion": "Condition number",
+      "status": "Pass",
+      "evidence": "design_matrix_diagnostics.json",
+      "qualification": "X-only及資料設計資格；滿秩不保證非線性模型存在／收斂，高維人工測試仍待6.3授權。"
+    },
+    {
+      "number": 35,
+      "criterion": "七個主要模型資格核對",
+      "status": "Pass",
+      "evidence": "primary_model_sample_eligibility.csv",
+      "qualification": "X-only及資料設計資格；滿秩不保證非線性模型存在／收斂，高維人工測試仍待6.3授權。"
+    },
+    {
+      "number": 36,
+      "criterion": "共同分母診斷",
+      "status": "Pass",
+      "evidence": "shared_denominator_diagnostics.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 37,
+      "criterion": "原始量與密度比較",
+      "status": "Pass",
+      "evidence": "original_quantity_density_comparison.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 38,
+      "criterion": "事故負擔數學依賴",
+      "status": "Pass",
+      "evidence": "accident_burden_dependence.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 39,
+      "criterion": "T5 完整組成描述",
+      "status": "Pass",
+      "evidence": "t5_complete_composition_profiles.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 40,
+      "criterion": "C4 完整組成描述",
+      "status": "Pass",
+      "evidence": "c4_complete_composition_profiles.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 41,
+      "criterion": "完整組成成分相關",
+      "status": "Pass",
+      "evidence": "composition_component_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 42,
+      "criterion": "低分母診斷",
+      "status": "Pass",
+      "evidence": "low_denominator_diagnostics.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 43,
+      "criterion": "分母加權相關",
+      "status": "Pass",
+      "evidence": "denominator_weighted_correlations.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 44,
+      "criterion": "B2 測量限制",
+      "status": "Pass",
+      "evidence": "B2_measurement_context.csv",
+      "qualification": "原定義／品質與限制完整揭露；B2／後期MRT／有限空間支持限制未解除。"
+    },
+    {
+      "number": 45,
+      "criterion": "交通設施時間限制",
+      "status": "Pass",
+      "evidence": "measurement_limitations.json",
+      "qualification": "原定義／品質與限制完整揭露；B2／後期MRT／有限空間支持限制未解除。"
+    },
+    {
+      "number": 46,
+      "criterion": "年度及替代資料可用性",
+      "status": "Pass",
+      "evidence": "annual_alternative_data_readiness.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 47,
+      "criterion": "六組核心假說證據摘要",
+      "status": "Pass",
+      "evidence": "core_hypothesis_exploratory_evidence.csv",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 48,
+      "criterion": "Track A／B 初步比較",
+      "status": "Pass",
+      "evidence": "track_a_b_preliminary_comparison.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 49,
+      "criterion": "探索性 Finding 候選",
+      "status": "Pass",
+      "evidence": "exploratory_finding_candidates.json",
+      "qualification": "未編正式Finding號、未核准Finding08，支持與反證並列。"
+    },
+    {
+      "number": 50,
+      "criterion": "原核心假說未修改",
+      "status": "Pass",
+      "evidence": "approved_protocol_binding.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 51,
+      "criterion": "未新增或刪除實質研究變數",
+      "status": "Pass",
+      "evidence": "protected_artifact_registry.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 52,
+      "criterion": "正式 Notebook 完整執行",
+      "status": "Pass",
+      "evidence": "notebook_execution_analysis.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 53,
+      "criterion": "獨立數值驗證",
+      "status": "Pass",
+      "evidence": "unit62_independent_verification.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 54,
+      "criterion": "人工診斷測試",
+      "status": "Pass",
+      "evidence": "unit62_synthetic_diagnostic_tests.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 55,
+      "criterion": "負向授權測試",
+      "status": "Pass",
+      "evidence": "unit62_negative_authorization_tests.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 56,
+      "criterion": "Checkpoint 及 Manifest",
+      "status": "Pass",
+      "evidence": "unit62_checkpoint.json",
+      "qualification": "最終checkpoint與manifest封存後再逐檔核對；本表為交付範圍驗收。"
+    },
+    {
+      "number": 57,
+      "criterion": "正式事故 Outcome 模型擬合為零",
+      "status": "Pass",
+      "evidence": "X_projection_ledger.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 58,
+      "criterion": "正式核心假說檢定為零",
+      "status": "Pass",
+      "evidence": "unit62_final_delivery_audit.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 59,
+      "criterion": "Unit 6.3–6.5 未執行",
+      "status": "Pass",
+      "evidence": "unit63_handoff.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 60,
+      "criterion": "Git 寫入為零",
+      "status": "Pass",
+      "evidence": "git_final_state.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    },
+    {
+      "number": 61,
+      "criterion": "Unit 6.3 人工審查交接",
+      "status": "Pass",
+      "evidence": "unit63_handoff.json",
+      "qualification": "本單元探索／技術交付完成；非事故Outcome條件模型、正式H檢定、因果或教師／全組驗收。"
+    }
+  ],
+  "technical_delivery_pass": 61,
+  "valid_primary_pairs": 180,
+  "undefined_primary_pairs": 0,
+  "student_final_acceptance": false,
+  "Unit63_execution": false
+}

@@ -1,0 +1,120 @@
+[
+  {
+    "X": "osm_major_road_ratio",
+    "Y": "rear_end_ratio",
+    "edges": [
+      0.0,
+      0.13507448878609862,
+      0.48823605569137174
+    ],
+    "actual_groups": 2,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "osm_major_road_ratio",
+    "Y": "intersection_ratio",
+    "edges": [
+      0.0,
+      0.13507448878609862,
+      0.48823605569137174
+    ],
+    "actual_groups": 2,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "osm_road_density",
+    "Y": "intersection_ratio",
+    "edges": [
+      2.469895300801538,
+      19.585106829601493,
+      27.22671356221906,
+      33.61842264130843,
+      48.86821307189778
+    ],
+    "actual_groups": 4,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "population_density",
+    "Y": "pedestrian_collision_ratio",
+    "edges": [
+      52.12789272741774,
+      13319.359045628482,
+      26999.959963099554,
+      38638.83098952097,
+      105636.97242864482
+    ],
+    "actual_groups": 4,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "osm_road_density",
+    "Y": "observed_accident_count",
+    "edges": [
+      2.469895300801538,
+      19.585106829601493,
+      27.22671356221906,
+      33.61842264130843,
+      48.86821307189778
+    ],
+    "actual_groups": 4,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "osm_major_road_ratio",
+    "Y": "observed_accident_count",
+    "edges": [
+      0.0,
+      0.13507448878609862,
+      0.48823605569137174
+    ],
+    "actual_groups": 2,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "osm_road_density",
+    "Y": "injuries_observed_sum",
+    "edges": [
+      2.469895300801538,
+      19.585106829601493,
+      27.22671356221906,
+      33.61842264130843,
+      48.86821307189778
+    ],
+    "actual_groups": 4,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "osm_major_road_ratio",
+    "Y": "injuries_observed_sum",
+    "edges": [
+      0.0,
+      0.13507448878609862,
+      0.48823605569137174
+    ],
+    "actual_groups": 2,
+    "sample_N": 456,
+    "ties_split": false
+  },
+  {
+    "X": "population_density",
+    "Y": "mean_annual_observed_accidents_per_fixed_km2",
+    "edges": [
+      52.12789272741774,
+      13319.359045628482,
+      26999.959963099554,
+      38638.83098952097,
+      105636.97242864482
+    ],
+    "actual_groups": 4,
+    "sample_N": 456,
+    "ties_split": false
+  }
+]

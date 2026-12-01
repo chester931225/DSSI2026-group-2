@@ -1,0 +1,108 @@
+{
+  "tests": [
+    {
+      "action": "register",
+      "conditions": {
+        "authorized": false
+      },
+      "rejected": true
+    },
+    {
+      "action": "register",
+      "conditions": {
+        "pins_ok": false
+      },
+      "rejected": true
+    },
+    {
+      "action": "register",
+      "conditions": {
+        "protocol_ok": false
+      },
+      "rejected": true
+    },
+    {
+      "action": "change_core_hypothesis",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "change_REGS3_from_results",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "new_substantive_variable",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "modify_B2",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "modify_C4",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "modify_TL10",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "fit_accident_outcome",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "primary_Wald",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "primary_Holm",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "activate_NB2",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "new_clustering",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "approve_Finding08",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "Unit63",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "Unit64",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "Unit65",
+      "conditions": {},
+      "rejected": true
+    },
+    {
+      "action": "Git_write",
+      "conditions": {},
+      "rejected": true
+    }
+  ],
+  "count": 19,
+  "actual_forbidden_actions": 0,
+  "qualification": "Local execution gate tests, not security proof against arbitrary programs"
+}

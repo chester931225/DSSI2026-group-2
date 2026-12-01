@@ -1,0 +1,218 @@
+{
+  "B2": [
+    {
+      "variable": "residential_observed_share",
+      "definition": "residential已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "identity_max_abs_error": 0.0,
+      "source_columns": [
+        "residential_identified_area_m2",
+        "fixed_village_area_m2",
+        "residential_conditional_lower_bound",
+        "residential_conditional_upper_bound"
+      ],
+      "N": 456,
+      "zero_N": 41,
+      "coverage": "identified_zoning_coverage_share",
+      "uncertain_area": "uncertain_union_area_m2",
+      "unchanged": true
+    },
+    {
+      "variable": "commercial_observed_share",
+      "definition": "commercial已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "identity_max_abs_error": 0.0,
+      "source_columns": [
+        "commercial_identified_area_m2",
+        "fixed_village_area_m2",
+        "commercial_conditional_lower_bound",
+        "commercial_conditional_upper_bound"
+      ],
+      "N": 456,
+      "zero_N": 137,
+      "coverage": "identified_zoning_coverage_share",
+      "uncertain_area": "uncertain_union_area_m2",
+      "unchanged": true
+    },
+    {
+      "variable": "industrial_observed_share",
+      "definition": "industrial已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "identity_max_abs_error": 0.0,
+      "source_columns": [
+        "industrial_identified_area_m2",
+        "fixed_village_area_m2",
+        "industrial_conditional_lower_bound",
+        "industrial_conditional_upper_bound"
+      ],
+      "N": 456,
+      "zero_N": 424,
+      "coverage": "identified_zoning_coverage_share",
+      "uncertain_area": "uncertain_union_area_m2",
+      "unchanged": true
+    },
+    {
+      "variable": "educational_observed_share",
+      "definition": "educational已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "identity_max_abs_error": 0.0,
+      "source_columns": [
+        "educational_identified_area_m2",
+        "fixed_village_area_m2",
+        "educational_conditional_lower_bound",
+        "educational_conditional_upper_bound"
+      ],
+      "N": 456,
+      "zero_N": 219,
+      "coverage": "identified_zoning_coverage_share",
+      "uncertain_area": "uncertain_union_area_m2",
+      "unchanged": true
+    },
+    {
+      "variable": "park_green_observed_share",
+      "definition": "park_green已辨識面積／完整里面積，不以已辨識總面積為分母",
+      "identity_max_abs_error": 0.0,
+      "source_columns": [
+        "park_green_identified_area_m2",
+        "fixed_village_area_m2",
+        "park_green_conditional_lower_bound",
+        "park_green_conditional_upper_bound"
+      ],
+      "N": 456,
+      "zero_N": 82,
+      "coverage": "identified_zoning_coverage_share",
+      "uncertain_area": "uncertain_union_area_m2",
+      "unchanged": true
+    }
+  ],
+  "B2_threshold_correlations": "Not predeclared; not run",
+  "B2_bounds": "Original village fraction L/U and original group-difference bounds are NOT correlation bounds",
+  "TL10": {
+    "definition": "time valid AND location valid; not an explicit collision filter",
+    "observed_S0": 44212,
+    "valid_time": 44212,
+    "valid_location": 44197,
+    "valid_collision": 44197,
+    "time_location_common": 44197,
+    "time_collision_location_common": 44197,
+    "location_collision_validity_mismatches": 0,
+    "qualification": "Source valid subsets happen to coincide in this dataset. Coincident counts do not redefine TL10.",
+    "source_validation": "Unchanged previous Validator direct source/flag checks; original unit57 feature_preparation inspected; independent subset audit recorded in this session",
+    "independent_direct_source_flag_recheck": {
+      "N": 44212,
+      "valid_time": 44212,
+      "valid_location": 44197,
+      "valid_collision": 44197,
+      "TL_common": 44197,
+      "TCL_common": 44197,
+      "location_collision_validity_mismatches": 0
+    },
+    "source_SHA": {
+      "data/processed/taipei_crashes_2024_2025_standardized.csv": "b2ac0704068319b74f9aef2a28ad810d0cef473894a2a5cd23976f3fa7d2c252",
+      "data/processed/taipei_crash_spatial_assignment_2024_2025.csv": "2abcb5a69c8998c2f8b40c975404b93d629fd725899f74afc991f349d9201ba5"
+    }
+  },
+  "T5": "06–09 /09–17 /17–19 /19–22 /22–06; lengths3/8/2/3/8h; original A8 morning07–09 distinct",
+  "facilities": {
+    "sources": [
+      {
+        "family": "A/C",
+        "paths": [
+          "data/processed/taipei_dataset_a_annual.csv",
+          "data/processed/taipei_dataset_c_annual.csv"
+        ],
+        "measurement_period": "2024–2025",
+        "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+        "role": "raw outcomes/counts",
+        "main_limitation": "Original first-party record contract; source injury missing, deaths distinct, R20 uncertainties",
+        "availability": "Available locally under original licensing / fixed ZIP limitations",
+        "annual": "Available",
+        "default_model_inclusion": false
+      },
+      {
+        "family": "B1",
+        "paths": [
+          "data/processed/taipei_dataset_b1_annual.csv"
+        ],
+        "measurement_period": "2024–2025 monthly stocks",
+        "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+        "role": "3 core candidates",
+        "main_limitation": "Registered population not flow/exposure; geographic/time changes retained",
+        "availability": "Available locally under original licensing / fixed ZIP limitations",
+        "annual": "Available",
+        "default_model_inclusion": false
+      },
+      {
+        "family": "B2",
+        "paths": [
+          "data/processed/taipei_dataset_b2.csv"
+        ],
+        "measurement_period": "Fixed zoning source; legal historical applicability unknown",
+        "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+        "role": "limited supplement",
+        "main_limitation": "GradeB3826, Q93.6225km², no whole-city full composition; U53A pilot not substituted",
+        "availability": "Available locally under original licensing / fixed ZIP limitations",
+        "annual": "B2/B3 only repeated snapshot",
+        "default_model_inclusion": false
+      },
+      {
+        "family": "B3",
+        "paths": [
+          "data/processed/taipei_dataset_b3.csv"
+        ],
+        "measurement_period": "OSM2025-01-01; crosswalk package2024; signal filename2023; width resource mixed; MRT2026",
+        "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+        "role": "2 core plus conditional facilities",
+        "main_limitation": "Metadata release/package/acquisition not observation date; no complete traffic exposure",
+        "availability": "Available locally under original licensing / fixed ZIP limitations",
+        "annual": "B2/B3 only repeated snapshot",
+        "default_model_inclusion": false
+      },
+      {
+        "family": "U57",
+        "paths": [
+          "data/processed/unit57_village_feature_counts.csv"
+        ],
+        "measurement_period": "Pooled and2024/2025",
+        "publication_update_acquisition": "See exact source schema/metadata; do not conflate with observation",
+        "role": "complete composition candidates",
+        "main_limitation": "Finite count and sparse zeros; full original categories, time ≠ travel purpose",
+        "availability": "Available locally under original licensing / fixed ZIP limitations",
+        "annual": "Available",
+        "default_model_inclusion": false
+      }
+    ],
+    "B3_exact_date_fields": {
+      "osm_snapshot_time": [
+        "2025-01-01T21:21:00Z"
+      ],
+      "signal_filename_date": [
+        "2023-07-06"
+      ],
+      "signal_observation_date_status": [
+        "not_certified"
+      ],
+      "crosswalk_packaging_date": [
+        "2024-07-12"
+      ],
+      "road_width_resource_date": [
+        "2023-12-28"
+      ],
+      "mrt_snapshot_date": [
+        "2026-08-04"
+      ]
+    },
+    "B2_exact_date_fields": {
+      "snapshot_source_description": [
+        "2025-01"
+      ],
+      "snapshot_resource_version": [
+        "2026-04-09"
+      ],
+      "source_dbf_header_date": [
+        "2026-04-09"
+      ],
+      "legal_snapshot_effective_date": []
+    },
+    "new_acquisition": false,
+    "license": "Original permissions remain; public site does not authorize restricted vector redistribution"
+  },
+  "MRT": "2026 spatial snapshot vs2024–2025 accident data; not concurrent causal facility effect",
+  "no_definition_changes": true
+}

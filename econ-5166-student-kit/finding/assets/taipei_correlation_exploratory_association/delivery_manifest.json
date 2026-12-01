@@ -1,0 +1,622 @@
+{
+  "version": "Unit6.2 final technical delivery",
+  "files": [
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/01-matrix-pearson.png",
+      "bytes": 244980,
+      "sha256": "c9406e6d8e729880974c9a25e3ae83cc016ee74bdf40d5f9a36207dd0cf7803a"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/02-matrix-spearman.png",
+      "bytes": 246719,
+      "sha256": "4f72061a78dc3587d4a8d70159c905b74912b2836297c94e431a3b19ed7cb96d"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/03-matrix-difference.png",
+      "bytes": 226411,
+      "sha256": "98598ca4020514c1baa247c598d989482f77abf22381aadbeec8a44c0fb38b51"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/04-matrix-N.png",
+      "bytes": 227520,
+      "sha256": "39ba4821c8d4ced667f83f6b3a5163bc616057dca04aea777137c5dbcc3ef46a"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/05-outcome-distributions.png",
+      "bytes": 199726,
+      "sha256": "c41e7f1f31b2a7d87b33ba4cbb5f6a2c9abba1f7faf1c26b1a7d199b92dbc7ed"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/06-core-X-distributions.png",
+      "bytes": 94223,
+      "sha256": "83fcf89401a4f279eeaedab57e7f3dbd56d5e5a3f01578810001aa9023e05b35"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/07-core-nine-scatters.png",
+      "bytes": 579705,
+      "sha256": "e5825b588ac39968d2179b29a40c63f6e4b50e05806896252b9115e3df09a645"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/08-supplementary-twelve.png",
+      "bytes": 655542,
+      "sha256": "62508f1e874afbf77c5ca04648969f0ee015f619eab52434a9ab28d4e4923ad4"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/09-quantile-profiles.png",
+      "bytes": 193894,
+      "sha256": "e8dda238823de1ae3eb2bb05b0870aa219cf9b059ebe1b7262d7fb1fb610ce20"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/10-geographic-comparison.png",
+      "bytes": 92743,
+      "sha256": "ef078682519cf6d84cd8bc3e1fe975d0e44ecbe8f86e95c299911bedacec4bcc"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/11-covariance-decomposition.png",
+      "bytes": 171988,
+      "sha256": "c4dd99d2a67dd38e964530a9f4a3f6faf3b1b7491b1d01ebc49fef06c89f133f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/12-district-core-profiles.png",
+      "bytes": 187356,
+      "sha256": "93851dfbd138b089b3b4d8fae0b91d4378b1468584dfb1f86845497b7500c6a2"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/13-environment-correlations.png",
+      "bytes": 463133,
+      "sha256": "94e6c933c225af8698e7449510d34bdd7155fa58b73c678a4f8ff66c5657a54b"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/14-VIF.png",
+      "bytes": 56281,
+      "sha256": "daef8a716e317ab44ebba4a52da60ce0687556235c8f3b9aacc70f7fd9fbb013"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/15-original-density-scale.png",
+      "bytes": 59478,
+      "sha256": "d777df90ebd87d7d3b920555f17cbdc923971de8c212a6b49531b9c5b3ded687"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/16-population-scale.png",
+      "bytes": 58031,
+      "sha256": "4bfa22fd2bd1ed990d0585bf28819f001d2a3edec8349d88c5307c43a24aec34"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/17-road-burden.png",
+      "bytes": 50704,
+      "sha256": "757242bfd03acf58ca93812c7f8de77d9d3e7a80db07a4f8c6ad49cf512d9726"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/18-burden-dependence.png",
+      "bytes": 80878,
+      "sha256": "94175cdee18e7041113900d7b9fe8fd930420d8f1978d74fd97e21e93c69bbbe"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/19-T5-elderly_ratio.png",
+      "bytes": 71086,
+      "sha256": "bca0722da69800bb75c3dfb52601de9424fdf852f99f1fc2d847ab799378cd56"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/20-T5-children_ratio.png",
+      "bytes": 71124,
+      "sha256": "f7f48cdf833dcca2e62178ec17b234994fc87d93fe80d6fa335931aa63a7c12f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/21-C4-full-profiles.png",
+      "bytes": 160318,
+      "sha256": "7bd4a876eeca9f26740222e013cae9356e114626bf61fe29097a614711d4dc63"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/22-weighted40.png",
+      "bytes": 94662,
+      "sha256": "8604d7273edf1873d0112ad71135f0e11f6dc21a1da6b1afc24043c2655206d5"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/23-lowN.png",
+      "bytes": 66788,
+      "sha256": "67633a2dd7975426f10f714d9e75326fa6e3f64773d13c75cb06eff2c477fb93"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/24-hypothesis-evidence.png",
+      "bytes": 108629,
+      "sha256": "60d7293434c5dc22dbdd21b9c5eac7f6fa484d1ee73007b7974557710e04d727"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/25-spatial-support.png",
+      "bytes": 109974,
+      "sha256": "4a82752fd69a85a6a5a7326d79ade908d4e02fb03d5c4761accfdad31abaf823"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/accident_burden_dependence.csv",
+      "bytes": 1175,
+      "sha256": "1f1e1085e6f9c649772ca559b7dc21eceef2d8ae89e0513138deb88f91c69407"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/alternative_data_eligibility.csv",
+      "bytes": 54876,
+      "sha256": "f562061cb5aa388af254b7b0d514fbbf8a2ae05bea0d1d8a07397cbc4b6c04b2"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/annual_alternative_data_readiness.json",
+      "bytes": 1274,
+      "sha256": "1d6dd72eca6fda1a5c6421d025c03e603d4bf3d24ee138f4d1b736f5307d9555"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/approved_protocol_binding.json",
+      "bytes": 182,
+      "sha256": "10deafa81fa2cee6f3892552bd5debe05c0d6f28d44459fe4692ac820882588d"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/B2_measurement_context.csv",
+      "bytes": 284353,
+      "sha256": "909c2f9ba5dbf259298c5b5c85b0f8c888ac771b680d7d948c57ceb20f3b12e0"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/between_district_correlations.csv",
+      "bytes": 21468,
+      "sha256": "e2ba54031f9de779cda282cfcd342b47ea1f1095eac3c6d115a75c8551d2b0dd"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/c4_complete_composition_profiles.csv",
+      "bytes": 4931,
+      "sha256": "ce2cb84ef103f14ae8875741f4f62c243986f864120fd06d541f36ba3bd3d95b"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/chapter6_association_protocol_approved_v1_0.json",
+      "bytes": 203022,
+      "sha256": "0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/chapter6_model_budget_approved.csv",
+      "bytes": 244,
+      "sha256": "10b8d9fbf929554adb7b61b52391d437089c962cd63e9122bc74f5ebaae30e4b"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/chapter6_protocol_approval_amendment.json",
+      "bytes": 6630,
+      "sha256": "5379575cde745c405718d0462ce43346335c4718681c9efda9bfb6fe49b17d44"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_01_preflight.json",
+      "bytes": 1891,
+      "sha256": "a3d6f9bd4800b8e4d8210ab6cb3743bcb02c235ddac9e747a35f8513194e0320"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_02_unit61_student_review.json",
+      "bytes": 2070,
+      "sha256": "5f4fc4f7661aa85fcc77eedc55c369894f355d01576e5f23a50ce7fb164fbfc8"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_03_protocol_frozen.json",
+      "bytes": 3013,
+      "sha256": "f6e6bd1b68bbcc6c4a358459693eee4c95ad250a98c393f26c9c7b95cfedc1c8"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_04_variables_samples.json",
+      "bytes": 3931,
+      "sha256": "d9f6e5e424e14f52bdaff414aff2ff81944fb4ae1395fc3eabaece32d2e3e6a7"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_05_primary_correlations.json",
+      "bytes": 4767,
+      "sha256": "e585e1529002f200e2fe40b4a8f9a6121ec893fdef99807fda5f5e0265a5f73f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_06_scatter_profiles.json",
+      "bytes": 5257,
+      "sha256": "a8a0314861241b4afc5b53c3c343ba4959b14ba1d505fbfc1360d85c79228b17"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_07_geographic.json",
+      "bytes": 6243,
+      "sha256": "dca7b749b98b9f800756d65e4a42e697fd1cbc81150a4bfc39ec8b45c3976667"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_08_multicollinearity.json",
+      "bytes": 7261,
+      "sha256": "8e2b1b58b57a93cbf40efbd5ce67ec0ff5dcd89ebec018f4fcada39f140132c6"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_09_shared_denominators.json",
+      "bytes": 7953,
+      "sha256": "2298c0e701c375606447df386a13762ccba9413310b11b3d0b8aa94467b9b169"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_10_full_compositions.json",
+      "bytes": 8802,
+      "sha256": "e93c5c938abb4fbe2ad65a485499b8740532f10cb305140b32888ee56b9cfc15"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_11_quality_and_support.json",
+      "bytes": 9815,
+      "sha256": "992bb3d848d7c421f04ba119d67809f3eb9426e4c72d18ff87ba4743ba8cc063"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_12_evidence_integration.json",
+      "bytes": 10555,
+      "sha256": "f79d4ee2708b96a160a1367885d81c7b98ca5e775ced06d46faff9ca7f3c7b38"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_13_independent_verification.json",
+      "bytes": 11051,
+      "sha256": "7930b897d8c711a32423d204f47447b453fb56a39a85d5350fa059fa5fbc385f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/checkpoint_14_final_handoff.json",
+      "bytes": 17430,
+      "sha256": "d68ee39b601233728443837a1daa0fef2a2e8211e0cee045755f4f213ef67294"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/composition_component_correlations.csv",
+      "bytes": 7000,
+      "sha256": "b59c01e7554d4bbc752e3a26e265743dc8c3c3f8737c0cec6727b1341997c2e7"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/core_district_specific_correlations.csv",
+      "bytes": 17096,
+      "sha256": "4118829365b928e1dc98d7000f6f1475a1764a4f941a1f15a43439ec92243ec2"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/core_hypothesis_exploratory_evidence.csv",
+      "bytes": 4129,
+      "sha256": "3ee6e93a08b4cbdfd496deae1c4515f00facc1accac3378e0c47ed077c0b0ae4"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/core_scatterplot_registry.json",
+      "bytes": 4172,
+      "sha256": "a4652d2e01a86166bdfd71f136c33fbe6c7860db730da4131ea94087f914bc05"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/denominator_weighted_correlations.csv",
+      "bytes": 10033,
+      "sha256": "3e7389906628ed14bb6e14d5682333395b76cdb2b7dc512563299f377096fc6f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/descriptive_policy.json",
+      "bytes": 237,
+      "sha256": "2267d1b87a1d32938a3316d9965450ac7c0397f929eea02cf2722c30444d397e"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/descriptive_statistics.csv",
+      "bytes": 8720,
+      "sha256": "2754515648062311058440991643dba5dcc3a007433938b205832b668f07c797"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/design_matrix_diagnostics.json",
+      "bytes": 81009,
+      "sha256": "cf2408ce40a55d7b3d6cabe6e34a348451bead29a08e65a20380d63102e11836"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/district_pair_means.csv",
+      "bytes": 122648,
+      "sha256": "8e896ec131b6f974e31e6cffb51ce5098fd7327585161dfd3088b156427d3af6"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/environmental_variable_correlations.csv",
+      "bytes": 9842,
+      "sha256": "9beab71920c7d1fb71de99f5f3e934300040b8dbf0f8783153833347a93c33d2"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/execution_readiness.json",
+      "bytes": 267,
+      "sha256": "e77f2db16489450c99dfe83a4944516e7594a4da491c15a0e572193712f2d6f3"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/exploratory_finding_candidates.json",
+      "bytes": 17353,
+      "sha256": "60fb83168e031a17245bdf3d3fac9f37d7dfd1fbe1f35ab577d24e791c217fbb"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/exploratory_variable_registry.csv",
+      "bytes": 10999,
+      "sha256": "0544837f6b64c5a92c89bf54bd4a836c13b3c6b56b8af3d4e39c0560343d878d"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/figure_manifest.json",
+      "bytes": 15834,
+      "sha256": "7344c16ff951ea3715cf005ce7d00d4b48980fe74b9cd3b885572dbfa22f1ef9"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/geographic_association_comparison.csv",
+      "bytes": 52643,
+      "sha256": "7bfae75274f9406b9e2cc31f8b04f7059d8bd2738e888af56bffcb1f7cba9012"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/git_final_state.json",
+      "bytes": 648,
+      "sha256": "bfb2d4c19612631151fa7efca012428e4931c56a93ae59da73e328e1b80ba11b"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/low_denominator_diagnostics.csv",
+      "bytes": 1644,
+      "sha256": "1cff7488b434681cf1b68efeb7239d680f2bbcb0d36661b7e8e9755f2a3a28f6"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/lowN_exclusions_by_district.csv",
+      "bytes": 2480,
+      "sha256": "9922a3ed87f763ca212c31c516088c1ede87a27ed9d0b67efc27874191378c07"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/measurement_identity_checks.json",
+      "bytes": 231,
+      "sha256": "cbc18b0f4d2284a2f8c8ff918ca600f51453ec7848eb7b9f76af95ed75c18960"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/measurement_limitations.json",
+      "bytes": 8649,
+      "sha256": "23c676a0bdfa7f264502b03d164bdf502a9617bae5baa5e1ae66c693cbbc2922"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/notebook_build_metadata.json",
+      "bytes": 218,
+      "sha256": "129c2a5f9adcc4b1e2330cd6bcc48dc11bf7ec13ddc3e15773c8023546491b14"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/notebook_execution_analysis.json",
+      "bytes": 452,
+      "sha256": "f639993a0a7c908f01f13f052f73e2e636891008cb77464f63438170a940f5fe"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/original_quantity_density_comparison.csv",
+      "bytes": 766,
+      "sha256": "e5a32309af1b55c087edf24f61e16b4ce076581887547b7988c576c227b618d3"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/pairwise_valid_n_matrix.csv",
+      "bytes": 1362,
+      "sha256": "8064c19f2ec0f66a89c4ebceb8fe8a905b67da48190d50e58e939a96a391952d"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/pearson_correlation_matrix.csv",
+      "bytes": 4301,
+      "sha256": "2db54b3ff6a8379d0bd907eb5bb9093c9492528266202d0343a1d63fabfad808"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/pearson_spearman_diagnostics.csv",
+      "bytes": 41912,
+      "sha256": "a18c39951e4f9a03f122fa1f515ed4e04066f5cb1cfab373264b33caa4545626"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/preserved_joint_distribution_registry.json",
+      "bytes": 582,
+      "sha256": "dff8e68ce9787642477b5b64950d8620e0266066e8a0edb35b01de54fbe2f2ea"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/primary_cross_dataset_correlations.csv",
+      "bytes": 72759,
+      "sha256": "bddee0867bdb9a9d7201319a8bad2d5aa909888b82807479840d729abccd5c7a"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/primary_model_sample_eligibility.csv",
+      "bytes": 2325,
+      "sha256": "3344e16beb65ee6e68f8516c2ded0b3a12ccaf7ade60636a0ea8e71cff7175be"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/prior_validator_execution.json",
+      "bytes": 142525,
+      "sha256": "0a72266536c042e1e8f38465f1c1dc07f87e4fd33dd4062602ed78b13efd0e0f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/PROJECT_update_validation.json",
+      "bytes": 420,
+      "sha256": "7afca2c97d7888645e50705ea97687045390d3cca673d2b8d2660b452d8e5e4b"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/protected_artifact_registry.json",
+      "bytes": 435930,
+      "sha256": "6aa0255c0ec9a527edcb3836124a49b24a4a70898356a6598ae916eea1fbc33e"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/protocol_amendment_candidates.json",
+      "bytes": 326,
+      "sha256": "98575855111cba29e5d8b5a44ab4fd4e474334c69cfb92def73c6c761cbc13f8"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/protocol_interpretation_scope.json",
+      "bytes": 749,
+      "sha256": "7aa9ea842bbabbb4c1a4172aa8901b84144e757b5043609c4c3f811c74aeae44"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/quantile_boundary_registry.json",
+      "bytes": 2394,
+      "sha256": "a4ccab2fa5d773e4b0a64beb4aa6f3036be778ac7a24e48cd365e91c765e0c5d"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/quantile_group_descriptive_profiles.csv",
+      "bytes": 4889,
+      "sha256": "480445978b445addd0486f7dfee3f3e7e0bff5cfd2364b97492c2e535ce37e5f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/research_progress_status.json",
+      "bytes": 336,
+      "sha256": "9b0dea51f5a3cafa50d71ab1c9c02e1abd1a1a7f4b6798cc8a301bb9e9e293a9"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/shared_denominator_diagnostics.csv",
+      "bytes": 1799,
+      "sha256": "1b123efa33d66ee791404d20294821975679da84dc11ac5e7cb754ed8b5b3f31"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/spatial_neighborhood_by_village.csv",
+      "bytes": 168767,
+      "sha256": "21c209248940ac6cd2032914ac2a3ff31364b6a638a8863a15eb203b3721c805"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/spatial_neighborhood_support.json",
+      "bytes": 4656,
+      "sha256": "181abc14c82ba81fb83e036a92a2dc51a47f201a23cefee929ad42cbe50fa0be"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/spearman_correlation_matrix.csv",
+      "bytes": 4292,
+      "sha256": "1283ec802dc7a0aed8ab58699753b6a2be3ea9e255de4561c13dff341b4485fd"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/t5_complete_composition_profiles.csv",
+      "bytes": 4496,
+      "sha256": "c45cf2bc2a3885d861aaab46f83a12553d0304c3910212c266bb98230d3c5bbe"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/T5_geographic_component_diagnostics.csv",
+      "bytes": 1771,
+      "sha256": "400d5bb77545bae75bbd5f479d242d9610c03390593632097ceef0175cb79292"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/T5_low_denominator_composition_profiles.csv",
+      "bytes": 8124,
+      "sha256": "c675569f2cb38a4869c736210ed78485f677789aee00328180dc6ce850a6e63a"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/T5_low_denominator_summary.csv",
+      "bytes": 690,
+      "sha256": "604ca8709f9d7e729566f26eb3db6b803a8c45ec0555286f708e94807cab792e"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/T5_lowN_exclusions_by_district.csv",
+      "bytes": 1394,
+      "sha256": "0327ca37da6ea81025b735665eb12484cf1399b0b7e479c4782162a0284e2bab"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/track_a_b_preliminary_comparison.json",
+      "bytes": 8028,
+      "sha256": "75093b771c13df9b4f5927db7a1c24ff314341b15aff16e499a9477663323ac0"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit61_final_student_review.json",
+      "bytes": 645,
+      "sha256": "f0ff140f085791d0463cacbcb5ecdb86b9daedf15e294fbb4c3ed8839868c244"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_acceptance_review.json",
+      "bytes": 18407,
+      "sha256": "63c4d06e96943ca00a001ce1cc7445dfc2ec79d3b4f7700c4f4013db187feed5"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_checkpoint.json",
+      "bytes": 17430,
+      "sha256": "d68ee39b601233728443837a1daa0fef2a2e8211e0cee045755f4f213ef67294"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_final_delivery_audit.json",
+      "bytes": 4446,
+      "sha256": "7133cc5f8a0af65cecfbd5d5cee46e9e30ed57b40f46551434eb2e665c26d429"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_independent_verification.json",
+      "bytes": 579607,
+      "sha256": "55bb2bbfd2b98f4359257be7a73189dcb79ced94d5790ef22b3d7b5d8d82ed51"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_negative_authorization_tests.json",
+      "bytes": 2025,
+      "sha256": "9981fa09f97d6754654c650f5469714fd62dcc1fa1f790b3f001d07523e72d11"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_reproducibility.json",
+      "bytes": 1518,
+      "sha256": "f9984a8a352da85adf96b4e39df7a4e84badecbf01cac2bce05e2a63ab1146cb"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_student_approval.json",
+      "bytes": 481,
+      "sha256": "ba475e3c9affe844be29064d001b8375f23c67c1f52460ab70d74c7b43d700b8"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit62_synthetic_diagnostic_tests.json",
+      "bytes": 1237,
+      "sha256": "0de28295671ef98497a923e1f9046c1b0206aff975bd3c022dfdd12d3c5c66e6"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit63_handoff.json",
+      "bytes": 4117,
+      "sha256": "e0fb5bcc8bd214e45ec3401160c61cbd43bfcf23c023de27504858bbfef8ef6d"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/unit63_model_readiness.json",
+      "bytes": 5859,
+      "sha256": "422cc959787dfa14152aeae990fdfaac4e47100e165e84a0e8274015bfc638a2"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/vif_diagnostics.csv",
+      "bytes": 6813,
+      "sha256": "86ef0c7df30ff5f1e8d05069596e9209e2869c0d7e0563c025fbd1f975225c53"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/visual_review.json",
+      "bytes": 478,
+      "sha256": "82c17cd33b9bc2a1eb418bcd8e7472a4d550a7bdd0cf5ad2ac586954b16ef680"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/within_between_covariance_decomposition.csv",
+      "bytes": 27144,
+      "sha256": "4fbf50f669267f815a4641b8a4ffad6eaf1afbebd578c0e3c1dd883d9ecd8757"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/within_district_correlations.csv",
+      "bytes": 18197,
+      "sha256": "3e7791660548297b554a870974faaab5691a3bec41acfb11ee028a8c72a6464f"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/workspace_preflight.json",
+      "bytes": 640,
+      "sha256": "1be62b7000facff6c1581402181567fa0c695e095a4aaa07b46c562854f5746c"
+    },
+    {
+      "path": "finding/assets/taipei_correlation_exploratory_association/X_projection_ledger.json",
+      "bytes": 30678,
+      "sha256": "1a54156ec937549b1d9d966eff8431b04390e3b4c8c197366d9304ffeda7cd47"
+    },
+    {
+      "path": "finding/finalize_unit62.py",
+      "bytes": 25777,
+      "sha256": "e0516e0f1927906f40266dfe1016e2aebbe57f3093ec8e1cea1fb2e93b4cba40"
+    },
+    {
+      "path": "finding/taipei_correlation_exploratory_association.ipynb",
+      "bytes": 8091610,
+      "sha256": "c6dce594ab46b33f9390f66f289346174589e8876c85a1d8ca5cd16dec137ed4"
+    },
+    {
+      "path": "finding/unit62_analysis.py",
+      "bytes": 39711,
+      "sha256": "bc6207a8e2d76326fe7b21d22a91f5960f66cc100365f361cf7c8b86b4ae41cb"
+    },
+    {
+      "path": "finding/unit62_control.py",
+      "bytes": 15239,
+      "sha256": "66d45a6f84679392e75c57a9c96532f5eaf665462948e602cf95aa0c53f39bf6"
+    },
+    {
+      "path": "finding/unit62_delivery.py",
+      "bytes": 46507,
+      "sha256": "cf546900bc8e24ee166992f729034fc04051a976b1a6a0989d45a9cf2f9091ee"
+    },
+    {
+      "path": "finding/verify_unit62.py",
+      "bytes": 15660,
+      "sha256": "2683f163fe216c2b6394f45e6c19de7d4b6ae71e48f1c4253ebade9984d2449f"
+    },
+    {
+      "path": "PROJECT.md",
+      "bytes": 388037,
+      "sha256": "217d3aa2ec38cb6242457f39800c14da28421ea0fe80f1ef514086807889bdcd"
+    }
+  ],
+  "excluded": [
+    "self delivery_manifest.json",
+    "two identical narrative completion reports to avoid circular prose SHA"
+  ],
+  "original_sources": {
+    "data/processed/association/taipei_association_pooled.csv": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17",
+    "data/processed/association/taipei_association_annual.csv": "8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a",
+    "finding/assets/taipei_association_research_design_method_validation/chapter6_association_protocol_proposed_v1_0.json": "ac7b783cd695163b1c3dbea80921b5f713c432ecae6767173558b435dc313941",
+    "finding/assets/taipei_association_research_design_method_validation/delivery_manifest.json": "300db7309999e56fdb3dd58e267b4dda531381c8760bc88b142953511079ca85",
+    "data/code/validate_taipei_association_ready.py": "9bc5d0a644ba714c64c181dc0cb2d927e08292217ed2e46a1aab453a867176c5"
+  },
+  "approved_protocol_SHA": "0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf",
+  "data_sources_unchanged": true,
+  "new_substantive_variables": 0,
+  "accident_outcome_fits": 0,
+  "formal_primary_tests": 0,
+  "next": "STOP"
+}

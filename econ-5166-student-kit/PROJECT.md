@@ -174,8 +174,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Unit6.1本地技術完成：Revision3.0／六RQ／新題目及Chapter5學生驗收登錄，Finding07限定採用；等里／加權／完整組成／PPML與SpatialHAC人工方法驗證、11比較與175模型提案完成。正式統計協定與Unit6.2–6.5未核准；交付即STOP。 |
-| Assignment constraints | 原資料／1357來源欄位、B2/C4、原M03/M04與名稱及01–06範圍保持；研究變數新增/刪除0，真實相關/模型/殘差0，原模型重fit0，無新GIS／分群／套件／Git寫入。具體H6／方程／樣本／完整組成／空間核與頻寬／推論／Holm／預算仍人工Pending；教授／全組核准未確認。 |
+| Current task / target variables | Unit6.2本地技術完成：180環境×事故配對全有效（168組N456／路寬12組N453）、105環境／45組成／40分母加權、地理／VIF／尺度與完整組成描述、Unit6.3資料資格完成；學生驗收Pending。正式進度71%，74%待驗收；STOP，不自動開始6.3。 |
+| Assignment constraints | Unit6.1與Chapter6具體統計契約依本次明示學生核准，6H／11比較／7主模型凍結，4NB2暫緩、未來上限171／84LODO／63cov-only。僅6.2實證探索獲授權，6.3–6.5執行False；事故Outcome模型／正式Wald／Holm／AME／殘差0，新增／刪除實質變數0，原B2/C4/TL10與分群保持，Finding08未核准，Git寫入0。 |
 
 ### Known Data Issues and Verification Status
 
@@ -1254,3 +1254,50 @@ Finding07限定原U57固定456里、2024–2025、M03/M04及全12候選實驗：
 | 曾翊涵（PM，預定審查） | 研究定位／目的／範圍／報告之預定審查；人工審查未確認。 | 本單元待提交；不推定已審查。 |
 
 正式協定僅[proposed_v1_0](finding/assets/taipei_association_research_design_method_validation/chapter6_association_protocol_proposed_v1_0.json)，無approved統計協定；[完成報告](report/taipei-association-research-design-method-validation-completion.md)、[unit62_handoff](finding/assets/taipei_association_research_design_method_validation/unit62_handoff.json)列人工待決事項。**本單元完成即STOP，不自行開始Unit6.2。**
+
+
+## Unit 6.2 — Correlation & Exploratory Association（2026-12-01）
+
+依學生本次明示，Unit6.1技術與限制正式驗收，採原六H／11限制／7主模型、REG-S3、等里Fractional主／Grouped與OLS補、完整T5主／C4補、PPML自由面積及既定offset、條件式空間過程推論與Holm11NA保留政策。教授／全組核准未推定。完整[核准版契約](finding/assets/taipei_correlation_exploratory_association/chapter6_association_protocol_approved_v1_0.json)在新相關查看前凍結SHA `0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf`，原proposal及SHA保持。NB2四個唯一候選Deferred、原175歷史保留、活躍模型上限171（6.3=32／6.4=12／6.5≤127，含18資料資格條件式）；原84LODO與63cov-only不變，因後者原本只對7主要非NB模型。僅本單元探索執行獲授權，6.3–6.5仍False。
+
+Unit6.2完成180主要配對，全數可計：168組N456、路寬12組N453；105環境對、45完整組成成分、40ownN加權Pearson。另180配對全市／pair-sample區內demean／global-average-rank再demean／12區等權及按里數權重、N分母CovT=CovW+CovB；9core×12district展示N≥10資格。沒有iid p／CI、核心Wald／Holm、事故Outcome OLS／Fractional／Grouped／softmax／PPML／NB、預測／殘差／AME，正式Outcome fit0。39次X-only VIF投影依7unique設計／樣本去重，不計入事故模型預算。
+
+實際核心：major×追撞r=.288066／rho=.332298／區內.254962；major×路口r=−.139794／rho=−.160293／區內−.191483；道路密度×路口r=.404637／區內.448831。道路密度×事故量r=.128316／區內.049561，但major×事故量.416254／區內.385122，major×傷者.432523／區內.400575。人口密度×人車代理r=.260302／rho=.303919／區內.279417，ownN加權r=.376940；不同權重不是同一estimand，未稱條件效果或風險。
+
+尺度：人口量×事故量r=.033212、人口密度×事故密度.400875／rho=.531266／區內.317958；人口密度×事故量−.318430。道路長×事故量.454649、道路密度×事故密度.711695／rho=.757379。共用1/A及原數量各自呈現，差異不直接證明機械偏誤。J=Nvalid×M以有效事故44211核對；N事故44212、J58663及四負擔依賴保留，非四份獨立證據或嚴重度分析。
+
+完整T5：高齡Q4−Q1晨間約−2.859pp、日間+2.931pp、深夜+2.166pp；幼年Q4−Q1深夜約−2.133pp、晨間僅+.094pp。四組各114里，等里及事故分母加權、固定主X邊界的N≥10/20、十個既定成分區內描述與排除里地理分布均保存。C4按major／道路密度／人口密度完整四類，不拆Other或把未知15補進Other。major零值ties導致重複分位點，合併為342／114里兩組，不強拆成各25%；CSV Q1/Q2為合併後順序，圖用G1/G2。
+
+核心REG-S2 VIF最大2.073595、REG-S3最大2.979295；自由logA設計最大5.178353，僅診斷旗標、不刪X。width matched453與全樣本456分開，S4 signal／crosswalk／width規格按既定範圍。七主矩陣滿秩、全N456，fractional17參數、T5共68，自由面積count18；C4補充51。滿秩不代表非線性MLE存在／收斂，17／51／68維有限人工壓力測試留待6.3授權，本次未執行。
+
+B2五觀測分區為已辨識類別面積／完整固定里面積，未除以已辨識總面積；覆蓋、Q、原L/U及旗標按原欄保存，60配對均Measurement-limited，不做新門檻搜索、不把原群差界限當correlation界限。TL10原時間與地點有效、與collision有效旗標本次恰重合，不增加碰撞篩選條件。展示尺度新增號誌1處/km²、行穿.1pp、路寬1m、MRT500m10pp、入口1處/km²，原變數bytes與定義不改。MRT2026晚於事故期，不能稱同期設施效果；年度／S1–S3／R20只列可用性，未展開年度相關或新GIS。
+
+空間代表點沿原EPSG3826。1000m有2479里對、非自身鄰居中位11；23里（5.044%）無鄰居，Wendland非對角權重和中位1.149770、207里<1、有效非自身鄰居中位3.870395。保留已核准1000m候選及500/2000/Bartlett對照，不用新相關結果換bandwidth；有限有效支持需人工審閱，非空間漸近假設已證明。沒有rank／必要分母／完整類別問題要求自動改H或REG-S3。
+
+四E62探索候選附精確支持、區內／權重／低N反證與未完成模型；未編號或核准Finding08，原01–07保持。TrackA原05/06群間數值僅有限比較，不重做分群、不視群差與連續相關為同一estimand或獨立驗證；Chapter7正式整合未執行。
+
+正式[Notebook](finding/taipei_correlation_exploratory_association.ipynb)教師Background／套件／實際前十筆／全部用變數摘要與分析順序保留，28研究章節；乾淨DSSI kernel30code cells／25PNG／0error，review不重算相關或投影。25新PNG涵蓋24要求家族與鄰域支持；scatter獨特配對僅9core＋12supplement（固定5例＋差異排序7例），不輸出HTML。獨立核對2882項含15人工診斷、19負向授權，原Validator3033斷言先通過後僅歷史Git-session guard因合法新提交觸發；原Validator未改。核對用另式corrcoef／pandas平均rank／districtloop／np.cov／inverse-correlation VIF，不重叫原Helper自證。
+
+2,116起始前序檔、689歷史expected、U61manifest177筆及原CSV／proposal／manifestpins保持。PROJECT唯一例外，只替換首組兩列並追加本段，還原兩列後起始prefix bytes完全一致；所有舊歷史與核准留存。Git沿學生本機Unit6.1提交`07a7a92ebf24bfbb436101f5ff8ce08cc37cde63`，main／HEAD／cachedorigin不變、stage空；本單元未fetch／stage／commit／push／reset／換分支，cachedref不是即時推送證據。ModeA，FullModeB／跨機器未驗證，原fixedZIP／來源權利依賴保持；無套件／ACL／安全或環境變更。
+
+### Unit6.2 Data Artifacts（已保存分析結果，非新增實質研究變數）
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Primary associations | 180fixed pairwise descriptive associations | [primary_cross_dataset_correlations.csv](finding/assets/taipei_correlation_exploratory_association/primary_cross_dataset_correlations.csv) | [正式Notebook](finding/taipei_correlation_exploratory_association.ipynb)／[報告](report/taipei-correlation-exploratory-association-completion.md) | [分析Notebook](finding/taipei_correlation_exploratory_association.ipynb)；[分析程式](finding/unit62_analysis.py) | 180valid;168N456/12N453；原輸入CSV不變 | `bddee0867bdb9a9d7201319a8bad2d5aa909888b82807479840d729abccd5c7a` |
+| Environmental associations | 105unique pairs | [environmental_variable_correlations.csv](finding/assets/taipei_correlation_exploratory_association/environmental_variable_correlations.csv) | [正式Notebook](finding/taipei_correlation_exploratory_association.ipynb)／[報告](report/taipei-correlation-exploratory-association-completion.md) | [分析Notebook](finding/taipei_correlation_exploratory_association.ipynb)；[分析程式](finding/unit62_analysis.py) | 105pairs; no automatic screening；原輸入CSV不變 | `9beab71920c7d1fb71de99f5f3e934300040b8dbf0f8783153833347a93c33d2` |
+| Geographic comparison | within/between and full-city180 | [geographic_association_comparison.csv](finding/assets/taipei_correlation_exploratory_association/geographic_association_comparison.csv) | [正式Notebook](finding/taipei_correlation_exploratory_association.ipynb)／[報告](report/taipei-correlation-exploratory-association-completion.md) | [分析Notebook](finding/taipei_correlation_exploratory_association.ipynb)；[分析程式](finding/unit62_analysis.py) | 180pair-specific demeaning / rank and weightedbetween；原輸入CSV不變 | `7bfae75274f9406b9e2cc31f8b04f7059d8bd2738e888af56bffcb1f7cba9012` |
+| VIF diagnostics | X-only projection results | [vif_diagnostics.csv](finding/assets/taipei_correlation_exploratory_association/vif_diagnostics.csv) | [正式Notebook](finding/taipei_correlation_exploratory_association.ipynb)／[報告](report/taipei-correlation-exploratory-association-completion.md) | [分析Notebook](finding/taipei_correlation_exploratory_association.ipynb)；[分析程式](finding/unit62_analysis.py) | 39Xprojections;7unique designs; no accident-outcome regression；原輸入CSV不變 | `86ef0c7df30ff5f1e8d05069596e9209e2869c0d7e0563c025fbd1f975225c53` |
+| Complete component associations | 45bounded T5/C4 pairs | [composition_component_correlations.csv](finding/assets/taipei_correlation_exploratory_association/composition_component_correlations.csv) | [正式Notebook](finding/taipei_correlation_exploratory_association.ipynb)／[報告](report/taipei-correlation-exploratory-association-completion.md) | [分析Notebook](finding/taipei_correlation_exploratory_association.ipynb)；[分析程式](finding/unit62_analysis.py) | 45same-source dependent component pairs；原輸入CSV不變 | `b59c01e7554d4bbc752e3a26e265743dc8c3c3f8737c0cec6727b1341997c2e7` |
+| Denominator weighting | 40coreX×A8 | [denominator_weighted_correlations.csv](finding/assets/taipei_correlation_exploratory_association/denominator_weighted_correlations.csv) | [正式Notebook](finding/taipei_correlation_exploratory_association.ipynb)／[報告](report/taipei-correlation-exploratory-association-completion.md) | [分析Notebook](finding/taipei_correlation_exploratory_association.ipynb)；[分析程式](finding/unit62_analysis.py) | own effectiveN weighted Pearson only；原輸入CSV不變 | `3e7389906628ed14bb6e14d5682333395b76cdb2b7dc512563299f377096fc6f` |
+| Model eligibility | 7primary +C4supplement | [primary_model_sample_eligibility.csv](finding/assets/taipei_correlation_exploratory_association/primary_model_sample_eligibility.csv) | [正式Notebook](finding/taipei_correlation_exploratory_association.ipynb)／[報告](report/taipei-correlation-exploratory-association-completion.md) | [分析Notebook](finding/taipei_correlation_exploratory_association.ipynb)；[分析程式](finding/unit62_analysis.py) | 8data/design rows; sevenmain plus oneC4supp; actualfit0；原輸入CSV不變 | `3344e16beb65ee6e68f8516c2ded0b3a12ccaf7ade60636a0ea8e71cff7175be` |
+
+### Unit6.2分工與提交狀態
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰（DA，預定主責） | 探索性分析／統計解釋／候選與模型準備之預定責任；個別人工完成待確認。Codex協助實際程式／統計／圖／技術驗證。 | 本單元待學生檢閱提交；U61本機07a7a92已核對，不據Git作者推定個人工作或即時push。 |
+| 謝子詮（DE，預定協作） | 資料契約／程式／數值驗證／重現之預定責任；個別人工完成待確認。 | 本單元待提交。 |
+| 曾翊涵（PM，預定審查） | 範圍／證據／教師規範之預定審查；人工驗收未確認。 | 本單元待提交。 |
+
+現行規劃完成度正式71%（已採6.1內部3%）；Unit6.2技術成果待學生驗收，驗收後才更新74%，非工時／教師評分／人工比例。[完整報告](report/taipei-correlation-exploratory-association-completion.md)、[manifest](finding/assets/taipei_correlation_exploratory_association/delivery_manifest.json)、[unit63_handoff](finding/assets/taipei_correlation_exploratory_association/unit63_handoff.json)列全部限制。**交付完成即STOP，不自行進入6.3或執行事故Outcome模型／核心正式檢定。**

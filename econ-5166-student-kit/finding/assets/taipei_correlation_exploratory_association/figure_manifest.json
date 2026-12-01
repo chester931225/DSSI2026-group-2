@@ -1,0 +1,335 @@
+{
+  "figures": [
+    {
+      "number": 1,
+      "path": "finding/assets/taipei_correlation_exploratory_association/01-matrix-pearson.png",
+      "title": "Pearson：完整15×12配對；†補充 ‡晚期MRT §受限B2",
+      "sha256": "c9406e6d8e729880974c9a25e3ae83cc016ee74bdf40d5f9a36207dd0cf7803a",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "matrix-pearson"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 2,
+      "path": "finding/assets/taipei_correlation_exploratory_association/02-matrix-spearman.png",
+      "title": "Spearman：平均名次處理ties；†補充 ‡晚期MRT §受限B2",
+      "sha256": "4f72061a78dc3587d4a8d70159c905b74912b2836297c94e431a3b19ed7cb96d",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "matrix-spearman"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 3,
+      "path": "finding/assets/taipei_correlation_exploratory_association/03-matrix-difference.png",
+      "title": "Spearman − Pearson；同一±1色階；†補充 ‡晚期MRT §受限B2",
+      "sha256": "98598ca4020514c1baa247c598d989482f77abf22381aadbeec8a44c0fb38b51",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "matrix-difference"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 4,
+      "path": "finding/assets/taipei_correlation_exploratory_association/04-matrix-N.png",
+      "title": "逐配對有效行政里N；路寬453，其餘456；†補充 ‡晚期MRT §受限B2",
+      "sha256": "39ba4821c8d4ced667f83f6b3a5163bc616057dca04aea777137c5dbcc3ef46a",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "matrix-N"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 5,
+      "path": "finding/assets/taipei_correlation_exploratory_association/05-outcome-distributions.png",
+      "title": "12項事故Outcomes完整分布：真零與極端觀測保留",
+      "sha256": "c41e7f1f31b2a7d87b33ba4cbb5f6a2c9abba1f7faf1c26b1a7d199b92dbc7ed",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "original pinned pooledCSV"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 6,
+      "path": "finding/assets/taipei_correlation_exploratory_association/06-core-X-distributions.png",
+      "title": "五項核心環境分布；major大量零值形成ties",
+      "sha256": "83fcf89401a4f279eeaedab57e7f3dbd56d5e5a3f01578810001aa9023e05b35",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "original pinned pooledCSV"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 7,
+      "path": "finding/assets/taipei_correlation_exploratory_association/07-core-nine-scatters.png",
+      "title": "九個事前核心配對全數呈現：無迴歸線、無結果篩選",
+      "sha256": "e5825b588ac39968d2179b29a40c63f6e4b50e05806896252b9115e3df09a645",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "original pinned pooledCSV"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "9 prespecified +12 bounded supplementary scatter pairs"
+    },
+    {
+      "number": 8,
+      "path": "finding/assets/taipei_correlation_exploratory_association/08-supplementary-twelve.png",
+      "title": "Exploratory diagnostic：固定5例＋方法差異排序7例；共12配對",
+      "sha256": "62508f1e874afbf77c5ca04648969f0ee015f619eab52434a9ab28d4e4923ad4",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "original pinned pooledCSV"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "9 prespecified +12 bounded supplementary scatter pairs"
+    },
+    {
+      "number": 9,
+      "path": "finding/assets/taipei_correlation_exploratory_association/09-quantile-profiles.png",
+      "title": "固定分位組描述；ties不拆分，major合併為342／114里兩組；IQR非CI",
+      "sha256": "e8dda238823de1ae3eb2bb05b0870aa219cf9b059ebe1b7262d7fb1fb610ce20",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "quantile-profiles"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 10,
+      "path": "finding/assets/taipei_correlation_exploratory_association/10-geographic-comparison.png",
+      "title": "全市、區內與區間關聯不同；區內描述不等於REG-S3",
+      "sha256": "ef078682519cf6d84cd8bc3e1fe975d0e44ecbe8f86e95c299911bedacec4bcc",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "geographic-comparison"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 11,
+      "path": "finding/assets/taipei_correlation_exploratory_association/11-covariance-decomposition.png",
+      "title": "Cov(T)=Cov(W)+Cov(B)；相關係數不能直接相加",
+      "sha256": "c4dd99d2a67dd38e964530a9f4a3f6faf3b1b7491b1d01ebc49fef06c89f133f",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "covariance-decomposition"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 12,
+      "path": "finding/assets/taipei_correlation_exploratory_association/12-district-core-profiles.png",
+      "title": "九核心配對×12區：個別區相關",
+      "sha256": "93851dfbd138b089b3b4d8fae0b91d4378b1468584dfb1f86845497b7500c6a2",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "district-core-profiles"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 13,
+      "path": "finding/assets/taipei_correlation_exploratory_association/13-environment-correlations.png",
+      "title": "15項環境變數完整105不重複配對；受限角色保持",
+      "sha256": "94e6c933c225af8698e7449510d34bdd7155fa58b73c678a4f8ff66c5657a54b",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "environment-correlations"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 14,
+      "path": "finding/assets/taipei_correlation_exploratory_association/14-VIF.png",
+      "title": "核心VIF：全FE與區內VIF不同；不按門檻自動刪X",
+      "sha256": "daef8a716e317ab44ebba4a52da60ce0687556235c8f3b9aacc70f7fd9fbb013",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "VIF"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 15,
+      "path": "finding/assets/taipei_correlation_exploratory_association/15-original-density-scale.png",
+      "title": "原始量與密度：研究對象改變，差異不等於已證明分母偏誤",
+      "sha256": "d777df90ebd87d7d3b920555f17cbdc923971de8c212a6b49531b9c5b3ded687",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "original-density-scale"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 16,
+      "path": "finding/assets/taipei_correlation_exploratory_association/16-population-scale.png",
+      "title": "人口密度與事故量負向、與事故密度正向：共用面積須並列",
+      "sha256": "4bfa22fd2bd1ed990d0585bf28819f001d2a3edec8349d88c5307c43a24aec34",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "population-scale"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 17,
+      "path": "finding/assets/taipei_correlation_exploratory_association/17-road-burden.png",
+      "title": "道路密度與負擔：總量弱、面積集中較高；兩者共享A",
+      "sha256": "757242bfd03acf58ca93812c7f8de77d9d3e7a80db07a4f8c6ad49cf512d9726",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "road-burden"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 18,
+      "path": "finding/assets/taipei_correlation_exploratory_association/18-burden-dependence.png",
+      "title": "四項C負擔依賴：不是四份獨立驗證或傷勢嚴重度",
+      "sha256": "94175cdee18e7041113900d7b9fe8fd930420d8f1978d74fd97e21e93c69bbbe",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "burden-dependence"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 19,
+      "path": "finding/assets/taipei_correlation_exploratory_association/19-T5-elderly_ratio.png",
+      "title": "高齡比例四分位與完整T5：等里與有效事故加權，不是AME",
+      "sha256": "bca0722da69800bb75c3dfb52601de9424fdf852f99f1fc2d847ab799378cd56",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "T5-elderly_ratio"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 20,
+      "path": "finding/assets/taipei_correlation_exploratory_association/20-T5-children_ratio.png",
+      "title": "幼年比例四分位與完整T5：等里與有效事故加權，不是AME",
+      "sha256": "f7f48cdf833dcca2e62178ec17b234994fc87d93fe80d6fa335931aa63a7c12f",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "T5-children_ratio"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 21,
+      "path": "finding/assets/taipei_correlation_exploratory_association/21-C4-full-profiles.png",
+      "title": "三項核心環境與完整C4；major因ties只有兩組，Other不拆分",
+      "sha256": "7bd4a876eeca9f26740222e013cae9356e114626bf61fe29097a614711d4dc63",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "C4-full-profiles"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 22,
+      "path": "finding/assets/taipei_correlation_exploratory_association/22-weighted40.png",
+      "title": "40組分母加權描述：權重改變研究對象，不是Grouped模型",
+      "sha256": "8604d7273edf1873d0112ad71135f0e11f6dc21a1da6b1afc24043c2655206d5",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "weighted40"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 23,
+      "path": "finding/assets/taipei_correlation_exploratory_association/23-lowN.png",
+      "title": "四核心單一比例之有限低分母診斷；主樣本不改",
+      "sha256": "67633a2dd7975426f10f714d9e75326fa6e3f64773d13c75cb06eff2c477fb93",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "lowN"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 24,
+      "path": "finding/assets/taipei_correlation_exploratory_association/24-hypothesis-evidence.png",
+      "title": "六H完整探索證據：九scalar配對＋兩個完整T5問題",
+      "sha256": "60d7293434c5dc22dbdd21b9c5eac7f6fa484d1ee73007b7974557710e04d727",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "hypothesis-evidence"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    },
+    {
+      "number": 25,
+      "path": "finding/assets/taipei_correlation_exploratory_association/25-spatial-support.png",
+      "title": "代表點鄰域支持：1000m有23里無鄰居；核權重比鄰居數更有限",
+      "sha256": "4a82752fd69a85a6a5a7326d79ade908d4e02fb03d5c4761accfdad31abaf823",
+      "input_sources": [
+        "primary_cross_dataset_correlations.csv",
+        "geographic_association_comparison.csv",
+        "spatial-support"
+      ],
+      "data_domain": "Actual Taipei descriptive research; no outcome regression",
+      "plot_pairs": "matrix / distribution / group / coefficient diagnostics"
+    }
+  ],
+  "count": 25,
+  "unique_raw_scatter_pairs": 21,
+  "core": 9,
+  "supplementary": 12,
+  "new_outcome_regression_lines": 0,
+  "source_data_SHA": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17"
+}

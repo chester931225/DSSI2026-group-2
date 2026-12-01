@@ -1,0 +1,133 @@
+{
+  "scope": "User-requested descriptive count choropleth only",
+  "input_sha256": {
+    "data/processed/association/taipei_association_pooled.csv": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17",
+    "data/processed/taipei_village_base.csv": "db0a225df3568ddb2a47eab1e1d28843e1594dec37956c57eea926e444968209",
+    "data/raw/G97_A_CAVLGE_P.shp": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+    "data/raw/G97_A_CAVLGE_P.shx": "ab7bc5e63229f676d3580b68e98db59b91a2d327c74ca23b0000ca1c568d414e",
+    "data/raw/G97_A_CAVLGE_P.dbf": "2f43f92e84279a45b2512cf453e9b72f706d1ad1402665c946b1a354f75d8577",
+    "data/raw/G97_A_CAVLGE_P.prj": "8dac7d82ea889063f9eaa7df408fcaeb7307d32831ea973b6534d0139a4523c5",
+    "data/raw/G97_A_CAVLGE_P.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824"
+  },
+  "sample": {
+    "period": "2024–2025 pooled S0",
+    "villages": 456,
+    "total": 44212,
+    "mean": 96.95614035087719,
+    "median": 78.0,
+    "Q1": 47.0,
+    "Q3": 120.25,
+    "min": 1,
+    "max": 717,
+    "highest_to_median": 9.192307692307692,
+    "highest_minus_second": 250,
+    "top10_share_percent": 9.54718176060798
+  },
+  "top10": [
+    {
+      "排名": 1,
+      "village_id": "6301000030",
+      "district_name": "內湖區",
+      "standard_village_name": "湖元里",
+      "observed_accident_count": 717,
+      "fixed_village_area_km2": 2.3128659434261007,
+      "占全市事故百分比": 1.621731656563829
+    },
+    {
+      "排名": 2,
+      "village_id": "6300600001",
+      "district_name": "大同區",
+      "standard_village_name": "玉泉里",
+      "observed_accident_count": 467,
+      "fixed_village_area_km2": 0.32071027937386015,
+      "占全市事故百分比": 1.0562743146657017
+    },
+    {
+      "排名": 3,
+      "village_id": "6300500024",
+      "district_name": "中正區",
+      "standard_village_name": "黎明里",
+      "observed_accident_count": 455,
+      "fixed_village_area_km2": 0.6232263379623411,
+      "占全市事故百分比": 1.0291323622545916
+    },
+    {
+      "排名": 4,
+      "village_id": "6300300057",
+      "district_name": "大安區",
+      "standard_village_name": "學府里",
+      "observed_accident_count": 432,
+      "fixed_village_area_km2": 2.285205831270931,
+      "占全市事故百分比": 0.9771102867999638
+    },
+    {
+      "排名": 5,
+      "village_id": "6300500022",
+      "district_name": "中正區",
+      "standard_village_name": "建國里",
+      "observed_accident_count": 395,
+      "fixed_village_area_km2": 0.6050056934422305,
+      "占全市事故百分比": 0.893422600199041
+    },
+    {
+      "排名": 6,
+      "village_id": "6300500025",
+      "district_name": "中正區",
+      "standard_village_name": "梅花里",
+      "observed_accident_count": 372,
+      "fixed_village_area_km2": 0.44763233341997244,
+      "占全市事故百分比": 0.8414005247444133
+    },
+    {
+      "排名": 7,
+      "village_id": "6301200018",
+      "district_name": "北投區",
+      "standard_village_name": "八仙里",
+      "observed_accident_count": 370,
+      "fixed_village_area_km2": 3.889644711483718,
+      "占全市事故百分比": 0.8368768660092283
+    },
+    {
+      "排名": 8,
+      "village_id": "6300200001",
+      "district_name": "信義區",
+      "standard_village_name": "西村里",
+      "observed_accident_count": 345,
+      "fixed_village_area_km2": 0.5228724889631098,
+      "占全市事故百分比": 0.7803311318194155
+    },
+    {
+      "排名": 9,
+      "village_id": "6300400008",
+      "district_name": "中山區",
+      "standard_village_name": "集英里",
+      "observed_accident_count": 335,
+      "fixed_village_area_km2": 0.3198301441541282,
+      "占全市事故百分比": 0.7577128381434904
+    },
+    {
+      "排名": 10,
+      "village_id": "6300200006",
+      "district_name": "信義區",
+      "standard_village_name": "興雅里",
+      "observed_accident_count": 333,
+      "fixed_village_area_km2": 0.24882181863556668,
+      "占全市事故百分比": 0.7531891794083054
+    }
+  ],
+  "lowest": [
+    {
+      "village_id": "6301100044",
+      "district_name": "士林區",
+      "standard_village_name": "公館里",
+      "observed_accident_count": 1,
+      "fixed_village_area_km2": 1.7953281487460995
+    }
+  ],
+  "map_join": "456/456, one-to-one; unchanged fixed geometry WKB and area verified",
+  "color_scale": "linear counts 0–717; no interpolation",
+  "figure_sha256": "4687248cb1f16994c24f32e22f4ea071f5a1b20d2a76178fe37440b531deaad7",
+  "outcome_fits": 0,
+  "git_writes": 0,
+  "unit63_executed": false
+}

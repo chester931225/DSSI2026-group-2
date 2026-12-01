@@ -1,0 +1,36 @@
+{
+  "stage": "03_protocol_frozen",
+  "time": "2026-12-01T16:21:55.731922",
+  "completed_work": "03_protocol_frozen",
+  "remaining_work": [
+    "source definitions and variable/sample registry",
+    "primary correlations",
+    "geographic / X-only diagnostics"
+  ],
+  "fixed_input_SHA": {
+    "data/processed/association/taipei_association_pooled.csv": "83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17",
+    "data/processed/association/taipei_association_annual.csv": "8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a",
+    "finding/assets/taipei_association_research_design_method_validation/chapter6_association_protocol_proposed_v1_0.json": "ac7b783cd695163b1c3dbea80921b5f713c432ecae6767173558b435dc313941",
+    "finding/assets/taipei_association_research_design_method_validation/delivery_manifest.json": "300db7309999e56fdb3dd58e267b4dda531381c8760bc88b142953511079ca85",
+    "data/code/validate_taipei_association_ready.py": "9bc5d0a644ba714c64c181dc0cb2d927e08292217ed2e46a1aab453a867176c5"
+  },
+  "approved_protocol_SHA": "0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf",
+  "completed_output_SHA": {
+    "finding/assets/taipei_correlation_exploratory_association/approved_protocol_binding.json": "10deafa81fa2cee6f3892552bd5debe05c0d6f28d44459fe4692ac820882588d",
+    "finding/assets/taipei_correlation_exploratory_association/chapter6_association_protocol_approved_v1_0.json": "0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf",
+    "finding/assets/taipei_correlation_exploratory_association/chapter6_model_budget_approved.csv": "10b8d9fbf929554adb7b61b52391d437089c962cd63e9122bc74f5ebaae30e4b",
+    "finding/assets/taipei_correlation_exploratory_association/chapter6_protocol_approval_amendment.json": "5379575cde745c405718d0462ce43346335c4718681c9efda9bfb6fe49b17d44",
+    "finding/assets/taipei_correlation_exploratory_association/execution_readiness.json": "e77f2db16489450c99dfe83a4944516e7594a4da491c15a0e572193712f2d6f3",
+    "finding/assets/taipei_correlation_exploratory_association/protected_artifact_registry.json": "6aa0255c0ec9a527edcb3836124a49b24a4a70898356a6598ae916eea1fbc33e",
+    "finding/assets/taipei_correlation_exploratory_association/unit61_final_student_review.json": "f0ff140f085791d0463cacbcb5ecdb86b9daedf15e294fbb4c3ed8839868c244",
+    "finding/assets/taipei_correlation_exploratory_association/unit62_student_approval.json": "ba475e3c9affe844be29064d001b8375f23c67c1f52460ab70d74c7b43d700b8",
+    "finding/assets/taipei_correlation_exploratory_association/workspace_preflight.json": "1be62b7000facff6c1581402181567fa0c695e095a4aaa07b46c562854f5746c"
+  },
+  "primary_correlation_pairs": 0,
+  "X_only_projection_count": 0,
+  "formal_accident_outcome_fit_count": 0,
+  "formal_primary_tests": 0,
+  "blocking_issues": [],
+  "next_authorized_task": "source definitions and variable/sample registry",
+  "recovery": "Verify hashes and use existing successful outputs. Do not repeat analysis or start next unit."
+}

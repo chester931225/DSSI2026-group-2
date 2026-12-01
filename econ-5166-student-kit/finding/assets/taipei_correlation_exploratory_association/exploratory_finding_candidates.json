@@ -1,0 +1,430 @@
+{
+  "candidates": [
+    {
+      "candidate_id": "E62-A",
+      "title": "主要道路與事故組成之連續描述",
+      "evidence": [
+        {
+          "H": "H6-1",
+          "X": "osm_major_road_ratio",
+          "Y": "rear_end_ratio",
+          "N": 456,
+          "pearson": 0.28806636378227,
+          "spearman": 0.33229813569256256,
+          "within_r": 0.25496165056842984,
+          "adjusted_rank": 0.2973108596350042,
+          "weighted_r": 0.3253070368359608,
+          "N20_r": 0.281834747446271,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        },
+        {
+          "H": "H6-1",
+          "X": "osm_major_road_ratio",
+          "Y": "intersection_ratio",
+          "N": 456,
+          "pearson": -0.13979382616468705,
+          "spearman": -0.1602925845497778,
+          "within_r": -0.1914832642053621,
+          "adjusted_rank": -0.20879778723585432,
+          "weighted_r": -0.17361234810278442,
+          "N20_r": -0.17602368304375487,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        },
+        {
+          "H": "H6-2",
+          "X": "osm_road_density",
+          "Y": "intersection_ratio",
+          "N": 456,
+          "pearson": 0.4046369502498177,
+          "spearman": 0.33297139592581876,
+          "within_r": 0.4488308006026545,
+          "adjusted_rank": 0.3953192234463085,
+          "weighted_r": 0.3536596528798033,
+          "N20_r": 0.3876826368917845,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        }
+      ],
+      "support": "Exact full-city, rank, within and bounded sensitivity values attached; both stronger and weaker prespecified outcomes retained",
+      "counterevidence": "Geography, ties/extremes, weaker counterparts, weighting/lowN differences and full composition closure as attached",
+      "limitation": "Unadjusted exploratory association; source time/quality, shared denominators, finite city spatial dependence; no effect/causal claim",
+      "next": "Frozen REG-S3 later; no automatic model change or Finding approval",
+      "figure_family": [
+        "core scatters",
+        "geographic comparison",
+        "scale / weighting diagnostics"
+      ],
+      "approved": false,
+      "Finding08": false
+    },
+    {
+      "candidate_id": "E62-B",
+      "title": "人口與事故空間集中：尺度與區內差異",
+      "evidence": [
+        {
+          "H": "H6-3",
+          "X": "population_density",
+          "Y": "pedestrian_collision_ratio",
+          "N": 456,
+          "pearson": 0.2603023991575692,
+          "spearman": 0.303918610355946,
+          "within_r": 0.27941696304678365,
+          "adjusted_rank": 0.3221110690777247,
+          "weighted_r": 0.376939570558716,
+          "N20_r": 0.29822634358205186,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        },
+        {
+          "H": "H6-6",
+          "X": "population_density",
+          "Y": "mean_annual_observed_accidents_per_fixed_km2",
+          "N": 456,
+          "pearson": 0.40087450058684765,
+          "spearman": 0.5312657168928043,
+          "within_r": 0.31795765417947613,
+          "adjusted_rank": 0.47103727630657377,
+          "weighted_r": null,
+          "N20_r": null,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": true,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        }
+      ],
+      "support": "Exact full-city, rank, within and bounded sensitivity values attached; both stronger and weaker prespecified outcomes retained",
+      "counterevidence": "Geography, ties/extremes, weaker counterparts, weighting/lowN differences and full composition closure as attached",
+      "limitation": "Unadjusted exploratory association; source time/quality, shared denominators, finite city spatial dependence; no effect/causal claim",
+      "next": "Frozen REG-S3 later; no automatic model change or Finding approval",
+      "figure_family": [
+        "core scatters",
+        "geographic comparison",
+        "scale / weighting diagnostics"
+      ],
+      "approved": false,
+      "Finding08": false
+    },
+    {
+      "candidate_id": "E62-C",
+      "title": "年齡結構與完整時間輪廓",
+      "evidence": [
+        {
+          "H": "H6-4",
+          "X": "elderly_ratio",
+          "Y": "T5 complete5",
+          "N": 456,
+          "pearson": null,
+          "spearman": null,
+          "within_r": null,
+          "adjusted_rank": null,
+          "weighted_r": null,
+          "N20_r": null,
+          "status": "Mixed exploratory evidence; complete profile, no global test",
+          "quality": "registered age stock; closure; unadjusted quantile groups",
+          "shared_area": false,
+          "T5_Q4_minus_Q1_pp": "[-2.8594373524235275, 2.930806989230489, -1.50399551702467, -0.7337334972050052, 2.1663593774227135]",
+          "next_model": "Original full T5 age global4 restrictions; needs high-dimensional synthetic tests / Unit63 authorization",
+          "formal_test_performed": false
+        },
+        {
+          "H": "H6-4",
+          "X": "children_ratio",
+          "Y": "T5 complete5",
+          "N": 456,
+          "pearson": null,
+          "spearman": null,
+          "within_r": null,
+          "adjusted_rank": null,
+          "weighted_r": null,
+          "N20_r": null,
+          "status": "Mixed exploratory evidence; complete profile, no global test",
+          "quality": "registered age stock; closure; unadjusted quantile groups",
+          "shared_area": false,
+          "T5_Q4_minus_Q1_pp": "[0.09353543389153396, -3.101955634676423, 2.646429155736257, 2.495171486153511, -2.1331804411048787]",
+          "next_model": "Original full T5 age global4 restrictions; needs high-dimensional synthetic tests / Unit63 authorization",
+          "formal_test_performed": false
+        }
+      ],
+      "support": "Exact full-city, rank, within and bounded sensitivity values attached; both stronger and weaker prespecified outcomes retained",
+      "counterevidence": "Geography, ties/extremes, weaker counterparts, weighting/lowN differences and full composition closure as attached",
+      "limitation": "Unadjusted exploratory association; source time/quality, shared denominators, finite city spatial dependence; no effect/causal claim",
+      "next": "Frozen REG-S3 later; no automatic model change or Finding approval",
+      "figure_family": [
+        "core scatters",
+        "geographic comparison",
+        "complete compositions"
+      ],
+      "approved": false,
+      "Finding08": false,
+      "within_T5_components": [
+        {
+          "X": "elderly_ratio",
+          "Y": "T5_0_raw",
+          "N": 456,
+          "full_r": -0.180097109363017,
+          "within_r": -0.12054389221787272,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "elderly_ratio",
+          "Y": "T5_1_raw",
+          "N": 456,
+          "full_r": 0.16225593230056057,
+          "within_r": 0.14707036585163324,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "elderly_ratio",
+          "Y": "T5_2_raw",
+          "N": 456,
+          "full_r": -0.13692072418519566,
+          "within_r": -0.085429602435684,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "elderly_ratio",
+          "Y": "T5_3_raw",
+          "N": 456,
+          "full_r": -0.07426204500352797,
+          "within_r": -0.09389162395725807,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "elderly_ratio",
+          "Y": "T5_4_raw",
+          "N": 456,
+          "full_r": 0.16190205804793073,
+          "within_r": 0.08408702198853148,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "children_ratio",
+          "Y": "T5_0_raw",
+          "N": 456,
+          "full_r": 0.031746459400944504,
+          "within_r": 0.059411989707251305,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "children_ratio",
+          "Y": "T5_1_raw",
+          "N": 456,
+          "full_r": -0.11621060697507526,
+          "within_r": -0.10938053395924605,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "children_ratio",
+          "Y": "T5_2_raw",
+          "N": 456,
+          "full_r": 0.162440875714419,
+          "within_r": 0.10181321878528601,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "children_ratio",
+          "Y": "T5_3_raw",
+          "N": 456,
+          "full_r": 0.1538568649020763,
+          "within_r": 0.11719501402839357,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        },
+        {
+          "X": "children_ratio",
+          "Y": "T5_4_raw",
+          "N": 456,
+          "full_r": -0.16468690362301236,
+          "within_r": -0.11458094979148953,
+          "NA_reason": null,
+          "role": "H6-4 ten within-district diagnostics of already-included45 component pairs; no global composition test"
+        }
+      ],
+      "lowN_profile_sensitivity": [
+        {
+          "X": "children_ratio",
+          "weighting": "equal village",
+          "N_threshold": 10,
+          "retained_villages": 450,
+          "excluded_villages": 6,
+          "max_abs_group_component_change_pp": 1.1219366962425537,
+          "fixed_main_quantile_boundaries": true
+        },
+        {
+          "X": "children_ratio",
+          "weighting": "equal village",
+          "N_threshold": 20,
+          "retained_villages": 434,
+          "excluded_villages": 22,
+          "max_abs_group_component_change_pp": 0.9443762610503947,
+          "fixed_main_quantile_boundaries": true
+        },
+        {
+          "X": "children_ratio",
+          "weighting": "valid-accident denominator",
+          "N_threshold": 10,
+          "retained_villages": 450,
+          "excluded_villages": 6,
+          "max_abs_group_component_change_pp": 0.06228088431354806,
+          "fixed_main_quantile_boundaries": true
+        },
+        {
+          "X": "children_ratio",
+          "weighting": "valid-accident denominator",
+          "N_threshold": 20,
+          "retained_villages": 434,
+          "excluded_villages": 22,
+          "max_abs_group_component_change_pp": 0.08201122656951165,
+          "fixed_main_quantile_boundaries": true
+        },
+        {
+          "X": "elderly_ratio",
+          "weighting": "equal village",
+          "N_threshold": 10,
+          "retained_villages": 450,
+          "excluded_villages": 6,
+          "max_abs_group_component_change_pp": 1.1443961380930456,
+          "fixed_main_quantile_boundaries": true
+        },
+        {
+          "X": "elderly_ratio",
+          "weighting": "equal village",
+          "N_threshold": 20,
+          "retained_villages": 434,
+          "excluded_villages": 22,
+          "max_abs_group_component_change_pp": 1.2327154419382702,
+          "fixed_main_quantile_boundaries": true
+        },
+        {
+          "X": "elderly_ratio",
+          "weighting": "valid-accident denominator",
+          "N_threshold": 10,
+          "retained_villages": 450,
+          "excluded_villages": 6,
+          "max_abs_group_component_change_pp": 0.039645420139261534,
+          "fixed_main_quantile_boundaries": true
+        },
+        {
+          "X": "elderly_ratio",
+          "weighting": "valid-accident denominator",
+          "N_threshold": 20,
+          "retained_villages": 434,
+          "excluded_villages": 22,
+          "max_abs_group_component_change_pp": 0.07766817788979197,
+          "fixed_main_quantile_boundaries": true
+        }
+      ]
+    },
+    {
+      "candidate_id": "E62-D",
+      "title": "道路與觀測事故／受傷負擔",
+      "evidence": [
+        {
+          "H": "H6-5",
+          "X": "osm_road_density",
+          "Y": "observed_accident_count",
+          "N": 456,
+          "pearson": 0.12831622013412256,
+          "spearman": 0.1962927738019148,
+          "within_r": 0.04956118309969163,
+          "adjusted_rank": 0.08175813783942064,
+          "weighted_r": null,
+          "N20_r": null,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        },
+        {
+          "H": "H6-5",
+          "X": "osm_major_road_ratio",
+          "Y": "observed_accident_count",
+          "N": 456,
+          "pearson": 0.41625445288554835,
+          "spearman": 0.4154295192176528,
+          "within_r": 0.3851221150886886,
+          "adjusted_rank": 0.35322390281579447,
+          "weighted_r": null,
+          "N20_r": null,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        },
+        {
+          "H": "H6-5",
+          "X": "osm_road_density",
+          "Y": "injuries_observed_sum",
+          "N": 456,
+          "pearson": 0.13126088679461914,
+          "spearman": 0.19916058653373606,
+          "within_r": 0.05403633145720391,
+          "adjusted_rank": 0.09390503918035292,
+          "weighted_r": null,
+          "N20_r": null,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        },
+        {
+          "H": "H6-5",
+          "X": "osm_major_road_ratio",
+          "Y": "injuries_observed_sum",
+          "N": 456,
+          "pearson": 0.43252250779043977,
+          "spearman": 0.42383982334212245,
+          "within_r": 0.40057530073135394,
+          "adjusted_rank": 0.36328601111768344,
+          "weighted_r": null,
+          "N20_r": null,
+          "status": "Descriptive evidence consistent with proposed question",
+          "quality": "Core; registered stocks / fixed OSM, not traffic exposure",
+          "shared_area": false,
+          "next_model": "Original frozen REG-S3; no hypothesis modification",
+          "formal_test_performed": false
+        }
+      ],
+      "support": "Exact full-city, rank, within and bounded sensitivity values attached; both stronger and weaker prespecified outcomes retained",
+      "counterevidence": "Geography, ties/extremes, weaker counterparts, weighting/lowN differences and full composition closure as attached",
+      "limitation": "Unadjusted exploratory association; source time/quality, shared denominators, finite city spatial dependence; no effect/causal claim",
+      "next": "Frozen REG-S3 later; no automatic model change or Finding approval",
+      "figure_family": [
+        "core scatters",
+        "geographic comparison",
+        "scale / weighting diagnostics"
+      ],
+      "approved": false,
+      "Finding08": false
+    }
+  ],
+  "formal_number_assigned": false,
+  "new_findings_approved": 0,
+  "no_high_r_only_selection": true
+}

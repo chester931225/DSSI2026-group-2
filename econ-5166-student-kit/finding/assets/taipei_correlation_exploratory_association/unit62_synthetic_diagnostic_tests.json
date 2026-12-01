@@ -1,0 +1,67 @@
+{
+  "tests": [
+    {
+      "test": "perfect positive",
+      "status": "Pass"
+    },
+    {
+      "test": "perfect negative",
+      "status": "Pass"
+    },
+    {
+      "test": "constant NA",
+      "status": "Pass"
+    },
+    {
+      "test": "missing pairwise",
+      "status": "Pass"
+    },
+    {
+      "test": "Spearman ties average ranks",
+      "status": "Pass"
+    },
+    {
+      "test": "equal weights",
+      "status": "Pass"
+    },
+    {
+      "test": "unequal weights vs repeated rows",
+      "status": "Pass"
+    },
+    {
+      "test": "district mean removal",
+      "status": "Pass"
+    },
+    {
+      "test": "Simpson reversal",
+      "status": "Pass"
+    },
+    {
+      "test": "within between covariance",
+      "status": "Pass"
+    },
+    {
+      "test": "perfect collinearity rank",
+      "status": "Pass"
+    },
+    {
+      "test": "high imperfect VIF",
+      "status": "Pass"
+    },
+    {
+      "test": "duplicate quantile boundaries ties not split",
+      "status": "Pass"
+    },
+    {
+      "test": "zero denominator NA",
+      "status": "Pass"
+    },
+    {
+      "test": "composition closure",
+      "status": "Pass"
+    }
+  ],
+  "count": 15,
+  "new_optimizer_fits": 0,
+  "high_dimensional_composition_tests": false
+}
