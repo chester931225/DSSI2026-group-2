@@ -1,0 +1,6 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+F-intersection_ratio-S3-E-LODO12,6.5,sensitivity,intersection_ratio,population_density,10000.0,,414,1.259044456854263,1.270173978386095,1.2513678198657885,pp per increment,,,0.05403562030616458,2,22,,,,,False
+F-intersection_ratio-S3-E-LODO12,6.5,sensitivity,intersection_ratio,elderly_ratio,0.1,,414,0.6252987454322424,0.6308261720558452,0.6234352867642585,pp per increment,,,0.026836546876603893,193,367,,,,,False
+F-intersection_ratio-S3-E-LODO12,6.5,sensitivity,intersection_ratio,children_ratio,0.05,,414,1.2838787155234141,1.2952277633913347,1.2758913261525773,pp per increment,,,0.055101456039546214,10,163,,,,,False
+F-intersection_ratio-S3-E-LODO12,6.5,sensitivity,intersection_ratio,osm_road_density,5.0,,414,2.391249504789817,2.4123873309457218,2.362788677652396,pp per increment,,,0.10262755186656865,6,45,,,,,False
+F-intersection_ratio-S3-E-LODO12,6.5,sensitivity,intersection_ratio,osm_major_road_ratio,0.1,,414,-1.2463827160208774,-1.257400312102843,-1.2534248617291825,pp per increment,,,-0.05349220421282239,7,40,,,,,False

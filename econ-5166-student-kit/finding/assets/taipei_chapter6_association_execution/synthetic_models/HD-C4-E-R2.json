@@ -1,0 +1,60 @@
+{
+  "validation": {
+    "model_id": "HD-C4-E-R2",
+    "kind": "composition",
+    "n": 456,
+    "design_columns": 17,
+    "parameters": 51,
+    "status": "Qualified pass",
+    "checks": {
+      "parameter_dimension": true,
+      "full_design_rank": true,
+      "gradient_FD": true,
+      "Hessian_FD_all_blocks": true,
+      "independent_score": true,
+      "independent_H_all_blocks": true,
+      "AME_Jacobian_FD": true,
+      "covariance_independent": true,
+      "Delta_full_cross_blocks": true,
+      "scale_invariance_no_new_fit": true,
+      "finite_predictions": true,
+      "reliable_stationary_curvature": true,
+      "prediction_range": true,
+      "simplex": true,
+      "AME_sum_zero": true
+    },
+    "gradient_FD_error": 1.1582272196886097e-08,
+    "H_FD_error": 9.249955970768165e-12,
+    "AME_Jac_FD_error": 1.6801837698920963e-12,
+    "diagnostics": {
+      "optimizer_success": false,
+      "score_max_per_weight": 5.194684443807462e-10,
+      "minimum_H_eigen_per_weight": 0.00038566972164374785,
+      "H_condition": 825.3847822511034,
+      "max_abs_parameter": 0.1946460853897928,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Desired error not necessarily achieved due to precision loss.",
+      "iterations": 50
+    },
+    "qualification": "Optimizer flag retained; stationary positive curvature accepted only under frozen Unit61 criteria; artificial arithmetic, not Taipei inference coverage"
+  },
+  "diagnostics": {
+    "optimizer_success": false,
+    "score_max_per_weight": 5.194684443807462e-10,
+    "minimum_H_eigen_per_weight": 0.00038566972164374785,
+    "H_condition": 825.3847822511034,
+    "max_abs_parameter": 0.1946460853897928,
+    "stationary": true,
+    "finite_reliable_point": true,
+    "inference_eligible_curvature": true,
+    "failure_reason": null,
+    "message": "Desired error not necessarily achieved due to precision loss.",
+    "iterations": 50
+  },
+  "objective": 626.899703371748,
+  "array_file": "finding\\assets\\taipei_chapter6_association_execution\\synthetic_models\\HD-C4-E-R2.npz",
+  "array_SHA": "418809a2b163ba368cc5848f56d43b6f28f3e72d6f55c85969effe8748d75bd1"
+}

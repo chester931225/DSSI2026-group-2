@@ -1,0 +1,2172 @@
+Unit 6.5A — PPML Numerical Remediation & Chapter 6 Final Qualification
+1. Research Context
+本研究正式採用：
+
+Research Framework Revision 3.0 — Option F+。
+
+以都市環境與連續事故特徵的直接關聯研究為主，事故型態分群為補充研究。
+
+研究題目：
+
+都市空間異質性與交通事故型態之關聯：以臺北市行政里為例。
+
+Urban Spatial Heterogeneity and Traffic Accident Patterns: A Village-Level Analysis of Taipei City。
+1.1 Fixed Research Scope
+Item	Approved specification
+Geographic scope	臺北市
+Districts	12
+Fixed villages	456
+Research period	2024–2025
+Observed accidents	44,212
+Observed injuries	58,663
+Valid injury accident records	44,211
+Primary spatial assignment	S0
+Pooled association dataset	456 × 829
+Annual association dataset	912 × 829
+Primary hypotheses	6
+Primary comparisons	11
+Primary models	7
+Original core model budget	171
+Topology supplementary budget	4
+New numerical remediation budget	≤48
+Combined real-outcome fit ceiling	223
+Official student-approved progress	79%
+
+1.2 Current Research Status
+Chapter 0–5、Unit 6.1、6.2、6.2A、6.2B 已取得學生最終研究驗收。
+
+Chapter 6 Batch Execution 已完成原授權範圍的估計嘗試、資格審查及技術交付。
+
+歷史成果：
+Scope	Attempted	Qualified	Unqualified
+Unit 6.3 core	32	32	0
+Unit 6.4 core	12	5	7
+Unit 6.5 robustness	127	86	41
+Road topology supplement	3	3	0
+Total real models	174	126	48
+
+Unit 6.3 的32個核心模型及3個道路拓樸補充模型已正式取得學生驗收。
+
+Unit 6.4 及 Unit 6.5 尚未取得最終研究驗收。
+
+目前整體研究狀態為 Yellow。
+
+主要阻礙：
+1. 三個主要 PPML 未達原數值資格門檻。
+2. 有效事故 Offset PPML 未達數值資格。
+3. 部分 PPML 穩健性模型未達數值資格。
+4. 原主要 PPML 受阻，導致27個 covariance 位置及12個 Moran 診斷位置未能執行。
+5. 原11項主要比較全部缺乏正式統計推論資格。
+本單元旨在修復原 PPML 數值最佳化問題，而非改變原統計研究設計。
+
+2. Explicit Student Authorization
+2.1 Final Student Decisions
+本人主動送出本 Prompt，正式確認以下14項研究決策：
+1. 正式接受本次 Chapter 6 批次技術交付及其 Yellow 判定。
+2. 正式驗收 Unit 6.3 的32個核心模型及3個道路拓樸補充模型，研究進度更新為79%。
+3. 保留 EXT-I2、EXT-I3 與 EXT-I2-JU 成果，不新增其他道路拓樸模型。
+4. 保留原四項核心比例關聯及完整 T5 時間輪廓作為候選研究證據。
+5. 暫不正式驗收 Unit 6.4、6.5，亦不核准新 Finding。
+6. 授權 Unit 6.5A，先唯讀診斷原 PPML 數值失敗原因。
+7. 允許驗證 Damped Newton／IRLS 等維持原 PPML 估計目標的數值方法，新增人工擬合最多4次。
+8. 維持原 Score 門檻及所有原研究變數、樣本、權重、Offset、固定效果與假說。
+9. 授權優先修復三個主要 PPML 及有效事故 Offset 模型，通過方法閘門後才有限修復其餘合格失敗 ID。
+10. 設立獨立最多48次數值修復預算，原核心171及拓樸4保持，真實模型合計上限223。
+11. 保護原126個合格模型及全部失敗紀錄，不重擬已合格模型。
+12. 修復成功後只補算原受阻的27個 covariance 及12個 Moran 位置，不增加空間規格。
+13. 維持有條件統計推論政策，若無可靠推論資格，正式 SE、CI、p-value 保持 NA。
+14. 不新增資料、套件、分群或研究假說，修復完成後停止，等待 Chapter 6 最終審查。
+以上為學生本人正式核准。
+
+不代表教師或全體組員已接受 Chapter 6 的所有研究結果。
+2.2 Authorized Activities
+本單元允許：
+- 從 B27 Checkpoint 恢復。
+- 登錄 Unit 6.3 正式學生驗收。
+- 唯讀檢查原174次真實估計及48個未合格模型。
+- 獨立重算既有參數的 objective、score、Hessian。
+- 診斷 BFGS 停止原因。
+- 檢查參數尺度、條件數及有限解資格。
+- 建立版本化 PPML 數值修復 Helper。
+- 執行最多4次新增人工擬合。
+- 從原合法有限 BFGS 端點接續最佳化。
+- 使用不改變估計目標的參數尺度轉換。
+- 執行 Damped Newton 或數學等價的 IRLS。
+- 對具備資格的原未合格 PPML Model ID 各進行最多一次修復擬合。
+- 使用獨立最多48次真實數值修復預算。
+- 補算原受阻 covariance 及 Moran 位置。
+- 更新原負擔效果、共同分母、年度、LODO、資料定義敏感度及研究證據矩陣。
+- 產出 Chapter 6 修訂版最終研究交接。
+2.3 Prohibited Activities
+禁止：
+- 重新執行整個 Chapter 6 Batch。
+- 重新擬合原126個合格模型。
+- 覆寫原174次模型估計及失敗紀錄。
+- 重新使用已耗用的原171次核心預算。
+- 動用尚未使用的拓樸補充預算。
+- 新增未核准的事故 Model ID。
+- 修改原五項核心解釋變數。
+- 修改 REG-S3。
+- 修改模型樣本、權重、Offset 或固定效果。
+- 放寬原 Score 門檻。
+- 修改原模型資格標準。
+- 將未合格的 BFGS 端點直接改判合格。
+- 以原 S2 模型取代主要 S3 模型。
+- 重新啟用 Negative Binomial NB2。
+- 使用正則化、懲罰估計或新統計目標函數。
+- 刪除零事故、極端值或不利行政里。
+- 修改原資料或安裝套件。
+- 搜尋額外空間頻寬或核函數。
+- 使用一般 iid 推論取代受阻的空間推論。
+- 增加正式研究假說。
+- 自行核准新 Finding。
+- 自動執行 Chapter 7 或 Chapter 9。
+- Git 寫入。
+
+3. Execution Environment and Repository Rules
+Repository：
+
+DSSI2026-group-2
+
+Working package：
+
+econ-5166-student-kit/
+
+Python environment：
+
+.venv/Scripts/python.exe
+
+Jupyter kernel：
+- DSSI Urban Crash。
+- Kernel ID：dssi-urban-crash。
+既有統計方法：
+
+finding/association_methods/
+
+研究成員：
+Role	Owner
+Primary Owner / DA	詹明翰
+DE Collaborator	謝子詮
+PM Reviewer	曾翊涵
+
+共同作者為詹明翰、謝子詮、曾翊涵。
+
+上述為預定研究職責，不冒充個別成員已確認的實際人工工作。
+
+執行前閱讀：
+- AGENTS.md
+- PROJECT.md
+- FINDING-RULES.md
+- README.md
+- stat-analysis skill
+- data-preparation skill
+- maintain-project-context skill
+- 其他實際適用的既有 skills
+- templates/finding/template-stat-analysis.ipynb
+教師正式規範優先於本 Prompt 建議的檔名及 Notebook 版面。
+
+4. Stage 0 — B27 Checkpoint Recovery
+Task 1 — Workspace Preflight
+僅使用唯讀 Git 操作確認：
+- Current branch。
+- Current HEAD。
+- Cached origin/main。
+- Working tree。
+- Staged files。
+- Untracked files。
+- 學生是否已自行提交原 Chapter 6 成果。
+不得重設工作區。
+
+不得因實際 HEAD 與歷史 HEAD 不同，就將學生已完成的合法提交視為錯誤。
+
+不執行 fetch、pull、stage、commit、push、reset、clean 或切換分支。
+Task 2 — Recover Existing Batch Checkpoint
+優先讀取原 Chapter 6 整合成果目錄，例如：
+
+finding/assets/taipei_chapter6_association_execution/
+
+讀取實際存在的：
+- chapter6_batch_checkpoint.json
+- chapter6_batch_execution_protocol.json
+- chapter6_batch_student_authorization.json
+- chapter6_batch_completion_report.md
+- chapter6_batch_model_fit_ledger.csv
+- chapter6_final_student_decision_handoff.json
+- 原最終 acceptance review。
+- 原 final independent audit。
+- 原 delivery manifest。
+- 原受保護檔案 Registry。
+預期上次合法停止位置：
+
+B27 — Final Chapter 6 student handoff
+
+預期研究狀態：
+
+Yellow
+
+實際路徑及狀態以正式 Manifest 為準。
+
+若缺少恢復所需的模型 payload、樣本、參數、Hessian 或 Registry，不得自行猜測或重建另一套模型規格。
+
+保存阻礙並停止受影響工作。
+Task 3 — Historical Artifact Protection
+完整保護：
+- 原所有 raw data。
+- 原 Association Pooled／Annual。
+- 原固定行政里幾何。
+- 原 Dataset A、B、C。
+- 原道路拓樸獨立補充資料層。
+- 原統計方法 Helper。
+- 原174次真實模型擬合成果。
+- 原126個合格模型。
+- 原48個未合格模型及 optimizer endpoints。
+- 原16次人工擬合紀錄。
+- 原36個已執行 covariance。
+- 原32個已執行 Moran 診斷。
+- 原11項主要比較及 Holm Registry。
+- 原 B27 Checkpoint。
+- 所有歷史 Notebook、報告及 Manifest。
+原報告記錄2,546份前序受保護檔案；本次應以最新工作區及 B27 Manifest 建立完整保護範圍，不機械式要求檔案數量仍為2,546。
+Important Historical SHA-256
+Artifact	Expected SHA-256
+Association Pooled	83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17
+Association Annual	8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a
+Unit 6.3 Notebook	410c970878891583037af6b886481a61b6a07714845f38ef60faad1c0974cb57
+Unit 6.4 Notebook	8ed6025a8936dcb314dc1fbb0e888a1f54eb61e03067e52a0552bb8b461cb7c2
+Unit 6.5 Notebook	8926c514458be84d14f90b6b5fd4b3a0262b9bacc869931bea6a772f42b296c4
+
+其餘 SHA 以原正式 Manifest 為準。
+
+不得以本次重新觀測的 SHA 冒充歷史 expected SHA。
+Task 4 — Register Student Approval
+新增版本化檔案：
+- unit63_final_student_review.json
+- chapter6_batch_student_review.json
+- unit65a_student_authorization.json
+- unit65a_numerical_remediation_protocol.json
+正式記錄：
+- Chapter 6 原批次技術成果已接受。
+- 原 Yellow 判定已接受。
+- Unit 6.3 正式學生驗收通過。
+- Unit 6.4、6.5 最終研究驗收 Pending。
+- 正式研究進度79%。
+- 原事故組成及道路拓樸結果保持。
+- Unit 6.5A 已取得有限數值修復授權。
+不得覆寫 B27 的歷史研究狀態。
+
+5. Stage 1 — Read-only Numerical Failure Diagnostics
+本 Stage 不允許任何新的真實事故模型擬合。
+Task 5 — Reconcile the 48 Unqualified Models
+完整讀取原174次真實模型 Fit Ledger。
+
+建立：
+
+unit65a_failure_diagnostic_registry.csv
+
+逐一登錄原48個未合格模型：
+Field	Description
+Original fit ID	原擬合識別碼
+Original model ID	原正式 Model ID
+Unit	原研究單元
+Model family	PPML 或其他
+Outcome	原應變數
+Sample ID SHA	原樣本指紋
+Design SHA	原設計矩陣指紋
+Weight definition	原權重
+Offset definition	原 Offset
+Parameter count	參數數量
+Design rank	設計矩陣秩
+Optimizer status	原停止狀態
+Optimizer message	原停止訊息
+Objective	原端點目標值
+Score qualification	原 Score 資格
+Hessian qualification	原曲率資格
+Finite parameter status	參數有限性
+Failure reason	已確認或可能原因
+Remediation eligibility	是否具有修復資格
+Blocking reason	不具資格原因
+
+歷史失敗分布：
+Source	Historical unqualified
+Unit 6.4	7
+LODO	25
+Annual	4
+Alternative GEO	9
+R20	3
+Total	48
+
+先核對實際全部失敗 Model ID 及模型家族。
+
+不得僅依上表推定所有48個模型皆為相同數值問題。
+Task 6 — Priority PPML Failure Review
+優先診斷以下四個模型：
+Model ID	Research role
+P-N-freeA-S3	事故總量主要模型
+P-J-freeA-S3	受傷負擔主要模型
+P-N-areaTime-S3	事故空間集中主要模型
+P-J-validN-S3	每件有效事故受傷負擔補充模型
+
+歷史主要模型 Score：
+Model	Historical score per weight
+P-N-freeA-S3	7.07867 × 10⁻⁷
+P-J-freeA-S3	3.14752 × 10⁻⁷
+P-N-areaTime-S3	2.10103 × 10⁻⁷
+
+原門檻：
+\[
+\frac{\|s(\hat\beta)\|}{W}
+\leq10^{-7}
+\]
+
+其中 Score norm、總權重及評估參數座標，必須完全沿用原 approved protocol。
+
+不得由本 Prompt 自行指定不同 norm。
+
+對有效事故 Offset 模型，從原實際 Ledger 取得其 Score，不自行推測。
+Task 7 — Reconstruct Original Objective
+對每個未合格模型，從保存的原設計及參數重建：
+\[
+\eta_i=X_i'\beta+o_i
+\]
+
+\[
+\mu_i=\exp(\eta_i)
+\]
+
+\[
+Q(\beta)
+=
+\sum_i w_i
+\left[
+y_i\eta_i-\exp(\eta_i)
+\right]
+\]
+
+Score：
+\[
+s(\beta)
+=
+\sum_iw_iX_i(y_i-\mu_i)
+\]
+
+負 Hessian：
+\[
+H(\beta)
+=
+\sum_iw_i\mu_iX_iX_i'
+\]
+
+原計數模型工作權重為單位權重，實際仍須核對原 Registry。
+
+不得將事故數、受傷數、面積或有效事故分母誤作 estimation weight。
+
+Offset 與 estimation weight 必須分開。
+
+若原實作包含與參數無關的 objective 常數，允許比較數學等價形式，但不得將不同目標函數尺度直接混比。
+Task 8 — Independent Endpoint Audit
+從原 BFGS endpoint 獨立計算：
+- Objective。
+- Score vector。
+- Score norm。
+- Score per total weight。
+- Maximum absolute Score component。
+- Intercept Score。
+- Core X Score components。
+- District FE Score components。
+- Free-area Score component。
+- Hessian eigenvalues。
+- Hessian condition number。
+- Predicted mean range。
+- Total observed count。
+- Total fitted count。
+另保存：
+- 原 optimizer convergence flag。
+- 原 optimizer stopping message。
+- 原迭代次數。
+- 原 function evaluation count。
+- 原 gradient evaluation count。
+如某些 optimizer metadata 未保存，據實標記 unavailable。
+
+不得重跑原 BFGS 以補造歷史 optimizer 訊息。
+Task 9 — Parameter Scale Diagnostics
+檢查：
+- 原 X 欄位尺度。
+- 原模型內部參數尺度。
+- 原已採用的標準化或尺度轉換。
+- Score 在不同座標下的數值。
+- Hessian 在原尺度及內部尺度的條件數。
+- 梯度計算精度。
+- 原最佳化停止條件。
+- 原 objective 數值大小。
+特別注意：
+
+若原程式已使用標準化設計矩陣，不得假定模型失敗必然由未標準化變數造成。
+
+必須先查明實際原因。
+
+允許將原失敗原因分類為：
+Failure class	Meaning
+F1	Numerical stopping before original qualification
+F2	Floating-point precision or objective cancellation
+F3	Poor parameter scaling or Hessian conditioning
+F4	Rank deficiency
+F5	Possible nonexistence of finite solution
+F6	Overflow or nonfinite evaluation
+F7	Data／Offset／weight mismatch
+F8	Other or unresolved
+
+每項分類須有證據。
+
+不能只因 Score 接近門檻，就認定 F1 或 F2 已經證實。
+Task 10 — Newton Direction Readiness
+在原合法有限端點上，允許計算一次唯讀 Newton direction：
+\[
+H(\beta)d=s(\beta)
+\]
+
+不得實際將更新後的參數用作新的模型結果。
+
+保存：
+- Direction 是否有限。
+- Linear system solve residual。
+- Hessian 是否具備原資格。
+- \(s'd\)。
+- 預期局部改善方向。
+- Newton decrement：
+\[
+\lambda^2=s'H^{-1}s
+\]
+
+此階段僅求解診斷方向，不進行迭代、不搜尋步長、不接受新端點。
+
+任何實際更新參數、line search 或接續最佳化，均須在後續授權的擬合 Ledger 內計費。
+
+不得以「唯讀診斷」名義完成未計費的真實模型修復。
+Task 11 — Finite-solution and Separation Diagnostics
+檢查原 PPML 是否可能存在：
+- 完全或準完全 Poisson separation。
+- 某固定效果群組全部為零。
+- 特定設計方向造成有限解不存在。
+- 參數持續發散。
+- Hessian 曲率消失。
+- 有效設計矩陣 rank 不足。
+可使用原環境已有的線性代數及必要的有限線性規劃診斷。
+
+不得安裝新套件。
+
+不得為解決 separation 而刪除觀測、固定效果或變數。
+
+原研究樣本與模型規格必須保持。
+
+若無法合理確認具有可修復的有限解資格，標記 Blocked。
+
+不得以設計矩陣滿秩作為有限 PPML 解存在的充分證明。
+
+6. Stage 2 — Numerical Remediation Method Contract
+Task 12 — Freeze the Remediation Method
+在任何真實事故修復擬合前，建立：
+
+ppml_numerical_remediation_method_registry.json
+
+本次優先使用：
+
+Analytical Damped Newton for the Original PPML Objective。
+
+IRLS 可作為同一 Newton 更新的等價表達及人工驗證方法。
+
+不得將 Damped Newton 與 IRLS 當成兩個可針對同一真實模型反覆搜尋的 optimizer。
+
+在人工測試前凍結：
+- Objective。
+- Score。
+- Hessian。
+- 參數尺度轉換。
+- 初始化規則。
+- 線性系統求解方法。
+- Step-size policy。
+- Maximum iterations。
+- Line-search stopping。
+- 原模型最終資格標準。
+- 失敗政策。
+- Payload serialization。
+- Ledger charging policy。
+不得根據真實模型結果調整上述規則。
+Task 13 — Versioned Helper Implementation
+建議新增：
+
+finding/association_methods/ppml_numerical_remediation.py
+
+實際名稱依 Repository 規範。
+
+原 Unit 6.1 及 Chapter 6 Batch 使用的 Helper 保持原 SHA。
+
+新 Helper 應：
+- 使用原樣本、設計、權重及 Offset。
+- 接收原合法有限 BFGS endpoint。
+- 使用相同 PPML objective。
+- 解析計算 Score 及 Hessian。
+- 支援可逆參數尺度轉換。
+- 支援固定 Damped Newton 步長政策。
+- 保留每次迭代診斷。
+- 回傳原模型資格所需完整 payload。
+- 不在 import 時執行資料讀取或模型擬合。
+不得改寫原通用 Helper，以免影響已驗收的126個模型。
+Task 14 — Parameter Scaling and Invariance
+若需要進行尺度調整，須使用可逆參數轉換。
+
+例如：
+\[
+\beta=T\theta
+\]
+
+則：
+\[
+X^*=XT
+\]
+
+\[
+\eta=X\beta=X^*\theta
+\]
+
+轉換後：
+\[
+s_\theta=T's_\beta
+\]
+
+\[
+H_\theta=T'H_\beta T
+\]
+
+必須核對：
+- Linear predictor invariance。
+- Prediction invariance。
+- Objective invariance。
+- Score transformation。
+- Hessian transformation。
+- Parameter mapping。
+- AME mapping。
+- Free-area coefficient mapping。
+- District FE mapping。
+最終資格判定須回到原 approved contract 指定的 Score 座標及總權重。
+
+不得僅因在新的標準化座標下 Score 較小，就宣稱模型已達原門檻。
+Task 15 — Damped Newton Update
+基本更新：
+\[
+H_t d_t=s_t
+\]
+
+\[
+\beta_{t+1}
+=
+\beta_t+\alpha_t d_t
+\]
+
+其中：
+\[
+0<\alpha_t\leq1
+\]
+
+以合法線性系統求解方法計算 \(d_t\)。
+
+優先使用符合正定曲率資格的 Cholesky 或既有穩定線性代數方法。
+
+不得：
+- 顯式計算不必要的矩陣反矩陣。
+- 使用 pseudo-inverse 掩蓋奇異性。
+- 任意加入 ridge penalty。
+- 將負特徵值強制截為0。
+- 對指數項進行會改變原 objective 的 clipping。
+- 為取得有限結果修改資料。
+若原 Hessian 不具資格，依失敗政策停止。
+Task 16 — Stable Objective Improvement
+原 BFGS endpoint 可能已接近最佳解，直接比較兩個大型 objective 值時，可能受到 floating-point cancellation 影響。
+
+允許實作數學等價的 objective difference。
+
+令：
+\[
+z_i=\alpha_t X_i'd_t
+\]
+
+則：
+\[
+\Delta Q
+=
+\sum_iw_i
+\left[
+y_i z_i-\mu_i\operatorname{expm1}(z_i)
+\right]
+\]
+
+亦可使用：
+\[
+\Delta Q
+=
+\sum_iw_i
+\left[
+(y_i-\mu_i)z_i
+-
+\mu_i
+\left(
+\operatorname{expm1}(z_i)-z_i
+\right)
+\right]
+\]
+
+在數值接近零時，對後項使用經驗證的穩定計算方式。
+
+這只改變數值計算形式，不改變原 PPML objective。
+
+使用固定、事前登錄的單調改善或 Armijo line search 規則。
+
+建議：
+- Initial step：1。
+- Backtracking factor：0.5。
+- Armijo constant：\(10^{-4}\)。
+- Maximum Newton updates：50。
+- Maximum backtracking steps per update：25。
+以上為本次建議數值方法範圍。
+
+若原既有方法 Registry 已有相容且更嚴格的規則，優先沿用並於人工測試前凍結。
+
+不得在真實模型修復失敗後擴大迭代上限或重新搜尋其他步長規格。
+Task 17 — Original Qualification Contract
+最終成功必須滿足原數值資格，包括：
+- 合法資料。
+- 有限參數。
+- 合法預測值。
+- 原 design rank。
+- 原 Score per weight 門檻。
+- 原 Hessian 及曲率資格。
+- 原參數大小限制。
+- 原 separation policy。
+- 原 objective 及其他模型資格。
+其中：
+\[
+ScorePerWeight\leq10^{-7}
+\]
+
+保持不變。
+
+Newton decrement、參數更新量或 objective change 可作補充診斷，但不能取代原 Score 門檻。
+
+不得因 optimizer 回報 success=True 就自動認定模型合格。
+
+亦不得因原 BFGS 的 success=False 就否定已符合原全部數值資格的新修復結果。
+
+所有判定以原契約為準。
+
+7. Stage 3 — Artificial Method Validation
+Task 18 — Serialization Preflight Without Fitting
+鑑於 Chapter 6 Batch 曾因 Helper 回傳格式誤讀而耗用8次人工擬合，本次必須先完成不擬合的封存測試。
+
+使用 mock payload 驗證：
+- Helper function signature。
+- Return type。
+- Parameter array shape。
+- Score vector shape。
+- Hessian shape。
+- Predictions。
+- AME Jacobian。
+- Optimizer metadata。
+- Qualification flags。
+- CSV／JSON／NPZ 或原正式格式。
+- NaN／NA handling。
+- Save／load round-trip。
+- SHA verification。
+- Atomic file replacement 或等價安全寫入。
+- Fit Ledger reservation。
+- Checkpoint recovery。
+若無擬合封存測試未通過，不得消耗人工擬合預算。
+Task 19 — Four Synthetic Remediation Cases
+新增人工擬合上限4次。
+
+優先建立：
+Case	Artificial model	Purpose
+SYN-R01	Free-area PPML，456 × 18	檢查事故計數尺度及自由面積係數
+SYN-R02	Free-area PPML，456 × 18	檢查較高計數尺度及數值條件
+SYN-R03	Area-time Offset PPML，456 × 17	檢查 Offset 及固定係數
+SYN-R04	Valid-accident Offset PPML，456 × 17	檢查不同 Offset 尺度及零計數
+
+使用固定人工亂數種子或確定性資料。
+
+人工案例須具有：
+- 12個人工行政區。
+- 截距。
+- 11個固定效果 dummy。
+- 5個人工核心 X。
+- 合法正面積。
+- 合法 Offset。
+- 有限參數。
+- 適當真實零計數。
+- 已知或可獨立核對的目標函數。
+不得使用真實事故 Outcome 產生人工測試結果。
+
+人工初始端點可使用：
+- 事前固定擾動。
+- 已保存且相容的歷史人工參數。
+- 可解析建置的人工起點。
+不得為每個人工案例額外執行未計費的 BFGS 或第二個 optimizer 以產生 warm start。
+
+若需要新估計以建立人工端點，也計入4次上限。
+Task 20 — Synthetic Independent Verification
+至少核對：
+1. 原 PPML objective 一致性。
+2. Score 解析公式。
+3. Gradient finite-difference。
+4. Hessian 解析公式。
+5. Hessian finite-difference。
+6. Newton direction。
+7. Linear system residual。
+8. Stable objective difference。
+9. Step-size policy。
+10. Parameter scaling invariance。
+11. Original-coordinate Score。
+12. Free-area coefficient。
+13. Area-time Offset。
+14. Valid-accident Offset。
+15. 預測值。
+16. Count effects。
+17. CMR。
+18. AME Jacobian。
+19. Qualification flags。
+20. Payload serialization。
+可使用不擬合的人工拒絕案例驗證：
+- Rank deficiency。
+- Nonfinite parameter。
+- Separation risk。
+- 非法 Offset。
+- 不合法 Hessian。
+- 權重不一致。
+- 無法取得合法更新方向。
+不得將拒絕案例偷偷轉成額外人工擬合。
+Task 21 — Synthetic Qualification Gate
+建立：
+
+unit65a_synthetic_method_validation.json
+
+區分：
+- Pass。
+- Qualified pass。
+- Fail。
+- Blocked。
+只有適用人工驗證及原數值資格均通過的方法，才允許進行相應真實 PPML 修復。
+
+若四次人工預算耗盡仍無法完成必要資格：
+- 保存全部失敗。
+- 停止受影響真實模型。
+- 不增加新的人工預算。
+- 不搜尋其他 optimizer。
+- 提出具體研究阻礙。
+不得因本單元已取得48次真實修復預算，就忽略人工方法資格。
+
+8. Stage 4 — Remediation Budget and Model Registry
+Task 22 — Independent Remediation Ledger
+建立：
+
+unit65a_remediation_fit_ledger.csv
+
+每次修復至少保存：
+Field	Purpose
+Remediation ID	新修復識別碼
+Parent fit ID	原失敗擬合
+Parent model ID	原 Model ID
+Original failure class	原失敗類型
+Original endpoint SHA	原參數指紋
+Sample SHA	樣本一致性
+Design SHA	設計一致性
+Outcome SHA	應變數一致性
+Offset SHA	Offset 一致性
+Weight SHA	權重一致性
+Method ID	修復方法
+Start objective	初始目標值
+Final objective	最終目標值
+Start Score	原 Score
+Final Score	修復 Score
+Iterations	實際迭代
+Backtracking	步長紀錄
+Point qualification	最終點估計資格
+Failure reason	未合格原因
+Charged attempts	預算計費
+Result artifact SHA	成果指紋
+
+每個原未合格 Model ID，最多一次新增修復擬合。
+
+一次固定演算法執行內的 Newton iteration 與 backtracking 不各自視為新的模型擬合，但必須完整記錄。
+
+若停止後重新啟動另一個 optimizer 或從另一個初始值重新估計，屬額外擬合，本次不允許。
+Task 23 — Budget Reconciliation
+正式預算：
+Scope	Historical attempts	New allowance	Ceiling
+Original core	171	0	171
+Topology supplement	3	0	4
+Numerical remediation	0	≤48	48
+Total real models	174	≤48	223
+Historical synthetic	16	0	16
+Remediation synthetic	0	≤4	4
+Total synthetic	16	≤4	20
+
+原174次真實擬合不重新計算。
+
+本次真實擬合最多48次。
+
+實際真實擬合累計最高222次。
+
+不得將原未使用的1次拓樸補充預算挪用於數值修復。
+Task 24 — Freeze Eligible Remediation IDs
+建立：
+
+unit65a_eligible_remediation_registry.csv
+
+每個原未合格模型分類為：
+- Eligible numerical remediation。
+- Blocked by original design。
+- Blocked by data qualification。
+- Blocked by finite-solution concerns。
+- Not covered by validated method。
+- Other unresolved failure。
+只有 PPML 且符合本次方法驗證適用範圍者，才可進行修復。
+
+即使仍有剩餘預算，也不得對未取得資格的模型執行估計。
+
+9. Stage 5 — Priority Four-model Remediation
+Task 25 — Priority Model 1: Accident Count
+Model ID：
+
+P-N-freeA-S3
+
+保持原模型：
+\[
+E[N_i\mid X_i,A_i,d_i]
+=
+\exp
+\left(
+\alpha+X_i'\beta+\gamma\log A_i+\delta_{d(i)}
+\right)
+\]
+
+自由面積係數保持自由估計。
+
+從原有限 BFGS endpoint 接續 Damped Newton。
+
+保存：
+- 原 endpoint。
+- 修復 endpoint。
+- Objective improvement。
+- Score improvement。
+- Free-area coefficient。
+- CMR。
+- AME。
+- Predictions。
+- Hessian。
+- Model qualification。
+不得因修復後自由面積係數改變，就修改面積模型定義。
+Task 26 — Priority Model 2: Injury Burden
+Model ID：
+
+P-J-freeA-S3
+
+保持：
+\[
+E[J_i^{injury}\mid X_i,A_i,d_i]
+=
+\exp
+\left(
+\alpha+X_i'\beta+\gamma\log A_i+\delta_{d(i)}
+\right)
+\]
+
+原受傷 Outcome 為觀測受傷人次，不是獨立受傷人數。
+
+不得因受傷計數尺度較大而改用不同統計權重。
+Task 27 — Priority Model 3: Accident Spatial Concentration
+Model ID：
+
+P-N-areaTime-S3
+
+保持：
+\[
+E[N_i\mid X_i,A_i,d_i]
+=
+tA_i
+\exp
+\left(
+\alpha+X_i'\beta+\delta_{d(i)}
+\right)
+\]
+
+Offset：
+\[
+o_i=\log(tA_i)
+\]
+
+不得自由估計 Offset 係數。
+
+不得以事故密度本身取代 count Outcome。
+Task 28 — Priority Model 4: Injury per Valid Accident
+Model ID：
+
+P-J-validN-S3
+
+保持：
+\[
+E[J_i^{injury}\mid X_i,N_i^{valid},d_i]
+=
+N_i^{valid}
+\exp
+\left(
+\alpha+X_i'\beta+\delta_{d(i)}
+\right)
+\]
+
+Offset：
+\[
+o_i=\log(N_i^{valid})
+\]
+
+原有效事故分母及資格保持。
+
+不得改用全部事故數或人口密度作為 Offset。
+Task 29 — Priority Remediation Gate
+建立：
+
+unit65a_priority_remediation_gate.json
+
+對四個優先模型分別判定：
+Status	Meaning
+Recovered	修復後符合原全部點估計資格
+Still unqualified	已執行合法修復，仍不合格
+Blocked	未具備修復資格
+Systemic method failure	修復方法存在影響其他模型的實質錯誤
+
+若優先模型修復成功，且沒有系統性方法問題，允許執行其餘具有相同方法資格的失敗模型。
+
+若四個優先模型僅部分成功：
+- 分辨失敗是否為個別模型問題。
+- 若可明確隔離失敗原因，可繼續不受影響且具有人工驗證資格的模型。
+- 若不能排除共通方法錯誤，停止受影響的修復方法。
+若三個主要 PPML 均未取得合格修復：
+
+不得機械式使用剩餘修復預算。
+
+保存結果及原因，停止大規模數值修復，等待學生重新決策。
+
+10. Stage 6 — Conditional Remaining PPML Remediation
+本 Stage 僅於 Task 29 通過相應方法閘門後執行。
+Task 30 — Remaining Unit 6.4 Models
+優先處理其餘符合資格的原負擔補充模型。
+
+保留：
+- 原 REG-S1／S2／S3 等核准規格。
+- 原共同分母模型。
+- 原自由面積設計。
+- 原 Offset。
+- 原 Outcome。
+- 原樣本。
+不得新增其他負擔規格。
+
+已合格的5個 Unit 6.4 模型完全重用，不重新擬合。
+Task 31 — LODO Remediation
+原84個 LODO 模型中：
+- 59個合格。
+- 25個未合格。
+只修復後者中符合資格的原 PPML Model ID。
+
+不得重新擬合已合格的59個模型。
+
+原每次排除的行政區保持不變。
+
+原參照行政區選擇政策保持。
+
+修復後若父模型取得數值資格，才重新計算與完整樣本的效果差異。
+Task 32 — Annual Remediation
+原14個年度模型中：
+- 10個合格。
+- 4個未合格。
+只修復未合格且符合資格的原年度 PPML。
+
+保留：
+- 原2024、2025年度資料。
+- 年度 B1。
+- 固定 B2、B3。
+- 零事故行政里。
+- 原年度分母及 Offset。
+不得重新定義年度樣本。
+Task 33 — Alternative GEO Remediation
+原18個替代空間規格模型：
+- 9個比例模型合格。
+- 9個負擔模型未合格。
+只修復原9個未合格負擔模型中具備資格者。
+
+沿用已通過資料資格的 S1、S2、S3。
+
+不得重新進行 GIS 或變更原空間配對。
+Task 34 — R20 Remediation
+原3個 R20 負擔模型均未合格。
+
+只修復原 Model ID。
+
+保留：
+- 排除明示 True 的10件事故。
+- 保留 Unknown 的418件事故。
+- 原 R20 資料與樣本。
+不新增其他事故排除規格。
+Task 35 — No Additional Model Expansion
+不得新增：
+- 新拓樸負擔模型。
+- 拓樸 LODO。
+- 拓樸年度模型。
+- NB2。
+- Spatial Lag／Spatial Error。
+- GWR。
+- Zero-inflated Poisson。
+- Hurdle model。
+- Penalized PPML。
+- 替代因果或預測模型。
+低分母敏感度原8個模型均已合格，不重新擬合。
+
+11. Stage 7 — Versioned Model Result Reconciliation
+Task 36 — Historical versus Remediated Results
+建立：
+
+chapter6_model_result_resolution_registry.csv
+
+原每個 Model ID 保留其全部估計歷史。
+
+分開記錄：
+Status	Meaning
+Original qualified	原估計已合格，保持
+Remediated qualified	原估計不合格，新修復合格
+Remediation failed	原及新估計均未合格
+Original failure unresolved	未執行合法修復
+Blocked	不具修復資格
+
+不得刪除原失敗紀錄。
+
+若某 Model ID 修復成功，允許建立新的 effective result reference，供後續研究分析使用。
+
+但：
+- 原 Fit ID 不變。
+- 原模型結果不覆寫。
+- 新修復 Fit ID 獨立保存。
+- 原 B27 報告保持。
+- 新有效結果須明確指向修復版本。
+Task 37 — Numerical Improvement Audit
+對每個修復模型，回報：
+Diagnostic	Before	After
+Objective	Original endpoint	Remediated endpoint
+Score per weight	Original	Remediated
+Hessian qualification	Original	Remediated
+Parameter norm	Original	Remediated
+Prediction range	Original	Remediated
+Count total discrepancy	Original	Remediated
+Free-area coefficient	Original	Remediated
+Point qualification	False	Actual result
+
+另計算：
+- Score reduction factor。
+- Parameter difference norm。
+- Maximum fitted count difference。
+- Maximum CMR difference。
+- Maximum AME difference。
+- Maximum absolute linear predictor difference。
+原不合格 endpoint 只能作數值診斷對照，不能視為原本具有資格的研究估計。
+
+若修復前後效果量非常接近，可說明原數值端點可能已接近最終合格解。
+
+不得據此改寫原批次的資格判定。
+
+12. Stage 8 — Accident Burden Research Results
+本 Stage 僅使用取得數值資格的模型。
+Task 38 — Recompute Qualified PPML Effects
+對原核准的報告增量：
+Explanatory variable	Increment
+Population density	+10,000人/km²
+Elderly ratio	+10 pp
+Children ratio	+5 pp
+Road density	+5 km/km²
+Major road ratio	+10 pp
+
+計算：
+\[
+CMR_k=\exp(\beta_k\Delta x_k)
+\]
+
+及：
+\[
+100(CMR_k-1)\%
+\]
+
+另依原 marginal effect contract 計算絕對效果量。
+
+對 count conditional mean：
+\[
+\frac{\partial\mu_i}{\partial x_{ik}}
+=
+\mu_i\beta_k
+\]
+
+\[
+AME_k
+=
+\frac{1}{n}
+\sum_i\mu_i\beta_k
+\]
+
+實際報告尺度依各 Outcome 的 estimand contract。
+
+不得將事故總數 AME、每平方公里事故集中 AME及每件事故受傷負擔 AME 混為相同單位。
+Task 39 — H6-5: Roads and Accident Burden
+若主要模型成功修復，重新整理：
+Contrast	Outcome	Explanatory variable
+PC07	事故總數	道路密度
+PC08	事故總數	主要道路比例
+PC09	受傷總人次	道路密度
+PC10	受傷總人次	主要道路比例
+
+至少提供：
+- Actual N。
+- Coefficient。
+- Reporting increment。
+- CMR。
+- Conditional mean percentage difference。
+- Absolute effect。
+- Point qualification。
+- LODO。
+- Annual。
+- GEO。
+- R20。
+- Inference qualification。
+不要求效果方向符合原 Unit 6.2 探索性結果。
+
+不得將觀測事故總數的條件關聯稱為駕駛個人事故風險。
+Task 40 — H6-6: Population and Accident Spatial Concentration
+若 P-N-areaTime-S3 修復成功，重新整理 PC11。
+
+重點比較：
+- Unit 6.2 人口密度與事故空間密度的原探索相關。
+- Unit 6.4／6.5A 的條件平均結果。
+- 是否存在方向改變。
+- 自由面積模型與 Offset 模型的差異。
+- 共同面積分母。
+- 人口密度與道路環境的條件關聯。
+原最佳化端點曾顯示人口密度 CMR 接近1且略低於1，但尚未合格。
+
+不得以該歷史端點預設修復後研究結論。
+
+若修復後方向與原探索性正相關相反，完整保留結果，不視為必然錯誤。
+Task 41 — Free-area and Offset Interpretation
+重新評估：
+\[
+\gamma\log A_i
+\]
+
+的自由面積係數。
+
+與固定面積 Offset 相比較。
+
+明確區分：
+- 事故總量條件平均。
+- 事故空間集中條件平均。
+- 受傷總量。
+- 每件有效事故受傷負擔。
+自由面積係數若不等於1，僅能描述模型點估計。
+
+未具備正式推論資格時，不得宣稱已拒絕：
+\[
+H_0:\gamma=1
+\]
+
+本次不新增自由面積正式假說檢定家族。
+
+13. Stage 9 — Recover Previously Blocked Spatial Diagnostics
+Task 42 — Covariance Registry Reconciliation
+原63個 covariance 位置：
+Original status	Count
+Actually evaluated	36
+Numerically qualified	32
+Evaluated but rank deficient	4
+Blocked by primary PPML	27
+Total positions	63
+
+本次只允許補算原受阻27個位置。
+
+已執行36個 covariance 全部保持，包括4個秩不足的 district-cluster 矩陣。
+
+不得以數值修復為理由重新計算已合格比例模型及完整 T5 的 covariance。
+
+建立：
+
+unit65a_covariance_recovery_registry.csv
+
+核對每個位置：
+- Original covariance ID。
+- Parent model ID。
+- Original blocked reason。
+- Recovered parent fit ID。
+- Kernel。
+- Bandwidth。
+- Original covariance specification。
+- Actual evaluation status。
+- Numerical qualification。
+- Substantive inference qualification。
+Task 43 — Recover PPML Spatial HAC
+針對已合格修復的三個主要 PPML，依原 Registry 補算：
+Covariance family	Maximum newly evaluated
+Wendland × 500／1000／2000m	9
+Bartlett × 500／1000／2000m	9
+HC0／HC1	6
+District cluster	3
+Total	27
+
+若某主要 PPML 修復失敗，其9個 covariance 位置保持 Blocked。
+
+沿用原 Spatial HAC：
+\[
+\widehat V
+=
+H^{-1}
+\left[
+\sum_i\sum_jK_{ij}s_is_j'
+\right]
+H^{-T}
+\]
+
+使用修復合格參數重新取得其相容 Score 及 Hessian。
+
+不得混用原不合格 endpoint 的 Score 與新修復參數。
+
+不可將不同參數座標的 Hessian、Score、Covariance 或 AME Jacobian 直接混合。
+Task 44 — Covariance Qualification
+沿用原矩陣資格。
+
+檢查：
+- Finite values。
+- Symmetry。
+- Positive semidefiniteness。
+- Eigenvalues。
+- Rank。
+- Condition number。
+- Diagonal variance。
+- Restriction covariance。
+- Delta method。
+保留 Bartlett 可能不具 PSD 的限制。
+
+保留12區 cluster covariance 的秩不足及小群組推論問題。
+
+不得使用 pseudo-inverse 或 eigenvalue clipping 使原不合格 covariance 人為通過。
+
+本次新增 covariance 實際運算最多27次。
+
+累計實際 covariance 評估最多63次。
+Task 45 — Recover Blocked Moran Diagnostics
+原44個 Moran 位置中：
+- 32個已取得描述性結果。
+- 12個因三個主要 PPML 父模型受阻。
+本次只補算這12個位置。
+
+沿用：
+- Queen。
+- Queen-like。
+- KNN4。
+- KNN8。
+每個已成功修復的主要 PPML 最多補算4個原核准殘差診斷。
+
+保持原殘差定義、樣本、地理權重及孤立點政策。
+
+不得新增空間權重。
+
+不得執行 iid permutation p-value。
+
+不得重新計算原32個已完成 Moran 位置。
+
+14. Stage 10 — Substantive Statistical Inference Qualification
+Task 46 — Separate Numerical and Inferential Success
+修復 PPML 只可能解決：
+
+Numerical point-estimation qualification。
+
+並不自動解決：
+
+Substantive statistical inference qualification。
+
+原研究仍具有：
+- 單一固定城市。
+- 456個固定行政里。
+- 有限空間鄰域支持。
+- 未確認適當的 increasing-domain 或其他模型式漸近依據。
+- 未確認空間相依範圍。
+- 12區 cluster rank 問題。
+- 未建立獨立交通暴露資料。
+不得因主要 PPML 已收斂，就自動產出正式 SE、CI 或 p-value。
+Task 47 — Preserve Outcome-blind Spatial Specification
+主要候選仍為：
+
+Wendland 1,000m。
+
+其他：
+- Wendland 500／2,000m。
+- Bartlett 500／1,000／2,000m。
+- HC0／HC1。
+- 原12區 cluster。
+僅保留原角色。
+
+不得：
+- 根據效果量改變核函數。
+- 根據 p-value 改變頻寬。
+- 因 covariance 數值合法便宣稱推論可靠。
+- 以 HC0／HC1 取代受阻的正式 Spatial HAC。
+- 新增 bootstrap、wild cluster bootstrap 或其他未核准方法。
+本單元不新增空間推論方法研究。
+Task 48 — Original Eleven-primary-comparison Qualification
+原 PC01–PC11 保持。
+Contrast	Model
+PC01	追撞比例
+PC02	路口比例
+PC03	路口比例
+PC04	人車碰撞代理比例
+PC05	T5 高齡完整組成
+PC06	T5 幼年完整組成
+PC07	事故總數
+PC08	事故總數
+PC09	受傷總人次
+PC10	受傷總人次
+PC11	事故空間集中
+
+PC05、PC06 各維持 df＝4。
+
+原 Unit 6.3 的四個主要合格模型及原六項比較的歷史推論資格保持。
+
+不得因 PPML 修復成功，就重新分類與其無關的比例模型推論資格。
+
+若原實質推論阻礙仍未解決，正式：
+- Wald。
+- SE。
+- CI。
+- Raw p-value。
+- Holm-adjusted p-value。
+繼續保留 NA。
+Holm Policy
+原家族仍固定11項。
+
+不得縮減至已修復模型。
+
+若依法缺乏正式 p-value，維持原內部 placeholder 政策。
+
+Placeholder 1 不代表真實 p-value＝1。
+
+不得將 NA 解讀為沒有關聯或無法拒絕虛無假說的實際檢定結果。
+
+15. Stage 11 — Update Robustness Evidence
+Task 49 — LODO Updated Evidence
+重新整理原84個 LODO Model ID。
+
+使用：
+- 原已合格結果。
+- 新修復合格結果。
+- 仍不合格結果。
+不重新擬合任何已合格模型。
+
+對各主要模型及比較回報：
+- Full-sample effect。
+- Qualified LODO count。
+- Remaining unqualified count。
+- Minimum。
+- Maximum。
+- Median。
+- Direction-preserved count。
+- Maximum absolute deviation。
+- Largest influence district。
+若主要父模型仍未取得數值資格，不計算相對主要效果的正式差異。
+
+LODO 範圍不是信賴區間。
+Task 50 — Annual Updated Evidence
+重新整理14個年度 Model ID。
+
+比較：
+- Pooled。
+- 2024。
+- 2025。
+保留原估計目標與樣本差異。
+
+不得將兩年度點估計方向一致稱為獨立外部驗證。
+
+不得將點估計差異解讀為統計顯著年度效果變化。
+Task 51 — Alternative GEO and R20
+更新：
+- 原 S0–S3。
+- 原 R20。
+- 合格及不合格 Model ID。
+- 主要模型比較資格。
+- CMR。
+- AME。
+- Direction。
+- Measurement limitations。
+若修復後效果方向與原主要模型不一致，保留為反證或研究敏感度。
+
+不得刪除不利規格。
+Task 52 — Updated Robustness Matrix
+建立：
+
+chapter6_robustness_evidence_matrix_v2.csv
+
+對原11項主要比較整合：
+- 原 Unit 6.2 correlation。
+- 原主要模型。
+- 修復後有效主要模型。
+- 原估計及修復資格。
+- LODO。
+- Annual。
+- Low N。
+- GEO。
+- R20。
+- Weighting sensitivity。
+- Spatial covariance qualification。
+- Substantive inference qualification。
+- Final descriptive evidence。
+其中不適用的分析保留 Not applicable。
+
+不得強迫每項比較都具有所有穩健性證據。
+
+16. Stage 12 — Chapter 6 Research Evidence Reassessment
+Task 53 — Protect Accepted Unit 6.3 Findings
+保留以下原已驗收點估計：
+Core association	Historical AME
+道路密度＋5 km/km² → 路口比例	+2.53730 pp
+主要道路比例＋10 pp → 路口比例	−1.57695 pp
+主要道路比例＋10 pp → 追撞比例	+0.741462 pp
+人口密度＋10,000人/km² → 人車代理比例	+0.966043 pp
+
+原 T5、C4 及道路拓樸補充結果保持。
+
+特別保護：
+- EXT-I2。
+- EXT-I3。
+- EXT-I2-JU。
+- 原模型樣本。
+- 原 AME。
+- 原係數。
+- 原預測。
+- 原數值資格。
+不得因本次 PPML 修復重新執行或修改以上模型。
+Task 54 — Reassess E62-A to E62-D
+E62-A — Road Environment and Accident Composition
+保留：
+- 原四項核心比例關聯中的道路環境結果。
+- 原 LODO 及年度方向一致性。
+- 道路拓樸 EXT-I2 與 EXT-I2-JU。
+限制：
+- 非因果。
+- 無正式統計推論。
+- 不同模型規格的條件關聯差異不代表因果中介。
+E62-B — Population, Accident Concentration and Scale
+依 PPML 修復結果重新評估：
+- 人口密度與人車碰撞代理比例。
+- 人口密度與事故總量。
+- 人口密度與事故空間集中。
+- 自由面積與 Offset。
+- 原探索性相關和條件關聯是否有差異。
+不得預設人口密度與事故集中必然正向。
+E62-C — Age Structure and Complete Time Composition
+保留：
+- 完整 T5 五時段。
+- 高齡與日間／晨間的主要輪廓。
+- 深夜及晚尖峰敏感度。
+- 幼年人口比例完整效果。
+不將單一時段結果提升為獨立正式假說。
+E62-D — Road Environment and Accident Burden
+依新合格 PPML 評估：
+- 道路密度與事故總數。
+- 主要道路比例與事故總數。
+- 道路密度與受傷總人次。
+- 主要道路比例與受傷總人次。
+- LODO。
+- Annual。
+- GEO。
+- R20。
+若修復成功，允許提出有界條件描述的修訂候選。
+
+若仍然受阻，保留原 E62-D 不完整狀態。
+
+全部候選仍不得正式編號為 Finding 08 或後續 Finding。
+
+17. Formal Deliverables
+Task 55 — New Formal Research Notebook
+建議新增：
+
+finding/taipei_ppml_numerical_remediation_final_qualification.ipynb
+
+不覆寫原 Unit 6.3、6.4、6.5 Notebook。
+
+本 Notebook 為前序研究的數值修復續篇。
+
+建議章節：
+1. Research Background。
+2. Student Authorization。
+3. B27 Checkpoint Recovery。
+4. Historical Model Qualification。
+5. Forty-eight Failed-model Registry。
+6. Original PPML Objective。
+7. Numerical Failure Diagnostics。
+8. Parameter Scale and Hessian Diagnostics。
+9. Finite-solution Qualification。
+10. Damped Newton／IRLS Method。
+11. Stable Objective Evaluation。
+12. Artificial Method Validation。
+13. Priority Four-model Remediation。
+14. Remaining Eligible Remediation。
+15. Numerical Before／After Comparison。
+16. Recovered Primary PPML Effects。
+17. Updated LODO。
+18. Updated Annual Models。
+19. Updated GEO and R20。
+20. Recovered Spatial Covariance。
+21. Recovered Residual Moran。
+22. Inference Qualification。
+23. Original Eleven-primary-comparison Matrix。
+24. Updated Candidate Research Evidence。
+25. Independent Verification。
+26. Research Limitations。
+27. Final Student Decision Handoff。
+沿用教師 Notebook 範本。
+
+含原 Background、Packages、原資料前十筆、使用變數摘要及：
+
+The actual analysis starts below
+
+Notebook 保存實際研究成果，不只是程式碼。
+Task 56 — Asset Directory
+建議建立：
+
+finding/assets/taipei_ppml_numerical_remediation_final_qualification/
+Governance and Protection
+File	Purpose
+unit63_final_student_review.json	Unit 6.3 正式驗收
+chapter6_batch_student_review.json	原批次驗收
+unit65a_student_authorization.json	本次授權
+unit65a_numerical_remediation_protocol.json	修復契約
+protected_artifact_registry.json	歷史保護
+
+Failure Diagnostics and Method
+File	Purpose
+unit65a_failure_diagnostic_registry.csv	原48個失敗
+ppml_endpoint_independent_audit.csv	原端點核對
+ppml_parameter_scaling_diagnostics.csv	尺度
+ppml_hessian_diagnostics.csv	Hessian
+ppml_finite_solution_diagnostics.json	有限解資格
+ppml_numerical_remediation_method_registry.json	固定修復方法
+unit65a_serialization_preflight.json	無擬合封存測試
+unit65a_synthetic_method_validation.json	人工測試
+unit65a_eligible_remediation_registry.csv	合格修復範圍
+
+Model Remediation
+File	Purpose
+unit65a_remediation_fit_ledger.csv	新擬合預算
+unit65a_priority_remediation_gate.json	優先四模型
+ppml_remediation_iteration_trace.csv	迭代過程
+ppml_remediation_before_after.csv	修復前後
+ppml_remediation_coefficients.csv	新參數
+ppml_remediation_effects.csv	CMR／AME
+ppml_remediation_failure_registry.csv	仍未合格
+chapter6_model_result_resolution_registry.csv	新有效結果映射
+
+Spatial and Robustness Recovery
+File	Purpose
+unit65a_covariance_recovery_registry.csv	原27個受阻位置
+unit65a_recovered_covariance_diagnostics.csv	新矩陣資格
+unit65a_recovered_moran_results.csv	原12個受阻位置
+lodo_effect_summary_v2.csv	修訂 LODO
+annual_effect_comparison_v2.csv	修訂年度
+alternative_spatial_spec_results_v2.csv	修訂 GEO
+r20_sensitivity_results_v2.csv	修訂 R20
+primary_hypothesis_results_v2.csv	原11項比較
+chapter6_robustness_evidence_matrix_v2.csv	完整穩健性
+chapter6_candidate_findings_v2.json	候選研究發現
+
+Final Delivery
+File	Purpose
+unit65a_independent_verification.json	獨立驗證
+unit65a_negative_authorization_tests.json	負向授權測試
+unit65a_acceptance_review.json	技術驗收
+unit65a_checkpoint.json	恢復點
+unit65a_completion_report.md	本單元報告
+chapter6_batch_completion_report_v2.md	修訂整合報告
+chapter6_three_minute_research_summary_v2.md	三分鐘摘要
+chapter6_final_student_decision_handoff_v2.json	最終研究交接
+delivery_manifest.json	新交付清冊
+
+實際檔名依 Repository 規範調整。
+
+不得為追求檔案數量而產出內容重複的無效成果。
+
+18. Required Visualizations
+至少包含以下研究圖表。
+No.	Visualization	Purpose
+1	原48個失敗模型分類	確認失敗原因
+2	原 PPML Score 與資格門檻	歷史數值問題
+3	人工 Newton 收斂過程	方法驗證
+4	優先4個模型修復迭代	Score 改善
+5	全部合法修復前後 Score	數值資格
+6	原失敗及修復資格矩陣	成功與反證
+7	三項主要負擔模型效果	研究解讀
+8	自由面積係數及 Offset	尺度差異
+9	主要 PPML observed versus fitted	平均結構診斷
+10	PPML 殘差地圖	空間描述
+11	原及修訂 LODO 範圍	地理穩健性
+12	Pooled／2024／2025 比較	年度穩健性
+13	S0–S3 效果比較	資料定義
+14	R20 效果比較	事故納入敏感度
+15	Covariance recovery status	數值及推論資格
+16	原11項主要比較完整證據	Chapter 6 整合
+
+若部分模型仍未成功，圖中清楚標記未合格。
+
+原不合格端點不得與正式合格研究效果混用。
+
+只有合格點估計才可納入主要效果圖。
+
+若未取得正式 CI，保留點估計及適當限制，不繪製虛構誤差棒。
+
+19. Independent Verification
+Task 57 — Independent Numerical Verification
+使用獨立公式、替代數值計算或原保存參數進行核對。
+
+至少包含：
+1. B27 Checkpoint。
+2. 原正式輸入 SHA。
+3. 原126個合格模型完全不變。
+4. 原48個失敗紀錄完整。
+5. 原16次人工擬合紀錄完整。
+6. 原模型預算171＋4。
+7. 新48次修復上限。
+8. 每個失敗 Model ID 最多一次修復。
+9. 原樣本保持。
+10. 原設計矩陣保持。
+11. 原應變數保持。
+12. 原 Offset 保持。
+13. 原權重保持。
+14. 原固定效果保持。
+15. 原 objective 保持。
+16. Original-coordinate Score。
+17. Hessian。
+18. Newton direction。
+19. Step-size policy。
+20. Stable objective difference。
+21. Parameter scaling invariance。
+22. 最終原數值資格。
+23. 有限解及 separation policy。
+24. CMR。
+25. AME。
+26. Predictions。
+27. Score payload。
+28. Hessian payload。
+29. Effect Jacobian。
+30. 原27個 covariance recovery positions。
+31. 原12個 Moran recovery positions。
+32. Covariance PSD／rank。
+33. Delta method。
+34. LODO。
+35. Annual。
+36. GEO。
+37. R20。
+38. 原11項主要限制。
+39. Holm 固定家族。
+40. 不可靠推論保留 NA。
+41. 原研究進度。
+42. 未正式核准新 Finding。
+43. 未提前執行 Chapter 7。
+44. Git 寫入為零。
+不得僅重複呼叫新生產 Helper 作為獨立驗證。
+
+不得為獨立驗證重新擬合合格模型。
+Task 58 — Negative Authorization Tests
+測試執行閘門能否拒絕：
+- 缺少本次學生授權。
+- 未恢復合法 B27 Checkpoint。
+- 修改原 Association Dataset。
+- 覆寫原統計 Helper。
+- 重擬原126個合格模型。
+- 使用未核准 Model ID。
+- 同一失敗模型修復超過一次。
+- 超過48次修復預算。
+- 超過4次新增人工擬合。
+- 動用原拓樸剩餘預算。
+- 修改原 Score 門檻。
+- 改變原 Score 評估座標以取得資格。
+- 改變原權重。
+- 改變原 Offset。
+- 修改固定效果。
+- 使用 ridge 或其他新統計估計目標。
+- 刪除 separation observations。
+- 人工驗證失敗後仍進行真實修復。
+- 新增空間頻寬。
+- 重做原36個 covariance。
+- 重做原32個 Moran。
+- 缺乏推論資格仍報正式 p-value。
+- 自行核准 Finding。
+- 自動執行 Chapter 7。
+- Git 寫入。
+負向測試不得真的執行被禁止的操作。
+
+20. Failure Policy
+Task 59 — Green Status
+符合：
+- 原輸入完整。
+- 原研究契約一致。
+- 人工方法合格。
+- 原模型適用。
+- 修復成功。
+- 預算內。
+- 無未解決系統性錯誤。
+繼續下一個合法 Model ID 或後續研究診斷。
+Task 60 — Yellow Status
+包括：
+- 個別 PPML 仍無法通過原門檻。
+- 個別 Hessian 不合法。
+- 有限解資格不足。
+- 部分穩健性模型受阻。
+- 部分 covariance 不合法。
+- 實質統計推論仍不足。
+處理：
+1. 保存失敗。
+2. 不放寬門檻。
+3. 不重複修復同一 Model ID。
+4. 不搜尋替代方法。
+5. 若可明確隔離問題，繼續其他已取得方法資格的研究。
+6. 不以其他合格模型冒充失敗主要模型。
+Task 61 — Red Status
+包括：
+- 原資料指紋不符。
+- 原模型 payload 或樣本無法可靠恢復。
+- Score／Hessian 實作存在系統性錯誤。
+- 參數轉換改變統計目標。
+- 修復演算法存在實質人工驗證失敗。
+- 必須修改原資料、樣本、權重或研究設計。
+- 必須增加未核准預算。
+- 發現重大研究契約矛盾。
+處理：
+- 保存證據。
+- 停止所有受影響工作。
+- 若無法安全分離，停止整個 Unit 6.5A。
+- 提交人工研究決策。
+不得為完成率而降低研究資格。
+
+21. Checkpoint Recovery
+Task 62 — Unit 6.5A Checkpoint
+從原 B27 接續，建立獨立修復 Checkpoint。
+
+建議：
+Checkpoint	Stage
+R00	B27 recovered
+R01	Historical protection
+R02	Unit 6.3 student approval registered
+R03	Original failure registry
+R04	Independent endpoint diagnostics
+R05	Finite-solution readiness
+R06	Remediation method frozen
+R07	Serialization preflight
+R08	Artificial method validation
+R09	Eligible remediation IDs frozen
+R10	Priority four models
+R11	Priority remediation gate
+R12	Remaining Unit 6.4
+R13	LODO remediation
+R14	Annual remediation
+R15	GEO remediation
+R16	R20 remediation
+R17	Effective result reconciliation
+R18	Recovered PPML effects
+R19	Covariance recovery
+R20	Residual Moran recovery
+R21	Inference qualification
+R22	Robustness reassessment
+R23	Integrated Chapter 6 evidence
+R24	Independent final audit
+R25	Final student handoff
+
+每個 Checkpoint 保存：
+- 已完成工作。
+- 原174次擬合摘要。
+- 原126個合格模型指紋。
+- 新修復擬合 Ledger。
+- 人工測試剩餘預算。
+- 真實修復剩餘預算。
+- Covariance recovery 剩餘位置。
+- Moran recovery 剩餘位置。
+- 成功修復 Model ID。
+- 仍不合格 Model ID。
+- 已完成成果 SHA。
+- 阻礙。
+- 下一個合法工作。
+Task 63 — Auto Resume
+沿用原 Codex Auto Resume 機制。
+
+額度中斷後：
+- 恢復最新合法 Checkpoint。
+- 核對已保存結果。
+- 不重複人工測試。
+- 不重複已完成擬合。
+- 不重置預算。
+- 不重做 B27 已完成工作。
+對長時間擬合，應保存完整迭代及中斷狀態。
+
+若能精確恢復同一已計費的擬合程序，可依原方法契約續行。
+
+若無法精確恢復，須保留該次已發生的估計嘗試及失敗／中斷狀態，不得假定重新開始仍屬同一次擬合。
+
+同一 Model ID 不得藉由 Auto Resume 取得第二次修復額度。
+
+22. Acceptance Criteria
+至少建立下列50項資格矩陣。
+#	Acceptance criterion
+1	B27 Checkpoint 正確恢復
+2	原資料完整保護
+3	原126個合格模型保持
+4	原48個失敗模型保持
+5	原16次人工擬合紀錄保持
+6	Unit 6.3 正式驗收登錄
+7	正式研究進度79%
+8	原失敗 Model ID 完整核對
+9	原 optimizer 訊息
+10	原 objective 獨立重算
+11	原 Score 獨立重算
+12	原 Hessian 獨立重算
+13	參數尺度診斷
+14	有限解及 separation 診斷
+15	原方法 Helper 保持
+16	新方法版本化
+17	原 PPML 估計目標保持
+18	原 Score 門檻保持
+19	無擬合封存測試
+20	新人工測試不超過4次
+21	人工方法資格
+22	原參數尺度映射
+23	Stable objective evaluation
+24	優先事故總量修復
+25	優先受傷負擔修復
+26	優先事故集中修復
+27	有效事故 Offset 修復
+28	優先修復方法閘門
+29	其餘修復範圍合法
+30	真實修復不超過48次
+31	每個失敗模型最多一次修復
+32	原樣本及設計保持
+33	原權重及 Offset 保持
+34	合格負擔效果量
+35	自由面積及共同分母
+36	LODO 修訂證據
+37	年度修訂證據
+38	GEO 修訂證據
+39	R20 修訂證據
+40	原受阻 covariance recovery
+41	原受阻 Moran recovery
+42	Covariance 資格
+43	原11項主要比較保持
+44	Holm 固定11項
+45	實質推論資格
+46	不可靠推論保留 NA
+47	獨立數值驗證
+48	Notebook 乾淨 kernel 執行
+49	Final report／Manifest／Checkpoint
+50	未核准 Finding、未進入 Chapter 7、Git 零寫入
+
+各項據實標記：
+- Pass。
+- Qualified pass。
+- Fail。
+- Blocked。
+- Not applicable。
+技術交付成功不代表每個模型修復成功。
+
+不得為追求50項全部通過而變更研究資格。
+
+23. Completion Report
+使用繁體中文產出完整成果報告。
+
+本次報告最重要的研究問題是：
+
+原 PPML 未取得數值資格，究竟是可修復的最佳化停止問題，還是原模型存在更根本的估計限制？修復後，事故負擔及事故空間集中研究能否取得可靠點估計？
+A. Executive Summary
+直接回答：
+1. 原48個未合格模型的實際失敗原因為何？
+2. 是否確認為 BFGS 數值停止問題？
+3. 是否涉及尺度、精度、曲率或有限解問題？
+4. Damped Newton／IRLS 是否通過人工驗證？
+5. 新增人工擬合實際使用幾次？
+6. 優先四個 PPML 各自是否修復成功？
+7. 原48個失敗模型中，有幾個具備修復資格？
+8. 實際修復幾個？
+9. 成功修復幾個？
+10. 最終原174個 Model ID 中，有幾個具有合格有效估計？
+11. 道路密度與事故總量的條件關聯為何？
+12. 主要道路比例與受傷負擔的條件關聯為何？
+13. 人口密度與事故空間集中的條件關聯為何？
+14. 自由面積係數及 Offset 模型有何差異？
+15. 地理及年度穩健性是否改善？
+16. 原27個受阻 covariance 有幾個實際補算及合法？
+17. 原12個受阻 Moran 有幾個實際完成？
+18. 正式11項統計比較的推論資格是否改變？
+19. 是否建議驗收 Unit 6.4 與6.5？
+20. 是否建議結束 Chapter 6 並進入 Chapter 7？
+不強制產出支持原假說的結果。
+
+若主要模型仍然受阻，須將受阻視為正式研究限制。
+B. Required Numerical Summary Tables
+Table 1 — Historical and Remediation Budget
+Scope	Historical attempts	New attempts	Total attempts	Ceiling
+
+Table 2 — Original Failure Classification
+Failure class	Model count	Confirmed cause	Eligible for remediation
+
+Table 3 — Synthetic Method Validation
+Case	Initial Score	Final Score	Iterations	Qualification
+
+Table 4 — Priority Four-model Remediation
+Model	Original Score	Remediated Score	Reduction factor	Qualification
+
+Table 5 — All Remediation Results
+Model ID	Failure class	Attempted	Original Score	Final Score	Effective result status
+
+須完整涵蓋原48個未合格模型。
+Table 6 — Model Qualification Reconciliation
+Unit	Original unique models	Originally qualified	Recovered	Remaining unqualified	Final qualified
+
+模型唯一數量與擬合嘗試數量必須分開。
+
+若成功修復 \(r\) 個原失敗 Model ID：
+\[
+N_{\text{qualified unique}}=126+r
+\]
+
+\[
+N_{\text{remaining unqualified}}=48-r
+\]
+
+不得將原失敗及新修復同一 Model ID 當成兩個獨立研究模型。
+Table 7 — Primary PPML Results
+Outcome	X	Increment	Qualified CMR	Percentage difference	Absolute AME
+
+未合格模型的研究效果保留 NA。
+Table 8 — Area and Offset Effects
+Model	Free-area coefficient	Offset	Point qualification	Interpretation
+
+Table 9 — Revised LODO
+Model／Contrast	Full sample	Qualified drops	Minimum	Maximum	Direction preserved
+
+Table 10 — Revised Annual Effects
+Model／Contrast	Pooled	2024	2025	Qualification
+
+Table 11 — Revised GEO and R20
+Model	S0	S1	S2	S3	R20	Qualification
+
+Table 12 — Spatial Covariance Recovery
+Parent model	Original blocked positions	Newly evaluated	Numerically qualified	Inference qualified
+
+Table 13 — Moran Recovery
+Parent model	Original blocked positions	Newly evaluated	Moran's I	Limitation
+
+Table 14 — Final Eleven-primary-comparison Matrix
+PC	Hypothesis	Outcome	X	Effect	Point qualification	Raw p	Holm p	Evidence
+
+完整11項，不刪除 NA。
+Table 15 — Candidate Research Findings
+Candidate	Original assessment	Updated evidence	Remaining limitation	Recommendation
+
+Table 16 — Final Research Status
+Item	Actual result
+Unit 6.3 student approval	True
+Unit 6.4 final student approval	Pending
+Unit 6.5 final student approval	Pending
+Historical qualified models protected	126
+Additional synthetic attempts	Actual
+Additional remediation attempts	Actual
+Final qualified unique models	Actual
+Primary PPML recovered	Actual
+Covariance positions recovered	Actual
+Moran positions recovered	Actual
+Formal primary inference qualified	Actual
+New substantive model specifications	0
+New data sources	0
+NB2	Deferred
+New findings formally approved	0
+Official research progress	79%
+Chapter 7 authorized	False
+Git writes	0
+
+C. Three-minute Research Summary
+建立修訂版：
+
+chapter6_three_minute_research_summary_v2.md
+
+內容包括：
+- 研究目的與資料。
+- 原合格事故組成研究。
+- 道路拓樸新增資訊。
+- 修復後實際事故負擔結果。
+- 最值得注意的3–5項研究發現候選。
+- 年度及地理穩健性。
+- 正式統計推論限制。
+- 尚未解決的數值問題。
+- 下一步研究安排。
+需包含實際效果量。
+
+不能只報告完成多少模型、多少測試或多少 Notebook。
+
+24. Notebook and Reproducibility
+本單元 Notebook 必須完成乾淨 kernel 驗證。
+
+優先使用保存的合格結果進行 saved-output review。
+
+不得因 Notebook 驗收再次消耗人工或真實修復擬合預算。
+
+區分：
+Mode	Meaning
+Saved-output review	讀取保存成果並重現研究表格與圖形
+Analysis reproduction	依固定資料及方法重新執行
+Full Mode B	原始資料至最終成果的完整重現
+
+本次實際完成哪一種模式，據實登錄。
+
+Full Mode B 及跨機器重現若仍未驗證，保留原限制。
+
+25. Research Progress and PROJECT.md Update
+依 maintain-project-context skill 最小必要更新 PROJECT.md。
+
+記錄：
+- Unit 6.3 正式學生驗收。
+- 正式研究進度79%。
+- 原 Chapter 6 Batch Yellow 判定。
+- 原174次模型擬合。
+- 原126個合格模型。
+- 原48個失敗模型。
+- 本次數值修復方法。
+- 新人工測試預算及實際次數。
+- 新真實修復預算及實際次數。
+- 合格恢復的 Model ID。
+- 仍受阻模型。
+- 主要 PPML 研究結果。
+- Covariance recovery。
+- Moran recovery。
+- 原11項主要比較。
+- 推論資格。
+- 候選 Findings。
+- 可重現性限制。
+- 最新 Checkpoint。
+- 待學生研究決策。
+研究進度保持區分：
+Milestone	Progress
+正式已驗收研究進度	79%
+Unit 6.4 通過最終驗收後	83%
+Unit 6.5 通過最終驗收後	88%
+
+Unit 6.5A 不增加原 Roadmap 權重。
+
+即使本次所有 PPML 數值修復成功，也不得自行將正式進度更新至88%。
+
+若正式推論仍不足，但其他研究目標已完成，可以提出「有條件驗收」建議，由學生決定是否接受剩餘推論限制。
+
+26. Final Student Decision Handoff
+建立：
+
+chapter6_final_student_decision_handoff_v2.json
+
+至少提出待學生確認事項：
+1. 是否接受本次數值失敗診斷。
+2. 是否接受 Damped Newton／IRLS 修復方法。
+3. 是否接受本次人工方法驗證。
+4. 是否接受修復後主要 PPML 結果。
+5. 是否接受剩餘未合格模型及其限制。
+6. 是否接受修訂後 LODO、年度、GEO、R20。
+7. 是否接受數值 covariance 恢復結果。
+8. 是否接受正式統計推論仍為 NA 的研究定位。
+9. 是否正式驗收 Unit 6.4。
+10. 是否正式驗收 Unit 6.5。
+11. 是否正式驗收 Unit 6.5A。
+12. 是否修訂 E62-A 至 E62-D。
+13. 是否將研究進度更新至83%或88%。
+14. 是否正式授權 Chapter 7。
+不得自行核准上述尚未完成的人工研究決策。
+
+若修復未成功，提出停止數值方法搜尋的成本效益評估，而不是自動建立 Unit 6.5B。
+
+27. Final Stop Instruction
+最終狀態模板：
+{
+  "starting_checkpoint": "B27",
+  "unit63_final_student_approval": true,
+  "unit64_final_student_approval": false,
+  "unit65_final_student_approval": false,
+  "unit65a_execution_authorized": true,
+  "unit65a_final_student_approval": false,
+  "historical_real_fit_attempts": 174,
+  "historical_qualified_unique_models": 126,
+  "historical_unqualified_unique_models": 48,
+  "original_core_budget": 171,
+  "original_topology_budget": 4,
+  "numerical_remediation_budget": 48,
+  "combined_real_fit_ceiling": 223,
+  "historical_synthetic_attempts": 16,
+  "additional_synthetic_ceiling": 4,
+  "total_synthetic_ceiling": 20,
+  "new_synthetic_attempts": "actual_result",
+  "new_remediation_attempts": "actual_result",
+  "total_real_fit_attempts": "actual_result",
+  "qualified_unique_models": "actual_result",
+  "remaining_unqualified_unique_models": "actual_result",
+  "primary_ppml_recovered": "actual_result",
+  "original_score_threshold_modified": false,
+  "original_statistical_estimand_modified": false,
+  "original_association_dataset_modified": false,
+  "original_qualified_models_refitted": 0,
+  "new_substantive_model_specifications": 0,
+  "previously_blocked_covariance_ceiling": 27,
+  "new_covariance_evaluations": "actual_result",
+  "previously_blocked_moran_ceiling": 12,
+  "new_moran_evaluations": "actual_result",
+  "formal_inference_qualification": "actual_result",
+  "primary_hypotheses": 6,
+  "primary_comparisons": 11,
+  "primary_models": 7,
+  "holm_family_size": 11,
+  "nb2_status": "deferred",
+  "official_student_approved_progress": 0.79,
+  "new_findings_formally_approved": false,
+  "data_expansion_authorized": false,
+  "unit65b_execution_authorized": false,
+  "chapter7_execution_authorized": false,
+  "chapter9_execution_authorized": false,
+  "git_write_authorized": false,
+  "final_human_review_required": true
+}
+
+
+上述為狀態模板，所有實際數值與資格必須據實填寫。
+
+完成後保存：
+1. 原 B27 成果保護紀錄。
+2. Unit 6.3 正式學生驗收。
+3. 原48個未合格模型診斷。
+4. 版本化 PPML 數值修復方法。
+5. 無擬合封存測試。
+6. 最多4次人工方法驗證。
+7. 真實數值修復 Ledger。
+8. 優先四個 PPML 結果。
+9. 其餘合法修復成果。
+10. 修訂後負擔效果量。
+11. 修訂後 LODO、年度、GEO、R20。
+12. 原受阻 covariance 及 Moran 恢復結果。
+13. 原11項主要比較資格。
+14. 原候選 Findings 的修訂建議。
+15. 正式研究 Notebook。
+16. 獨立驗證。
+17. Unit 6.5A Completion Report。
+18. Chapter 6 修訂版 Completion Report。
+19. 三分鐘研究摘要。
+20. Final Student Decision Handoff。
+21. Checkpoint 及 Delivery Manifest。
+完成本次授權範圍後立即停止。
+
+不得自動新增研究單元或進入 Chapter 7。
+
+Resume B27 → Register Unit 6.3 Approval → Read-only Failure Diagnostics → Freeze Damped Newton Method → Serialization Preflight → Synthetic Validation → Priority Four-model Remediation → Qualification Gate → Conditional Remaining PPML Remediation → Recover Original Spatial Diagnostics → Update Chapter 6 Evidence → Independent Final Audit → Student Handoff → STOP

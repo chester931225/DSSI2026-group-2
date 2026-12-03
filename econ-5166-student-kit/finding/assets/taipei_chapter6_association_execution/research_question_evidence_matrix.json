@@ -1,0 +1,50 @@
+[
+  {
+    "H": "H6-1",
+    "question": "major→rear/intersection",
+    "actual_answer": "追撞AME 0.7415pp；路口 -1.5769pp／major+10pp",
+    "status": "Qualified descriptive association; no formal inference",
+    "causal_claim": false,
+    "formal_p": null
+  },
+  {
+    "H": "H6-2",
+    "question": "RD→intersection",
+    "actual_answer": "AME 2.5373pp／RD+5",
+    "status": "Qualified descriptive association; no formal inference",
+    "causal_claim": false,
+    "formal_p": null
+  },
+  {
+    "H": "H6-3",
+    "question": "population density→pedestrian proxy",
+    "actual_answer": "AME 0.9660pp／+10000",
+    "status": "Qualified descriptive association; no formal inference",
+    "causal_claim": false,
+    "formal_p": null
+  },
+  {
+    "H": "H6-4",
+    "question": "two ages→complete T5",
+    "actual_answer": "完整五類局部AME見表4；各自全4係數限制保持",
+    "status": "Full composition point estimates; no global inference",
+    "causal_claim": false,
+    "formal_p": null
+  },
+  {
+    "H": "H6-5",
+    "question": "roads→N/J total",
+    "actual_answer": "三個主要PPML均未達原分數門檻，不以S2或LODO替代主模型",
+    "status": "Blocked main burden conclusion",
+    "causal_claim": false,
+    "formal_p": null
+  },
+  {
+    "H": "H6-6",
+    "question": "population density→concentration",
+    "actual_answer": "P-N-areaTime-S3未達原分數門檻，沒有合格主要集中效果",
+    "status": "Blocked main concentration conclusion",
+    "causal_claim": false,
+    "formal_p": null
+  }
+]

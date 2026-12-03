@@ -1,0 +1,6 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+F-late_night_ratio-S3-E,6.3,supplementary,late_night_ratio,population_density,10000.0,,456,0.24277348609962635,0.24849415675296757,0.2457451227180722,pp per increment,,,0.0298752895621699,2,25,,,,,False
+F-late_night_ratio-S3-E,6.3,supplementary,late_night_ratio,elderly_ratio,0.1,,456,0.30391056340662914,0.311071857126353,0.3085744169577524,pp per increment,,,0.037398713626616314,207,401,,,,,False
+F-late_night_ratio-S3-E,6.3,supplementary,late_night_ratio,children_ratio,0.05,,456,-0.7618789038412991,-0.7798316809613515,-0.7333440953707896,pp per increment,,,-0.09375551354165129,10,174,,,,,False
+F-late_night_ratio-S3-E,6.3,supplementary,late_night_ratio,osm_road_density,5.0,,456,-0.20506671930078527,-0.2098988744999719,-0.20297011412233681,pp per increment,,,-0.025235159395293638,6,49,,,,,False
+F-late_night_ratio-S3-E,6.3,supplementary,late_night_ratio,osm_major_road_ratio,0.1,,456,0.6233822047760891,0.6380714706509232,0.6431607325581277,pp per increment,,,0.07671234686619355,7,43,,,,,False

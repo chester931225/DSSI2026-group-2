@@ -1,0 +1,20 @@
+{
+  "cases": [
+    {
+      "case": "nonunique_positive_area_overlap_remains_unassigned",
+      "expected": "No VB-S1 or shared-boundary1/k assignment to positive area overlap",
+      "new_test_not_repeated_accepted_work": true,
+      "pass": true
+    },
+    {
+      "case": "area_yes_connected_outline_kept_uncertain_not_ordinary",
+      "expected": "Original area=yes flag suppresses ordinary J; same policy, not new exclusion",
+      "new_test_not_repeated_accepted_work": true,
+      "pass": true
+    }
+  ],
+  "passed": 2,
+  "original24_not_rerun": true,
+  "area_highway_only_handling": "Not independently claimed validated; no eligible regional tags observed. Any future actual case needs policy review, not silent new rule.",
+  "ground_truth": false
+}

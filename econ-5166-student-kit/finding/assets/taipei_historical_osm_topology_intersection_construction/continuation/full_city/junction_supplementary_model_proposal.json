@@ -1,0 +1,43 @@
+{
+  "origin": "Exploratory extension after Unit6.2, not a new preregisteredH6",
+  "question": "道路密度與路口附近事故比例的條件關聯，納入道路拓樸資訊後是否改變？",
+  "candidate_models": [
+    {
+      "id": "reference",
+      "method": "Original intersection fractional-logit REG-S3",
+      "sample": "Same456 villages; fresh common-sample reference only if needed"
+    },
+    {
+      "id": "EXT-I2",
+      "method": "Same fractional working mean + J/L",
+      "sample": "Same456"
+    },
+    {
+      "id": "EXT-I3",
+      "method": "Same model with J/A replacing RD",
+      "sample": "Same456"
+    },
+    {
+      "id": "one_JU_sensitivity",
+      "method": "Only EXT-I2 with (J+U)/L; retain original other X",
+      "sample": "Same456"
+    }
+  ],
+  "proposed_maximum_additional_fits": 4,
+  "existing_reference_reuse_if_identical": true,
+  "currently_authorized_additional_fits": 0,
+  "original_budget": 171,
+  "original_budget_modified": false,
+  "not_prioritized": [
+    "EXT-I1 simultaneousRD+J/A given VIF7.74; keep design evidence",
+    "EXT-I4 count/free-area VIF8.33; descriptive design audit",
+    "VB-S2 additional fits because all frozen counts equal VB-S1"
+  ],
+  "scope": "Only proposed for separate student decision; no Unit6.2C or6.3 initiated",
+  "interpretation_limits": [
+    "Coefficient changes not causal mediation or accident mechanisms",
+    "No VIF-based automatic core deletion",
+    "Use approved mean/inference strategy only after separate modeling authorization"
+  ],
+  "fit_calls": 0
+}

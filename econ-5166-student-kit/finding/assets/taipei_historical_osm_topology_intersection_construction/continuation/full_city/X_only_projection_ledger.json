@@ -1,0 +1,256 @@
+{
+  "projections": [
+    {
+      "design": "REG-S3",
+      "dependent_X": "population_density",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "REG-S3",
+      "dependent_X": "elderly_ratio",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "REG-S3",
+      "dependent_X": "children_ratio",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "REG-S3",
+      "dependent_X": "osm_road_density",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "REG-S3",
+      "dependent_X": "osm_major_road_ratio",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I1",
+      "dependent_X": "population_density",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I1",
+      "dependent_X": "elderly_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I1",
+      "dependent_X": "children_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I1",
+      "dependent_X": "osm_road_density",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I1",
+      "dependent_X": "osm_major_road_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I1",
+      "dependent_X": "osm_junction_node_density_candidate",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I2",
+      "dependent_X": "population_density",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I2",
+      "dependent_X": "elderly_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I2",
+      "dependent_X": "children_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I2",
+      "dependent_X": "osm_road_density",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I2",
+      "dependent_X": "osm_major_road_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I2",
+      "dependent_X": "osm_junction_nodes_per_road_km_candidate",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I3",
+      "dependent_X": "population_density",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I3",
+      "dependent_X": "elderly_ratio",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I3",
+      "dependent_X": "children_ratio",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I3",
+      "dependent_X": "osm_major_road_ratio",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I3",
+      "dependent_X": "osm_junction_node_density_candidate",
+      "N": 456,
+      "regressors": 16,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4",
+      "dependent_X": "population_density",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4",
+      "dependent_X": "elderly_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4",
+      "dependent_X": "children_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4",
+      "dependent_X": "osm_road_density",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4",
+      "dependent_X": "osm_major_road_ratio",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4",
+      "dependent_X": "osm_junction_node_count_candidate",
+      "N": 456,
+      "regressors": 17,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4-free-logA",
+      "dependent_X": "population_density",
+      "N": 456,
+      "regressors": 18,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4-free-logA",
+      "dependent_X": "elderly_ratio",
+      "N": 456,
+      "regressors": 18,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4-free-logA",
+      "dependent_X": "children_ratio",
+      "N": 456,
+      "regressors": 18,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4-free-logA",
+      "dependent_X": "osm_road_density",
+      "N": 456,
+      "regressors": 18,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4-free-logA",
+      "dependent_X": "osm_major_road_ratio",
+      "N": 456,
+      "regressors": 18,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4-free-logA",
+      "dependent_X": "osm_junction_node_count_candidate",
+      "N": 456,
+      "regressors": 18,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    },
+    {
+      "design": "EXT-I4-free-logA",
+      "dependent_X": "log_fixed_area",
+      "N": 456,
+      "regressors": 18,
+      "role": "X-only algebraic projection, no accident outcome fit"
+    }
+  ],
+  "total": 35,
+  "accident_outcome_fits": 0,
+  "counted_toward171_budget": false,
+  "initial_district_name_reference_projection_calls": 35,
+  "corrected_original_district_code_reference_projection_calls": 35,
+  "actual_projection_calls": 70,
+  "reason": "FE reference affects singular values/condition number; original code-based reference restored. No repeated environmental pairs, candidates, QA, PBF or roads."
+}

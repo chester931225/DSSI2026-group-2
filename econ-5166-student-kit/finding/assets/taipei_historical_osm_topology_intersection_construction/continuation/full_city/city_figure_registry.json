@@ -1,0 +1,72 @@
+[
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/01-map-J.png",
+    "sha256": "d20ecd011308f6191d7646586ebbe7d32b18590d98d018fbae52e0bea1a6785e",
+    "title": "普通節點數 J（VB-S1）"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/02-map-density.png",
+    "sha256": "4dcf783d965ebcd1a1b73495ffa61cfabb34c6fa6c3b63563110bdd628571221",
+    "title": "普通節點密度 J/A（VB-S1）"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/03-map-perkm.png",
+    "sha256": "3c241c00f755a9f0a411b98fcc139d2603cb314ffcb187e379ecfeed086fdf2a",
+    "title": "每公里普通節點 J/L（相容 inclusive 道路）"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/04-map-U.png",
+    "sha256": "9d454d010b95f6427fdd80b94ae7764ff251bc39b5329944902250bf781635f4",
+    "title": "不確定節點數 U"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/05-map-U-share.png",
+    "sha256": "b0450c64ca6f98ccac155a208007444aec8364a91fa64c9f4d9720d521726e45",
+    "title": "不確定比例 U/(J+U)，不是誤判率"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/06-map-definition.png",
+    "sha256": "9421fd24817d6631ca328d1c16fbbef600ac77b3be814f9ac515fabdd20e6e55",
+    "title": "定義敏感度：(J+U)/A − J/A"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/07-map-boundary.png",
+    "sha256": "2fd830f61192ad39a0431943ccdc1e3002aab1560ad72dc5c5557ae835d27384",
+    "title": "邊界敏感度：VB-S2 − VB-S1 普通節點數"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/08-uncertainty-distributions.png",
+    "sha256": "fb265d941b091e783768610403fe49ae4ce406270754dd6ad782f6f76bd941c5",
+    "title": "全456里觀測分布；不刪高不確定里"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/09-uncertainty-top10-reasons.png",
+    "sha256": "11fd77b87ddc6e3081edc2425c18dfc77863cc438a0b6daea373c46042ddc4bc",
+    "title": "不確定性集中與原因；不是誤判率"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/10-J-U-spatial.png",
+    "sha256": "03a64f547d3eeb201f26fc72667283e31ecf3346db82c4d523f8556db2ace205",
+    "title": "普通與不確定原Node的空間分布"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/11-definition-sensitivity.png",
+    "sha256": "f27959d8320f62ba7e6d9431deb65a92c5b84608ac75bd6c6a640eab424f0fae",
+    "title": "主定義與寬鬆敏感度；虛線為1:1，非真值界限"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/12-environment21.png",
+    "sha256": "2af79b8e2be4a6de6cb07e95257c804e6c6bb428bd3438578350160c17857c92",
+    "title": "同尺度完整環境相關；†與 J/A 共用面積分母"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/13-design-diagnostics.png",
+    "sha256": "3591716bdc3a426b7d53743b1a058c13027eaeeee3abb0ab9ef3bd554b62460a",
+    "title": "原REG-S3區碼參照相同；全部滿秩，非模型收斂保證"
+  },
+  {
+    "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/14-scale-network-comparison.png",
+    "sha256": "cc117a53963540c71b12d869fe61a9684a7d32d9d1131dbd9fe8f1de44504efe",
+    "title": "數量、面積與道路量不同；上排只尺度描述，未新增相關配對"
+  }
+]

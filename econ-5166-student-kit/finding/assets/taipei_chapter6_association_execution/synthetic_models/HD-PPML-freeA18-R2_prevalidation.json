@@ -1,0 +1,21 @@
+{
+  "diagnostics": {
+    "optimizer_success": false,
+    "score_max_per_weight": 1.5338218810066773e-08,
+    "minimum_H_eigen_per_weight": 0.047519029984127666,
+    "H_condition": 203.46386870366732,
+    "max_abs_parameter": 2.0589430567744382,
+    "stationary": true,
+    "finite_reliable_point": true,
+    "inference_eligible_curvature": true,
+    "failure_reason": null,
+    "message": "Desired error not necessarily achieved due to precision loss.",
+    "iterations": 38
+  },
+  "objective": -3532.6311493887342,
+  "kind": "poisson",
+  "J": 1,
+  "reference": 0,
+  "status": "fit saved before validation",
+  "optimizer_attempt_already_charged": true
+}

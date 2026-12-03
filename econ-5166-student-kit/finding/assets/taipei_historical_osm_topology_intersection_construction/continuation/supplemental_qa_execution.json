@@ -1,0 +1,33 @@
+{
+  "case_count": 8,
+  "accepted16_not_reexamined": true,
+  "source_cache_reused": true,
+  "full_PBF_parse_calls": 0,
+  "road_length_recomputations": 0,
+  "pilot_recomputations": 0,
+  "network_requests": 0,
+  "package_installs": 0,
+  "real_accident_outcome_fits": 0,
+  "output_files": [
+    {
+      "path": "data/processed/unit62b_continuation_qa/qa_center_node_location_audit.csv",
+      "sha256": "38dd8c73e2027f5401a32fa3f80c62e64e749593d17b35c4a6710f188efe766c"
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/qa_fallback_target_verification.csv",
+      "sha256": "e72b1f02c500cc0802bb2678960989ae09d2c7fd5b55f57c20eba75fdcb9f71f"
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/qa_boundary_assignment_review.csv",
+      "sha256": "46560a300ae720e85599e3a324f76d163b6b260834274117fcb668c4f4941668"
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/unit62b_supplemental_qa_results.csv",
+      "sha256": "e26e51d8a0021683dd3d4480b415a735f159dfe51d8202ff87455d557f2ff331"
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/intersection_pilot_human_review_v2.csv",
+      "sha256": "49ae383e1a12b966ccb55ffb4ad0df3f6848075076015f50adeded6babefe861"
+    }
+  ]
+}

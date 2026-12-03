@@ -1,0 +1,174 @@
+{
+  "phase": "final with qualification",
+  "earlier_gate_snapshot": "global gate_history/",
+  "files": {
+    "finding/assets/taipei_spatial_inference_robustness_analysis/01-spatial-support.png": {
+      "bytes": 66277,
+      "sha256": "f539c52dc8f83dace879efab325f9aa839f356c5df546d58cd376bed6675e204"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/02-covariance-status.png": {
+      "bytes": 114031,
+      "sha256": "251a31c631cd56a6203193dccf5c2b97c715f483118921cb677af30d653f181f"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/03-04-covariance-diagonal.png": {
+      "bytes": 119379,
+      "sha256": "cc4a34981a26c0267f3fee803008404cfca806c0d61feb667790a6a91e6effa2"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/05-cluster-rank.png": {
+      "bytes": 49056,
+      "sha256": "663b7ce5dedd394d396604bc24e95322ac683a0d4369d598f565f8bd02373892"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/06-Moran-four-W.png": {
+      "bytes": 113608,
+      "sha256": "e68713ab54065726cfa31a1691f29fae66fd6bb4e890c76d886bf572ede4742f"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/07-residual-representative-maps.png": {
+      "bytes": 481446,
+      "sha256": "fd17412d03350e9632acbff7367ef9d5c5fafc1251c06c9401165e1a663b0a68"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/08-LODO-scalar-ranges.png": {
+      "bytes": 120537,
+      "sha256": "7d438a7f633159c4a8589f61ef02d8929b0eda29f71b50f8d780752e9ff2c066"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/09-LODO-full-T5.png": {
+      "bytes": 61403,
+      "sha256": "958bfe343c4bba3bb636596f3e4cbc41e3cc320d97092790871006f7c35707d9"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/10-sensitivity-fit-qualification.png": {
+      "bytes": 46278,
+      "sha256": "5dc0efeabd4976a63ece1f12c17abd0c2a09e3655779360783a39fcf3d9292e7"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/11-annual-scalar.png": {
+      "bytes": 217094,
+      "sha256": "31988c9a53838fe2cfd2f84b1276a146540b96f3e086f9ad50a88b894ae84720"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/11b-T5-full-profile.png": {
+      "bytes": 121074,
+      "sha256": "f2200b8c3e16aed7aed8530819cc610d8e7eb787512a83dff5735d1d14259fdc"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/12-low-own-denominator.png": {
+      "bytes": 211387,
+      "sha256": "3507f77f7b55762706d19a9abde49571b0b86321d89b020168bfe3fc4a9d159e"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/12b-T5-full-profile.png": {
+      "bytes": 114171,
+      "sha256": "d66bc72dd9e2c323d2d42d515749f5feefe885177466f575e20f50788b4dcae8"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/13-GEO-source-sensitivity.png": {
+      "bytes": 136056,
+      "sha256": "0015cacf7243bb9955ca8a1b1549dd67b1a95ede8eb3c351c266155e427375de"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/14-R20-record-scope.png": {
+      "bytes": 39870,
+      "sha256": "eb70d0aa6b20bde0f588b7c47900d7fea0cb1ab71784429e9c3daa973b839e0b"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/15-fixed11-inference-status.png": {
+      "bytes": 67937,
+      "sha256": "8ee49abfb5c071860a3345561d9006dc5a003cfa9da2525bb7cf8aaeac50492b"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/16-integrated-primary-status.png": {
+      "bytes": 41034,
+      "sha256": "5bcde1d5c7b71d7c97416c185e624f6c367060995aee1298d1b99bb0036d70bb"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/all_coefficients_including_FE.csv": {
+      "bytes": 424214,
+      "sha256": "8b372d5ad4c110937f4943147f0e7c2f2d3e676eb452ca79b52b78534b553e91"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/all_sensitivity_effect_comparisons.csv": {
+      "bytes": 438311,
+      "sha256": "ff1ff0eb64f461d8073d6ff00e9468099174daaf4471c1d0ddd82d1b48e19c2c"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/Annual_comparisons.csv": {
+      "bytes": 50527,
+      "sha256": "7e63f70085ac9927cf8955fb9227584a07ba0870a627ecde38e54e4fcf71b8c2"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/candidate_covariance_diagonal_diagnostics.csv": {
+      "bytes": 2114,
+      "sha256": "e9670d90f22fb00db5870dfeed1cc02e3248ed1261ec004eda83df25701c9f4a"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/count_distribution_diagnostics.csv": {
+      "bytes": 7062,
+      "sha256": "b5dc7c0d884b9cfd44290d29224425052b83ed43d43ebb3c72c0a2ca93b8e003"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/covariance_63_qualification.csv": {
+      "bytes": 15645,
+      "sha256": "a7b352adf28fbc6ae1a05ab11ebcdbc6900e730e48f466ca2468a5eb131276be"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/effect_estimates.csv": {
+      "bytes": 243970,
+      "sha256": "682eb093154274310340c4995848d0ddd44ad2cfec9981c8a6c569bb96bac4a4"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/final_student_handoff.json": {
+      "bytes": 1694,
+      "sha256": "b7cac140941d0d43a8bfa2e4663f684d1eedad10dfc30652e64172803b4522cc"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/fitted_observed_residuals.csv": {
+      "bytes": 7840966,
+      "sha256": "fe5adc04b455d729839e085850923d2c36aa080c8dc3c6bacefe6d524dfb9b37"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/GEO_comparisons.csv": {
+      "bytes": 46702,
+      "sha256": "283cdb03754f0e75c0ea8bc15fb67664c222dd09da80e5c1a3056d23cb0576aa"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/LODO_comparisons.csv": {
+      "bytes": 300292,
+      "sha256": "ca4d9b62598d2f0624435f52b3068f119705f47cb402f5f313addcbc683a45c8"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/LODO_descriptive_ranges.csv": {
+      "bytes": 8440,
+      "sha256": "9b2a5ab5aa0238ac0bb4d2d13342911a2cda54510963fd6f5a00ed2b0a019702"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/LowN_comparisons.csv": {
+      "bytes": 34336,
+      "sha256": "d0b1125935a5f82cffafe0a0e753e43eb88e2f48b06b9fd55eb783351f3f739a"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/model_eligibility_qualification.csv": {
+      "bytes": 32643,
+      "sha256": "724b1ba4c3602c553637d5eacba7791c18de1d2267bd8881c6aba8ebb7ce9093"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/model_registry.json": {
+      "bytes": 594198,
+      "sha256": "a814de9d1c4d7fbf4a92a31b0c2970e85c489b3aac32ed9d4a15490bf69b7874"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/primary11_Wald_Holm.csv": {
+      "bytes": 6965,
+      "sha256": "b22393e25302377fef16b5cd1f4f636e2f1982bb263c0c71d69d26bbf06ab1a1"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/R20_comparisons.csv": {
+      "bytes": 8514,
+      "sha256": "d23fe8bad402922d2c76ae86ca410d99171007fb69d2276f6d994f6b1b5b6267"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/residual_Moran_44.csv": {
+      "bytes": 9490,
+      "sha256": "0cae6ff8f134f3d058650144015cf35ecf2e1076e565064d8f6b7b6af4baa335"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/robustness_budget_qualification.csv": {
+      "bytes": 156,
+      "sha256": "e79501d62d39ef189ad6a3b57e4b930012e1b91371dc184a3e4e2fd06ac96577"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/spatial_support_by_model.csv": {
+      "bytes": 2011,
+      "sha256": "b4b0e47b5336bf7ff1e3bf1ec73137ae07c91aa690b2e63ce6e9ef20f2281e24"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/substantive_inference_qualification.csv": {
+      "bytes": 2733,
+      "sha256": "52f13839584e0746f223d8ccdc1608e275e28ce006cbb2da624c3d2db47addff"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/unit65_checkpoint.json": {
+      "bytes": 205,
+      "sha256": "db5b0b65d6f2bf23bc3d1ea40aee883ec1fef341527783952a76b61a79ee81d4"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/unit65_completion_report.md": {
+      "bytes": 13485,
+      "sha256": "d6d1fcca0f601e17cb6c590922c23f6ecf8d917f5143645305173bca5f6f6fa1"
+    },
+    "finding/assets/taipei_spatial_inference_robustness_analysis/unit_final_qualification.json": {
+      "bytes": 835,
+      "sha256": "01e5bdea60e5e3907e18f3653296f5b35271217101ec263b00f731763361ca82"
+    },
+    "finding/taipei_spatial_inference_robustness_analysis.ipynb": {
+      "bytes": 3450726,
+      "sha256": "8926c514458be84d14f90b6b5fd4b3a0262b9bacc869931bea6a772f42b296c4"
+    }
+  }
+}

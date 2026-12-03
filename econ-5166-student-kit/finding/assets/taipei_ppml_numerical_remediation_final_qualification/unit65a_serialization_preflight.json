@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "checks": {
+    "theta": true,
+    "X": true,
+    "response": true,
+    "y": true,
+    "weights": true,
+    "offset": true,
+    "score": true,
+    "H": true,
+    "prediction": true,
+    "G": true,
+    "signature": true,
+    "json_NaN_to_null": true,
+    "SHA": true,
+    "mock_nonfit": true,
+    "atomic_replace": true,
+    "reservation_roundtrip": true,
+    "checkpoint_recovery": true
+  },
+  "fit_calls": 0,
+  "return_type": "dict",
+  "array_shapes": {
+    "theta": [
+      3
+    ],
+    "X": [
+      3,
+      3
+    ],
+    "response": [
+      3
+    ],
+    "y": [
+      3
+    ],
+    "weights": [
+      3
+    ],
+    "offset": [
+      3
+    ],
+    "score": [
+      3,
+      3
+    ],
+    "H": [
+      3,
+      3
+    ],
+    "prediction": [
+      3
+    ],
+    "G": [
+      2,
+      3
+    ]
+  }
+}

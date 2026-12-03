@@ -1,0 +1,51 @@
+number,criterion,status,evidence,qualification
+1,B27 Checkpoint 正確恢復,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+2,原資料完整保護,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+3,原126個合格模型保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+4,原48個失敗模型保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+5,原16次人工擬合紀錄保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+6,Unit 6.3 正式驗收登錄,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+7,正式研究進度79%,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+8,原失敗 Model ID 完整核對,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+9,原 optimizer 訊息,Qualified pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+10,原 objective 獨立重算,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+11,原 Score 獨立重算,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+12,原 Hessian 獨立重算,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+13,參數尺度診斷,Qualified pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+14,有限解及 separation 診斷,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+15,原方法 Helper 保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+16,新方法版本化,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+17,原 PPML 估計目標保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+18,原 Score 門檻保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+19,無擬合封存測試,Pass,unit65a_serialization_preflight.json / unit65a_synthetic_method_validation.json / immutable method SHA,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+20,新人工測試不超過4次,Pass,unit65a_serialization_preflight.json / unit65a_synthetic_method_validation.json / immutable method SHA,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+21,人工方法資格,Qualified pass,unit65a_serialization_preflight.json / unit65a_synthetic_method_validation.json / immutable method SHA,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+22,原參數尺度映射,Pass,unit65a_serialization_preflight.json / unit65a_synthetic_method_validation.json / immutable method SHA,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+23,Stable objective evaluation,Pass,unit65a_serialization_preflight.json / unit65a_synthetic_method_validation.json / immutable method SHA,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+24,優先事故總量修復,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+25,優先受傷負擔修復,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+26,優先事故集中修復,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+27,有效事故 Offset 修復,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+28,優先修復方法閘門,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+29,其餘修復範圍合法,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+30,真實修復不超過48次,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+31,每個失敗模型最多一次修復,Pass,unit65a_remediation_fit_ledger.csv / models / priority gate,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+32,原樣本及設計保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+33,原權重及 Offset 保持,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+34,合格負擔效果量,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+35,自由面積及共同分母,Qualified pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+36,LODO 修訂證據,Pass,all_sensitivity_comparisons_v2.csv / table09–11,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+37,年度修訂證據,Pass,all_sensitivity_comparisons_v2.csv / table09–11,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+38,GEO 修訂證據,Pass,all_sensitivity_comparisons_v2.csv / table09–11,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+39,R20 修訂證據,Pass,all_sensitivity_comparisons_v2.csv / table09–11,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+40,原受阻 covariance recovery,Pass,covariance_operation_ledger.json / recovered Moran / independent arithmetic,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+41,原受阻 Moran recovery,Pass,covariance_operation_ledger.json / recovered Moran / independent arithmetic,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+42,Covariance 資格,Qualified pass,covariance_operation_ledger.json / recovered Moran / independent arithmetic,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+43,原11項主要比較保持,Pass,primary_hypothesis_results_v2.csv / substantive_inference_qualification_v2.json,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+44,Holm 固定11項,Pass,primary_hypothesis_results_v2.csv / substantive_inference_qualification_v2.json,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+45,實質推論資格,Blocked,primary_hypothesis_results_v2.csv / substantive_inference_qualification_v2.json,原空間過程／有限城市推論依據未解除；正式11項Wald/SE/CI/p均NA。
+46,不可靠推論保留 NA,Pass,primary_hypothesis_results_v2.csv / substantive_inference_qualification_v2.json,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+47,獨立數值驗證,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+48,Notebook 乾淨 kernel 執行,Pass,"notebook_execution.json; clean kernel,47 code cells,16PNG,0error,fit0",技術／數值交付，不等於人工驗收、可靠coverage或因果。
+49,Final report／Manifest／Checkpoint,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。
+50,未核准 Finding、未進入 Chapter 7、Git 零寫入,Pass,unit65a_independent_verification.json / saved arrays and exact original pins,技術／數值交付，不等於人工驗收、可靠coverage或因果。

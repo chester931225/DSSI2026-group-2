@@ -1,0 +1,23 @@
+{
+  "method_version": "2.1",
+  "source_snapshot": "2025-01-01T21:21:00Z",
+  "primary": "INT-S1-J-VB1",
+  "specifications": [
+    "INT-S1-J-VB1",
+    "INT-S1-J-VB2",
+    "INT-S1-JU-VB1",
+    "INT-S1-JU-VB2"
+  ],
+  "formal_feature_adoption": false,
+  "classification_unchanged": true,
+  "original_INT_S1_algorithm_sha256": "0dcb8002913b73fce1b6cf71578087fa9cb6ee15d1cde2174c80aae53f92e40d",
+  "definition_contract_sha256": "99f5261d8b9ed0f6578374570f8d93d54b2cc9f58d203bb299a1e01c29f684af",
+  "area": "Original geometry area km2",
+  "length": "Accepted inclusive PBF15-class line-union km; separate original/effective fields",
+  "zero_policy": "Qualified no counted nodes=observed0; undefined ratio/zeroL=NA; U/(J+U)NA whenJ+U0",
+  "boundary": "VB1 unique interior; VB2 additionally exact shared boundary only1/k; no city-edge or area-overlap allocation",
+  "all24_QA_accepted_limited_scope": true,
+  "rare_case_limits_remain": true,
+  "physical_ground_truth": false,
+  "formal_dataset_merge_performed": false
+}

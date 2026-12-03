@@ -1,0 +1,48 @@
+{
+  "unit": "6.4",
+  "continue_authorized": true,
+  "status": "Yellow",
+  "failed_or_blocked_models": [
+    "P-N-freeA-S3",
+    "P-J-freeA-S3",
+    "P-N-areaTime-S3",
+    "P-J-validN-S3",
+    "P-noarea-injuries_observed_sum",
+    "R3-observed_accident_count",
+    "R3-injuries_observed_sum"
+  ],
+  "systemic_exception_models": [],
+  "student_result_acceptance": false,
+  "technical_completion_not_human_acceptance": true,
+  "at_UTC": "2026-12-03T01:25:37.733159+00:00",
+  "budget": {
+    "attempts": {
+      "core": 44,
+      "topology": 3,
+      "synthetic": 16
+    },
+    "caps": {
+      "core": 171,
+      "topology": 4,
+      "synthetic": 16
+    },
+    "remaining": {
+      "core": 127,
+      "topology": 1,
+      "synthetic": 0
+    }
+  },
+  "notebook_execution": {
+    "path": "finding/taipei_accident_burden_conditional_association.ipynb",
+    "clean_kernel": true,
+    "code_cells": 16,
+    "PNG": 10,
+    "errors": 0,
+    "seconds": 6.977027900051326,
+    "sha256": "66db398639ec937871604d39e8d38a37cd61a6ee4b12b9f99ef724ed35d422da",
+    "review_fit_calls": 0,
+    "packages_environment_ACL_security_changed": false
+  },
+  "next_unit": "6.5",
+  "no_original_protocol_revision": true
+}

@@ -1,0 +1,981 @@
+{
+  "datasets": [
+    {
+      "path": "data/processed/unit62b_continuation_qa/qa_center_node_location_audit.csv",
+      "sha256": "38dd8c73e2027f5401a32fa3f80c62e64e749593d17b35c4a6710f188efe766c",
+      "rows": 3,
+      "columns": 25,
+      "key": "case_id",
+      "role": "Isolated finite QA review, not456-village feature data",
+      "producer": "data/code/unit62b_continuation_qa.py",
+      "processing_notebook": "data/code/prepare_unit62b_continuation_qa.ipynb",
+      "documentation": "data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb",
+      "variables": [
+        {
+          "name": "case_id",
+          "definition": "本次有限 QA 案號，與歷史 case_id 精確銜接",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_point_id",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_center_x_m",
+          "definition": "原始EPSG3826平面座標（m），保持來源位置；不吸附或修幾何",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_center_y_m",
+          "definition": "原始EPSG3826平面座標（m），保持來源位置；不吸附或修幾何",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "target_node_id",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "node_x_m",
+          "definition": "原始EPSG3826平面座標（m），保持來源位置；不吸附或修幾何",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "node_y_m",
+          "definition": "原始EPSG3826平面座標（m），保持來源位置；不吸附或修幾何",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "center_node_distance_m",
+          "definition": "原幾何 QA 中心至指定原 Node 的 EPSG3826 直線距離，不代表同一實體",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "same_original_location_numeric_precision",
+          "definition": "距離≤1e-7m 的數值精度對應旗標，不是另選的空間容許距離",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "topological_nodes_at_original_location",
+          "definition": "逐案 topological_nodes_at_original_location 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_location_result",
+          "definition": "原幾何中心是否存在 degree≥3 拓樸節點；不以附近 Node 替代",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_method_classification",
+          "definition": "逐案 original_method_classification 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "physical_branch_count",
+          "definition": "不同原鄰接 Node ID 之無向分支數；同 pair 多Way不重複",
+          "unit": "count/diagnostic",
+          "dtype": "int64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "connected_way_ids",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "highway_tags",
+          "definition": "逐案 highway_tags 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "grade_tags",
+          "definition": "逐案 grade_tags 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "nearest_candidate_distance_m",
+          "definition": "原固定座標之距離（m）；查核用，不修改方法或分類",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "nearest_candidate_node_ids",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "any_strictly_closer_candidate",
+          "definition": "逐案 any_strictly_closer_candidate 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "target_in_original_square_view",
+          "definition": "逐案 target_in_original_square_view 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "target_in_original_circle",
+          "definition": "逐案 target_in_original_circle 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "selection_reason",
+          "definition": "逐案 selection_reason 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "technical_judgment",
+          "definition": "逐案 technical_judgment 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "student_supplemental_decision",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "blocks_fullcity_pending_student_review",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        }
+      ]
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/qa_fallback_target_verification.csv",
+      "sha256": "e72b1f02c500cc0802bb2678960989ae09d2c7fd5b55f57c20eba75fdcb9f71f",
+      "rows": 4,
+      "columns": 21,
+      "key": "case_id",
+      "role": "Isolated finite QA review, not456-village feature data",
+      "producer": "data/code/unit62b_continuation_qa.py",
+      "processing_notebook": "data/code/prepare_unit62b_continuation_qa.ipynb",
+      "documentation": "data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb",
+      "variables": [
+        {
+          "name": "case_id",
+          "definition": "本次有限 QA 案號，與歷史 case_id 精確銜接",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "target_category",
+          "definition": "逐案 target_category 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "historical_fallback_node_id",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_target_case",
+          "definition": "逐案 original_target_case 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "search_scope",
+          "definition": "逐案 search_scope 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "cached_candidate_scope_N",
+          "definition": "指定快取／配對範圍內的記錄或條件計數；不等於全市實體路口數",
+          "unit": "identifier/category",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "cached_graph_scope_N",
+          "definition": "指定快取／配對範圍內的記錄或條件計數；不等於全市實體路口數",
+          "unit": "identifier/category",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "cached_eligible_way_scope_N",
+          "definition": "指定快取／配對範圍內的記錄或條件計數；不等於全市實體路口數",
+          "unit": "identifier/category",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "matching_real_case_count",
+          "definition": "固定原區域快取內符合原稀有目標的實例數，不是全臺普查",
+          "unit": "count/diagnostic",
+          "dtype": "int64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "real_case_found",
+          "definition": "逐案 real_case_found 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "selected_real_case_id",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "float64",
+          "summary_role": "categorical",
+          "missing_count": 4,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "deterministic_selection",
+          "definition": "逐案 deterministic_selection 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "technical_status",
+          "definition": "逐案 technical_status 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "fallback_actual_classification",
+          "definition": "逐案 fallback_actual_classification 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "fallback_actual_spatial_assignment",
+          "definition": "逐案 fallback_actual_spatial_assignment 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "fallback_is_actual_target",
+          "definition": "逐案 fallback_is_actual_target 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "synthetic_support",
+          "definition": "逐案 synthetic_support 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "synthetic_validation_is_not_real_case_validation",
+          "definition": "逐案 synthetic_validation_is_not_real_case_validation 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "tag_scope_limitation",
+          "definition": "逐案 tag_scope_limitation 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "remaining_risk",
+          "definition": "逐案 remaining_risk 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "student_supplemental_decision",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        }
+      ]
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/qa_boundary_assignment_review.csv",
+      "sha256": "46560a300ae720e85599e3a324f76d163b6b260834274117fcb668c4f4941668",
+      "rows": 1,
+      "columns": 19,
+      "key": "case_id",
+      "role": "Isolated finite QA review, not456-village feature data",
+      "producer": "data/code/unit62b_continuation_qa.py",
+      "processing_notebook": "data/code/prepare_unit62b_continuation_qa.ipynb",
+      "documentation": "data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb",
+      "variables": [
+        {
+          "name": "node_id",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "x_m",
+          "definition": "原始EPSG3826平面座標（m），保持來源位置；不吸附或修幾何",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "y_m",
+          "definition": "原始EPSG3826平面座標（m），保持來源位置；不吸附或修幾何",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "nearest_village_boundary_distance_m",
+          "definition": "指定原 Node 至全部原固定里界之最短距離；不加buffer",
+          "unit": "m",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "strict_interior_count",
+          "definition": "指定快取／配對範圍內的記錄或條件計數；不等於全市實體路口數",
+          "unit": "count/diagnostic",
+          "dtype": "int64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "strict_interior_village_ids",
+          "definition": "contains 命中里ID的JSON陣列",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "cover_count",
+          "definition": "指定快取／配對範圍內的記錄或條件計數；不等於全市實體路口數",
+          "unit": "count/diagnostic",
+          "dtype": "int64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "intersecting_village_ids",
+          "definition": "covers／intersects 命中里ID的JSON陣列",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "boundary_match_count",
+          "definition": "指定快取／配對範圍內的記錄或條件計數；不等於全市實體路口數",
+          "unit": "count/diagnostic",
+          "dtype": "int64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "boundary_village_ids",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "overlap_flag",
+          "definition": "逐案 overlap_flag 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "assignment_status",
+          "definition": "逐案 assignment_status 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "VB_S1_assignment",
+          "definition": "唯一嚴格里內ID:權重JSON；未配對空字典",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "VB_S2_assignment",
+          "definition": "合法唯一里內或共同邊界1/k之ID:權重JSON；面積重疊不分配",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "VB_S2_weight_sum",
+          "definition": "本節點VB-S2合法分配權重和，無合法配對0",
+          "unit": "weight",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "unassigned_reason",
+          "definition": "逐案 unassigned_reason 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "count/diagnostic",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "missing_count": 1,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "policy",
+          "definition": "逐案 policy 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "case_id",
+          "definition": "本次有限 QA 案號，與歷史 case_id 精確銜接",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "student_supplemental_decision",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        }
+      ]
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/unit62b_supplemental_qa_results.csv",
+      "sha256": "e26e51d8a0021683dd3d4480b415a735f159dfe51d8202ff87455d557f2ff331",
+      "rows": 8,
+      "columns": 11,
+      "key": "case_id",
+      "role": "Isolated finite QA review, not456-village feature data",
+      "producer": "data/code/unit62b_continuation_qa.py",
+      "processing_notebook": "data/code/prepare_unit62b_continuation_qa.ipynb",
+      "documentation": "data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb",
+      "variables": [
+        {
+          "name": "case_id",
+          "definition": "本次有限 QA 案號，與歷史 case_id 精確銜接",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_issue",
+          "definition": "逐案 original_issue 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "supplemental_method",
+          "definition": "逐案 supplemental_method 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "technical_result",
+          "definition": "逐案 technical_result 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "technical_status",
+          "definition": "逐案 technical_status 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "systemic_method_error_demonstrated",
+          "definition": "逐案 systemic_method_error_demonstrated 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "candidate_classification_changed",
+          "definition": "逐案 candidate_classification_changed 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "remaining_limitation",
+          "definition": "逐案 remaining_limitation 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "student_supplemental_approval",
+          "definition": "新補充結果實際學生接受旗標；本輪全False",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "requires_student_confirmation",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "blocks_fullcity_pending_student_review",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        }
+      ]
+    },
+    {
+      "path": "data/processed/unit62b_continuation_qa/intersection_pilot_human_review_v2.csv",
+      "sha256": "49ae383e1a12b966ccb55ffb4ad0df3f6848075076015f50adeded6babefe861",
+      "rows": 24,
+      "columns": 15,
+      "key": "original_qa_case_id",
+      "role": "Isolated finite QA review, not456-village feature data",
+      "producer": "data/code/unit62b_continuation_qa.py",
+      "processing_notebook": "data/code/prepare_unit62b_continuation_qa.ipynb",
+      "documentation": "data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb",
+      "variables": [
+        {
+          "name": "original_qa_case_id",
+          "definition": "原24案 QA 唯一案號；新版本不覆寫原清冊",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_target",
+          "definition": "逐案 original_target 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_method_prediction",
+          "definition": "逐案 original_method_prediction 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_node_id",
+          "definition": "原Node／Way／里或幾何點識別鍵（依欄名）；多值以JSON或分隔字串保存，不作連續量",
+          "unit": "identifier/category",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "original_evidence",
+          "definition": "逐案 original_evidence 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "student_review_completed",
+          "definition": "僅本次明示接受的16個原案True",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "student_decision",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "student_accepted_classification",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 8,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "review_scope",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "independent_ground_truth_verified",
+          "definition": "逐案 independent_ground_truth_verified 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "remaining_issue",
+          "definition": "逐案 remaining_issue 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 11,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "supplemental_evidence",
+          "definition": "逐案 supplemental_evidence 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "supplemental_review_status",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "supplemental_student_approval",
+          "definition": "學生核准或有限審查狀態的逐案溯源欄；技術查核不代替學生接受",
+          "unit": "identifier/category",
+          "dtype": "object",
+          "summary_role": "categorical",
+          "missing_count": 16,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        },
+        {
+          "name": "final_gate_status",
+          "definition": "逐案 final_gate_status 技術／方法／品質中繼資料；精確原值見對應補充JSON與生產程式，不作實質環境變數",
+          "unit": "identifier/category",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "missing_count": 0,
+          "NA_policy": "NA = absent/not applicable/unapproved classification or unspecified source metadata; never coerce to0. Empty JSON containers are observed empty sets. See column definition.",
+          "source": "Saved continuation QA; unchanged phase1 original full-Way cache / exact original polygons / explicit authorization"
+        }
+      ]
+    }
+  ],
+  "substantive_new_features": 0,
+  "original_formal_data_modified": false
+}

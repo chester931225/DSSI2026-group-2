@@ -1,0 +1,60 @@
+{
+  "candidates": [
+    {
+      "candidate": "osm_junction_nodes_per_road_km_candidate",
+      "classification": "Conditional adoption",
+      "priority": 1,
+      "role": "Preferred limited supplementary network-configuration candidate, subject to final student adoption",
+      "evidence": {
+        "road_density_Pearson": 0.471454049023707,
+        "road_density_Spearman": 0.4210671857222589,
+        "EXT_I2_max_VIF": 2.9903786923443176,
+        "eligible_N": 456
+      },
+      "limitations": [
+        "Topology per inclusive road km, not physical intersection density",
+        "Different road denominator from original effective road length retained",
+        "J/JU perkm rank agreement0.966449, U concentrated; retain one bounded definition sensitivity",
+        "No accident predictive/causal evidence"
+      ]
+    },
+    {
+      "candidate": "osm_junction_node_density_candidate",
+      "classification": "Conditional adoption",
+      "priority": 2,
+      "role": "Descriptive density map and limited EXT-I3 replacement comparison; simultaneous EXT-I1 lower priority",
+      "evidence": {
+        "road_density_Pearson": 0.861256471759926,
+        "road_density_Spearman": 0.8637595503655622,
+        "EXT_I1_max_VIF": 7.7408378499200055,
+        "EXT_I3_max_VIF": 2.981608867482959
+      },
+      "limitations": [
+        "Shared1/A",
+        "High overlap with road density; not exact duplicate",
+        "No automatic deletion of original road density or other core X",
+        "Replacement is separate exploratory matched-sample comparison, original main model unchanged"
+      ]
+    },
+    {
+      "candidate": "osm_junction_node_count_candidate",
+      "classification": "Descriptive-only",
+      "priority": 3,
+      "role": "Retain scale description and design audit; do not prioritize another accident model now",
+      "evidence": {
+        "EXT_I4_max_VIF": 2.9835924409990526,
+        "EXT_I4_free_logA_max_VIF": 8.334655888172529
+      },
+      "limitations": [
+        "Raw amount depends on geographic scale and network representation",
+        "Area adjustment changes estimand and raises joint collinearity",
+        "No proof that counts mainly reflect area or offer accident explanatory benefit"
+      ]
+    }
+  ],
+  "formal_feature_adoption": false,
+  "final_technical_student_acceptance": false,
+  "uncertainty": "No empirical physical-junction accuracy; rare types unobserved and accepted only as disclosed map-QA limitation",
+  "data_expansion_recommendation": "End current data/source/method expansion; review this bounded candidate delivery and decide original Unit6.3 separately. No traffic/VKT prerequisite.",
+  "core_REG_S3_preserved": true
+}

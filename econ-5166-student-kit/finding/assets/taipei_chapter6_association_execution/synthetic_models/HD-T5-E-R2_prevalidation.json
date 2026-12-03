@@ -1,0 +1,21 @@
+{
+  "diagnostics": {
+    "optimizer_success": false,
+    "score_max_per_weight": 4.817069816861883e-10,
+    "minimum_H_eigen_per_weight": 0.0002701911563771329,
+    "H_condition": 1066.559133864504,
+    "max_abs_parameter": 0.343921598283236,
+    "stationary": true,
+    "finite_reliable_point": true,
+    "inference_eligible_curvature": true,
+    "failure_reason": null,
+    "message": "Desired error not necessarily achieved due to precision loss.",
+    "iterations": 57
+  },
+  "objective": 722.0078961800466,
+  "kind": "composition",
+  "J": 5,
+  "reference": 1,
+  "status": "fit saved before validation",
+  "optimizer_attempt_already_charged": true
+}

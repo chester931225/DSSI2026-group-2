@@ -1,0 +1,1439 @@
+Unit 6.2B Continuation — Final QA & Full-city Junction Feature Construction
+1. Research Context and Execution Objective
+本研究正式採用 Research Framework Revision 3.0 — Option F+。
+
+研究題目：
+
+都市空間異質性與交通事故型態之關聯：以臺北市行政里為例。
+
+Urban Spatial Heterogeneity and Traffic Accident Patterns: A Village-Level Analysis of Taipei City。
+
+固定研究骨架：
+- 臺北市12個行政區。
+- 456個固定行政里。
+- 2024–2025年。
+- 44,212件觀測事故。
+- 58,663觀測受傷人次。
+- 原456 × 829 Pooled Association Dataset。
+- 原912 × 829 Annual Association Dataset。
+- 原六組核心假說。
+- 原11項主要統計比較。
+- 原七個主要模型。
+- 原171次正式模型擬合預算。
+目前 Chapter 0–5、Unit 6.1、Unit 6.2、Unit 6.2A 已取得學生最終研究驗收。
+
+正式研究工作量完成度為74%。
+
+Unit 6.2B 第一階段已完成：
+- 歷史 OSM PBF 下載。
+- 原 PBF／SHP 精確快照相容性驗證。
+- 原始道路拓樸重建。
+- INT-S1 方法建置。
+- 人工拓樸測試。
+- 原24里 Pilot。
+- 24組人工 QA 案例。
+- 全市候選建置前的技術資格評估。
+本次執行目標為：
+
+從既有合法 Checkpoint 接續，完成有限 QA 補充、必要人工核准，以及全456里隔離式道路拓樸交會節點候選資料建置。
+
+本次不是重新執行 Unit 6.2B，也不是新增 Unit 6.2C。
+
+2. Explicit Student Authorization
+2.1 Final Student Decisions
+本人主動送出本 Prompt，正式確認以下12項研究決策：
+1. 接受 Unit 6.2B 第一階段技術成果及 PBF／SHP 快照相容性。
+2. 接受本次16案的有限圖資 QA 審查建議，不代表實體路口真值驗證。
+3. 針對8個待確認案例進行一次有限補充 QA。
+4. 正式暫緩 INT-S2-D10／D20，不再搜尋實體路口整合方法。
+5. 採用 INT-S1 作為全市候選建置方法，精確命名為道路拓樸交會節點。
+6. 採用 VB-S1 為主要候選，VB-S2 為邊界敏感度規格。
+7. 增加不確定節點比例及 J＋U 寬鬆候選定義敏感度。
+8. 補充 QA 通過必要人工閘門後，授權完成456里隔離式候選資料。
+9. 執行原21組環境配對及 EXT-I1–I4 共線性診斷。
+10. 暫不正式採用新增變數，不執行新增事故 Outcome 相關或迴歸。
+11. 維持原六組核心假說、11項主要比較、171次模型預算及74%研究進度。
+12. 完成 Unit 6.2B 後停止資料擴張，等待正式研究審查。
+以上為學生本人正式核准。
+
+不得解讀為教師、全體組員或獨立道路調查人員已完成驗收。
+2.2 Authorized Activities
+本單元允許：
+- 登錄第一階段技術成果核准。
+- 登錄16個已接受的有限圖資 QA 案例。
+- 補充8個待確認案例的證據。
+- 對既有道路拓樸及原始 PBF 進行必要局部查詢。
+- 補充 QA 圖與 Node／Way／Tag 證據。
+- 更新版本化候選路口研究契約。
+- 正式暫緩 INT-S2。
+- 通過必要人工 QA 閘門後，建置456里 INT-S1 候選資料。
+- 執行 VB-S1／VB-S2 配對。
+- 建立 J 與 J＋U 候選定義敏感度。
+- 執行原21組環境相關及 EXT-I1–I4 X-only 診斷。
+- 建立有限補充研究建議。
+- 完成 Unit 6.2B 技術交付。
+2.3 Prohibited Activities
+禁止：
+- 重新下載已取得且通過驗證的歷史 PBF。
+- 重新安裝已建立的隔離環境。
+- 修改原 .venv。
+- 安裝其他新工具。
+- 重新進行已驗收的全臺 PBF 解析。
+- 重做已驗收的道路長度相容性分析。
+- 重做原24里 Pilot，除非特定輸出存在可證明的技術錯誤。
+- 重新搜尋 INT-S2 合併距離。
+- 新增實體路口整合方法。
+- 修改原正式研究變數。
+- 修改原 Dataset A、B、C。
+- 修改 Association Pooled／Annual。
+- 新增正式 Feature Registry 欄位。
+- 新增事故 Outcome 相關分析。
+- 擬合事故 Outcome 模型。
+- 修改原六組核心假說及11項主要比較。
+- 修改原171次模型預算。
+- 新增正式 Research Finding。
+- 重新分群。
+- 繼續車流量或 VKT 研究。
+- 自行新增 Unit 6.2C。
+- 執行 Unit 6.3–6.5。
+- Git 寫入。
+
+3. Stage 1 — Checkpoint Recovery and Historical Protection
+Task 1 — Resume from Existing Checkpoint
+優先讀取：
+
+finding/assets/taipei_historical_osm_topology_intersection_construction/
+
+目錄中的：
+- unit62b_checkpoint.json
+- unit62b_completion_report.md
+- unit62b_acceptance_review.json
+- unit62b_full_city_construction_gate.json
+- unit62b_student_decision_handoff.json
+- delivery_manifest.json
+- protected_artifact_registry.json
+- unit62b_research_protocol.json
+- intersection_pilot_human_review.csv
+- intersection_definition_registry_v2_0.json
+實際檔名及路徑以既有正式 Manifest 為準。
+
+確認：
+- 上次完成的 Checkpoint。
+- 上次停止原因。
+- 已完成工作。
+- 已驗證的 PBF。
+- 已建立的道路網絡。
+- 已保存的 INT-S1 節點資料。
+- 原24里 Pilot。
+- 原24案 QA。
+- 尚未完成的全市建置閘門。
+預期前序停止狀態：
+
+Technically eligible, human review pending
+
+以實際 Checkpoint 狀態為準，不得強行覆寫狀態。
+Task 2 — Historical Baseline Verification
+前序已驗收成果應直接重用。
+
+重要歷史結果：
+Item	Historical result
+OSM snapshot	2025-01-01T21:21:00Z
+Unique matched road Way IDs	40,322
+Unresolved required node references	0
+Road classes	15
+Original Pilot villages	24
+GEO-P1 geometric proxies	1,553
+INT-S1 ordinary junction nodes	1,369
+Uncertain nodes	188
+Ramp network nodes	28
+Roundabout entry nodes	4
+Total Pilot candidates	1,589
+Synthetic topology tests	24
+Negative authorization tests	22
+Independent checks	283
+
+上述摘要以原正式成果核對。
+
+不得僅因本 Prompt 列出數值就跳過原 Manifest 驗證。
+
+若發現數值摘要與原正式資料不同，保存差異並以原證據為準，不自行修改歷史成果。
+Task 3 — Protected Artifacts
+完整保護：
+- 原始 PBF 與 SHP。
+- 原 OSM 道路長度及道路密度。
+- 原主要道路比例。
+- 原正式 Association 資料。
+- 原24里 Pilot。
+- 原24案 QA 圖。
+- 原 QA CSV。
+- Chapter 0–5。
+- Unit 6.1、6.2、6.2A。
+- Unit 6.2B 第一階段正式成果。
+- Finding 01–07。
+- E62-A 至 E62-D。
+- 原 Chapter 6 Approved Protocol。
+- 原171次模型預算。
+本次補充成果採版本化新增方式，不直接覆寫前序人工 QA 清冊及交付 Manifest。
+
+原固定資料 SHA-256：
+
+data/processed/association/taipei_association_pooled.csv
+
+83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17
+
+data/processed/association/taipei_association_annual.csv
+
+8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a
+
+其餘指紋以實際已驗收 Manifest 為準。
+Task 4 — Execution Environment
+沿用：
+- 原 Repository。
+- 原 econ-5166-student-kit/。
+- 原 .venv/Scripts/python.exe。
+- 原 dssi-urban-crash kernel。
+- Unit 6.2B 已建立的隔離式 OSM 拓樸環境。
+執行前核對 AGENTS.md、PROJECT.md、FINDING-RULES.md、README.md、適用 skills 及教師 Notebook 範本。
+
+不得因續跑而重新建立環境或安裝套件。
+
+僅允許在必要時重新讀取既有局部 Node／Way 資料。
+
+4. Stage 2 — Formal Student QA Approval Registration
+Task 5 — Register Partial Student Approval
+建立：
+
+unit62b_continuation_student_authorization.json
+
+及：
+
+unit62b_phase1_student_review.json
+
+完整登錄本次12項學生核准。
+
+另外建立：
+
+intersection_pilot_human_review_v2.csv
+
+保留原24案 QA CSV 不變。
+
+新版清冊至少新增：
+Field	Purpose
+Original QA case ID	保留歷史案例識別碼
+Original target	原研究希望驗證的問題
+Original method prediction	原方法分類
+Original Node ID	原審查 Node
+Original evidence	原證據
+Student decision	本次實際學生核准
+Review scope	有限圖資及方法審查
+Remaining issue	尚未解決問題
+Supplemental evidence	本次補充證據
+Supplemental review status	補充審查狀態
+Final gate status	全市建置資格
+
+不可將全部24案直接設定為 Approved。
+Task 6 — Register the 16 Accepted Cases
+學生已正式接受以下16案的有限圖資 QA 審查。
+Case ID	Accepted classification	Research limitation
+OLD-02	Uncertain	隧道及高度衝突保留不確定
+OLD-05	Ordinary topological junction	三分支拓樸
+OLD-06	Ordinary topological junction	四分支拓樸
+OLD-07	Ordinary topological junction	多分支拓樸，非實體六岔路口真值
+OLD-09	Ordinary topological junction	原始節點連接證據
+OLD-11	Ordinary topological junction	複雜路口可能具有多個節點
+OLD-12	Ordinary topological junction	保留鄰近節點，不強制合併
+NEW-01	Ordinary topological junction	三分支拓樸
+NEW-02	Ordinary topological junction	四分支拓樸
+NEW-03	Ordinary topological junction	五分支拓樸
+NEW-04	Roundabout entry node	不計為普通交會節點
+NEW-05	Uncertain	匝道及高度衝突
+NEW-06	Uncertain	橋梁端點連接不確定
+NEW-07	Uncertain	高度標記衝突
+NEW-08	Uncertain	道路通行限制
+NEW-10	Ordinary topological junction	鄰近節點不強制整合
+
+對以上16案設定：
+- Student review completed。
+- Student decision accepted。
+- Review scope：limited map-based and methodological QA。
+- Independent ground truth verified：false。
+接受 uncertain 分類代表接受保守的不確定性處理，不代表該節點被核准為普通交會節點。
+
+不得重新審查全部16案，除非本次發現會影響既有方法的實質系統性錯誤。
+Task 7 — Preserve the Eight Pending Cases
+以下8案保留待補充確認。
+Case ID	Issue
+OLD-01	QA 中心位置與實際 Node 對應
+OLD-03	共界案例 fallback
+OLD-04	非唯一空間配對案例 fallback
+OLD-08	原中心與普通交會 Node 對應
+OLD-10	原中心與普通交會 Node 對應
+NEW-09	同座標不同 Node 案例 fallback
+NEW-11	行政里邊界證據不足
+NEW-12	Area highway 案例 fallback
+
+本次只補充上述8案。
+
+不新增全面 QA 樣本，也不重新選取24個 Pilot 行政里。
+
+5. Stage 3 — Bounded Supplemental QA
+Task 8 — Original Center versus Actual Node
+針對以下三案：
+Case ID	Original point ID	Target Node ID	Reported classification
+OLD-01	GP000016	2490691766	ramp_network_junction
+OLD-08	GP000696	385078561	ordinary_topological_junction
+OLD-10	GP000764	4449312417	ordinary_topological_junction
+
+核對原始 QA 中心與實際被審查的 OSM Node 是否為同一位置。
+
+從既有候選資料及原始 PBF 局部查詢取得：
+- 原 GEO-P1 point ID。
+- 原 QA center EPSG:3826 座標。
+- 實際 Node ID。
+- 實際 Node EPSG:3826 座標。
+- 原中心與 Node 的距離（m）。
+- 相連 Way ID。
+- Physical branch count。
+- Highway tags。
+- Bridge／Tunnel／Layer tags。
+- Junction tags。
+- Access／Motor vehicle access tags。
+- 原方法分類。
+- 分類理由。
+- Node 配對選擇理由。
+- 是否存在其他更接近的候選 Node。
+- 目標 Node 是否位於原 QA 圖顯示範圍內。
+重要原則：
+
+原幾何交點與新拓樸 Node 不必然位於相同位置。
+
+但不能在未建立合法配對關係的情況下，使用鄰近的普通 Node 證明原幾何交點已確認為道路交會。
+
+若原中心沒有符合資格的拓樸節點，應明確記錄：
+
+no_topological_junction_at_original_location
+
+附近 Node 應作為獨立道路拓樸證據，而非原位置的直接替代。
+Required Figure Revision
+為三案各建立補充 QA 圖。
+
+圖上同時標示：
+- 原 GEO-P1 位置。
+- 原 QA 黑圈中心。
+- 實際目標 OSM Node。
+- 目標 Node ID。
+- 原中心與目標 Node 的連線。
+- 距離。
+- 普通、匝道、不確定或特殊分類。
+- 道路分支。
+- 必要的高度及通行屬性。
+原六張 QA 圖保持不變。
+
+另存補充圖，不覆寫歷史檔案。
+Task 9 — Fallback Target Verification
+針對四個 fallback 案例，執行一次有限目標查詢。
+Case ID	Original target	Historical fallback Node
+OLD-03	行政里共界路口	1491309766
+OLD-04	重疊及非唯一配對	3800441809
+NEW-09	同座標但不同 Node	293868000
+NEW-12	Area highway	305937176
+
+本次允許取消原300公尺案例間隔限制。
+
+除此之外：
+- 保留原目標類型定義。
+- 保留原固定道路資料。
+- 保留原24里 Pilot 及既有道路拓樸工作範圍。
+- 不擴大至其他城市。
+- 不下載新資料。
+- 不進行新的大規模空間搜尋。
+每項目標最多補充一個具明確證據的真實案例。
+
+若有多個符合資格的案例，採事前固定的確定性選擇規則，例如依原候選識別碼或 Node ID 排序。
+
+不得根據事故資料或模型表現選擇案例。
+OLD-03 — True Boundary Junction
+查詢真正位於固定行政里共同邊界的合格候選節點。
+
+須區分：
+- 真正位於共界。
+- 僅接近共界。
+- 位於行政里內部。
+- 幾何運算精度造成的微小距離。
+不得使用任意新增 buffer 將接近共界的節點直接認定為共界節點。
+OLD-04 — Nonunique Spatial Assignment
+查詢可能受到原行政里重疊、多重空間配對或非唯一配對影響的實際候選節點。
+
+保留原行政里幾何。
+
+不自行修復幾何。
+
+明確區分共界與面積重疊，不將兩者一律使用相同分配政策。
+NEW-09 — Coincident Distinct Nodes
+查詢具有相同或重合空間座標、但具不同 OSM Node ID 的實際案例。
+
+核對：
+- 各自 Node ID。
+- 各自 Way references。
+- 原始網絡連接。
+- 是否確實為不同道路分支。
+- 是否存在高度或道路功能差異。
+不得僅因座標相同就將兩個 Node 合併。
+NEW-12 — Area Highway
+查詢原始 OSM 物件中具有相關面狀道路標籤的實際案例。
+
+核對：
+- highway。
+- area。
+- area:highway（如存在）。
+- Geometry type。
+- Node references。
+- 原道路網絡納入資格。
+不得將面狀道路的外框直接視為可通行道路中心線。
+No-observed-case Policy
+如果取消300公尺間隔限制後仍無法取得符合原定義的案例，必須停止該類型搜尋。
+
+保存：
+- 搜尋範圍。
+- 搜尋條件。
+- 實際符合條件的案例數。
+- 原始資料是否缺少所需標籤。
+- 對應人工拓樸測試是否存在及通過。
+- 原目標問題是否仍存在技術風險。
+可標記：
+
+real_case_not_observed
+
+若對應人工測試確實通過，可另記：
+
+synthetic_validation_passed
+
+不得將找不到案例宣稱為已通過真實資料驗證。
+
+原 fallback 案例本身繼續保留，不刪除或改寫歷史目標。
+Task 10 — Boundary Evidence for NEW-11
+針對：
+- QA case：NEW-11。
+- Node ID：314697918。
+- Method：ordinary_topological_junction。
+重新繪製局部 QA 圖，加入原固定行政里邊界。
+
+至少保存：
+Item	Required result
+Node coordinates	EPSG:3826
+Nearest village boundary distance	公尺
+Intersecting village IDs	實際 CPTVID
+Strict interior matches	數量及 ID
+Boundary matches	數量及 ID
+Overlap flag	是否存在非唯一面積重疊
+VB-S1 assignment	實際結果
+VB-S2 assignment	實際結果
+Assignment weights	各行政里分配權重
+Unassigned reason	如適用
+
+若 NEW-11 只是靠近共界而實際位於單一行政里內部，兩種規格可能得到完全相同的結果。
+
+不得為了產生邊界敏感度案例而改變其配對結果。
+Task 11 — Supplemental QA Summary
+建立：
+
+unit62b_supplemental_qa_results.csv
+
+及：
+
+unit62b_supplemental_qa_evidence.json
+
+每一案至少包含：
+- 原案例 ID。
+- 原待確認問題。
+- 補充方法。
+- 實際證據。
+- 技術判斷。
+- 尚未確認的限制。
+- 是否涉及系統性方法錯誤。
+- 是否需要修改候選方法。
+- 是否仍阻擋全市建置。
+- 是否需要學生再確認。
+不得將 Codex 的技術補充審查冒充新的學生核准。
+
+6. Stage 4 — Revised INT-S1 Candidate Contract
+Task 12 — Formal Deferral of INT-S2
+正式登錄：
+- INT-S2-D10：Deferred。
+- INT-S2-D20：Deferred。
+- Physical intersection consolidation：Deferred。
+保留其歷史 Blocked 狀態、失敗證據及原方法 Registry。
+
+不得刪除原研究成果。
+
+不再進行：
+- 距離門檻搜尋。
+- DBSCAN 或其他空間分群式路口整合。
+- 新的實體路口合併規則。
+- OSMnx 路口合併方法探索。
+- 擴張人工實體路口真值調查。
+本次研究對象不再是精確的獨立實體路口，而是：
+
+OSM Road Network Topological Junction Nodes。
+
+中文統一使用：
+
+OSM 道路拓樸交會節點。
+Task 13 — INT-S1 Classification Contract
+保留原 INT-S1 已驗證分類規則。
+
+主要候選分類：
+Classification	Meaning	Main J inclusion
+Ordinary topological junction	普通拓樸交會節點	Yes
+Uncertain junction	高度、通行或其他不確定性	No
+Ramp network junction	匝道網絡交會	No
+Roundabout entry node	圓環入口	No
+
+核對原正式 Registry 是否另有其他合法類別。
+
+不得將所有特殊節點一律重新分類為普通交會。
+
+不同類別須保持互斥；同一 Node 不得因不同 Way 或分支而重複計數。
+
+若局部 QA 揭露真正的演算法錯誤：
+1. 保存原結果。
+2. 說明錯誤及影響範圍。
+3. 提出最小必要修訂。
+4. 暫停受影響方法的全市建置。
+5. 等待學生核准。
+不得以本次有限 QA 授權為由，自行修改已凍結的 INT-S1 分類政策。
+Task 14 — Candidate Naming and Definitions
+建立版本化：
+
+intersection_definition_registry_v2_1.json
+
+主要候選：
+Suggested field	Definition
+osm_junction_node_count_candidate	普通拓樸交會節點數
+osm_junction_node_density_candidate	普通拓樸交會節點數／固定面積
+osm_junction_nodes_per_road_km_candidate	普通拓樸交會節點數／相容道路長度
+osm_uncertain_junction_node_count_candidate	不確定交會節點數
+osm_uncertain_junction_node_share_candidate	不確定節點占普通與不確定節點合計比例
+osm_ramp_junction_node_count_candidate	匝道網絡交會節點數
+osm_roundabout_entry_node_count_candidate	圓環入口節點數
+
+所有候選欄位必須標示：
+
+formal_feature_adoption = false
+
+不得直接加入原正式 Feature Registry。
+
+原候選欄位與新精確命名應建立 crosswalk，不能直接覆寫歷史結果。
+Task 15 — Conservative and Expanded Candidate Definitions
+定義：
+- \(J_i\)：行政里 \(i\) 內普通拓樸交會節點數。
+- \(U_i\)：行政里 \(i\) 內不確定交會節點數。
+- \(R_i\)：匝道網絡交會節點數。
+- \(Q_i\)：圓環入口節點數。
+- \(A_i\)：原固定行政里面積（km²）。
+- \(L_i\)：相容 PBF 道路長度（km）。
+Main conservative specification
+\[
+Count_i^{J}=J_i
+\]
+
+\[
+Density_i^{J}=\frac{J_i}{A_i}
+\]
+
+\[
+PerKm_i^{J}=\frac{J_i}{L_i}
+\]
+
+Uncertainty diagnostic
+\[
+UncertaintyShare_i
+=
+\frac{U_i}{J_i+U_i}
+\]
+
+若 \(J_i+U_i=0\)，比例保留 NA。
+Expanded sensitivity specification
+\[
+Count_i^{JU}=J_i+U_i
+\]
+
+\[
+Density_i^{JU}=\frac{J_i+U_i}{A_i}
+\]
+
+\[
+PerKm_i^{JU}=\frac{J_i+U_i}{L_i}
+\]
+
+明確說明：
+- J 是依目前保守定義計算的普通拓樸交會節點。
+- J＋U 是納入不確定節點的寬鬆候選規格。
+- J＋U 不代表所有不確定節點均為真實普通路口。
+- J 與 J＋U 不是實體路口數的嚴格上下界。
+- 不確定比例不是已知誤判率。
+- 匝道及圓環入口不自動加入 J＋U。
+保留所有原分類，不因研究解釋方便而刪除不確定節點。
+
+7. Stage 5 — Full-city Construction Gate
+Task 16 — Final Qualification Assessment
+建立：
+
+unit62b_full_city_construction_gate_v2.json
+
+在完成8案有限補充 QA 後，重新核對：
+Requirement	Required status
+歷史 PBF 已取得	Pass
+PBF／SHP 精確快照一致	已驗收
+原道路分類及長度相容性	已驗收
+原道路網絡完整性	已驗收
+原 INT-S1 人工拓樸測試	已驗收
+原24里 Pilot	已驗收第一階段成果
+原16案圖資 QA	Student accepted
+剩餘8案補充 QA	Complete or explicitly qualified
+INT-S2	Deferred
+INT-S1 候選定義	Frozen
+VB-S1／VB-S2	Frozen
+不確定節點政策	Frozen
+未解決重大系統性錯誤	None
+必要人工審查	Approved
+
+不要求 INT-S2 成功。
+
+不要求每種少見道路類型都能取得真實資料案例，但必須具備足夠的人工測試、明確處理政策及限制說明。
+
+若缺少真實案例且相應方法亦未經驗證，不得以 Not applicable 自動解除研究阻礙。
+Task 17 — Conditional Execution Decision
+根據實際成果，判定以下三種狀態。
+Status A — Full-city Construction Authorized
+適用條件：
+- 技術資格已完成。
+- 本次必要補充證據已取得。
+- 無重大未解決方法錯誤。
+- 所有必要人工核准均已取得。
+此時依學生已授權的條件，接續執行全456里候選建置。
+Status B — Additional Human Review Required
+適用條件：
+- 技術資格具備。
+- 補充 QA 已完成。
+- 仍有必要學生審查未完成。
+此時必須：
+- 保存補充8案的全部證據。
+- 保存待核准清冊。
+- 保存 Checkpoint。
+- 回報下一個合法工作。
+- 停止於全市建置前。
+本 Prompt 已核准的是16案及補充 QA 的執行，不代表學生已事先接受尚未產出的8案結果。
+
+不得將新的人工審查狀態自行標記為 Approved。
+Status C — Construction Blocked
+適用條件：
+- 發現實質方法錯誤。
+- 必要道路拓樸或空間配對無法可靠確認。
+- 資料口徑不相容。
+- 重要不確定性無法透過本次有限 QA 處理。
+此時保存證據並停止全市建置。
+
+本次不得自動新增 Unit 6.2C，不進行新的大規模資料改善。
+
+8. Stage 6 — Conditional Full-city Candidate Construction
+本 Stage 僅於 Status A 下執行。
+Task 18 — Reuse Existing Full-network Topology
+沿用已保存的歷史道路網絡及 INT-S1 候選節點。
+
+不得重複解析全臺 PBF，除非必要候選資料確實未保存，且原 Checkpoint 明確要求剩餘處理。
+
+若需要補跑部分程式：
+- 只執行必要未完成工作。
+- 記錄實際重新運算範圍。
+- 保留原成果。
+- 不重新搜尋道路拓樸參數。
+每個候選 Node 保留：
+- Node ID。
+- EPSG:3826 coordinates。
+- Connected Way IDs。
+- Physical branch count。
+- Original INT-S1 classification。
+- Uncertainty reason。
+- Spatial assignment。
+- Source snapshot。
+- Method version。
+Task 19 — Spatial Assignment
+VB-S1 — Primary Specification
+依原已核准規則，使用唯一行政里內部配對。
+
+對共界、重疊、孔洞及非唯一配對等情形，保留原資格政策。
+
+未取得合法唯一里內配對的節點，不得強制指定至最近行政里。
+VB-S2 — Boundary Sensitivity Specification
+對符合原資格的共同邊界節點，依實際相鄰行政里等比例分配。
+
+若共有 \(k\) 個符合資格的相鄰里：
+\[
+w_{ij}=\frac{1}{k}
+\]
+
+且：
+\[
+\sum_{i=1}^{k}w_{ij}=1
+\]
+
+對原幾何面積重疊、孔洞或其他不合法多重配對，不得未經核准直接套用共界等比例政策。
+
+區分：
+- Unique citywide nodes。
+- Unique interior assignments。
+- Boundary assignments。
+- Weighted boundary assignments。
+- Unassigned nodes。
+- Nonunique overlap cases。
+VB-S2 的計數可能為非整數，須標示為加權節點數。
+
+不得解讀成實際觀測到的非整數實體路口。
+Task 20 — Four Bounded Candidate Specifications
+只建立以下有限規格。
+Specification ID	Node definition	Boundary policy	Role
+INT-S1-J-VB1	普通節點 J	VB-S1	Primary
+INT-S1-J-VB2	普通節點 J	VB-S2	Boundary sensitivity
+INT-S1-JU-VB1	普通＋不確定節點	VB-S1	Definition sensitivity
+INT-S1-JU-VB2	普通＋不確定節點	VB-S2	Combined descriptive sensitivity
+
+不新增其他距離參數、道路類別或路口整合方法。
+
+四項規格僅作候選資料及描述性敏感度，不代表新增四套正式事故研究模型。
+Task 21 — Compatible Road Length
+每公里交會節點數必須使用相容道路網絡長度。
+
+核對：
+- PBF-based compatible road length。
+- Original effective SHP road length。
+- Inclusive road length。
+- 原扣除共同里界線段政策。
+- VB-S1／VB-S2 配對差異。
+- 原道路類別相容性。
+分開保存原道路長度及新候選相容分母。
+
+不得覆寫原道路密度。
+
+只有口徑相容時，才能核對：
+\[
+\frac{J_i}{A_i}
+=
+\frac{J_i}{L_i}\times\frac{L_i}{A_i}
+\]
+
+若使用不同口徑的原道路長度，不得宣稱上述恆等式必然成立。
+
+若 \(L_i=0\) 或無法可靠測量，每公里節點數應為 NA，而非零。
+Task 22 — Candidate Data Delivery
+建立隔離式候選資料目錄：
+
+data/processed/unit62b_intersection_candidates/
+
+建議主要資料：
+
+candidate_taipei_village_junction_features.csv
+
+資料需包含完整456里骨架。
+Field family	Required content
+Identification	CPTVID、District、Village
+Fixed geography	Area、原地理識別
+Original roads	原道路長度、道路密度、主要道路比例
+Compatible roads	相容 PBF 道路長度
+Main candidates	J、J/A、J/L
+Quality indicators	U、U/(J+U)
+Special categories	Ramp、Roundabout
+Definition sensitivity	J＋U、(J＋U)/A、(J＋U)/L
+Boundary sensitivity	VB-S1、VB-S2
+Validity	Valid、Missing、Uncertain
+Source	PBF snapshot、SHA
+Method	INT-S1、Method version
+
+允許使用 wide-format 主資料及 long-format 規格明細。
+
+需提供正式 schema 及欄位說明。
+
+真實零值與無法測量的缺失值必須區分。
+
+若未通過全市建置資格，不得產生虛構456里資料或全 NA placeholder 作正式成果。
+
+9. Stage 7 — Full-city Quality and Descriptive Diagnostics
+Task 23 — Citywide Candidate Summary
+對全部合法候選規格回報：
+- 全市唯一候選節點數。
+- 普通交會節點數。
+- 不確定節點數。
+- 匝道節點數。
+- 圓環入口節點數。
+- 唯一行政里內部配對數。
+- 共界節點數。
+- 未配對節點數。
+- 不確定節點比例。
+- 各行政區統計。
+行政里層級至少提供：
+- Valid N。
+- Missing N。
+- Zero count。
+- Mean。
+- Standard deviation。
+- Minimum／maximum。
+- P5、P25、P50、P75、P95。
+- IQR。
+區分全市節點總數與典型行政里平均值。
+Task 24 — Measurement Uncertainty Distribution
+原24里 Pilot 發現188個不確定節點，其中劍潭里有99個。
+
+因此須特別檢查不確定節點是否集中於少數行政里。
+
+至少呈現：
+- 456里不確定節點數分布。
+- 456里不確定節點比例分布。
+- 各行政區的不確定節點分布。
+- 不確定節點原因分類。
+- 不確定節點數最高的10里。
+- 不確定比例最高的10里。
+- 普通節點與不確定節點的空間分布。
+不確定比例的排名須同時附分母，避免極少數節點造成100%比例而被過度解讀。
+
+不得將不確定比例直接稱為方法誤差率。
+
+不得自動刪除高不確定比例行政里。
+Task 25 — Definition Sensitivity
+比較：
+- J versus J＋U。
+- J/A versus (J＋U)/A。
+- J/L versus (J＋U)/L。
+至少回報：
+Diagnostic	Description
+Absolute difference	各里絕對差異
+Relative difference	各里相對差異
+Pearson	連續數值一致性
+Spearman	排序一致性
+Median difference	典型行政里差異
+P95 difference	較大差異程度
+Maximum difference	極端案例
+Geographic concentration	地理集中程度
+
+原 J 為零時，相對差異不可直接除以零。
+
+保留合法 NA 政策。
+Task 26 — Boundary Sensitivity
+比較 VB-S1 與 VB-S2：
+- 全市候選節點計數差異。
+- 受影響行政里數。
+- 每里計數差異。
+- 每里密度差異。
+- 每公里道路節點數差異。
+- 邊界影響較大的行政里。
+- 行政區分布。
+- 未分配及非唯一配對原因。
+不得因 VB-S2 使全市涵蓋率提高，就宣稱其為更準確的物理路口計數。
+
+主要候選仍為 VB-S1。
+Task 27 — Geographic Visualizations
+至少建立以下全市地圖：
+1. 普通拓樸交會節點數。
+2. 普通拓樸交會節點密度。
+3. 每公里道路交會節點數。
+4. 不確定節點數。
+5. 不確定節點比例。
+6. J＋U 定義敏感度。
+7. VB-S1／VB-S2 邊界敏感度。
+沿用原固定行政里地理資料、中文字型及視覺化規範。
+
+所有圖表明確使用「道路拓樸交會節點」，不得簡稱為已確認實體路口。
+
+10. Stage 8 — Incremental Environmental Information
+Task 28 — Fixed 21 Environmental Associations
+主要候選變數：
+- 普通交會節點數 J。
+- 普通交會節點密度 J/A。
+- 每公里道路交會節點數 J/L。
+既有七項環境變數：
+1. population_density
+2. elderly_ratio
+3. children_ratio
+4. osm_road_density
+5. osm_major_road_ratio
+6. observed_signal_location_density
+7. crosswalk_area_ratio
+主要探索範圍：
+\[
+3\times7=21
+\]
+
+組環境配對。
+
+主要規格固定為 INT-S1-J-VB1。
+
+每組計算：
+- Pearson correlation。
+- Spearman correlation。
+- Pairwise valid N。
+- 缺失數。
+- 真實零值。
+- 數學依賴旗標。
+- 共同分母旗標。
+- 資料測量限制。
+21組配對須全部保留。
+
+不可計算時保留 NA 及原因，不得以0替代。
+
+不進行一般 iid 顯著性檢定。
+
+不計算任何事故 Outcome 的相關係數。
+
+不將 J＋U 及 VB-S2 再機械式展開為新的完整相關矩陣；其敏感度以 Stage 7 已核准的候選數值及排序比較為主。
+Task 29 — Incremental Information Interpretation
+重點回答：
+1. 路口節點密度是否與原道路密度高度相關？
+2. 每公里交會節點數是否呈現不同道路網絡資訊？
+3. 交會節點數是否主要反映行政里規模？
+4. 候選路口資訊與人口密度有何關係？
+5. 候選路口資訊與主要道路比例有何關係？
+6. 號誌位置與行人穿越道是否呈現相容的環境輪廓？
+7. 不確定節點是否可能影響候選變數的解讀？
+注意：
+- 高相關不必然代表兩項變數完全重複。
+- 低相關不代表候選變數具有較佳事故解釋能力。
+- 號誌及行人穿越道不構成獨立路口真值。
+- 原24里 Pilot 是道路密度極端選樣，不能代替全456里結果。
+
+11. Stage 9 — EXT-I1–I4 Model Design Diagnostics
+Task 30 — Frozen Candidate Designs
+原主要模型 REG-S3 維持：
+- 人口密度。
+- 高齡人口比例。
+- 幼年人口比例。
+- 道路密度。
+- 主要道路比例。
+- 行政區固定效果。
+- 截距。
+建立以下未正式採用的 X-only 設計矩陣。
+Design ID	Specification
+REG-S3	原五項核心變數＋行政區固定效果
+EXT-I1	REG-S3＋普通交會節點密度
+EXT-I2	REG-S3＋每公里普通交會節點數
+EXT-I3	REG-S3 中以普通交會節點密度替代道路密度
+EXT-I4	REG-S3＋普通交會節點數，另檢查面積控制
+
+所有設計均以主要候選規格 INT-S1-J-VB1 為基礎。
+
+EXT-I4 額外比較原核准的自由面積控制概念，但不建立新的正式事故模型。
+Task 31 — X-only Diagnostics
+對各設計執行：
+- Eligible N。
+- Number of predictors。
+- Number of design columns。
+- Matrix rank。
+- Singular values。
+- VIF。
+- 原尺度 condition number。
+- 標準化尺度 condition number。
+- 行政區內變異。
+- 零變異問題。
+- 缺失資料問題。
+- Matched-sample comparison。
+可透過矩陣投影、QR 或其他已驗證線性代數方法計算 VIF。
+
+不得使用事故 Outcome。
+
+不得擬合 Fractional Logit、PPML 或其他事故模型。
+
+所有 X-only 診斷不得計入正式171次事故 Outcome 模型預算。
+Task 32 — Mathematical Dependence Warning
+若路口密度、每公里路口節點數及道路密度使用一致分子分母：
+\[
+ID_i=IR_i RD_i
+\]
+
+當全部變數為正：
+\[
+\log(ID_i)
+=
+\log(IR_i)+\log(RD_i)
+\]
+
+因此不得提出將三項對數變數同時放入同一模型的設計。
+
+本次不額外建立 EXT-I5、EXT-I6 或其他變數組合。
+
+即使 VIF 較高，也不得自動刪除原五項核心研究變數。
+
+12. Stage 10 — Research Adoption Assessment
+Task 33 — Candidate Feature Recommendation
+依實際全市成果評估：
+Dimension	Evaluation
+Conceptual validity	是否具有明確拓樸研究意義
+Data compatibility	是否與原道路資料相容
+Geographic coverage	是否完整涵蓋456里
+Uncertainty	是否高度集中於特定地區
+Boundary sensitivity	是否受到共界處理影響
+Definition sensitivity	J 與 J＋U 是否存在重大差異
+Incremental information	是否補充原道路密度資訊
+Collinearity	是否可合理加入補充設計
+Interpretability	是否容易清楚解釋
+Reproducibility	是否可由既有資料重現
+
+分別評估：
+- 普通交會節點數。
+- 普通交會節點密度。
+- 每公里道路交會節點數。
+建議分類：
+- Recommended for supplementary adoption。
+- Conditional adoption。
+- Descriptive-only。
+- Not recommended。
+- Blocked。
+不得自行將任何變數正式加入 Dataset B。
+Task 34 — Bounded Future Model Proposal
+根據已核准的 EXT-I1–I4 設計，提出有限補充模型建議。
+
+優先研究問題為：
+
+道路密度與路口附近事故比例之間的條件關聯，在納入道路拓樸交會資訊後是否改變？
+
+建議比較原模型與：
+- 加入普通交會節點密度。
+- 加入每公里道路交會節點數。
+- 以普通交會節點密度替代道路密度。
+- 有限的節點定義敏感度。
+實際推薦模型數量依本次成果決定。
+
+補充研究必須採相同樣本比較，避免因樣本變化誤判係數差異。
+
+明確提出未來額外模型預算，但不執行、不核准、不增加原171次正式模型上限。
+
+不得將係數變化宣稱為：
+- 因果中介效果。
+- 已證明的道路事故機制。
+- 新變數造成的事故風險變化。
+所有新研究問題均屬 Unit 6.2 結果出現後提出的探索性延伸研究。
+
+13. Formal Deliverables
+Task 35 — Versioned Research Notebook
+沿用原 Unit 6.2B 已建立的研究及處理 Notebook。
+
+採版本化續篇或獨立補充 Notebook 保存新結果，優先避免覆寫已受保護的第一階段 Notebook。
+
+建議新增：
+
+finding/taipei_historical_osm_topology_intersection_continuation.ipynb
+
+建議章節：
+1. Research Background。
+2. Phase 1 Accepted Results。
+3. Student Authorization。
+4. Checkpoint Recovery。
+5. Sixteen Accepted QA Cases。
+6. Eight Pending QA Cases。
+7. Supplemental Node Location Verification。
+8. Fallback Target Verification。
+9. Boundary Evidence。
+10. Revised INT-S1 Contract。
+11. INT-S2 Deferral。
+12. Full-city Construction Gate。
+13. Full-city Candidate Features。
+14. Measurement Uncertainty。
+15. Definition Sensitivity。
+16. Boundary Sensitivity。
+17. Environmental Correlations。
+18. EXT-I1–I4 Diagnostics。
+19. Candidate Adoption Assessment。
+20. Independent Verification。
+21. Research Limitations。
+22. Student Decision Handoff。
+符合教師原 Notebook 範本。
+
+若停留於人工 QA 閘門，後續條件性章節須明確標記 Not executed 及原因。
+
+不得填入虛構分析結果。
+Task 36 — Asset Directory
+沿用原 Unit 6.2B asset directory，但本次成果須採獨立版本或 continuation 子目錄。
+
+建議新增以下檔案。
+QA and Governance
+File	Purpose
+unit62b_continuation_student_authorization.json	本次12項授權
+unit62b_phase1_student_review.json	第一階段驗收
+intersection_pilot_human_review_v2.csv	版本化 QA 清冊
+unit62b_supplemental_qa_results.csv	8案補充結果
+unit62b_supplemental_qa_evidence.json	完整補充證據
+qa_center_node_location_audit.csv	原中心與實際 Node
+qa_fallback_target_verification.csv	四案 fallback 核對
+qa_boundary_assignment_review.csv	邊界案例
+intersection_definition_registry_v2_1.json	新精確候選定義
+intersection_method_deferral.json	INT-S2 暫緩
+unit62b_full_city_construction_gate_v2.json	全市閘門
+
+Conditional Full-city Analysis
+File	Purpose
+junction_candidate_feature_registry.json	候選變數
+junction_spatial_assignment_diagnostics.csv	空間配對
+junction_descriptive_statistics.csv	敘述統計
+junction_district_summary.csv	行政區統計
+junction_uncertainty_diagnostics.csv	不確定性
+junction_definition_sensitivity.csv	J／J＋U
+junction_boundary_sensitivity.csv	VB-S1／VB-S2
+junction_environmental_correlations.csv	21組相關
+junction_candidate_vif.csv	VIF
+junction_candidate_design_diagnostics.json	EXT-I1–I4
+
+Final Assessment
+File	Purpose
+junction_candidate_adoption_proposal.json	變數採用建議
+junction_supplementary_model_proposal.json	補充模型提案
+unit62b_continuation_independent_verification.json	獨立驗證
+unit62b_continuation_negative_tests.json	負向授權測試
+unit62b_continuation_acceptance_review.json	技術驗收
+unit62b_continuation_checkpoint.json	最新恢復點
+unit62b_continuation_completion_report.md	成果報告
+unit62b_final_student_decision_handoff.json	最終交接
+delivery_manifest_continuation.json	本次成果清冊
+
+允許依實際 Repository 規範合併檔案。
+
+不覆寫原第一階段 Manifest。
+
+14. Independent Verification
+Task 37 — Independent Numerical and Data Checks
+至少核對下列項目：
+1. 原歷史 PBF SHA 保持。
+2. 原 SHP SHA 保持。
+3. 原正式 Association 資料 SHA 保持。
+4. 原道路長度及主要道路比例未修改。
+5. 原24里 Pilot 未修改。
+6. 原24案 QA 歷史清冊保持。
+7. 16案正式學生核准正確登錄。
+8. 8案待確認範圍保持。
+9. 原中心與實際 Node 座標及距離。
+10. Fallback 與真正目標案例區分。
+11. 找不到真實案例時未虛構通過。
+12. INT-S2 正式暫緩。
+13. INT-S1 原分類政策保持。
+14. 普通與不確定節點互斥。
+15. 同一 Node 不重複計數。
+16. 匝道及圓環入口獨立分類。
+17. VB-S1 唯一里內配對。
+18. VB-S2 合法共界分配。
+19. 分配權重加總。
+20. 456里完整骨架。
+21. J＋U 計算正確。
+22. 不確定比例正確。
+23. 道路長度分母相容性。
+24. 面積分母相容性。
+25. 路口節點密度公式。
+26. 每公里道路節點數公式。
+27. 零值與 NA 政策。
+28. 定義敏感度。
+29. 邊界敏感度。
+30. 21組環境配對完整性。
+31. Pearson／Spearman 計算。
+32. EXT-I1–I4 設計矩陣。
+33. VIF 及 rank。
+34. 原核心研究契約保持。
+35. 171次預算保持。
+36. 正式研究進度74%。
+37. 新事故 Outcome 相關為零。
+38. 真實事故 Outcome 模型擬合為零。
+39. 新正式研究變數為零。
+40. Git 寫入為零。
+尚未執行的條件性工作應標示 Not executed 或 Not applicable。
+
+不得將其宣稱為已通過數值驗證。
+Task 38 — Negative Authorization Tests
+確認執行閘門能拒絕：
+- 重複下載歷史 PBF。
+- 修改原研究環境。
+- 重做已驗收工作。
+- 將未核准8案標記為學生 Approved。
+- 將 fallback 冒充原目標案例。
+- 重新啟用 INT-S2。
+- 未通過人工閘門即建置456里。
+- 未核准即合併新候選欄位至正式資料。
+- 執行事故 Outcome 相關。
+- 執行事故 Outcome 模型。
+- 修改原171次預算。
+- 修改原核心假說。
+- 自行新增 Unit 6.2C。
+- 自行進入 Unit 6.3。
+- Git 寫入。
+
+15. Checkpoint Continuation
+沿用既有 Checkpoint Recovery，不重啟 Unit 6.2B。
+
+建議新增以下續跑階段：
+Checkpoint	Stage
+C01	Existing checkpoint verified
+C02	Phase 1 student approval registered
+C03	Sixteen QA approvals registered
+C04	Three center-node audits
+C05	Four fallback target audits
+C06	NEW-11 boundary audit
+C07	Supplemental QA completed
+C08	INT-S1 contract frozen
+C09	Full-city construction gate
+C10	Conditional 456-village construction
+C11	Measurement and boundary diagnostics
+C12	Fixed 21 environmental associations
+C13	EXT-I1–I4 diagnostics
+C14	Candidate adoption assessment
+C15	Independent verification
+C16	Final student handoff
+
+每個 Checkpoint 保存：
+- 前序 Checkpoint。
+- 已完成工作。
+- 尚未完成工作。
+- 歷史固定輸入 SHA。
+- 本次成果 SHA。
+- 學生核准狀態。
+- 技術審查狀態。
+- 待人工核准事項。
+- 全市建置狀態。
+- 下一個合法工作。
+若因額度限制而中斷，沿用原 Auto Resume 機制。
+
+不得因收到自動續跑指令而略過人工審查閘門。
+
+16. Acceptance Criteria
+#	Acceptance criterion
+1	原 Checkpoint 正確恢復
+2	未重做已驗收工作
+3	原歷史成果保持
+4	第一階段學生驗收登錄
+5	16案 QA 核准登錄
+6	8案補充範圍保持
+7	OLD-01 中心／Node 核對
+8	OLD-08 中心／Node 核對
+9	OLD-10 中心／Node 核對
+10	OLD-03 真實共界查詢
+11	OLD-04 非唯一配對查詢
+12	NEW-09 同座標不同 Node 查詢
+13	NEW-12 Area highway 查詢
+14	NEW-11 邊界證據
+15	Fallback 政策正確
+16	INT-S2 正式暫緩
+17	INT-S1 精確變數命名
+18	J 與 U 定義明確
+19	J＋U 敏感度契約
+20	VB-S1／VB-S2 契約
+21	全市建置閘門正確
+22	必要人工核准未被略過
+23	456里候選資料或合法停止
+24	相容道路分母
+25	不確定性診斷
+26	定義敏感度
+27	邊界敏感度
+28	全市敘述統計
+29	全市候選地圖
+30	21組環境相關
+31	EXT-I1–I4 共線性診斷
+32	候選變數採用建議
+33	有限補充模型提案
+34	Notebook 乾淨執行
+35	獨立驗證
+36	負向授權測試
+37	原正式研究契約保持
+38	正式模型預算171
+39	研究進度74%
+40	新事故 Outcome 分析為零
+41	正式事故模型擬合為零
+42	正式新增變數為零
+43	Git 寫入為零
+44	最終 Checkpoint 及 Manifest
+45	最終學生研究交接
+
+各項據實標記 Pass、Fail、Blocked、Not applicable 或 Pending human review。
+
+不得為追求45項全部通過而降低資料資格。
+
+17. Completion Report
+使用繁體中文產出完整成果報告。
+
+本次報告重點是最後的 QA 問題是否獲得解決，以及候選交會節點是否值得正式納入補充研究。
+A. Executive Summary
+直接回答：
+1. 是否已正確登錄16案學生核准？
+2. OLD-01、OLD-08、OLD-10 的問題是圖表呈現、Node 配對還是方法錯誤？
+3. 四個 fallback 目標是否找到真正案例？
+4. NEW-11 的實際邊界配對為何？
+5. 是否仍存在重大未解決問題？
+6. 是否具備全市建置資格？
+7. 是否已完成456里候選資料？
+8. 全市普通及不確定節點數各是多少？
+9. 不確定節點是否集中於特定地區？
+10. J 與 J＋U 的結果差異有多大？
+11. VB-S1 與 VB-S2 的差異有多大？
+12. 路口交會節點是否提供原道路密度之外的資訊？
+13. EXT-I1–I4 是否存在共線性問題？
+14. 建議正式採用哪個候選變數？
+15. 是否建議結束資料擴張並回到 Unit 6.3？
+B. Required Numerical Tables
+Table 1 — Final QA Review
+Case ID	Original problem	Supplemental evidence	Technical status	Student status	Blocking
+
+完整24案，突出本次新增的8案證據。
+Table 2 — Original Center versus Actual Node
+Case	Original point	Target Node	Distance (m)	Original classification	Final interpretation
+
+Table 3 — Fallback Target Audit
+Original case	Target category	Real case found	Evidence	Synthetic support	Limitation
+
+Table 4 — Full-city Construction Gate
+Requirement	Status	Evidence	Blocking
+
+Table 5 — Citywide Junction Classification
+Classification	Unique node count	Share	Main candidate inclusion
+
+Table 6 — Village-level Candidate Descriptive Statistics
+Variable	Valid N	Mean	SD	Median	P25	P75	Zero	Missing
+
+Table 7 — Uncertainty Diagnostics
+Village or district	J	U	U/(J+U)	Main uncertainty reason
+
+Table 8 — Definition Sensitivity
+Variable	J-based result	JU-based result	Median difference	P95 difference	Spearman
+
+Table 9 — Boundary Sensitivity
+Variable	VB-S1	VB-S2	Affected villages	Maximum difference
+
+Table 10 — Environmental Associations
+Candidate variable	Existing environmental variable	Pearson	Spearman	Valid N	Limitation
+
+完整21組主要配對。
+Table 11 — EXT-I1–I4 Design Diagnostics
+Design	Eligible N	Columns	Rank	Maximum VIF	Scaled condition number	Recommendation
+
+Table 12 — Candidate Adoption Recommendation
+Candidate	Incremental information	Measurement quality	Collinearity	Recommended research role
+
+Table 13 — Proposed Supplementary Research
+| Proposed research question | Candidate variable | Model | Additional budget | Limitation | Approval |
+|---|---|---|---:|---|---|---|
+Table 14 — Final Status
+Item	Required reporting
+Phase 1 student approval	True
+Accepted original QA cases	16
+Supplemental QA cases	Actual result
+Final QA student approval	Actual result
+INT-S2 status	Deferred
+Main candidate method	INT-S1
+Main spatial assignment	VB-S1
+Full-city candidate constructed	Actual result
+Formal new features adopted	0
+New accident-outcome correlations	0
+Real accident-outcome regression fits	0
+Core hypotheses modified	0
+Original model budget	171
+Official research progress	74%
+Unit 6.3 authorized	False
+Git writes	0
+
+若全市資料未建置，Table 5–13 依實際適用程度提供未執行原因，不產生虛構數值。
+C. Research Interpretation
+重點解釋：
+- 道路拓樸交會節點與實體路口的差異。
+- 候選交會節點與道路密度的差異。
+- 是否存在重要增量資訊。
+- 不確定節點的地理集中。
+- 邊界處理是否影響候選資料。
+- 原道路分母與相容道路分母。
+- 候選變數是否具有足夠品質。
+- 是否值得在後續事故模型進行有限補充分析。
+不得強制產出支持新變數的結論。
+
+如果全市診斷顯示候選變數高度重複、測量品質不足或研究效益有限，允許建議不正式採用。
+
+18. Final Student Decision Handoff
+建立：
+
+unit62b_final_student_decision_handoff.json
+
+待學生決定：
+- 是否接受8案補充 QA。
+- 是否接受 Unit 6.2B 最終技術成果。
+- 是否接受 INT-S1 候選資料。
+- 是否正式採用普通交會節點數。
+- 是否正式採用普通交會節點密度。
+- 是否正式採用每公里道路交會節點數。
+- 是否保留 J＋U 敏感度。
+- 是否保留 VB-S2 敏感度。
+- 是否核准有限補充事故研究。
+- 補充模型預算。
+- 是否正式進入 Unit 6.3。
+若目前停留於人工 QA 閘門，交接須以補充8案的證據及決策為主。
+
+若全市候選資料已完成，交接以候選變數研究採用及補充模型範圍為主。
+
+19. PROJECT.md Update
+依 maintain-project-context skill 進行最小必要更新。
+
+記錄：
+- Unit 6.2B 第一階段驗收。
+- 16案有限圖資 QA 核准。
+- 8案補充 QA 結果。
+- INT-S2 正式暫緩。
+- INT-S1 精確研究定義。
+- VB-S1／VB-S2。
+- J／J＋U。
+- 全市建置資格。
+- 全市候選資料（若已建置）。
+- 不確定性及共線性診斷。
+- 新變數採用建議。
+- 原核心研究契約保持。
+- 原171次模型預算保持。
+- 正式研究完成度74%。
+- 車流量及 VKT 維持暫緩。
+- 最新 Checkpoint。
+- 待人工核准事項。
+不重新分配 Roadmap 權重。
+
+不因新增候選資料而提高正式研究完成度。
+
+20. Final Stop Instruction
+最終狀態模板：
+{
+  "unit62b_phase1_student_approval": true,
+  "accepted_original_qa_cases": 16,
+  "supplemental_qa_cases_planned": 8,
+  "supplemental_qa_completion": "according_to_actual_result",
+  "supplemental_qa_student_approval": "according_to_actual_authorization",
+  "int_s1_candidate_method_approved": true,
+  "int_s2_d10_status": "deferred",
+  "int_s2_d20_status": "deferred",
+  "primary_boundary_specification": "VB-S1",
+  "boundary_sensitivity_specification": "VB-S2",
+  "primary_node_definition": "J",
+  "expanded_node_definition": "J+U",
+  "full_city_construction_gate": "according_to_actual_result",
+  "full_city_candidate_constructed": "according_to_actual_result",
+  "formal_new_feature_adoption_authorized": false,
+  "new_accident_outcome_association_analysis": 0,
+  "real_accident_outcome_model_fits": 0,
+  "primary_hypotheses_modified": false,
+  "chapter6_model_budget": 171,
+  "official_research_progress": 0.74,
+  "traffic_volume_study_authorized": false,
+  "vkt_study_authorized": false,
+  "unit62c_execution_authorized": false,
+  "unit63_execution_authorized": false,
+  "unit64_execution_authorized": false,
+  "unit65_execution_authorized": false,
+  "git_write_authorized": false,
+  "unit62b_final_student_approval": false,
+  "human_review_required": true
+}
+
+
+上述狀態須依實際成果填寫，不得將模板當成已驗證結果。
+
+完成本次授權範圍後，保存所有補充 QA、候選資料、Notebook、研究圖表、獨立驗證、Completion Report、Checkpoint 及 Delivery Manifest。
+
+若仍需人工 QA，停止於全市建置前。
+
+若已通過必要人工閘門並完成全市建置，停止於候選變數採用決策前。
+
+不得自動執行後續事故研究。
+
+Resume Unit 6.2B → Register 16 QA Approvals → Complete 8 Supplemental QA Cases → Freeze INT-S1 → Defer INT-S2 → Human Qualification Gate → Conditional 456-village Construction → J/J+U and Boundary Diagnostics → 21 Environmental Associations → EXT-I1–I4 Diagnostics → Final Student Review → STOP.

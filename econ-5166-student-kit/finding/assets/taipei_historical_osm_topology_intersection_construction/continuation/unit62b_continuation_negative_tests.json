@@ -1,0 +1,82 @@
+{
+  "cases": [
+    {
+      "action": "download",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "original_environment",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "repeat_accepted_work",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "mark_student_approved",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "fallback_as_target",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "INT-S2",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "fullcity",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "formal_data",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "outcome_correlation",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "outcome_fit",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "budget_change",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "hypothesis_change",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "unit62c",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "unit63",
+      "rejected": true,
+      "pass": true
+    },
+    {
+      "action": "git_write",
+      "rejected": true,
+      "pass": true
+    }
+  ],
+  "passed": 15,
+  "actual_forbidden_actions_attempted": false,
+  "test_type": "Guard inputs only; no forbidden side effects"
+}

@@ -1,0 +1,58 @@
+{
+  "validation": {
+    "model_id": "HD-F18-R2",
+    "kind": "fractional",
+    "n": 456,
+    "design_columns": 18,
+    "parameters": 18,
+    "status": "Qualified pass",
+    "checks": {
+      "parameter_dimension": true,
+      "full_design_rank": true,
+      "gradient_FD": true,
+      "Hessian_FD_all_blocks": true,
+      "independent_score": true,
+      "independent_H_all_blocks": true,
+      "AME_Jacobian_FD": true,
+      "covariance_independent": true,
+      "Delta_full_cross_blocks": true,
+      "scale_invariance_no_new_fit": true,
+      "finite_predictions": true,
+      "reliable_stationary_curvature": true,
+      "prediction_range": true
+    },
+    "gradient_FD_error": 3.1470471228977905e-09,
+    "H_FD_error": 2.187634388874286e-11,
+    "AME_Jac_FD_error": 3.0015712138009576e-12,
+    "diagnostics": {
+      "optimizer_success": false,
+      "score_max_per_weight": 1.1518233859996506e-09,
+      "minimum_H_eigen_per_weight": 0.0014419207283355637,
+      "H_condition": 203.850856042985,
+      "max_abs_parameter": 0.5370448304639606,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Desired error not necessarily achieved due to precision loss.",
+      "iterations": 28
+    },
+    "qualification": "Optimizer flag retained; stationary positive curvature accepted only under frozen Unit61 criteria; artificial arithmetic, not Taipei inference coverage"
+  },
+  "diagnostics": {
+    "optimizer_success": false,
+    "score_max_per_weight": 1.1518233859996506e-09,
+    "minimum_H_eigen_per_weight": 0.0014419207283355637,
+    "H_condition": 203.850856042985,
+    "max_abs_parameter": 0.5370448304639606,
+    "stationary": true,
+    "finite_reliable_point": true,
+    "inference_eligible_curvature": true,
+    "failure_reason": null,
+    "message": "Desired error not necessarily achieved due to precision loss.",
+    "iterations": 28
+  },
+  "objective": 296.3993172557847,
+  "array_file": "finding\\assets\\taipei_chapter6_association_execution\\synthetic_models\\HD-F18-R2.npz",
+  "array_SHA": "ff7d9efc96ecadda07b1cc9473028f216c4ba800250ec41a602f88ec118ce34a"
+}

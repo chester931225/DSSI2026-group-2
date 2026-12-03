@@ -1,0 +1,322 @@
+{
+  "stage": "6.4",
+  "files": {
+    "finding/assets/taipei_accident_burden_conditional_association/01-primary-CMR.png": {
+      "bytes": 33092,
+      "sha256": "b013cc841114047d001d29dd3422c0a83728b8bf3df2f9d644a2174cb10297f3"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/02-primary-absolute-AME.png": {
+      "bytes": 30829,
+      "sha256": "5b45dcec56731fa22d4baf31d5bce40d8aee69f09f75654b9796c729765a5231"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/03-fitted-counts.png": {
+      "bytes": 158861,
+      "sha256": "88fcf272127e8b3088f2c7a34df5336bee2a7b2d98b110da722402cc70d69a3d"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/04-Pearson-residuals.png": {
+      "bytes": 181360,
+      "sha256": "56ec83f4de6809c590a21f7104948686061ad4000bff328cbda8534778b5c871"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/05-free-area-gamma.png": {
+      "bytes": 65095,
+      "sha256": "4c7351665b2b3f0fc7d8ca35bd69706dec879aa269e75b1d4b0a4b7406acf4ed"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/06-bounded-specification-CMR.png": {
+      "bytes": 176487,
+      "sha256": "676acc178df975a836e000d183b776f0d49ca094c739f774c74d19ead8d12459"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/07-original-quantity-R3.png": {
+      "bytes": 104699,
+      "sha256": "a5bb3d372124412587257abb1e9fc7d143380f19762798f335c6cd6eaab21da0"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/08-injury-valid-N.png": {
+      "bytes": 62768,
+      "sha256": "4cdd31d99531a1b079cfab221ee657788cc53dee53ecd6382846eb82c9b4cb29"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/09-dispersion-diagnostics.png": {
+      "bytes": 69498,
+      "sha256": "d167dc787caef848e76d856bea1be53b9c06fa5a44c7fdf057ba3911537e72b0"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/10-scale-versus-concentration.png": {
+      "bytes": 202472,
+      "sha256": "950b9e0a7cf8af8e9a060eeab9f2960498f5c58e005316dcf01e1e5f1f79ae2d"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/all_coefficients_including_FE.csv": {
+      "bytes": 19640,
+      "sha256": "e733eafb9deb941ef6f1050af871d0ed513eb3601a37f8bc5f3e605692cac042"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/count_distribution_diagnostics.csv": {
+      "bytes": 1518,
+      "sha256": "a53a6f35b4f11f113b1a928d4e053de412057b97ae105fd8754328db82d3a6af"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/effect_estimates.csv": {
+      "bytes": 20413,
+      "sha256": "53878a57ad2beccddca9c32078c9ddaf1f1ff8e8b37e5ad81ddbf0b32f217762"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/fitted_observed_residuals.csv": {
+      "bytes": 439023,
+      "sha256": "686a4506ddad8c75c4a35af107d1f6c76936d19a97ad05dcead9a6c740193509"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/model_eligibility_qualification.csv": {
+      "bytes": 3023,
+      "sha256": "e7c6023b4be1d4b257e3cc2e508d088945ce82dc89e77a7e91bfc8574c45dac6"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/model_registry.json": {
+      "bytes": 49663,
+      "sha256": "3160cae5f35739f7d484c0c487747971f3a78fa716834416eb065d7fb078b3d9"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/technical_gate.json": {
+      "bytes": 1241,
+      "sha256": "555c742e8f4415128a8c9860fda05555f69df90fff9a5a94a9a85a5d93f96d1e"
+    },
+    "finding/assets/taipei_accident_burden_conditional_association/unit64_completion_report.md": {
+      "bytes": 707,
+      "sha256": "f0f210a5088275cd290ebb2ff478818bd79f5ebb52f21355f22ba842d8b0132e"
+    },
+    "finding/taipei_accident_burden_conditional_association.ipynb": {
+      "bytes": 1609050,
+      "sha256": "66db398639ec937871604d39e8d38a37cd61a6ee4b12b9f99ef724ed35d422da"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S3_effects.csv": {
+      "bytes": 1681,
+      "sha256": "eed27e423ecfa49a6d7d441872bd96828a0a3c0bea9c7963724d518fde1c67ab"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S3_effect_Jacobians.npz": {
+      "bytes": 1093,
+      "sha256": "02e08af8401422e392de85a0d7606369eba20bb8e420dd1e35515e874802aaed"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S3_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S3.json": {
+      "bytes": 2866,
+      "sha256": "4db9158898082eb7e8bbd9edd66696a1e716b45d6cbbc61368692a4f30a6bcb4"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S3.npz": {
+      "bytes": 97503,
+      "sha256": "418c01df293c2739c75cb586e8e30709aeb8b98e12fdd5ee156f0cc650ac7108"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S3_effects.csv": {
+      "bytes": 1673,
+      "sha256": "78941d793a1503ce093d76864038447ad7136351da57771d912f87444f3d12c3"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S3_effect_Jacobians.npz": {
+      "bytes": 1095,
+      "sha256": "017675700588bae34b491498bd021cb861f60550bf5e42f4e0e57661c6b61c10"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S3_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S3.json": {
+      "bytes": 2866,
+      "sha256": "3c8c41b3347cc4ed1129fdffa4150643c8b9e159ccae44dd9ec6bbb53d349d43"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S3.npz": {
+      "bytes": 97568,
+      "sha256": "e0d86325f48a4b0b9d4270f773586e4ef70d3ae1e57c77dc9628dd3c992c5533"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S3_effects.csv": {
+      "bytes": 1811,
+      "sha256": "529a6e2c4e036d376e6aabacb20d061652d9c26e2f959fa025bfeb081ab48dbc"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S3_effect_Jacobians.npz": {
+      "bytes": 913,
+      "sha256": "4271f472938386f82cc3fd3e96db05e40f7b8de383781a84c14b127ef0ca2353"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S3_sample.csv": {
+      "bytes": 31159,
+      "sha256": "b4dd2957bbb28729a50da324fe9419318392902cc4851c11430b6d6fa7796e27"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S3.json": {
+      "bytes": 2833,
+      "sha256": "d643ef21a491812931655c7166ab8c2c63552bdd2f7d69c7482fe773d764b3e6"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S3.npz": {
+      "bytes": 88997,
+      "sha256": "87edd2ee60f9d6e39422207c1aad1bed5765d0621bf3ca8841706259af05dce4"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-validN-S3_effects.csv": {
+      "bytes": 1782,
+      "sha256": "eb1d949f0545df1fc9841cb66dee9377528f3749eeaf7616e8ff4ad3628a5dd7"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-validN-S3_effect_Jacobians.npz": {
+      "bytes": 915,
+      "sha256": "2297141ce848838e6e709482a02a2aa09c6d9dbdb1f55f35ceda220c6c008ebf"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-validN-S3_sample.csv": {
+      "bytes": 30446,
+      "sha256": "3361abe144c0fb7cb420199f6740c1ea62897064988af3444485cfaee8b2beab"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-validN-S3.json": {
+      "bytes": 2836,
+      "sha256": "e3542eaf45c553e183d3dbb5cae52c96faacbfddafa759062d3d0559f62c439f"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-validN-S3.npz": {
+      "bytes": 87332,
+      "sha256": "8e226fccdd37094e2fc78da3b965f9ad220b33e60483b0bdcd223e27b801eb3e"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/OLS-injury-ratio_effects.csv": {
+      "bytes": 1392,
+      "sha256": "533cd0041b0ba1d8548985b00da0e320b1c4cdc98e273427736a9cf9db9f13d4"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/OLS-injury-ratio_effect_Jacobians.npz": {
+      "bytes": 214,
+      "sha256": "6fde09b9577520624257e12a0626e5c8b712f3f98af8c101f442a5b3967a80fa"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/OLS-injury-ratio_sample.csv": {
+      "bytes": 24616,
+      "sha256": "d4f1a22d8fb51bf2bb79e46f85de9a1486dd15bc3e1c0019275d868e5b9c2c41"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/OLS-injury-ratio.json": {
+      "bytes": 2664,
+      "sha256": "ecbac017264919d4bc419abcecde0c92a5c3d4ef1f5618a57e43fb0e29e9d928"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/OLS-injury-ratio.npz": {
+      "bytes": 84790,
+      "sha256": "4b4980686f73f511b1bce4e1a9570692bb7015e4f999d38ad8cbac6442e8878b"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S2_effects.csv": {
+      "bytes": 1721,
+      "sha256": "7a5fce6d2d8d93c0af915b0e1f19151f95e19dccfef1423306a22168ecbbb36a"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S2_effect_Jacobians.npz": {
+      "bytes": 548,
+      "sha256": "2982626bfb931fe918847092698bb46988d4f8153dc0578e421a0333b6602d7f"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S2_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S2.json": {
+      "bytes": 2355,
+      "sha256": "ab4456e48b1d835f7f90b7348529f41df24708703019e06444952b06df84f7c3"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-freeA-S2.npz": {
+      "bytes": 88113,
+      "sha256": "578dfa879f322cbfcb4c9c1153079069641e4940d78d820206811749a9cf9fe8"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S2_effects.csv": {
+      "bytes": 1723,
+      "sha256": "aa64f3c59ccbe10b81ce12527aa65a97d1c609f06c3f37cd1de4df35320762e6"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S2_effect_Jacobians.npz": {
+      "bytes": 550,
+      "sha256": "386272d98d0702db5a5036316a4a0fb9bafba5e47c8337cbbcdac9a790e393ed"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S2_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S2.json": {
+      "bytes": 2351,
+      "sha256": "43135e4a4a71044f4c99cff660f852af2ae3457a5323587e360d83c0bd6c76b7"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-J-freeA-S2.npz": {
+      "bytes": 88200,
+      "sha256": "90ecb09d3465eb7b4378a6058a344d8d7b020bbfb1b03d5863ab05d5ed366901"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S2_effects.csv": {
+      "bytes": 1849,
+      "sha256": "c8d755db79c34f4a05aa10c814dea04054fd24e728526a6e49321bcf49d9de46"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S2_effect_Jacobians.npz": {
+      "bytes": 448,
+      "sha256": "7a270c73e23959180a485f224d548d38c87be502a397830f533cf43ba88919f7"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S2_sample.csv": {
+      "bytes": 31159,
+      "sha256": "b4dd2957bbb28729a50da324fe9419318392902cc4851c11430b6d6fa7796e27"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S2.json": {
+      "bytes": 2321,
+      "sha256": "2c73d218955e624e74db799241386e227d0a3ab659c3993f4b69bef5cffc3bce"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-N-areaTime-S2.npz": {
+      "bytes": 80816,
+      "sha256": "76e698255046dbb27b0d24de7695a685d775ea6167dfc9f0dd076a1c226a90fc"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-observed_accident_count_effects.csv": {
+      "bytes": 1583,
+      "sha256": "b183432bc62698b47dd3f151e77d66c5840e8d919d00eff4217ef742a84a18a1"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-observed_accident_count_effect_Jacobians.npz": {
+      "bytes": 913,
+      "sha256": "b05688a70836e130e44e7d17d8698ba872f4c96e6c9e905507852a3fe35b8bfe"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-observed_accident_count_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-observed_accident_count.json": {
+      "bytes": 2729,
+      "sha256": "afa5942178d36916def54b08f13c83b57725bd099eebb44b7369727f61f11dad"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-observed_accident_count.npz": {
+      "bytes": 85251,
+      "sha256": "b70d67a169bb3ffb67097342af45bdbc3d6346449310522d400e65c4f641878a"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-injuries_observed_sum_effects.csv": {
+      "bytes": 1563,
+      "sha256": "0ac9c7b72a880c62d75205e26a0833f7bf17f15cf02330abe72fc56cc2904868"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-injuries_observed_sum_effect_Jacobians.npz": {
+      "bytes": 910,
+      "sha256": "ee9d376d493b17f5ba8ad308cf2b864b65b89b00cb8b3c27bd9c3a05f190d0ec"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-injuries_observed_sum_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-injuries_observed_sum.json": {
+      "bytes": 2841,
+      "sha256": "a871d89593e53c39f9c91f0a96743d25f68c037efb52a2156904fac9ac9e80dd"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/P-noarea-injuries_observed_sum.npz": {
+      "bytes": 85373,
+      "sha256": "bc1f0d1547e7add45ecea3dc69bd63ed5c686c8ab47a7070b938fad5b77cec80"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-observed_accident_count_effects.csv": {
+      "bytes": 1814,
+      "sha256": "fa2b0254615346fc4ca6afa40b5635cbcfb5c3286730ca6d850212fc19c6b947"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-observed_accident_count_effect_Jacobians.npz": {
+      "bytes": 1096,
+      "sha256": "36c9483b31b16402629b042c34ddba284ea4c45433c7326d94c1be8b4ad867b4"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-observed_accident_count_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-observed_accident_count.json": {
+      "bytes": 2885,
+      "sha256": "35e0c9ac2ed024f1043e96bd302a71937933976c4b582c415e09f135d125a836"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-observed_accident_count.npz": {
+      "bytes": 96878,
+      "sha256": "a9f912f1249489fe48cb192038444e7e0300932d56114c39b99ab565186922bb"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-injuries_observed_sum_effects.csv": {
+      "bytes": 1790,
+      "sha256": "adbd4d011429681e79bab418a3c265c50f440c53ac153305bcf1952d4798510c"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-injuries_observed_sum_effect_Jacobians.npz": {
+      "bytes": 1097,
+      "sha256": "5b47cfdf8e04b8ece408093ed072f4d4eaf50cd605811ffb0c76c72071a4c664"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-injuries_observed_sum_sample.csv": {
+      "bytes": 24000,
+      "sha256": "fc7659e232d02a456f85096979966935f51dc2e57a00b5c7c0730896cb622b6d"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-injuries_observed_sum.json": {
+      "bytes": 2875,
+      "sha256": "f6393117aefe51812bdacd74bf03ddaf67ddb7a5a0c1fefabafab6e72dc55471"
+    },
+    "finding/assets/taipei_chapter6_association_execution/models/R3-injuries_observed_sum.npz": {
+      "bytes": 97009,
+      "sha256": "63ce7dd13cca1d35fe8926c56e02165aa118cd3842f0ce0972df37300e8b7802"
+    }
+  },
+  "excludes_self": true
+}

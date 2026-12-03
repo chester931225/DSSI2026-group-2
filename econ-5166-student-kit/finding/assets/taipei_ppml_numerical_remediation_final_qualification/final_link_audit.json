@@ -1,0 +1,67 @@
+[
+  {
+    "source": "PROJECT.md",
+    "target": "report/taipei-ppml-numerical-remediation-final-qualification-completion.md",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "PROJECT.md",
+    "target": "report/taipei-chapter6-association-batch-completion-v2.md",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "PROJECT.md",
+    "target": "report/taipei-chapter6-three-minute-summary-v2.md",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "finding/taipei_ppml_numerical_remediation_final_qualification.ipynb",
+    "target": "../data/processed/association/taipei_association_pooled_documentation.ipynb",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "finding/taipei_ppml_numerical_remediation_final_qualification.ipynb",
+    "target": "../data/processed/association/taipei_association_annual_documentation.ipynb",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "finding/taipei_ppml_numerical_remediation_final_qualification.ipynb",
+    "target": "../report/taipei-ppml-numerical-remediation-final-qualification-completion.md",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "finding/taipei_ppml_numerical_remediation_final_qualification.ipynb",
+    "target": "assets/taipei_ppml_numerical_remediation_final_qualification/delivery_manifest.json",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "report/taipei-ppml-numerical-remediation-final-qualification-completion.md",
+    "target": "../finding/taipei_ppml_numerical_remediation_final_qualification.ipynb",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "report/taipei-ppml-numerical-remediation-final-qualification-completion.md",
+    "target": "../finding/assets/taipei_ppml_numerical_remediation_final_qualification/delivery_manifest.json",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "report/taipei-chapter6-association-batch-completion-v2.md",
+    "target": "taipei-ppml-numerical-remediation-final-qualification-completion.md",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "finding/assets/taipei_ppml_numerical_remediation_final_qualification/unit65a_completion_report.md",
+    "target": "../../../finding/taipei_ppml_numerical_remediation_final_qualification.ipynb",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "finding/assets/taipei_ppml_numerical_remediation_final_qualification/unit65a_completion_report.md",
+    "target": "../../../finding/assets/taipei_ppml_numerical_remediation_final_qualification/delivery_manifest.json",
+    "exists_or_planned_manifest": true
+  },
+  {
+    "source": "finding/assets/taipei_ppml_numerical_remediation_final_qualification/chapter6_batch_completion_report_v2.md",
+    "target": "unit65a_completion_report.md",
+    "exists_or_planned_manifest": true
+  }
+]

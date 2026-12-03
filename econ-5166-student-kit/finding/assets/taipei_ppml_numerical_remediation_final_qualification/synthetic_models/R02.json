@@ -1,0 +1,160 @@
+{
+  "model_id": "R02",
+  "artificial_data_only": true,
+  "N": 456,
+  "q": 18,
+  "objective": -204176.05434493956,
+  "diagnostics": {
+    "optimizer_success": true,
+    "score_max_per_weight": 1.4563012316527517e-09,
+    "minimum_H_eigen_per_weight": 0.6479563904105753,
+    "H_condition": 229.78013695539892,
+    "max_abs_parameter": 4.797420070090773,
+    "stationary": true,
+    "finite_reliable_point": true,
+    "inference_eligible_curvature": true,
+    "failure_reason": null,
+    "message": "Original point qualification satisfied",
+    "iterations": 3,
+    "backtracking_total": 0,
+    "method_id": "PPML-DampedNewton-v1.0"
+  },
+  "trace": [
+    {
+      "iteration": 0,
+      "objective_negative_Q": -204081.99909568182,
+      "score_per_weight": 3.923271644760815,
+      "H_condition": 215.11792209689702,
+      "minimum_H_eigen_per_weight": 0.7101983872138262,
+      "max_abs_parameter": 4.907534450455582,
+      "step": 1.0,
+      "backtracking": 0,
+      "stable_Q_improvement": 93.89803233632335,
+      "direction": [
+        -0.10459440749435392,
+        -0.020889473388120472,
+        -0.04497150501675846,
+        -0.03878732540495573,
+        -0.034423330126381185,
+        -0.005647788613114719,
+        -0.012425043236618588,
+        0.03350960634546168,
+        0.0378734156885235,
+        0.05335682119881224,
+        0.07353706759009725,
+        0.08223368255738746,
+        0.08022017829496635,
+        0.06990834377811724,
+        0.08300302549100962,
+        0.08566476676618796,
+        0.12109883445478187,
+        0.08285155441592808
+      ],
+      "directional_derivative": 183.19302897635856,
+      "solve_residual": 1.5916157281026244e-12,
+      "line_search": [
+        {
+          "alpha": 1.0,
+          "stable_Q_improvement": 93.89803233632335,
+          "Armijo_RHS": 0.018319302897635857,
+          "finite_candidate": true
+        }
+      ]
+    },
+    {
+      "iteration": 1,
+      "objective_negative_Q": -204175.89712801817,
+      "score_per_weight": 0.19582236105264908,
+      "H_condition": 229.01480840949162,
+      "minimum_H_eigen_per_weight": 0.6510727443667731,
+      "max_abs_parameter": 4.802940042961228,
+      "step": 1.0,
+      "backtracking": 0,
+      "stable_Q_improvement": 0.15721625729793476,
+      "direction": [
+        -0.005505782608189262,
+        -0.0007152691767999405,
+        -0.001545393173885255,
+        -0.0010553261875604412,
+        -0.0011657484142886326,
+        -0.00010277131225414512,
+        -0.00041933539235936435,
+        0.0021470541869648484,
+        0.002137607809430417,
+        0.0034733699556094735,
+        0.004655719411906106,
+        0.004568713278032146,
+        0.004452828114381145,
+        0.004133733286042826,
+        0.0044477872124995274,
+        0.0042980604600384425,
+        0.004161204196745142,
+        0.004359143938111828
+      ],
+      "directional_derivative": 0.3140158551957618,
+      "solve_residual": 1.0658141036401503e-14,
+      "line_search": [
+        {
+          "alpha": 1.0,
+          "stable_Q_improvement": 0.15721625729793476,
+          "Armijo_RHS": 3.140158551957618e-05,
+          "finite_candidate": true
+        }
+      ]
+    },
+    {
+      "iteration": 2,
+      "objective_negative_Q": -204176.05434427544,
+      "score_per_weight": 0.00034385876733325054,
+      "H_condition": 229.77785125601042,
+      "minimum_H_eigen_per_weight": 0.6479645214835887,
+      "max_abs_parameter": 4.797434260353039,
+      "step": 1.0,
+      "backtracking": 0,
+      "stable_Q_improvement": 6.640916821523679e-07,
+      "direction": [
+        -1.4190262265443473e-05,
+        -1.2069201209893677e-06,
+        -2.6057568998335255e-06,
+        -1.6607231471088006e-06,
+        -1.9412462046730715e-06,
+        -2.0117740184045783e-07,
+        -7.518015594165697e-07,
+        7.934262203045858e-06,
+        7.349394012491109e-06,
+        1.1463988096599943e-05,
+        1.3613688995495392e-05,
+        1.3059251251551131e-05,
+        1.2849966729458712e-05,
+        1.2364009767096766e-05,
+        1.268688416063384e-05,
+        1.2380017480324253e-05,
+        1.2393483190443597e-05,
+        1.2461495400881138e-05
+      ],
+      "directional_derivative": 1.328178808398771e-06,
+      "solve_residual": 1.0408340855860843e-17,
+      "line_search": [
+        {
+          "alpha": 1.0,
+          "stable_Q_improvement": 6.640916821523679e-07,
+          "Armijo_RHS": 1.3281788083987712e-10,
+          "finite_candidate": true
+        }
+      ]
+    },
+    {
+      "iteration": 3,
+      "objective_negative_Q": -204176.05434493956,
+      "score_per_weight": 1.4563012316527517e-09,
+      "H_condition": 229.78013695539892,
+      "minimum_H_eigen_per_weight": 0.6479563904105753,
+      "max_abs_parameter": 4.797420070090773,
+      "step": null,
+      "backtracking": 0,
+      "stable_Q_improvement": null
+    }
+  ],
+  "array_SHA": "1c503d720955e5f270dacb0e9805fc92ca38d94ffbb1ed6f872b922248c339eb",
+  "array_file": "finding/assets/taipei_ppml_numerical_remediation_final_qualification/synthetic_models/R02.npz"
+}

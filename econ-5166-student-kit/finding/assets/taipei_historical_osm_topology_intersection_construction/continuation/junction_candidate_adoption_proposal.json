@@ -1,0 +1,33 @@
+{
+  "status": "Blocked pending human QA and conditional fullcity diagnostics",
+  "candidates": [
+    {
+      "name": "osm_junction_node_count_candidate",
+      "role": "Candidate definition only; not formally adopted",
+      "incremental_information": null,
+      "measurement_quality": "Accepted source compatibility; limited QA with explicit rare-case gaps",
+      "collinearity": null,
+      "recommendation": "Blocked pending human review and fullcity diagnostics"
+    },
+    {
+      "name": "osm_junction_node_density_candidate",
+      "role": "Candidate definition only; not formally adopted",
+      "incremental_information": null,
+      "measurement_quality": "Accepted source compatibility; limited QA with explicit rare-case gaps",
+      "collinearity": null,
+      "recommendation": "Blocked pending human review and fullcity diagnostics"
+    },
+    {
+      "name": "osm_junction_nodes_per_road_km_candidate",
+      "role": "Candidate definition only; not formally adopted",
+      "incremental_information": null,
+      "measurement_quality": "Accepted source compatibility; limited QA with explicit rare-case gaps",
+      "collinearity": null,
+      "recommendation": "Blocked pending human review and fullcity diagnostics"
+    }
+  ],
+  "no_empirical_citywide_recommendation": true,
+  "formal_feature_adoption": false,
+  "stop_data_expansion": "No new source or method search. Review8 QA first, then bounded existing-cache construction if gateA; do not require new traffic/VKT study.",
+  "unit63_execution_authorized": false
+}

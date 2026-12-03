@@ -1,0 +1,26 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+M-T5-S3-E,6.3,primary,T5,population_density,10000.0,0,456,-0.3590201234919254,-0.3567425337211598,-0.35882378301300294,pp per increment,,,,2,25,,,,,False
+M-T5-S3-E,6.3,primary,T5,population_density,10000.0,1,456,0.6855230754573961,0.6843392948573119,0.6799138226094757,pp per increment,,,,2,25,,,,,False
+M-T5-S3-E,6.3,primary,T5,population_density,10000.0,2,456,-0.529346714398497,-0.5418873154620564,-0.5227302538320863,pp per increment,,,,2,25,,,,,False
+M-T5-S3-E,6.3,primary,T5,population_density,10000.0,3,456,-0.046425870856930146,-0.04384516496419394,-0.04909548446027782,pp per increment,,,,2,25,,,,,False
+M-T5-S3-E,6.3,primary,T5,population_density,10000.0,4,456,0.2492696332899566,0.2581357192900982,0.2507356986958901,pp per increment,,,,2,25,,,,,False
+M-T5-S3-E,6.3,primary,T5,elderly_ratio,0.1,0,456,-3.157625893978095,-3.152243473562591,-2.959091796995308,pp per increment,,,,207,401,,,,,False
+M-T5-S3-E,6.3,primary,T5,elderly_ratio,0.1,1,456,4.668708981648101,4.645825973526281,4.601955861329025,pp per increment,,,,207,401,,,,,False
+M-T5-S3-E,6.3,primary,T5,elderly_ratio,0.1,2,456,-1.127260902148311,-1.1409815113099306,-1.1610251410532675,pp per increment,,,,207,401,,,,,False
+M-T5-S3-E,6.3,primary,T5,elderly_ratio,0.1,3,456,-0.695782214521647,-0.6857093058777588,-0.7455766260854326,pp per increment,,,,207,401,,,,,False
+M-T5-S3-E,6.3,primary,T5,elderly_ratio,0.1,4,456,0.31196002899995395,0.33310831722400136,0.26373770280498016,pp per increment,,,,207,401,,,,,False
+M-T5-S3-E,6.3,primary,T5,children_ratio,0.05,0,456,-0.3338591559375313,-0.3359605900286532,-0.33985912971423915,pp per increment,,,,10,174,,,,,False
+M-T5-S3-E,6.3,primary,T5,children_ratio,0.05,1,456,0.01144746068639551,0.01116005236745615,-0.01543437029555085,pp per increment,,,,10,174,,,,,False
+M-T5-S3-E,6.3,primary,T5,children_ratio,0.05,2,456,0.5079048548518172,0.5238675110337612,0.5085984352736703,pp per increment,,,,10,174,,,,,False
+M-T5-S3-E,6.3,primary,T5,children_ratio,0.05,3,456,0.5722598018136147,0.5784338688140582,0.5780635458036676,pp per increment,,,,10,174,,,,,False
+M-T5-S3-E,6.3,primary,T5,children_ratio,0.05,4,456,-0.7577529614142969,-0.7775008421866232,-0.7313684810675476,pp per increment,,,,10,174,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_road_density,5.0,0,456,0.0011814110098837228,-0.004380800645154749,-0.003431460188057799,pp per increment,,,,6,49,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_road_density,5.0,1,456,-0.7508703329948676,-0.751674113670352,-0.7577784143978359,pp per increment,,,,6,49,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_road_density,5.0,2,456,0.6606116106079196,0.676278278190746,0.6719427207058558,pp per increment,,,,6,49,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_road_density,5.0,3,456,0.3012244478597947,0.30049160874139913,0.30132825371509686,pp per increment,,,,6,49,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_road_density,5.0,4,456,-0.21214713648273048,-0.22071497261663856,-0.21206109983505794,pp per increment,,,,6,49,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_major_road_ratio,0.1,0,456,0.08848095643191098,0.08301294259032681,0.08341123153922438,pp per increment,,,,7,43,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_major_road_ratio,0.1,1,456,-0.7506566409032107,-0.752926406127789,-0.7595076867640177,pp per increment,,,,7,43,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_major_road_ratio,0.1,2,456,0.20912557798762396,0.21011873719217455,0.20608882736000367,pp per increment,,,,7,43,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_major_road_ratio,0.1,3,456,-0.17774632559030373,-0.18407485495823475,-0.18039755401322186,pp per increment,,,,7,43,,,,,False
+M-T5-S3-E,6.3,primary,T5,osm_major_road_ratio,0.1,4,456,0.6307964320739797,0.6438695813035222,0.65040518187801,pp per increment,,,,7,43,,,,,False

@@ -1,0 +1,79 @@
+{
+  "results": [
+    {
+      "model_id": "HD-F17",
+      "kind": "fractional",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    },
+    {
+      "model_id": "HD-F18",
+      "kind": "fractional",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    },
+    {
+      "model_id": "HD-T5-E",
+      "kind": "composition",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    },
+    {
+      "model_id": "HD-T5-W",
+      "kind": "composition",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    },
+    {
+      "model_id": "HD-C4-E",
+      "kind": "composition",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    },
+    {
+      "model_id": "HD-C4-W",
+      "kind": "composition",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    },
+    {
+      "model_id": "HD-PPML-freeA18",
+      "kind": "poisson",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    },
+    {
+      "model_id": "HD-PPML-offset17",
+      "kind": "poisson",
+      "status": "Failed",
+      "error": "ValueError('too many values to unpack (expected 2)')"
+    }
+  ],
+  "nonfit_rejection_cases": [
+    {
+      "case": "rank",
+      "rejected": true
+    },
+    {
+      "case": "illegal_fraction",
+      "rejected": true
+    },
+    {
+      "case": "absent_category",
+      "rejected": true
+    },
+    {
+      "case": "large_parameter_not_reliable",
+      "rejected": true
+    }
+  ],
+  "new_synthetic_attempts": 8,
+  "gates": {
+    "fractional": false,
+    "composition": false,
+    "poisson": false
+  },
+  "no_tolerance_relaxation": true,
+  "new_optimizers": false,
+  "true_Taipei_data_used": false
+}

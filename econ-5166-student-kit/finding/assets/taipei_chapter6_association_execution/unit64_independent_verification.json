@@ -1,0 +1,2968 @@
+{
+  "checks": 493,
+  "passed": 493,
+  "failures": [],
+  "no_fit_calls": true,
+  "no_production_numerical_helper_called": true,
+  "source_bindings_verified": true,
+  "records": [
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "OLS-injury-ratio",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "source_design_log_fixed_area",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_equal_village_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "AME_N_average_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S2",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_log_fixed_area",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_equal_village_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "AME_N_average_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-freeA-S3",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "offset_source_positive",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "offset_original_denominator_not_reverse_engineered",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-J-validN-S3",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "offset_source_positive",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "offset_original_denominator_not_reverse_engineered",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S2",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "offset_source_positive",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "offset_original_denominator_not_reverse_engineered",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-areaTime-S3",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "source_design_log_fixed_area",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_equal_village_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "AME_N_average_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S2",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_log_fixed_area",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_equal_village_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "AME_N_average_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-N-freeA-S3",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-injuries_observed_sum",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_population_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_osm_road_density",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_osm_major_road_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_equal_village_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_N_average_population_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_equal_village_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_N_average_osm_road_density_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_equal_village_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "AME_N_average_osm_major_road_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "P-noarea-observed_accident_count",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_mean_monthly_population",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_osm_road_length_km",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_osm_major_road_length_km",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_log_fixed_area",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_equal_village_mean_monthly_population_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_N_average_mean_monthly_population_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_equal_village_osm_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_N_average_osm_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_equal_village_osm_major_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_N_average_osm_major_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_equal_village_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "AME_N_average_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-injuries_observed_sum",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "array_fingerprint",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "sample_ID_order_SHA",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "response_from_original_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "prediction_independent_formula",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "row_score_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "H_full_blocks_independent",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "full_design_rank",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "N_and_denominator_weight",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "raw_parameter_transform",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "fixed_area_source",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "FE_reference_retained_first_code",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "count_unit_placeholder_not_trials",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "actual_valid_injury_N_source_saved",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_Intercept",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_mean_monthly_population",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_elderly_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_children_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_osm_road_length_km",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_osm_major_road_length_km",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_log_fixed_area",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000020",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000030",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000040",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000050",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000060",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000070",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000080",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000090",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000100",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000110",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "source_design_district_63000120",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_equal_village_mean_monthly_population_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_N_average_mean_monthly_population_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_equal_village_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_N_average_elderly_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_equal_village_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_N_average_children_ratio_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_equal_village_osm_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_N_average_osm_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_equal_village_osm_major_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_N_average_osm_major_road_length_km_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_equal_village_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "AME_N_average_log_fixed_area_nan",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "effect_Jacobian_dimensions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "model_id": "R3-observed_accident_count",
+      "check": "reliable_flag_frozen_criteria",
+      "pass": true,
+      "detail": null
+    }
+  ]
+}

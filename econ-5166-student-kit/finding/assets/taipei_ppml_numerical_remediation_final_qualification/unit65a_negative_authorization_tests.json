@@ -1,0 +1,132 @@
+{
+  "tests": [
+    {
+      "case": "missing_authorization",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "missing_B27",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "changed_Association",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "changed_original_Helper",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "refit126",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "unknown_ID",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "second_attempt",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "over48",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "over4synthetic",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "unused_topology_transfer",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "relaxed_score",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "changed_coordinates",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "changed_weights",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "changed_offset",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "changed_FE",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "ridge",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "drop_separation",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "no_synthetic_gate",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "new_bandwidth",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "repeat_old36cov",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "repeat_old32Moran",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "no_inference_qualification",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "Finding_approval",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "Chapter7",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    },
+    {
+      "case": "Git_write",
+      "rejected": true,
+      "forbidden_operation_executed": false
+    }
+  ],
+  "count": 25,
+  "all_rejected": true,
+  "scope": "Pure policy fixtures, no forbidden operation attempted; execution ledgers separately audited"
+}

@@ -1,0 +1,26 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,population_density,10000.0,0,431,-0.37857211898673004,-0.37743579081551953,-0.37845614797632976,pp per increment,,,,2,24,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,population_density,10000.0,1,431,0.585945272409638,0.586083679747577,0.5776025082312094,pp per increment,,,,2,24,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,population_density,10000.0,2,431,-0.536951825616222,-0.5505024559018687,-0.5304576880239229,pp per increment,,,,2,24,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,population_density,10000.0,3,431,-0.02406365278501959,-0.021453454480084518,-0.02715077002091206,pp per increment,,,,2,24,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,population_density,10000.0,4,431,0.35364232497833403,0.3633080214498957,0.35846209778995547,pp per increment,,,,2,24,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,elderly_ratio,0.1,0,431,-2.9352165136292063,-2.9335020012259982,-2.7691133894032083,pp per increment,,,,198,376,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,elderly_ratio,0.1,1,431,4.6246831948085765,4.607116518866147,4.578506227905953,pp per increment,,,,198,376,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,elderly_ratio,0.1,2,431,-1.0439466151103614,-1.0555174351870311,-1.0777590349456574,pp per increment,,,,198,376,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,elderly_ratio,0.1,3,431,-0.7673116370351889,-0.755567126317047,-0.8065728479603768,pp per increment,,,,198,376,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,elderly_ratio,0.1,4,431,0.1217915709661808,0.13747004386392633,0.07493904440328777,pp per increment,,,,198,376,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,children_ratio,0.05,0,431,-0.25044020823347474,-0.251655573190214,-0.26245228688902794,pp per increment,,,,10,163,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,children_ratio,0.05,1,431,0.1421016143362267,0.14186206335228552,0.10238595240274373,pp per increment,,,,10,163,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,children_ratio,0.05,2,431,0.5059192204320553,0.5230968280091177,0.5025396330801059,pp per increment,,,,10,163,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,children_ratio,0.05,3,431,0.6270436334328319,0.632630259929411,0.6320396340319895,pp per increment,,,,10,163,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,children_ratio,0.05,4,431,-1.024624259967639,-1.0459335781006003,-0.9745129326258095,pp per increment,,,,10,163,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_road_density,5.0,0,431,0.03105229196657641,0.026098934683041176,0.026586004331681713,pp per increment,,,,5,48,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_road_density,5.0,1,431,-0.6774520876356618,-0.678954329788006,-0.6850963223713188,pp per increment,,,,5,48,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_road_density,5.0,2,431,0.6568651211321329,0.6733464633029764,0.6681479999168427,pp per increment,,,,5,48,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_road_density,5.0,3,431,0.2545688675515576,0.25294254690562934,0.25377573423936184,pp per increment,,,,5,48,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_road_density,5.0,4,431,-0.26503419301460485,-0.2734336151036415,-0.26341341611656727,pp per increment,,,,5,48,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_major_road_ratio,0.1,0,431,0.08587313004002768,0.08015787289123884,0.07838642744669137,pp per increment,,,,4,40,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_major_road_ratio,0.1,1,431,-0.8405667066109518,-0.8426687691260685,-0.8545244499768264,pp per increment,,,,4,40,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_major_road_ratio,0.1,2,431,0.23272204485712644,0.23428964266790242,0.22799898797485046,pp per increment,,,,4,40,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_major_road_ratio,0.1,3,431,-0.24336661788857214,-0.24989739783603918,-0.24660356032643965,pp per increment,,,,4,40,,,,,False
+M-T5-S3-E-LODO06,6.5,sensitivity,T5,osm_major_road_ratio,0.1,4,431,0.7653381496023692,0.7781186514029673,0.7947425948817246,pp per increment,,,,4,40,,,,,False

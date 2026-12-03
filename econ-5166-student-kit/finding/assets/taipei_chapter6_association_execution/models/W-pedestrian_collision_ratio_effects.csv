@@ -1,0 +1,6 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+W-pedestrian_collision_ratio,6.3,supplementary,pedestrian_collision_ratio,population_density,10000.0,,456,1.230575505993503,1.1407290781547479,1.3013538469079153,pp per increment,,,0.14160014989918496,2,25,,,,,False
+W-pedestrian_collision_ratio,6.3,supplementary,pedestrian_collision_ratio,elderly_ratio,0.1,,456,0.5320156946757988,0.4931723165263341,0.5450519679359709,pp per increment,,,0.06121810628271179,207,401,,,,,False
+W-pedestrian_collision_ratio,6.3,supplementary,pedestrian_collision_ratio,children_ratio,0.05,,456,-0.13354268613985668,-0.12379250563063926,-0.13273297854508348,pp per increment,,,-0.015366521016584696,10,174,,,,,False
+W-pedestrian_collision_ratio,6.3,supplementary,pedestrian_collision_ratio,osm_road_density,5.0,,456,-0.4298306678248044,-0.39844799370890244,-0.4214962504641661,pp per increment,,,-0.049459855733208796,6,49,,,,,False
+W-pedestrian_collision_ratio,6.3,supplementary,pedestrian_collision_ratio,osm_major_road_ratio,0.1,,456,-0.532140725107513,-0.4932882182718312,-0.5193951762314102,pp per increment,,,-0.061232493313646885,7,43,,,,,False

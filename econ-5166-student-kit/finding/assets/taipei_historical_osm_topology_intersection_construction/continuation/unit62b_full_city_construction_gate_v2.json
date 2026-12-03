@@ -1,0 +1,80 @@
+{
+  "status": "B",
+  "label": "Additional Human Review Required",
+  "requirements": [
+    {
+      "requirement": "historical_PBF",
+      "status": "Pass",
+      "evidence": "Phase1 accepted, exact SHA preserved",
+      "blocking": false
+    },
+    {
+      "requirement": "snapshot_road_compatibility_network",
+      "status": "Pass",
+      "evidence": "Explicit phase1 acceptance; saved compatibility reused",
+      "blocking": false
+    },
+    {
+      "requirement": "original_synthetic24_and_pilot24",
+      "status": "Pass",
+      "evidence": "Accepted outputs retained; no repetition",
+      "blocking": false
+    },
+    {
+      "requirement": "accepted_QA16",
+      "status": "Pass",
+      "evidence": "Exact authorized IDs registered",
+      "blocking": false
+    },
+    {
+      "requirement": "supplemental_QA8_technical",
+      "status": "Pass with qualifications",
+      "evidence": "Three centers distinct; four target types unobserved; NEW11 unique interior",
+      "blocking": false
+    },
+    {
+      "requirement": "INT_S2",
+      "status": "Deferred",
+      "evidence": "Explicit directive; not required forINT-S1",
+      "blocking": false
+    },
+    {
+      "requirement": "INT_S1_VB_JU_contract",
+      "status": "Frozen",
+      "evidence": "intersection_definition_registry_v2_1.json",
+      "blocking": false
+    },
+    {
+      "requirement": "unresolved_demonstrated_systemic_error",
+      "status": "None demonstrated in audited cached cases",
+      "evidence": "No classification changes; area:highway-only applicability unvalidated and disclosed",
+      "blocking": false
+    },
+    {
+      "requirement": "new_supplemental_human_acceptance",
+      "status": "Pending human review",
+      "evidence": "Task17: unseen8 not accepted by prompt",
+      "blocking": true
+    }
+  ],
+  "supplemental_qa_technical_complete": true,
+  "supplemental_qa_student_approval": false,
+  "accepted_original_cases": 16,
+  "pending_supplemental_cases": [
+    "OLD-01",
+    "OLD-03",
+    "OLD-04",
+    "OLD-08",
+    "OLD-10",
+    "NEW-09",
+    "NEW-11",
+    "NEW-12"
+  ],
+  "full_city_constructed": false,
+  "conditional_execution_performed": false,
+  "necessary_human_approval_missing": true,
+  "unobserved_rare_cases_automatically_waived": false,
+  "area_highway_only_applicability": "No eligible regional real case; only area=yes fixture validated. Student must review explicit limitation; do not claim all area representations validated.",
+  "next_legal_action": "Student reviews the8 concrete new QA results and qualifications, then re-evaluate gate. No automatic resume across human gate.",
+  "formal_feature_adoption": false
+}

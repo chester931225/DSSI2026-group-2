@@ -1,0 +1,13 @@
+dimension,actual_limit
+Numerical estimation,原BFGS與門檻不改；48個真實估計未達資格，不重跑或自動補救
+Inference,數值PSD不是可靠coverage證明；正式SE／CI／p皆NA
+Spatial support,1000m有23無鄰居里，Wendland非對角和中位約1.150；207里小於1
+Fixed city,456固定里不是隨機抽樣；未建立可靠increasing-domain／依賴範圍依據
+Twelve districts,FE不消除區內相依；cluster矩陣rank不足，不用小G未驗證修正
+Exposure,人口／面積／道路不是車流、VKT或行人暴露，不作個人風險
+Composition,T5/C4閉合、未知15不入Other、時段長度不同，參照不是刪類別
+Burden,J為已知受傷和，Nvalid44211；N／J／J除N衍生相依，主模型不合格
+Sources,B2受限觀測分區、B3固定快照、MRT2026後期；未新增資料
+Topology,原Node非實體路口真值；J/L為inclusive道路分母，JU不是上界
+Robustness,年度／LODO／低N／GEO改變投影或樣本，不是獨立確認或預測CV
+Reproducibility,ModeA；原固定ZIP／權利依賴與Windows kernel流程保持，FullModeB未驗證

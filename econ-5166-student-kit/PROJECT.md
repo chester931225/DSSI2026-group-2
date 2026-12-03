@@ -174,8 +174,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Unit6.2B到人工QA閘門交付：指定同快照PBF、原15道路資格、40322 Way相容及原24里INT-S1 Pilot完成；1369普通拓樸候選、188不確定。INT-S2受阻；全市Status B／人工Pending，未建456里候選。6.2與6.2A依本次明示驗收，正式進度74%；STOP。 |
-| Assignment constraints | Option A＋有限B；原A/B/C、Association、正式Registry、6H／11比較／7主模型／REG-S3、171模型上限／84LODO／63cov-only、Findings01–07及E62候選保持。只隔離工具env新增osmium與依賴，原.venv／ACL／安全不改。候選正式採用False，事故Outcome相關／fit0，Git寫入0；全市須必要人工QA核准；車流／VKT暫緩，不自動新增6.2C，6.3–6.5仍未授權。 |
+| Current task / target variables | Unit6.5A R25：明示驗收Unit6.3，正式進度79%；48原失敗PPML各一次Newton修復均合格，174唯一模型皆有合格有效結果；222累計真實擬合、20累計人工。新27cov／12Moran完成，正式11項推論NA；等待6.4／6.5／6.5A人工審查，STOP。 |
+| Assignment constraints | 原171核心＋4拓樸不重設；另48修復與4人工預算已各用滿。原126合格／174歷史端點／B27及829欄保持；Score≤1e-7及原樣本／權重／offset／FE不變。無資料擴張、NB2、新Finding、Chapter7/9或Git寫入；進度79%不自動升88%。 |
 
 ### Known Data Issues and Verification Status
 
@@ -1370,3 +1370,135 @@ ModeA本地saved-file與獨立原PBF抽核完成；Raw-data end-to-end未另重�
 | Name | Contribution | Commit reference |
 | --- | --- | --- |
 | 詹明翰／謝子詮／曾翊涵（共同作者；預定DA／DE／PM，人工工作未確認） | 歷史OSM拓樸來源／24里Pilot／人工QA交接；Codex協助本輪實作與技術核對 | 待提交；學生自行VSCode檢閱、stage、commit、push，AI未代行 |
+
+
+### Unit 6.2B Continuation — Final QA（2026-12-02）
+
+本次明示接受第一階段及16指定案的有限圖資／方法QA（非實體真值），Ch0–5與U61／U62／U62A學生驗收保持。僅完成8案補充：OLD01／08／10原中心至指定Node距離9.659704／21.129741／33.657174m，中心沒有degree≥3原Node，附近Node僅另一位置證據；沒有因此修改原分類。OLD03共界、OLD04面積重疊、NEW09同座標異ID、NEW12 area物件在既有區域快取均未觀測，原fallback不得當目標驗證。NEW11至界0.175526424m、嚴格唯一里6300800036，VB-S1=VB-S2權重1、不吸附。
+
+新2項有限人工fixture補足面積重疊不配對及area=yes分類為uncertain；原24人工測試不重跑。area:highway-only未獨立驗證，不以Not applicable解除限制。原15道路及普通／不確定／匝道／圓環互斥規則不改；INT-S1 v2.1統一OSM道路拓樸交會節點命名，J／J+U及U/(J+U)零分母NA、相容inclusive L與原effective L分開。INT-S2-D10/D20正式Deferred，歷史Blocked原檔保持。
+
+Task17要求新8案實際學生接受，當前StatusB／Pending。全456候選、全市不確定／定義／邊界圖表、21環境配對及EXT-I1–I4未執行，沒有空白456列表。候選三變數採用Blocked pending QA與全市診斷；額外模型僅條件性提案，未增加171上限。6H／11比較／7主模型、Findings01–07／E62、原A/B/C／Association／Registry保持；正式進度74%，不改Roadmap權重。車流／VKT暫緩，6.2C／6.3–6.5未授權，事故Outcome關聯／fit、正式變數採用及Git寫入0。
+
+沿合法學生新本地main／HEAD／cached origin/main=f137dc0d23cc041bd026a39de98f250d0c2e7350，stage空；cached ref非即時push證據，不回復舊33de基準。本次前序2452檔保護，PROJECT唯一例外；原manifest109筆保持，原PROJECT版本以起始bytes核對，其餘歷史預期不替換。新三Notebook乾淨review，原PBF／GIS／Pilot重算0、網路與套件／環境／ACL／安全變更0；ModeA，FullModeB／跨機器未驗證。
+
+最新Checkpoint C16，supplemental_qa_complete_pending_student_review；下一個合法工作是審查新8案結果及限制，再判全市資格，不自動跨人工閘門。[QA圖文包](finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/supplemental_qa_student_review.md)、[續篇Notebook](finding/taipei_historical_osm_topology_intersection_continuation.ipynb)、[完成報告](report/taipei-historical-osm-topology-intersection-continuation-completion.md)、[Gate v2](finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/unit62b_full_city_construction_gate_v2.json)、[續篇Manifest](finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/delivery_manifest_continuation.json)。原第一階段Notebook／清冊／圖與manifest皆不改。
+
+#### Unit 6.2B Continuation Data Artifacts
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| qa_center_node_location_audit.csv | 隔離QA；3列×25欄；非456里特徵 | [qa_center_node_location_audit.csv](data/processed/unit62b_continuation_qa/qa_center_node_location_audit.csv) | [共用資料文件](data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb) | [處理續篇](data/code/prepare_unit62b_continuation_qa.ipynb) | 精確saved-file／key／SHA；新8案學生Pending | 38dd8c73e2027f5401a32fa3f80c62e64e749593d17b35c4a6710f188efe766c |
+| qa_fallback_target_verification.csv | 隔離QA；4列×21欄；非456里特徵 | [qa_fallback_target_verification.csv](data/processed/unit62b_continuation_qa/qa_fallback_target_verification.csv) | [共用資料文件](data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb) | [處理續篇](data/code/prepare_unit62b_continuation_qa.ipynb) | 精確saved-file／key／SHA；新8案學生Pending | e72b1f02c500cc0802bb2678960989ae09d2c7fd5b55f57c20eba75fdcb9f71f |
+| qa_boundary_assignment_review.csv | 隔離QA；1列×19欄；非456里特徵 | [qa_boundary_assignment_review.csv](data/processed/unit62b_continuation_qa/qa_boundary_assignment_review.csv) | [共用資料文件](data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb) | [處理續篇](data/code/prepare_unit62b_continuation_qa.ipynb) | 精確saved-file／key／SHA；新8案學生Pending | 46560a300ae720e85599e3a324f76d163b6b260834274117fcb668c4f4941668 |
+| unit62b_supplemental_qa_results.csv | 隔離QA；8列×11欄；非456里特徵 | [unit62b_supplemental_qa_results.csv](data/processed/unit62b_continuation_qa/unit62b_supplemental_qa_results.csv) | [共用資料文件](data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb) | [處理續篇](data/code/prepare_unit62b_continuation_qa.ipynb) | 精確saved-file／key／SHA；新8案學生Pending | e26e51d8a0021683dd3d4480b415a735f159dfe51d8202ff87455d557f2ff331 |
+| intersection_pilot_human_review_v2.csv | 隔離QA；24列×15欄；非456里特徵 | [intersection_pilot_human_review_v2.csv](data/processed/unit62b_continuation_qa/intersection_pilot_human_review_v2.csv) | [共用資料文件](data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb) | [處理續篇](data/code/prepare_unit62b_continuation_qa.ipynb) | 精確saved-file／key／SHA；新8案學生Pending | 49ae383e1a12b966ccb55ffb4ad0df3f6848075076015f50adeded6babefe861 |
+| 逐欄schema | 全五表定義／單位／NA／來源 | [schema](data/processed/unit62b_continuation_qa/continuation_qa_schema.json) | [共用資料文件](data/processed/unit62b_continuation_qa/unit62b_continuation_qa_documentation.ipynb) | [實際建置程式](finding/unit62b_continuation_delivery.py) | 完整逐欄清冊 | caf0f3a0623d13923a12c7f8a8199bc34feac971bc36c4ce831c90428ec4b2a1 |
+
+#### Unit 6.2B Continuation Key Contributions
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰（DA預定主責） | QA解讀與候選變數研究定位之預定責任；Codex協助本輪程式／圖／技術核對；個別人工完成未確認 | 待提交，學生自行VSCode操作 |
+| 謝子詮（DE預定協作） | 原快取／來源／隔離表與重現性預定責任；個別人工完成未確認 | 待提交；不以Git作者推定工作 |
+| 曾翊涵（PM預定審查） | 8案結果／全市資格／範圍預定審查；最終人工接受Pending | 待提交；教授／全組驗收未確認 |
+
+
+### Unit 6.2B Full-city — Actual QA Acceptance and Conditional Construction（2026-12-02）
+
+學生明示「接受 8 案結果及限制，續判全市建置資格」，因此本輪將新8案有限圖資／方法查核接受登錄；原16＋新8共24案，非實體真值。原StatusB／C16交付72份成果、QA圖／Notebook／report／manifest全部保留，不覆寫歷史。Gate v3=A：固定區域未觀測四稀有目標及area:highway-only未驗證限制已揭露並接受，原分類政策未改；INT-S2-D10/D20維持Deferred。
+
+直接用已保存原Node配對與相容道路長度，建隔離456×60主表、四規格1824×16明細、27364原市域節點、55285區域配對ledger與兩boundary分配表。全市J24448／U2046／R723／Q147；另27921區域節點在原市域外或孔洞，不當作全市缺失里。當前市域均唯一內部配對，未觀測合法共界／非唯一重疊節點，VB-S1=VB-S2各里差0；不代表邊界政策普遍無影響。相容inclusive L與原effective L分開，固定原里界不snap／buffer／repair，原路長、道路密度與major不改。
+
+U/(J+U)=7.7225%，等里平均6.0267%；306里有U，前10里U500占全U24.4379%。劍潭U99／(J+U202)=49.0099%，非誤判率。J與JU每公里Spearman0.966449，差的典型0.266563／P951.637351／最大3.457789節點/km。原24里Pilot為極端選樣，現在全市結果獨立列出，未重跑Pilot。
+
+全21環境相關保留：J/A×RD r0.861256／rho0.863760，有共同A；J/L×RD r0.471454／rho0.421067。EXT-I1最大VIF7.7408；EXT-I2 2.9904；EXT-I3 2.9816；EXT-I4自由logA8.3347，所有456里滿秩。保留原區碼dummy基準，最初中文名參照修正後只重做X投影：實際70、最終unique35，另獨立逆相關矩陣檢查；非事故fit，不計入171。J/L為優先有條件補充、J/A建議有限replacement對照、J原量描述；無事故解釋力／因果中介證據。最多4額外fit僅提案、授權0，原171不增加。
+
+新3Notebook原DSSI kernel乾淨review（14PNG／0error），203獨立斷言群、原55285點covers集合及5472比值／計數格核對、18負向guard案例通過。原PBF／GIS分類／路長／Pilot重算0，網路、套件／原環境／ACL／安全變更0。原2452前序檔及上一72份交付保護，PROJECT為唯一例外：只首組現行兩列＋本附錄，還原兩列後前綴逐bytes一致。ModeA；FullModeB／跨機器未驗證。原6H／11比較／7模型／REG-S3、Findings01–07／E62、正式進度74%與Roadmap保持；正式A/B/C／Association／Registry合併0、事故Outcome相關／fit0、Git寫入0。
+
+[全市研究Notebook](finding/taipei_historical_osm_topology_intersection_full_city.ipynb)、[全市完成報告](report/taipei-historical-osm-topology-intersection-full-city-completion.md)、[Gate A登錄](finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_full_city_construction_gate_v3.json)、[候選採用建議](finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_candidate_adoption_proposal.json)、[最終交接](finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_final_student_decision_handoff.json)、[全市Manifest](finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/delivery_manifest_city.json)。C16A技術交付完成即STOP；全市最終技術接受／各候選正式採用／最多4fit／Unit6.3另待學生採決，不自動新增6.2C、進入6.3–6.5或啟動車流／VKT。
+
+#### Unit 6.2B Full-city Data Artifacts
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| candidate_taipei_village_junction_features.csv | 隔離候選／品質；456×60；非正式採用 | [candidate_taipei_village_junction_features.csv](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_features.csv) | [共用資料文件](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62b_city_candidates.ipynb) | saved-file／原polygon／計數／比值／keys通過，人工採用Pending | f8caba98f7fa11aac4b4ec921e2ac5cac4237238b5a9dbedd3021aebc9e36b4b |
+| candidate_taipei_village_junction_specifications.csv | 隔離候選／品質；1824×16；非正式採用 | [candidate_taipei_village_junction_specifications.csv](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_specifications.csv) | [共用資料文件](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62b_city_candidates.ipynb) | saved-file／原polygon／計數／比值／keys通過，人工採用Pending | ef49221af88f09693ba33a9ce53fd53781170fd8d10ceb48a316f8b79a72ec4f |
+| candidate_topological_junction_nodes.csv | 隔離候選／品質；27364×25；非正式採用 | [candidate_topological_junction_nodes.csv](data/processed/unit62b_intersection_candidates/candidate_topological_junction_nodes.csv) | [共用資料文件](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62b_city_candidates.ipynb) | saved-file／原polygon／計數／比值／keys通過，人工採用Pending | 86dd9992f6458c040b8ad63afcbb5ac3ebc6f6523b0578acdc9ad68d10705a81 |
+| regional_node_assignment_ledger.csv | 隔離候選／品質；55285×6；非正式採用 | [regional_node_assignment_ledger.csv](data/processed/unit62b_intersection_candidates/regional_node_assignment_ledger.csv) | [共用資料文件](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62b_city_candidates.ipynb) | saved-file／原polygon／計數／比值／keys通過，人工採用Pending | 80260da6dd12770ed406f81f4f3f31c911102c6b5c4a117737a15c2acdf6706b |
+| junction_node_village_allocations.csv | 隔離候選／品質；54728×5；非正式採用 | [junction_node_village_allocations.csv](data/processed/unit62b_intersection_candidates/junction_node_village_allocations.csv) | [共用資料文件](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62b_city_candidates.ipynb) | saved-file／原polygon／計數／比值／keys通過，人工採用Pending | 69c66976a2fd2b9b2362764fe4a24ff21e1c21c09f87ed312bfde91576d0378d |
+| intersection_pilot_human_review_v3.csv | 隔離候選／品質；24×15；非正式採用 | [intersection_pilot_human_review_v3.csv](data/processed/unit62b_intersection_candidates/intersection_pilot_human_review_v3.csv) | [共用資料文件](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb) | [處理Notebook](data/code/prepare_unit62b_city_candidates.ipynb) | saved-file／原polygon／計數／比值／keys通過，人工採用Pending | a9c7cb34b8385eaf3a770672db2a778bc6e167f51be72bd5ec085d4f9bfbc7f4 |
+| 六表schema | 全欄單位／定義／NA／來源 | [schema](data/processed/unit62b_intersection_candidates/candidate_schema.json) | [共用文件](data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb) | [實際文件程式](finding/unit62b_city_delivery.py) | 完整逐欄清冊 | fe90ace43b26f7314b2552984c9dc9f3cc00dceb609b2cb8dd446ae73f36bcf1 |
+
+#### Unit 6.2B Full-city Key Contributions
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰（DA預定主責） | 網絡候選／增量資訊與補充研究採決預定責任；Codex協助本輪實作、統計與圖，個別人工完成未確認 | 待提交，由學生VSCode操作 |
+| 謝子詮（DE預定協作） | 原快取／候選資料及重現性預定責任；個別人工完成未確認 | 待提交；不以Git作者推定人工作業 |
+| 曾翊涵（PM預定審查） | 範圍／品質／正式採用及模型預算預定審查；全市最終技術審查Pending | 待提交；教授／全組驗收未確認 |
+
+
+## Chapter 6 Batch — 2026-12-03 B05_PAUSED
+
+本次明示接受Unit0–5／6.1／6.2／6.2A／6.2B及Revision3正式題目，授權原6.3–6.5連續依技術閘門執行。新成果未自動驗收。原框架／原候選False歷史旗標保留，本輪正式採用另檔記錄。
+
+前序2,546檔保護；171核准ID及3拓樸補充設計共174資格表全滿秩，18替代資料gate核對。8次人工擬合因本輪呼叫端誤讀Helper字典回傳而封存失敗，已全計費；修正與無擬合fixture完成。真實Outcome fit0。額外最多8次人工預算待明示核准，原171＋4上限不變。
+
+[中途報告](report/taipei-chapter6-batch-execution-checkpoint.md)／[Checkpoint](finding/assets/taipei_chapter6_association_execution/chapter6_batch_checkpoint.json)／[Ledger](finding/assets/taipei_chapter6_association_execution/fit_attempt_ledger.json)。方法閘門未通過，不把6.3–6.5或88%登錄完成；正式進度74%。
+
+### Data Artifacts — Independent Topology Supplement
+
+| Data file | Documentation | Processing code | Role | Verification | SHA-256 | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| [data/processed/chapter6_association/taipei_topology_supplementary_layer.csv](data/processed/chapter6_association/taipei_topology_supplementary_layer.csv) | [資料文件](data/processed/chapter6_association/taipei_topology_supplementary_layer_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter6_topology_supplementary_layer.ipynb) | 正式獨立DatasetB補充；非原829欄合併 | 456唯一里；精確來源欄read-back及J/A、J/L、JU/L；兩Notebook乾淨0error；非實體真值 | `7dfb13e8fcdf03d5383b79c1782602d8c907bfb46805b014cfcef1054b9f77b2` | 本地已驗證；待學生提交 |
+
+### Key Contributions — Chapter 6 Batch Preflight (Pending)
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（共同作者；DA／DE／PM預定責任沿用，個別實際人工未確認） | Codex協助本輪起點保護、獨立補充層／兩Notebook、174資格檢查、人工失敗紀錄與恢復點；未完成Chapter6模型分析 | 待提交（學生VS Code操作）；未從Git作者推定人工貢獻 |
+
+
+## Chapter 6 Batch — 2026-12-03 Final B27 (Yellow, STOP)
+
+本次明示接受前序與6.2B全市技術成果、Revision3.0正式架構與題目「都市空間異質性與交通事故型態之關聯：以臺北市行政里為例」，正式採用獨立DatasetB道路拓樸層，授權6.3–6.5連續依技術閘門執行。此為本輪核准，不覆寫歷史Pending／False。
+
+原171核心全部嘗試，獨立拓樸3次且重用同456里主baseline，合計174≤175。126數值合格、48未合格；6.3為32核心＋3拓樸全合格，6.4為5/12合格，6.5為86/127合格。原8次人工封存失敗保留，明示新增8次後通過方法閘門，人工共16；無擬合重試、改演算法或容許值。
+
+主要局部AME：RD+5對路口+2.5373pp，major+10pp對追撞+0.7415pp，人口密度+10000對人車代理+0.9660pp。完整T5高齡+10pp之晨間-3.1576pp／日間+4.6687pp；五類與兩年齡全向量保留。拓樸J/L+1之路口AME+1.6515pp（詳正式表精確值）；不是實體路口真值、交通暴露或因果。
+
+三主要PPML未達原分數門檻，不報合格負擔／集中CMR。原63cov位置為36實算／32數值合法／4cluster rank不足／27父模型受阻；44Moran為32描述與12受阻。單一固定城市及有限鄰域未有足夠實質空間推論依據，11限制與Holm家族保持，全部正式Wald／SE／CI／p及adjusted-p皆NA。不是「沒有關聯」，也不以iid替代。
+
+LODO84（59合格）、年度14（10合格）、低N8（全合格）、GEO18（9比例合格、9負擔未合格）、R20 3（未合格）完整保存。所有失敗／反向／弱結果保持，無新Finding核准。正式進度74%，6.3技術可對應79%規劃節點；主要負擔與推論受阻，不把83/88%登錄無保留完成或人工驗收。
+
+[整合報告](report/taipei-chapter6-association-batch-completion.md)／[3分鐘摘要](report/taipei-chapter6-three-minute-summary.md)／[6.3 Notebook](finding/taipei_accident_composition_conditional_association.ipynb)／[6.4 Notebook](finding/taipei_accident_burden_conditional_association.ipynb)／[6.5 Notebook](finding/taipei_spatial_inference_robustness_analysis.ipynb)／[50項驗收](finding/assets/taipei_chapter6_association_execution/chapter6_technical_acceptance_50.csv)／[最終交接](finding/assets/taipei_chapter6_association_execution/chapter6_final_student_decision_handoff.json)。
+
+原Association829欄兩表、候選與2,546前序檔保持。ModeA saved-file核對，FullModeB未驗證，固定ZIP／權利限制保持。原獨立拓樸補充層Data Artifacts列保持精確SHA；模型參數、score、H、sample與Jacobians為finding結果，不另作新原始資料。
+
+### Key Contributions — Chapter 6 Final Batch (Pending)
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（共同作者；DA／DE／PM預定責任保持，個別人工工作未確認） | Codex協助本輪模型／資格／完整反證／圖表／Notebook／獨立核對／報告；主要負擔與正式推論受阻如實保留；未冒充各人手工或教授／全組驗收 | 待提交；由學生VS Code檢閱／stage／commit／push，cached origin非即時push證據 |
+
+下一步僅人工研究審查。若需PPML實作修訂、重估或改推論契約，另定驗證及預算；本輪B27 STOP，Chapter7/9與新Finding未授權。
+
+
+## Unit 6.5A — PPML數值修復與Chapter6最終資格（2026-12-03）
+
+學生明示接受原B27技術交付及Yellow；Unit6.3 32核心＋3拓樸正式驗收，進度79%。Unit6.4／6.5／6.5A及教師／全組最終驗收仍Pending。
+
+原174次真實估計、126合格／48不合格及16次人工歷史完整保持。新方法為固定解析Damped Newton／IRLS等價，原參數座標及Score門檻不變；新增4次人工與48次真實各一次接續修復。48皆在一步後合格，累計222真實嘗試、174唯一合格模型。原126合格模型未重擬。
+
+道路密度+5對事故總量CMR1.309382／AME+26.1350件每里兩年；major+10pp對觀測受傷總量CMR1.062681／AME+7.8211人次；人口密度+1萬對面積時間offset集中CMR0.981444，與未調整正相關不同。人口集中LODO11/12負向，其餘反證完整保留，不作因果或個人風險。
+
+原受阻27cov位置實算24數值合法、3cluster秩不足；原12Moran完成。累計63cov（56數值合法、7cluster秩不足）、44描述Moran；原11比較及Holm11保持，正式Wald/SE/CI/p全部NA。E62-A–D僅修訂候選，不核准Finding08。沒有新來源、GIS、套件或NB2。ModeA saved-output review，FullModeB／跨機器未驗證，原ZIP與權利限制保持。
+
+[正式Notebook](finding/taipei_ppml_numerical_remediation_final_qualification.ipynb)／[Unit6.5A報告](report/taipei-ppml-numerical-remediation-final-qualification-completion.md)／[Chapter6 v2](report/taipei-chapter6-association-batch-completion-v2.md)／[三分鐘摘要v2](report/taipei-chapter6-three-minute-summary-v2.md)／[R25交接](finding/assets/taipei_ppml_numerical_remediation_final_qualification/chapter6_final_student_decision_handoff_v2.json)／[清冊](finding/assets/taipei_ppml_numerical_remediation_final_qualification/delivery_manifest.json)。資料檔未變，沒有新Data Artifacts列。
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（原共同作者；DA／DE／PM預定職責，個別人工工作未確認）；Codex協助 | Unit6.5A程式、數值資格、完整反證、Notebook、交接與PROJECT脈絡；學生／教師／全組驗收分開。 | 待提交（由學生VS Code檢閱／stage／commit／push；Codex無Git寫入） |
+
+最新R25完成本次授權技術交付、待人工研究決策，立即STOP。83%／88%依單元最終驗收另定，Chapter7/9與Unit6.5B均未授權。

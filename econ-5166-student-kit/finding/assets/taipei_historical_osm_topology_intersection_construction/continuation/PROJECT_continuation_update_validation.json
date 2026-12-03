@@ -1,0 +1,22 @@
+{
+  "original_bytes": 401762,
+  "original_sha256": "34b3f797eb6b21b7a85f60e2206ec088a35639e1d16972f5cc0aa9fa5f329130",
+  "historical_prefix_restored_byte_identical": true,
+  "first_current_rows_changed": 2,
+  "append_only_after_prior_prefix": true,
+  "replacements": [
+    {
+      "field": "focus",
+      "old": "| Current task / target variables | Unit6.2B到人工QA閘門交付：指定同快照PBF、原15道路資格、40322 Way相容及原24里INT-S1 Pilot完成；1369普通拓樸候選、188不確定。INT-S2受阻；全市Status B／人工Pending，未建456里候選。6.2與6.2A依本次明示驗收，正式進度74%；STOP。 |\n",
+      "new": "| Current task / target variables | Unit6.2B續篇：第一階段與指定16案有限QA已驗收；8案補查完成、新結果學生接受Pending。三中心與指定Node非同位置，四稀有目標未觀測，NEW11唯一里內。INT-S1 v2.1／J與J+U／VB-S1及S2契約凍結；INT-S2 Deferred。Status B，未建全市候選；正式進度74%；C16交付後STOP。 |\n"
+    },
+    {
+      "field": "constraints",
+      "old": "| Assignment constraints | Option A＋有限B；原A/B/C、Association、正式Registry、6H／11比較／7主模型／REG-S3、171模型上限／84LODO／63cov-only、Findings01–07及E62候選保持。只隔離工具env新增osmium與依賴，原.venv／ACL／安全不改。候選正式採用False，事故Outcome相關／fit0，Git寫入0；全市須必要人工QA核准；車流／VKT暫緩，不自動新增6.2C，6.3–6.5仍未授權。 |\n",
+      "new": "| Assignment constraints | 原A/B/C、Association、正式Registry、6H／11比較／7主模型／REG-S3及171預算保持。只允許已指定8案補查；本輪無下載／安裝／原PBF或Pilot重算。全市候選、21環境配對與EXT須新8案實際接受後再判Gate。正式採用／事故Outcome關聯及fit／Git寫入0；車流與VKT暫緩，6.2C／6.3–6.5未授權。 |\n"
+    }
+  ],
+  "data_artifact_rows_added": 6,
+  "official_progress": 0.74,
+  "model_budget": 171
+}

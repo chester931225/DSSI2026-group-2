@@ -1,0 +1,57 @@
+{
+  "validation": {
+    "model_id": "HD-PPML-offset17-R2",
+    "kind": "poisson",
+    "n": 456,
+    "design_columns": 17,
+    "parameters": 17,
+    "status": "Qualified pass",
+    "checks": {
+      "parameter_dimension": true,
+      "full_design_rank": true,
+      "gradient_FD": true,
+      "Hessian_FD_all_blocks": true,
+      "independent_score": true,
+      "independent_H_all_blocks": true,
+      "AME_Jacobian_FD": true,
+      "covariance_independent": true,
+      "Delta_full_cross_blocks": true,
+      "scale_invariance_no_new_fit": true,
+      "finite_predictions": true,
+      "reliable_stationary_curvature": true
+    },
+    "gradient_FD_error": 2.6371740312072754e-07,
+    "H_FD_error": 5.87324583713138e-11,
+    "AME_Jac_FD_error": 4.7261810974940737e-11,
+    "diagnostics": {
+      "optimizer_success": false,
+      "score_max_per_weight": 1.1010735285642696e-08,
+      "minimum_H_eigen_per_weight": 0.058221838669741975,
+      "H_condition": 229.79607392015188,
+      "max_abs_parameter": 1.9256990450228082,
+      "stationary": true,
+      "finite_reliable_point": true,
+      "inference_eligible_curvature": true,
+      "failure_reason": null,
+      "message": "Desired error not necessarily achieved due to precision loss.",
+      "iterations": 39
+    },
+    "qualification": "Optimizer flag retained; stationary positive curvature accepted only under frozen Unit61 criteria; artificial arithmetic, not Taipei inference coverage"
+  },
+  "diagnostics": {
+    "optimizer_success": false,
+    "score_max_per_weight": 1.1010735285642696e-08,
+    "minimum_H_eigen_per_weight": 0.058221838669741975,
+    "H_condition": 229.79607392015188,
+    "max_abs_parameter": 1.9256990450228082,
+    "stationary": true,
+    "finite_reliable_point": true,
+    "inference_eligible_curvature": true,
+    "failure_reason": null,
+    "message": "Desired error not necessarily achieved due to precision loss.",
+    "iterations": 39
+  },
+  "objective": -5869.77458182123,
+  "array_file": "finding\\assets\\taipei_chapter6_association_execution\\synthetic_models\\HD-PPML-offset17-R2.npz",
+  "array_SHA": "7a04dd2b859980071a3ed14256241fe97761c2faa5bf4a1664b05c2a14b77ce8"
+}

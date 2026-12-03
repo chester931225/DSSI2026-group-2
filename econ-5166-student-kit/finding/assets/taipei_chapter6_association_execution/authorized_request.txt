@@ -1,0 +1,2471 @@
+Chapter 6 Batch Execution — Conditional Association Models, Spatial Inference & Robustness Analysis
+Unit 6.3–6.5 Integrated Research Execution
+1. Research Context
+本研究正式採用：
+
+Research Framework Revision 3.0 — Option F+。
+
+以都市環境與連續事故特徵的直接關聯研究為主，事故型態分群為補充研究。
+
+研究題目：
+
+都市空間異質性與交通事故型態之關聯：以臺北市行政里為例。
+
+Urban Spatial Heterogeneity and Traffic Accident Patterns: A Village-Level Analysis of Taipei City。
+1.1 Fixed Research Scope
+Item	Approved specification
+Geographic scope	臺北市
+Districts	12
+Fixed villages	456
+Research period	2024–2025
+Observed accidents	44,212
+Observed injuries	58,663
+Valid injury accident records	44,211
+Primary spatial assignment	S0
+Pooled association dataset	456 × 829
+Annual association dataset	912 × 829
+Primary hypotheses	6
+Primary statistical comparisons	11
+Primary models	7
+Original model budget	171
+Supplementary junction model budget	≤4
+Combined real-outcome model ceiling	175
+Official research progress	74%
+
+1.2 Current Research Status
+已取得學生最終驗收：
+- Chapter 0–5。
+- Unit 6.1 — Association Research Design & Statistical Method Validation。
+- Unit 6.2 — Correlation & Exploratory Association。
+- Unit 6.2A — Road Network & Traffic Exposure Feasibility。
+- Unit 6.2B — Historical OSM Topology Reconstruction & Full-city Junction Candidate Construction。
+Unit 6.2B 已成功完成全456里道路拓樸交會節點候選資料。
+
+本次正式結束資料工程及資料來源擴張，進入 Chapter 6 剩餘全部統計研究。
+
+2. Explicit Student Authorization
+2.1 Unit 6.2B Final Student Approval
+本人主動送出本 Prompt，正式核准以下研究決策：
+1. 正式接受 Unit 6.2B 全市技術成果及其測量限制。
+2. 將 INT-S1 普通道路拓樸交會節點正式登錄為 Dataset B 的獨立補充資料層，不覆寫原 Association Dataset。
+3. 採用每公里道路交會節點數 J/L 為優先補充解釋變數。
+4. 保留 J/A 作為敘述統計及有限替代模型，J 原始節點數僅作敘述統計。
+5. 保留 J＋U 定義敏感度及 VB-S2 資料成果，但不另擬合 VB-S2 模型。
+6. 採用 EXT-I2、EXT-I3 及一項 J＋U 敏感度模型，另設最多4次補充擬合預算。
+7. 維持原六組核心假說、11項主要比較、七個主要模型及171次核心預算。
+8. 維持原 REG-S3 為主要模型，補充研究不加入原 Holm 檢定家族。
+9. 正式結束資料擴張，不執行6.2C、車流、VKT及實體路口整合研究。
+10. 正式驗收 Unit 6.2B，研究進度維持74%。
+11. 授權 Unit 6.3，先完成高維人工方法測試及原核心事故組成模型，再執行已核准的有限補充模型。
+2.2 Additional Batch Execution Authorization
+本人進一步授權以單一連續執行流程完成：
+- Unit 6.3 — Conditional Association Analysis of Accident Composition。
+- Unit 6.4 — Conditional Association Analysis of Accident Burden。
+- Unit 6.5 — Spatial Inference, Temporal Stability & Robustness Analysis。
+本項新增授權取代前述僅允許執行 Unit 6.3、不得繼續 Unit 6.4–6.5 的執行範圍限制。
+
+但必須遵循：
+
+Unit 6.3 → Technical Gate → Unit 6.4 → Technical Gate → Unit 6.5 → Final Audit → Human Review → STOP。
+
+各單元之間不再強制等待學生重新提交 Prompt，前提是所有必要技術閘門均已依核准契約處理。
+
+本次授權只代表允許連續執行，不代表提前接受尚未產出的研究結果。
+
+不得將任何尚未由學生審查的成果標示為正式學生驗收。
+
+不得宣稱教師或全體組員已核准。
+2.3 Authorized Scope
+允許：
+- 原 Chapter 6 正式核准模型。
+- 有限高維人工方法驗證。
+- 原32次 Unit 6.3 模型範圍。
+- Unit 6.4、6.5 經 NB2 暫緩後的正式核准 Registry。
+- 最多4次獨立道路拓樸補充模型。
+- 既有模型的 score、Hessian、AME、prediction 及 covariance 計算。
+- 已核准的 Spatial HAC。
+- 原84次 LODO。
+- 原年度比較。
+- 原有限低分母及資料處理敏感度。
+- 原11項 Holm 家族校正。
+- 技術驗收、候選 Finding 整理及 Chapter 6 最終交接。
+2.4 Prohibited Scope
+禁止：
+- 重新蒐集都市環境資料。
+- 修改原研究變數定義。
+- 覆寫原 Association Pooled／Annual。
+- 重新進行分群。
+- 執行車流、VKT 或實體路口整合研究。
+- 新增 Unit 6.2C。
+- 啟用 NB2。
+- 增加未核准模型。
+- 結果導向的變數篩選。
+- 依 p-value 修改模型規格。
+- 依估計結果選擇空間頻寬。
+- 自動刪除極端行政里。
+- 新增因果辨識、預測或 Machine Learning 模型。
+- 安裝新套件或修改原 Python 環境。
+- 自行核准 Finding 08 或後續 Finding。
+- 自行進入 Chapter 7 或 Chapter 9。
+- 執行 Git 寫入。
+
+3. Execution Environment and Repository Rules
+Repository：
+
+DSSI2026-group-2
+
+Working package：
+
+econ-5166-student-kit/
+
+Python：
+
+.venv/Scripts/python.exe
+
+Jupyter kernel：
+- DSSI Urban Crash。
+- Kernel ID：dssi-urban-crash。
+研究成員：
+Role	Owner
+Primary Owner / DA	詹明翰
+DE Collaborator	謝子詮
+PM Reviewer	曾翊涵
+
+三人為共同作者；上述為預定研究職責，不冒充已確認的個別人工貢獻。
+
+執行前閱讀：
+- AGENTS.md
+- PROJECT.md
+- FINDING-RULES.md
+- README.md
+- stat-analysis skill
+- data-preparation skill
+- data-processing skill
+- maintain-project-context skill
+- 適用的既有統計及 GIS skills
+- templates/finding/template-stat-analysis.ipynb
+教師正式規範優先於本 Prompt 的建議檔名及 Notebook 結構。
+
+沿用既有統計方法 Helpers：
+
+finding/association_methods/
+
+不得為執行本批次任意重寫已通過驗證的統計實作。
+
+如需有限修訂，必須版本化、保存原實作、說明原因及重新驗證受影響部分。
+
+4. Stage 0 — Preflight and Historical Protection
+Task 1 — Workspace Preflight
+以唯讀方式確認：
+- Current branch。
+- HEAD。
+- Cached origin/main。
+- Working tree。
+- Staged files。
+- Untracked files。
+- 最新學生自行提交的成果。
+Unit 6.2B 報告中的歷史 HEAD：
+
+f137dc0d23cc041bd026a39de98f250d0c2e7350
+
+若學生已自行提交前序成果，使用當前合法工作區，不強制恢復歷史 HEAD。
+
+不得執行 fetch、pull、stage、commit、push、reset、clean 或切換分支。
+Task 2 — Protected Artifact Verification
+完整保護：
+- 所有原始資料。
+- Chapter 0–5。
+- Unit 6.1–6.2B。
+- Finding 01–07。
+- E62-A 至 E62-D。
+- 原研究框架。
+- 原統計 Protocol。
+- 原 Feature Registry。
+- 原正式 Association Dataset。
+- 原空間配對及行政里幾何。
+- 已驗證統計方法。
+- 所有歷史 Checkpoint 與 Manifest。
+重要固定資料：
+Artifact	Expected SHA-256
+Association Pooled	83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17
+Association Annual	8811a2a11212d982007f1a658cdfb04f46efd3bb43e7390f04edafef87329c1a
+Chapter 6 Approved Protocol	0590f9630e8216cdaf31c3bbb4ee991fb4a7d3dfe9177f92eac1f1df0ef30abf
+Unit 6.2 Delivery Manifest	4ee7cda79ee199b2759c5cbd07c1a1ff770c2f78ee0d3c3c4a80e2d820d83ad5
+Unit 6.2B Full-city Notebook	3ea68482af00f19857d639624a2d03ef561da5e455b2dda8a1f63870925830f4
+
+其他指紋以原正式 Registry 及 Manifest 為準。
+
+不得以本次重新觀測的 SHA 取代歷史 expected SHA。
+
+若資料指紋存在無法解釋的差異，停止受影響研究。
+Task 3 — Load Approved Research Protocol
+完整讀取原 Unit 6.1 與 Unit 6.2 正式契約及相關 Registry，包含：
+- chapter6_association_protocol_approved_v1_0.json
+- chapter6_model_budget_approved.csv
+- chapter6_protocol_approval_amendment.json
+- association_outcome_registry.json
+- association_explanatory_registry.json
+- association_estimand_registry.json
+- association_hypothesis_registry.json
+- primary_contrast_registry.csv
+- association_model_specification_registry.json
+- association_sample_contract.json
+- association_marginal_effect_contract.json
+- statistical_inference_protocol.json
+- multiple_testing_protocol.json
+- association_robustness_protocol.json
+- common_denominator_model_protocol.json
+- model_failure_policy.json
+- method_validation_decision_matrix.json
+- unit63_handoff.json
+- spatial_neighborhood_support.json
+- measurement_limitations.json
+實際檔案位置以 Repository 及正式 Manifest 為準。
+
+上述檔案為本批次具體模型、樣本、權重、變數、效果量及方法的主要執行依據。
+
+本 Prompt 不授權自行重建另一套模型 Registry。
+Task 4 — Register Unit 6.2B Final Approval
+讀取：
+
+finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/
+
+內的：
+- unit62b_final_student_decision_handoff.json
+- junction_candidate_adoption_proposal.json
+- junction_supplementary_model_proposal.json
+- unit62b_city_checkpoint.json
+- delivery_manifest_city.json
+新增：
+- unit62b_final_student_review.json
+- supplementary_road_topology_feature_adoption.json
+- chapter6_batch_student_authorization.json
+- chapter6_batch_execution_protocol.json
+正式登錄 Unit 6.2B 驗收及本次批次執行授權。
+
+不得覆寫原 Unit 6.2B 歷史 Manifest 或成果報告。
+
+5. Stage 1 — Supplementary Road Topology Feature Registration
+Task 5 — Independent Dataset B Supplementary Layer
+讀取：
+
+data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_features.csv
+
+及：
+
+data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_specifications.csv
+
+核對：
+Item	Accepted historical result
+Candidate villages	456
+Ordinary junction nodes J	24,448
+Uncertain nodes U	2,046
+Ramp junction nodes	723
+Roundabout entry nodes	147
+Total city candidate nodes	27,364
+Main J/L median	7.983551
+Main J/L mean	7.846955
+J/L valid N	456
+J/L missing N	0
+J/L versus RD Pearson	0.471454
+J/A versus RD Pearson	0.861256
+EXT-I2 maximum VIF	2.990379
+EXT-I1 maximum VIF	7.740838
+
+以已驗收資料實際值及原 Schema 為準。
+
+正式建立獨立補充資料層 Registry。
+Primary Supplementary Explanatory Variable
+osm_junction_nodes_per_road_km
+\[
+IR_i=\frac{J_i}{L_i^{inclusive}}
+\]
+
+Secondary Descriptive and Replacement Variable
+osm_junction_node_density
+\[
+ID_i=\frac{J_i}{A_i}
+\]
+
+Descriptive Variable
+osm_junction_node_count
+\[
+J_i
+\]
+
+Definition Sensitivity
+\[
+IR_i^{JU}=\frac{J_i+U_i}{L_i^{inclusive}}
+\]
+
+原候選檔案保持不可修改。
+
+可透過版本化映射或新增唯讀衍生資料層登錄正式補充名稱，但不得直接改寫原 Association Dataset。
+Task 6 — Join Contract
+使用原 CPTVID／村里識別碼進行一對一配對。
+
+確認：
+- 456個唯一固定行政里。
+- 識別碼保留字串。
+- 無重複。
+- 無遺漏。
+- 無多對多配對。
+- 合併前後原主資料內容保持。
+- 原固定面積一致。
+- 相容 PBF 道路長度為正。
+以分析期間的唯讀記憶體 Join 為主。
+
+新補充欄位不得出現在原829欄正式資料檔案內。
+
+保留：
+- INT-S1。
+- VB-S1。
+- J。
+- J＋U。
+- VB-S2。
+- 不確定節點品質旗標。
+其中 VB-S2 與 VB-S1 在原456里結果相同，不新增事故模型。
+Task 7 — Measurement Limitations
+正式登錄：
+- 普通拓樸交會節點不等於獨立實體路口。
+- J/L 採相容 inclusive road length。
+- 原道路密度採 effective road length。
+- 不將不同分母直接代入同一數學恆等式。
+- U 不等於已知錯誤。
+- J＋U 不是實體路口的嚴格上界。
+- 高不確定行政里不自動排除。
+- INT-S2 保持 Deferred。
+- 車流量、VKT 及交通暴露量仍未取得。
+
+6. Stage 2 — Frozen Statistical Contract and Model Budget
+Task 8 — Model Budget Reconciliation
+原始模型提案為175次，其中：
+Unit	Historical proposed ceiling
+Unit 6.3	32
+Unit 6.4	16
+Unit 6.5	127
+Total	175
+
+原學生決策已暫緩4項 NB2，故正式核心模型上限為171。
+
+必須從 chapter6_model_budget_approved.csv 核對：
+- 四個暫緩 NB2 的確切 Model ID。
+- 所屬單元。
+- 每單元實際可執行上限。
+- 條件式空間替代模型。
+- 已核准的核心與補充模型。
+- 模型依賴關係。
+不得假定四個 NB2 必然全部位於某一單元。
+
+若 Registry 與上述歷史摘要有差異，以可驗證的正式核准 Registry 為準，並說明差異。
+
+新增道路拓樸補充模型獨立上限4次。
+\[
+171+4=175
+\]
+
+真實事故 Outcome 模型合計不得超過175次。
+
+其中原171次包括已核准的18項條件式空間資料替代模型；不具資料資格時不必執行。
+
+不得將未使用預算轉用於其他未核准模型。
+Task 9 — Fit Ledger
+建立全批次模型清冊：
+
+chapter6_batch_model_fit_ledger.csv
+
+至少包含：
+Field	Purpose
+Fit ID	唯一擬合識別碼
+Model ID	正式 Registry ID
+Unit	6.3／6.4／6.5
+Budget family	Core／Topology supplement／Synthetic
+Outcome	應變數
+Sample ID SHA	樣本指紋
+Design ID	設計規格
+Objective	目標函數
+Weights	估計權重
+Offset	Offset 定義
+Attempt status	嘗試狀態
+Optimizer	實際方法
+Convergence	收斂資格
+Point validity	點估計資格
+Inference validity	推論資格
+Reused fit	是否重用
+Failure reason	失敗原因
+Charged budget	預算計費
+Artifact path	保存成果
+
+重要規則：
+- 同一合法 Model ID、相同樣本與完整規格直接重用。
+- 任何新優化、重新估計、額外初始化估計均須計入實際運算 Ledger。
+- 不允許套件內部未記錄的隱藏 refit。
+- 已完成模型的 covariance、AME 及 prediction 不重複擬合。
+- X-only VIF 不計入事故 Outcome 模型預算。
+- 人工資料測試使用獨立預算。
+- 失敗模型不可被刪除後冒充未執行。
+- 不能為取得較佳結果反覆搜尋 Optimizer。
+- 額度中斷後不重複擬合已保存的合格模型。
+原171與補充4為分開管理的上限，不得互相挪用。
+Task 10 — Freeze Primary Research Hypotheses
+完整保留六組核心假說及11項主要統計比較。
+Contrast	Hypothesis	Outcome	Explanatory variable
+PC01	H6-1	追撞比例	主要道路比例
+PC02	H6-1	路口比例	主要道路比例
+PC03	H6-2	路口比例	道路密度
+PC04	H6-3	人車碰撞代理比例	人口密度
+PC05	H6-4	T5完整時間組成	高齡人口比例
+PC06	H6-4	T5完整時間組成	幼年人口比例
+PC07	H6-5	事故總數	道路密度
+PC08	H6-5	事故總數	主要道路比例
+PC09	H6-5	受傷總人次	道路密度
+PC10	H6-5	受傷總人次	主要道路比例
+PC11	H6-6	事故空間集中	人口密度
+
+T5 的 PC05 與 PC06 各為4個非參照類別係數的聯合限制，不拆成四個獨立主要假說。
+
+其他比較不得提升為原11項主要假說。
+
+所有假說保持原非方向性契約。
+
+不得依 Unit 6.2 的正負相關，將原雙尾檢定改為單尾檢定。
+
+7. Stage 3 — High-dimensional Synthetic Method Validation
+本 Stage 必須在任何真實事故 Outcome 擬合前完成。
+Task 11 — High-dimensional Method Validation
+Unit 6.1 已完成低維人工方法驗證，但真實 T5 完整組成模型具有68個自由參數。
+
+因此本次需進行有限的高維人工資料測試。
+
+不得使用真實事故 Outcome 產生人工結果或選擇人工測試條件。
+
+建議採以下規模：
+Method	Artificial design	Parameters
+Fractional Logit	456 × 17	17
+Supplementary Fractional Logit	456 × 18	18
+T5 equal-village softmax	456 × 17	68
+T5 denominator-weighted softmax	456 × 17	68
+C4 equal-village softmax	456 × 17	51
+C4 denominator-weighted softmax	456 × 17	51
+PPML with free log-area	456 × 18	18
+PPML with offset	456 × 17	17
+
+本次新增高維人工測試上限為8次模型估計嘗試，另允許不擬合的有限解析、有限差分及拒絕案例。
+
+上述為獨立人工預算，不計入175次真實事故模型上限。
+
+若原既有方法已具有等價高維測試及可驗證成果，可重用，不強制重複。
+Task 12 — Numerical Qualification
+核對：
+- Parameter dimension。
+- Design rank。
+- Score sum。
+- Gradient。
+- Hessian。
+- Cross-category Hessian blocks。
+- Objective stability。
+- Probability closure。
+- Predictions range。
+- Scale transformation invariance。
+- Parameter growth。
+- Separation detection。
+- Curvature。
+- AME derivative。
+- Delta method propagation。
+- Model-compatible score covariance arithmetic。
+沿用原 Unit 6.1 已凍結的數值容許值與失敗政策。
+
+不得為讓高維測試通過而放寬原容許值。
+
+完整組成使用 stable log-sum-exp。
+
+不得任意增加 epsilon、合併事故類別或使用正則化取代原模型。
+Task 13 — Synthetic Validation Gate
+區分：
+- Pass。
+- Qualified pass。
+- Failed。
+- Blocked。
+若某方法存在實質高維驗證失敗，禁止擬合依賴該方法的真實模型。
+
+不受影響的其他模型可依各自資格繼續。
+
+例如 T5 高維模型受阻，不代表已通過驗證的 Fractional Logit 或 PPML 必須全部停止。
+
+但不得以多個單一時段 Fractional Logit 取代原 T5 完整組成核心假說。
+
+Unit 6.3 — Conditional Association Analysis of Accident Composition
+8. Stage 4 — Composition Model Data Preparation
+Task 14 — Outcome Eligibility
+核對原事故比例及完整組成資料。
+
+主要單一比例：
+- intersection_ratio
+- rear_end_ratio
+- pedestrian_collision_ratio
+其他原核准補充比例：
+- morning_peak_ratio
+- evening_peak_ratio
+- late_night_ratio
+- weekend_ratio
+- side_collision_ratio
+- multi_injury_ratio
+- strict_intersection_ratio
+實際擬合哪些比例及規格，依原32次核准模型 Registry。
+
+不得將全部10個比例機械式乘上所有模型規格。
+
+每項 Outcome 使用自己的有效分子及分母。
+
+若：
+\[
+p_i=\frac{T_i}{N_i}
+\]
+
+必須滿足：
+\[
+N_i>0,\qquad 0\leq T_i\leq N_i
+\]
+
+真實比例0與1合法。
+
+分母為0的行政里，僅在該 Outcome 相關模型中排除，不刪除原研究資料列。
+
+不得補值或轉換零比例。
+Task 15 — Design Specification
+原主要模型 REG-S3：
+\[
+X_i=
+\begin{pmatrix}
+PopulationDensity_i\\
+ElderlyRatio_i\\
+ChildrenRatio_i\\
+RoadDensity_i\\
+MajorRoadRatio_i
+\end{pmatrix}
+\]
+
+加上截距與11個行政區虛擬變數。
+\[
+\eta_i=\alpha+X_i'\beta+\delta_{d(i)}
+\]
+
+保持原行政區代碼排序及參照行政區。
+Specification	Definition
+REG-S1	原核准單一環境變數規格
+REG-S2	五項核心都市環境變數
+REG-S3	五項核心都市環境變數＋行政區固定效果
+REG-S4	原核准有限交通設施補充規格
+
+不得混淆 REG-S1–S4 與資料空間配對 S0–S3。
+
+REG-S4 保留完整樣本 baseline、相同有效樣本 baseline 及加入設施版本。
+
+不得把因樣本變動產生的差異解讀為加入設施的結果。
+
+9. Stage 5 — Fractional Logit and Supplementary Models
+Task 16 — Primary Fractional Logit Models
+主要模型：
+\[
+E[p_i\mid X_i,d_i]
+=
+\Lambda(\alpha+X_i'\beta+\delta_{d(i)})
+\]
+
+其中：
+\[
+\Lambda(z)=\frac{e^z}{1+e^z}
+\]
+
+等行政里權重為主要估計目標。
+
+估計目標函數：
+\[
+Q(\beta)
+=
+\sum_{i=1}^{n}
+\left[
+p_i\log(\mu_i)
++(1-p_i)\log(1-\mu_i)
+\right]
+\]
+
+正式執行：
+Model ID	Outcome
+F-intersection_ratio-S3-E	路口事故比例
+F-rear_end_ratio-S3-E	追撞事故比例
+F-pedestrian_collision_ratio-S3-E	人車碰撞代理比例
+
+另依原核准 Registry 執行有限補充比例及規格。
+
+Fractional Logit 的目標為比例條件平均，不等於每件事故獨立 Bernoulli trial。
+Task 17 — Grouped Binomial Supplement
+對原核准模型使用實際有效事故分母作為估計權重。
+\[
+Q_G(\beta)=
+\sum_i
+N_i
+\left[
+p_i\log(\mu_i)
++(1-p_i)\log(1-\mu_i)
+\right]
+\]
+
+明確區分：
+- Equal-village estimand。
+- Denominator-weighted estimand。
+Grouped Binomial 的分母權重改變估計目標，並非單純改善標準誤。
+
+不得因加權後效果更大或更顯著，就將其取代等里主要結果。
+
+不得將事故紀錄數視為獨立樣本數。
+Task 18 — OLS Benchmark
+原核准 OLS 規格僅作線性平均結構比較。
+\[
+p_i=\alpha+X_i'\beta+\delta_{d(i)}+\varepsilon_i
+\]
+
+保留：
+- Predicted value range。
+- Predictions outside [0,1]。
+- Residual diagnostics。
+- Matched-sample effects。
+不得將超出比例範圍的預測值截斷後重新評估模型表現。
+
+OLS 不因估計結果較容易解釋而取代主要 Fractional Logit。
+
+10. Stage 6 — Complete Composition Models
+Task 19 — T5 Complete Time Composition
+T5 保留五個完整且互斥的時段。
+Category	Time interval
+晨間	06:00–09:00
+日間	09:00–17:00
+晚尖峰	17:00–19:00
+晚間	19:00–22:00
+深夜	22:00–翌日06:00
+
+主參照類別：
+
+日間09:00–17:00。
+
+不得將原 A8 早尖峰07:00–09:00與 T5 晨間06:00–09:00混用。
+
+對每里：
+\[
+p_{ij}=\frac{T_{ij}}{N_i}
+\]
+
+且：
+\[
+\sum_{j=1}^{5}p_{ij}=1
+\]
+
+使用 Multivariate Fractional Logit：
+\[
+\pi_{ij}
+=
+\frac{\exp(X_i'\beta_j)}
+{\sum_{k=1}^{5}\exp(X_i'\beta_k)}
+\]
+
+其中參照類別的係數設為0。
+
+完整估計目標：
+\[
+Q(\beta)
+=
+\sum_i w_i
+\sum_{j=1}^{5}
+p_{ij}\log(\pi_{ij})
+\]
+
+主要 \(w_i=1\)。
+
+原核准加權補充使用有效事故分母 \(N_i\)。
+
+主要模型：
+
+M-T5-S3-E
+
+保留全部五個時段的：
+- Observed mean shares。
+- Fitted mean shares。
+- Average marginal effects。
+- Category-specific prediction。
+- Joint age association。
+- 跨類別 covariance 所需資料。
+不得只報告高齡人口與深夜事故的結果。
+Task 20 — T5 Joint Age Hypotheses
+原 PC05：
+\[
+H_0:
+\beta_{elderly,1}
+=
+\cdots
+=
+\beta_{elderly,4}
+=0
+\]
+
+原 PC06：
+\[
+H_0:
+\beta_{children,1}
+=
+\cdots
+=
+\beta_{children,4}
+=0
+\]
+
+各為4個自由度的全域聯合限制。
+
+在 Unit 6.3 保存限制矩陣、係數向量及後續推論所需資料。
+
+正式 Spatial HAC Wald 與 Holm 校正安排於 Unit 6.5。
+
+不得以某一時段係數顯著代替完整組成的聯合假說。
+Task 21 — C4 Complete Collision Composition
+保留原四類碰撞組成。
+Category	Definition
+Rear-end	追撞
+Side collision	側撞
+Pedestrian proxy	人車碰撞代理
+Other	其他有效碰撞類別
+
+以 Other 為原參照類別。
+
+保留原完整 C4 有效事故資格。
+
+未知碰撞分類不因模型需要被重新加入 Other。
+
+使用原核准完整組成方法與等里／加權規格。
+
+C4 為補充完整碰撞組成研究。
+
+T24、TC20、TL10、CL8、TCL40、WD24、WE24 保持原完整描述研究角色，不額外擬合高維模型。
+
+11. Stage 7 — Effect Size and Model Interpretation
+Task 22 — Average Marginal Effects
+Fractional Logit 的局部邊際效果：
+\[
+\frac{\partial\mu_i}{\partial x_{ik}}
+=
+\mu_i(1-\mu_i)\beta_k
+\]
+
+平均邊際效果：
+\[
+AME_k
+=
+\frac{1}{n}\sum_i
+\frac{\partial\mu_i}{\partial x_{ik}}
+\]
+
+完整組成的類別邊際效果：
+\[
+\frac{\partial\pi_{ij}}{\partial x_{ik}}
+=
+\pi_{ij}
+\left(
+\beta_{jk}
+-
+\sum_l\pi_{il}\beta_{lk}
+\right)
+\]
+
+全部類別的邊際效果加總應為0。
+
+核對加權估計目標與報告平均權重是否一致於原 estimand contract。
+
+不得混用等里 AME 與事故加權 AME。
+Task 23 — Reporting Increments
+主要效果量使用原已核准尺度。
+Explanatory variable	Reporting increment
+人口密度	+10,000人/km²
+高齡人口比例	+10 pp
+幼年人口比例	+5 pp
+道路密度	+5 km/km²
+主要道路比例	+10 pp
+每公里普通拓樸交會節點數	+1個/km
+普通拓樸交會節點密度	+100個/km²
+
+最後兩項為本次新增補充研究展示尺度，不修改原五項核心尺度。
+
+原號誌、行穿道、道路寬度及其他已核准補充變數，依正式 amended protocol。
+
+比例 Outcome 主要使用 percentage points（pp）呈現。
+
+例如道路密度每增加5 km/km²的局部平均比例變化，應轉換為 pp。
+
+不得把：
+\[
+AME_k\times \Delta x
+\]
+
+直接稱為精確非線性有限變化。
+
+如原契約另有 finite change 比較，分開計算及標示。
+
+有限變動只能使用合法變數範圍，保留超出觀測支持的樣本資訊，不強制外推。
+Task 24 — Unit 6.2 versus Unit 6.3 Evidence
+針對核心研究配對，建立未調整與條件關聯比較。
+Pair	Unit 6.2 evidence
+道路密度 × 路口事故比例	Pearson +0.404637
+主要道路比例 × 路口事故比例	Pearson −0.139794
+主要道路比例 × 追撞事故比例	Pearson +0.288066
+人口密度 × 人車碰撞代理比例	Pearson +0.260302
+
+回報 Unit 6.3：
+- 關聯方向。
+- 平均邊際效果。
+- 樣本數。
+- 不同規格結果。
+- 是否維持原探索方向。
+- 加權前後差異。
+- 目前推論資格。
+Pearson correlation 與 AME 具有不同量綱及估計目標，不能直接比較數字大小。
+
+不得將控制變數後仍維持的關聯稱為因果效果。
+
+12. Stage 8 — Approved Road Topology Supplementary Models
+本 Stage 在原 Unit 6.3 核心及核准補充模型完成後執行。
+Task 25 — Matched-sample Reference
+Outcome 固定：
+
+intersection_ratio
+
+主要方法固定：
+
+Equal-village Fractional Logit。
+
+原參照模型：
+\[
+\eta_i=
+\alpha+
+\beta_1 PopulationDensity_i+
+\beta_2 ElderlyRatio_i+
+\beta_3 ChildrenRatio_i+
+\beta_4 RoadDensity_i+
+\beta_5 MajorRoadRatio_i+
+\delta_{d(i)}
+\]
+
+若原 F-intersection_ratio-S3-E 與新增模型具有相同樣本、權重、資料版本、固定效果及模型定義，直接重用原估計結果。
+
+若確實存在必要樣本差異，允許最多一次補充 matched-sample reference 擬合。
+
+不得為重複生成表格而重新擬合原參照模型。
+Task 26 — EXT-I2
+加入每公里普通道路拓樸交會節點數。
+\[
+\eta_i=
+\alpha+
+X_i'\beta+
+\gamma IR_i+
+\delta_{d(i)}
+\]
+
+其中：
+\[
+IR_i=\frac{J_i}{L_i^{inclusive}}
+\]
+
+研究目的：
+
+檢查控制原核心道路及人口環境後，道路交會節點頻率是否具有額外的條件關聯，以及原道路密度 AME 如何改變。
+
+不得稱為因果中介研究。
+Task 27 — EXT-I3
+以普通交會節點密度替代原道路密度。
+\[
+\eta_i=
+\alpha+
+\beta_1 PopulationDensity_i+
+\beta_2 ElderlyRatio_i+
+\beta_3 ChildrenRatio_i+
+\gamma ID_i+
+\beta_5 MajorRoadRatio_i+
+\delta_{d(i)}
+\]
+
+其中：
+\[
+ID_i=\frac{J_i}{A_i}
+\]
+
+原 REG-S3 保持不變。
+
+EXT-I3 回答的是不同道路環境衡量方式下的探索性條件關聯，不是原道路密度係數的直接穩健性替代。
+
+比較時應使用明確的效果量尺度與預測結果。
+Task 28 — EXT-I2-JU
+使用寬鬆交會節點定義。
+\[
+IR_i^{JU}=
+\frac{J_i+U_i}{L_i^{inclusive}}
+\]
+
+其他規格與 EXT-I2 相同。
+
+目的為檢查道路拓樸測量定義的敏感度。
+
+不額外執行：
+- EXT-I1。
+- EXT-I4。
+- EXT-I4＋logA。
+- VB-S2 事故模型。
+- 所有新變數的年度模型。
+- 所有新變數的 LODO。
+- 新變數對全部事故 Outcome 的全面模型。
+補充模型最多：
+Supplementary fit	Ceiling
+Matched-sample REG-S3 reference	1
+EXT-I2	1
+EXT-I3	1
+EXT-I2-JU	1
+Total	4
+
+Task 29 — Supplementary Model Comparison
+至少回報：
+- 原道路密度 AME。
+- 加入 J/L 後道路密度 AME。
+- J/L AME。
+- J＋U 定義下的 AME。
+- J/A 替代模型 AME。
+- 核心其他變數效果。
+- Same-sample model predictions。
+- Descriptive model fit comparison。
+- 估計資格及限制。
+若比較預測損失，須採相同樣本、相同目標函數及一致衡量方式。
+
+不宣稱樣本內表現改善等於樣本外預測能力。
+
+本次拓樸補充模型以點估計、AME 及有限定義敏感度為主要證據。
+
+不新增原63次正式空間 covariance 預算，也不使用 iid 標準誤製造補充研究顯著性結論。
+
+補充研究不加入原11項 Holm 家族。
+
+13. Unit 6.3 Required Results and Deliverables
+建立正式 Notebook，建議名稱：
+
+finding/taipei_accident_composition_conditional_association.ipynb
+
+主要成果目錄：
+
+finding/assets/taipei_accident_composition_conditional_association/
+
+至少交付：
+Artifact	Purpose
+unit63_student_authorization.json	執行授權
+high_dimensional_synthetic_validation.json	高維人工驗證
+unit63_model_registry.csv	本單元模型
+unit63_sample_registry.csv	實際樣本
+unit63_model_fit_ledger.csv	擬合紀錄
+fractional_logit_coefficients.csv	係數
+fractional_logit_marginal_effects.csv	AME
+composition_T5_results.csv	T5完整組成
+composition_C4_results.csv	C4完整組成
+composition_joint_restrictions.json	PC05及PC06限制矩陣
+composition_model_predictions.csv	預測比例
+matched_sample_model_comparisons.csv	同樣本比較
+road_topology_supplementary_results.csv	新道路拓樸模型
+unit63_model_failure_registry.csv	失敗及受阻模型
+unit63_independent_verification.json	獨立驗證
+unit63_acceptance_review.json	技術驗收
+unit63_completion_report.md	成果報告
+unit63_checkpoint.json	Checkpoint
+unit64_handoff.json	下一單元交接
+delivery_manifest.json	成果清冊
+
+實際檔名可依原 Repository 規範調整。
+
+另外保存後續 Unit 6.5 所需的：
+- 參數向量。
+- 逐里 score。
+- Hessian。
+- 真實樣本識別碼與順序。
+- Design matrix 資訊。
+- Effect Jacobian。
+- Predictions。
+- Residuals。
+- 原始及報告尺度映射。
+須採可由既有環境可靠讀取的格式。
+
+不要求為儲存這些資料而重新擬合。
+Required Visualizations
+至少涵蓋：
+1. 三項主要事故比例條件關聯。
+2. 核心環境變數 AME。
+3. REG-S1／S2／S3 比較。
+4. 等里與分母加權結果。
+5. Fractional Logit 與 OLS 比較。
+6. Observed versus fitted proportions。
+7. T5 完整時間組成。
+8. 高齡比例的五時段 AME。
+9. 幼年比例的五時段 AME。
+10. C4 完整碰撞組成。
+11. 原道路密度與新增 J/L 模型比較。
+12. J 與 J＋U 定義敏感度。
+13. 合格及失敗模型診斷。
+在 Unit 6.5 完成合法統計推論前，效果量圖以點估計為主。
+
+不得繪製尚未驗證的空間 CI。
+Unit 6.3 Technical Gate
+確認：
+- 原模型規格正確。
+- 資料及樣本契約正確。
+- 高維人工方法已依資格處理。
+- 模型預算未超過。
+- 完整組成閉合。
+- 合格模型效果量可重現。
+- 失敗模型正確保留。
+- 原核心假說未修改。
+- 道路拓樸補充研究未擴張。
+- Notebook、Manifest、Checkpoint 已保存。
+若不存在阻擋 Unit 6.4 的重大系統性錯誤，直接進入 Unit 6.4。
+
+不得因 Unit 6.3 技術完成而擅自登錄學生正式驗收。
+
+Unit 6.4 — Conditional Association Analysis of Accident Burden
+14. Stage 9 — Accident Burden and Exposure Contract
+Task 30 — Outcome and Denominator Verification
+核對原四項主要事故負擔指標。
+Outcome	Meaning
+observed_accident_count	觀測事故總數
+injuries_observed_sum	觀測受傷總人次
+mean_injuries_per_accident	每件有效事故平均受傷人次
+mean_annual_observed_accidents_per_fixed_km2	平均每年每平方公里觀測事故數
+
+定義：
+- \(N_i\)：觀測事故數。
+- \(J_i^{injury}\)：觀測受傷人次。
+- \(N_i^{valid}\)：具有有效受傷資訊的事故數。
+- \(A_i\)：固定行政里面積。
+- \(t\)：研究涵蓋年數。
+重要：
+
+本單元的受傷人次符號不得與 Unit 6.2B 普通道路拓樸交會節點 \(J_i\) 混淆。
+
+使用清楚的程式變數及欄位名稱。
+
+保留：
+\[
+N=44,212
+\]
+
+\[
+J^{injury}=58,663
+\]
+
+\[
+N^{valid}=44,211
+\]
+
+以上為原 S0 pooled 觀測統計，以實際固定來源核對。
+
+不得將受傷人次稱為獨立受傷人數或事故嚴重程度。
+
+15. Stage 10 — Primary PPML Models
+Task 31 — Accident Count Model
+主要模型：
+
+P-N-freeA-S3
+\[
+E[N_i\mid X_i,A_i,d_i]
+=
+\exp
+\left(
+\alpha+X_i'\beta+\gamma\log A_i+\delta_{d(i)}
+\right)
+\]
+
+其中面積係數 \(\gamma\) 自由估計。
+
+研究目標為行政里事故總量的條件關聯。
+
+不強制：
+\[
+\gamma=1
+\]
+
+不得將事故總數模型稱為事故風險模型。
+Task 32 — Injury Burden Model
+主要模型：
+
+P-J-freeA-S3
+\[
+E[J_i^{injury}\mid X_i,A_i,d_i]
+=
+\exp
+\left(
+\alpha+X_i'\beta+\gamma\log A_i+\delta_{d(i)}
+\right)
+\]
+
+研究目標為行政里觀測受傷負擔。
+
+事故數與受傷人次並非獨立資料來源。
+
+不得將兩個模型方向一致解讀為完全獨立的證據。
+Task 33 — Accident Spatial Concentration Model
+主要模型：
+
+P-N-areaTime-S3
+\[
+E[N_i\mid X_i,A_i,d_i]
+=
+tA_i
+\exp
+\left(
+\alpha+X_i'\beta+\delta_{d(i)}
+\right)
+\]
+
+等價表示：
+\[
+\log E[N_i]
+=
+\log(tA_i)
++
+\alpha+X_i'\beta+\delta_{d(i)}
+\]
+
+其中：
+\[
+\log(tA_i)
+\]
+
+為固定 Offset，其係數為1。
+
+研究目標為事故空間集中程度。
+
+Pooled 使用原雙年度時間口徑，Annual 使用各自一年口徑。
+
+不得直接將除過面積的連續事故密度當作原 count Outcome 後再加相同 Offset，造成重複標準化。
+Task 34 — Valid Accident Injury Offset Supplement
+原核准補充模型：
+\[
+E[J_i^{injury}\mid X_i,N_i^{valid},d_i]
+=
+N_i^{valid}
+\exp
+\left(
+\alpha+X_i'\beta+\delta_{d(i)}
+\right)
+\]
+
+Offset：
+\[
+\log(N_i^{valid})
+\]
+
+研究對象為每件具有有效受傷資訊事故的平均受傷負擔。
+
+不是交通事故發生率，也不等於傷勢嚴重程度模型。
+
+若：
+\[
+N_i^{valid}=0
+\]
+
+則該行政里不具此模型資格。
+
+但不得從其他合法計數模型移除該行政里。
+
+16. Stage 11 — PPML Method and Model Diagnostics
+Task 35 — PPML Estimation
+使用已驗證的 Poisson Pseudo-Maximum Likelihood。
+
+條件平均：
+\[
+\mu_i=\exp(\eta_i)
+\]
+
+Score：
+\[
+s_i=X_i(Y_i-\mu_i)
+\]
+
+負 Hessian：
+\[
+H=\sum_i\mu_iX_iX_i'
+\]
+
+保留原自由面積及 Offset 口徑。
+
+PPML 不要求真實條件變異數等於條件平均，作為條件平均模型仍須具備適當設定及推論條件。
+
+不得因過度離散直接啟用 NB2。
+Task 36 — Count Outcome Diagnostics
+逐模型回報：
+- Valid N。
+- Zero count。
+- Observed total。
+- Predicted total。
+- Observed mean。
+- Predicted mean。
+- Pearson residual。
+- Raw residual。
+- Deviance 或合法適配診斷。
+- Dispersion diagnostic。
+- Score convergence。
+- Hessian condition。
+- Predicted count range。
+- Extreme fitted values。
+- Area term。
+- Offset validity。
+保留原計數0。
+
+不得：
+- 對計數加1後重新定義主要模型。
+- 排除零事故行政里以改善適配。
+- Winsorize 原事故數。
+- 以套件預設 NB2 取代原 PPML。
+Task 37 — Effects and Interpretation
+對報告增量 \(\Delta x\)：
+\[
+CMR=\exp(\beta_k\Delta x)
+\]
+
+條件期望計數百分比差異：
+\[
+100\left[
+\exp(\beta_k\Delta x)-1
+\right]\%
+\]
+
+另保存平均絕對計數或集中程度變化，依原效果量契約。
+
+不得稱為 individual risk ratio。
+
+對自由面積係數 \(\gamma\)，保留其尺度意義。
+
+\(\gamma\) 自由估計與固定 Offset 代表不同研究問題，不能因某一模型效果顯著而互換主要研究角色。
+Task 38 — Common Denominator Analysis
+重點檢查：
+\[
+PopulationDensity_i=\frac{P_i}{A_i}
+\]
+
+\[
+RoadDensity_i=\frac{L_i}{A_i}
+\]
+
+\[
+AccidentSpatialDensity_i=\frac{N_i}{tA_i}
+\]
+
+以及：
+\[
+MajorRoadRatio_i=\frac{L_i^{major}}{L_i}
+\]
+
+依原 common_denominator_model_protocol.json 執行有限函數形式對照。
+
+原始量模型可依正式 Registry 使用：
+- 原人口量。
+- 原道路長度。
+- 原主要道路長度。
+- 自由面積係數。
+不得將數學等價的 log-density 重新參數化冒充新的獨立穩健性證據。
+
+不得宣稱只要加入面積 Offset，就已消除所有共同分母關聯。
+
+比較 Unit 6.2 結果：
+Pair	Original Pearson
+人口密度 × 事故數	−0.318430
+人口密度 × 事故空間密度	+0.400875
+道路密度 × 事故數	+0.128316
+道路密度 × 事故空間密度	+0.711695
+主要道路比例 × 事故數	+0.416254
+主要道路比例 × 受傷人次	約 +0.433
+
+判斷正式條件模型是否仍呈現尺度差異。
+
+不得因不同研究對象出現不同方向便直接判定模型錯誤。
+
+17. Unit 6.4 Required Results and Deliverables
+建立：
+
+finding/taipei_accident_burden_conditional_association.ipynb
+
+成果目錄：
+
+finding/assets/taipei_accident_burden_conditional_association/
+
+至少保存：
+Artifact	Purpose
+unit64_model_registry.csv	核准模型
+unit64_sample_registry.csv	樣本及資格
+unit64_model_fit_ledger.csv	擬合紀錄
+ppml_count_coefficients.csv	係數
+ppml_mean_ratios.csv	Conditional mean ratios
+ppml_marginal_effects.csv	絕對效果量
+free_area_model_comparison.csv	自由面積模型
+offset_model_comparison.csv	Offset 研究
+common_denominator_results.csv	尺度及分母問題
+count_model_predictions.csv	觀測與預測
+count_model_residuals.csv	殘差
+count_model_diagnostics.csv	模型診斷
+unit64_model_failure_registry.csv	失敗紀錄
+unit64_independent_verification.json	獨立驗證
+unit64_acceptance_review.json	技術驗收
+unit64_completion_report.md	成果報告
+unit64_checkpoint.json	Checkpoint
+unit65_handoff.json	下一單元交接
+delivery_manifest.json	交付清冊
+
+同樣保存 Unit 6.5 所需的 score、Hessian、參數、效果量 Jacobian、樣本與設計資訊。
+Required Visualizations
+至少涵蓋：
+1. 事故總量條件關聯。
+2. 受傷總人次條件關聯。
+3. 事故空間集中條件關聯。
+4. 每件有效事故受傷負擔。
+5. 原道路密度與主要道路比例比較。
+6. 自由面積係數與固定 Offset 比較。
+7. 原始量與密度規格比較。
+8. Observed versus fitted counts。
+9. 模型殘差分布。
+10. 合法 PPML 模型診斷。
+Unit 6.4 Technical Gate
+確認：
+- 原 count Outcome 及 Offset 定義正確。
+- 原核心三項負擔模型已依資格處理。
+- 零值及缺失政策正確。
+- NB2 保持暫緩。
+- 原正式模型預算未超過。
+- 原研究資料保持。
+- 後續 covariance 所需成果完整保存。
+- Notebook、Manifest、Checkpoint 已保存。
+通過技術閘門後，直接進入 Unit 6.5。
+
+Unit 6.5 — Spatial Inference, Temporal Stability & Robustness Analysis
+18. Stage 12 — Spatial Inference Readiness
+Task 39 — Reuse Seven Primary Model Results
+七個主要模型固定：
+Model ID	Primary outcome
+F-rear_end_ratio-S3-E	追撞比例
+F-intersection_ratio-S3-E	路口比例
+F-pedestrian_collision_ratio-S3-E	人車碰撞代理比例
+M-T5-S3-E	完整時間組成
+P-N-freeA-S3	事故總量
+P-J-freeA-S3	受傷負擔
+P-N-areaTime-S3	事故空間集中
+
+直接重用已保存的合格參數及 score。
+
+不得僅為計算空間標準誤重新擬合七個主要模型。
+Task 40 — Spatial Geometry and Neighborhood Support
+沿用：
+- 原456里固定代表點。
+- EPSG:3826。
+- 原地理資料。
+- 原行政里識別碼。
+原 Unit 6.2 發現：
+Diagnostic	Historical result
+1,000m內無其他代表點	23里
+1,000m鄰居數中位數	11
+Wendland非對角權重和中位數	約1.150
+非對角權重和小於1	207里
+
+依各模型實際樣本核對：
+- 500m 鄰居數。
+- 1,000m 鄰居數。
+- 2,000m 鄰居數。
+- 零鄰居。
+- Nonzero kernel weights。
+- 非對角權重和。
+- 原契約中的有效鄰域支持度。
+必須明確保留1,000m有限空間支持問題。
+
+不得依真實係數、標準誤、p-value 或顯著性結果選擇新的頻寬。
+
+19. Stage 13 — Spatial HAC Covariance
+Task 41 — Primary Spatial Kernel
+主要推論候選：
+
+Wendland，1,000公尺。
+
+對距離 \(d_{ij}\) 及頻寬 \(h\)：
+\[
+r_{ij}=\frac{d_{ij}}{h}
+\]
+
+\[
+K_{ij}
+=
+(1-r_{ij})_+^4(1+4r_{ij})
+\]
+
+其中：
+\[
+(a)_+=\max(a,0)
+\]
+
+沿用原已核准 Kernel 實作。
+Task 42 — Model-compatible Spatial Sandwich
+使用逐行政里 score：
+\[
+\widehat V=
+H^{-1}
+\left[
+\sum_i\sum_j
+K_{ij}s_is_j'
+\right]
+H^{-T}
+\]
+
+遵守原 sum-score convention。
+
+不得額外乘除樣本數或錯誤套用不同目標函數的 Hessian。
+
+各模型須使用與其自身估計目標相容的：
+- Score。
+- Hessian。
+- Sample ordering。
+- Parameter ordering。
+- Weighting。
+- Offset。
+完整 T5 使用完整參數 covariance，不得只計算各時段獨立 covariance。
+Task 43 — Covariance Qualification
+逐項檢查：
+- Finite matrix。
+- Matrix dimensions。
+- Symmetry。
+- Diagonal variances。
+- Eigenvalues。
+- Positive semidefiniteness。
+- Parameter covariance rank。
+- Condition number。
+- Restriction covariance rank。
+- AME Jacobian compatibility。
+完整參數 covariance 必須符合原核准可逆性及數值資格。
+
+不得：
+- 使用 pseudo-inverse 掩蓋奇異性。
+- 將負特徵值強制截為0。
+- 將負 variance 強制截為0。
+- 產生虛構的零標準誤。
+- 因矩陣可計算就宣稱推論條件已成立。
+完整組成全部類別 AME 的閉合可能造成其 covariance 必然秩不足，須與參數 covariance 失效區分。
+
+不得將全類閉合 covariance 強制反轉。
+Task 44 — Fixed Covariance Sensitivity Registry
+原上限：
+Covariance family	Operations
+7主要模型 × 2 kernels × 3 bandwidths	42
+7主要模型 × HC0／HC1	14
+7主要模型 × district-cluster	7
+Total ceiling	63
+
+Kernel：
+- Wendland。
+- Bartlett。
+Bandwidth：
+- 500m。
+- 1,000m。
+- 2,000m。
+Bartlett 須保留二維徑向權重矩陣不必然 PSD 的限制。
+
+每項 covariance 獨立驗證。
+
+HC0／HC1 僅為非空間推論基準，不得稱為 Spatial HAC。
+
+12個行政區的 cluster covariance 僅為有條件診斷；沒有可靠的小群組推論資格時，不強制報告其 p-value 或 CI。
+
+不新增原63次 covariance-only 上限。
+Task 45 — Conditional Statistical Inference
+本次推論屬模型式、漸近近似推論。
+
+不是對隨機抽樣456個行政里的設計式抽樣推論。
+
+即使：
+- 人工算式驗證通過。
+- 真實模型滿秩。
+- Spatial HAC covariance 數值合法。
+仍不能自動證明單一城市及有限空間樣本的推論假設成立。
+
+建立兩層資格：
+1. Numerical covariance qualification。
+2. Substantive inference qualification。
+若僅通過第一層，仍須明確保留第二層限制。
+
+若無足夠理由提供可靠模型式推論：
+- 保留合法點估計。
+- 保留 AME。
+- 保留有限期間的條件關聯描述。
+- 保留敏感度比較。
+- CI、SE、p-value 依實際資格設為 NA。
+不因缺少 p-value 而將研究結果判定為無價值。
+
+20. Stage 14 — Residual Spatial Diagnostics
+Task 46 — Spatial Weights
+沿用原空間權重：
+- Queen。
+- Queen-like。
+- KNN4。
+- KNN8。
+主要描述性殘差診斷採 Queen。
+
+原 Queen 孤立行政里及連通成分保持原定義。
+
+對各模型實際樣本：
+- 建立 induced subgraph。
+- 重新 row-standardize。
+- 保留孤立點零權重政策。
+- 保存 ID 對應。
+- 保存實際連通成分。
+不得為了消除孤立行政里任意新增鄰接關係。
+Task 47 — Residual Moran's I
+依原核准範圍：
+- 三項主要單一比例殘差。
+- T5 五個完整組成殘差。
+- 三項主要負擔模型殘差。
+共11組殘差向量。
+
+搭配四種 W：
+\[
+11\times4=44
+\]
+
+項描述性空間診斷候選。
+
+計算：
+\[
+I=
+\frac{n}{S_0}
+\frac{e'We}{e'e}
+\]
+
+其中 \(e\) 為依原契約處理的中心化殘差。
+
+保留：
+- Moran's I。
+- Effective sample。
+- Isolates。
+- Residual definition。
+- Weight specification。
+T5 五類殘差具有組成閉合依賴，不視為五份獨立證據。
+
+不得自動執行 iid 殘差 permutation test，除非原核准契約已明確建立合法推論條件。
+
+不得因殘差存在空間自相關就自行新增 Spatial Lag、Spatial Error 或 GWR 模型。
+
+21. Stage 15 — Leave-One-District-Out Robustness
+Task 48 — LODO Registry
+固定七個主要模型。
+
+每次排除一個行政區，共12區。
+\[
+7\times12=84
+\]
+
+項 LODO 研究模型。
+
+保留全部事前核准組合。
+
+不得只排除具有極端觀測的行政區。
+Task 49 — LODO Model Reconstruction
+每次：
+- 排除指定行政區。
+- 保留其他原研究變數。
+- 重建截距及有效行政區 dummy。
+- 保持原 Outcome 定義。
+- 保持原估計權重。
+- 保持原自由面積及 Offset。
+- 保持原模型族。
+- 核對 rank。
+- 核對樣本。
+若原參照行政區被排除，依原區碼政策選擇合法的新參照。
+
+不得直接比較因參照類別改變而改變的固定效果係數。
+
+主要比較核心 X 係數、AME 及原核准效果量。
+Task 50 — LODO Results
+每個主要模型及核心比較回報：
+- Full-sample effect。
+- Twelve LODO effects。
+- Minimum。
+- Maximum。
+- Median。
+- Maximum absolute deviation。
+- Direction consistency。
+- Rank／convergence failures。
+- 最大影響行政區。
+LODO 是地理影響度研究。
+
+不是預測 Cross-validation。
+
+不是12份相互獨立的信賴區間。
+
+不同 LODO 樣本的估計目標可能改變，須保留相應限制。
+
+22. Stage 16 — Annual Robustness
+Task 51 — Separate Annual Models
+對七個主要模型分別執行：
+- 2024。
+- 2025。
+共14項年度模型候選。
+
+不得將912筆村里年度觀測直接當成912個獨立行政里。
+
+沿用原：
+- 年度 B1 人口資料。
+- 固定 B2、B3 資料來源。
+- 年度事故分子及分母。
+- 原2025年零事故行政里。
+Annual Data Eligibility
+2024及2025各保留完整456里骨架。
+
+2025年原零事故行政里：
+- 可保留於合法 count Outcome。
+- 比例模型若分母為0則排除。
+- 有效事故 Offset 若分母為0則排除。
+不得為求年度樣本一致而強制刪除其他合法年度樣本。
+
+若原 Registry 另有 matched annual comparison，據實保留其不同估計目標。
+Task 52 — Annual Association Comparison
+回報：
+Item	Pooled	2024	2025
+Effective N	Actual	Actual	Actual
+Point estimates	Actual	Actual	Actual
+AME／CMR	Actual	Actual	Actual
+Direction	Actual	Actual	Actual
+Validity	Actual	Actual	Actual
+
+注意：
+- 年度差異可能來自事故樣本、人口變化及測量限制。
+- 固定道路圖資不提供逐年道路變化。
+- 年度結果方向不同，不代表已證明事故機制改變。
+- 一年顯著、另一年不顯著，不構成年度效果顯著不同的正式檢定。
+本次不新增未核准的 panel interaction model 或年度效果差異檢定。
+
+23. Stage 17 — Denominator and Data Specification Robustness
+Task 53 — Low-denominator Sensitivity
+依原核准 Registry，對四項指定 Outcome 分別執行：
+\[
+N_i\geq10
+\]
+
+及：
+\[
+N_i\geq20
+\]
+
+共8項模型候選。
+
+每項使用自己的有效分母。
+
+不得對所有 Outcome 套用同一事故總數分母。
+
+回報：
+- Excluded villages。
+- Remaining sample。
+- Effect difference。
+- Direction。
+- Design rank。
+- Estimand change。
+原全合法樣本仍為主要研究。
+
+不根據敏感度結果重新選擇主要事故分母門檻。
+Task 54 — Alternative Spatial Assignment Models
+依原核准契約，使用既有 S1、S2、S3 資料處理規格。
+
+原研究範圍：
+Spatial specification	Original observed accidents
+S0	44,212
+S1	45,083
+S2	44,233
+S3	45,080
+
+以原正式資料為準。
+
+最多18項條件式模型：
+- 三項主要單一比例模型。
+- 三項主要計數負擔模型。
+- 三個替代空間資料規格。
+\[
+6\times3=18
+\]
+
+每個替代模型需先核對：
+- 對應分子。
+- 對應分母。
+- 原人口資料。
+- 道路資料。
+- 固定或歷史面積。
+- Offset。
+- 行政里識別碼。
+- 地理定義。
+- 研究估計目標相容性。
+若來源及分母不相容，標記 Blocked，不執行。
+
+不得將原 S0 完整 T5 或 C4 組成擅自搬至缺乏相應資料的替代規格。
+
+不得因此重新進行 GIS 或建立新資料。
+Task 55 — R20 Sensitivity
+沿用原事故納入政策：
+- 排除明示 True 的10件紀錄。
+- 保留 Unknown 的418件紀錄。
+- 不改原資料資格。
+原 R20 替代總事故數為44,202件，以既有正式資料核對。
+
+執行原三項負擔模型的有限 R20 敏感度。
+
+不宣稱已完全排除所有可能 R20 事故。
+Task 56 — Robustness Budget Reconciliation
+歷史 Unit 6.5 敏感度規劃：
+Robustness family	Historical ceiling
+LODO	84
+Separate annual models	14
+Low denominator	8
+Alternative spatial specifications	18
+R20	3
+Total	127
+
+正式實際執行範圍須以原 approved registry 與 NB2 暫緩政策核對。
+
+不得額外展開：
+- Annual × LODO。
+- LODO × S1–S3。
+- Low denominator × Annual。
+- 新道路拓樸 × 全部穩健性。
+- 所有權重 × 所有空間頻寬 × 所有模型的笛卡兒積。
+保留原核准有限研究設計。
+
+24. Stage 18 — Primary Wald Tests and Holm Adjustment
+Task 57 — Primary Hypothesis Tests
+對原11項 PC 建立合法限制矩陣。
+
+Wald statistic：
+\[
+W=
+(R\hat\beta-r)'
+(R\widehat VR')^{-1}
+(R\hat\beta-r)
+\]
+
+其中 \(R\) 為原核准限制矩陣。
+
+單一係數限制：
+
+- df = 1。
+
+T5完整年齡組成限制：
+
+- df = 4。
+
+只有符合模型、covariance 及實質推論資格時，才提供相應 Wald p-value。
+
+主要候選 covariance 固定為已核准的 Wendland 1,000m。
+
+若主要 covariance 失效，不得從其他頻寬挑選具有較小 p-value 的結果作為主要檢定。
+
+保留原 PC 位置及 NA 原因。
+Task 58 — Fixed Holm Family
+主要統計比較家族固定11項。
+
+Family-wise error rate：
+\[
+\alpha=0.05
+\]
+
+將合法原始 p-value 依序排序，Holm 調整：
+\[
+p^{adj}_{(i)}
+=
+\min\left[
+1,
+\max_{j\leq i}
+\left\{
+(11-j+1)p_{(j)}
+\right\}
+\right]
+\]
+
+原家族不得縮減。
+
+若某項主要比較無合法 p-value：
+- 原 PC ID 保留。
+- 原始 p-value 為 NA。
+- Holm 計算內部依原契約使用保守1作 placeholder。
+- 該比較的正式原始及 adjusted p-value 仍為 NA。
+- 不宣稱該假說已成功檢定。
+不得將 NA 對應比較從11項家族移除。
+
+不得用其他類別、變數或模型替換無法檢定的 PC。
+
+若全部主要 p-value 都缺乏合法推論資格，完整呈現11項 NA 與原因，不虛構 Holm 結果。
+Task 59 — Confidence Intervals and Interpretation
+若具資格，提供原契約的95% pointwise confidence interval。
+
+明確區分：
+- Pointwise CI。
+- Holm-adjusted p-value。
+- Simultaneous confidence region。
+不得將一般95% CI 稱為 Holm 校正後的同時信賴區間。
+
+不得把：
+- 不顯著。
+- 信賴區間跨0。
+- 無法取得合法 p-value。
+全部解讀為沒有關聯。
+
+須區分：
+Status	Interpretation
+Qualified evidence against null	有條件的模型式反對虛無假說證據
+No rejection	未能拒絕虛無假說
+Inference unavailable	推論資格不足
+Model blocked	模型未取得可靠估計
+Mixed robustness	規格或樣本敏感
+Descriptive association only	僅有限期間描述性關聯
+
+
+25. Unit 6.5 Required Results and Deliverables
+建立：
+
+finding/taipei_spatial_inference_robustness_analysis.ipynb
+
+成果目錄：
+
+finding/assets/taipei_spatial_inference_robustness_analysis/
+
+至少交付：
+Artifact	Purpose
+unit65_model_registry.csv	核准敏感度模型
+unit65_model_fit_ledger.csv	擬合紀錄
+spatial_kernel_support.csv	鄰域支持
+spatial_covariance_registry.csv	Covariance 規格
+spatial_covariance_diagnostics.csv	合法性
+primary_model_spatial_inference.csv	主要推論
+primary_marginal_effect_intervals.csv	合法效果量 CI
+residual_spatial_diagnostics.csv	Moran 診斷
+lodo_model_results.csv	84項地理敏感度
+lodo_effect_summary.csv	效果變化
+annual_model_results.csv	年度研究
+annual_effect_comparison.csv	年度比較
+low_denominator_sensitivity.csv	低分母研究
+alternative_spatial_spec_results.csv	S1–S3
+r20_sensitivity_results.csv	R20
+primary_wald_tests.csv	原11項限制
+primary_holm_adjustment.csv	固定11家族
+robustness_evidence_matrix.csv	完整穩健性
+unit65_model_failure_registry.csv	失敗及未執行
+unit65_independent_verification.json	獨立驗證
+unit65_acceptance_review.json	技術驗收
+unit65_completion_report.md	本單元報告
+unit65_checkpoint.json	Checkpoint
+delivery_manifest.json	交付清冊
+
+Required Visualizations
+至少涵蓋：
+1. 空間頻寬支持度。
+2. Wendland 與 Bartlett 合法結果比較。
+3. 主要模型效果量及合格 CI。
+4. 原11項 Wald／Holm 結果。
+5. 三項比例模型殘差地圖。
+6. T5完整組成殘差診斷。
+7. 三項主要負擔模型殘差地圖。
+8. Moran's I 權重敏感度。
+9. LODO effect ranges。
+10. 行政區排除影響矩陣。
+11. Pooled／2024／2025 比較。
+12. 低事故分母敏感度。
+13. S0–S3 結果比較。
+14. R20 敏感度。
+15. 核心假說完整證據矩陣。
+16. 模型與推論資格圖。
+不要求為達到圖表數量而產生重複圖形。
+
+無合法 CI 時，圖中只顯示點估計及清楚的推論資格標示。
+
+26. Stage 19 — Chapter 6 Integrated Research Evidence
+本 Stage 僅為 Chapter 6 的結果整理與交付，不代表執行 Chapter 7。
+Task 60 — Primary Hypothesis Evidence Matrix
+對全部11項主要比較，整合：
+Evidence dimension	Required result
+Unit 6.2	原探索性相關
+Unit 6.3／6.4	主要條件關聯
+Effect size	AME／CMR
+Primary sample	實際 N
+Covariance validity	數值資格
+Inferential qualification	實質推論資格
+Raw p-value	合法值或 NA
+Holm-adjusted p-value	合法值或 NA
+LODO	地理影響度
+Annual	年度方向及幅度
+Alternative specifications	資料處理敏感度
+Weighting	等里與分母加權
+Measurement	主要測量限制
+Final evidence status	研究證據判斷
+
+不得只列出具有統計顯著性的核心比較。
+
+完整保留：
+- 強關聯。
+- 弱關聯。
+- 反向關聯。
+- 無法穩定估計。
+- 模型受阻。
+- 推論不足。
+- 不同規格不一致。
+Task 61 — Compare Candidate Findings E62-A to E62-D
+原 Unit 6.2 的四項候選發現：
+Candidate	Original research direction
+E62-A	道路環境與事故組成
+E62-B	人口與事故空間集中、尺度差異
+E62-C	年齡結構與完整時間輪廓
+E62-D	道路環境與事故及受傷負擔
+
+對每項回報：
+- 是否得到條件模型方向支持。
+- 原效果是否縮小、增強或反向。
+- 是否受空間推論限制。
+- 是否對年度及地理排除敏感。
+- 是否仍值得作為候選研究發現。
+- 應如何限縮原文字。
+允許提出：
+- Retain candidate。
+- Revise candidate。
+- Qualified candidate。
+- Insufficient evidence。
+- Not recommended。
+不得直接編號為正式 Finding 08–11。
+Task 62 — Supplementary Topology Evidence
+整合新增道路拓樸研究。
+
+重點回答：
+1. J/L 是否在原道路密度及主要道路比例之外呈現條件關聯？
+2. 加入 J/L 後，原道路密度 AME 如何變化？
+3. J＋U 定義是否改變研究結論？
+4. J/A 替代道路密度後，研究對象及結果有何不同？
+5. 新變數是否值得保留於最終研究報告？
+不得將新增變數的效果解釋為：
+- 交通衝突造成事故的因果效果。
+- 真實實體路口風險。
+- 已控制實際交通流量。
+- 已辨識因果中介機制。
+Task 63 — Research Questions Crosswalk
+對原六項研究問題建立證據對照。
+RQ	Evidence
+RQ1	原事故空間異質性及行政區內外差異
+RQ2	T5及其他已核准時間組成模型
+RQ3	路口、碰撞方式及道路拓樸補充
+RQ4	PPML、負擔、集中程度及共同分母
+RQ5	原分群與分類可靠性研究
+RQ6	Spatial HAC、LODO、年度及資料規格敏感度
+
+本次只建立 Chapter 6 evidence handoff。
+
+不得完成 Chapter 7 的最終全研究敘事、正式 Findings 核准或最終報告。
+
+27. Stage 20 — Independent Verification
+Task 64 — Independent Numerical Verification
+使用獨立公式、替代實作及合法人工資料核對。
+
+至少涵蓋：
+Verification domain	Required checks
+Input integrity	原 SHA、資料版本及固定骨架
+Model authorization	原 Model ID 及預算
+Sample eligibility	分子、分母、零值、缺失
+Design matrix	Rank、FE、尺度轉換
+Fractional Logit	Objective、score、predictions、AME
+Grouped Binomial	分母權重及不同 estimand
+Complete composition	Closure、reference、gradient、Hessian
+PPML	Count objective、score、offset
+Marginal effects	局部導數、增量及單位
+Spatial HAC	Kernel、score meat、Hessian bread
+Covariance	PSD、rank、variance、condition
+Wald	Restriction matrix、df及W
+Holm	固定11項家族及NA政策
+LODO	84項固定組合、樣本及區域
+Annual	年度資料及零分母
+Alternative spatial	來源及分母相容性
+R20	原排除政策
+Topology supplement	最大4次模型及相容分母
+Governance	原正式資料不被修改
+
+獨立驗證不得透過重叫相同生產 Helper 冒充獨立核對。
+
+優先核對保存的參數、預測、score、Hessian 與效果量。
+
+若真正需要重新擬合真實模型，必須先確認是否存在合法 Model ID 及預算；不得將獨立驗證名義用作額外擬合授權。
+Task 65 — Negative Authorization Tests
+確認執行閘門可以拒絕：
+- 未核准 Model ID。
+- 超過原171核心預算。
+- 超過4次道路拓樸補充預算。
+- 超過175次合計預算。
+- 新增高維事故組成模型。
+- 重新啟用 NB2。
+- 任意變更核函數及頻寬。
+- 依 p-value 刪除假說。
+- Holm 家族縮減。
+- 修改原 Association Dataset。
+- 原低分母門檻結果導向變更。
+- 無資格替代資料模型。
+- 未核准的額外 Optimizer 搜尋。
+- 將失敗模型宣稱為成功。
+- 將技術完成宣稱為學生驗收。
+- 自動執行 Chapter 7。
+- Git 寫入。
+負向測試不得真的執行被禁止的操作。
+
+28. Stage 21 — Batch Execution Failure Policy
+本批次採有條件連續執行。
+Task 66 — Green Status
+符合：
+- 合法資料。
+- 合法模型。
+- 必要技術資格。
+- 預算內。
+- 無未解決重大錯誤。
+執行下一個合法任務或單元。
+
+不需要額外人工確認。
+Task 67 — Yellow Status
+包括：
+- 個別模型不收斂。
+- 部分模型 rank 不足。
+- 原核准替代資料不相容。
+- 空間 covariance 不合法。
+- 合法點估計存在，但推論不可靠。
+- 部分 CI 或 p-value 為 NA。
+處理：
+- 保存實際結果。
+- 保留失敗原因。
+- 停止受影響的依賴工作。
+- 不更換原方法。
+- 對其他不受影響且具資格的模型繼續執行。
+不得把 Yellow 狀態強行轉成 Pass。
+Task 68 — Red Status
+包括：
+- 原始資料指紋不符。
+- 正式統計 Registry 互相矛盾。
+- 發現重大資料建置錯誤。
+- 核心統計方法存在系統性實作錯誤。
+- 必須變更原研究假說。
+- 必須增加未核准模型。
+- 必須修改原資料或環境。
+- 預算不足以執行必要工作。
+- 無法確認研究估計目標。
+處理：
+1. 保存完整證據。
+2. 保存 Checkpoint。
+3. 停止所有受影響工作。
+4. 判定是否仍有不受影響的獨立研究可合法完成。
+5. 若無法安全分離，停止整批研究。
+6. 提出具體待學生決定事項。
+不得以 Batch Execution 為由略過重大研究問題。
+
+29. Checkpoint Recovery and Long-running Execution
+Task 69 — Global Batch Checkpoint
+建立：
+
+chapter6_batch_checkpoint.json
+
+建議 Checkpoint：
+ID	Stage
+B00	Preflight
+B01	Historical protection
+B02	Unit 6.2B final approval
+B03	Supplementary feature registration
+B04	Budget and protocol freeze
+B05	High-dimensional synthetic tests
+B06	Unit 6.3 primary scalar models
+B07	Unit 6.3 supplementary scalar models
+B08	Unit 6.3 T5 complete composition
+B09	Unit 6.3 C4 complete composition
+B10	Road topology supplementary models
+B11	Unit 6.3 technical delivery
+B12	Unit 6.4 primary PPML
+B13	Unit 6.4 supplementary models
+B14	Unit 6.4 technical delivery
+B15	Spatial covariance qualification
+B16	Primary covariance and inference
+B17	Residual Moran diagnostics
+B18	LODO models
+B19	Annual models
+B20	Low-denominator models
+B21	Alternative spatial models
+B22	R20 models
+B23	Primary Wald and Holm
+B24	Unit 6.5 technical delivery
+B25	Integrated evidence
+B26	Independent final audit
+B27	Final Chapter 6 student handoff
+
+每個 Checkpoint 必須包含：
+- 已完成單元。
+- 已完成模型 ID。
+- 已執行擬合嘗試。
+- 原核心剩餘預算。
+- 道路拓樸剩餘預算。
+- Covariance-only 剩餘預算。
+- 已完成結果 SHA。
+- 當前模型資格。
+- 待執行模型。
+- Blocked model IDs。
+- 技術阻礙。
+- 下一個合法工作。
+- 人工驗收狀態。
+除單元級 Checkpoint 外，每個真實模型或有限模型批次完成後應保存可恢復成果。
+Task 70 — Auto Resume Compatibility
+沿用既有 Codex Auto Resume 機制。
+
+若因額度限制中斷：
+- 從最新合法 Checkpoint 接續。
+- 核對已完成模型結果及 SHA。
+- 不重複擬合。
+- 不重做已通過的人工測試。
+- 不重建資料。
+- 不修改研究契約。
+- 不將中斷前部分寫入成果視為完整交付。
+若某次擬合在 Checkpoint 前中斷，須從實際運算紀錄判斷是否已發生估計嘗試及是否需要計費。
+
+不得因續跑重置模型預算。
+
+若收到自動續跑指令時，最新狀態已為 Chapter 6 Final Handoff，應保持停止，不開始 Chapter 7。
+
+30. Formal Notebook and Reproducibility Requirements
+三份正式研究 Notebook 必須遵守教師原研究範本。
+
+至少包含：
+- Background。
+- Research question。
+- Packages。
+- 原處理資料實際前十筆。
+- 全部使用變數摘要。
+- The actual analysis starts below。
+- Method specification。
+- Actual results。
+- Numerical diagnostics。
+- Research interpretation。
+- Limitations。
+- Reproducibility status。
+沿用原中文字型及視覺化規範。
+
+Notebook 不得只列出程式碼而沒有實際研究結果。
+
+區分：
+Reproduction mode	Meaning
+Saved-output review	讀取已保存結果、圖表及診斷
+Analysis reproduction	由固定分析資料及方法重新執行統計流程
+Raw-data end-to-end reproduction	從原始資料重新建置完整研究
+
+本批次乾淨 kernel review 應優先使用已保存成果，不因驗收重新消耗175次模型預算。
+
+不能把 saved-output review 宣稱為已完成 raw-data end-to-end reproduction。
+
+若 Full Mode B 或跨機器環境未驗證，維持明確限制。
+
+31. Final Chapter 6 Completion Report
+建立綜合成果目錄，例如：
+
+finding/assets/taipei_chapter6_association_execution/
+
+建立：
+
+chapter6_batch_completion_report.md
+
+使用繁體中文。
+
+三個單元各保留獨立 Completion Report，另建立一份整合報告，避免學生必須閱讀三份完整原始報告才能理解研究結果。
+A. Executive Summary
+直接回答：
+1. 道路密度與路口事故比例的正相關，在控制其他都市環境因素後是否仍存在？
+2. 主要道路比例與追撞事故比例具有何種條件關聯？
+3. 主要道路比例與路口事故比例是否仍呈負向關聯？
+4. 人口密度與人車碰撞代理比例的關聯幅度為何？
+5. 高齡及幼年人口比例是否與完整事故時間組成具有關聯？
+6. 道路密度及主要道路比例與事故總量的條件關聯有何差異？
+7. 事故數及受傷總人次是否呈現相近的環境輪廓？
+8. 人口密度與事故空間集中是否仍具有正向關聯？
+9. 共同面積分母如何影響研究解讀？
+10. 每公里道路交會節點數是否提供額外條件關聯資訊？
+11. 原道路密度的條件關聯是否因加入拓樸資訊而改變？
+12. 哪些結果對年度及行政區排除具有穩健性？
+13. 哪些結果受到資料定義或空間頻寬影響？
+14. 原11項主要比較有哪些具備合法推論？
+15. 哪些結果值得保留為正式研究發現候選？
+不能強制得到正向或顯著研究結果。
+
+若假說未被支持或推論不可用，亦完整納入摘要。
+B. Required Numerical Summary Tables
+Table 1 — Final Model Budget
+Unit	Authorized	Attempted	Valid	Failed	Blocked	Reused
+
+分開列：
+- 原核心171。
+- 道路拓樸補充4。
+- 高維人工測試8。
+- Covariance-only 63。
+Table 2 — Primary Sample and Model Qualification
+Model	N	Parameters	Rank	Convergence	Point validity	Inference validity
+
+Table 3 — Primary Accident Composition Results
+Outcome	X	Reporting increment	AME (pp)	Qualified CI	Direction
+
+Table 4 — T5 Complete Composition Effects
+Time category	Elderly AME	Children AME	Qualified CI	Interpretation
+
+五時段完整呈現，保留 AME closure。
+Table 5 — C4 Complete Composition Effects
+Collision category	Core X	AME	Qualification
+
+Table 6 — Road Topology Supplementary Results
+Model	RD AME	J/L AME	J/A AME	N	Definition
+
+Table 7 — Primary Accident Burden Results
+Outcome	X	Increment	Conditional mean ratio	Percentage difference	Qualified CI
+
+Table 8 — Area and Offset Comparison
+Outcome	Free-area coefficient	Offset specification	Research target	Main limitation
+
+Table 9 — Spatial Covariance Qualification
+Model	Kernel	Bandwidth	Covariance validity	Inference validity	Reason
+
+Table 10 — Primary Hypothesis Tests
+PC	Hypothesis	Outcome	X	Effect	Wald df	Raw p	Holm p	Qualification
+
+必須完整11項。
+Table 11 — LODO Robustness
+Model／Contrast	Full sample	Minimum	Maximum	Direction consistency	Largest influence
+
+Table 12 — Annual Robustness
+Outcome／X	Pooled	2024	2025	Direction comparison
+
+Table 13 — Data Definition Robustness
+Model	S0	S1	S2	S3	R20／low-N	Qualification
+
+不同模型不適用的比較保留 N/A。
+Table 14 — Integrated Research Evidence
+Research question	Exploratory evidence	Conditional model evidence	Robustness	Limitation
+
+Table 15 — Candidate Findings
+Candidate ID	Proposed research finding	Supporting evidence	Contradictory evidence	Recommendation
+
+不得正式編號或核准新 Finding。
+Table 16 — Remaining Limitations
+至少包含：
+- 未取得實際交通暴露量。
+- 人口密度非人口流量。
+- OSM 道路長度非交通容量。
+- 主要道路比例非實際車速。
+- 拓樸交會節點非獨立實體路口。
+- 土地分區非實際土地使用。
+- B2 測量及涵蓋限制。
+- 2026年捷運資料晚於事故期間。
+- 道路設施觀測時間限制。
+- 共同分母。
+- 事故有限觀測及分母差異。
+- 空間依賴與有限推論。
+- 生態謬誤。
+- 未建立因果辨識。
+C. Three-minute Research Summary
+另建立：
+
+chapter6_three_minute_research_summary.md
+
+要求以3分鐘可閱讀的篇幅，整理：
+1. 研究問題與資料。
+2. 已完成的主要模型。
+3. 最重要的3–5項實證結果。
+4. 最值得注意的反向、弱關聯或尺度差異。
+5. 新道路拓樸補充研究是否有價值。
+6. 研究結果最重要的限制。
+7. 下一步 Chapter 7 及最終交付。
+必須包含實際效果量，不只說明做了哪些模型或完成多少測試。
+
+不得使用尚未核准的研究發現編號。
+
+32. Final Technical Acceptance
+建立 Chapter 6 全部研究工作的驗收矩陣。
+
+至少涵蓋以下50項。
+#	Acceptance criterion
+1	原資料完整保護
+2	原核准 Protocol 正確讀取
+3	Unit 6.2B 最終學生驗收登錄
+4	獨立道路拓樸補充資料層登錄
+5	原171核心模型預算保持
+6	道路拓樸補充預算不超過4
+7	真實模型合計不超過175
+8	高維人工方法資格
+9	原五項核心變數保持
+10	原 REG-S3 保持
+11	原11項主要限制保持
+12	事故比例分母資格
+13	Fractional Logit 主要模型
+14	Grouped Binomial 補充模型
+15	OLS 基準
+16	T5 完整組成
+17	C4 完整組成
+18	完整組成閉合
+19	比例及組成 AME
+20	道路拓樸 EXT-I2
+21	道路拓樸 EXT-I3
+22	J＋U 敏感度
+23	補充模型同樣本比較
+24	PPML 事故總量
+25	PPML 受傷負擔
+26	面積時間 Offset
+27	有效事故 Offset
+28	自由面積係數
+29	共同分母研究
+30	NB2 保持暫緩
+31	Spatial HAC 核函數
+32	空間鄰域支持
+33	Covariance 合法性
+34	合法 AME covariance
+35	殘差 Moran 診斷
+36	84項 LODO 資格
+37	14項年度模型資格
+38	低分母敏感度
+39	S1–S3 條件式研究
+40	R20 敏感度
+41	原11項 Wald 限制
+42	固定11項 Holm 家族
+43	模型失敗正確保存
+44	推論不可靠時保留 NA
+45	三份正式 Notebook
+46	獨立數值及資料驗證
+47	Completion Reports
+48	Checkpoints 及 Manifests
+49	未自行核准新 Finding
+50	未執行 Chapter 7 及 Git 寫入
+
+各項據實標示：
+- Pass。
+- Qualified pass。
+- Fail。
+- Blocked。
+- Not applicable。
+未執行或方法受阻不能因已說明限制，就冒充方法成功。
+
+技術交付完成與實證方法有效必須分開記錄。
+
+33. PROJECT.md and Research Progress
+依 maintain-project-context skill 更新最小必要研究內容。
+
+記錄：
+- Unit 6.2B 正式學生驗收。
+- 補充資料層正式採用。
+- Unit 6.3–6.5 批次授權。
+- 原模型 Registry。
+- 實際模型預算。
+- 主要結果。
+- 合法推論資格。
+- 失敗及阻礙。
+- 候選 Findings。
+- 高維方法驗證。
+- 年度及空間穩健性。
+- 最新 Checkpoint。
+- Git 狀態。
+- 可重現性限制。
+- 待人工研究審查。
+研究進度分開保存：
+Milestone	Progress
+Current student-approved progress	74%
+Including technically completed Unit 6.3	79%
+Including technically completed Unit 6.4	83%
+Including technically completed Unit 6.5	88%
+
+上述79／83／88僅適用於相應單元實際完成核准範圍技術交付的情況。
+
+如有重大受阻單元，不得自動套用88%。
+
+正式學生驗收進度在最後人工研究審查前維持74%。
+
+不得因 Batch Execution 自動將技術完成轉為正式驗收。
+
+34. Final Student Decision Handoff
+建立：
+
+chapter6_final_student_decision_handoff.json
+
+至少包含待學生確認事項：
+1. Unit 6.3 最終技術及研究驗收。
+2. Unit 6.4 最終技術及研究驗收。
+3. Unit 6.5 最終技術及研究驗收。
+4. 七個主要模型及其限制。
+5. 原11項主要比較的推論資格。
+6. 空間共變異數方法。
+7. LODO、年度及資料定義敏感度結果。
+8. 道路拓樸補充模型的最終研究角色。
+9. E62-A 至 E62-D 是否修訂。
+10. 新正式 Finding 候選。
+11. 正式完成度更新。
+12. 是否授權 Chapter 7。
+本次不得自動核准以上尚未產出的研究結果。
+
+35. Final Stop Instruction
+最終狀態模板：
+{
+  "unit62b_final_student_approval": true,
+  "supplementary_topology_feature_adoption": true,
+  "original_association_dataset_modified": false,
+  "chapter6_batch_execution_authorized": true,
+  "unit63_execution_authorized": true,
+  "unit64_execution_authorized": true,
+  "unit65_execution_authorized": true,
+  "unit63_technical_completion": "actual_result",
+  "unit64_technical_completion": "actual_result",
+  "unit65_technical_completion": "actual_result",
+  "unit63_final_student_approval": false,
+  "unit64_final_student_approval": false,
+  "unit65_final_student_approval": false,
+  "original_model_budget_ceiling": 171,
+  "topology_supplementary_fit_ceiling": 4,
+  "total_real_outcome_fit_ceiling": 175,
+  "high_dimensional_synthetic_fit_ceiling": 8,
+  "covariance_only_ceiling": 63,
+  "actual_core_fit_attempts": "actual_result",
+  "actual_topology_fit_attempts": "actual_result",
+  "actual_synthetic_fit_attempts": "actual_result",
+  "actual_covariance_operations": "actual_result",
+  "primary_hypotheses": 6,
+  "primary_comparisons": 11,
+  "primary_models": 7,
+  "holm_family_size": 11,
+  "nb2_status": "deferred",
+  "data_expansion_authorized": false,
+  "traffic_volume_authorized": false,
+  "vkt_authorized": false,
+  "new_clustering_authorized": false,
+  "physical_intersection_consolidation": "deferred",
+  "official_student_approved_progress": 0.74,
+  "technical_workload_progress": "actual_result",
+  "new_findings_formally_approved": false,
+  "professor_team_acceptance": false,
+  "chapter7_execution_authorized": false,
+  "chapter9_execution_authorized": false,
+  "git_write_authorized": false,
+  "final_human_review_required": true
+}
+
+
+實際成果不得直接採用模板 placeholder。
+
+完成後保存：
+- 三份正式研究 Notebook。
+- 所有實際模型結果。
+- 全部樣本及模型 Registry。
+- 模型擬合 Ledger。
+- 原11項主要比較結果。
+- 合法空間統計推論。
+- LODO、年度及資料定義敏感度。
+- 道路拓樸補充研究。
+- 獨立驗證。
+- 三份單元 Completion Report。
+- Chapter 6 整合 Completion Report。
+- 3分鐘研究摘要。
+- Checkpoint。
+- Delivery Manifest。
+- Final Student Decision Handoff。
+完成後立即停止。
+
+Execute Chapter 6 Batch → Historical Protection → Final Unit 6.2B Adoption → High-dimensional Synthetic Validation → Unit 6.3 Composition Models → Limited Topology Supplement → Technical Gate → Unit 6.4 Burden Models → Technical Gate → Unit 6.5 Spatial Inference and Robustness → Fixed Holm Family → Independent Audit → Chapter 6 Final Student Handoff → STOP.

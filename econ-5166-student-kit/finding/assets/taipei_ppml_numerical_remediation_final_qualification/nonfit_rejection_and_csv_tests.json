@@ -1,0 +1,36 @@
+{
+  "tests": [
+    {
+      "case": "rank_deficiency",
+      "rejected_without_fit": true
+    },
+    {
+      "case": "nonfinite_offset",
+      "rejected_without_fit": true
+    },
+    {
+      "case": "illegal_weight",
+      "rejected_without_fit": true
+    },
+    {
+      "case": "negative_count",
+      "rejected_without_fit": true
+    },
+    {
+      "case": "nonfinite_parameter",
+      "rejected_without_fit": true
+    },
+    {
+      "case": "allzero_separation_risk",
+      "rejected_without_fit": true
+    },
+    {
+      "case": "invalid_H",
+      "rejected_without_fit": true
+    }
+  ],
+  "all_rejected": true,
+  "CSV_NA_bool_roundtrip": true,
+  "CSV_SHA": "d385eb28a832d4139b9ce8d1f43bffe20bf73ee86c177c166706df1b79a5f1f8",
+  "fit_calls": 0
+}

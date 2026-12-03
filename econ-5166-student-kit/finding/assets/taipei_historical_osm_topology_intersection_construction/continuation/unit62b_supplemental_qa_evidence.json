@@ -1,0 +1,1056 @@
+{
+  "cases": {
+    "OLD-01": {
+      "original_location": {
+        "case_id": "OLD-01",
+        "origin": "Original Unit6.2A QA; exact center/radius retained",
+        "original_point_id": "GP000016",
+        "target_case": "bridge conflict",
+        "x_m": 299616.94756137335,
+        "y_m": 2769064.8690051218,
+        "radius_m": 90,
+        "fallback": null,
+        "topological_nodes": 12,
+        "ordinary_candidates": 8,
+        "uncertain_nodes": 0,
+        "geometry_records": 5,
+        "nearest_original_node_id": 2490691766,
+        "nearest_connected_way_ids": "[317472416, 685311164, 713760122, 713760123]",
+        "nearest_physical_branches": 4,
+        "nearest_reason": "nan",
+        "nearest_type": "ramp_network_junction",
+        "INT_S2_status": "Blocked; same-entity evidence and human review lacking",
+        "review_status": "Pending",
+        "reviewer_decision": "",
+        "comment": ""
+      },
+      "target_node_evidence": {
+        "node_id": 2490691766,
+        "longitude": 121.4917193,
+        "latitude": 25.0287974,
+        "x_m": 299622.9626657307,
+        "y_m": 2769057.310672052,
+        "physical_branch_count": 4,
+        "neighbor_node_ids": [
+          1273038720,
+          2490691767,
+          2490691770,
+          6710738947
+        ],
+        "connected_way_ids": [
+          317472416,
+          685311164,
+          713760122,
+          713760123
+        ],
+        "ways": [
+          {
+            "way_id": 317472416,
+            "tags": {
+              "highway": "tertiary",
+              "name": "艋舺大道",
+              "name:en": "Bangka Boulevard",
+              "name:zh": "艋舺大道",
+              "oneway": "yes"
+            },
+            "node_positions": [
+              9
+            ],
+            "adjacent_ref_sequences": [
+              [
+                6710738947,
+                2490691766
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 685311164,
+            "tags": {
+              "highway": "tertiary",
+              "lit": "yes",
+              "name": "西藏路",
+              "name:en": "Xizang Road",
+              "name:nan": "Se-chông-lō͘",
+              "name:nan-Hant": "西藏路",
+              "name:nan-Latn-pehoeji": "Se-chông-lō͘",
+              "name:nan-Latn-tailo": "Se-tsông-lōo",
+              "name:zh": "西藏路",
+              "oneway": "yes",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              1
+            ],
+            "adjacent_ref_sequences": [
+              [
+                2490691770,
+                2490691766
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 713760122,
+            "tags": {
+              "highway": "secondary_link",
+              "name": "艋舺大道",
+              "oneway": "yes"
+            },
+            "node_positions": [
+              0
+            ],
+            "adjacent_ref_sequences": [
+              [
+                2490691766,
+                2490691767
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 713760123,
+            "tags": {
+              "highway": "tertiary",
+              "lit": "yes",
+              "name": "西藏路",
+              "name:en": "Xizang Road",
+              "name:nan": "Se-chông-lō͘",
+              "name:nan-Hant": "西藏路",
+              "name:nan-Latn-pehoeji": "Se-chông-lō͘",
+              "name:nan-Latn-tailo": "Se-tsông-lōo",
+              "name:zh": "西藏路",
+              "oneway": "yes",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              0
+            ],
+            "adjacent_ref_sequences": [
+              [
+                2490691766,
+                1273038720
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ramp_network_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "center_node_audit": {
+        "case_id": "OLD-01",
+        "original_point_id": "GP000016",
+        "original_center_x_m": 299616.94756137335,
+        "original_center_y_m": 2769064.8690051218,
+        "target_node_id": 2490691766,
+        "node_x_m": 299622.9626657307,
+        "node_y_m": 2769057.310672052,
+        "center_node_distance_m": 9.659703888827197,
+        "same_original_location_numeric_precision": false,
+        "topological_nodes_at_original_location": "[]",
+        "original_location_result": "no_topological_junction_at_original_location",
+        "original_method_classification": "ramp_network_junction",
+        "physical_branch_count": 4,
+        "connected_way_ids": "[317472416, 685311164, 713760122, 713760123]",
+        "highway_tags": "secondary_link|tertiary",
+        "grade_tags": "[{\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}, {\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}, {\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}, {\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}]",
+        "nearest_candidate_distance_m": 9.659703888827197,
+        "nearest_candidate_node_ids": "[2490691766]",
+        "any_strictly_closer_candidate": false,
+        "target_in_original_square_view": true,
+        "target_in_original_circle": true,
+        "selection_reason": "Original saved nearest degree>=3 Node; retained target ID, not a confirmed match to the geometry center",
+        "technical_judgment": "Location/correspondence presentation clarification; target original classification unchanged, separate network evidence; no demonstrated INT-S1 algorithm error",
+        "student_supplemental_decision": "Pending",
+        "blocks_fullcity_pending_student_review": true
+      }
+    },
+    "OLD-08": {
+      "original_location": {
+        "case_id": "OLD-08",
+        "origin": "Original Unit6.2A QA; exact center/radius retained",
+        "original_point_id": "GP000696",
+        "target_case": "ramp links",
+        "x_m": 301931.85670308466,
+        "y_m": 2771317.059858299,
+        "radius_m": 90,
+        "fallback": null,
+        "topological_nodes": 11,
+        "ordinary_candidates": 10,
+        "uncertain_nodes": 1,
+        "geometry_records": 15,
+        "nearest_original_node_id": 385078561,
+        "nearest_connected_way_ids": "[33679832, 244450453]",
+        "nearest_physical_branches": 3,
+        "nearest_reason": "nan",
+        "nearest_type": "ordinary_topological_junction",
+        "INT_S2_status": "Blocked; same-entity evidence and human review lacking",
+        "review_status": "Pending",
+        "reviewer_decision": "",
+        "comment": ""
+      },
+      "target_node_evidence": {
+        "node_id": 385078561,
+        "longitude": 121.5148728,
+        "latitude": 25.0492011,
+        "x_m": 301950.99437028513,
+        "y_m": 2771326.016176483,
+        "physical_branch_count": 3,
+        "neighbor_node_ids": [
+          3783134766,
+          3783134768,
+          4983483123
+        ],
+        "connected_way_ids": [
+          33679832,
+          244450453
+        ],
+        "ways": [
+          {
+            "way_id": 33679832,
+            "tags": {
+              "highway": "residential",
+              "lanes": "2",
+              "name": "太原路",
+              "name:en": "Taiyuan Road",
+              "name:nan": "Thài-goân-lō͘",
+              "name:nan-Hant": "太原路",
+              "name:nan-Latn-pehoeji": "Thài-goân-lō͘",
+              "name:nan-Latn-tailo": "Thài-guân-lōo",
+              "name:zh": "太原路",
+              "oneway": "no",
+              "sidewalk": "both",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              0
+            ],
+            "adjacent_ref_sequences": [
+              [
+                385078561,
+                3783134768
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 244450453,
+            "tags": {
+              "highway": "tertiary",
+              "lit": "yes",
+              "name": "鄭州路",
+              "name:en": "Zhengzhou Road",
+              "name:zh": "鄭州路",
+              "oneway": "yes",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              7
+            ],
+            "adjacent_ref_sequences": [
+              [
+                4983483123,
+                385078561,
+                3783134766
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ordinary_topological_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "center_node_audit": {
+        "case_id": "OLD-08",
+        "original_point_id": "GP000696",
+        "original_center_x_m": 301931.85670308466,
+        "original_center_y_m": 2771317.059858299,
+        "target_node_id": 385078561,
+        "node_x_m": 301950.99437028513,
+        "node_y_m": 2771326.016176483,
+        "center_node_distance_m": 21.12974068212351,
+        "same_original_location_numeric_precision": false,
+        "topological_nodes_at_original_location": "[]",
+        "original_location_result": "no_topological_junction_at_original_location",
+        "original_method_classification": "ordinary_topological_junction",
+        "physical_branch_count": 3,
+        "connected_way_ids": "[33679832, 244450453]",
+        "highway_tags": "residential|tertiary",
+        "grade_tags": "[{\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}, {\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}]",
+        "nearest_candidate_distance_m": 21.12974068212351,
+        "nearest_candidate_node_ids": "[385078561]",
+        "any_strictly_closer_candidate": false,
+        "target_in_original_square_view": true,
+        "target_in_original_circle": true,
+        "selection_reason": "Original saved nearest degree>=3 Node; retained target ID, not a confirmed match to the geometry center",
+        "technical_judgment": "Location/correspondence presentation clarification; target original classification unchanged, separate network evidence; no demonstrated INT-S1 algorithm error",
+        "student_supplemental_decision": "Pending",
+        "blocks_fullcity_pending_student_review": true
+      }
+    },
+    "OLD-10": {
+      "original_location": {
+        "case_id": "OLD-10",
+        "origin": "Original Unit6.2A QA; exact center/radius retained",
+        "original_point_id": "GP000764",
+        "target_case": "tunnel present uncertain",
+        "x_m": 302234.1114969964,
+        "y_m": 2771360.0384582826,
+        "radius_m": 90,
+        "fallback": null,
+        "topological_nodes": 7,
+        "ordinary_candidates": 3,
+        "uncertain_nodes": 4,
+        "geometry_records": 9,
+        "nearest_original_node_id": 4449312417,
+        "nearest_connected_way_ids": "[33679741, 447867802]",
+        "nearest_physical_branches": 3,
+        "nearest_reason": "nan",
+        "nearest_type": "ordinary_topological_junction",
+        "INT_S2_status": "Blocked; same-entity evidence and human review lacking",
+        "review_status": "Pending",
+        "reviewer_decision": "",
+        "comment": ""
+      },
+      "target_node_evidence": {
+        "node_id": 4449312417,
+        "longitude": 121.5174735,
+        "latitude": 25.0497372,
+        "x_m": 302213.1841789456,
+        "y_m": 2771386.3985176855,
+        "physical_branch_count": 3,
+        "neighbor_node_ids": [
+          2142307078,
+          4449312421,
+          7951191759
+        ],
+        "connected_way_ids": [
+          33679741,
+          447867802
+        ],
+        "ways": [
+          {
+            "way_id": 33679741,
+            "tags": {
+              "highway": "residential",
+              "name": "華陰街",
+              "name:en": "Huayin Street",
+              "name:zh": "華陰街",
+              "oneway": "yes",
+              "sidewalk": "both",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              13
+            ],
+            "adjacent_ref_sequences": [
+              [
+                2142307078,
+                4449312417,
+                7951191759
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 447867802,
+            "tags": {
+              "highway": "service",
+              "lanes": "1",
+              "name": "長安西路138巷",
+              "oneway": "yes",
+              "service": "alley",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              4
+            ],
+            "adjacent_ref_sequences": [
+              [
+                4449312421,
+                4449312417
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ordinary_topological_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "center_node_audit": {
+        "case_id": "OLD-10",
+        "original_point_id": "GP000764",
+        "original_center_x_m": 302234.1114969964,
+        "original_center_y_m": 2771360.0384582826,
+        "target_node_id": 4449312417,
+        "node_x_m": 302213.1841789456,
+        "node_y_m": 2771386.3985176855,
+        "center_node_distance_m": 33.65717416129256,
+        "same_original_location_numeric_precision": false,
+        "topological_nodes_at_original_location": "[]",
+        "original_location_result": "no_topological_junction_at_original_location",
+        "original_method_classification": "ordinary_topological_junction",
+        "physical_branch_count": 3,
+        "connected_way_ids": "[33679741, 447867802]",
+        "highway_tags": "residential|service",
+        "grade_tags": "[{\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}, {\"layer\": null, \"bridge\": null, \"tunnel\": null, \"junction\": null, \"access\": null, \"vehicle\": null, \"motor_vehicle\": null}]",
+        "nearest_candidate_distance_m": 33.65717416129256,
+        "nearest_candidate_node_ids": "[4449312417]",
+        "any_strictly_closer_candidate": false,
+        "target_in_original_square_view": true,
+        "target_in_original_circle": true,
+        "selection_reason": "Original saved nearest degree>=3 Node; retained target ID, not a confirmed match to the geometry center",
+        "technical_judgment": "Location/correspondence presentation clarification; target original classification unchanged, separate network evidence; no demonstrated INT-S1 algorithm error",
+        "student_supplemental_decision": "Pending",
+        "blocks_fullcity_pending_student_review": true
+      }
+    },
+    "OLD-03": {
+      "query": {
+        "case_id": "OLD-03",
+        "target_category": "exact_shared_boundary_ordinary_candidate",
+        "historical_fallback_node_id": 1491309766,
+        "original_target_case": "boundary",
+        "search_scope": "Unchanged phase1 complete-Way regional cache; original24 pilot retained. No external/new region.300m separation waived only for this finite target lookup.",
+        "cached_candidate_scope_N": 55285,
+        "cached_graph_scope_N": 266848,
+        "cached_eligible_way_scope_N": 54442,
+        "matching_real_case_count": 0,
+        "real_case_found": false,
+        "selected_real_case_id": null,
+        "deterministic_selection": "Smallest original Node/Way ID among exact matches; maximum1 new case per target",
+        "technical_status": "real_case_not_observed",
+        "fallback_actual_classification": "ordinary_topological_junction",
+        "fallback_actual_spatial_assignment": "unique_interior",
+        "fallback_is_actual_target": false,
+        "synthetic_support": "Phase1 shared_boundary_fraction passed; historical result reused",
+        "synthetic_validation_is_not_real_case_validation": true,
+        "tag_scope_limitation": "Exact cached coordinates/assignments; near-boundary is not boundary",
+        "remaining_risk": "Rare unobserved type remains a measurement/policy limitation; no false real-data validation",
+        "student_supplemental_decision": "Pending"
+      },
+      "fallback_node_evidence": {
+        "node_id": 1491309766,
+        "longitude": 121.4940749,
+        "latitude": 25.1607707,
+        "x_m": 299807.2234926375,
+        "y_m": 2783676.314305545,
+        "physical_branch_count": 3,
+        "neighbor_node_ids": [
+          1491309545,
+          1491310664,
+          3824626585
+        ],
+        "connected_way_ids": [
+          135864348,
+          379092835
+        ],
+        "ways": [
+          {
+            "way_id": 135864348,
+            "tags": {
+              "highway": "unclassified",
+              "name": "復興三路521巷"
+            },
+            "node_positions": [
+              13
+            ],
+            "adjacent_ref_sequences": [
+              [
+                1491309545,
+                1491309766,
+                1491310664
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 379092835,
+            "tags": {
+              "highway": "residential"
+            },
+            "node_positions": [
+              0
+            ],
+            "adjacent_ref_sequences": [
+              [
+                1491309766,
+                3824626585
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ordinary_topological_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "fallback_assignment": {
+        "node_id": 1491309766,
+        "x_m": 299807.2234926375,
+        "y_m": 2783676.314305545,
+        "nearest_village_boundary_distance_m": 12.149404925603173,
+        "strict_interior_count": 1,
+        "strict_interior_village_ids": "[\"6301200041\"]",
+        "cover_count": 1,
+        "intersecting_village_ids": "[\"6301200041\"]",
+        "boundary_match_count": 0,
+        "boundary_village_ids": "[]",
+        "overlap_flag": false,
+        "assignment_status": "unique_interior",
+        "VB_S1_assignment": "{\"6301200041\": 1.0}",
+        "VB_S2_assignment": "{\"6301200041\": 1.0}",
+        "VB_S2_weight_sum": 1.0,
+        "unassigned_reason": null,
+        "policy": "Exact contains/covers, no added buffer, original geometry unchanged; area overlap not1/k"
+      },
+      "observed_real_object_ids": [],
+      "uncertainty": "No real matching case; stop target search. No fallback promotion."
+    },
+    "OLD-04": {
+      "query": {
+        "case_id": "OLD-04",
+        "target_category": "nonunique_area_overlap_candidate",
+        "historical_fallback_node_id": 3800441809,
+        "original_target_case": "overlap nonunique",
+        "search_scope": "Unchanged phase1 complete-Way regional cache; original24 pilot retained. No external/new region.300m separation waived only for this finite target lookup.",
+        "cached_candidate_scope_N": 55285,
+        "cached_graph_scope_N": 266848,
+        "cached_eligible_way_scope_N": 54442,
+        "matching_real_case_count": 0,
+        "real_case_found": false,
+        "selected_real_case_id": null,
+        "deterministic_selection": "Smallest original Node/Way ID among exact matches; maximum1 new case per target",
+        "technical_status": "real_case_not_observed",
+        "fallback_actual_classification": "ordinary_topological_junction",
+        "fallback_actual_spatial_assignment": "unique_interior",
+        "fallback_is_actual_target": false,
+        "synthetic_support": "New focused original exact-assignment overlap fixture; see focused tests",
+        "synthetic_validation_is_not_real_case_validation": true,
+        "tag_scope_limitation": "Exact cached coordinates/assignments; near-boundary is not boundary",
+        "remaining_risk": "Rare unobserved type remains a measurement/policy limitation; no false real-data validation",
+        "student_supplemental_decision": "Pending"
+      },
+      "fallback_node_evidence": {
+        "node_id": 3800441809,
+        "longitude": 121.4939139,
+        "latitude": 25.0308473,
+        "x_m": 299843.6110693696,
+        "y_m": 2769285.1736360746,
+        "physical_branch_count": 3,
+        "neighbor_node_ids": [
+          3336564688,
+          7782558470,
+          9700045724
+        ],
+        "connected_way_ids": [
+          311029365,
+          376640782
+        ],
+        "ways": [
+          {
+            "way_id": 311029365,
+            "tags": {
+              "cycleway:left": "no",
+              "highway": "secondary",
+              "lanes": "3",
+              "lit": "yes",
+              "maxspeed": "50",
+              "name": "艋舺大道",
+              "name:en": "Bangka Boulevard",
+              "name:nan": "Báng-kah Tāi-tō",
+              "name:nan-Hant": "艋舺大道",
+              "name:nan-Latn-pehoeji": "Báng-kah Tāi-tō",
+              "name:nan-Latn-tailo": "Báng-kah Tāi-tō",
+              "name:zh": "艋舺大道",
+              "oneway": "yes",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              2
+            ],
+            "adjacent_ref_sequences": [
+              [
+                7782558470,
+                3800441809,
+                3336564688
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 376640782,
+            "tags": {
+              "highway": "service",
+              "service": "alley"
+            },
+            "node_positions": [
+              0
+            ],
+            "adjacent_ref_sequences": [
+              [
+                3800441809,
+                9700045724
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ordinary_topological_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "fallback_assignment": {
+        "node_id": 3800441809,
+        "x_m": 299843.6110693696,
+        "y_m": 2769285.1736360746,
+        "nearest_village_boundary_distance_m": 5.588350096387551,
+        "strict_interior_count": 1,
+        "strict_interior_village_ids": "[\"6300700016\"]",
+        "cover_count": 1,
+        "intersecting_village_ids": "[\"6300700016\"]",
+        "boundary_match_count": 0,
+        "boundary_village_ids": "[]",
+        "overlap_flag": false,
+        "assignment_status": "unique_interior",
+        "VB_S1_assignment": "{\"6300700016\": 1.0}",
+        "VB_S2_assignment": "{\"6300700016\": 1.0}",
+        "VB_S2_weight_sum": 1.0,
+        "unassigned_reason": null,
+        "policy": "Exact contains/covers, no added buffer, original geometry unchanged; area overlap not1/k"
+      },
+      "observed_real_object_ids": [],
+      "uncertainty": "No real matching case; stop target search. No fallback promotion."
+    },
+    "NEW-09": {
+      "query": {
+        "case_id": "NEW-09",
+        "target_category": "same_exact_original_coordinate_distinct_Node_ID",
+        "historical_fallback_node_id": 293868000,
+        "original_target_case": "coincident_distinct_node_branch",
+        "search_scope": "Unchanged phase1 complete-Way regional cache; original24 pilot retained. No external/new region.300m separation waived only for this finite target lookup.",
+        "cached_candidate_scope_N": 55285,
+        "cached_graph_scope_N": 266848,
+        "cached_eligible_way_scope_N": 54442,
+        "matching_real_case_count": 0,
+        "real_case_found": false,
+        "selected_real_case_id": null,
+        "deterministic_selection": "Smallest original Node/Way ID among exact matches; maximum1 new case per target",
+        "technical_status": "real_case_not_observed",
+        "fallback_actual_classification": "ordinary_topological_junction",
+        "fallback_actual_spatial_assignment": "unique_interior",
+        "fallback_is_actual_target": false,
+        "synthetic_support": "Phase1 geometry_same_xy_distinct_ids passed; historical result reused",
+        "synthetic_validation_is_not_real_case_validation": true,
+        "tag_scope_limitation": "Exact cached coordinates/assignments; near-boundary is not boundary",
+        "remaining_risk": "Rare unobserved type remains a measurement/policy limitation; no false real-data validation",
+        "student_supplemental_decision": "Pending"
+      },
+      "fallback_node_evidence": {
+        "node_id": 293868000,
+        "longitude": 121.6016712,
+        "latitude": 25.0859246,
+        "x_m": 310691.1024820022,
+        "y_m": 2775429.891848857,
+        "physical_branch_count": 3,
+        "neighbor_node_ids": [
+          1930089927,
+          2133950272,
+          2133950340
+        ],
+        "connected_way_ids": [
+          182648282,
+          435092157
+        ],
+        "ways": [
+          {
+            "way_id": 182648282,
+            "tags": {
+              "highway": "residential",
+              "name": "大湖山莊街",
+              "name:en": "Dahu Shanzhuang Street",
+              "name:zh": "大湖山莊街"
+            },
+            "node_positions": [
+              3
+            ],
+            "adjacent_ref_sequences": [
+              [
+                1930089927,
+                293868000
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 435092157,
+            "tags": {
+              "highway": "tertiary",
+              "name": "大湖山莊街",
+              "name:en": "Dahu Shanzhuang Street",
+              "name:zh": "大湖山莊街"
+            },
+            "node_positions": [
+              1
+            ],
+            "adjacent_ref_sequences": [
+              [
+                2133950272,
+                293868000,
+                2133950340
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ordinary_topological_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "fallback_assignment": {
+        "node_id": 293868000,
+        "x_m": 310691.1024820022,
+        "y_m": 2775429.891848857,
+        "nearest_village_boundary_distance_m": 6.725236896816617,
+        "strict_interior_count": 1,
+        "strict_interior_village_ids": "[\"6301000012\"]",
+        "cover_count": 1,
+        "intersecting_village_ids": "[\"6301000012\"]",
+        "boundary_match_count": 0,
+        "boundary_village_ids": "[]",
+        "overlap_flag": false,
+        "assignment_status": "unique_interior",
+        "VB_S1_assignment": "{\"6301000012\": 1.0}",
+        "VB_S2_assignment": "{\"6301000012\": 1.0}",
+        "VB_S2_weight_sum": 1.0,
+        "unassigned_reason": null,
+        "policy": "Exact contains/covers, no added buffer, original geometry unchanged; area overlap not1/k"
+      },
+      "observed_real_object_ids": [],
+      "uncertainty": "No real matching case; stop target search. No fallback promotion."
+    },
+    "NEW-12": {
+      "query": {
+        "case_id": "NEW-12",
+        "target_category": "area_yes_or_area_highway_tag_in_original_eligible_regional_ways",
+        "historical_fallback_node_id": 305937176,
+        "original_target_case": "area_highway",
+        "search_scope": "Unchanged phase1 complete-Way regional cache; original24 pilot retained. No external/new region.300m separation waived only for this finite target lookup.",
+        "cached_candidate_scope_N": 55285,
+        "cached_graph_scope_N": 266848,
+        "cached_eligible_way_scope_N": 54442,
+        "matching_real_case_count": 0,
+        "real_case_found": false,
+        "selected_real_case_id": null,
+        "deterministic_selection": "Smallest original Node/Way ID among exact matches; maximum1 new case per target",
+        "technical_status": "real_case_not_observed",
+        "fallback_actual_classification": "ordinary_topological_junction",
+        "fallback_actual_spatial_assignment": "unique_interior",
+        "fallback_is_actual_target": false,
+        "synthetic_support": "New focused original area=yes classification fixture; area:highway-only not claimed validated",
+        "synthetic_validation_is_not_real_case_validation": true,
+        "tag_scope_limitation": "Only cached original15 eligible road Ways; not a survey of excluded area polygons/relations",
+        "remaining_risk": "Rare unobserved type remains a measurement/policy limitation; no false real-data validation",
+        "student_supplemental_decision": "Pending"
+      },
+      "fallback_node_evidence": {
+        "node_id": 305937176,
+        "longitude": 121.5735415,
+        "latitude": 25.1248727,
+        "x_m": 307835.24870009924,
+        "y_m": 2779731.71588117,
+        "physical_branch_count": 3,
+        "neighbor_node_ids": [
+          2314880021,
+          5356077893,
+          5356077895
+        ],
+        "connected_way_ids": [
+          262840768,
+          555061665
+        ],
+        "ways": [
+          {
+            "way_id": 262840768,
+            "tags": {
+              "alt_name": "平溪產業道路",
+              "highway": "tertiary",
+              "name": "平菁街",
+              "name:en": "Pingjing Street",
+              "name:zh": "平菁街",
+              "ref": "平溪"
+            },
+            "node_positions": [
+              27
+            ],
+            "adjacent_ref_sequences": [
+              [
+                5356077893,
+                305937176,
+                2314880021
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 555061665,
+            "tags": {
+              "highway": "residential"
+            },
+            "node_positions": [
+              0
+            ],
+            "adjacent_ref_sequences": [
+              [
+                305937176,
+                5356077895
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ordinary_topological_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "fallback_assignment": {
+        "node_id": 305937176,
+        "x_m": 307835.24870009924,
+        "y_m": 2779731.71588117,
+        "nearest_village_boundary_distance_m": 336.6366500719923,
+        "strict_interior_count": 1,
+        "strict_interior_village_ids": "[\"6301100048\"]",
+        "cover_count": 1,
+        "intersecting_village_ids": "[\"6301100048\"]",
+        "boundary_match_count": 0,
+        "boundary_village_ids": "[]",
+        "overlap_flag": false,
+        "assignment_status": "unique_interior",
+        "VB_S1_assignment": "{\"6301100048\": 1.0}",
+        "VB_S2_assignment": "{\"6301100048\": 1.0}",
+        "VB_S2_weight_sum": 1.0,
+        "unassigned_reason": null,
+        "policy": "Exact contains/covers, no added buffer, original geometry unchanged; area overlap not1/k"
+      },
+      "observed_real_object_ids": [],
+      "uncertainty": "No real matching case; stop target search. No fallback promotion."
+    },
+    "NEW-11": {
+      "original_location": {
+        "case_id": "NEW-11",
+        "origin": "New issue-based deterministic selection, no outcome",
+        "original_point_id": null,
+        "node_id": 314697918,
+        "target_case": "boundary_near_candidate",
+        "x_m": 308549.2833428463,
+        "y_m": 2762647.496735127,
+        "radius_m": 90,
+        "fallback": null,
+        "topological_nodes": 2,
+        "ordinary_candidates": 2,
+        "uncertain_nodes": 0,
+        "geometry_records": 3,
+        "nearest_original_node_id": 314697918,
+        "nearest_connected_way_ids": "[242860957, 574795528, 627244728]",
+        "nearest_physical_branches": 3,
+        "nearest_reason": "nan",
+        "nearest_type": "ordinary_topological_junction",
+        "INT_S2_status": "Blocked; same-entity evidence and human review lacking",
+        "review_status": "Pending",
+        "reviewer_decision": "",
+        "comment": ""
+      },
+      "target_node_evidence": {
+        "node_id": 314697918,
+        "longitude": 121.5798962,
+        "latitude": 24.9706112,
+        "x_m": 308549.2833428463,
+        "y_m": 2762647.496735127,
+        "physical_branch_count": 3,
+        "neighbor_node_ids": [
+          314697920,
+          702332948,
+          702332952
+        ],
+        "connected_way_ids": [
+          242860957,
+          574795528,
+          627244728
+        ],
+        "ways": [
+          {
+            "way_id": 242860957,
+            "tags": {
+              "highway": "unclassified",
+              "name": "老泉街45巷",
+              "name:en": "Lane 45, Laoquan Street",
+              "name:nan": "Nó͘-choân-koe 45-hāng",
+              "name:nan-Hant": "老泉街45巷",
+              "name:nan-Latn-pehoeji": "Nó͘-choân-koe 45-hāng",
+              "name:nan-Latn-tailo": "Nóo-tsuân-kue 45-hāng",
+              "name:zh": "老泉街45巷",
+              "ref": "泉南",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              0
+            ],
+            "adjacent_ref_sequences": [
+              [
+                314697918,
+                314697920
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 574795528,
+            "tags": {
+              "highway": "unclassified",
+              "lit": "yes",
+              "maxspeed": "30",
+              "maxspeed:type": "TW:rural",
+              "name": "指南路三段34巷",
+              "name:en": "Lane 34, Zhinan Road Section 3",
+              "name:nan": "Chí-lâm-lō͘-3-tōaⁿ-34-hāng",
+              "name:nan-Latn-pehoeji": "Chí-lâm-lō͘-3-tōaⁿ-34-hāng",
+              "name:nan-Latn-tailo": "Tsí-lâm-lōo-3-tuānn-34-hāng",
+              "name:zh": "指南路三段34巷",
+              "ref": "指南樟山",
+              "surface": "asphalt"
+            },
+            "node_positions": [
+              18
+            ],
+            "adjacent_ref_sequences": [
+              [
+                702332948,
+                314697918
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          },
+          {
+            "way_id": 627244728,
+            "tags": {
+              "highway": "unclassified",
+              "name": "指南路三段34巷",
+              "ref": "指南樟山"
+            },
+            "node_positions": [
+              2
+            ],
+            "adjacent_ref_sequences": [
+              [
+                702332952,
+                314697918
+              ]
+            ],
+            "closed": false,
+            "geometry_type": "LineString",
+            "source": "Unchanged phase1 original-PBF extracted complete-way cache"
+          }
+        ],
+        "original_candidate_type": "ordinary_topological_junction",
+        "uncertainty_reason": null,
+        "source_snapshot": "2025-01-01T21:21:00Z",
+        "original_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+        "not_physical_ground_truth": true
+      },
+      "boundary_assignment": {
+        "node_id": 314697918,
+        "x_m": 308549.2833428463,
+        "y_m": 2762647.496735127,
+        "nearest_village_boundary_distance_m": 0.17552642391534748,
+        "strict_interior_count": 1,
+        "strict_interior_village_ids": "[\"6300800036\"]",
+        "cover_count": 1,
+        "intersecting_village_ids": "[\"6300800036\"]",
+        "boundary_match_count": 0,
+        "boundary_village_ids": "[]",
+        "overlap_flag": false,
+        "assignment_status": "unique_interior",
+        "VB_S1_assignment": "{\"6300800036\": 1.0}",
+        "VB_S2_assignment": "{\"6300800036\": 1.0}",
+        "VB_S2_weight_sum": 1.0,
+        "unassigned_reason": null,
+        "policy": "Exact contains/covers, no added buffer, original geometry unchanged; area overlap not1/k",
+        "case_id": "NEW-11",
+        "student_supplemental_decision": "Pending"
+      }
+    }
+  },
+  "query_count": 4,
+  "supplemental_case_ids": [
+    "OLD-01",
+    "OLD-03",
+    "OLD-04",
+    "OLD-08",
+    "OLD-10",
+    "NEW-09",
+    "NEW-11",
+    "NEW-12"
+  ],
+  "accepted16_not_reexamined": true,
+  "local_PBF_extracted_ways_file": "local_way_node_evidence.json",
+  "raw_PBF_sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+  "extracted_Way_cache_sha256": "4444ad56cf8fd177365b759d0ec65e6cc35582e23c22c75d9c4bcfe48847931a",
+  "full_PBF_reparse_calls": 0,
+  "raw_PBF_payload_local_query_calls": 0,
+  "explanation": "All necessary original Node coordinates, complete ordered refs and full tags already saved in verified phase1 extraction; reused rather than rescanning PBF.",
+  "additional_search_authorized_or_performed": false
+}

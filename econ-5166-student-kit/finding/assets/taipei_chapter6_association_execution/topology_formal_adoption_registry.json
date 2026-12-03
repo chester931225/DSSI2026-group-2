@@ -1,0 +1,32 @@
+{
+  "current_explicit_student_adoption": true,
+  "dataset": "Dataset B independent supplementary layer",
+  "path": "data/processed/chapter6_association/taipei_topology_supplementary_layer.csv",
+  "sha256": "7dfb13e8fcdf03d5383b79c1782602d8c907bfb46805b014cfcef1054b9f77b2",
+  "rows": 456,
+  "columns": 11,
+  "mapping": {
+    "osm_junction_node_count_candidate": "osm_junction_node_count",
+    "osm_junction_node_density_candidate": "osm_junction_node_density",
+    "osm_junction_nodes_per_road_km_candidate": "osm_junction_nodes_per_road_km",
+    "JU_per_road_km_VB1": "osm_junction_nodes_per_road_km_JU_sensitivity"
+  },
+  "source_candidate_path": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_features.csv",
+  "source_sha256": "f8caba98f7fa11aac4b4ec921e2ac5cac4237238b5a9dbedd3021aebc9e36b4b",
+  "original829columns_modified": false,
+  "definition": "INT-S1 J primary, VB-S1, inclusive PBF15-class union L; topology nodes, not physical intersection truth",
+  "JU": "one bounded definition sensitivity; not physical truth upper bound",
+  "priority": "J/L supplementary; J/A description/replacement; J raw descriptive only",
+  "IR_increment": 1,
+  "ID_increment": 100,
+  "former_candidate_false_flags": "Historical preserved; not overwritten",
+  "supplementary_fits": [
+    "EXT-I2-intersection",
+    "EXT-I3-intersection",
+    "EXT-I2-JU-intersection"
+  ],
+  "reference_reused": "F-intersection_ratio-S3-E; identical456 ID sample; no extra reference fit",
+  "new_fits_expected": 3,
+  "cap": 4,
+  "inference": "points only; no extra covariance runs"
+}

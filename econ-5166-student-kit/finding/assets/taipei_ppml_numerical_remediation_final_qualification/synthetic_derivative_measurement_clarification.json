@@ -1,0 +1,7 @@
+{
+  "method_SHA_unchanged": "44e64a30cae1e592de1403a8e23de94b14ff67530d8526c76babfa5aaa30e53f",
+  "extra_fit_calls": 0,
+  "step_unchanged": "1e-5*max(1,abs(theta))",
+  "tolerance_unchanged": 1e-06,
+  "explanation": "Retain endpoint FD diagnostic. Validate gradient FD at saved fixed nonstationary initial parameters; near-zero endpoint score independently accumulated. Initial failure was a measurement cancellation/truncation limitation, not an objective or derivative formula change. Frozen before remaining artificial cases."
+}

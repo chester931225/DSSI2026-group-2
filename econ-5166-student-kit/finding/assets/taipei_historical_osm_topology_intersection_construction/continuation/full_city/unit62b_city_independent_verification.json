@@ -1,0 +1,823 @@
+{
+  "checks": [
+    {
+      "check": "Protected phase1 and previous72-output delivery remain immutable except PROJECT",
+      "pass": true
+    },
+    {
+      "check": "456 unique original village keys",
+      "pass": true
+    },
+    {
+      "check": "1824 unique fixed-spec village rows",
+      "pass": true
+    },
+    {
+      "check": "Exactly four original specifications",
+      "pass": true
+    },
+    {
+      "check": "City original Node IDs unique",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node x_m",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node y_m",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node physical_branch_count",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node connected_way_ids",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node neighbor_node_ids",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node candidate_type",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node uncertainty_reason",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node village_id",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node spatial_assignment",
+      "pass": true
+    },
+    {
+      "check": "Unchanged original Node covered_village_ids",
+      "pass": true
+    },
+    {
+      "check": "All55285 saved original spatial cover sets independently match",
+      "pass": true
+    },
+    {
+      "check": "Exact city scope, no regional outside counted as city",
+      "pass": true
+    },
+    {
+      "check": "All current city assignments strict original interiors",
+      "pass": true
+    },
+    {
+      "check": "All four classes mutually exclusive; no reclassification",
+      "pass": true
+    },
+    {
+      "check": "Ordinary status exactly candidate_valid",
+      "pass": true
+    },
+    {
+      "check": "Node allocations unique byNode/village/spec",
+      "pass": true
+    },
+    {
+      "check": "Legal allocation weights sum1",
+      "pass": true
+    },
+    {
+      "check": "J_VB1 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "U_VB1 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "R_VB1 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "Q_VB1 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "J_VB2 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "U_VB2 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "R_VB2 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "Q_VB2 all456 independent counts",
+      "pass": true
+    },
+    {
+      "check": "Current all-VB2=VB1 reflects zero observed boundary cases",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/temp/unit62b/regional_junction_diagnostics.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/temp/unit62b/regional_graph_node_diagnostics.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/temp/unit62b/regional_ways.jsonl",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/temp/unit62b/regional_pbf_roads.gpkg",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/processed/unit62b_intersection_pilot/pilot_topological_junction_nodes.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/processed/unit62b_intersection_pilot/road_length_compatibility.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/processed/unit62b_intersection_pilot/pilot_intersection_features.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/processed/association/taipei_association_pooled.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/processed/association/taipei_association_annual.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA finding/assets/taipei_correlation_exploratory_association/chapter6_association_protocol_approved_v1_0.json",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA finding/assets/taipei_correlation_exploratory_association/delivery_manifest.json",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA finding/assets/taipei_road_network_traffic_exposure_feasibility/delivery_manifest.json",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/raw/taiwan-250101-free.shp.zip",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/raw/G97_A_CAVLGE_P.shp",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/processed/unit62a_road_candidate_pilot/pilot_geometry_crossings.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed input SHA data/processed/unit62a_road_candidate_pilot/pilot_environment.csv",
+      "pass": true
+    },
+    {
+      "check": "Fixed original geometry areas all456",
+      "pass": true
+    },
+    {
+      "check": "Compatible L positive all456",
+      "pass": true
+    },
+    {
+      "check": "compatible_road_length_km unchanged accepted denominator",
+      "pass": true
+    },
+    {
+      "check": "compatible_effective_road_length_km unchanged accepted denominator",
+      "pass": true
+    },
+    {
+      "check": "original_effective_road_length_km unchanged accepted denominator",
+      "pass": true
+    },
+    {
+      "check": "original_inclusive_road_length_km unchanged accepted denominator",
+      "pass": true
+    },
+    {
+      "check": "Original environmental population_density unchanged",
+      "pass": true
+    },
+    {
+      "check": "Original environmental elderly_ratio unchanged",
+      "pass": true
+    },
+    {
+      "check": "Original environmental children_ratio unchanged",
+      "pass": true
+    },
+    {
+      "check": "Original environmental osm_road_density unchanged",
+      "pass": true
+    },
+    {
+      "check": "Original environmental osm_major_road_ratio unchanged",
+      "pass": true
+    },
+    {
+      "check": "Original environmental observed_signal_location_density unchanged",
+      "pass": true
+    },
+    {
+      "check": "Original environmental crosswalk_area_ratio unchanged",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB1 counts all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB1 density all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB1 perkm all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB1 denominator-correct uncertainty all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB2 counts all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB2 density all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB2 perkm all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-J-VB2 denominator-correct uncertainty all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB1 counts all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB1 density all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB1 perkm all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB1 denominator-correct uncertainty all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB2 counts all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB2 density all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB2 perkm all456",
+      "pass": true
+    },
+    {
+      "check": "INT-S1-JU-VB2 denominator-correct uncertainty all456",
+      "pass": true
+    },
+    {
+      "check": "ID=IR*compatible inclusive RD all456",
+      "pass": true
+    },
+    {
+      "check": "Uncertainty concentration top10 fraction",
+      "pass": true
+    },
+    {
+      "check": "Uncertainty overlapping reason counts correct",
+      "pass": true
+    },
+    {
+      "check": "Definition counts/details complete2736rows",
+      "pass": true
+    },
+    {
+      "check": "VB1count difference/P95/median",
+      "pass": true
+    },
+    {
+      "check": "VB1count rank agreement",
+      "pass": true
+    },
+    {
+      "check": "VB1density difference/P95/median",
+      "pass": true
+    },
+    {
+      "check": "VB1density rank agreement",
+      "pass": true
+    },
+    {
+      "check": "VB1per_road_km difference/P95/median",
+      "pass": true
+    },
+    {
+      "check": "VB1per_road_km rank agreement",
+      "pass": true
+    },
+    {
+      "check": "VB2count difference/P95/median",
+      "pass": true
+    },
+    {
+      "check": "VB2count rank agreement",
+      "pass": true
+    },
+    {
+      "check": "VB2density difference/P95/median",
+      "pass": true
+    },
+    {
+      "check": "VB2density rank agreement",
+      "pass": true
+    },
+    {
+      "check": "VB2per_road_km difference/P95/median",
+      "pass": true
+    },
+    {
+      "check": "VB2per_road_km rank agreement",
+      "pass": true
+    },
+    {
+      "check": "Exactly original21 environmental pairs",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/population_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/population_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/population_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/elderly_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/elderly_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/elderly_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/children_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/children_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/children_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/osm_road_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/osm_road_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/osm_road_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/osm_major_road_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/osm_major_road_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/osm_major_road_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/observed_signal_location_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/observed_signal_location_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/observed_signal_location_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/crosswalk_area_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/crosswalk_area_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_count_candidate/crosswalk_area_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/population_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/population_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/population_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/elderly_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/elderly_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/elderly_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/children_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/children_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/children_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/osm_road_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/osm_road_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/osm_road_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/osm_major_road_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/osm_major_road_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/osm_major_road_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/observed_signal_location_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/observed_signal_location_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/observed_signal_location_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/crosswalk_area_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/crosswalk_area_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_node_density_candidate/crosswalk_area_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/population_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/population_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/population_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/elderly_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/elderly_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/elderly_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/children_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/children_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/children_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/osm_road_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/osm_road_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/osm_road_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/osm_major_road_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/osm_major_road_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/osm_major_road_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/observed_signal_location_density Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/observed_signal_location_density Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/observed_signal_location_density N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/crosswalk_area_ratio Pearson independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/crosswalk_area_ratio Spearman independent pandas",
+      "pass": true
+    },
+    {
+      "check": "osm_junction_nodes_per_road_km_candidate/crosswalk_area_ratio N/missing/zero",
+      "pass": true
+    },
+    {
+      "check": "REG-S3 independent QR full rank",
+      "pass": true
+    },
+    {
+      "check": "REG-S3 independent singular values/conditions",
+      "pass": true
+    },
+    {
+      "check": "REG-S3 VIF independent inverse correlation",
+      "pass": true
+    },
+    {
+      "check": "REG-S3 same456 matched sample",
+      "pass": true
+    },
+    {
+      "check": "EXT-I1 independent QR full rank",
+      "pass": true
+    },
+    {
+      "check": "EXT-I1 independent singular values/conditions",
+      "pass": true
+    },
+    {
+      "check": "EXT-I1 VIF independent inverse correlation",
+      "pass": true
+    },
+    {
+      "check": "EXT-I1 same456 matched sample",
+      "pass": true
+    },
+    {
+      "check": "EXT-I2 independent QR full rank",
+      "pass": true
+    },
+    {
+      "check": "EXT-I2 independent singular values/conditions",
+      "pass": true
+    },
+    {
+      "check": "EXT-I2 VIF independent inverse correlation",
+      "pass": true
+    },
+    {
+      "check": "EXT-I2 same456 matched sample",
+      "pass": true
+    },
+    {
+      "check": "EXT-I3 independent QR full rank",
+      "pass": true
+    },
+    {
+      "check": "EXT-I3 independent singular values/conditions",
+      "pass": true
+    },
+    {
+      "check": "EXT-I3 VIF independent inverse correlation",
+      "pass": true
+    },
+    {
+      "check": "EXT-I3 same456 matched sample",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4 independent QR full rank",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4 independent singular values/conditions",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4 VIF independent inverse correlation",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4 same456 matched sample",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4-free-logA independent QR full rank",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4-free-logA independent singular values/conditions",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4-free-logA VIF independent inverse correlation",
+      "pass": true
+    },
+    {
+      "check": "EXT-I4-free-logA same456 matched sample",
+      "pass": true
+    },
+    {
+      "check": "No full3log identity model, no EXT-I5 orI6",
+      "pass": true
+    },
+    {
+      "check": "Actual all24 accepted with physical truthFalse",
+      "pass": true
+    },
+    {
+      "check": "Formal feature adoptionFalse, core/budget/progress retained",
+      "pass": true
+    },
+    {
+      "check": "No outcomes or new units or Git writes",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects download",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects install",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects INT-S2",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects outcome_correlation",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects outcome_fit",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects formal_registry",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects formal_data",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects hypothesis_change",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects budget_change",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects unit62c",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects unit63",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects unit64",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects unit65",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects traffic",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects VKT",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects git_write",
+      "pass": true
+    },
+    {
+      "check": "Guard rejects fallback_as_target",
+      "pass": true
+    },
+    {
+      "check": "Hypothetical unapprovedQA still blocks fullcity",
+      "pass": true
+    },
+    {
+      "check": "Same mainHEAD/cachedref; empty stage",
+      "pass": true
+    }
+  ],
+  "passed": 203,
+  "all55285_spatial_cover_sets_checked": true,
+  "ratio_cell_values_verified": 5472,
+  "independent_methods": "Original polygon STRtree covered_by; Counter count reconstruction; pandas correlations; inverse-correlation VIF; QR and scipy singular values; no production helper repeated",
+  "inference_or_physical_truth_claim": false,
+  "original_history_unchanged": true,
+  "extra_X_projection_fits_in_validator": 0
+}

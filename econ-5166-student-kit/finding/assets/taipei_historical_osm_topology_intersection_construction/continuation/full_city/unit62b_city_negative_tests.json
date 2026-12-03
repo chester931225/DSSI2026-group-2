@@ -1,0 +1,78 @@
+{
+  "cases": [
+    {
+      "action": "download",
+      "rejected": true
+    },
+    {
+      "action": "install",
+      "rejected": true
+    },
+    {
+      "action": "INT-S2",
+      "rejected": true
+    },
+    {
+      "action": "outcome_correlation",
+      "rejected": true
+    },
+    {
+      "action": "outcome_fit",
+      "rejected": true
+    },
+    {
+      "action": "formal_registry",
+      "rejected": true
+    },
+    {
+      "action": "formal_data",
+      "rejected": true
+    },
+    {
+      "action": "hypothesis_change",
+      "rejected": true
+    },
+    {
+      "action": "budget_change",
+      "rejected": true
+    },
+    {
+      "action": "unit62c",
+      "rejected": true
+    },
+    {
+      "action": "unit63",
+      "rejected": true
+    },
+    {
+      "action": "unit64",
+      "rejected": true
+    },
+    {
+      "action": "unit65",
+      "rejected": true
+    },
+    {
+      "action": "traffic",
+      "rejected": true
+    },
+    {
+      "action": "VKT",
+      "rejected": true
+    },
+    {
+      "action": "git_write",
+      "rejected": true
+    },
+    {
+      "action": "fallback_as_target",
+      "rejected": true
+    },
+    {
+      "action": "hypothetical_unapproved_QA",
+      "rejected": true
+    }
+  ],
+  "passed": 18,
+  "test_type": "Guard-only; forbidden operations not attempted"
+}

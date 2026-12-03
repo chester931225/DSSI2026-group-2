@@ -1,0 +1,7 @@
+model_id,N,outcome_mean,offset,free_area,point_qualified,gamma_endpoint,gamma_equals1_test
+P-N-freeA-S3,456,96.95614035087719,none,"gamma log(fixed area), free coefficient",False,0.3449948065687436,NA; primary failed / no admissible covariance
+P-J-freeA-S3,456,128.6469298245614,none,"gamma log(fixed area), free coefficient",False,0.3412527575646161,NA; primary failed / no admissible covariance
+P-N-areaTime-S3,456,96.95614035087719,log(period_years * fixed area),none,False,,NA; primary failed / no admissible covariance
+P-J-validN-S3,456,128.6469298245614,log(injuries_valid_accident_count),none,False,,NA; primary failed / no admissible covariance
+P-N-freeA-S2,456,96.95614035087719,none,gamma log(area),True,0.2697583141338006,NA; primary failed / no admissible covariance
+P-J-freeA-S2,456,128.6469298245614,none,gamma log(area),True,0.2663799934993697,NA; primary failed / no admissible covariance

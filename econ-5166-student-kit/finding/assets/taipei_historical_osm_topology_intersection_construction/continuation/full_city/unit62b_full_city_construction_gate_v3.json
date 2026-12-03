@@ -1,0 +1,73 @@
+{
+  "status": "A",
+  "label": "Full-city candidate construction authorized",
+  "requirements": [
+    {
+      "requirement": "historical_PBF",
+      "status": "Pass",
+      "evidence": "Phase1 accepted, exact SHA preserved",
+      "blocking": false
+    },
+    {
+      "requirement": "snapshot_road_compatibility_network",
+      "status": "Pass",
+      "evidence": "Explicit phase1 acceptance; saved compatibility reused",
+      "blocking": false
+    },
+    {
+      "requirement": "original_synthetic24_and_pilot24",
+      "status": "Pass",
+      "evidence": "Accepted outputs retained; no repetition",
+      "blocking": false
+    },
+    {
+      "requirement": "accepted_QA16",
+      "status": "Pass",
+      "evidence": "Exact authorized IDs registered",
+      "blocking": false
+    },
+    {
+      "requirement": "supplemental_QA8_technical",
+      "status": "Pass with qualifications",
+      "evidence": "Three centers distinct; four target types unobserved; NEW11 unique interior",
+      "blocking": false
+    },
+    {
+      "requirement": "INT_S2",
+      "status": "Deferred",
+      "evidence": "Explicit directive; not required forINT-S1",
+      "blocking": false
+    },
+    {
+      "requirement": "INT_S1_VB_JU_contract",
+      "status": "Frozen",
+      "evidence": "intersection_definition_registry_v2_1.json",
+      "blocking": false
+    },
+    {
+      "requirement": "unresolved_demonstrated_systemic_error",
+      "status": "None demonstrated in audited cached cases",
+      "evidence": "No classification changes; area:highway-only applicability unvalidated and disclosed",
+      "blocking": false
+    },
+    {
+      "requirement": "new_supplemental_human_acceptance",
+      "status": "Approved with explicit limits",
+      "evidence": "Exact current reply in unit62b_supplemental_student_acceptance.json",
+      "blocking": false
+    }
+  ],
+  "supplemental_qa_technical_complete": true,
+  "supplemental_qa_student_approval": true,
+  "accepted_original_cases": 16,
+  "pending_supplemental_cases": [],
+  "full_city_constructed": false,
+  "conditional_execution_performed": false,
+  "necessary_human_approval_missing": false,
+  "unobserved_rare_cases_automatically_waived": false,
+  "area_highway_only_applicability": "No eligible fixed-region area=yes/area:highway objects observed; original rule unchanged; user accepted disclosed lack of real validation. No general claim beyond frozen cache, no Not-applicable waiver of unseen types.",
+  "next_legal_action": "Reuse frozen node and road-length caches; construct only four fixed candidate specifications",
+  "formal_feature_adoption": false,
+  "version": "3.0",
+  "source": "Actual new8 acceptance, following original Task17 conditional authorization"
+}

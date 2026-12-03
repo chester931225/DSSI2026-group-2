@@ -1,0 +1,1370 @@
+{
+  "datasets": [
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_features.csv",
+      "rows": 456,
+      "columns": 60,
+      "keys": [
+        "village_id"
+      ],
+      "sha256": "f8caba98f7fa11aac4b4ec921e2ac5cac4237238b5a9dbedd3021aebc9e36b4b",
+      "role": "Isolated candidate / topology allocation / bounded QA; formal adoptionFalse",
+      "variables": [
+        {
+          "name": "village_id",
+          "definition": "原固定10碼行政里CPTVID，唯一字串鍵",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "district_name",
+          "definition": "原固定里之行政區名",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "standard_village_name",
+          "definition": "原標準里名，完整保持",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "fixed_area_km2",
+          "definition": "原EPSG3826 geometry.area/1e6；km²，不修幾何",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km2",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_effective_m",
+          "definition": "已驗收道路相容清冊之original_effective_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_inclusive_m",
+          "definition": "已驗收道路相容清冊之original_inclusive_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "pbf_effective_m",
+          "definition": "已驗收道路相容清冊之pbf_effective_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "pbf_inclusive_m",
+          "definition": "已驗收道路相容清冊之pbf_inclusive_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_major_effective_m",
+          "definition": "已驗收道路相容清冊之original_major_effective_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "pbf_major_effective_m",
+          "definition": "已驗收道路相容清冊之pbf_major_effective_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_major_inclusive_m",
+          "definition": "已驗收道路相容清冊之original_major_inclusive_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "pbf_major_inclusive_m",
+          "definition": "已驗收道路相容清冊之pbf_major_inclusive_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "effective_difference_m",
+          "definition": "已驗收道路相容清冊之effective_difference_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "inclusive_difference_m",
+          "definition": "已驗收道路相容清冊之inclusive_difference_m（m）；原effective/inclusive與差異各自保持",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "effective_relative_difference",
+          "definition": "原已驗收相容路長相對差；非本輪重算路長",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "inclusive_relative_difference",
+          "definition": "原已驗收相容路長相對差；非本輪重算路長",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "elderly_ratio",
+          "definition": "原65歲以上person-month／全人口person-month",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "children_ratio",
+          "definition": "原0–14歲person-month／全人口person-month",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "population_density",
+          "definition": "原平均月設籍人口／固定面積；非交通暴露",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_road_density",
+          "definition": "原已核准effective道路km／固定km²；與inclusive相容候選RD分開",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_major_road_ratio",
+          "definition": "原六major有效路長／原全道路有效路長；fraction",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "observed_signal_location_density",
+          "definition": "原觀測號誌位置／固定km²；非路口真值",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "crosswalk_area_ratio",
+          "definition": "原觀測行穿聯集面積／固定A；非行人流",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "J_VB1",
+          "definition": "原分類 J_VB1 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "U_VB1",
+          "definition": "原分類 U_VB1 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "R_VB1",
+          "definition": "原分類 R_VB1 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "Q_VB1",
+          "definition": "原分類 Q_VB1 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "J_VB2",
+          "definition": "原分類 J_VB2 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "U_VB2",
+          "definition": "原分類 U_VB2 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "R_VB2",
+          "definition": "原分類 R_VB2 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "Q_VB2",
+          "definition": "原分類 Q_VB2 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "compatible_road_length_km",
+          "definition": "已驗收pbf_inclusive_m/1000，原15類完整Way聯集inclusive長度",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "compatible_effective_road_length_km",
+          "definition": "已驗收pbf_effective_m/1000，扣共界線段後長度",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_effective_road_length_km",
+          "definition": "原已核准SHP扣共界路長km；不覆寫",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_inclusive_road_length_km",
+          "definition": "原已核准SHP inclusive路長km；不覆寫",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "compatible_inclusive_road_density",
+          "definition": "相容inclusive L／固定A；只與同L的J/L有ID=IR×RD恆等式",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_junction_node_count_candidate",
+          "definition": "主要VB-S1普通J節點數，正式採用False",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_uncertain_junction_node_count_candidate",
+          "definition": "主要VB-S1 U節點數，不視為錯誤數",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_ramp_junction_node_count_candidate",
+          "definition": "主要VB-S1匝道網絡R節點數，不納J/JU",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_roundabout_entry_node_count_candidate",
+          "definition": "主要VB-S1圓環入口Q節點數，不當獨立實體圓環數",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_junction_node_density_candidate",
+          "definition": "主要VB-S1 J/固定A，節點/km²，共面積分母限制",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_junction_nodes_per_road_km_candidate",
+          "definition": "主要VB-S1 J/相容inclusive道路km",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "JU_VB1",
+          "definition": "原分類 JU_VB1 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "JU_VB2",
+          "definition": "原分類 JU_VB2 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "uncertainty_share_VB1",
+          "definition": "相應boundary之U/(J+U)，分母0留NA；非已知錯誤率",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "JU_density_VB1",
+          "definition": "相應boundary (J+U)/固定A，節點/km²",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "JU_per_road_km_VB1",
+          "definition": "相應boundary (J+U)/相容inclusive L，節點/km",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "uncertainty_share_VB2",
+          "definition": "相應boundary之U/(J+U)，分母0留NA；非已知錯誤率",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "JU_density_VB2",
+          "definition": "相應boundary (J+U)/固定A，節點/km²",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "JU_per_road_km_VB2",
+          "definition": "相應boundary (J+U)/相容inclusive L，節點/km",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "osm_uncertain_junction_node_share_candidate",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 osm_uncertain_junction_node_share_candidate；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "source_snapshot",
+          "definition": "原OSM來源觀測快照，不是本輪查核日期",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "source_pbf_sha256",
+          "definition": "原歷史PBF精確SHA，不重下載／解析",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "method",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 method；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "method_version",
+          "definition": "INT-S1精確命名2.1；原分類演算法不變",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "primary_boundary",
+          "definition": "主要VB-S1，另保留VB-S2敏感度",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "formal_feature_adoption",
+          "definition": "正式變數採用旗標，本輪False",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "candidate_measurement_valid",
+          "definition": "固定快取與配對契約下已建值；不保證實體真值",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "uncertain_node_present",
+          "definition": "該里U>0，非自動刪樣旗標",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "candidate_value_state",
+          "definition": "已建候選真實zero／positive；無法量測NA不填0",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        }
+      ],
+      "producer": "data/code/unit62b_city_candidates.py",
+      "processing_notebook": "data/code/prepare_unit62b_city_candidates.ipynb",
+      "documentation": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_specifications.csv",
+      "rows": 1824,
+      "columns": 16,
+      "keys": [
+        "specification",
+        "village_id"
+      ],
+      "sha256": "ef49221af88f09693ba33a9ce53fd53781170fd8d10ceb48a316f8b79a72ec4f",
+      "role": "Isolated candidate / topology allocation / bounded QA; formal adoptionFalse",
+      "variables": [
+        {
+          "name": "village_id",
+          "definition": "原固定10碼行政里CPTVID，唯一字串鍵",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "district_name",
+          "definition": "原固定里之行政區名",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "standard_village_name",
+          "definition": "原標準里名，完整保持",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "fixed_area_km2",
+          "definition": "原EPSG3826 geometry.area/1e6；km²，不修幾何",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km2",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "compatible_road_length_km",
+          "definition": "已驗收pbf_inclusive_m/1000，原15類完整Way聯集inclusive長度",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "specification",
+          "definition": "只四個凍結規格INT-S1-J/JU-VB1/VB2",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "node_count",
+          "definition": "相應規格普通J或J+U節點數；VB2是加權節點數",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "node_density",
+          "definition": "node_count／原固定area km²",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "nodes_per_road_km",
+          "definition": "node_count／相容inclusive PBF路長km；L0留NA",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "km",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "J",
+          "definition": "原分類 J 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "U",
+          "definition": "原分類 U 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "R",
+          "definition": "原分類 R 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "Q",
+          "definition": "原分類 Q 節點計數／加權計數；J普通、U不確定、R匝道、Q圓環入口，JU=J+U；VB為分配政策",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "uncertainty_share",
+          "definition": "相應boundary U/(J+U)，分母0留NA；非誤判率",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "fraction",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "weighted_boundary_count",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 weighted_boundary_count；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "formal_feature_adoption",
+          "definition": "正式變數採用旗標，本輪False",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        }
+      ],
+      "producer": "data/code/unit62b_city_candidates.py",
+      "processing_notebook": "data/code/prepare_unit62b_city_candidates.ipynb",
+      "documentation": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_topological_junction_nodes.csv",
+      "rows": 27364,
+      "columns": 25,
+      "keys": [
+        "node_id"
+      ],
+      "sha256": "86dd9992f6458c040b8ad63afcbb5ac3ebc6f6523b0578acdc9ad68d10705a81",
+      "role": "Isolated candidate / topology allocation / bounded QA; formal adoptionFalse",
+      "variables": [
+        {
+          "name": "node_id",
+          "definition": "原OSM Node ID；一個ID一筆，非物理路口ID",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "x_m",
+          "definition": "原Node EPSG3826東向座標（m）",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "y_m",
+          "definition": "原Node EPSG3826北向座標（m）",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "m",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "physical_branch_count",
+          "definition": "不同原無向鄰接NodeID數；同pair不同Way不倍增",
+          "dtype": "int64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "connected_way_ids",
+          "definition": "原相連完整Way ID JSON陣列",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "neighbor_node_ids",
+          "definition": "原鄰接Node ID JSON陣列",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "road_classes",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 road_classes；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "grade_signatures",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 grade_signatures；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "roundabout",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 roundabout；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "ramp",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 ramp；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "bridge_end_connection_preserved",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 bridge_end_connection_preserved；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "explicit_access_restriction",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 explicit_access_restriction；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "coincident_branch_geometry",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 coincident_branch_geometry；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "candidate_valid",
+          "definition": "原分類是否ordinary；不是實體真值認證",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "candidate_type",
+          "definition": "沿原INT-S1互斥普通／uncertain／ramp／roundabout類別",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "uncertainty_reason",
+          "definition": "原不確定理由可多重|分隔；非U類NA表示不適用，不作觀測缺失推定",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 25318,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "formal_feature_adoption",
+          "definition": "正式變數採用旗標，本輪False",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "village_id",
+          "definition": "原固定10碼行政里CPTVID，唯一字串鍵",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "spatial_assignment",
+          "definition": "原exact contains/covers資格類別，未snap／buffer",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "covered_village_ids",
+          "definition": "原固定polygon covers命中里ID JSON陣列",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "vb_s2_weight",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 vb_s2_weight；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "in_original_city",
+          "definition": "原polygon至少一個covers命中；市域外／孔洞False不計全市",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "source_snapshot",
+          "definition": "原OSM來源觀測快照，不是本輪查核日期",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "source_pbf_sha256",
+          "definition": "原歷史PBF精確SHA，不重下載／解析",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "method_version",
+          "definition": "INT-S1精確命名2.1；原分類演算法不變",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        }
+      ],
+      "producer": "data/code/unit62b_city_candidates.py",
+      "processing_notebook": "data/code/prepare_unit62b_city_candidates.ipynb",
+      "documentation": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/regional_node_assignment_ledger.csv",
+      "rows": 55285,
+      "columns": 6,
+      "keys": [
+        "node_id"
+      ],
+      "sha256": "80260da6dd12770ed406f81f4f3f31c911102c6b5c4a117737a15c2acdf6706b",
+      "role": "Isolated candidate / topology allocation / bounded QA; formal adoptionFalse",
+      "variables": [
+        {
+          "name": "node_id",
+          "definition": "原OSM Node ID；一個ID一筆，非物理路口ID",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "candidate_type",
+          "definition": "沿原INT-S1互斥普通／uncertain／ramp／roundabout類別",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "spatial_assignment",
+          "definition": "原exact contains/covers資格類別，未snap／buffer",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "covered_village_ids",
+          "definition": "原固定polygon covers命中里ID JSON陣列",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "in_original_city",
+          "definition": "原polygon至少一個covers命中；市域外／孔洞False不計全市",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "scope_note",
+          "definition": "區域快取與原市域範圍區分；非全市缺失里數",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        }
+      ],
+      "producer": "data/code/unit62b_city_candidates.py",
+      "processing_notebook": "data/code/prepare_unit62b_city_candidates.ipynb",
+      "documentation": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/junction_node_village_allocations.csv",
+      "rows": 54728,
+      "columns": 5,
+      "keys": [
+        "node_id",
+        "village_id",
+        "boundary"
+      ],
+      "sha256": "69c66976a2fd2b9b2362764fe4a24ff21e1c21c09f87ed312bfde91576d0378d",
+      "role": "Isolated candidate / topology allocation / bounded QA; formal adoptionFalse",
+      "variables": [
+        {
+          "name": "node_id",
+          "definition": "原OSM Node ID；一個ID一筆，非物理路口ID",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "village_id",
+          "definition": "原固定10碼行政里CPTVID，唯一字串鍵",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "boundary",
+          "definition": "VB1唯一里內／VB2另含合法共界1/k；面積重疊不分配",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "weight",
+          "definition": "合法VB-S1／S2配對權重；同Node同boundary合計1",
+          "dtype": "float64",
+          "summary_role": "numeric",
+          "unit": "count/diagnostic; see definition",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "candidate_type",
+          "definition": "沿原INT-S1互斥普通／uncertain／ramp／roundabout類別",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        }
+      ],
+      "producer": "data/code/unit62b_city_candidates.py",
+      "processing_notebook": "data/code/prepare_unit62b_city_candidates.ipynb",
+      "documentation": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/intersection_pilot_human_review_v3.csv",
+      "rows": 24,
+      "columns": 15,
+      "keys": [
+        "original_qa_case_id"
+      ],
+      "sha256": "a9c7cb34b8385eaf3a770672db2a778bc6e167f51be72bd5ec085d4f9bfbc7f4",
+      "role": "Isolated candidate / topology allocation / bounded QA; formal adoptionFalse",
+      "variables": [
+        {
+          "name": "original_qa_case_id",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 original_qa_case_id；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_target",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 original_target；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_method_prediction",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 original_method_prediction；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_node_id",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 original_node_id；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "int64",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "original_evidence",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 original_evidence；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "student_review_completed",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 student_review_completed；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "student_decision",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 student_decision；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "student_accepted_classification",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 student_accepted_classification；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 8,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "review_scope",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 review_scope；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "independent_ground_truth_verified",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 independent_ground_truth_verified；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "remaining_issue",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 remaining_issue；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 11,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "supplemental_evidence",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 supplemental_evidence；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "supplemental_review_status",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 supplemental_review_status；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "supplemental_student_approval",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 supplemental_student_approval；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "bool",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        },
+        {
+          "name": "final_gate_status",
+          "definition": "原始來源或有限QA／方法／品質中繼欄 final_gate_status；保持原字串／JSON／旗標，不作新增正式環境構念",
+          "dtype": "str",
+          "summary_role": "categorical",
+          "unit": "ID/category",
+          "missing_count": 0,
+          "NA_policy": "Undefined ratios with denominator0 remainNA; qualified node count0 remains0; ordinary non-U uncertainty_reason NA is not-applicable. QA metadataNA not promoted to false evidence.",
+          "source": "Pinned original topology, accepted length table, original fixed polygons and actual explicit QA acceptance"
+        }
+      ],
+      "producer": "data/code/unit62b_city_candidates.py",
+      "processing_notebook": "data/code/prepare_unit62b_city_candidates.ipynb",
+      "documentation": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb"
+    }
+  ],
+  "formal_registry_modified": false,
+  "original_formal_data_modified": false,
+  "physical_ground_truth": false
+}

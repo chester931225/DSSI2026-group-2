@@ -1,0 +1,6 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+F-rear_end_ratio-S3-E-GEOS1,6.5,conditional sensitivity,rear_end_ratio,population_density,10000.0,,456,-1.329535351352279,-1.454023700663255,-1.2713067330697059,pp per increment,,,-0.12188388133670387,2,25,,,,,False
+F-rear_end_ratio-S3-E-GEOS1,6.5,conditional sensitivity,rear_end_ratio,elderly_ratio,0.1,,456,-0.08356267616020249,-0.09138689806495344,-0.08332877660307916,pp per increment,,,-0.007660528390560178,207,401,,,,,False
+F-rear_end_ratio-S3-E-GEOS1,6.5,conditional sensitivity,rear_end_ratio,children_ratio,0.05,,456,0.6379138920036557,0.6976436670241574,0.6516714153378044,pp per increment,,,0.05848014574183908,10,174,,,,,False
+F-rear_end_ratio-S3-E-GEOS1,6.5,conditional sensitivity,rear_end_ratio,osm_road_density,5.0,,456,0.671366459894994,0.7342284983432942,0.6866111182044992,pp per increment,,,0.06154687789839951,6,49,,,,,False
+F-rear_end_ratio-S3-E-GEOS1,6.5,conditional sensitivity,rear_end_ratio,osm_major_road_ratio,0.1,,456,0.7601156954772151,0.8312875888150485,0.7796788888195656,pp per increment,,,0.06968287916186684,7,43,,,,,False

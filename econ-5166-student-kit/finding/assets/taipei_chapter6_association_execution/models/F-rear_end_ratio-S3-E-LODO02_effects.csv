@@ -1,0 +1,6 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+F-rear_end_ratio-S3-E-LODO02,6.5,sensitivity,rear_end_ratio,population_density,10000.0,,415,-1.2059516010396607,-1.311527194305463,-1.158213016240213,pp per increment,,,-0.11007274172138143,2,23,,,,,False
+F-rear_end_ratio-S3-E-LODO02,6.5,sensitivity,rear_end_ratio,elderly_ratio,0.1,,415,-0.9999313035696997,-1.0874707541649031,-0.9670186778262304,pp per increment,,,-0.09126832289294505,178,361,,,,,False
+F-rear_end_ratio-S3-E-LODO02,6.5,sensitivity,rear_end_ratio,children_ratio,0.05,,415,0.3656274309699143,0.39763645430519684,0.37010711957430176,pp per increment,,,0.0333724949995568,10,166,,,,,False
+F-rear_end_ratio-S3-E-LODO02,6.5,sensitivity,rear_end_ratio,osm_road_density,5.0,,415,0.5401035579594691,0.5873871749034514,0.5499001784185303,pp per increment,,,0.04929773250171805,6,43,,,,,False
+F-rear_end_ratio-S3-E-LODO02,6.5,sensitivity,rear_end_ratio,osm_major_road_ratio,0.1,,415,0.7005427315751772,0.7618720705223897,0.7170569799025832,pp per increment,,,0.06394175279587323,7,39,,,,,False

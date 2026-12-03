@@ -1,0 +1,739 @@
+{
+  "checks": [
+    {
+      "check": "All protected previous artifacts, input pins and original environment unchanged",
+      "passed": true
+    },
+    {
+      "check": "Original109 manifest entries preserved",
+      "passed": true
+    },
+    {
+      "check": "Exactly24 QA cases, unique",
+      "passed": true
+    },
+    {
+      "check": "Exactly16 accepted original IDs",
+      "passed": true
+    },
+    {
+      "check": "Exactly8 pending supplemental IDs",
+      "passed": true
+    },
+    {
+      "check": "OLD-02 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "OLD-05 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "OLD-06 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "OLD-07 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "OLD-09 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "OLD-11 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "OLD-12 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-01 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-02 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-03 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-04 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-05 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-06 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-07 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-08 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "NEW-10 exact accepted class",
+      "passed": true
+    },
+    {
+      "check": "New8 decisions all unapproved",
+      "passed": true
+    },
+    {
+      "check": "No independent physical ground truth claimed",
+      "passed": true
+    },
+    {
+      "check": "Original456 polygon skeleton retained",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way317472416 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way317472416 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way685311164 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way685311164 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way713760122 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way713760122 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way713760123 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 Way713760123 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 independent center distance",
+      "passed": true
+    },
+    {
+      "check": "OLD-01 original center not target Node",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 Way33679832 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 Way33679832 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 Way244450453 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 Way244450453 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 independent center distance",
+      "passed": true
+    },
+    {
+      "check": "OLD-08 original center not target Node",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 Way33679741 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 Way33679741 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 Way447867802 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 Way447867802 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 independent center distance",
+      "passed": true
+    },
+    {
+      "check": "OLD-10 original center not target Node",
+      "passed": true
+    },
+    {
+      "check": "OLD-03 Way135864348 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-03 Way135864348 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-03 Way379092835 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-03 Way379092835 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-03 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "OLD-03 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "OLD-04 Way311029365 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-04 Way311029365 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-04 Way376640782 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "OLD-04 Way376640782 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-04 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "OLD-04 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "NEW-09 Way182648282 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "NEW-09 Way182648282 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "NEW-09 Way435092157 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "NEW-09 Way435092157 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "NEW-09 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "NEW-09 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "NEW-12 Way262840768 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "NEW-12 Way262840768 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "NEW-12 Way555061665 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "NEW-12 Way555061665 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "NEW-12 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "NEW-12 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 Way242860957 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 Way242860957 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 Way574795528 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 Way574795528 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 Way627244728 original ref incidence",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 Way627244728 exact original full tags",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 distinct physical branches from original refs",
+      "passed": true
+    },
+    {
+      "check": "NEW-11 original coordinate transform",
+      "passed": true
+    },
+    {
+      "check": "NEW11 strict unique interior6300800036",
+      "passed": true
+    },
+    {
+      "check": "NEW11 independent nearest-boundary distance",
+      "passed": true
+    },
+    {
+      "check": "NEW11 both exact weights1",
+      "passed": true
+    },
+    {
+      "check": "NEW11 no area overlap",
+      "passed": true
+    },
+    {
+      "check": "Original graph IDs unique",
+      "passed": true
+    },
+    {
+      "check": "NEW09 independent exact coordinate frequency duplicates0",
+      "passed": true
+    },
+    {
+      "check": "OLD03 no observed shared-boundary ordinary candidate",
+      "passed": true
+    },
+    {
+      "check": "OLD04 no observed positive-area overlap candidate",
+      "passed": true
+    },
+    {
+      "check": "NEW12 no original eligible regional area tags",
+      "passed": true
+    },
+    {
+      "check": "OLD-03 fallback never promoted",
+      "passed": true
+    },
+    {
+      "check": "OLD-04 fallback never promoted",
+      "passed": true
+    },
+    {
+      "check": "NEW-09 fallback never promoted",
+      "passed": true
+    },
+    {
+      "check": "NEW-12 fallback never promoted",
+      "passed": true
+    },
+    {
+      "check": "Graph candidate classification exclusivity preserved",
+      "passed": true
+    },
+    {
+      "check": "Ordinary J iff candidate_valid",
+      "passed": true
+    },
+    {
+      "check": "No same Node counted twice in saved junction cache",
+      "passed": true
+    },
+    {
+      "check": "New focused two fixtures passed; accepted24 not rerun",
+      "passed": true
+    },
+    {
+      "check": "Exactly four fixed specifications",
+      "passed": true
+    },
+    {
+      "check": "Original algorithm hash retained",
+      "passed": true
+    },
+    {
+      "check": "INT-S2 both Deferred",
+      "passed": true
+    },
+    {
+      "check": "VB-S2 includes exact boundary only, not positive-area overlap",
+      "passed": true
+    },
+    {
+      "check": "Undefined uncertainty share NA contract",
+      "passed": true
+    },
+    {
+      "check": "Fullcity conditional execution not performed",
+      "passed": true
+    },
+    {
+      "check": "No empty456 placeholders",
+      "passed": true
+    },
+    {
+      "check": "chapter6_model_budget retained",
+      "passed": true
+    },
+    {
+      "check": "official_research_progress retained",
+      "passed": true
+    },
+    {
+      "check": "new_accident_outcome_association_analysis retained",
+      "passed": true
+    },
+    {
+      "check": "real_accident_outcome_model_fits retained",
+      "passed": true
+    },
+    {
+      "check": "formal_new_feature_adoption_authorized retained",
+      "passed": true
+    },
+    {
+      "check": "unit63_execution_authorized retained",
+      "passed": true
+    },
+    {
+      "check": "All15 negative authorization cases rejected",
+      "passed": true
+    },
+    {
+      "check": "Same legitimate main/HEAD/cached ref baseline",
+      "passed": true
+    },
+    {
+      "check": "Index remains empty",
+      "passed": true
+    }
+  ],
+  "checks_passed": 117,
+  "protected_previous_files": 2452,
+  "old_manifest": {
+    "files_verified": 109,
+    "mismatches": [],
+    "manifest_sha256": "8143c5420f75d82aa0ec859b52a36f91cf756ae1435ad9feb88f04d4fa551fd3",
+    "original_checkpoint": "pilot_complete_pending_human_QA",
+    "PROJECT_authorized_exception": "Historical manifest PROJECT verified against unchanged starting bytes; current scoped update verified separately"
+  },
+  "requested40_domains": [
+    {
+      "number": 1,
+      "domain": "PBF SHA",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 2,
+      "domain": "SHP SHA",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 3,
+      "domain": "Association SHA",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 4,
+      "domain": "original roads/major unchanged",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 5,
+      "domain": "original24 pilot unchanged",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 6,
+      "domain": "original24 QA immutable",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 7,
+      "domain": "accepted16 correct",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 8,
+      "domain": "pending8 exact",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 9,
+      "domain": "center coordinates/distances",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 10,
+      "domain": "fallback vs real target",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 11,
+      "domain": "no fabricated pass",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 12,
+      "domain": "INTS2 Deferred",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 13,
+      "domain": "original classification unchanged",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 14,
+      "domain": "J/U mutually exclusive",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 15,
+      "domain": "unique Node IDs",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 16,
+      "domain": "ramp/roundabout separate",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 17,
+      "domain": "VB1 unique interior NEW11",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 18,
+      "domain": "VB2 boundary policy and original fixtures",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 19,
+      "domain": "NEW11 weights sum1",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 20,
+      "domain": "original456 skeleton retained",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 21,
+      "domain": "fullcity J+U arithmetic",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 22,
+      "domain": "fullcity uncertainty share",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 23,
+      "domain": "accepted compatible road length reference",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 24,
+      "domain": "fixed original area reference",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 25,
+      "domain": "fullcity J/A formula evaluation",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 26,
+      "domain": "fullcity J/L formula evaluation",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 27,
+      "domain": "NA/zero contract",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 28,
+      "domain": "fullcity definition sensitivity",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 29,
+      "domain": "fullcity boundary sensitivity",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 30,
+      "domain": "21 environmental pairs",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 31,
+      "domain": "Pearson/Spearman environmental calculations",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 32,
+      "domain": "EXT-I1-I4 design matrices",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 33,
+      "domain": "VIF/rank",
+      "status": "Not executed",
+      "qualification": "Task17 StatusB; no numerical verification claimed"
+    },
+    {
+      "number": 34,
+      "domain": "core protocol unchanged",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 35,
+      "domain": "budget171",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 36,
+      "domain": "progress74",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 37,
+      "domain": "new outcome associations0",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 38,
+      "domain": "actual outcome fits0",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 39,
+      "domain": "formal new variables0",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    },
+    {
+      "number": 40,
+      "domain": "Git writes0",
+      "status": "Pass",
+      "qualification": "Within local cache QA / immutable source / contract scope; not physical truth"
+    }
+  ],
+  "conditional_numeric_domains_not_executed": [
+    21,
+    22,
+    25,
+    26,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33
+  ],
+  "independent_methods": "Separate immutable ref loop, np.linalg.norm, inverse polygon predicates, frequency Counter, saved source fingerprints; never calls supplemental QA producer",
+  "accepted_phase1_not_recomputed": true,
+  "original24_synthetic_not_rerun": true,
+  "raw_PBF_reparse_calls": 0
+}

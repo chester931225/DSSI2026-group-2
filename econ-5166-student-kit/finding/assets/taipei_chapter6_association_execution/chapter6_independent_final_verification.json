@@ -1,0 +1,1994 @@
+{
+  "checks": 397,
+  "failures": [],
+  "records": [
+    {
+      "check": "exact171_core_IDs_once",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-morning_peak_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-evening_peak_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-late_night_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-weekend_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-side_collision_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-C4-S3-E",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S1-1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S1-2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S1-3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S1-4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S1-5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S1-6",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S2-intersection_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S2-rear_end_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S2-pedestrian_collision_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S2-T5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_W-intersection_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_W-rear_end_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_W-pedestrian_collision_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_W-T5",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_W-C4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_OLS-intersection_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_OLS-rear_end_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_OLS-pedestrian_collision_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S4-intersection_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S4-pedestrian_collision_ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S4-rear",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_S4-rear-matched-baseline",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-validN-S3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_OLS-injury-ratio",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-noarea-observed_accident_count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-noarea-injuries_observed_sum",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_R3-observed_accident_count",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_R3-injuries_observed_sum",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-Y2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-Y2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-LODO12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-Y2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-Y2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-LODO12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-Y2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-Y2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-LODO12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-Y2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-Y2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-LODO12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-Y2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-Y2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-LODO12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-Y2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-Y2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-LODO12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-Y2024",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-Y2025",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO01",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO02",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO03",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO04",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO05",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO06",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO07",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO08",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO09",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO11",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-LODO12",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-N10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-N20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-N10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-N20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-N10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-N20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-N10",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_M-T5-S3-E-N20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-GEOS1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-GEOS2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-intersection_ratio-S3-E-GEOS3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-GEOS1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-GEOS2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-rear_end_ratio-S3-E-GEOS3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-GEOS1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-GEOS2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_F-pedestrian_collision_ratio-S3-E-GEOS3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-GEOS1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-GEOS2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-GEOS3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-GEOS1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-GEOS2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-GEOS3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-GEOS1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-GEOS2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-GEOS3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-freeA-S3-R20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-J-freeA-S3-R20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_spec_P-N-areaTime-S3-R20",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "three_topology_IDs_once",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "real174_under175",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "original8_synthetic_rows_immutable",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "additional_synthetic8_explicit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "no_optimizer_retries_unique_attempt_IDs",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unit63_full_gate_precedes_first64_fit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unit64_full_gate_precedes_first65_fit",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "count_payloads_bitwise_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "63_fixed_covariance_positions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": 1.04638520070921e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": 8.021361352916756e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": 1.3711254354120683e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": 5.717648576819556e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": 1.3766765505351941e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": 1.1796119636642288e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": 3.3584246494910985e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": 3.469446951953614e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-intersection_ratio-S3-E__district_cluster",
+      "pass": true,
+      "detail": 1.6653345369377348e-16
+    },
+    {
+      "check": "covariance_source_SHA_F-intersection_ratio-S3-E__district_cluster",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": 5.995204332975845e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": 2.8033131371785203e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": 1.2850831510036187e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": 1.662558979376172e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": 1.8596235662471372e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": 9.992007221626409e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": 8.659739592076221e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": 8.992806499463768e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-rear_end_ratio-S3-E__district_cluster",
+      "pass": true,
+      "detail": 4.440892098500626e-16
+    },
+    {
+      "check": "covariance_source_SHA_F-rear_end_ratio-S3-E__district_cluster",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": 2.9559688030644793e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": 4.757305660518796e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": 2.3203661214665772e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": 4.073130721593543e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": 5.523359547510154e-15
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": 1.457167719820518e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": 2.1926904736346842e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": 2.2787327580431338e-14
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_F-pedestrian_collision_ratio-S3-E__district_cluster",
+      "pass": true,
+      "detail": 3.3306690738754696e-16
+    },
+    {
+      "check": "covariance_source_SHA_F-pedestrian_collision_ratio-S3-E__district_cluster",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__wendland500",
+      "pass": true,
+      "detail": 1.7430501486614958e-14
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__wendland1000",
+      "pass": true,
+      "detail": 1.6153745008296028e-14
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__wendland2000",
+      "pass": true,
+      "detail": 2.4591439995447217e-14
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__bartlett500",
+      "pass": true,
+      "detail": 1.1407541578023483e-14
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__bartlett1000",
+      "pass": true,
+      "detail": 3.186340080674199e-14
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__bartlett2000",
+      "pass": true,
+      "detail": 3.918393387536412e-14
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__HC0",
+      "pass": true,
+      "detail": 7.438494264988549e-15
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__HC1",
+      "pass": true,
+      "detail": 8.743006318923108e-15
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "covariance_formula_M-T5-S3-E__district_cluster",
+      "pass": true,
+      "detail": 7.91033905045424e-16
+    },
+    {
+      "check": "covariance_source_SHA_M-T5-S3-E__district_cluster",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-freeA-S3__district_cluster",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-J-freeA-S3__district_cluster",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "blocked_parent_no_inference_P-N-areaTime-S3__district_cluster",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-intersection_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-rear_end_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_F-pedestrian_collision_ratio-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__wendland500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__wendland1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__wendland2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__bartlett500",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__bartlett1000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__bartlett2000",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__HC0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Delta_cross_blocks_M-T5-S3-E__HC1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "44_Moran_positions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-intersection_ratio-S3-EQueenNone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-intersection_ratio-S3-EQueen-likeNone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-intersection_ratio-S3-EKNN4None",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-intersection_ratio-S3-EKNN8None",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-rear_end_ratio-S3-EQueenNone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-rear_end_ratio-S3-EQueen-likeNone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-rear_end_ratio-S3-EKNN4None",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-rear_end_ratio-S3-EKNN8None",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-pedestrian_collision_ratio-S3-EQueenNone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-pedestrian_collision_ratio-S3-EQueen-likeNone",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-pedestrian_collision_ratio-S3-EKNN4None",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_F-pedestrian_collision_ratio-S3-EKNN8None",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen-like0",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen-like1",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen-like2",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen-like3",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EQueen-like4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN40",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN41",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN42",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN43",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN44",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN80",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN81",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN82",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN83",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_neighbor_loop_M-T5-S3-EKNN84",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-freeA-S3Queen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-freeA-S3Queen-like",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-freeA-S3KNN4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-freeA-S3KNN8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-J-freeA-S3Queen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-J-freeA-S3Queen-like",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-J-freeA-S3KNN4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-J-freeA-S3KNN8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-areaTime-S3Queen",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-areaTime-S3Queen-like",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-areaTime-S3KNN4",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Moran_failed_parent_NA_P-N-areaTime-S3KNN8",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all11_original_hypotheses",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "T5_global4_restrictions",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "formal_inference_NA_not_HC_substitution",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Holm_internal11_ones_not_empirical_p",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unit63_independent_validation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unit64_independent_validation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "unit65_independent_validation",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "all2546_prior_outputs_unchanged",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_correlation_exploratory_association\\chapter6_association_protocol_approved_v1_0.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_data/processed/association/taipei_association_pooled.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_data/processed/association/taipei_association_annual.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/assets/taipei_association_research_design_method_validation/chapter6_association_protocol_proposed_v1_0.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/assets/taipei_association_research_design_method_validation/delivery_manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_data/code/validate_taipei_association_ready.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/association_methods/__init__.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/association_methods/association_marginal_effects.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/association_methods/association_multiple_testing.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/association_methods/count_association_methods.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/association_methods/fractional_response_methods.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/association_methods/multivariate_fractional_methods.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/association_methods/spatial_score_covariance.py",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\association_estimand_registry.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\association_outcome_registry.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\association_explanatory_registry.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\association_sample_contract.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\association_hypothesis_registry.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\exploratory_association_protocol.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\association_model_specification_registry.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\spatial_hac_method_protocol.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\statistical_inference_protocol.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\multiple_testing_protocol.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\common_denominator_model_protocol.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\association_robustness_protocol.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\model_failure_policy.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding\\assets\\taipei_association_research_design_method_validation\\chapter6_model_budget.csv",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/assets/taipei_correlation_exploratory_association/delivery_manifest.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "fixed_pin_finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/delivery_manifest_city.json",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Git_HEAD_unchanged",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "Git_stage_empty",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "check": "18_scope_refusals",
+      "pass": true,
+      "detail": null
+    }
+  ],
+  "saved_model_numerical_checks": 7885,
+  "no_fit_or_production_numerical_helper_call": true,
+  "protected_files": 2546
+}

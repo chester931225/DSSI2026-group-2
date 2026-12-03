@@ -1,0 +1,154 @@
+[
+  {
+    "model_id": "HD-F17",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:36.375539+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "fractional",
+      "n": 456,
+      "q": 17,
+      "categories": 2,
+      "reference": 0,
+      "weighted": false
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:36.449471+00:00"
+  },
+  {
+    "model_id": "HD-F18",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:36.464185+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "fractional",
+      "n": 456,
+      "q": 18,
+      "categories": 2,
+      "reference": 0,
+      "weighted": false
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:36.531519+00:00"
+  },
+  {
+    "model_id": "HD-T5-E",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:36.555962+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "composition",
+      "n": 456,
+      "q": 17,
+      "categories": 5,
+      "reference": 1,
+      "weighted": false
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:40.911664+00:00"
+  },
+  {
+    "model_id": "HD-T5-W",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:40.926222+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "composition",
+      "n": 456,
+      "q": 17,
+      "categories": 5,
+      "reference": 1,
+      "weighted": true
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:47.754914+00:00"
+  },
+  {
+    "model_id": "HD-C4-E",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:47.770325+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "composition",
+      "n": 456,
+      "q": 17,
+      "categories": 4,
+      "reference": 3,
+      "weighted": false
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:50.049673+00:00"
+  },
+  {
+    "model_id": "HD-C4-W",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:50.065988+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "composition",
+      "n": 456,
+      "q": 17,
+      "categories": 4,
+      "reference": 3,
+      "weighted": true
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:52.498812+00:00"
+  },
+  {
+    "model_id": "HD-PPML-freeA18",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:52.510393+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "poisson",
+      "n": 456,
+      "q": 18,
+      "categories": 1,
+      "reference": 0,
+      "weighted": false
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:52.570674+00:00"
+  },
+  {
+    "model_id": "HD-PPML-offset17",
+    "budget": "synthetic",
+    "started_UTC": "2026-12-02T17:43:52.586773+00:00",
+    "status": "failed_exception",
+    "specification": {
+      "kind": "poisson",
+      "n": 456,
+      "q": 17,
+      "categories": 1,
+      "reference": 0,
+      "weighted": false
+    },
+    "sample_sha256": "5b53ec3acb52e7db60eb53ae291db001d5f881d173798497ced01bd021356070",
+    "optimizer": "BFGS (OLS analytic solve counted as model estimate)",
+    "initialization": "single all-zero vector; no restart",
+    "error": "ValueError('too many values to unpack (expected 2)')",
+    "finished_UTC": "2026-12-02T17:43:52.643394+00:00"
+  }
+]

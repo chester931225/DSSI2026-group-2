@@ -1,0 +1,433 @@
+{
+  "version": "full-city-post-actual-QA-acceptance-1",
+  "source_previous_manifest_sha256": "7f70797cf56cd365adff5dec04b624e3944cf4d8ad664f3cfd03a9045ec9742a",
+  "source_phase1_manifest_sha256": "8143c5420f75d82aa0ec859b52a36f91cf756ae1435ad9feb88f04d4fa551fd3",
+  "status": "GateA completed; final student adoption pending",
+  "files": [
+    {
+      "path": "data/code/prepare_unit62b_city_candidates.ipynb",
+      "bytes": 107497,
+      "sha256": "a67ad38c85b0962ad8eb3ac847d82c1699498815376a957d6f134848106913ce"
+    },
+    {
+      "path": "data/code/unit62b_city_candidates.py",
+      "bytes": 9309,
+      "sha256": "cf2a782a18230b72ff4a5bae1e590e605203341c46ffcac73d8bf38c787f857f"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_schema.json",
+      "bytes": 86604,
+      "sha256": "fe90ace43b26f7314b2552984c9dc9f3cc00dceb609b2cb8dd446ae73f36bcf1"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_documentation.ipynb",
+      "bytes": 282518,
+      "sha256": "7e86dae7e444d43f9263261d5bc0e7684f2b2bcbeedbc8405eb6ff6768d3e7b2"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_features.csv",
+      "bytes": 368958,
+      "sha256": "f8caba98f7fa11aac4b4ec921e2ac5cac4237238b5a9dbedd3021aebc9e36b4b"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_taipei_village_junction_specifications.csv",
+      "bytes": 305431,
+      "sha256": "ef49221af88f09693ba33a9ce53fd53781170fd8d10ceb48a316f8b79a72ec4f"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/candidate_topological_junction_nodes.csv",
+      "bytes": 10458497,
+      "sha256": "86dd9992f6458c040b8ad63afcbb5ac3ebc6f6523b0578acdc9ad68d10705a81"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/intersection_pilot_human_review_v3.csv",
+      "bytes": 11523,
+      "sha256": "a9c7cb34b8385eaf3a770672db2a778bc6e167f51be72bd5ec085d4f9bfbc7f4"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/junction_node_village_allocations.csv",
+      "bytes": 3227783,
+      "sha256": "69c66976a2fd2b9b2362764fe4a24ff21e1c21c09f87ed312bfde91576d0378d"
+    },
+    {
+      "path": "data/processed/unit62b_intersection_candidates/regional_node_assignment_ledger.csv",
+      "bytes": 8013672,
+      "sha256": "80260da6dd12770ed406f81f4f3f31c911102c6b5c4a117737a15c2acdf6706b"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/01-map-J.png",
+      "bytes": 312726,
+      "sha256": "d20ecd011308f6191d7646586ebbe7d32b18590d98d018fbae52e0bea1a6785e"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/02-map-density.png",
+      "bytes": 314656,
+      "sha256": "4dcf783d965ebcd1a1b73495ffa61cfabb34c6fa6c3b63563110bdd628571221"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/03-map-perkm.png",
+      "bytes": 317163,
+      "sha256": "3c241c00f755a9f0a411b98fcc139d2603cb314ffcb187e379ecfeed086fdf2a"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/04-map-U.png",
+      "bytes": 310313,
+      "sha256": "9d454d010b95f6427fdd80b94ae7764ff251bc39b5329944902250bf781635f4"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/05-map-U-share.png",
+      "bytes": 314300,
+      "sha256": "b0450c64ca6f98ccac155a208007444aec8364a91fa64c9f4d9720d521726e45"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/06-map-definition.png",
+      "bytes": 317440,
+      "sha256": "9421fd24817d6631ca328d1c16fbbef600ac77b3be814f9ac515fabdd20e6e55"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/07-map-boundary.png",
+      "bytes": 275659,
+      "sha256": "2fd830f61192ad39a0431943ccdc1e3002aab1560ad72dc5c5557ae835d27384"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/08-uncertainty-distributions.png",
+      "bytes": 98149,
+      "sha256": "fb265d941b091e783768610403fe49ae4ce406270754dd6ad782f6f76bd941c5"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/09-uncertainty-top10-reasons.png",
+      "bytes": 192990,
+      "sha256": "11fd77b87ddc6e3081edc2425c18dfc77863cc438a0b6daea373c46042ddc4bc"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/10-J-U-spatial.png",
+      "bytes": 759856,
+      "sha256": "03a64f547d3eeb201f26fc72667283e31ecf3346db82c4d523f8556db2ace205"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/11-definition-sensitivity.png",
+      "bytes": 257454,
+      "sha256": "f27959d8320f62ba7e6d9431deb65a92c5b84608ac75bd6c6a640eab424f0fae"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/12-environment21.png",
+      "bytes": 176285,
+      "sha256": "2af79b8e2be4a6de6cb07e95257c804e6c6bb428bd3438578350160c17857c92"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/13-design-diagnostics.png",
+      "bytes": 103757,
+      "sha256": "3591716bdc3a426b7d53743b1a058c13027eaeeee3abb0ab9ef3bd554b62460a"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/14-scale-network-comparison.png",
+      "bytes": 486931,
+      "sha256": "cc117a53963540c71b12d869fe61a9684a7d32d9d1131dbd9fe8f1de44504efe"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/candidate_construction_execution.json",
+      "bytes": 1539,
+      "sha256": "1b11d5595c4c8d295d3d14a9ccae871bcc169fd61fbf28781aafcd114c676d23"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/candidate_schema.json",
+      "bytes": 86604,
+      "sha256": "fe90ace43b26f7314b2552984c9dc9f3cc00dceb609b2cb8dd446ae73f36bcf1"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C09A.json",
+      "bytes": 3020,
+      "sha256": "5d0439ca54146ac5d51516f33eeb750a90319499b52e663d941de5a4eb3b3673"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C10A.json",
+      "bytes": 3096,
+      "sha256": "0227a05c0fa343c5a0c38d280d36f8900a54e6a7ec21ba7108f6c9d1d654db1b"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C11A.json",
+      "bytes": 3028,
+      "sha256": "aaae532cc39245f1778a4c6168af939d70340489196137d95c977389090417cf"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C12A.json",
+      "bytes": 2935,
+      "sha256": "f41aa19e986bfb76970633af28bcc960ecf3bc87e8e891a8d2e7ebf8aa9ba3aa"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C13A.json",
+      "bytes": 3165,
+      "sha256": "7daa0033d366bcdd4a28eb62e781d5f3e5c65ed9af29b3c1e79cc06940b36183"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C14A.json",
+      "bytes": 3056,
+      "sha256": "3e895eb099a9564dd49ddfb47b16992311ba47d31cea0e56883e76d71a2e44d2"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C15A.json",
+      "bytes": 3070,
+      "sha256": "1d97ae94197ddcb28e699b7743fce23bdd2fd7327f787ef8104858ca3b1f6fb7"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/checkpoint_C16A.json",
+      "bytes": 15732,
+      "sha256": "880e43663a1f433ce95477f0b3a11f0c420b473b1f856636e5de0a677e5b334b"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/city_diagnostics_execution.json",
+      "bytes": 262,
+      "sha256": "345cb4cebb1e515709f0e52c18798587d530c48117656fc1c4d4dfd27f2b0f52"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/city_figure_registry.json",
+      "bytes": 4082,
+      "sha256": "29eafe77a377a422a14bbdbdedfacb6dbbd0565a9bd74271ea98d7c7bc37f941"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/git_final_state_city.json",
+      "bytes": 2136,
+      "sha256": "46dbfe1b229da0fb0c4d3bda8ce98a2336ab5a4a3d7655ca4e4f4306265bc407"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_boundary_sensitivity.csv",
+      "bytes": 530,
+      "sha256": "f32d99c68f5ac00065f6fb6f7cf287f27db2ae53e39f0db48537023beb8f2342"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_boundary_sensitivity_by_village.csv",
+      "bytes": 177845,
+      "sha256": "676fdf0e0bc571849a2adc09a598051027898a60d80a4a36ae8c0d4f83877c15"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_candidate_adoption_proposal.json",
+      "bytes": 2742,
+      "sha256": "48c41d8c413b6f841eaef471890a0c6dde96e33804da8c0c3acb7b909bd1f622"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_candidate_design_diagnostics.json",
+      "bytes": 76828,
+      "sha256": "f0a7952555cefbf17beeaa85225570459592fd564174e07ae61ea41246f44405"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_candidate_feature_registry.json",
+      "bytes": 1031,
+      "sha256": "188f0ab0d1c568c062e663e6998850daca923c5f1c7805ea0c40535aa5bbe1e5"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_candidate_vif.csv",
+      "bytes": 2746,
+      "sha256": "9a33fc3d3a49ee000d0043cb1c0fc31457f066dde92be3ddcfe7c41ed1524423"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_city_classification.csv",
+      "bytes": 527,
+      "sha256": "1206b4c412035d228840cf6549bfea01b016fcb5d44ceb19d43a183d74a337bb"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_definition_sensitivity.csv",
+      "bytes": 1283,
+      "sha256": "405e5e88b1dcba1256ec9f0d16a518e4652ae8477bb596a81861c4e189cfb12a"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_definition_sensitivity_by_village.csv",
+      "bytes": 239315,
+      "sha256": "0c11c8458f8a0946abd414cf76fffe5a51809a460d8a52e5c450f5cce13b3499"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_descriptive_statistics.csv",
+      "bytes": 4678,
+      "sha256": "bdc97c611e436ed785dcb8613f9823f9192da10441fd3db510f658a7e14c2508"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_district_summary.csv",
+      "bytes": 9390,
+      "sha256": "78a4791b1987e8cdad0e2724959a56a32f9b1871c5d8e470ec2ea688c660a49b"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_environmental_correlations.csv",
+      "bytes": 6450,
+      "sha256": "7972a53c022d168acb887862450c8f3666bc2bfc1a5f985d0550639e79c884ee"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_spatial_assignment_diagnostics.csv",
+      "bytes": 612,
+      "sha256": "ab783a0439992bd6c233b3059adb68515ef79e27e72a33eb732c588948514b3c"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_supplementary_model_proposal.json",
+      "bytes": 1586,
+      "sha256": "d298a9dba39127d58ddc7afa663577d74626b95aea3ac3dc40fcb6e6bf57eb51"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_uncertainty_concentration.json",
+      "bytes": 258,
+      "sha256": "3c85836213b0c80cf2d81acb8521be83b32cb6b4bca926109506583fb29277e5"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_uncertainty_diagnostics.csv",
+      "bytes": 53397,
+      "sha256": "a23401970acf7afbaf1e66b397f9e04d55a9cc611bfe53a978425234d92e2c50"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_uncertainty_reason_by_village.csv",
+      "bytes": 21389,
+      "sha256": "acc65096fdc2d1641b7428e2917a341480c3e4ca3320a412413ab04479f17bf1"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_uncertainty_reasons.csv",
+      "bytes": 166,
+      "sha256": "b21037107812ce2ac3b001dc62d86a01d3160dc0580a643bc04178b30366f84d"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_uncertainty_top10_count.csv",
+      "bytes": 1374,
+      "sha256": "2fc748153e9968c91226df25cc91d4e94f24c32805e285c972e76a7608e2f691"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_uncertainty_top10_share.csv",
+      "bytes": 1387,
+      "sha256": "3004232e02ea83ff86699a7adf50211980cbfed48661b788baf324b17bd5622e"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/junction_within_district_variation.csv",
+      "bytes": 29972,
+      "sha256": "ba5d69659f9125ab0a5dbc7efb07b5693c94a0d149d09bd101aed409a1ec2056"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/notebook_execution_city.json",
+      "bytes": 1814,
+      "sha256": "ccabf1152aeb28d93ab2f6d9603deb14724558e63081726e718e24c31e8670cf"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/notebook_input_bindings_city.json",
+      "bytes": 11131,
+      "sha256": "23dbb538cd94ae12aabe7097dd6979705ac81480cebce6841ae60f9562e04a0c"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/PROJECT_city_update_validation.json",
+      "bytes": 1945,
+      "sha256": "9f186680b50e38baf8d90851430f1b9994e5a1ae897f07db9cc08f51a3fcd294"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/protected_continuation_delivery.json",
+      "bytes": 17832,
+      "sha256": "9c5c8c6a398fea74379ae5a35e55251778068e47b061cef3f25c8e06e9d39f7e"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/road_denominator_compatibility_review.json",
+      "bytes": 385,
+      "sha256": "969908a0c6d5e190568684ed5e0d17d9404b3575c0586ad1db06a3784b5bdc92"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_city_acceptance_review.json",
+      "bytes": 10758,
+      "sha256": "ac5e94e91a09caa2d10b11d19cd27b3d8f26bbbf4825eb0c93613e5660d057bc"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_city_checkpoint.json",
+      "bytes": 15732,
+      "sha256": "880e43663a1f433ce95477f0b3a11f0c420b473b1f856636e5de0a677e5b334b"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_city_independent_verification.json",
+      "bytes": 22450,
+      "sha256": "7ee1f7bac4455d2ce5aac6c45c4a9f4720dcb78df23d3b3dffbb29eff81db3e9"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_city_negative_tests.json",
+      "bytes": 1380,
+      "sha256": "651000112f7ca546f217cebf9849c806df53e1ddd8ea6af514364db10b4ab1d6"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_final_student_decision_handoff.json",
+      "bytes": 1524,
+      "sha256": "375279fcff502bf76fe57aaf87c91f778466a03a7a470a97838f77e7e723680b"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_full_city_construction_gate_v3.json",
+      "bytes": 2784,
+      "sha256": "74cb542807848f7e771d3b4c9ca85c8a04c9f88b5b905ae179d061acf5230495"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/unit62b_supplemental_student_acceptance.json",
+      "bytes": 855,
+      "sha256": "bb225f7385203f1c4a265f7b065497950a89ee24264c0ef1c5555487cc22c779"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/visual_review_city.json",
+      "bytes": 3495,
+      "sha256": "c04d7174b3286758a4ff0121309c495c0505b3ded5331374070b2e4fd41bff5d"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/workspace_preflight_city.json",
+      "bytes": 30136,
+      "sha256": "abb992f31dca4afa9e9f7396413aec1c59e0f441d42d620c32e864df5f84ec16"
+    },
+    {
+      "path": "finding/assets/taipei_historical_osm_topology_intersection_construction/continuation/full_city/X_only_projection_ledger.json",
+      "bytes": 7480,
+      "sha256": "eb14bb581d3de8da7696c3e457c701966bc7839509f87e4c4b8e5b77576bccd9"
+    },
+    {
+      "path": "finding/finalize_unit62b_city.py",
+      "bytes": 29003,
+      "sha256": "03e18d70e064f5a8c79205357d81fb4599b484d6ec815d702fd3f40dc7d2a3db"
+    },
+    {
+      "path": "finding/run_unit62b_city_notebooks.py",
+      "bytes": 2420,
+      "sha256": "227741e269514bd81568acd61b05749f58317d3a52d53adffc6d6f06930c040a"
+    },
+    {
+      "path": "finding/taipei_historical_osm_topology_intersection_full_city.ipynb",
+      "bytes": 6243429,
+      "sha256": "3ea68482af00f19857d639624a2d03ef561da5e455b2dda8a1f63870925830f4"
+    },
+    {
+      "path": "finding/unit62b_city_assessment.py",
+      "bytes": 5559,
+      "sha256": "4b590f6ef2d283b5820f4354fdc4ab344d75fd84982c012c466710cec8003ac8"
+    },
+    {
+      "path": "finding/unit62b_city_control.py",
+      "bytes": 6726,
+      "sha256": "4243a5b22bb12c9ad5e2b65a2df8dff297b61e9a797e3d74f228c757b52d10c5"
+    },
+    {
+      "path": "finding/unit62b_city_delivery.py",
+      "bytes": 20589,
+      "sha256": "487290b3f45ed98fc926c77afbbdc45c315e5f15112523c5a6dad85e49e27f3f"
+    },
+    {
+      "path": "finding/unit62b_city_diagnostics.py",
+      "bytes": 13195,
+      "sha256": "99d1034ae12f9408233de77262751704b36f7cb9dcc9e93430224cc2d335710b"
+    },
+    {
+      "path": "finding/unit62b_city_plots.py",
+      "bytes": 8206,
+      "sha256": "34f6f41cc37c6af3be8f20ff446b9ee726f086c5aa96f84df14b6192fa71aaff"
+    },
+    {
+      "path": "finding/verify_unit62b_city.py",
+      "bytes": 12709,
+      "sha256": "316fcc4717d96201355ccdd32177fdea17e828545203f314ca99407bf1021953"
+    },
+    {
+      "path": "PROJECT.md",
+      "bytes": 416680,
+      "sha256": "f456a961d65ff74f5e44f1afbc9d2d98f14a92d5c0b1430ad0542344b40dbe03"
+    }
+  ],
+  "exclusions": [
+    "Self",
+    "Two narrative reports",
+    "Post-seal verification JSON",
+    "Raw PBF and original caches protected inputs; not new outputs"
+  ],
+  "formal_feature_adoption": false,
+  "accident_outcome_fits": 0,
+  "original_budget": 171,
+  "official_progress": 0.74
+}

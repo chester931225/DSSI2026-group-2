@@ -1,0 +1,40 @@
+{
+  "unit": "6.3",
+  "continue_authorized": true,
+  "status": "Green",
+  "failed_or_blocked_models": [],
+  "systemic_exception_models": [],
+  "student_result_acceptance": false,
+  "technical_completion_not_human_acceptance": true,
+  "at_UTC": "2026-12-03T01:22:21.742888+00:00",
+  "budget": {
+    "attempts": {
+      "core": 32,
+      "topology": 3,
+      "synthetic": 16
+    },
+    "caps": {
+      "core": 171,
+      "topology": 4,
+      "synthetic": 16
+    },
+    "remaining": {
+      "core": 139,
+      "topology": 1,
+      "synthetic": 0
+    }
+  },
+  "notebook_execution": {
+    "path": "finding/taipei_accident_composition_conditional_association.ipynb",
+    "clean_kernel": true,
+    "code_cells": 21,
+    "PNG": 13,
+    "errors": 0,
+    "seconds": 7.694692499935627,
+    "sha256": "277d991ed07bc4d7188c4d25d946d0d5703819deb72f8041a1dcdf3639adb179",
+    "review_fit_calls": 0,
+    "packages_environment_ACL_security_changed": false
+  },
+  "next_unit": "6.4",
+  "no_original_protocol_revision": true
+}

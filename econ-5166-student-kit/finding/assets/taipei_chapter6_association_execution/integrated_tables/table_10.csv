@@ -1,0 +1,12 @@
+contrast_id,hypothesis,model_id,X,df,numerical_covariance_valid,substantive_inference_qualified,Wald,raw_p,Holm_adjusted_p,family_size
+PC01,H6-1,F-rear_end_ratio-S3-E,osm_major_road_ratio,1,True,False,,,,11
+PC02,H6-1,F-intersection_ratio-S3-E,osm_major_road_ratio,1,True,False,,,,11
+PC03,H6-2,F-intersection_ratio-S3-E,osm_road_density,1,True,False,,,,11
+PC04,H6-3,F-pedestrian_collision_ratio-S3-E,population_density,1,True,False,,,,11
+PC05,H6-4,M-T5-S3-E,elderly_ratio,4,True,False,,,,11
+PC06,H6-4,M-T5-S3-E,children_ratio,4,True,False,,,,11
+PC07,H6-5,P-N-freeA-S3,osm_road_density,1,False,False,,,,11
+PC08,H6-5,P-N-freeA-S3,osm_major_road_ratio,1,False,False,,,,11
+PC09,H6-5,P-J-freeA-S3,osm_road_density,1,False,False,,,,11
+PC10,H6-5,P-J-freeA-S3,osm_major_road_ratio,1,False,False,,,,11
+PC11,H6-6,P-N-areaTime-S3,population_density,1,False,False,,,,11

@@ -1,0 +1,27 @@
+{
+  "status": "Design-only conditional proposal, not approved, not executed",
+  "question": "道路密度與路口附近事故比例的條件關聯，在納入道路拓樸交會資訊後是否改變？",
+  "origin": "Exploratory extension after Unit6.2 results; not a new preregisteredH6",
+  "designs": [
+    "EXT-I1: REG-S3 + J/A",
+    "EXT-I2: REG-S3 + J/L",
+    "EXT-I3: replace road density with J/A",
+    "EXT-I4: REG-S3 + J; separately audit free logA"
+  ],
+  "matched_sample_required": true,
+  "actual_recommended_models": null,
+  "extra_model_budget_authorized": 0,
+  "provisional_bounded_future_budget": {
+    "common_sample_original_reference": 1,
+    "three_prespecified_supplementary_mean_models": 3,
+    "optional_definition_sensitivity": 1,
+    "maximum_new_fits_proposed": 5,
+    "conditional": "Only after fullcity evidence supports selection and separate student approval; not required, not added to171; EXT-I4 remains design audit rather than automatic extra model"
+  },
+  "original_model_budget": 171,
+  "limitations": [
+    "No causal mediation or risk mechanism claim",
+    "No actual recommendation before environmental and X-only diagnostics",
+    "No models in current continuation"
+  ]
+}

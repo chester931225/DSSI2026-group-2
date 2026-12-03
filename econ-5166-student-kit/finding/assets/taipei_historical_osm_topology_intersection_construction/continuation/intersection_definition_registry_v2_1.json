@@ -1,0 +1,98 @@
+{
+  "version": "2.1",
+  "object_name_zh": "OSM 道路拓樸交會節點",
+  "object_name_en": "OSM Road Network Topological Junction Nodes",
+  "parent_version": "2.0",
+  "parent_sha256": "145068b733824ebe16fb4d8870f8014e8d914e83c42350d010b86e8c17b4e81f",
+  "classification_algorithm_sha256": "0dcb8002913b73fce1b6cf71578087fa9cb6ee15d1cde2174c80aae53f92e40d",
+  "original_classification_rules_preserved": {
+    "version": "2.0",
+    "physical_branch": "Unique unordered neighboring original node-ID pair; not directed degree; exact same pair multiple ways collapsed, distinct chains retained",
+    "ordinary_candidate": ">=3 unique physical branches, no ramp/roundabout or grade/access/area/duplicate-geometry/revisit uncertainty",
+    "grade": "Shared original node preserves connectivity. Conflicting signatures uncertain, bridge/tunnel endpoints remain connected and separately flagged, not blanket deleted",
+    "roundabout": "junction=roundabout/circular node entries excluded from ordinary totals; connected tagged ring groups separate, not each entry a physical roundabout",
+    "ramp": "Any incident motorway or *_link classified broad network ramp junction, not ordinary intersection",
+    "S2": "Blocked on real data pending same-entity evidence and student QA; distance10/20 alone never merges",
+    "physical_ground_truth": false,
+    "formal_feature_adoption": false,
+    "branch_duplicate_limit": "Distinct coincident node IDs flagged; near-parallel branches not merged by angle",
+    "synthetic_frozen_before_pilot": true
+  },
+  "classifications": {
+    "J": "ordinary_topological_junction",
+    "U": "uncertain",
+    "R": "ramp_network_junction",
+    "Q": "roundabout_entry_node"
+  },
+  "unique_unit": "One original OSM Node ID; distinct connected undirected neighbor IDs; multiple Ways never multiply one Node",
+  "candidate_fields": [
+    {
+      "original_field": "INT_S1_ordinary_count",
+      "candidate_field": "osm_junction_node_count_candidate",
+      "definition": "J",
+      "unit": "nodes",
+      "formal_feature_adoption": false
+    },
+    {
+      "original_field": "INT_S1_density",
+      "candidate_field": "osm_junction_node_density_candidate",
+      "definition": "J/A",
+      "unit": "nodes/km2",
+      "formal_feature_adoption": false
+    },
+    {
+      "original_field": "INT_S1_per_inclusive_road_km",
+      "candidate_field": "osm_junction_nodes_per_road_km_candidate",
+      "definition": "J/L",
+      "unit": "nodes/km",
+      "formal_feature_adoption": false
+    },
+    {
+      "original_field": "uncertain_count",
+      "candidate_field": "osm_uncertain_junction_node_count_candidate",
+      "definition": "U",
+      "unit": "nodes",
+      "formal_feature_adoption": false
+    },
+    {
+      "original_field": null,
+      "candidate_field": "osm_uncertain_junction_node_share_candidate",
+      "definition": "U/(J+U)",
+      "unit": "fraction",
+      "formal_feature_adoption": false
+    },
+    {
+      "original_field": "ramp_junction_node_count",
+      "candidate_field": "osm_ramp_junction_node_count_candidate",
+      "definition": "R",
+      "unit": "nodes",
+      "formal_feature_adoption": false
+    },
+    {
+      "original_field": "roundabout_entry_node_count",
+      "candidate_field": "osm_roundabout_entry_node_count_candidate",
+      "definition": "Q",
+      "unit": "nodes",
+      "formal_feature_adoption": false
+    }
+  ],
+  "area": "A: unchanged original EPSG3826 polygon area /1e6, km2; no repair or AREA replacement",
+  "length": "L: compatible original15 eligible complete PBF Way line union inclusive length, pbf_inclusive_m/1000, from accepted road_length_compatibility.csv; original effective length separate",
+  "length_and_density_identity": "J/A=(J/L)*(L/A); do not combine log(J/A),log(J/L),log(L/A) in one model",
+  "specifications": [
+    "INT-S1-J-VB1",
+    "INT-S1-J-VB2",
+    "INT-S1-JU-VB1",
+    "INT-S1-JU-VB2"
+  ],
+  "VB_S1": "Exactly one strict interior AND one cover; common boundary, positive area overlap, holes, outside, nonunique remain unassigned. No nearest village.",
+  "VB_S2": "Same legal interior assignment plus exact shared boundary with k covers and no strict interiors: weight1/k, sum1; positive area overlap/hole/city boundary not forced into this rule.",
+  "expanded_definition": "J+U excludes R/Q; not all U ordinary, not strict physical-junction lower/upper bounds",
+  "uncertainty_share": "U/(J+U); NA if J+U=0; not an error rate",
+  "zero_NA": "Observed zero count remains0 only after qualified construction; undefined ratios or absent data NA, never0; relative JU−J / J NA whenJ0",
+  "int_s2": "D10/D20 Deferred, historical Blocked retained",
+  "area_tag_scope": "Original area=yes policy retained. No real cached area=yes or area:highway cases; new area=yes fixture passed. area:highway-only representation not independently validated; do not extend classification silently. Review unresolved applicability before authorizing beyond fixed snapshot.",
+  "physical_ground_truth": false,
+  "formal_feature_adoption": false,
+  "fullcity_execution_authorized_now": false
+}

@@ -1,0 +1,7 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+EXT-I2-intersection,6.3,separate topology supplement,intersection_ratio,population_density,10000.0,,456,0.696755124427409,0.7043203464132154,0.6944741325545133,pp per increment,,,0.029986541984548577,2,25,,,,,False
+EXT-I2-intersection,6.3,separate topology supplement,intersection_ratio,elderly_ratio,0.1,,456,-2.0599833478557326,-2.082350217889735,-2.078459197249212,pp per increment,,,-0.08865636574788122,207,401,,,,,False
+EXT-I2-intersection,6.3,separate topology supplement,intersection_ratio,children_ratio,0.05,,456,0.3718440009395009,0.3758814056353179,0.371199829222944,pp per increment,,,0.016003205939874726,10,174,,,,,False
+EXT-I2-intersection,6.3,separate topology supplement,intersection_ratio,osm_road_density,5.0,,456,1.6151630139046205,1.6327001174221503,1.6026167955491801,pp per increment,,,0.06951244681284996,6,49,,,,,False
+EXT-I2-intersection,6.3,separate topology supplement,intersection_ratio,osm_major_road_ratio,0.1,,456,0.0885505491023431,0.08951201251673105,0.08851429095856704,pp per increment,,,0.0038109870531549783,7,43,,,,,False
+EXT-I2-intersection,6.3,separate topology supplement,intersection_ratio,osm_junction_nodes_per_road_km,1.0,,456,1.6514808418735563,1.6694122768010675,1.6383522397345325,pp per increment,,,0.07107547237950522,1,29,,,,,False

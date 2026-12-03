@@ -1,0 +1,7 @@
+model_id,unit,role,outcome,variable,increment,component,N,AME,denominator_average_AME,finite_change,effect_unit,CMR,CMR_percent,beta_increment,finite_change_outside_city_support_N,finite_change_outside_district_support_N,SE,CI_low,CI_high,p_value,formal_inference_admissible
+S4-rear,6.3,supplementary,rear_end_ratio,population_density,10000.0,,453,-1.28404894634063,-1.4045560673555537,-1.229262227484513,pp per increment,,,-0.11846200932556825,2,25,,,,,False
+S4-rear,6.3,supplementary,rear_end_ratio,elderly_ratio,0.1,,453,0.25521988569108645,0.2791720985238143,0.2574297890646398,pp per increment,,,0.02354572274286775,204,406,,,,,False
+S4-rear,6.3,supplementary,rear_end_ratio,children_ratio,0.05,,453,0.9043538407040456,0.989226834083788,0.932332613490843,pp per increment,,,0.08343262413508999,10,174,,,,,False
+S4-rear,6.3,supplementary,rear_end_ratio,osm_road_density,5.0,,453,0.7121555983394934,0.778990917285183,0.729463591832527,pp per increment,,,0.06570106487932038,6,49,,,,,False
+S4-rear,6.3,supplementary,rear_end_ratio,osm_major_road_ratio,0.1,,453,0.7124888677868859,0.779355463843734,0.7298131377699256,pp per increment,,,0.0657318111904306,7,42,,,,,False
+S4-rear,6.3,supplementary,rear_end_ratio,median_annotated_road_width,1.0,,453,0.0669039250982706,0.07318281300294703,0.06705541287854738,pp per increment,,,0.0061723296619613215,1,18,,,,,False
