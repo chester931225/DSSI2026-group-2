@@ -1,0 +1,39 @@
+{
+  "completed": "2026-12-04T22:16:59.813465+08:00",
+  "status": "PASS",
+  "checks": {
+    "assertions": 439257,
+    "hash_records": 28046,
+    "directional_rows": 1434,
+    "raw_cells": 331840,
+    "original_core_edges": 2440,
+    "accepted_rows": 1034,
+    "original_variant_mode_reviews": 316,
+    "village_geometry_checks": 4104,
+    "python_syntax_files": 21
+  },
+  "errors": [],
+  "source_workbooks_independently_read": 100,
+  "unique_reviewed_station_years": 100,
+  "all_twelve_tasks": true,
+  "git_HEAD": "84b9416a4ae2b84d8b90f79ef97f5d8835745360",
+  "tracked_diff_empty": true,
+  "staged_diff_empty": true,
+  "progress": 87,
+  "P21_STOP": true,
+  "scope": "Independent source/edge/arithmetic/union/NA/protection validation; not field truth, official counting-line identity, professor acceptance or annual traffic qualification",
+  "limitations": "Per-source-compatible endpoint shortest-route candidate set; no enumeration of all possible real-world routes. Conditional and unresolved scopes remain C; predecessor qualifications carried unchanged, not retroactively re-certified.",
+  "additional_original_time_date_verification": {
+    "date_sources": 100,
+    "eight_quarter_windows": 867,
+    "status": "PASS",
+    "evidence": "evidence/independent_time_date_verification.json"
+  },
+  "final_artifact_checks": {
+    "completed": "2026-12-04T22:17:58.215034+08:00",
+    "required_artifacts": 29,
+    "python_syntax_files": 23,
+    "report_and_README_links": true,
+    "existing_source_tests_not_repeated": true
+  }
+}

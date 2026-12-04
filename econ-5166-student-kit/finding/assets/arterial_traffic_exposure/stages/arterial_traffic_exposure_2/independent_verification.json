@@ -1,0 +1,66 @@
+{
+  "task": "ATER-2",
+  "started": "2026-12-04T18:45:47.303244+08:00",
+  "status": "PASS",
+  "scope": "Independent technical/source qualification audit; not field truth or student acceptance",
+  "checks": {
+    "immutable_inputs_and_old_seals": {
+      "screen_input_pins": 24,
+      "selected_source_files": 1038,
+      "old_sealed_files_checked": 431,
+      "selected_files_match_original_acquisition_expected": true,
+      "station_years": 24,
+      "workbooks": 26
+    },
+    "original_traffic_cells": {
+      "original_cells": 88192,
+      "native_2hour_metrics": 104,
+      "published_PCU_2hour_metrics": 104,
+      "contextual_PDF_PCU_hour_cells": 208,
+      "exact_raw_to_native_display_cells": 2952,
+      "blank_imputation": false,
+      "PCU_coefficients_introduced": 0
+    },
+    "original_directed_paths": {
+      "candidate_paths": 37,
+      "original_edge_records": 731,
+      "original_ways": 60,
+      "no_snap_or_inserted_edges": true,
+      "native_A_by_version": {
+        "Base6": 4,
+        "Expanded8": 12,
+        "Urban_surface_candidate": 12
+      },
+      "PCU_or_whole_flow_A": 0,
+      "limitations": "Checks saved Way oneway/grade/access. Full legal turn restriction relations and exact field counting lines remain unresolved."
+    },
+    "fixed_villages": {
+      "villages": 456,
+      "original_Base6_positive": 218,
+      "routine_native_case_candidates": 17,
+      "micro_geometry_review": 2,
+      "positive_native_proxy_spans": 19,
+      "native_proxy_original218": 13,
+      "actual_monitored_length_NA": true,
+      "Urban_final_definition_NA": true,
+      "geometry_tolerance_m": 1e-06,
+      "geometry_tolerance_is_not_measurement_precision": true
+    },
+    "delivery": {
+      "scientific_figures": 11,
+      "clean_review_code_cells": 2,
+      "embedded_PNG": 2,
+      "local_markdown_links": "PASS",
+      "new_python_AST": "PASS",
+      "git_HEAD": "84b9416a4ae2b84d8b90f79ef97f5d8835745360",
+      "tracked_diff_empty": true,
+      "index_diff_empty": true,
+      "formal_progress_percent": 87,
+      "P21_STOP": true,
+      "external_data_acquisition": 0,
+      "accident_Outcome_reads": 0,
+      "model_calls": 0
+    }
+  },
+  "completed": "2026-12-04T18:45:53.652221+08:00"
+}

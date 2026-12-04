@@ -1,0 +1,10 @@
+﻿gate,required,observed,passed,evidence,protocol_sha256
+fixed_sample,12,12,True,"12 selected IDs remain, no replacement",e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+station_years,24,24,True,26 split source workbooks represent24 station-years,e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+xlsx_readable,24,24,True,All26 archives/XML readable,e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+high_confidence_same_site_pairs,10,9,False,G1 operational same-complex; G2 retained,e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+reliable_raw_extraction_station_years,22,22,True,EI097 two station-years retain20 unclassified numeric cells outside unit headers,e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+confirmed_full_aggregation_station_years,22,0,False,Full mutually exclusive intersection totals are not certified; native stratum arithmetic is separate,e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+comparable_common_peak_pairs,10,9,False,9 G1 pairs have complete shared17-19 same-native-stratum windows. All12 pairs have clock overlap; complete intersection totals remain unqualified separately.,e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+complete_traceability,True,True,True,"Raw XML, cells, merged headers, source SHA and exclusions retained; final verifier separately checks",e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d
+all_failures_and_NA_recorded,True,True,True,Every12 pair and24 station-year retained; no zero imputation or sample substitution,e80f1a7ab4ecefb68479372bcbdb3ee9fc37bde9ac1c234c53b50d77016c427d

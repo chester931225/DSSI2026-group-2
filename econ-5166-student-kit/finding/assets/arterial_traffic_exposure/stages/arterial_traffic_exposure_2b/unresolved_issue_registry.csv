@@ -1,0 +1,17 @@
+﻿issue_id,status,issue,restriction
+I01,PARTIAL,全車道截面及完整路口總量未確認,原生一般車道直進事件可用，不能當全車種暴露
+I02,UNRESOLVED,機車二段式與旅次唯一性,普通機車直進事件可能是二段式第一階段；分欄不相加
+I03,UNRESOLVED,跨站／跨年PCU口徑,保留官方PCU來源，未設換算係數或升格區段可比
+I04,UNRESOLVED,EI089分檔截面重疊,每檔A/C原生層可讀；不選一檔、不相加、不作唯一端點
+I05,CONTRADICTED,EI051無名連接邊的原進向禁左,relation18331962：229845407→23416672經244380402，不以從viaNode起算隱去限制
+I06,UNRESOLVED,NI034多處同名候選,各相距甚遠的原Node不當作同一截面，成功路未通過
+I07,UNRESOLVED,EI102及EI097原G2,保留木柵巷名／南港五分支未解
+I08,PARTIAL,不同日及非同步觀測,即使同日期標籤也未證同步，端點平均不是實測路段量
+I09,UNRESOLVED,未測支路／計數線／轉向relations,未補支路0，不強制守恆；區域快取未全面含relations
+I10,PARTIAL,路段站固定晚峰不完整,原表17:30開始，不補17:00–17:30；主幹道與匝道分開
+I11,CONTRADICTED,景美溪橋測試小時計數未對上展示,保留原格及差異，不認定原因或修改原值
+I12,UNRESOLVED,路段站精確位置,箭頭及台北／淡水或新店不足以給座標或賦予整橋
+I13,PARTIAL,同一來源／共有路徑依賴,多里、兩車種、兩窗、版本均非獨立實驗
+I14,UNRESOLVED,Urban trunk/link最終採用,仍只primary/secondary平面核心，不改原MR
+I15,PARTIAL,微小片段與共界,10m只空間審查警示，不是正式案例選樣門檻
+I16,PARTIAL,來源圖片／格式證據,部分照片重複或Office旋轉；沒有現地真值、全嵌入物件檢視或官方座標認證

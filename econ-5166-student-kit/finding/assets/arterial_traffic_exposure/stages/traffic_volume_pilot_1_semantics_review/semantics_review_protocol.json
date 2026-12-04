@@ -1,0 +1,199 @@
+{
+  "task": "TV-P1R",
+  "created": "2026-12-04T10:48:50.448242+08:00",
+  "authorization": "Student accepts TV-P1 technical delivery and Yellow. Only bounded local semantics review of EI127, EI017, EI089; original results immutable.",
+  "sequence": [
+    "EI127",
+    "EI017",
+    "EI089"
+  ],
+  "gate": "Proceed only after preceding case has traceable usable official or native indicator; preserve partial scope. Stop if EI127 has no meaningful traceable rule.",
+  "scope": {
+    "station_pairs": 3,
+    "station_years": 6,
+    "workbooks": 8
+  },
+  "metrics": {
+    "A": "Official displayed traffic activity",
+    "B": "Explicit inbound cross section",
+    "C": "Lane and movement counts",
+    "D": "Unique nonduplicated vehicles",
+    "E": "Native strata",
+    "F": "Official PCU"
+  },
+  "qualification": [
+    "CONFIRMED",
+    "PARTIAL",
+    "UNRESOLVED",
+    "CONTRADICTED"
+  ],
+  "rules": [
+    "No blank imputation",
+    "No invented PCU coefficients",
+    "Do not infer uniqueness from display arithmetic",
+    "No EI089 merged total without exclusivity evidence",
+    "Separate arithmetic/scope/semantics/exclusivity/completeness/cross-year qualification"
+  ],
+  "forbidden": [
+    "network",
+    "new sources or stations",
+    "original Pilot rerun or edits",
+    "accident Outcome reads",
+    "models",
+    "AADT",
+    "VKT",
+    "annual exposure",
+    "Git mutations",
+    "formal progress changes"
+  ],
+  "formal_progress_percent": 87,
+  "P21_STOP": true,
+  "sources": [
+    {
+      "path": "113/intersections/stations/EI089(1)/EI089(1).xlsx",
+      "sha256": "7cf208cfd8e1094a04af202855d355135aa75c193b9b08e2d6c50a89255b0fc0",
+      "bytes": 599599
+    },
+    {
+      "path": "113/intersections/stations/EI089(1)/EI089(1).pdf",
+      "sha256": "a0e011c759800118239dcc5ad766dde85072abc5887fab5bf1b555cde1c3085e",
+      "bytes": 92056
+    },
+    {
+      "path": "113/intersections/stations/EI089(1)/EI089(1).htm",
+      "sha256": "02b38181101248e79c17e581e64c0953f88d300a6babed4dde40704b09c661d7",
+      "bytes": 10535
+    },
+    {
+      "path": "113/intersections/stations/EI089(2)/EI089(2).xlsx",
+      "sha256": "9edf88772c59e167ced8614cb0ce4edb6ffbdfac39b8bf22d2f301715444dc26",
+      "bytes": 750772
+    },
+    {
+      "path": "113/intersections/stations/EI089(2)/EI089(2).pdf",
+      "sha256": "042e4ebb7da6cf57fdc410404606164f00a47ae5675b87cb49625bc94a37b02c",
+      "bytes": 92280
+    },
+    {
+      "path": "113/intersections/stations/EI089(2)/EI089(2).htm",
+      "sha256": "99439318e0236cc20794722f9d400304f3556c615de370b3052205902548f7a9",
+      "bytes": 10535
+    },
+    {
+      "path": "114/intersections/stations/EI089(1)/EI089(1).xlsx",
+      "sha256": "082b4d20f668164f9e0b270dbbeecca2f04309199ee480bcf360dd06252505a4",
+      "bytes": 575417
+    },
+    {
+      "path": "114/intersections/stations/EI089(1)/EI089(1).pdf",
+      "sha256": "0c177e2500580ecf7c8a87add0deb34f7ddaf8d08dc3f6748265c42f24f4a848",
+      "bytes": 94534
+    },
+    {
+      "path": "114/intersections/stations/EI089(1)/EI089(1).htm",
+      "sha256": "02b38181101248e79c17e581e64c0953f88d300a6babed4dde40704b09c661d7",
+      "bytes": 10535
+    },
+    {
+      "path": "114/intersections/stations/EI089(2)/EI089(2).xlsx",
+      "sha256": "e6c17e7c3121d9041006fd29b4302de333a1104e2fade79960e10b5c939ca634",
+      "bytes": 669478
+    },
+    {
+      "path": "114/intersections/stations/EI089(2)/EI089(2).pdf",
+      "sha256": "9371e6e596c502b1ddb097ee10d6c1d0697f1e76cc681e166b12bddd57e0bc52",
+      "bytes": 94895
+    },
+    {
+      "path": "114/intersections/stations/EI089(2)/EI089(2).htm",
+      "sha256": "99439318e0236cc20794722f9d400304f3556c615de370b3052205902548f7a9",
+      "bytes": 10535
+    },
+    {
+      "path": "113/intersections/stations/EI017/EI017.xlsx",
+      "sha256": "8dc42017060369e126bf378a554e53c57b04eaca875dacf74355ee4714404fcd",
+      "bytes": 681295
+    },
+    {
+      "path": "113/intersections/stations/EI017/EI017.pdf",
+      "sha256": "ac02f5f749b23bd38f5a26471ca0295c8bb1c1eca8d1ce84b56d0c21e6d46340",
+      "bytes": 141459
+    },
+    {
+      "path": "113/intersections/stations/EI017/EI017.htm",
+      "sha256": "ea73262db161bd86e9487d51736eb9c00240e2dba826cf7add80534bc5dd3652",
+      "bytes": 10711
+    },
+    {
+      "path": "114/intersections/stations/EI017/EI017.xlsx",
+      "sha256": "13d509e31b0b25d460ab86885daa457bba4b23959ffaafdbc1aecb6db861de77",
+      "bytes": 531548
+    },
+    {
+      "path": "114/intersections/stations/EI017/EI017.pdf",
+      "sha256": "c17ebd894611b771dfaefba9c5b59108bf97604abc1de61d9c98c41286b8de87",
+      "bytes": 145546
+    },
+    {
+      "path": "114/intersections/stations/EI017/EI017.htm",
+      "sha256": "ea73262db161bd86e9487d51736eb9c00240e2dba826cf7add80534bc5dd3652",
+      "bytes": 10711
+    },
+    {
+      "path": "113/intersections/stations/EI127/EI127.xlsx",
+      "sha256": "246f57f95bc44ef8e83722760b6a8073c962a5f8b1250f743b09eb4923a3c6ee",
+      "bytes": 570244
+    },
+    {
+      "path": "113/intersections/stations/EI127/EI127.pdf",
+      "sha256": "87219dbc9c3da4d193e005e5524817bcc56c81713c6a0def92e764a51bb9de8f",
+      "bytes": 88543
+    },
+    {
+      "path": "113/intersections/stations/EI127/EI127.htm",
+      "sha256": "3d20ce00960e119734d751a1964e312de1b22cd1b03ed4779c0add664fc4ea61",
+      "bytes": 10499
+    },
+    {
+      "path": "114/intersections/stations/EI127/EI127.xlsx",
+      "sha256": "d7af62d264c4b24494dff1d81bc5d690d0042f880f3a0759a50c19715b4bbc8d",
+      "bytes": 543642
+    },
+    {
+      "path": "114/intersections/stations/EI127/EI127.pdf",
+      "sha256": "8d13f8d646802c5e71a5de5702040b12597867beb0b6bd6ba18af7501b7324a4",
+      "bytes": 90266
+    },
+    {
+      "path": "114/intersections/stations/EI127/EI127.htm",
+      "sha256": "3d20ce00960e119734d751a1964e312de1b22cd1b03ed4779c0add664fc4ea61",
+      "bytes": 10499
+    }
+  ],
+  "protected_manifests": {
+    "data\\temp\\traffic_volume_pilot_1\\pilot_output_manifest.json": "0b2e4f4cb3ebb0ac18c50bf924bd6a61f91c106c23574b2f189be0153e822031",
+    "data\\temp\\traffic_volume_survey_feasibility\\audit_output_manifest.json": "776ea30f75264f21269082c0192545e2cde8dc62220e9a6eadaff81b02335696"
+  },
+  "research_pins": {
+    "PROJECT.md": "31f93b8d85e74bd1ff2216f73d7522ce0724dc6eeaab3439d30724912cb05200",
+    "RESEARCH_HANDOVER.md": "5b76b52e9535289f555f24789a52af20c1bdabd2adc3fd9dda15128185a02a70",
+    "data/raw/G97_A_CAVLGE_P.shp": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+    "data/raw/G97_A_CAVLGE_P.dbf": "2f43f92e84279a45b2512cf453e9b72f706d1ad1402665c946b1a354f75d8577",
+    "data/raw/G97_A_CAVLGE_P.shx": "ab7bc5e63229f676d3580b68e98db59b91a2d327c74ca23b0000ca1c568d414e",
+    "data/raw/G97_A_CAVLGE_P.prj": "8dac7d82ea889063f9eaa7df408fcaeb7307d32831ea973b6534d0139a4523c5",
+    "data/raw/G97_A_CAVLGE_P.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "data/raw/taiwan-250101-free.shp.zip": "ad19e79129efc0a447db5fe5d684e732199a900251f04f2aacef821cfa9ff1ab",
+    "data/processed/unit62a_road_candidate_pilot/current_vd_equipment_locations.csv": "88a20e20a206ef0d76eda129add06825ee866e108bdf34dce8de28e1a76d069c",
+    "finding/assets/taipei_final_temporal_inference_qualification/chapter7_batch3_checkpoint.json": "9b4ea89b7daf71fdabfa9627e9693a2719bd4ebe8096033519280237c7b5b22c",
+    "finding/assets/taipei_final_temporal_inference_qualification/delivery_manifest.json": "1198c096a19b984211eccbc4776827036f0526b34b3c7ca252c2c4695dc4d2f7",
+    "data/processed/taipei_village_base.csv": "db0a225df3568ddb2a47eab1e1d28843e1594dec37956c57eea926e444968209",
+    "data/temp/unit62b/regional_ways.jsonl": "4444ad56cf8fd177365b759d0ec65e6cc35582e23c22c75d9c4bcfe48847931a",
+    "data/temp/unit62b/regional_pbf_roads.gpkg": "af1fa40169beec234363da6ada77455819c4bad64215e8ecd6a54a20521a1566",
+    "data/temp/unit62b/regional_graph_node_diagnostics.csv": "91e087e84b05e3092619645e29cf5a59ba5c3c505596679e9bf71e1eaa89866e",
+    "data/processed/unit62b_intersection_candidates/candidate_topological_junction_nodes.csv": "86dd9992f6458c040b8ad63afcbb5ac3ebc6f6523b0578acdc9ad68d10705a81",
+    "data/raw/號誌路口經緯度一覽20230706.csv": "4de42a369f6b6ba38df29ff2d357f8ad5aec7a237b8709edc431d77c3cfb29a7",
+    "data/processed/taipei_crash_spatial_assignment_2024_2025_schema.json": "d43e0e3bcc1af2b7683d9466ccb4c441c39a6d9ce56f957b0ed5a89c1b487ad3",
+    "data/processed/taipei_crashes_2024_2025_standardized_schema.json": "c3f064b3572d940489bdc86bb5c49dfaea8a228a3e7addbc8f9544bad324b650",
+    "data/code/unit57_feature_preparation.py": "eaff7fe256cffde88f8307f190b928d47489fa1fa8d254c142aaae21a69808b9"
+  }
+}

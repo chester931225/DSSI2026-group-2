@@ -1,0 +1,18 @@
+﻿issue_id,status,evidence,handling
+COUNTING_LINE,UNRESOLVED,所有路口只有原圖／照片與OSM複合體，缺官方計數線／座標。,已審幹道身分及方向只支持操作性路徑，不把Node集合當精確截面。
+EI089_SPLITS,UNRESOLVED,兩分檔有不同單行／禁轉及不相同數值，無互斥或互補定義。,保留兩檔，各自原生值可讀；不選第一檔、不合併、不給區段唯一端點量。
+ROOSEVELT_SOUTH_GAP,UNRESOLVED,EI051→EI089在選定同名、合法方向及平面Way限制下無路徑。,不吸附、不造邊、不用另一方向代替；缺路徑與真實道路不連通不同。
+NATIVE_NOT_INLET_TOTAL,PARTIAL,A只指一般車道直進小型車的同標籤原生事件，未包含所有轉向／車種／車道。,有限均值可以示範；不稱完整進口／出口、獨立車輛或全路段流量。
+PCU_CONVERSION,UNRESOLVED,官方PCU可逐格讀回，但113／114當量及公車／車道範圍未全面一致認證。,來源PCU與原始輛分欄，沒有新係數；PCU區段比較不自動給A。
+SPECIAL_LANES,PARTIAL,EI065 D晨峰調撥、EI017寧夏分隔車道、EI051／077／060公車道、EI032 D匝道。,一般直進小型車原生層另報；表／慢表不互加，匝道／高架不混入A/C平面路徑。
+OUTLET_INLET,UNRESOLVED,部分原生轉向小計可算，但一般車道出口分配及下游進口的相同覆蓋範圍未證明。,不以直進量冒充出口，不把空白禁轉當0，上下游出口—入口差保留NA。
+DIRECTION_RESTRICTIONS,PARTIAL,只使用原Way oneway、grade、access；保存cache缺完整Node標籤與轉向限制relations。,所有路徑稱原Way條件下操作性候選；未認證全車種所有法定通行關係。
+INTERMEDIATE_BRANCHES,UNRESOLVED,兩個已審點之間有未審調查候選與其他交會。,逐原Node保存，不補支路0，不強制守恆，不稱一站代表整段。
+DATES,PARTIAL,同年度調查日期不一定一致；同日也不證同步調查。,每端日期、星期衝突及共同窗保留；不稱年度趨勢或同步網路流。
+CROSS_YEAR,PARTIAL,固定同一2025-01-01路網，不是兩套歷史年度路網；日期及道路管制可能變。,兩年數值分開，沒有全年交通暴露、年化或長期變化推論。
+URBAN_TRUNK_LINK,UNRESOLVED,全市trunk都市平面功能與links實際連接功能未逐條確認。,Urban只列primary/secondary平面核心候選及待審trunk；最終採用長度NA，原MR不改。
+REGIONAL_SCREEN,PARTIAL,全市前篩使用原區域拓樸快取；部分同名候選路徑可能在市外。,city_scope欄位用固定市界SHP分母；Pilot另列原路徑與市界交集，無snap。
+SHP_PBF_NAME,UNRESOLVED,公館圓環、羅斯福路公車專用道在SHP有名稱，但未有精確同家族PBF路由圖。,保留道路分母及未解，不把不同名或公車道自動併回主線。
+MICRO_VILLAGE,PARTIAL,19里正長度中兩里只有小於2m幾何片段。,另標微小長度待人工空間審查；10m僅診斷提醒，非正式選樣門檻或可用性保證。
+REPRESENTATIVENESS,UNRESOLVED,只有4幹道12站代理的技術Pilot；原生代理候選集中大同／大安兩區。,不能推全市代表性；沒有依事故或殘差選6–8里。
+NO_FULL_FLOW,UNRESOLVED,沒有取得完整方向截面／同步連續全路段流量資格。,合格全方向總流量區段數為0是資格盤點結果；真實流量與實測監測路長仍NA，不是0。

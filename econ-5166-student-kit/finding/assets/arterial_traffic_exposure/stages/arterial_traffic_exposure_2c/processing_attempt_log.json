@@ -1,0 +1,207 @@
+[
+  {
+    "time": "2026-12-04T20:11:28.182406+08:00",
+    "stage": "metadata_screen",
+    "status": "START",
+    "detail": "All12 tasks, metadata only; no detailed traffic values read"
+  },
+  {
+    "time": "2026-12-04T20:11:58.103080+08:00",
+    "stage": "metadata_screen",
+    "status": "START",
+    "detail": "All12 tasks, metadata only; no detailed traffic values read"
+  },
+  {
+    "time": "2026-12-04T20:12:30.484801+08:00",
+    "stage": "freeze",
+    "status": "COMPLETE",
+    "detail": {
+      "station_years": 100,
+      "workbooks": 100,
+      "budget_by_batch": {
+        "A": 39,
+        "B": 27,
+        "C": 34
+      },
+      "traffic_values_read": 0
+    }
+  },
+  {
+    "time": "2026-12-04T21:32:28.860580+08:00",
+    "stage": "batch_A",
+    "status": "CONTINUE_FIXED_SEQUENCE",
+    "detail": [
+      {
+        "corridor": "信義路",
+        "reviewed_station_years": 9,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "南京東路",
+        "reviewed_station_years": 12,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "忠孝東路",
+        "reviewed_station_years": 11,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "基隆路",
+        "reviewed_station_years": 11,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      }
+    ]
+  },
+  {
+    "time": "2026-12-04T21:39:15.032781+08:00",
+    "stage": "batch_B",
+    "status": "CONTINUE_FIXED_SEQUENCE",
+    "detail": [
+      {
+        "corridor": "敦化南路",
+        "reviewed_station_years": 10,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "復興南路",
+        "reviewed_station_years": 8,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "敦化北路",
+        "reviewed_station_years": 8,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "松江路",
+        "reviewed_station_years": 7,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      }
+    ]
+  },
+  {
+    "time": "2026-12-04T21:46:37.478464+08:00",
+    "stage": "batch_C",
+    "status": "CONTINUE_FIXED_SEQUENCE",
+    "detail": [
+      {
+        "corridor": "仁愛路",
+        "reviewed_station_years": 9,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "和平東路",
+        "reviewed_station_years": 12,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "忠孝西路",
+        "reviewed_station_years": 8,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      },
+      {
+        "corridor": "民權東路",
+        "reviewed_station_years": 12,
+        "has_labelled_native_numeric_evidence": true,
+        "unresolved_if_no_evidence": null
+      }
+    ]
+  },
+  {
+    "time": "2026-12-04T21:49:03.703187+08:00",
+    "stage": "resume",
+    "status": "COMPLETE",
+    "detail": "All100 selected station-years extracted without repeats; B/C paths complete. Contacts100 viewed. BatchA display cap corrected with original preserved, no sample/budget change."
+  },
+  {
+    "time": "2026-12-04T21:49:27.992512+08:00",
+    "stage": "qualification",
+    "status": "COMPLETE",
+    "detail": {
+      "completed": "2026-12-04T21:49:27.957281+08:00",
+      "source_station_years": 100,
+      "feasibility_rows": 10482,
+      "categories": {
+        "C": 8982,
+        "B": 460,
+        "A": 1034,
+        "D": 6
+      },
+      "native_proxy_geometries": 168,
+      "native_proxy_directed_pairs": 168,
+      "qualified_corridors": [
+        "信義路",
+        "南京東路",
+        "和平東路",
+        "基隆路",
+        "復興南路",
+        "忠孝東路",
+        "忠孝西路",
+        "敦化北路",
+        "敦化南路",
+        "松江路",
+        "民權東路"
+      ],
+      "full_directional_flow_segments": 0
+    }
+  },
+  {
+    "time": "2026-12-04T21:50:14.483041+08:00",
+    "stage": "core_definition",
+    "status": "FROZEN",
+    "detail": "Named road/endpoint planning definitions, before core coverage arithmetic. Not official polygons or outcome-selected boundaries."
+  },
+  {
+    "time": "2026-12-04T21:54:14.157561+08:00",
+    "stage": "integration",
+    "status": "REVISION",
+    "detail": "Initial small-only primary summary replaced by explicitly labelled ANY_NATIVE geometry union; each vehicle remains separate, no values added. Carry-forward filters only qualified source rows; unresolved predecessor geometry absence retained in predecessor. No extraction, paths or qualification repeated."
+  },
+  {
+    "time": "2026-12-04T21:58:41.411387+08:00",
+    "stage": "source_node_metadata",
+    "status": "COMPLETE",
+    "detail": "Final full100-source metadata refresh A/B: original candidate Node sets identical, no path recomputation. Initial provenance retained in evidence."
+  },
+  {
+    "time": "2026-12-04T21:59:09.327718+08:00",
+    "stage": "source_node_metadata",
+    "status": "CORRECTION_AND_COMPLETE",
+    "detail": "Previous direct replay was correctly rejected by completion guards; prior log prematurely said refresh complete. Separate final-provenance addenda now generated from all100 sources; candidate Node IDs equal originals. No old outputs or paths overwritten/recomputed."
+  },
+  {
+    "time": "2026-12-04T22:09:41.307564+08:00",
+    "stage": "delivery_engineering",
+    "status": "CORRECTION",
+    "detail": "Initial report-builder Python identifiers used fullwidth slash and an extra closing parenthesis; caught by syntax checks and corrected before report creation. Notebook attempted before file creation failed, then normal sandbox kernel hitWinError5 secure connection. Auto-review approved original DSSI kernel saved-output execution; completed without disabling security, installing packages or manual ACL changes."
+  },
+  {
+    "time": "2026-12-04T22:13:01.460437+08:00",
+    "stage": "independent_verify",
+    "status": "INTERRUPTED_AND_CORRECTED",
+    "detail": "First original SHA/XML/edge read-back finished (28046 hash records,100 books,331840 raw cells,2440 accepted original core edges); GIS verifier then hit mixed point/line GEOS dimension exception. Independent verifier now explicitly extracts line components only for boundary/effective lengths, matching stated length policy without source/geometry/grid changes. Full verification retried because prior in-memory errors were not yet persisted; durable source checkpoint added."
+  },
+  {
+    "time": "2026-12-04T22:16:59.818746+08:00",
+    "stage": "final_time_date_readback",
+    "status": "PASS",
+    "detail": {
+      "date_sources": 100,
+      "original_complete_windows": 867,
+      "no_new_station_year": true,
+      "finalized": true
+    }
+  }
+]

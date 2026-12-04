@@ -1,0 +1,136 @@
+{
+  "created": "2026-12-04T21:50:14.467987+08:00",
+  "definitions": [
+    {
+      "core_name": "信義計畫區附近",
+      "road_endpoint_code_sets": {
+        "信義路": [
+          "EI048",
+          "SI023",
+          "SI024",
+          "SI022"
+        ],
+        "忠孝東路": [
+          "EI036",
+          "I010",
+          "EI114"
+        ],
+        "基隆路": [
+          "EI036",
+          "SI011",
+          "EI048"
+        ]
+      }
+    },
+    {
+      "core_name": "東區商圈走廊候選",
+      "road_endpoint_code_sets": {
+        "忠孝東路": [
+          "EI033",
+          "EI034",
+          "EI035"
+        ],
+        "敦化南路": [
+          "EI034",
+          "EI046",
+          "EI056",
+          "EI082"
+        ],
+        "復興南路": [
+          "EI033",
+          "EI040",
+          "EI045",
+          "EI055",
+          "EI112"
+        ],
+        "光復南路": [
+          "EI041",
+          "EI047",
+          "EI035"
+        ]
+      }
+    },
+    {
+      "core_name": "南京東路金融商辦走廊候選",
+      "road_endpoint_code_sets": {
+        "南京東路": [
+          "EI020",
+          "EI021",
+          "EI022",
+          "EI023",
+          "EI024",
+          "EI025",
+          "EI026"
+        ]
+      }
+    },
+    {
+      "core_name": "民生敦化北商辦走廊候選",
+      "road_endpoint_code_sets": {
+        "敦化北路": [
+          "EI006",
+          "EI015",
+          "EI024",
+          "EI081"
+        ]
+      }
+    },
+    {
+      "core_name": "中山松江商辦走廊候選",
+      "road_endpoint_code_sets": {
+        "中山北路": null,
+        "松江路": [
+          "EI021",
+          "EI073",
+          "EI074",
+          "NI034"
+        ]
+      }
+    },
+    {
+      "core_name": "臺北車站西區都市核心走廊候選",
+      "road_endpoint_code_sets": {
+        "忠孝西路": [
+          "EI027",
+          "EI028",
+          "EI029",
+          "I003",
+          "SI028"
+        ],
+        "中華路": [
+          "EI027",
+          "EI118"
+        ]
+      }
+    },
+    {
+      "core_name": "大安文教住宅走廊候選",
+      "road_endpoint_code_sets": {
+        "和平東路": [
+          "EI052",
+          "EI053",
+          "EI054",
+          "EI055",
+          "EI056",
+          "EI057"
+        ],
+        "仁愛路": [
+          "EI038",
+          "EI039",
+          "EI040",
+          "EI041",
+          "SI006"
+        ],
+        "敦化南路": [
+          "EI046",
+          "EI056",
+          "EI083"
+        ]
+      }
+    }
+  ],
+  "rule": "Both exact site-proxy endpoints must be in the listed corridor anchor set. Codes are only filters AFTER exact site/year identities are preserved. None=all previously reviewed named-corridor pairs; no physical-site join by code. No arbitrary area polygons; compatible fixed villages arise from retained original proxy edges, not administrative-district substitution.",
+  "land_use_context": "Existing planning labels only, no official commercial/legal boundary or activity intensity claim. Full zoning detail is not sufficient to delimit these cores; use explicit corridor/village fallback authorized by user.",
+  "qualification_independent": true,
+  "accident_or_cluster_inputs": false
+}

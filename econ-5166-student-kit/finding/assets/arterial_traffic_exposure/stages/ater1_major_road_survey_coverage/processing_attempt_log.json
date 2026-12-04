@@ -1,0 +1,12 @@
+{
+  "attempts": [
+    {
+      "status": "interrupted_before_summary",
+      "reason": "Reused per-village road-family table instead of repeated per-station geometry union; only own temporary outputs affected."
+    },
+    {
+      "status": "failed_before_final_tables",
+      "reason": "GEOS mixed point/line overlay dimension assertion. Extracted line components of candidate common-edge intersection before further length overlay, matching line-only measurement policy; no input geometry, precision grid, or boundary changed."
+    }
+  ]
+}

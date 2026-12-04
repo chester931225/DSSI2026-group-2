@@ -1,0 +1,285 @@
+{
+  "scope": "ATER-1 isolated temporary descriptive inventory; original seals unchanged",
+  "excludes": [
+    "self",
+    "runtime",
+    "__pycache__"
+  ],
+  "files": [
+    {
+      "path": "ater1_control.py",
+      "bytes": 5482,
+      "sha256": "5d6290da8672d73a9bb1bc0eb37d38113294adfbe9475603d704b30b16aba195"
+    },
+    {
+      "path": "ater1_delivery.py",
+      "bytes": 19739,
+      "sha256": "2ddc9312382e133c7ce4818255f67dfc9ff739031755192c8e61a256db749fed"
+    },
+    {
+      "path": "ater1_inventory.py",
+      "bytes": 22308,
+      "sha256": "88969b5cffce6d8b57b71c61402f8aa0e8d32ef9d5275aa08333d485ca6c0d04"
+    },
+    {
+      "path": "ATER1_Major_Road_Survey_Coverage_Report.md",
+      "bytes": 14821,
+      "sha256": "450c5bcc7f4a12b02e6179cd01707642608c17d5730daff1a23e80e307111d00"
+    },
+    {
+      "path": "ater1_maps.py",
+      "bytes": 4952,
+      "sha256": "640cd89e67896a51e7847b8c2de1eaaaf7c579b69d4840ed1acdfb8209851d0b"
+    },
+    {
+      "path": "ater1_metadata_names.py",
+      "bytes": 6083,
+      "sha256": "0b97018cddcff3e64b8694cbf664f2afbb6195c53fbf2df2c1e7a6814561937b"
+    },
+    {
+      "path": "ater1_protocol.json",
+      "bytes": 6467,
+      "sha256": "5189841b926c566ad2ac88da15778295a2e6bbae30d5c76cfa076c178a21ab10"
+    },
+    {
+      "path": "ATER1_Review.ipynb",
+      "bytes": 2680048,
+      "sha256": "019cdda97feecfe0a4b695e1039601c5fc78431db58d701a54c1559197bcbdba"
+    },
+    {
+      "path": "ater1_review_notebook.py",
+      "bytes": 1219,
+      "sha256": "ad20e0001324a6d0eb097ee6cba7585835057d3c885cedc11636a072194418fe"
+    },
+    {
+      "path": "ater1_verify.py",
+      "bytes": 12666,
+      "sha256": "8bfa03abe2f6164cb6cba65a01cfd645729266e895bec5a605b8a5132611f9de"
+    },
+    {
+      "path": "B3_218_village_reconciliation.json",
+      "bytes": 224,
+      "sha256": "797b5c3aaa4a195abdf709e6a3bc402e93914012dc852bb2fa1081319c7fc5c1"
+    },
+    {
+      "path": "base6_2024_2025_union_456_villages.csv",
+      "bytes": 221197,
+      "sha256": "fdb57c49d71d3d66b21c03455703a138f339c36a7dcdbc8d7f2dcb0f25a9048e"
+    },
+    {
+      "path": "base6_2024_456_villages.csv",
+      "bytes": 208954,
+      "sha256": "1eba73651e5e64ada4bc523dbca9e8250c64e3890243c2ec3617ab4f3a922fdb"
+    },
+    {
+      "path": "base6_2025_456_villages.csv",
+      "bytes": 209729,
+      "sha256": "71ef2de2acf5a32490d510af76d618e6f9247eb50b59937dc3e34e4d511ffcc4"
+    },
+    {
+      "path": "basic_direction_road_name_evidence.csv",
+      "bytes": 355032,
+      "sha256": "e7972ca419901c58530ec72c1d1f534dcf3437a88500c31574985ad5357eb8b6"
+    },
+    {
+      "path": "candidate_adjacent_original_edges.gpkg",
+      "bytes": 663552,
+      "sha256": "c51209f9dc7205e7af4ef51fac3f015a156f7b27042d680481c1f7b92737f773"
+    },
+    {
+      "path": "catalogue_record_site_crosswalk.csv",
+      "bytes": 99572,
+      "sha256": "71d2d8a54f999065c328dd1aa8c4d2064d73f1f3fa25fdf339b46ef5a25dd6f0"
+    },
+    {
+      "path": "city_summary.csv",
+      "bytes": 4104,
+      "sha256": "e54f4af3d51608b060cf6142a5c867ccec6ed78993a6a4dbb4412ff80aa43230"
+    },
+    {
+      "path": "existing_G1_operational_complexes.csv",
+      "bytes": 3279,
+      "sha256": "b944475e7b875d25e990dcebcdbc862dfab01dc3cf9365728eda50f67d53160d"
+    },
+    {
+      "path": "figure_registry.csv",
+      "bytes": 2190,
+      "sha256": "8373a859853f51d5f4debd174cfc311cc13ca2b60216afd6caf79c6ed89a9e9b"
+    },
+    {
+      "path": "figures/base6_2024_2025_union_road_names_and_candidates.png",
+      "bytes": 366467,
+      "sha256": "24bc2944080a42de079f155b86b3f63505984f5b95078e4a3a646e1c7790dbe4"
+    },
+    {
+      "path": "figures/base6_2024_2025_union_village_potential.png",
+      "bytes": 562135,
+      "sha256": "910b34a5ea0066a00054acd0138abb5afb0c89ca20ae8cc6e57b4b5c80891afe"
+    },
+    {
+      "path": "figures/base6_2024_road_names_and_candidates.png",
+      "bytes": 364354,
+      "sha256": "bc7fc7b43808dd18a4a5f800d94a3cd85f3c802d87dfd625656c2fb15f736e9b"
+    },
+    {
+      "path": "figures/base6_2024_village_potential.png",
+      "bytes": 565407,
+      "sha256": "8c046ed2957241a0a13fa06230ebd3bf8046824b2b7a764f4ba20814b15e13f9"
+    },
+    {
+      "path": "figures/base6_2025_road_names_and_candidates.png",
+      "bytes": 365036,
+      "sha256": "e4b19495d46429c7a682d3f635131410a192bf53c4ccdb762ee3344e1b9a6cb9"
+    },
+    {
+      "path": "figures/base6_2025_village_potential.png",
+      "bytes": 560333,
+      "sha256": "ca2c6be9965aa328a2459adecfccb2a3c3eb8afadc5200bbc0a88a41aea354c7"
+    },
+    {
+      "path": "figures/plus_secondary8_2024_2025_union_road_names_and_candidates.png",
+      "bytes": 440804,
+      "sha256": "5844156e3332155c068d3a07518664727effbb3ce2e2c12319b5e771ce6f2ce3"
+    },
+    {
+      "path": "figures/plus_secondary8_2024_2025_union_village_potential.png",
+      "bytes": 566955,
+      "sha256": "84ed4c4f44ab304c24aa6811f05d3ccdf02e03fefcd9f2ed0d55d168f3563422"
+    },
+    {
+      "path": "figures/plus_secondary8_2024_road_names_and_candidates.png",
+      "bytes": 434676,
+      "sha256": "d2fb3fdfc68eb8cb27eb0cdabc6d00b3759206d8a524901897fee212539cda25"
+    },
+    {
+      "path": "figures/plus_secondary8_2024_village_potential.png",
+      "bytes": 566452,
+      "sha256": "113de518a71a0a054c87263e4787867c42d4309a91308ca827a6a5bd3b98d403"
+    },
+    {
+      "path": "figures/plus_secondary8_2025_road_names_and_candidates.png",
+      "bytes": 435665,
+      "sha256": "0855a7bc5e9ebe2dcd6ab162b367d42c0c4336ccb28173cd551cee22aef1488a"
+    },
+    {
+      "path": "figures/plus_secondary8_2025_village_potential.png",
+      "bytes": 567161,
+      "sha256": "e7f9dfb8d5c82058daecfd9f53c584ba41746d5e9a0c894e096a10a033ed33ac"
+    },
+    {
+      "path": "independent_verification.json",
+      "bytes": 1004,
+      "sha256": "e6432618deaab90680f96416bd9d5a32238856e8ca177b665fdd756355b35d69"
+    },
+    {
+      "path": "intersection_name_type_summary.csv",
+      "bytes": 3658,
+      "sha256": "446d6351279e76cf5b3480bea2be768d46f49ea2f2f180ecc97a13f81ab974b5"
+    },
+    {
+      "path": "intersection_type_evidence_registry.csv",
+      "bytes": 621813,
+      "sha256": "f93d63308dfe9a081477b717521bc2be75d2833cdbd0f4f1ce61c67a75f770ec"
+    },
+    {
+      "path": "metadata_name_scope_addendum.json",
+      "bytes": 481,
+      "sha256": "a484bc89b0fbe01320b1e025adb12d3e6c9ad93cf527d200ca7929cc6d86f0a4"
+    },
+    {
+      "path": "notebook_review_status.json",
+      "bytes": 151,
+      "sha256": "bf755d6165b7e8aec0668cbb2bdf0c806afb3433a4dcbeff0b35619ea8e2a7c5"
+    },
+    {
+      "path": "original218_broader_potential_summary.csv",
+      "bytes": 655,
+      "sha256": "650c8be5aa1ce184d375ce2d465fa184dcee447122f782f8a5f2db4a4b3c6fbf"
+    },
+    {
+      "path": "original_node_candidate_inventory.csv",
+      "bytes": 355212,
+      "sha256": "6f25b9996f10716c259a0f6f799a2b2ee88cee6cf5b65270be89ec043891fbef"
+    },
+    {
+      "path": "plus_secondary8_2024_2025_union_456_villages.csv",
+      "bytes": 318930,
+      "sha256": "ff68f9e2a34c6c17f03d375dc61a34008d421cbb821334ced8c63d74e6fdf15e"
+    },
+    {
+      "path": "plus_secondary8_2024_456_villages.csv",
+      "bytes": 290102,
+      "sha256": "207a272d6ae5281755b9d766289f3d81fb2ef0427563bcdc0a46e891f4fa60f3"
+    },
+    {
+      "path": "plus_secondary8_2025_456_villages.csv",
+      "bytes": 292402,
+      "sha256": "4f0048f863136897c8a038cec3fe1bdb56c1905312b80b7ba7252b616a25e50e"
+    },
+    {
+      "path": "processing_attempt_log.json",
+      "bytes": 550,
+      "sha256": "34363cec3c7f0f5123a0138ea3f52c5ace258913eb67444babbba831b9cd2f72"
+    },
+    {
+      "path": "processing_summary.json",
+      "bytes": 345,
+      "sha256": "c0936a08dcf0daa55cc83ad13f6c2975a978dde558cf23550561741269a2d571"
+    },
+    {
+      "path": "README.md",
+      "bytes": 607,
+      "sha256": "0c288a62352d21c6b73be4c57a1d1527d0f4517e5ee80604c87c4fcec7bb23c0"
+    },
+    {
+      "path": "road_class_summary.csv",
+      "bytes": 7830,
+      "sha256": "d58fd673f1947edfcd796161c45724a9ea95c83f12fb70f96262714002bb06f3"
+    },
+    {
+      "path": "road_inventory.csv",
+      "bytes": 369792,
+      "sha256": "7b5ef911de23b4f8ae6f90838dedd750dcd2ee00e267330ed210ddb642a12f0d"
+    },
+    {
+      "path": "road_village_effective_lengths.csv",
+      "bytes": 103998,
+      "sha256": "cc7e993dc149ba22444f3701c695dd3089b76d098b7a5d5f9e89c4e56e25e16d"
+    },
+    {
+      "path": "secondary_sensitivity_comparison.csv",
+      "bytes": 1821,
+      "sha256": "35a7745ac0c4cf246fe695a302ecd3c6d21e9d282062641458b97c7188446396"
+    },
+    {
+      "path": "selected_road_lines.gpkg",
+      "bytes": 1282048,
+      "sha256": "9f8e9958b4749990dee257e3e9d4f167a1db6bfb5ad45030e72305cf92958323"
+    },
+    {
+      "path": "survey_site_proxy_inventory.csv",
+      "bytes": 95437,
+      "sha256": "974b94eb7cea03edd37f3d5b8f16a2bbdbb6533e67851f2277157a56ccfeb272"
+    },
+    {
+      "path": "top20_catalogue_name_only.csv",
+      "bytes": 81091,
+      "sha256": "8c6d31539a5666e4b6bd8351d43a3815a57172fe65ee44ccc4d5e744df8e47af"
+    },
+    {
+      "path": "top20_major_road_names.csv",
+      "bytes": 147864,
+      "sha256": "3483d3918be73c971e830ea55a7030c6f971d250c6a29dab8d8819b31215b46d"
+    },
+    {
+      "path": "verification_attempt_log.json",
+      "bytes": 744,
+      "sha256": "ca09da3703b04d08421684066249c359e63cef4b4d4cac0f0a68952ccb7a02f7"
+    },
+    {
+      "path": "village_coverage_inventory.csv",
+      "bytes": 1534028,
+      "sha256": "4584abeaef3633d164f73c45615259617211574f42d7faa958c682857a315883"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+﻿station,metric,target,qualification,scope,evidence,annual_exposure,unique_vehicle_claim
+EI127,A,官方展示交通活動／完整取用,PARTIAL,具名表格、時窗及原生車種欄可追溯；部分原生欄可完全重現。全部車道／分類及計算公式尚非完整認證。,official_aggregation_mapping.csv,False,False
+EI127,A.native,已逐格重現的官方原生車種欄,CONFIRMED,僅限 validation arithmetic=CONFIRMED 的特定檔案、欄、方向及窗；不擴張成完整路口總量。,aggregation_reconstruction_validation.csv,False,False
+EI127,B,明確進口截面交通量,PARTIAL,簡圖箭線及方向欄支持入口動作；沒有完整標示調查員截面／分流點與所有車道互斥計數線。不得稱已認證唯一入口總量。,lane_scope_registry.csv,False,False
+EI127,C,原生車道及轉向動作,CONFIRMED,有原生多層表頭、15分鐘原始數字及相容小時核對；僅來源標籤定義的事件計數，空白另列。,native_field_semantics_registry.csv,False,False
+EI127,D,不重複獨立通行車輛,UNRESOLVED,沒有車輛ID、二段式跨進口追蹤或截面去重規則；不由算術或兩表同名推定。,motorcycle_two_stage_review.csv,False,False
+EI127,E,原生分層計數,CONFIRMED,保留同檔、原方向、車道、動作、車種與非重疊15分鐘的完整有值層；不合併未證互斥的層。,native_cells.csv,False,False
+EI127,F.read,官方PCU展示值讀取,CONFIRMED,原PCU欄、圖上PCU/HR單位及HTML／PDF展示可對照；這是取得官方數字，不認證當量模型。,pdf_display_validation.csv,False,False
+EI127,F.convert,由原始車輛重建官方PCU,PARTIAL,113同檔保存當量表及調整數值，僅適用可讀完整層；114相同證據缺漏，公車正量缺明示係數者不換算。,source_PCU_reconstruction_validation.csv,False,False
+EI127,PROPORTION,特定車種比例與合法分母,PARTIAL,可界定官方大型／小型／機車列示分類的數值分母；大型合計可含另列公車，機車二段另列。不是所有獨立車輛的互斥構成。,official_percentage_closure_review.csv,False,False
+EI127,FULL,完整路口互斥總量,UNRESOLVED,未證所有車道、二段式、出入口及分檔互斥與完備；不產製新路口合併總量。,unresolved_definition_registry.csv,False,False
+EI127,YEAR,兩年度一致定義,PARTIAL,同原生標籤、分檔及共同15分鐘可定位；日期、表單空白／0、PCU保存及實體截面不同層次，不能稱年度趨勢。,cross_year_definition_review.csv,False,False
+EI127,TRANSFER,推廣其他同類型表單,UNRESOLVED,8表單已見一般／特殊車道、隱含公車彙入、缺失當量註記及多分檔差異；不能自動推及其他站。,lane_scope_registry.csv,False,False
+EI017,A,官方展示交通活動／完整取用,PARTIAL,具名表格、時窗及原生車種欄可追溯；部分原生欄可完全重現。全部車道／分類及計算公式尚非完整認證。,official_aggregation_mapping.csv,False,False
+EI017,A.native,已逐格重現的官方原生車種欄,CONFIRMED,僅限 validation arithmetic=CONFIRMED 的特定檔案、欄、方向及窗；不擴張成完整路口總量。,aggregation_reconstruction_validation.csv,False,False
+EI017,B,明確進口截面交通量,PARTIAL,簡圖箭線及方向欄支持入口動作；沒有完整標示調查員截面／分流點與所有車道互斥計數線。不得稱已認證唯一入口總量。,lane_scope_registry.csv,False,False
+EI017,C,原生車道及轉向動作,CONFIRMED,有原生多層表頭、15分鐘原始數字及相容小時核對；僅來源標籤定義的事件計數，空白另列。,native_field_semantics_registry.csv,False,False
+EI017,D,不重複獨立通行車輛,UNRESOLVED,沒有車輛ID、二段式跨進口追蹤或截面去重規則；不由算術或兩表同名推定。,motorcycle_two_stage_review.csv,False,False
+EI017,E,原生分層計數,CONFIRMED,保留同檔、原方向、車道、動作、車種與非重疊15分鐘的完整有值層；不合併未證互斥的層。,native_cells.csv,False,False
+EI017,F.read,官方PCU展示值讀取,CONFIRMED,原PCU欄、圖上PCU/HR單位及HTML／PDF展示可對照；這是取得官方數字，不認證當量模型。,pdf_display_validation.csv,False,False
+EI017,F.convert,由原始車輛重建官方PCU,PARTIAL,113同檔保存當量表及調整數值，僅適用可讀完整層；114相同證據缺漏，公車正量缺明示係數者不換算。,source_PCU_reconstruction_validation.csv,False,False
+EI017,PROPORTION,特定車種比例與合法分母,PARTIAL,可界定官方大型／小型／機車列示分類的數值分母；大型合計可含另列公車，機車二段另列。不是所有獨立車輛的互斥構成。,official_percentage_closure_review.csv,False,False
+EI017,FULL,完整路口互斥總量,UNRESOLVED,未證所有車道、二段式、出入口及分檔互斥與完備；不產製新路口合併總量。,unresolved_definition_registry.csv,False,False
+EI017,YEAR,兩年度一致定義,PARTIAL,同原生標籤、分檔及共同15分鐘可定位；日期、表單空白／0、PCU保存及實體截面不同層次，不能稱年度趨勢。,cross_year_definition_review.csv,False,False
+EI017,TRANSFER,推廣其他同類型表單,UNRESOLVED,8表單已見一般／特殊車道、隱含公車彙入、缺失當量註記及多分檔差異；不能自動推及其他站。,lane_scope_registry.csv,False,False
+EI089,A,官方展示交通活動／完整取用,PARTIAL,具名表格、時窗及原生車種欄可追溯；部分原生欄可完全重現。全部車道／分類及計算公式尚非完整認證。,official_aggregation_mapping.csv,False,False
+EI089,A.native,已逐格重現的官方原生車種欄,CONFIRMED,僅限 validation arithmetic=CONFIRMED 的特定檔案、欄、方向及窗；不擴張成完整路口總量。,aggregation_reconstruction_validation.csv,False,False
+EI089,B,明確進口截面交通量,PARTIAL,簡圖箭線及方向欄支持入口動作；沒有完整標示調查員截面／分流點與所有車道互斥計數線。不得稱已認證唯一入口總量。,lane_scope_registry.csv,False,False
+EI089,C,原生車道及轉向動作,CONFIRMED,有原生多層表頭、15分鐘原始數字及相容小時核對；僅來源標籤定義的事件計數，空白另列。,native_field_semantics_registry.csv,False,False
+EI089,D,不重複獨立通行車輛,UNRESOLVED,沒有車輛ID、二段式跨進口追蹤或截面去重規則；不由算術或兩表同名推定。,motorcycle_two_stage_review.csv,False,False
+EI089,E,原生分層計數,CONFIRMED,保留同檔、原方向、車道、動作、車種與非重疊15分鐘的完整有值層；不合併未證互斥的層。,native_cells.csv,False,False
+EI089,F.read,官方PCU展示值讀取,CONFIRMED,原PCU欄、圖上PCU/HR單位及HTML／PDF展示可對照；這是取得官方數字，不認證當量模型。,pdf_display_validation.csv,False,False
+EI089,F.convert,由原始車輛重建官方PCU,PARTIAL,113同檔保存當量表及調整數值，僅適用可讀完整層；114相同證據缺漏，公車正量缺明示係數者不換算。,source_PCU_reconstruction_validation.csv,False,False
+EI089,PROPORTION,特定車種比例與合法分母,PARTIAL,可界定官方大型／小型／機車列示分類的數值分母；大型合計可含另列公車，機車二段另列。不是所有獨立車輛的互斥構成。,official_percentage_closure_review.csv,False,False
+EI089,FULL,完整路口互斥總量,UNRESOLVED,未證所有車道、二段式、出入口及分檔互斥與完備；不產製新路口合併總量。,unresolved_definition_registry.csv,False,False
+EI089,YEAR,兩年度一致定義,PARTIAL,同原生標籤、分檔及共同15分鐘可定位；日期、表單空白／0、PCU保存及實體截面不同層次，不能稱年度趨勢。,cross_year_definition_review.csv,False,False
+EI089,TRANSFER,推廣其他同類型表單,UNRESOLVED,8表單已見一般／特殊車道、隱含公車彙入、缺失當量註記及多分檔差異；不能自動推及其他站。,lane_scope_registry.csv,False,False
+EI017,SLOW_ADD,主表與表(慢)互斥可相加,CONTRADICTED,36個配對中主表=一般+右側展示值；原註記明示A包含寧夏路。相加會重複納入右側。,EI017_main_slow_overlap_validation.csv,,
+EI089,SPLIT_IDENTICAL,兩分檔同一口徑可互換,CONTRADICTED,B/D有效入口及禁轉／單行註記不同，且共同數值格並非全部相同。,split_file_overlap_review.csv,,
+EI089,SPLIT_DISJOINT,兩分檔互斥或可去重合併,UNRESOLVED,A/C有同標籤同窗數值，沒有觀測截面及車輛追蹤規則，既不能相加也不能按相似值去重。,split_file_overlap_review.csv,,

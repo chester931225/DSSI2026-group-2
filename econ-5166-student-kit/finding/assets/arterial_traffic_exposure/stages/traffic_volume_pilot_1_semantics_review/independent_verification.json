@@ -1,0 +1,41 @@
+{
+  "verified_at": "2026-12-04T11:12:05.903651+08:00",
+  "status": "PASS_WITH_TARGET_SPECIFIC_LIMITATIONS",
+  "scope": "Independent original OOXML value/arithmetic and immutable-source readback; not field truth or student research acceptance",
+  "original_expected_manifest_files_unchanged": {
+    "traffic_volume_pilot_1": 254,
+    "traffic_volume_survey_feasibility": 22351
+  },
+  "original_research_pins_unchanged": 20,
+  "workbooks": 8,
+  "station_years": 6,
+  "station_pairs": 3,
+  "native_cells_independently_verified": 27136,
+  "native_status": {
+    "EXPLICIT_ZERO": 3757,
+    "NUMERIC": 3617,
+    "BLANK": 19762
+  },
+  "exact_raw_to_native_display_checks": 1668,
+  "exact_raw_to_candidate_class_totals": 504,
+  "same_source_PCU_checks": {
+    "CONFIRMED": 161,
+    "UNRESOLVED": 449,
+    "CONTRADICTED": 2
+  },
+  "split_merged_totals_generated": 0,
+  "HTML_numeric_and_supported_format_comparison": "all19222 saved nonempty cells; no unclassified differences",
+  "PDF_row_comparison": "190 complete,54 excludingPHF extraction; merged columns not independent cell IDs",
+  "independent_formula_recovery": false,
+  "unique_vehicle_qualification": "UNRESOLVED",
+  "decision": "B_BOUNDED_LOCAL_DESCRIPTION_WITH_OFFICIAL_DISPLAY_READBACK",
+  "original_TV_P1_Yellow_unchanged": true,
+  "formal_progress_percent": 87,
+  "P21_STOP": true,
+  "new_network_calls": 0,
+  "accident_Outcome_reads": 0,
+  "new_models": 0,
+  "original_source_writes": 0,
+  "Git_mutations": 0,
+  "human_TV_P1R_acceptance": "pending"
+}

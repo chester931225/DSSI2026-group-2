@@ -1,0 +1,16 @@
+﻿id,status,issue,evidence_description,evidence,consequence
+U01,UNRESOLVED,公式未保存,8份XLSX與34個HTML工作表未見交通量計算公式；VML圖形公式不是交通計算。,evidence/*_metadata.json,可保留已核對欄；不可宣稱完整恢復原計算程式
+U02,PARTIAL,PCU年度證據不對稱,113調查!D142:L142、N140:N142及Q135:S138有原表當量／調整；114同處無保存。,source_PCU_coefficient_registry.csv,不得把113係數直接移植114
+U03,UNRESOLVED,公車當量,公車為獨立原生欄；沒有明示公車專屬PCU係數。,bus_large_vehicle_review.csv,正公車量的換算保留NA，不自設等同大型車
+U04,UNRESOLVED,機車二段與直進交疊,圖註指機車二段式左轉；沒有ID或兩階段跨方向追蹤規則。,motorcycle_two_stage_review.csv,另欄列示，不附加到獨立車輛數
+U05,UNRESOLVED,實體入口截面,照片／箭線不能完整指定調查員計數線、滑流道與分隔交會的唯一歸屬。,lane_scope_registry.csv,可描述原方向動作，不稱已認證完整截面總量
+U06,PARTIAL,空白與原始0,HTML常把XLSX明示0格式化為短橫；原始空白不等於0。基本表部分入口顯示0而主表留空。,html_worksheet_validation.csv,以OOXML原始值區分；禁止用HTML短橫一律設NA或0
+U07,CONTRADICTED,EI017主慢表互斥假設,原註記及36個相容窗支持右側為主表子範圍。,EI017_main_slow_overlap_validation.csv,不得再次加入表(慢)
+U08,UNRESOLVED,EI089分檔交疊,同名同日A/C同窗有值，兩分檔B/D入口與禁轉規則不同。,split_file_overlap_review.csv,不產生分檔合併總量
+U09,CONTRADICTED,獨立四捨五入百分比假設,部分機車比例與各類獨立round差1pp；194個有值比例列都加總1。,official_percentage_closure_review.csv,閉合殘差算式相容，但未恢復官方公式；不稱來源錯誤
+U10,CONTRADICTED,先合車道再四捨五入PCU假設,113 EI017 A右轉兩格差1 PCU；按各車道相同來源當量分開round再加相容。,PCU_rounding_scope_review.csv,只證算術次序差異，原單次round失配保留，不調係數
+U11,UNRESOLVED,尖峰選取演算法,原表有尖峰標籤，未保存完整選窗公式。滑動小時會共享15分鐘。,official_aggregation_mapping.csv,重現原標籤窗，不重選最大值，不把重疊小時相加
+U12,PARTIAL,PDF PHF文字擷取,54列PHF文字小數位置擷取受版面影響，其他列示數字仍可順序核對。,pdf_display_validation.csv,不把版面擷取問題當成PCU／車輛原值錯誤
+U13,PARTIAL,日期星期衝突,113 EI089(1)日期為2024-05-23週四，印刷星期Wed；(2)為Thu。,source_inventory.csv,保留原標籤與日曆星期，不修原檔
+U14,UNRESOLVED,跨年度代表性,兩個指定日與四小時尖峰，不是年度交通抽樣。,cross_year_definition_review.csv,只能觀測日差異，不作全年暴露或年度趨勢
+U15,UNRESOLVED,其他表單推廣,未檢查其餘18份Pilot表單，本輪不授權擴張。,semantics_review_protocol.json,不得自動修復原Pilot或擴站

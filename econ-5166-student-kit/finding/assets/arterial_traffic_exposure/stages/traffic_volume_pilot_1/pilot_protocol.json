@@ -1,0 +1,101 @@
+{
+  "id": "TV-P1",
+  "version": "1.0",
+  "frozen_at": "2026-12-04T09:36:49.913802+08:00",
+  "authority": "Student pasted TV-P1 instruction; acquisition audit accepted; formal progress 87%; P21 STOP retained",
+  "scope": "Offline 12 intersections / 24 station-years only; split files retained within station-year",
+  "no_network": true,
+  "no_accident_outcomes": true,
+  "no_models": true,
+  "no_bootstrap_MC": true,
+  "no_formal_research_writes": true,
+  "frame": "127 common (physical station code, NFKC/whitespace/臺台 normalized full name) pairs, intersections only",
+  "selection": {
+    "seed": 42,
+    "size": 12,
+    "replacement": false,
+    "features": "Existing acquisition metadata and existing OSM road classes only; never traffic count values or accident outcomes",
+    "order": [
+      "Retain the unique multi-file candidate EI089 (if frame contains it)",
+      "Greedy maximum coverage of candidate district sets, then new metadata strata; seeded tie order"
+    ],
+    "strata": [
+      "sheet-name layout signatures",
+      "observed direction-label count bins <=3 / 4 / >=5",
+      "any original Excel error / none",
+      "geometric candidate count 0 / 1 / 2-4 / >=5",
+      "OSM named-road class sets (candidate only)",
+      "printed weekday conflict / none"
+    ],
+    "score": "(new candidate districts, new strata, -already represented candidate districts); lexicographic descending; seed-42 tie rank then code/name",
+    "caveat": "All district, highway and approach features are unverified selection proxies, not location truth"
+  },
+  "geography": {
+    "G1": "Independent 113/114 survey diagram/approach/photograph evidence agrees with a unique at-grade named-road junction complex in original OSM node-way evidence; documented visual review required",
+    "G2": "Plausible named-road/topology candidates, but multiple complexes or missing important corroboration",
+    "G3": "Road names or broad area only",
+    "G4": "No reliable candidate or unresolved identity/grade conflict",
+    "coordinate_policy": "Never first/nearest/centroid. Preserve all candidate nodes. A multi-node junction complex has a node-set footprint, not an invented survey point. No automatic coordinate assignment.",
+    "cross_year": "Separate diagram + approach/full road identity review, not code/name/proximity alone",
+    "village_policy": "All compatible covered/touched villages; no single assignment at boundaries"
+  },
+  "parsing": {
+    "unit": "One original raw-sheet count cell with header/time/approach provenance",
+    "raw": "Preserve raw cell type, formula, cached value, blank/error and merged header source",
+    "standardized": "Separate candidate table, no imputation, no PCU reconstruction",
+    "aggregation": "Only documented mutually exclusive vehicle/movement/approach cells; motorcycle two-stage auxiliary counts never silently added; ambiguous definitions produce NA with reason",
+    "split_files": "Keep file IDs; deduplicate only identical explicit observation keys/counts with documented physical approach equivalence; conflicting or unproven overlap remains unaggregated"
+  },
+  "temporal": {
+    "T5": [
+      [
+        "Morning",
+        360,
+        540
+      ],
+      [
+        "Daytime",
+        540,
+        1020
+      ],
+      [
+        "Evening Peak",
+        1020,
+        1140
+      ],
+      [
+        "Evening",
+        1140,
+        1320
+      ],
+      [
+        "Late Night",
+        1320,
+        1800
+      ]
+    ],
+    "T1": "Explicit quarter-hour labels and all expected active count cells valid nonnegative integers, observed blank/zero distinction retained",
+    "T2": "Some valid cells / incomplete target window",
+    "T3": "Labels exist but observation or active header identity unresolved",
+    "T4": "Absent data or irreconcilable temporal conflict",
+    "common_rule": "Preserve all common valid quarter-hours and maximal contiguous windows; compare all shared peak intervals without choosing by traffic magnitude",
+    "no_annualization": true
+  },
+  "thresholds": {
+    "station_pairs": 12,
+    "station_years": 24,
+    "xlsx_readable_station_years": 24,
+    "high_confidence_same_site_pairs": 10,
+    "reliable_raw_extraction_station_years": 22,
+    "confirmed_aggregation_station_years": 22,
+    "comparable_common_peak_pairs": 10,
+    "complete_traceability": true,
+    "all_failures_recorded": true
+  },
+  "final": {
+    "Green": "All frozen engineering gates pass; human consideration only, no automatic expansion",
+    "Yellow": "Some gates fail with identified bounded repair requiring new authorization",
+    "Red": "Critical identity, counting or common-time issue cannot be reliably resolved from current evidence",
+    "stop": "After TV-P1 delivery, human review; no automatic all-city pipeline or formal Finding"
+  }
+}

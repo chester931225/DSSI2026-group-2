@@ -1,0 +1,18 @@
+{
+  "completed": "2026-12-04T19:23:13.346704+08:00",
+  "corridors": [
+    "中山北路",
+    "中華路",
+    "光復南路"
+  ],
+  "usable_native_corridors": [
+    "中山北路",
+    "中華路",
+    "光復南路"
+  ],
+  "failed_corridor_count": 0,
+  "stop_rule": "Stop B/S if >=2 of first3 lack any usable same-year pair",
+  "proceed_to_B": true,
+  "cost": 18,
+  "no_result_based_replacement": true
+}

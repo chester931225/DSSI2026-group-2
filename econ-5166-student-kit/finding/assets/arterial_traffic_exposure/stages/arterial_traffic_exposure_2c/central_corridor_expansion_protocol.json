@@ -1,0 +1,517 @@
+{
+  "task": "ATER-2C",
+  "created": "2026-12-04T20:12:30.420938+08:00",
+  "all_tasks": [
+    {
+      "batch": "A",
+      "corridor": "信義路",
+      "site_proxies": [
+        "intersections|EI048|信義路~基隆路",
+        "intersections|SI023|信義路~市府路",
+        "intersections|SI022|信義路~松仁路",
+        "intersections|SI024|信義路~莊敬路",
+        "intersections|EI046|信義路~敦化南路",
+        "intersections|EI045|信義路~復興南路",
+        "intersections|EI047|信義路~光復南路",
+        "intersections|EI044|信義路~建國南路"
+      ],
+      "candidate_count": 13,
+      "selected_station_years": [
+        "intersections|EI048|信義路~基隆路@@2024",
+        "intersections|EI048|信義路~基隆路@@2025",
+        "intersections|SI023|信義路~市府路@@2024",
+        "intersections|EI046|信義路~敦化南路@@2024",
+        "intersections|EI046|信義路~敦化南路@@2025",
+        "intersections|SI022|信義路~松仁路@@2024",
+        "intersections|EI045|信義路~復興南路@@2024",
+        "intersections|EI045|信義路~復興南路@@2025",
+        "intersections|SI024|信義路~莊敬路@@2024",
+        "intersections|EI047|信義路~光復南路@@2024",
+        "intersections|EI047|信義路~光復南路@@2025",
+        "intersections|EI044|信義路~建國南路@@2024",
+        "intersections|EI044|信義路~建國南路@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI048",
+        "SI023",
+        "SI022",
+        "SI024",
+        "EI046",
+        "EI045",
+        "EI047",
+        "EI044"
+      ]
+    },
+    {
+      "batch": "A",
+      "corridor": "南京東路",
+      "site_proxies": [
+        "intersections|EI021|南京東路~松江路",
+        "intersections|EI022|南京東路~建國北路",
+        "intersections|EI023|南京東路~復興北路",
+        "intersections|EI024|南京東路~敦化北路",
+        "intersections|EI025|南京東路~光復北路",
+        "intersections|EI026|南京東路~基隆路~塔悠路",
+        "intersections|EI020|南京東路~新生北路"
+      ],
+      "candidate_count": 14,
+      "selected_station_years": [
+        "intersections|EI021|南京東路~松江路@@2024",
+        "intersections|EI021|南京東路~松江路@@2025",
+        "intersections|EI022|南京東路~建國北路@@2024",
+        "intersections|EI022|南京東路~建國北路@@2025",
+        "intersections|EI023|南京東路~復興北路@@2024",
+        "intersections|EI023|南京東路~復興北路@@2025",
+        "intersections|EI024|南京東路~敦化北路@@2024",
+        "intersections|EI024|南京東路~敦化北路@@2025",
+        "intersections|EI025|南京東路~光復北路@@2024",
+        "intersections|EI025|南京東路~光復北路@@2025",
+        "intersections|EI026|南京東路~基隆路~塔悠路@@2024",
+        "intersections|EI026|南京東路~基隆路~塔悠路@@2025",
+        "intersections|EI020|南京東路~新生北路@@2024",
+        "intersections|EI020|南京東路~新生北路@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI021",
+        "EI022",
+        "EI023",
+        "EI024",
+        "EI025",
+        "EI026",
+        "EI020"
+      ]
+    },
+    {
+      "batch": "A",
+      "corridor": "忠孝東路",
+      "site_proxies": [
+        "intersections|EI033|忠孝東路~復興南路",
+        "intersections|EI034|忠孝東路~敦化南路",
+        "intersections|EI035|忠孝東路~光復南路",
+        "intersections|EI036|忠孝東路~基隆路",
+        "intersections|EI114|忠孝東路~松仁路",
+        "intersections|I010|忠孝東路~逸仙路"
+      ],
+      "candidate_count": 16,
+      "selected_station_years": [
+        "intersections|EI033|忠孝東路~復興南路@@2024",
+        "intersections|EI033|忠孝東路~復興南路@@2025",
+        "intersections|EI034|忠孝東路~敦化南路@@2024",
+        "intersections|EI034|忠孝東路~敦化南路@@2025",
+        "intersections|EI036|忠孝東路~基隆路@@2024",
+        "intersections|EI036|忠孝東路~基隆路@@2025",
+        "intersections|EI035|忠孝東路~光復南路@@2024",
+        "intersections|EI035|忠孝東路~光復南路@@2025",
+        "intersections|EI114|忠孝東路~松仁路@@2024",
+        "intersections|EI114|忠孝東路~松仁路@@2025",
+        "intersections|I010|忠孝東路~逸仙路@@2025"
+      ],
+      "is_existing_road_extension": true,
+      "anchor_order": [
+        "EI033",
+        "EI034",
+        "EI035",
+        "EI036",
+        "EI114",
+        "I010"
+      ]
+    },
+    {
+      "batch": "A",
+      "corridor": "基隆路",
+      "site_proxies": [
+        "intersections|EI048|信義路~基隆路",
+        "intersections|EI036|忠孝東路~基隆路",
+        "intersections|SI011|基隆路~松壽路",
+        "intersections|EI085|基隆路~市民大道",
+        "intersections|EI084|基隆路~八德路",
+        "intersections|EI086|基隆路~光復南路",
+        "intersections|EI057|和平東路~基隆路"
+      ],
+      "candidate_count": 22,
+      "selected_station_years": [
+        "intersections|EI048|信義路~基隆路@@2024",
+        "intersections|EI048|信義路~基隆路@@2025",
+        "intersections|EI036|忠孝東路~基隆路@@2024",
+        "intersections|EI036|忠孝東路~基隆路@@2025",
+        "intersections|SI011|基隆路~松壽路@@2025",
+        "intersections|EI085|基隆路~市民大道@@2024",
+        "intersections|EI085|基隆路~市民大道@@2025",
+        "intersections|EI084|基隆路~八德路@@2024",
+        "intersections|EI084|基隆路~八德路@@2025",
+        "intersections|EI057|和平東路~基隆路@@2024",
+        "intersections|EI057|和平東路~基隆路@@2025",
+        "intersections|EI086|基隆路~光復南路@@2024",
+        "intersections|EI086|基隆路~光復南路@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI048",
+        "EI036",
+        "SI011",
+        "EI085",
+        "EI084",
+        "EI086",
+        "EI057"
+      ]
+    },
+    {
+      "batch": "B",
+      "corridor": "敦化南路",
+      "site_proxies": [
+        "intersections|EI034|忠孝東路~敦化南路",
+        "intersections|EI046|信義路~敦化南路",
+        "intersections|EI056|和平東路~敦化南路",
+        "intersections|EI082|敦化南路~市民大道",
+        "intersections|EI083|敦化南路~基隆路"
+      ],
+      "candidate_count": 7,
+      "selected_station_years": [
+        "intersections|EI034|忠孝東路~敦化南路@@2024",
+        "intersections|EI034|忠孝東路~敦化南路@@2025",
+        "intersections|EI046|信義路~敦化南路@@2024",
+        "intersections|EI046|信義路~敦化南路@@2025",
+        "intersections|EI056|和平東路~敦化南路@@2024",
+        "intersections|EI056|和平東路~敦化南路@@2025",
+        "intersections|EI082|敦化南路~市民大道@@2024",
+        "intersections|EI082|敦化南路~市民大道@@2025",
+        "intersections|EI083|敦化南路~基隆路@@2024",
+        "intersections|EI083|敦化南路~基隆路@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI034",
+        "EI046",
+        "EI056",
+        "EI082",
+        "EI083"
+      ]
+    },
+    {
+      "batch": "B",
+      "corridor": "復興南路",
+      "site_proxies": [
+        "intersections|EI033|忠孝東路~復興南路",
+        "intersections|EI040|仁愛路~復興南路",
+        "intersections|EI045|信義路~復興南路",
+        "intersections|EI055|和平東路~復興南路",
+        "intersections|EI112|復興南路~市民大道"
+      ],
+      "candidate_count": 6,
+      "selected_station_years": [
+        "intersections|EI033|忠孝東路~復興南路@@2024",
+        "intersections|EI033|忠孝東路~復興南路@@2025",
+        "intersections|EI040|仁愛路~復興南路@@2024",
+        "intersections|EI040|仁愛路~復興南路@@2025",
+        "intersections|EI045|信義路~復興南路@@2024",
+        "intersections|EI045|信義路~復興南路@@2025",
+        "intersections|EI055|和平東路~復興南路@@2024",
+        "intersections|EI055|和平東路~復興南路@@2025",
+        "intersections|EI112|復興南路~市民大道@@2024",
+        "intersections|EI112|復興南路~市民大道@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI033",
+        "EI040",
+        "EI045",
+        "EI055",
+        "EI112"
+      ]
+    },
+    {
+      "batch": "B",
+      "corridor": "敦化北路",
+      "site_proxies": [
+        "intersections|EI006|民權東路~敦化北路",
+        "intersections|EI015|民生東路~敦化北路",
+        "intersections|EI024|南京東路~敦化北路",
+        "intersections|EI081|敦化北路~八德路"
+      ],
+      "candidate_count": 4,
+      "selected_station_years": [
+        "intersections|EI006|民權東路~敦化北路@@2024",
+        "intersections|EI006|民權東路~敦化北路@@2025",
+        "intersections|EI015|民生東路~敦化北路@@2024",
+        "intersections|EI015|民生東路~敦化北路@@2025",
+        "intersections|EI024|南京東路~敦化北路@@2024",
+        "intersections|EI024|南京東路~敦化北路@@2025",
+        "intersections|EI081|敦化北路~八德路@@2024",
+        "intersections|EI081|敦化北路~八德路@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI006",
+        "EI015",
+        "EI024",
+        "EI081"
+      ]
+    },
+    {
+      "batch": "B",
+      "corridor": "松江路",
+      "site_proxies": [
+        "intersections|EI021|南京東路~松江路",
+        "intersections|EI073|松江路~長安東路",
+        "intersections|EI074|松江路~市民大道~新生北路",
+        "intersections|NI034|民權東路~松江路"
+      ],
+      "candidate_count": 6,
+      "selected_station_years": [
+        "intersections|EI021|南京東路~松江路@@2024",
+        "intersections|EI021|南京東路~松江路@@2025",
+        "intersections|EI073|松江路~長安東路@@2024",
+        "intersections|EI073|松江路~長安東路@@2025",
+        "intersections|EI074|松江路~市民大道~新生北路@@2024",
+        "intersections|EI074|松江路~市民大道~新生北路@@2025",
+        "intersections|NI034|民權東路~松江路@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI021",
+        "EI073",
+        "EI074",
+        "NI034"
+      ]
+    },
+    {
+      "batch": "C",
+      "corridor": "仁愛路",
+      "site_proxies": [
+        "intersections|EI040|仁愛路~復興南路",
+        "intersections|EI041|仁愛路~光復南路",
+        "intersections|EI039|仁愛路~建國南路",
+        "intersections|EI038|仁愛路~新生南路",
+        "intersections|SI006|仁愛路~基隆路"
+      ],
+      "candidate_count": 11,
+      "selected_station_years": [
+        "intersections|EI040|仁愛路~復興南路@@2024",
+        "intersections|EI040|仁愛路~復興南路@@2025",
+        "intersections|EI041|仁愛路~光復南路@@2024",
+        "intersections|EI041|仁愛路~光復南路@@2025",
+        "intersections|EI039|仁愛路~建國南路@@2024",
+        "intersections|EI039|仁愛路~建國南路@@2025",
+        "intersections|EI038|仁愛路~新生南路@@2024",
+        "intersections|EI038|仁愛路~新生南路@@2025",
+        "intersections|SI006|仁愛路~基隆路@@2024"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI040",
+        "EI041",
+        "EI039",
+        "EI038",
+        "SI006"
+      ]
+    },
+    {
+      "batch": "C",
+      "corridor": "和平東路",
+      "site_proxies": [
+        "intersections|EI053|和平東路~新生南路",
+        "intersections|EI054|和平東路~建國南路",
+        "intersections|EI055|和平東路~復興南路",
+        "intersections|EI056|和平東路~敦化南路",
+        "intersections|EI057|和平東路~基隆路",
+        "intersections|EI052|和平東路~金山南路"
+      ],
+      "candidate_count": 9,
+      "selected_station_years": [
+        "intersections|EI053|和平東路~新生南路@@2024",
+        "intersections|EI053|和平東路~新生南路@@2025",
+        "intersections|EI054|和平東路~建國南路@@2024",
+        "intersections|EI054|和平東路~建國南路@@2025",
+        "intersections|EI056|和平東路~敦化南路@@2024",
+        "intersections|EI056|和平東路~敦化南路@@2025",
+        "intersections|EI055|和平東路~復興南路@@2024",
+        "intersections|EI055|和平東路~復興南路@@2025",
+        "intersections|EI057|和平東路~基隆路@@2024",
+        "intersections|EI057|和平東路~基隆路@@2025",
+        "intersections|EI052|和平東路~金山南路@@2024",
+        "intersections|EI052|和平東路~金山南路@@2025"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI053",
+        "EI054",
+        "EI055",
+        "EI056",
+        "EI057",
+        "EI052"
+      ]
+    },
+    {
+      "batch": "C",
+      "corridor": "忠孝西路",
+      "site_proxies": [
+        "intersections|EI027|忠孝西路~中華路~塔城街",
+        "intersections|EI028|忠孝西路~重慶北路",
+        "intersections|EI029|忠孝西路~中山北路",
+        "intersections|I003|忠孝西路~西寧南路",
+        "intersections|SI028|忠孝西路~館前路"
+      ],
+      "candidate_count": 9,
+      "selected_station_years": [
+        "intersections|EI027|忠孝西路~中華路~塔城街@@2024",
+        "intersections|EI027|忠孝西路~中華路~塔城街@@2025",
+        "intersections|EI028|忠孝西路~重慶北路@@2024",
+        "intersections|EI028|忠孝西路~重慶北路@@2025",
+        "intersections|EI029|忠孝西路~中山北路@@2024",
+        "intersections|EI029|忠孝西路~中山北路@@2025",
+        "intersections|I003|忠孝西路~西寧南路@@2024",
+        "intersections|SI028|忠孝西路~館前路@@2024"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI027",
+        "EI028",
+        "EI029",
+        "I003",
+        "SI028"
+      ]
+    },
+    {
+      "batch": "C",
+      "corridor": "民權東路",
+      "site_proxies": [
+        "intersections|EI002|民權東路~中山北路",
+        "intersections|EI004|民權東路~建國北路",
+        "intersections|EI005|民權東路~復興北路",
+        "intersections|EI006|民權東路~敦化北路",
+        "intersections|EI007|民權東路~光復北路",
+        "intersections|NI034|民權東路~成功路~金湖路~康寧路",
+        "intersections|NI034|民權東路~松江路"
+      ],
+      "candidate_count": 14,
+      "selected_station_years": [
+        "intersections|EI006|民權東路~敦化北路@@2024",
+        "intersections|EI006|民權東路~敦化北路@@2025",
+        "intersections|EI002|民權東路~中山北路@@2024",
+        "intersections|EI002|民權東路~中山北路@@2025",
+        "intersections|EI004|民權東路~建國北路@@2024",
+        "intersections|EI004|民權東路~建國北路@@2025",
+        "intersections|EI005|民權東路~復興北路@@2024",
+        "intersections|EI005|民權東路~復興北路@@2025",
+        "intersections|NI034|民權東路~松江路@@2025",
+        "intersections|EI007|民權東路~光復北路@@2024",
+        "intersections|EI007|民權東路~光復北路@@2025",
+        "intersections|NI034|民權東路~成功路~金湖路~康寧路@@2024"
+      ],
+      "is_existing_road_extension": false,
+      "anchor_order": [
+        "EI002",
+        "EI004",
+        "EI005",
+        "EI006",
+        "EI007",
+        "NI034"
+      ]
+    }
+  ],
+  "station_year_cap": 120,
+  "planned_unique_station_years": 100,
+  "planned_workbooks": 100,
+  "selection_sha256": "1655735aa4cebc5d3128e141efac14f100b919a92f1991c9000ed8a376788713",
+  "candidate_inventory_sha256": "f52cbe2e5e983a7fd17a17984fc27a55b03595f2388c1b62ae1a78ffc58c0cf1",
+  "topology_screen_sha256": "96964816687b2056b6781bc216d85212e20462ea4b775a090b1712f79ab6751b",
+  "input_pins_sha256": "5be8fe6f75662b04a57121d7e056d9c935d2123abf07408b4142514b3d559524",
+  "batch_order": [
+    "A",
+    "B",
+    "C"
+  ],
+  "budget_by_first_batch": {
+    "A": 39,
+    "B": 27,
+    "C": 34
+  },
+  "all_twelve_protected_minimum": "Allocate first two workbook-bearing catalogue sites for each task before round-robin additions; all planned sources frozen before A",
+  "selection_rule": "Fixed metadata anchor chains from user requested Xinyi/eastward leads and intersection network identity; source values never used. Minimum two per task, then round-robin anchor position across all12. Both available years kept, same code different full-name identities separate. Full proxy Unicode tie; no failure replacements or extra stations.",
+  "count_policy": "Conservatively charge each selected physical proxy-year once, including prior sources when reviewing a new arterial direction. Reuse exact parsed OOXML/native cells where SHA matches; no free new approach review. Old already-qualified path/metric carry-forward unchanged costs0.",
+  "stop_gate": "After each batch, if >=75% of source workbooks structurally unreadable or >=75% of selected task roads lack any labelled native count evidence due the SAME common data problem, stop later detail, record specific uncompleted reasons for all12. Mere road-specific topology/parallel/cross-section failure does not cancel other designated tasks.",
+  "definitions": {
+    "Base6": [
+      "motorway",
+      "motorway_link",
+      "trunk",
+      "trunk_link",
+      "primary",
+      "primary_link"
+    ],
+    "Expanded8": [
+      "motorway",
+      "motorway_link",
+      "trunk",
+      "trunk_link",
+      "primary",
+      "primary_link",
+      "secondary",
+      "secondary_link"
+    ],
+    "Urban_surface_candidate": "Unchanged primary/secondary surface core only; trunk/link separately pending"
+  },
+  "windows": [
+    [
+      420,
+      540
+    ],
+    [
+      1020,
+      1140
+    ]
+  ],
+  "common_core": "All source-compatible endpoint candidate shortest routes retained. Only identical contiguous original directed edges common to all variants may be proxy span; no first/nearest/volume route selection. Adjacency considers compatible reviewed metric endpoints; unqualified intervening source retained.",
+  "local_PBF": "Original full historical snapshot only, source metadata-derived selected corridor envelope; keep original tag/order, nodes and touching restrictions; diagnostics do not authorize named/link/class redefinition.",
+  "cores": {
+    "信義計畫區附近": [
+      "信義路",
+      "基隆路",
+      "忠孝東路",
+      "松仁路",
+      "市府路",
+      "松壽路",
+      "逸仙路",
+      "莊敬路"
+    ],
+    "東區商圈候選": [
+      "忠孝東路",
+      "敦化南路",
+      "復興南路",
+      "光復南路"
+    ],
+    "南京金融商辦走廊候選": [
+      "南京東路"
+    ],
+    "民生敦北商辦候選": [
+      "敦化北路",
+      "民生東路"
+    ],
+    "中山松江商辦走廊候選": [
+      "中山北路",
+      "松江路"
+    ],
+    "臺北車站西區核心候選": [
+      "忠孝西路",
+      "中華路"
+    ],
+    "大安文教住宅走廊候選": [
+      "和平東路",
+      "仁愛路",
+      "敦化南路"
+    ]
+  },
+  "core_scope": "Named corridor and compatible village registry, not official commercial/core polygons; Xinyi additionally anchored source cross-streets/segments and nearby road topology, not whole信義區",
+  "ordinary_motorcycle": "General-lane straight original機車 action only; separately labelled二段式 never added, no independent journey or unique vehicle claim",
+  "forbidden": [
+    "external download/API/payment/contact",
+    "accident Outcome/residuals/clustering or matching",
+    "models/MC/bootstrap/forecast/AADT/VKT/annual exposure/rates",
+    "old source/Dataset/PROJECT/Git/progress mutation",
+    "final village selection or automatic ATER3"
+  ],
+  "progress": 87,
+  "P21_STOP": true
+}

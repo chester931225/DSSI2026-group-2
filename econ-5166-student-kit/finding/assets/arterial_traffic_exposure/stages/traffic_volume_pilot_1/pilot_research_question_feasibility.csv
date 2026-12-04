@@ -1,0 +1,4 @@
+﻿id,question,qualification,current_support,partial_support,unsupported,outcome_read
+TV-B1,交通量與路口事故負擔,NOT_QUALIFIED_NOW; future limited proxy design only,特定日／窗的原生車道計數描述；可討論長期代理的測量限制,若另授權且先解決同址、計數定義與事故同窗，才可能有限描述性補充,事故風險、交通暴露校正、全年事故offset、因果或年度交通趨勢,False
+TV-B2,車種轉向交通組成對應事故組成,PARTIAL_NATIVE_DESCRIPTION; accident comparison not executed,同一明確原生車道／動作／車種、共同15分鐘窗的可讀數值；原始輛與PCU分開,完整互斥分母／二段式去重與進出口定義確認後才有組成比較可能,將未確認欄直接正規化成路口組成、用空白補0、同里兩年全天事故的暴露推論,False
+TV-B3,道路結構與交通活動,PARTIAL_GEOGRAPHIC_DESIGN; no association estimated,9組操作性G1的原節點集合、道路身分與候選空間設計；明示局部日期交通資料,未來可在定義一致的局部單位作描述研究；仍需解決計數範圍及選樣限制,全市道路代表性、因果效果、以OSM功能類別預測未觀測交通量,False
