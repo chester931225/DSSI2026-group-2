@@ -1,0 +1,11 @@
+{
+  "stage": "P19 to P20 seal",
+  "initial_seal_completed": false,
+  "error": "Finalizer passed formal_inference twice to checkpoint dictionary; exception before P20 write and before manifest seal.",
+  "correction": "Changed caller keyword to formal_inference_status; original frozen control and all numerical helpers unchanged.",
+  "new_fits": 0,
+  "new_covariance": 0,
+  "new_MC": 0,
+  "bootstrap": 0,
+  "notebook_review_repeated": false
+}

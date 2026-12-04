@@ -1,0 +1,117 @@
+{
+  "sources": {
+    "data/processed/taipei_crashes_2024_2025_standardized.csv": "b2ac0704068319b74f9aef2a28ad810d0cef473894a2a5cd23976f3fa7d2c252",
+    "data/processed/taipei_crash_spatial_assignment_2024_2025.csv": "2abcb5a69c8998c2f8b40c975404b93d629fd725899f74afc991f349d9201ba5"
+  },
+  "date_village_path": "data/processed/unit65b_inference/taipei_daily_village_sufficient_statistics.csv",
+  "date_village_SHA": "c975716c6c291993e614d4e4c8023b5520d726d3d33431fa7d639fa44e0e9ee0",
+  "date_village_shape": [
+    333336,
+    18
+  ],
+  "city_path": "data/processed/unit65b_inference/taipei_daily_city_sufficient_statistics.csv",
+  "city_SHA": "7b98c0907c4d457c45e6866ccfdd9057b07aad799be7a4fa51365cb9018bd6e6",
+  "calendar_days": 731,
+  "source_dates_missing": [],
+  "S0_count": 44212,
+  "date_missing_S0": 0,
+  "city_min_daily_S0": 6,
+  "source_reporting_completeness_claim": false,
+  "zero_policy": "Each calendar day has actual source records; unobserved village-day combinations are count0 within this source, not assurance of full real-world reporting",
+  "T5": "06–09/09–17/17–19/19–22/22–06; not commuting purpose",
+  "known_injury_sum_not_independent_people": true,
+  "original_model_fits": 0,
+  "checks": [
+    {
+      "column": "accident_count",
+      "source_pooled_column": "observed_accident_count",
+      "exact": true,
+      "sum": 44212
+    },
+    {
+      "column": "injuries_observed_sum",
+      "source_pooled_column": "injuries_observed_sum",
+      "exact": true,
+      "sum": 58663
+    },
+    {
+      "column": "injuries_valid_accident_count",
+      "source_pooled_column": "injuries_valid_accident_count",
+      "exact": true,
+      "sum": 44211
+    },
+    {
+      "column": "intersection_numerator",
+      "source_pooled_column": "intersection_numerator",
+      "exact": true,
+      "sum": 26899
+    },
+    {
+      "column": "intersection_denominator",
+      "source_pooled_column": "intersection_denominator",
+      "exact": true,
+      "sum": 44197
+    },
+    {
+      "column": "rear_end_numerator",
+      "source_pooled_column": "rear_end_numerator",
+      "exact": true,
+      "sum": 6383
+    },
+    {
+      "column": "rear_end_denominator",
+      "source_pooled_column": "rear_end_denominator",
+      "exact": true,
+      "sum": 44197
+    },
+    {
+      "column": "pedestrian_collision_numerator",
+      "source_pooled_column": "pedestrian_collision_numerator",
+      "exact": true,
+      "sum": 3936
+    },
+    {
+      "column": "pedestrian_collision_denominator",
+      "source_pooled_column": "pedestrian_collision_denominator",
+      "exact": true,
+      "sum": 44197
+    },
+    {
+      "column": "T5_0_count",
+      "source_pooled_column": "T5_0_count",
+      "exact": true,
+      "sum": 7406
+    },
+    {
+      "column": "T5_1_count",
+      "source_pooled_column": "T5_1_count",
+      "exact": true,
+      "sum": 20455
+    },
+    {
+      "column": "T5_2_count",
+      "source_pooled_column": "T5_2_count",
+      "exact": true,
+      "sum": 6659
+    },
+    {
+      "column": "T5_3_count",
+      "source_pooled_column": "T5_3_count",
+      "exact": true,
+      "sum": 5578
+    },
+    {
+      "column": "T5_4_count",
+      "source_pooled_column": "T5_4_count",
+      "exact": true,
+      "sum": 4114
+    },
+    {
+      "column": "T5_n",
+      "source_pooled_column": "T5_n",
+      "exact": true,
+      "sum": 44212
+    }
+  ],
+  "annual_recovery_exact": true
+}

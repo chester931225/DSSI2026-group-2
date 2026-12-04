@@ -1,0 +1,1147 @@
+{
+  "unit": "6.5B",
+  "UTC": "2026-12-03T07:31:43.552736+00:00",
+  "files": {
+    "data/code/prepare_unit65b_daily_sufficient_statistics.ipynb": {
+      "bytes": 33162,
+      "sha256": "22658bcafd857bc39573ef26dc92bd200fd01613ed0b7fed2cba828fed567437"
+    },
+    "data/code/unit65b_temporal_independent.py": {
+      "bytes": 2661,
+      "sha256": "17a2bfa06d3139a09ed7bd221192e1a3a96c62313c1e5077fe6c5ea609828669"
+    },
+    "data/code/unit65b_temporal_preparation.py": {
+      "bytes": 6187,
+      "sha256": "8f680acf29724b030ad2109d3269b807c7fcd0d95e83ae015ac271b60609ccbc"
+    },
+    "data/processed/unit65b_inference/taipei_daily_city_sufficient_statistics.csv": {
+      "bytes": 45804,
+      "sha256": "7b98c0907c4d457c45e6866ccfdd9057b07aad799be7a4fa51365cb9018bd6e6"
+    },
+    "data/processed/unit65b_inference/taipei_daily_sufficient_statistics_documentation.ipynb": {
+      "bytes": 85743,
+      "sha256": "c24e5da996ecf9ef33b9dd31cdd113c8cd1d0385f784275643d51e15d108d455"
+    },
+    "data/processed/unit65b_inference/taipei_daily_village_sufficient_statistics.csv": {
+      "bytes": 19333818,
+      "sha256": "c975716c6c291993e614d4e4c8023b5520d726d3d33431fa7d639fa44e0e9ee0"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/authorized_request.txt": {
+      "bytes": 41157,
+      "sha256": "e9e517128dfe85823adf84d5c62c5244e5cf3537163d988a0631477adeb9b695"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/calendar_seasonality_descriptive.csv": {
+      "bytes": 7496,
+      "sha256": "500d679b353911afca410fc91218f9c8efd6218393e37328e6bf078afdddd618"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/chapter6_final_inference_qualification_report.md": {
+      "bytes": 31552,
+      "sha256": "6d397728d8fc20518ec15eb03b802336359575ff86017f0526519473b12a251b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/chapter6_final_student_decision_handoff_v3.json": {
+      "bytes": 1015,
+      "sha256": "c7fe786e085aaf8920b8f236ea90a011dab77a218114a42b41b19cbd905e4878"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/chapter7_inference_readiness_protocol.json": {
+      "bytes": 4061,
+      "sha256": "d9612b93c0cf3f50cb340711109b715ac881dab25418a2c323a80cb1fad7cb2e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/chapter7_inference_requirements.md": {
+      "bytes": 932,
+      "sha256": "36c709256f596a57cd198e4d97c5d02cafaf2371fb1bd4ea6851948c997ff059"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/chapter7_inference_reuse_matrix.csv": {
+      "bytes": 2344,
+      "sha256": "59dc9d301704ad0890eb33fa95fdadca719896a04703baa3ecc12c8e3a95357b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I00.json": {
+      "bytes": 602,
+      "sha256": "54bace2b2c4a9c95ca9049c4b10c576a5d74b0a41744dc4d816b8b8ffb3f1868"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I01.json": {
+      "bytes": 549,
+      "sha256": "533d5db363040a97bb9c4e6b1616dd26bfac5570e68a473607b46b391c2c011d"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I02.json": {
+      "bytes": 567,
+      "sha256": "925b9c7a21dc4042069e4048026fda9a8f8e8fe6fd3e45681fced3f7e2a2cfe2"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I03.json": {
+      "bytes": 549,
+      "sha256": "17be093f15f729482ff0ac84bb10bc9de94a0192d1d85af49397f30301a31c48"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I04.json": {
+      "bytes": 560,
+      "sha256": "e6b4ea3e9b7e3c89f4c98b9461cf3c1de0b62e8cd7d22b8ffae56fd60dfbb2a1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I05.json": {
+      "bytes": 571,
+      "sha256": "ec3fbbb2d6eb30ccb11fedbc0e9420691065c02b4382a5d090543b651ff7924e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I06.json": {
+      "bytes": 583,
+      "sha256": "a6d5d089ebdee5de8cb3b6b80531c3f43b3095fe1b2cf6da404bfa42f7720fff"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I07.json": {
+      "bytes": 813,
+      "sha256": "9988447d3e2629a144a2ad1793617d7f10f3172af9b7ac2e0a86a302bd221f6c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I08.json": {
+      "bytes": 600,
+      "sha256": "72d644ff8baba5288661c6640da42f354b2ac23f3bb62cc02db5e66511328eb3"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I09.json": {
+      "bytes": 601,
+      "sha256": "61c74abe5db1f1971354a9f11a8bd16fda2492c3027ae2e2ba04c27dcb931c0a"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I10.json": {
+      "bytes": 658,
+      "sha256": "118bedf2a56acaf0e17d5ac9e55645fa0a3d1154c5a1e42ee79708f06d2e3911"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I11.json": {
+      "bytes": 602,
+      "sha256": "6511369b674737cb18c2f67f36986c2c69d007bd0d0302645ba5a8055f2058d5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I12.json": {
+      "bytes": 540,
+      "sha256": "32c1456c7bcc6869f1f169d461d2876a256006953dc33e6935583fae456aaa40"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I13.json": {
+      "bytes": 546,
+      "sha256": "9ff1f852024c4cf0b3792d8a1aff59b5746c91d270fb1e2066dc79315d72bed6"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I14.json": {
+      "bytes": 591,
+      "sha256": "900d5857d423f0de1251a058a797f9f17af7013bc11d6c1ef989b443f6d93c4f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/checkpoint_I15.json": {
+      "bytes": 839,
+      "sha256": "d1a9244b16bbd43cb7c0b7dbcec5724190a759d3ebbd2b8aba348f59821a0102"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/effective_primary_model_bindings.csv": {
+      "bytes": 1700,
+      "sha256": "0adec881599b16176600fedae8c9010f5bb2cdddcec23144ab6fc3d3c31b84cd"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/environment_inventory.json": {
+      "bytes": 431,
+      "sha256": "1b5e09bb98c4dec5fb477b00c83669fb9b84fb3bb10295e85c5707ab463473c3"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/F-intersection_ratio-S3-E__wendland4000.npz": {
+      "bytes": 27009,
+      "sha256": "99ddf182e5bf8f11fdfa2c725f255f62795f4d9b252424d64ffa478192420d4e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/F-intersection_ratio-S3-E__wendland8000.npz": {
+      "bytes": 27010,
+      "sha256": "1916b6116dfc1594a796862410c026cc825bb02e8f64299fb97da3d172f26d14"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/F-pedestrian_collision_ratio-S3-E__wendland4000.npz": {
+      "bytes": 26972,
+      "sha256": "9379388ae688f4d525d33e1188fb817dbebe440339c4ca208b7632576d0c4cd2"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/F-pedestrian_collision_ratio-S3-E__wendland8000.npz": {
+      "bytes": 26976,
+      "sha256": "6de208ecadfa07ae7e564f96fa515cd06e4064409ef8bbecc7d2f8f15bf5734f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/F-rear_end_ratio-S3-E__wendland4000.npz": {
+      "bytes": 27004,
+      "sha256": "9a592133ff514d18b17d603d221366f1771871ceae218f8668b7552047dea05c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/F-rear_end_ratio-S3-E__wendland8000.npz": {
+      "bytes": 27007,
+      "sha256": "791a762c4503f8aac3826ad2f5954a92bd548ee7559876e2bcad178ab6414d0e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/M-T5-S3-E__wendland4000.npz": {
+      "bytes": 126457,
+      "sha256": "69e2c020e0349d7856108272c1eaf1c131f0945b279fd2715d6e3564bb4efb22"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/M-T5-S3-E__wendland8000.npz": {
+      "bytes": 126560,
+      "sha256": "c80d29ede60bcde222862993c9d00fecb0aef5686632c203254ab5ecfa1855da"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/P-J-freeA-S3__wendland4000.npz": {
+      "bytes": 31475,
+      "sha256": "e8d63cdbdd166b0d070ee899439e02c3a970be4b8472d293ff68ab2a0f4beb9c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/P-J-freeA-S3__wendland8000.npz": {
+      "bytes": 31479,
+      "sha256": "f59507954641cc9d39c2b4d35bd784f35779c98d7bd6fb00a5c8860eee6cac06"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/P-N-areaTime-S3__wendland4000.npz": {
+      "bytes": 27152,
+      "sha256": "a3cc617ad63fc560ecb4891690acfa55918e1090be2b954e5dbe9bdd3f34d1e4"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/P-N-areaTime-S3__wendland8000.npz": {
+      "bytes": 27144,
+      "sha256": "170def15b2d97dd16eb7775b633b55ee4437e4ad463779013b070e48eedbb00a"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/P-N-freeA-S3__wendland4000.npz": {
+      "bytes": 31500,
+      "sha256": "edb3bca320e35adbcfa5d5cdfbb6c955167dd35d32d252c7180b8acd0d8bd206"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance/P-N-freeA-S3__wendland8000.npz": {
+      "bytes": 31498,
+      "sha256": "9090c63dc5403a6e272f56c0cb9e24143fb280e668955c1d9a6b4e1d3ca67fa6"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/extra_covariance_ledger.json": {
+      "bytes": 25208,
+      "sha256": "659638f6934ec818108ae764c5b46c2d36d21d263c65f36939ed5a5f2fd44089"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F01.png": {
+      "bytes": 72504,
+      "sha256": "3e96f3215b73052f2e7786d7d9d4af1bfb1fd95752b82e8bb9287a3bea1ba15e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F02.png": {
+      "bytes": 128303,
+      "sha256": "fd75b03e1420659abf8f007eba8f2b3f68a65ca61fb51313f062afb08320c663"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F03.png": {
+      "bytes": 129307,
+      "sha256": "212b445655fe4901eb499deea39d355b09c4e4a0dc56290166c2434f6d90bfd1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F04.png": {
+      "bytes": 92561,
+      "sha256": "2ab1f0ff0efb68927f8fbb56d30b4b6d50cfff8179d9259abf239ffb3e5917e8"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F05.png": {
+      "bytes": 173693,
+      "sha256": "a1c4d4ead6e9dc42812afdf6749c9887965321755ee78e5fa5eb13c91ad35e43"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F06.png": {
+      "bytes": 344988,
+      "sha256": "979a7b6120cc9444cff5b386ab96e5f9a90df025c13737b25b930ddb71206b71"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F07.png": {
+      "bytes": 46591,
+      "sha256": "4b70c3d75af1803a5b70e806a82a6c07b72bff74ace8d1c92bbf98187ac36eae"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F08.png": {
+      "bytes": 73711,
+      "sha256": "7855eb55e6d5e0f625c25df3401fe0be62de6a2aa2c4545821c139db5b04f260"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F09.png": {
+      "bytes": 95819,
+      "sha256": "614bae43e61eba6b0a1f71c18b1af19904d96894b2c1aabbcda7fa239d1d904a"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F10.png": {
+      "bytes": 96224,
+      "sha256": "3604f8748b3015aaace8d5d8f420b58a1672a646644f6d738975b9c27630c036"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F11.png": {
+      "bytes": 83807,
+      "sha256": "d8cdf2bdd2ca0948f819c0f3880673c89ec770e2d3e5a62771f00d2d559417af"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F12.png": {
+      "bytes": 94827,
+      "sha256": "3c35e39911579add4ebe934ab25cd097b50b9fb2104ede786565f5e5a7383c06"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F13.png": {
+      "bytes": 131596,
+      "sha256": "0e5e14dfe25de74a9048aa87bae5f8465245c14d470a29894baad9aa88f708e9"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F14.png": {
+      "bytes": 110875,
+      "sha256": "6b497022916c5e15fdb6cf263fa1d89553833b0aec268cbca6b71bd87ba113a3"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F15.png": {
+      "bytes": 115312,
+      "sha256": "ad76c87b9dce596f220d91c8fb25792dc9a78416dc609da4ce3bebc80010d1d1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/F16.png": {
+      "bytes": 94289,
+      "sha256": "0caf8fc89ad25bdcbd6f7fe931a220d396490e363f04615e06d68d071d0c4c7c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/figure_registry.csv": {
+      "bytes": 2682,
+      "sha256": "67c4e211a3cbf5d6f7f7c557523e56260cd2f16350db52748f4b8d5c4ee7b9ca"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/git_final_state.json": {
+      "bytes": 1027,
+      "sha256": "1496752067eb96996c845def148a0f1456158bbc0b0053a3e2e8e6a9f2d0a732"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/holm_adjustment_audit_v3.csv": {
+      "bytes": 1191,
+      "sha256": "70babb29fa84cdeaaedefef3e98669eaf5dee976bbf1fb6b40e1e8e34dcf4d72"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/inference_gate_reassessment.csv": {
+      "bytes": 1249,
+      "sha256": "24c57591bed3d62f38dc129b157b7820be47a29290e9ab93be7ec5f9c033365b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/inference_method_comparison.csv": {
+      "bytes": 1683,
+      "sha256": "098e65634e6b2783e4a6b8f70af5bb8be8dc35a02e939e3722446ea53b26d8b9"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/inference_method_eligibility_registry.json": {
+      "bytes": 58502,
+      "sha256": "b88835806870895b2448177dcbad73358c246438337b45b81fe8aa8974bcca41"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/inference_method_qualification_registry.csv": {
+      "bytes": 28207,
+      "sha256": "4c891020b1660f9327cf04558610a8cb969c004720a875e6a998beca504e558f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/inference_protocol_amendment_proposed.json": {
+      "bytes": 3986,
+      "sha256": "f9c3be42f239c89faa4986fef8e1ff3bf56e19bca352f28409da675e0c2bad0d"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/inference_protocol_binding.json": {
+      "bytes": 316,
+      "sha256": "32eda47d5eb90aa6cea5988729391eae20b2f6d972f036217512922ad064e58f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/inference_target_comparison.csv": {
+      "bytes": 1522,
+      "sha256": "e39e40303ca360ceb9637b76f4e0c3769d1cbf8dba5518f7529e4b83ddb9a4e5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S0_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "d7209802ede7b71e02fb2e54d9f94633d085f1078e9d5fad9eeab1f1fbfb0abf"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S0_alternative.jsonl": {
+      "bytes": 832021,
+      "sha256": "8d4161b2edad36717308628a1a5e520a21e75b2fe7e8cce7a142a7a3cad5d66b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S0_null.complete.json": {
+      "bytes": 202,
+      "sha256": "3c025a8a3ec9007c08f532e9323b7082e780c840f5f1207c62aa3f1f5d72ee39"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S0_null.jsonl": {
+      "bytes": 806011,
+      "sha256": "e1a35d6ab5181983317786caa64d496cf02ae0fd2fb76f3666143e192b5e75d4"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S1_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "3709d24a4a7c4693ef605d6a65dcc01bac96ea5860374576ddc1503036399cb6"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S1_alternative.jsonl": {
+      "bytes": 832154,
+      "sha256": "1eb47ecbed069e47fafeb4b1da7b1f1f6ed61ed9d6bee3597b8b9cd107b3d473"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S1_null.complete.json": {
+      "bytes": 202,
+      "sha256": "4af0753e3795c33f085766288c523bebb6fa5d7dca0dfd64ee6603bc89edc00c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S1_null.jsonl": {
+      "bytes": 805998,
+      "sha256": "1c46de48963133b596fc3123683ed56eaa98004715c8a609bf3ca73215a23f76"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S2_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "59fcee8f56af1befd9e3367d9e6fe4e4d5238e587d9b514c83fb6df3cde61d23"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S2_alternative.jsonl": {
+      "bytes": 832382,
+      "sha256": "e07b0c5973a8757480c7984c9b5beaa39d2d4cab9e57774573d66c05d35b3db1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S2_null.complete.json": {
+      "bytes": 202,
+      "sha256": "827d5b8d43cb5eb872e440cd1c01786cb47fee915a8896b3940836693603bd5b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S2_null.jsonl": {
+      "bytes": 806352,
+      "sha256": "767a8ef44a65c1ce07888a6981286eddd2e28bfca1a05079815b0c9cc3e11649"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S3_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "667d13be158dfc1b8614d4dbd707a4f6587ff34399940fd7c37cc234ed84a4ff"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S3_alternative.jsonl": {
+      "bytes": 832848,
+      "sha256": "7bcf4a22d78e142962540aca892245400887bb8bbda28540563d8e4e449dbf95"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S3_null.complete.json": {
+      "bytes": 202,
+      "sha256": "8750c139ddb561c593d4245ea66a2f3fdaa10c07eea5e776498c524266d2cccd"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/00_S3_null.jsonl": {
+      "bytes": 806929,
+      "sha256": "543978dbdc72376a01c6396191ab9121e18c0c94909a101de19a1e61595eef72"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S0_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "15804f2dd2f605ecf6d9fdded16359b501dadade6161b13dcb1d00bb6f0391bb"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S0_alternative.jsonl": {
+      "bytes": 1616872,
+      "sha256": "c8f49a1eaf91565f0bda37966106de39d66891ba0068947b8cd0fa1b9a7989ae"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S0_null.complete.json": {
+      "bytes": 201,
+      "sha256": "b535d55bc0e97f1f5d00f308a315d0ab3b7f7e3e7fda63504f35d114c4313dab"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S0_null.jsonl": {
+      "bytes": 1558483,
+      "sha256": "43053ed2f018dd247f3f4c4488f5f82b8ef620aadc6967c6370dc13155168b68"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S1_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "562d4f55b31bed924daca7d5e7e7d1218232bca49c9f8499110c88a0156e35a0"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S1_alternative.jsonl": {
+      "bytes": 1616931,
+      "sha256": "9edd2c5fee53fe154c2878559b7d3203c2145244fbcae140929dfdf9ff29eeda"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S1_null.complete.json": {
+      "bytes": 202,
+      "sha256": "d1e0d7dffe033a431f3b3257fd9eab86e855ffecfe70e8a7a257e325d87e4e4b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S1_null.jsonl": {
+      "bytes": 1558559,
+      "sha256": "fcad7a14b7b5c21b452b925afa3d5328a05780de68f36c95b47c7da457c654de"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S2_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "702a7d5a2c6c0d5a0508c1418fa7c373e524a641933bce42191b2d591e364b39"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S2_alternative.jsonl": {
+      "bytes": 1617064,
+      "sha256": "6dfb464b88394f64ac5bcee9042caf6bbe9534b29db5724868367fcefe5f7584"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S2_null.complete.json": {
+      "bytes": 202,
+      "sha256": "ca606123c77b41e7a52631dfec9a46cf86cde8eb467432cd1b3a0e31df28c5e1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S2_null.jsonl": {
+      "bytes": 1559574,
+      "sha256": "24b9f8d798cda084e4d697f7e2e0e0acc1b2611a8177f158eca3c25a99895b97"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S3_alternative.complete.json": {
+      "bytes": 208,
+      "sha256": "d55c4afc0ffb8634a7f7533481769880785d9a59b6283651b2d9d88cf0d17772"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S3_alternative.jsonl": {
+      "bytes": 1618239,
+      "sha256": "7110a3d50fb2d463ed552b2680a17236a5930bcea3ccdb741b4afa778b4615f0"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S3_null.complete.json": {
+      "bytes": 202,
+      "sha256": "64111f0cda8fe3b285ddac85a79f94daa5dfe0b6c3a7d279fd5385f761b8fa81"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/01_S3_null.jsonl": {
+      "bytes": 1561375,
+      "sha256": "f3a6aee0164cd8a4764999f5e8ae691076914f722267413838f37d881860b69a"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S0_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "6f26730959d7601d7f57ac8e78a3d1a85c299f15b182c218eb49a5542e8b6843"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S0_alternative.jsonl": {
+      "bytes": 838384,
+      "sha256": "f2e9cf6144432a0c07f1d8f3230342e7643c92df355d9a69a12e364b1029fb9d"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S0_null.complete.json": {
+      "bytes": 202,
+      "sha256": "219601c5bdac64168e4959530ff1430a2cb942b6ca4737fdfb57c861c0026974"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S0_null.jsonl": {
+      "bytes": 809754,
+      "sha256": "bb3ced37099e81d60dd6775b7084673fdd281865e6f26799cfe934f9eb55133c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S1_alternative.complete.json": {
+      "bytes": 210,
+      "sha256": "20517a857986162db047d1fcd961505291f3b01998aa3fd2bcd2f8ce55152986"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S1_alternative.jsonl": {
+      "bytes": 838222,
+      "sha256": "22130fdfa08245f89c7b757fb4ba0971be37a0707036ff9f1c6c023a908d3032"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S1_null.complete.json": {
+      "bytes": 202,
+      "sha256": "04c2e3e1dcbc3006e82b00a743711359410fa9c87b607bb731d03bcdc3e5f023"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S1_null.jsonl": {
+      "bytes": 809797,
+      "sha256": "7926b155d57f19d059a649a5c26565c37bfc8bc23152d6918be94237c1bca411"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S2_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "420d3556a713f3235a3d8a8a8a90fd33548e6956bc8af16bc98ce6aa5f36bbb2"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S2_alternative.jsonl": {
+      "bytes": 838490,
+      "sha256": "157f237789dd8f048e524dcbdf1f9e58b4728c6e0d98e636d2865e3282a296ad"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S2_null.complete.json": {
+      "bytes": 201,
+      "sha256": "0f4e7d4761856fa452dec419299d35c04ac8ead501e7bf30a23385a3447c8bac"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S2_null.jsonl": {
+      "bytes": 809882,
+      "sha256": "4bb95f447f7be65157fb5141e7fb0c8ecc73df290cd421d1d1a7c6992d4efc28"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S3_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "7ab77c3642f8c3103df3f30727da81c96a55b536a11ae413f63f5d53ca55e40d"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S3_alternative.jsonl": {
+      "bytes": 838796,
+      "sha256": "2268c436114ea4364f4460b9f78a39fab0ace6cf58bfedc8025bae7102a1871e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S3_null.complete.json": {
+      "bytes": 202,
+      "sha256": "86ac34b5c46800264424ea4ebb7553f7cd96cd296caf17a9ab108d7958fec9d5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/02_S3_null.jsonl": {
+      "bytes": 810448,
+      "sha256": "2da8222fa8fa4fe5cec05c239808ca12f42f8e9dcb01041590527fff160af1ee"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S0_alternative.complete.json": {
+      "bytes": 210,
+      "sha256": "ef93eb19da0e810a8b1fe305d85b438bd0f456b9cd8368c6f2108fb6238f9b24"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S0_alternative.jsonl": {
+      "bytes": 3275381,
+      "sha256": "98b0de0ae01bfe0461c0c65d414ccdc12b4b09857d765855223aaa9f582b0421"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S0_null.complete.json": {
+      "bytes": 203,
+      "sha256": "1cadb3ec0b0492215d9c4d94c03d5e0f5ddfdb450a79e6210931e1ffce22f244"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S0_null.jsonl": {
+      "bytes": 2945857,
+      "sha256": "89036e2d0c6e2f0f0c38ec4398449142a819c0541be98e0fee8a7c5ca69207d7"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S1_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "73d6dc14955ecd776eead3faeae8e717cf21bcb3165262cd508fcac38c375c85"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S1_alternative.jsonl": {
+      "bytes": 3273928,
+      "sha256": "43b6dee2ec8ba034660db89936382a202bbdfd9e7761a7afedaf013ae9287281"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S1_null.complete.json": {
+      "bytes": 203,
+      "sha256": "c3b1423b546cbd1ec6ec616d3e6490d01361cfad0392f294054318ed0fbc93bd"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S1_null.jsonl": {
+      "bytes": 2944082,
+      "sha256": "6671ac93697b34d0c37fe0ecbe1bc053bbf741e1d75422056d7dd594440a9eca"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S2_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "f71535e36b823e957aa08ebbe598409d92e14a3a9f51156cc9fe92bccb2e8268"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S2_alternative.jsonl": {
+      "bytes": 3276935,
+      "sha256": "9d03bb32927a3d8ee9eb16865505900a9d414279f716b710cd2b068bf4e18c26"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S2_null.complete.json": {
+      "bytes": 202,
+      "sha256": "36d3a06536a8ef8ace059215e0c791f516ab910189a54ae97baa679c303b1a05"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S2_null.jsonl": {
+      "bytes": 2947215,
+      "sha256": "0af91f960ab0e18e9f2e597156ee5eee428b2d3d3ca985019ebe5d4f6ad41f46"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S3_alternative.complete.json": {
+      "bytes": 210,
+      "sha256": "4924b0a3d968c8eac3b274f7ba7b835f7e5be27111a80900e385f04947bbaca0"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S3_alternative.jsonl": {
+      "bytes": 3282440,
+      "sha256": "34130b02442c4ff08b2b167e18ae451294da8ae7ada4199762cf639679da6cc9"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S3_null.complete.json": {
+      "bytes": 202,
+      "sha256": "db63db37a37d54d7c067b18eae11b53ff73cd4c501e9ec7b20641e83b3355a1a"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/03_S3_null.jsonl": {
+      "bytes": 2955428,
+      "sha256": "146e261d5628c46b9a047a759275c691b2e9d5a4fd80d53ebbc546aed57b4b57"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S0_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "cc1d2f15a466b0857ace27fbfd17cfdc974b185ecb3b94ac67576456a1ccbbfd"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S0_alternative.jsonl": {
+      "bytes": 1771298,
+      "sha256": "c1e7ff4e54ba83f9b56e294fcfe8232da17b4f7605ee151d183b620f15b19fec"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S0_null.complete.json": {
+      "bytes": 201,
+      "sha256": "5a8b2609ca5587e5e9d009fac2fbb2271c2194eba9cb67b15a0e4fdc55b5c8c9"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S0_null.jsonl": {
+      "bytes": 1662262,
+      "sha256": "69b4e50b51b96e0a5e5f9df1a0a3d9bba26183f4d8da33bf2225b0ca9895f6a9"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S1_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "4de0f2e929fa65fd193d8ec9e41dbca07949cc61fd43a8efa6d27e2811dc415e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S1_alternative.jsonl": {
+      "bytes": 1771526,
+      "sha256": "cb57d381662ba87a6da98c4832cd960257e1e02ac29c73d941dd706cff5f373d"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S1_null.complete.json": {
+      "bytes": 202,
+      "sha256": "9bedb313c1763a1adfdcebf73da84446bb9cfe1d81ce46c6f519a549995ff745"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S1_null.jsonl": {
+      "bytes": 1661620,
+      "sha256": "308eee8ba954828c5b9d0b538d646a4afe461b6db38d8cc29e140e5f4d649e68"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S2_alternative.complete.json": {
+      "bytes": 208,
+      "sha256": "90e184eb57494e97630da699dccca242e6ab79982347f4ac25a3beebe43baa79"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S2_alternative.jsonl": {
+      "bytes": 1773557,
+      "sha256": "a4d04adf47da285ada142f4b016b2f1ff1fd18788c0c268660c793afd3b82964"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S2_null.complete.json": {
+      "bytes": 202,
+      "sha256": "9c2f515319dbc474b726c4f875ef3a6fbb645d6edae350bf1dfbf108c22d50df"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S2_null.jsonl": {
+      "bytes": 1663650,
+      "sha256": "4df305861f3981e8aae54c35b80bfb97a908fcac1a374edaff4d4c287bdeaca5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S3_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "4e7e0b0187a1f9bc916a13a1b35cc93c6736db71e0c343ffc46142aa4e222d94"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S3_alternative.jsonl": {
+      "bytes": 1771452,
+      "sha256": "360a29ecc94a4c88b23ac06b36014f7185fc5f48173c6e1656cbb8b9300e6859"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S3_null.complete.json": {
+      "bytes": 201,
+      "sha256": "59184c310e8dfcb7dc230962689b90b5b2105a746ea90aa5024101d0f99598df"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/04_S3_null.jsonl": {
+      "bytes": 1664938,
+      "sha256": "082758879e8f0647d33363ef3ab40b9c5b1d4f86adc221dc9c99f8c0aa491a6b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S0_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "f48abf88a20bbe8380f9ffc74914cee221065b96a5223f9469f57fbaa06b8187"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S0_alternative.jsonl": {
+      "bytes": 1770067,
+      "sha256": "763838bb25d8fd088296e1111d37800726ca37646040ed723e8057471556067f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S0_null.complete.json": {
+      "bytes": 202,
+      "sha256": "0e72b319eaccc9a2b98e8eeb39db4cde0fba2518ef0ec0a6eb3b61b3814233f5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S0_null.jsonl": {
+      "bytes": 1660332,
+      "sha256": "b62d88d31c259d914e9a6ef916296ed89e6cff807086f125067202a5d6607a69"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S1_alternative.complete.json": {
+      "bytes": 210,
+      "sha256": "64adae5b9a8aee7058a5c11fa419629cd4dd1e5a0c498222076bcfa9cfca2586"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S1_alternative.jsonl": {
+      "bytes": 1769648,
+      "sha256": "269d8e105390191a69fe2c564c87f69154ca6867e1d6a3422ba7839b565a49c8"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S1_null.complete.json": {
+      "bytes": 203,
+      "sha256": "69da673a435128d4eabb33c8694866e9d291dd37262897a7f81f12cef292d3c6"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S1_null.jsonl": {
+      "bytes": 1660751,
+      "sha256": "f74f77dd3c71e1f679cc10466923b55a32d2e25b7c2cde48bac08b7868e7ca16"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S2_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "532ae2632b3c0ef22bee1328114a78f6c4d69f9002dfba5d4f953a3eb09efcae"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S2_alternative.jsonl": {
+      "bytes": 1772886,
+      "sha256": "120db928dc893eb4acd92dc46a765e79738985a8e71191f16e455b58b7a14584"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S2_null.complete.json": {
+      "bytes": 202,
+      "sha256": "3f3cd5ada648f79ff991aa05ba11fa748b5e77e00002acfb7bda0fc7c7b14030"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S2_null.jsonl": {
+      "bytes": 1662061,
+      "sha256": "d657ee534c8d91ff4dd4346a5297b0ceb6c818746059a9db469dc310ecf3a426"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S3_alternative.complete.json": {
+      "bytes": 210,
+      "sha256": "68539f26446349792d70929f53c7583fb2eff0f391d1158535c4d650c0d86365"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S3_alternative.jsonl": {
+      "bytes": 1772095,
+      "sha256": "a751add264cfc52bc75451909e2894b713d00f5995b0ac6e2595f1a7e5a2d7af"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S3_null.complete.json": {
+      "bytes": 202,
+      "sha256": "21fa70dc08e8f72ea25921cf55741128e686f512a966d129387f83594782dca8"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/05_S3_null.jsonl": {
+      "bytes": 1663954,
+      "sha256": "fce8694dfa3e56d646f438d998f6c7c63b42523cc52ce9747922e3a4a98471fb"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S0_alternative.complete.json": {
+      "bytes": 210,
+      "sha256": "da72d1c8e7b62064117b6bb072500257dd9acc1cefb5a5e303a0cf4c2af474c0"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S0_alternative.jsonl": {
+      "bytes": 923367,
+      "sha256": "b0e1148b1835f3cd7938e02074704e9f02ac82732f6c0a90e400dd08f8d10f17"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S0_null.complete.json": {
+      "bytes": 202,
+      "sha256": "b76036a591c74475a638ab2e97b857c8c60b1c8b0e3a32e576a5fbda92eb73d3"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S0_null.jsonl": {
+      "bytes": 855648,
+      "sha256": "256187a38d1b6327f09693f1af4ffa1f305cc0bac823aebe007d04886767d780"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S1_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "3855a84db4c7798e92611e4dce04c0392301d8f81ce6bec0654df6dbef350046"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S1_alternative.jsonl": {
+      "bytes": 923344,
+      "sha256": "687da288988bb9e404fd6be5324d88f2370bcb37322992b35299e7eb48b6e726"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S1_null.complete.json": {
+      "bytes": 201,
+      "sha256": "37c65af8ac05bfa072e4bee266c466107df8bf8080ef33e5f07d1d1006e8c155"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S1_null.jsonl": {
+      "bytes": 855665,
+      "sha256": "5fddaae7e7ef5f451c31ec077a6ebd58f3ca67de2626a9b97480590864b1113d"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S2_alternative.complete.json": {
+      "bytes": 209,
+      "sha256": "658a09dd7a0ec86d7ae1ec083ea4347891c60f7e811206e701ec13563ab1a251"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S2_alternative.jsonl": {
+      "bytes": 924005,
+      "sha256": "055a12699d3a585ff5cf329e126d28d7f9624054952e0c0b1b1554134b2d57c3"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S2_null.complete.json": {
+      "bytes": 201,
+      "sha256": "43cd0ebdbbecf84d871252f76d4052d4344c6509415bf49b264bec91766b8a78"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S2_null.jsonl": {
+      "bytes": 855962,
+      "sha256": "118f779dcf7d664d903b5a7d9f46551e3adbd641ddb543cab28a65d7696d0e07"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S3_alternative.complete.json": {
+      "bytes": 210,
+      "sha256": "69c6d1f068da8645bdaa28f5770e4d88dac74ba2605787f152db51f08f03ca14"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S3_alternative.jsonl": {
+      "bytes": 926073,
+      "sha256": "ce12f9b14274f173862d1b4b727d26ac016e287980b6d3288a2cab8e06f547c0"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S3_null.complete.json": {
+      "bytes": 203,
+      "sha256": "127ffec82bc21b137a33e388282e4b67de9ba3c74a66fda5df8d01a8c5b6a948"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/MC_cells/06_S3_null.jsonl": {
+      "bytes": 858421,
+      "sha256": "ede37c8cc69745d0c70206189df6ba3b109d4b1b9bbe47a17fcad1f9eb9f6d39"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/method_MC_range_summary.csv": {
+      "bytes": 682,
+      "sha256": "c0e8cb3c9af37a688619a5fa174722cfc396799dd6cffaca10db5eec54469bd4"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/method_SE_ratio_summary.csv": {
+      "bytes": 576,
+      "sha256": "73ee38355e4d2b3b4ee709206bdd07bfb314c949c3eb9fd794f20f520b56c4b5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/model_curvature_leverage.csv": {
+      "bytes": 211989,
+      "sha256": "83396f576fed7eceb5f3de6529d8b03f1a965aad553f112237886ed1670c8be4"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/monte_carlo_cell_gate_results.csv": {
+      "bytes": 58459,
+      "sha256": "8d4e416b94ab255de8b950dd9aa466a5012e0a4972dc49b8270ab425b5d2c6e0"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/monte_carlo_complete.json": {
+      "bytes": 172,
+      "sha256": "8d89b30ac8f0f846e9d590da05725baa876184c8c1ff3cd844e9f3659c92e2bb"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/monte_carlo_coverage.csv": {
+      "bytes": 120686,
+      "sha256": "dae4ac1bb193001c48058e26b76c62e0b2680dc905e06eca9f72a0cafd1130e5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/monte_carlo_failure_registry.csv": {
+      "bytes": 55,
+      "sha256": "c37a36effa238d6e4648e13d11c7b73812658a7b2500fec0b79a2578b413e789"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/monte_carlo_se_performance.csv": {
+      "bytes": 936378,
+      "sha256": "9d341cd3bbec752c319ae2c86a634501767c84f65311347d423a7dda6e4dce78"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/monte_carlo_type1_error.csv": {
+      "bytes": 113881,
+      "sha256": "34962ef3b542e40fe958e406f2db45ea4979a9ddbb21b07846f9af49b332930e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/notebook_all_used_categorical_summary.csv": {
+      "bytes": 70358,
+      "sha256": "d74634309d3d56019c1138ae5a5512af2242f9fdc73bea8e29b9019c9129742d"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/notebook_all_used_numeric_summary.csv": {
+      "bytes": 33671,
+      "sha256": "15562cd00d128908c3f91f8c7ce1f58993b567a9d34f2c0595a5e00f95997fcf"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/notebook_execution.json": {
+      "bytes": 1767,
+      "sha256": "34b8cc1a6c860301f4be008af7503348e594df3ff181d3de3e537c17975c3d8c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/notebook_fixed_design_variable_summary.csv": {
+      "bytes": 39581,
+      "sha256": "7bb60b07653b2a984ce287bb3d174fb0b71b54b4de859915a3d32d7109442f90"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/notebook_input_bindings.csv": {
+      "bytes": 762,
+      "sha256": "45050eab019d45557a0908644c1d773de3a26a274cb27a22ef3bdacda101b835"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/notebook_saved_output_pins.json": {
+      "bytes": 2720,
+      "sha256": "202531e40be3c29c0e2e85589510409cb2f2fc995ac9b696bb7e7a90853d817e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/observed_influence_arrays.npz": {
+      "bytes": 131360,
+      "sha256": "01723ba2e4d1c7e95252f545aabd0336dce9a9b0b35602206d5deef5693bb777"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/observed_temporal_score_contributions.npz": {
+      "bytes": 910136,
+      "sha256": "6836bba61bb473223d2ed58f8a27e9a48d5a3f7350dcde45ebc2dae399daf1a1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/primary_hypothesis_results_v3.csv": {
+      "bytes": 9639,
+      "sha256": "a3bbad56231613ceb1a8dd93e48ad13cff2afb739b9e8d5f6a2d0bdde725d3ed"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/PROJECT_before_unit65b.bin": {
+      "bytes": 424543,
+      "sha256": "44fc577d0f8fbc1307c630bb9fc6dcbf381f88109524afe5e1e96d334a3d5feb"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/PROJECT_change_record.json": {
+      "bytes": 1432,
+      "sha256": "5ff710f9b0775ea70d525d7c815cd8a495dee3ccec65a1d2a75e0b45282f6183"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/protected_artifact_registry.json": {
+      "bytes": 1001695,
+      "sha256": "1f2b71a9f06f297489398fc81f3ec6bdce92d957d5775f6b8ad23d28908f7155"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/required_filename_registry.csv": {
+      "bytes": 1740,
+      "sha256": "2bc5b5478fa7855e916548799aa2992deee74eaa41a26c2d8211daeafbf06ab8"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/simulation_accounting.sqlite": {
+      "bytes": 1839104,
+      "sha256": "9bd3faa550bf87ac27088e73aaeff56f0804d109453d17b097a9fb1d4bfabd65"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/simulation_fixed_design.npz": {
+      "bytes": 204007,
+      "sha256": "af6c02072b9b607ba0635fc64faf25f3e10a4ac410872875ed62d10dc31041a1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/simulation_implementation_binding.json": {
+      "bytes": 508,
+      "sha256": "066890b379b88ee3ec50e2038d41ee00f32d1cf149c20e3fd72eb22697033249"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/spatial_bandwidth_diagnostics.csv": {
+      "bytes": 33516,
+      "sha256": "42d3b987671ebc314951ea8d2ae03e12bb9e3bc22536d47f9a98b14221dd67ce"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/spatial_dependence_diagnostics.csv": {
+      "bytes": 9588,
+      "sha256": "a219bc5fda1b2c94ff76a6d3550045827525130085429566b1592cc9e0a5f1c4"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/spatial_diagnostic_specification_frozen.json": {
+      "bytes": 855,
+      "sha256": "9e5a8fd12db57313e5e94f21e8b487ded8d9a7902c55b76563caa205a447ed0f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/spatial_diagnostics_complete.json": {
+      "bytes": 184,
+      "sha256": "41b905bca8b1f4928e318063b0633e931f63fa801fdca0a74aac26d85a446abe"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/spatial_distance_bin_information.csv": {
+      "bytes": 2838,
+      "sha256": "bc45d1a42e7c68e5594450ecf740a5458f9a2b78e6619aa35dd71a1d03650025"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/spatial_influence_correlogram.csv": {
+      "bytes": 34254,
+      "sha256": "260520211ed822ff2883fe9fa242ca2a5c16899db3e132a3cf904b22363a4e23"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/spatial_score_correlogram.csv": {
+      "bytes": 115509,
+      "sha256": "615b3fbf60f18493ad3f2ed7b40d0c8c6e8b483f98377bd785d282e65ba65cf2"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/statistical_literature_registry.csv": {
+      "bytes": 9318,
+      "sha256": "dd37d0036bc435160824cf9bca046f7221a53092d195e8c26be8ac7d7d1128c2"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_derivative_and_one_step_checks.csv": {
+      "bytes": 1411,
+      "sha256": "6d0340b4116d7816f930dea7da1ce77ca9111f1076aa0d015c3ae66f39c32682"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m0_base.npz": {
+      "bytes": 30102,
+      "sha256": "162949710dc49b67fa5ecddb787f066863cf1e42721ced1a12e61b42cd383bec"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m0_perturb.npz": {
+      "bytes": 31036,
+      "sha256": "f91a90de7064bee01ae8111b52d0dcd9d45ef5ebe13782ddec73c2e0f6260dc4"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m1_base.npz": {
+      "bytes": 30185,
+      "sha256": "d7a85e0c415b555d9f1b743ff0ed528386c087b46645f76ef9b6a2d9be070e88"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m1_perturb.npz": {
+      "bytes": 30975,
+      "sha256": "91d58170be811083895204a9c0f5aefb702e5bc2d84eb6d95e6581d75bbd400a"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m2_base.npz": {
+      "bytes": 30090,
+      "sha256": "e6e4825516eb27df520911f04ec7f34d8bfa13986cdea87e9c5037f483f8e150"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m2_perturb.npz": {
+      "bytes": 31076,
+      "sha256": "0c015929b300f4a76aeee6165ec2486130381fe1258f652f231959c600e4b2ce"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m3_base.npz": {
+      "bytes": 125064,
+      "sha256": "9aa3b7e6b4f21e4c4c8051cf2a7a586169acd2414f5e6473b3dd1b0509eb54b3"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m3_perturb.npz": {
+      "bytes": 131325,
+      "sha256": "a5732b2b91acd31c0f07bc7854db1c2b91339e2b9eb753053e44ee8a67eabc04"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m4_base.npz": {
+      "bytes": 33062,
+      "sha256": "91aeec0d92a8b6599dc0961b57c7e0f7a2ed574d9a962f9bd78fd6d5571be652"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m4_perturb.npz": {
+      "bytes": 33844,
+      "sha256": "ddc8278e60d145d95996b976efdf366ddc3a9b2574d322a03add7d5546953a4c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m5_base.npz": {
+      "bytes": 33051,
+      "sha256": "fbc53d8793a1b0dfe820b3b119a52afb69cf3125a8efee31b58be8300075be5f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m5_perturb.npz": {
+      "bytes": 33765,
+      "sha256": "8f4ba7e301c4686e65b69d08654cb23e5ef11b8cc5b253ffd1703ab84d66243f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m6_base.npz": {
+      "bytes": 28721,
+      "sha256": "f4a9a4fcf128a639048469e38b0aeaa20fa2299c04f8f18fbf5c1a6ac6112e0b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/m6_perturb.npz": {
+      "bytes": 29457,
+      "sha256": "e6ae22ab80a57990fb15a4829271d21fd51b8a7e142ba82b79e6c2445b31c6a1"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation/serialization_mock.npz": {
+      "bytes": 779,
+      "sha256": "7841a0b77ceba2878b06f14fa59bd430b6472f424c506d41752bd4e46d2eb5bf"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/synthetic_validation_cases.csv": {
+      "bytes": 1022,
+      "sha256": "d1bbff8d89686bd004880a82862509410e1e9b12c221ff23727fcdafb0f7cb7f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/temporal_block_eligibility.csv": {
+      "bytes": 1724,
+      "sha256": "9b11f8b7086874b6ccd68999decc660ed593b2c58508b1c3a80c1e0c9c6256c6"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/temporal_data_readiness.csv": {
+      "bytes": 869,
+      "sha256": "0ad495ca043b6b87eb3fad5da110e7e1ec7f6325d6ee4a9c0d48a2690cc63eaa"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/temporal_dependence_diagnostics.csv": {
+      "bytes": 22450,
+      "sha256": "82d2a1ee8b3b49678825b02a44d0fa23fc8b78ebfd7bb779887231fdb27a9325"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/temporal_diagnostics_complete.json": {
+      "bytes": 234,
+      "sha256": "94f92a39dd2d67984e06dd1238e5783f1cd1f08da2d8274c4cc333c4dcceff59"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/temporal_layer_validation.json": {
+      "bytes": 3516,
+      "sha256": "9435a88ef7600d807f25ab90dc4c2382f15f8ddee6c1aef42b6d9cc0e469051c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/temporal_score_derivation.json": {
+      "bytes": 1011,
+      "sha256": "b4652de9d3df37b5047adf720e0c356a7778fda94f383de3f7ddbffd6e039aa8"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/temporal_source_independent_verification.json": {
+      "bytes": 420,
+      "sha256": "ce5122c5a85bf5419a786259c2ea1b6a98949528236459d2f83b5f221d5b708e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_checkpoint.json": {
+      "bytes": 839,
+      "sha256": "d1a9244b16bbd43cb7c0b7dbcec5724190a759d3ebbd2b8aba348f59821a0102"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_completion_report.md": {
+      "bytes": 31552,
+      "sha256": "6d397728d8fc20518ec15eb03b802336359575ff86017f0526519473b12a251b"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_computational_budget.csv": {
+      "bytes": 618,
+      "sha256": "5f766b0b8f11448f2bdcca6f8aa3368377b74ea336a6d92de333b14c57b4653e"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_execution_journal.json": {
+      "bytes": 1265,
+      "sha256": "9b72bf2757c14d70ee44cfc2f7e75325d9a514b3925d1c02d60d3d7b019b5ae5"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_independent_verification.json": {
+      "bytes": 1742,
+      "sha256": "69da5a6504ac24c459cdce7018cfea8b3c091f9da4dfcf8dffc856f1e1edca41"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_inference_validation_protocol.json": {
+      "bytes": 16762,
+      "sha256": "76e037cc33b4349f63143c6fa67934695168df67822a7e1c21b5f1f7d3097190"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_method_priority_registry.json": {
+      "bytes": 2153,
+      "sha256": "b1b75931fd347390f461e34949960ea54f3c66aca703fc5d10685eafd74b6eed"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_negative_authorization_tests.csv": {
+      "bytes": 741,
+      "sha256": "b9f8b249900d0ec2c6a50fe0cac743d99fa6407c58e689a6aff63723e7d7bc69"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_serialization_preflight.json": {
+      "bytes": 126,
+      "sha256": "c1162236527c4ebb834190a1459925060cc60a917668ed3cf4a8866b0839d705"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_simulation_design_registry.csv": {
+      "bytes": 6701,
+      "sha256": "6d31aa2924313d67c85f3223ea5ccbc72166bdd52c8a1edda1cfc0aed551cc9c"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_simulation_ledger.csv": {
+      "bytes": 1635733,
+      "sha256": "2de4a064bf45c6d9d58690c1aa3cbbeb8dc1fb298c532d4a333e536937580732"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_student_authorization.json": {
+      "bytes": 578,
+      "sha256": "2fcc02a47b85fe59f66bc15013603e4e70c1b0b2905b4f2f7a2afc6fe36f07f2"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_synthetic_method_validation.json": {
+      "bytes": 209,
+      "sha256": "ebabe15e3641be15c719ce7a8706d5d948a7b4ac8e482c7db7b6fbd299aff08f"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/unit65b_technical_acceptance_50.csv": {
+      "bytes": 10910,
+      "sha256": "d48321c01fc1eb048b0b7b3936f74ea7101fc81354cec1a99b4fac8bc7455fc8"
+    },
+    "finding/assets/taipei_statistical_inference_qualification/workspace_preflight.json": {
+      "bytes": 274,
+      "sha256": "854a6b22d157218b638aabd413679b269db79d153ef4135c32348d74654a1857"
+    },
+    "finding/association_methods/unit65b_synthetic_inference.py": {
+      "bytes": 5226,
+      "sha256": "5b5c4a83d4f80266669ce46853f70641bd99ba0ba8654157f9a1cd6a030f5b86"
+    },
+    "finding/taipei_statistical_inference_qualification.ipynb": {
+      "bytes": 3658622,
+      "sha256": "9af5c35b4276e5439dc8b60471b435d44afe472c0819e337be7a550ea2967798"
+    },
+    "finding/unit65b_control.py": {
+      "bytes": 5990,
+      "sha256": "82c825009dcdb6e07933d68ddff9a3188dbabd15612a60a197cd7296c8ea1e87"
+    },
+    "finding/unit65b_delivery.py": {
+      "bytes": 40477,
+      "sha256": "af976bc6e6535b9de8a8648c594807b0afd08130470658b94ffb9dc1356de17c"
+    },
+    "finding/unit65b_design.py": {
+      "bytes": 22468,
+      "sha256": "fae1a96ba09ebef5d0ea59d4bcb2eac4199e8b8178e58709d39117ab809deb8a"
+    },
+    "finding/unit65b_diagnostics.py": {
+      "bytes": 13688,
+      "sha256": "9e1923b606c60f5ad081856f75eb4fa6c7636ad7114bbd4f05fc0472d14925bb"
+    },
+    "finding/unit65b_finalize.py": {
+      "bytes": 27728,
+      "sha256": "1b4557cd7aad20e4ce2e27810334326863a19cb85536cb090b58c7d0d4820b17"
+    },
+    "finding/unit65b_qualification.py": {
+      "bytes": 12680,
+      "sha256": "3bd6aeeb5440d70a40cbace2ba251a578f7ed6182c2c03cb4de47de5f7682a86"
+    },
+    "finding/unit65b_simulation.py": {
+      "bytes": 12747,
+      "sha256": "cfa1867307b45b1db7c5f88a0cea986e9f1ec49f04aa65417cfcf9dbb47fe54e"
+    },
+    "PROJECT.md": {
+      "bytes": 428359,
+      "sha256": "c8fdd128faaa58d68f0911a5f693c0586a8d93f9d410045691c0b7b989692c16"
+    },
+    "references/unit65b_inference/unit65b-01-1999.md": {
+      "bytes": 820,
+      "sha256": "277d12537d2405f772e597f88d1060dc2033d7fb7041554e766c50c491315aeb"
+    },
+    "references/unit65b_inference/unit65b-02-2007.md": {
+      "bytes": 869,
+      "sha256": "ae1516fdd9d0727d3cb770f7db8fbacca30515d78b723b2f000329d04492e451"
+    },
+    "references/unit65b_inference/unit65b-03-2011.md": {
+      "bytes": 1214,
+      "sha256": "b363daa78065a841f4e172e56c09d896297875fc2bfa64a86d78eb241822ec58"
+    },
+    "references/unit65b_inference/unit65b-04-2009.md": {
+      "bytes": 1011,
+      "sha256": "8985f011bafb7e3e58f1c3917792c2bb7e5700e1aa061c14b18cfa6c3d920b2e"
+    },
+    "references/unit65b_inference/unit65b-05-2006.md": {
+      "bytes": 1002,
+      "sha256": "5d512157efe2231a8156c0c7eee7286c0227cd881555ded67f59cf452e9461fa"
+    },
+    "references/unit65b_inference/unit65b-06-2023.md": {
+      "bytes": 1039,
+      "sha256": "871edc7d3d484945d44cfbb6d0724c77daf4814d9bc58d6413311b36be1458f6"
+    },
+    "references/unit65b_inference/unit65b-07-2022.md": {
+      "bytes": 865,
+      "sha256": "601cae01f89d73de6d014e91949b6a4918c667424c82f830a2da00c8b6520027"
+    },
+    "references/unit65b_inference/unit65b-08-2010.md": {
+      "bytes": 1052,
+      "sha256": "99377a070cc3ce66734f4a6d571234a7aa90960a336c70c15b1474feb5a07887"
+    },
+    "references/unit65b_inference/unit65b-09-2024.md": {
+      "bytes": 1075,
+      "sha256": "e3e7b51f09dbc9e7e786a7db6c508c0093f9447ec989e2ff930a1854e2329d2f"
+    },
+    "references/unit65b_inference/unit65b-10-2023.md": {
+      "bytes": 1063,
+      "sha256": "a2a691d69ffb5923a9c740ba1b06dbef4110442aacbdb7e8014d063fd082e156"
+    },
+    "references/unit65b_inference/unit65b-11-1996.md": {
+      "bytes": 1114,
+      "sha256": "caa4afb968041710fcee385d106feef75dc461ac810f3509a1d6785f655531f9"
+    },
+    "references/unit65b_inference/unit65b-12-2015.md": {
+      "bytes": 906,
+      "sha256": "49467b751e7043d17f6dce057eeb6ac79c1220bf350cc32cf1fb20625465a2f8"
+    },
+    "references/unit65b_inference/unit65b-13-2006.md": {
+      "bytes": 785,
+      "sha256": "a03c654edbe46c0a324c2b2d84b90e278d252026acb5808eddaa0b1fdb0a9797"
+    },
+    "references/unit65b_inference/unit65b-14-2008.md": {
+      "bytes": 989,
+      "sha256": "a4b5857ede5db8234912811329f727a3363c106c126f0b29af8db87234a29485"
+    },
+    "report/chapter6-final-inference-qualification-report.md": {
+      "bytes": 31552,
+      "sha256": "6d397728d8fc20518ec15eb03b802336359575ff86017f0526519473b12a251b"
+    },
+    "report/taipei-statistical-inference-qualification-completion.md": {
+      "bytes": 31552,
+      "sha256": "6d397728d8fc20518ec15eb03b802336359575ff86017f0526519473b12a251b"
+    },
+    "report/taipei-unit65b-three-minute-summary.md": {
+      "bytes": 901,
+      "sha256": "6e546965e24f4864f4b811c9a1fee2acd15d09d48af0016529820ccda4ab746d"
+    }
+  },
+  "excluded": [
+    "manifest itself",
+    "post_seal_verification.json",
+    "runtime caches"
+  ],
+  "review_mode": "A",
+  "Full_Mode_B_verified": false,
+  "formal_progress": 0.79,
+  "stop": true
+}

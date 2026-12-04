@@ -1,0 +1,1437 @@
+Codex Master Prompt — Chapter 7 Batch 1
+Unit 7.1–7.3：Focused Road Network and Accident Burden Analysis
+一、任務背景
+你現在是本研究專案的資料科學研究助理、統計方法研究助理及程式開發協作者。
+
+本研究為 ECON5166 資料科學與社會研究課程專題。
+
+研究團隊：
+- DA：詹明翰
+- DE：謝子詮
+- PM：曾翊涵
+三人均為研究共同作者。不得透過角色、Git 紀錄或程式作者推定個別人工貢獻，不得冒充教授或其他組員的正式驗收。
+
+請從 Unit 6.5B 最終交付狀態接續執行。
+
+本次任務的目標是將研究從廣泛的都市環境與交通事故關聯分析，轉向具有明確研究問題的道路網絡結構及事故負擔深入研究。
+
+研究深度優先於模型數量。
+
+二、學生正式研究決策與授權
+以下為我已正式確認的研究決策，請據此更新研究狀態。
+2.1 Chapter 6 驗收
+我正式同意：
+1. 接受 Unit 6.5B 的 Orange 資格及有限樣本驗證成果。
+2. 正式驗收 Unit 6.4 的事故負擔研究。
+3. 正式驗收 Unit 6.5A 的 PPML 數值修復成果。
+4. 有條件驗收 Unit 6.5 與6.5B，接受原11項主要比較的正式 SE、CI、Wald、raw p-value 及 Holm-adjusted p-value 均為 NA。
+5. 結束本輪空間統計推論方法搜尋。
+6. 不新增 Unit 6.5C。
+7. 保留時間區塊 Bootstrap 方法研究，移至 Chapter 7，針對核心研究模型進行後續驗證。
+Chapter 6 的研究工作已完成有條件驗收，但正式統計推論仍未取得資格。
+
+不得將 Chapter 6 的驗收解讀為正式統計推論通過。
+2.2 研究方向調整
+我正式同意將以下問題作為 Chapter 7 的深入研究主軸：
+
+都市道路結構與交通事故時空分布及負擔的關聯。
+
+研究重心調整為：
+- 道路密度。
+- 主要道路比例。
+- 道路拓樸交會頻率。
+- 交通事故總量及受傷負擔。
+- 路口與非路口事故。
+- 事故時間分布。
+- 時間與位置的聯合分布。
+人口環境保留為重要解釋及控制資訊。
+
+降低碰撞方式的研究比重，保留歷史成果，不新增相關分析。
+
+不再執行新的分群研究或預測模型。
+2.3 新版 Roadmap
+我正式核准新版研究 Roadmap：
+Chapter	研究內容	權重
+Chapter 0–6	既有研究成果及統計方法研究	75%
+Chapter 7	道路結構與事故時空分布深入研究	15%
+Chapter 8	研究證據及最終結論整合	5%
+Chapter 9	海報、報告及最終成果交付	5%
+Total		100%
+
+原 Roadmap 的 Chapter 6 驗收後累計進度為88%。
+
+新版 Roadmap 生效後，正式研究完成度重新計為75%。
+
+此為研究工作量重新配置，不代表既有成果遭到撤銷。
+
+必須保留所有歷史 Roadmap 及研究架構版本。
+
+本次授權確立新的深入研究方向，但尚未核准最終研究題目的文字修改。請保留原正式題目，另保存建議新版題目供 Chapter 8 審查。
+2.4 本次執行授權
+本次僅授權：
+- Unit 7.1：深入研究設計及資料支持度審查。
+- Unit 7.2：道路網絡結構與事故負擔。
+- Unit 7.3：路口與非路口事故數量及比例。
+若 Unit 7.1 通過必要資格閘門，可直接執行7.2及7.3，不需要逐單元等待學生確認。
+
+完成後必須停止。
+
+不得自動執行7.4及後續研究。
+
+三、Chapter 7 完整研究架構
+Unit	研究內容	本次授權
+7.1	深入研究設計及資料支持度	執行
+7.2	道路網絡結構與事故負擔	執行
+7.3	路口與非路口事故負擔	執行
+7.4	各時段及平假日事故負擔	暫緩
+7.5	時間與位置聯合研究	暫緩
+7.6	實際行政里案例比較	暫緩
+7.7	深入研究穩健性與正式推論	暫緩
+7.8	深入研究成果審查	暫緩
+
+本次7.1–7.3應建立後續研究所需的資料及方法基礎，但不得以準備後續研究為理由，提前完成未授權的實證分析。
+
+四、前序研究狀態與 Repository 審查
+首先閱讀：
+- AGENTS.md
+- PROJECT.md
+- FINDING-RULES.md
+- README.md
+- Repository 適用的研究、stat-analysis、data-preparation、data-processing、maintain-project-context skills。
+- 教師正式 Notebook Template。
+- Unit 5.8 研究架構及資料交接。
+- Chapter 6 全部正式研究報告。
+- Unit 6.2B 道路拓樸變數建置成果。
+- Unit 6.5A 最終模型資格與 Resolution Registry。
+- Unit 6.5B 正式推論資格報告及 Chapter 7 Handoff。
+優先核對：
+finding/taipei_ppml_numerical_remediation_final_qualification.ipynb
+
+finding/taipei_statistical_inference_qualification.ipynb
+
+report/taipei-statistical-inference-qualification-completion.md
+
+finding/assets/taipei_statistical_inference_qualification/
+
+data/processed/association/
+
+data/processed/unit62b_intersection_candidates/
+
+
+實際路徑以 Repository 為準。
+4.1 預期前序狀態
+項目	預期數值
+行政里	456
+行政區	12
+研究期間	2024–2025
+日曆日	731
+2024年事故數	21,920
+2025年事故數	22,292
+合計事故紀錄	44,212
+觀測受傷人次	58,663
+有效受傷事故分母	44,211
+固定行政里總面積	約268.55 km²
+普通道路拓樸交會節點	24,448
+不確定交會節點	2,046
+原合格唯一 Model ID	174
+原真實模型累計擬合	222
+Unit 6.5B Monte Carlo 擬合	14,000
+原主要比較	11
+正式推論合格比較	0
+
+以上數字須實際核對，不得直接當成已完成驗證。
+
+原48個失敗 PPML 結果必須透過有效 Resolution Registry 指向已修復結果。
+4.2 Unit 6.5B 推論限制
+必須保留以下結論：
+- Spatial HAC：Diagnostic only。
+- 時間 Bootstrap：Deferred。
+- 空間 Bootstrap、Wild Cluster Bootstrap、SCPC：Deferred。
+- 88組比較×方法均未通過全部事前指定有限樣本情境。
+- 原11項正式推論全部維持 NA。
+不得因 Chapter 6 已驗收，就將任何方法標記為正式推論合格。
+
+五、Unit 7.1｜深入研究設計與資料支持度審查
+5.1 核心研究問題
+本次深入研究應集中回答以下四個問題。
+ID	Research Question
+FRQ1	道路交會結構是否提供道路密度及主要道路比例之外的事故負擔關聯資訊？
+FRQ2	道路密度、主要道路比例及交會頻率，是否伴隨不同的事故總量、空間集中及受傷負擔？
+FRQ3	道路交會頻率與路口事故比例的既有正向關聯，究竟伴隨較多的路口事故、較少的非路口事故，還是兩者不同程度的變動？
+FRQ4	上述關聯是否對道路拓樸定義、年度及特定行政區具有敏感性？
+
+這四項為 Chapter 7 的新增深入研究問題。
+
+本次研究由既有研究成果引導，屬於有明確規格的探索性延伸研究，不得冒充整份研究開始前的預註冊假說。
+
+不得回溯修改 Chapter 6 的六組主要假說及11項主要比較。
+5.2 建立道路網絡的三個研究面向
+本次應明確區分以下三種道路環境概念。
+A. Road Density｜道路密集程度
+\[
+RD_i=\frac{L_i}{A_i}
+\]
+
+其中：
+- \(L_i\)：第 \(i\) 個行政里的道路長度。
+- \(A_i\)：固定行政里面積。
+研究道路在都市空間中的密集程度。
+B. Major Road Ratio｜道路功能組成
+\[
+MR_i=\frac{L_{major,i}}{L_i}
+\]
+
+研究主要道路占整體道路網絡的比例。
+
+必須沿用原主要道路六類 OSM highway classification，不得自行改變道路分類。
+C. Junction Frequency｜道路拓樸交會頻率
+\[
+JF_i=\frac{J_i}{L_{topology,i}}
+\]
+
+其中：
+- \(J_i\)：普通道路拓樸交會節點數。
+- \(L_{topology,i}\)：與拓樸節點建置相容的道路聯集長度。
+主要使用 Unit 6.2B 已核准的保守 J/L 定義。
+
+替代定義：
+\[
+JF_i^{JU}=\frac{J_i+U_i}{L_{topology,i}}
+\]
+
+其中 \(U_i\) 為不確定交會節點。
+
+J+U 僅屬替代測量規格，不代表真實路口數的統計上界。
+
+不得將普通道路拓樸交會節點直接稱為經過實地驗證的獨立路口。
+道路長度口徑特別審查
+原道路密度與拓樸交會頻率所使用的道路長度可能存在行政里共同邊界及道路分配口徑差異。
+
+必須：
+- 核對兩種道路長度的來源及計算方式。
+- 報告差異的分布及極端行政里。
+- 確認是否適合共同納入模型。
+- 如有必要，建立相容道路長度的敏感度比較。
+不得在未核對分母前宣稱：
+\[
+\frac{J}{A}
+=
+\frac{J}{L}\times\frac{L}{A}
+\]
+
+必須使用完全相同的 \(L\) 才能建立上述恆等式。
+
+不得同時將具有明確數學依存關係的多種轉換任意加入模型，藉此增加研究規格。
+
+5.3 道路拓樸資料支持度
+完整檢查456里道路環境的：
+- Mean、Median、SD、Min、Max、Quantiles。
+- Pearson、Spearman correlation。
+- Variance Inflation Factor。
+- Design matrix rank。
+- Condition number。
+- Zero／near-zero variance。
+- Leverage。
+- Joint support。
+- 行政區內外變異。
+- 不確定交會節點比例及集中程度。
+尤其檢查：
+1. 道路密度相近的行政里，是否仍具有足夠不同的 J/L？
+2. 控制主要道路比例及人口環境後，J/L 是否仍具有有效變異？
+3. J/L 的展示增量是否受到足夠的實際資料支持？
+4. 交會節點關聯是否可能主要由少數特殊行政里支撐？
+5. 原道路密度與 J/L 是否具有足夠資訊支持共同估計？
+須產出道路密度與 J/L 的散佈圖及條件變異診斷。
+
+不得只依 VIF 或相關係數的單一門檻決定模型一定可靠。
+
+5.4 建立事故負擔 Outcome Registry
+本次 Unit 7.2 的四項主要 Outcome 為：
+ID	Outcome	定義
+Y1	事故總數	2024–2025年觀測事故數
+Y2	受傷總人次	原有效受傷觀測人次加總
+Y3	事故空間集中	每年每平方公里觀測事故數
+Y4	每件有效事故受傷負擔	受傷人次相對有效事故數
+
+沿用原 Chapter 6 PPML 及分母定義。
+
+不得將 Y3 稱為交通暴露事故率。
+
+不得將 Y4 稱為完整事故嚴重程度指標。
+
+不得將受傷人次解釋為不同受傷個體數。
+
+5.5 建立路口及非路口事故資料
+本次 Unit 7.3 是最重要的新增事故資料分析。
+
+針對每個行政里建立：
+\[
+N_i^{I}=\text{路口事故數}
+\]
+
+\[
+N_i^{O}=\text{非路口事故數}
+\]
+
+\[
+N_i^{V}=\text{位置分類有效事故數}
+\]
+
+其中必須滿足：
+\[
+N_i^{V}=N_i^{I}+N_i^{O}
+\]
+
+路口事故比例為：
+\[
+P_i^{I}=\frac{N_i^{I}}{N_i^{V}}
+\]
+
+分母審查要求
+必須分開保存：
+- 全部觀測事故數。
+- 位置分類有效事故數。
+- 路口事故數。
+- 非路口事故數。
+- 未知或無效位置分類事故數。
+不得將未知位置事故自動歸入非路口事故。
+
+必須沿用既有路口位置代碼定義及原 S0 樣本規則。
+
+原路口分類包含既定路口及路口附近類別，不代表事故已經逐筆匹配至 OSM 拓樸節點。
+
+請實際核對 A8、TL10 及 Unit 6.5B 日×里資料使用的位置分母是否相同。
+
+不得因碰撞分類缺失而任意刪除位置分類有效的事故，也不得在缺少授權時改變原路口比例的定義。
+
+若不同資料層的分母不同，須說明理由，明確選定與研究目標相容的主要位置分母，並保存差異對照表。
+必要資料層級
+建立：
+- Pooled village：456里。
+- Annual village：912個里年。
+- 必要的原始事故層級來源映射。
+可以讀取 Unit 6.5B 已驗證的731日共同時間資料進行加總核對。
+
+但本次不得建立新的時間相關實證模型。
+零值處理
+- 零事故數可以是合法 Count Outcome。
+- Count 模型不得因某里當年事故數為0就自動移除。
+- 比例分母為0時，比例必須保留 NA。
+- Offset 分母為0時，依原模型契約明確處理，不得任意加1。
+- 不使用 pseudocount、clipping 或任意平滑修正主要資料。
+
+5.6 研究模型規格
+沿用 Chapter 6 的核心控制變數：
+\[
+X_i=
+(PopDensity_i,Elderly_i,Children_i,RD_i,MR_i)
+\]
+
+主要拓樸擴充規格：
+\[
+X_i^{J}=
+(PopDensity_i,Elderly_i,Children_i,RD_i,MR_i,JF_i)
+\]
+
+行政區固定效果沿用原編碼、參照行政區及識別規格。
+
+原核心展示增量不變。
+Variable	Increment
+人口密度	10,000人/km²
+高齡人口比例	10 pp
+幼年人口比例	5 pp
+道路密度	5 km/km²
+主要道路比例	10 pp
+每公里道路交會節點數	1個/km
+
+所有效果量須附完整單位。
+
+比例模型的局部平均邊際效果乘展示增量，不得與精確有限差分混稱。
+
+PPML 的 Conditional Mean Ratio 可以使用精確指數轉換。
+
+5.7 研究規格凍結
+在首次新增真實模型擬合前，建立並封存：
+chapter7_research_questions.json
+
+chapter7_focused_analysis_protocol.json
+
+chapter7_road_network_variable_registry.csv
+
+chapter7_outcome_registry.csv
+
+chapter7_sample_contract.json
+
+chapter7_model_specification_registry.csv
+
+chapter7_primary_contrast_registry.csv
+
+chapter7_robustness_protocol.json
+
+chapter7_model_budget.csv
+
+chapter7_stop_condition_registry.json
+
+
+所有規格均需保存 SHA256。
+
+Unit 7.1 可以根據資料支持度拒絕或縮減模型，但不得根據新增模型結果的方向、大小或顯著性決定研究規格。
+
+Unit 7.1 的結果必須明確區分：
+- Approved for execution under student authorization。
+- Conditional。
+- Diagnostic only。
+- Blocked。
+- Deferred。
+只有符合本次學生授權且通過資料及方法資格者，才可進入7.2及7.3。
+
+六、Unit 7.2｜道路網絡結構與事故負擔
+6.1 核心任務
+在原事故負擔模型中加入道路交會頻率 J/L。
+
+目標不是找出哪一項變數的 p-value 最小，而是研究：
+1. J/L 是否伴隨不同的事故負擔？
+2. 加入 J/L 後，原道路密度及主要道路比例的條件關聯是否發生變化？
+3. 這些變化是否在不同事故衡量尺度下具有一致性？
+4. 道路拓樸提供的資訊是否具有足夠資料支持與穩健性？
+6.2 模型一：事故總數
+原模型
+\[
+E[N_i|X_i]
+=
+\exp\left(
+\alpha+\beta'X_i+\gamma\log A_i+\delta_{d(i)}
+\right)
+\]
+
+拓樸擴充模型
+\[
+E[N_i|X_i,JF_i]
+=
+\exp\left(
+\alpha+\beta'X_i+\theta JF_i+
+\gamma\log A_i+\delta_{d(i)}
+\right)
+\]
+
+其中 \(\gamma\) 為自由估計的面積係數，不固定為1。
+
+必須保留原 PPML 的自由面積模型定義。
+6.3 模型二：受傷總人次
+\[
+E[J_i^{inj}|X_i,JF_i]
+=
+\exp\left(
+\alpha+\beta'X_i+\theta JF_i+
+\gamma\log A_i+\delta_{d(i)}
+\right)
+\]
+
+此處 \(J_i^{inj}\) 代表受傷觀測人次，與道路交會節點數的符號及欄位必須清楚區分。
+6.4 模型三：事故空間集中
+沿用原面積與時間 Offset：
+\[
+E[N_i|X_i,JF_i]
+=
+\exp\left(
+\log(T_iA_i)+
+\alpha+\beta'X_i+
+\theta JF_i+\delta_{d(i)}
+\right)
+\]
+
+其中 \(T_i\) 為觀測年數。
+
+此模型衡量每年每平方公里觀測事故的條件平均。
+
+必須區分自由面積模型與面積 Offset 模型的 estimand。
+
+不得直接把兩個模型的係數差異解釋為因果機制。
+6.5 模型四：每件有效事故受傷負擔
+\[
+E[J_i^{inj}|X_i,JF_i,N_i^{inj,V}]
+=
+\exp\left(
+\log N_i^{inj,V}
++\alpha+\beta'X_i
++\theta JF_i+\delta_{d(i)}
+\right)
+\]
+
+其中 \(N_i^{inj,V}\) 為有效受傷事故分母。
+
+此為使用有效事故數作為 Offset 的受傷負擔模型。
+
+不得將其解釋為個人受傷風險，也不得宣稱已控制交通暴露。
+
+6.6 原模型與拓樸擴充模型比較
+四個原基準模型優先使用已保存且合格的 Unit 6.5A 結果。
+
+預期需要新增四個主要 PPML 模型。
+
+只有原基準模型與新增模型的樣本、Outcome、權重、Offset、核心解釋變數及固定效果完全相容，才能直接比較。
+
+如不相容，必須：
+1. 明確記錄差異。
+2. 在獲授權預算內建立必要的共同樣本基準。
+3. 或將直接模型比較標記為 Blocked。
+不得將不同樣本結果直接當成加入 J/L 前後的變化。
+每個模型至少報告
+統計量	用途
+原係數	估計結果保存
+CMR	條件平均倍率
+CMR percent	條件平均百分比差異
+AME	事故數量或對應率尺度的局部平均關聯
+原平均 Outcome	效果量背景
+Fitted mean	模型擬合描述
+Mean residual	數值及模型診斷
+Objective／Deviance	同契約模型的擬合比較
+Pearson residual	殘差診斷
+Score infinity norm	數值資格
+Hessian condition number	數值資格
+Moran's I	描述性空間相依
+
+不得計算或公布未具備正式資格的 Wald、Likelihood Ratio Test、p-value 或信賴區間。
+
+若使用 PPML deviance、objective 或 pseudo-\(R^2\)，僅可作相容模型的描述性擬合比較。
+
+不因加入變數後樣本內擬合自然改善，就宣稱證明了新增變數的研究價值。
+
+6.7 道路結構關聯變化
+每項 Outcome 都必須產出以下比較表。
+Variable	Baseline	Add J/L	Absolute difference	Relative change
+Road Density				
+Major Road Ratio				
+Junction Frequency	NA			NA
+Population Density				
+Elderly Ratio				
+Children Ratio				
+
+相對變化必須使用明確定義。
+
+若原效果接近零或發生方向反轉，優先呈現絕對差異及方向，不強行計算不具解釋意義的百分比變化。
+
+不得將道路密度效果量縮小稱為：
+- 因果中介效果。
+- 被道路交會節點解釋的因果比例。
+- 道路結構改善造成的事故減少比例。
+應使用：
+- Conditional association change。
+- Specification sensitivity。
+- Additional descriptive information。
+必要的實質重要性審查
+不能只報告每增加1個交會節點的關聯。
+
+還須使用不依賴 Outcome 的道路變數分布，呈現合理的實際比較尺度，例如：
+- J/L 的 P25 與 P75。
+- 實際四分位距。
+- 在其他條件具有足夠支持度時的條件平均差異。
+- 道路密度與 J/L 的共同支持區域。
+任何條件預測或標準化比較均為研究模型的描述性計算，不等同於道路工程介入的反事實效果。
+
+不得在資料支持範圍之外進行無限制外推。
+
+6.8 Unit 7.2 核心研究判斷
+必須回答：
+1. J/L 與事故總數的條件關聯為何？
+2. J/L 與受傷總人次的條件關聯為何？
+3. J/L 與事故空間集中的關聯是否與總量相容？
+4. J/L 與每件事故受傷負擔的關聯是否具有實質幅度？
+5. 加入 J/L 後，道路密度的關聯是否明顯改變？
+6. 加入 J/L 後，主要道路比例的關聯是否改變？
+7. 原道路密度與事故負擔的關聯是否仍然存在？
+8. 道路拓樸變數究竟提供新增資訊、重複資訊，還是不穩定資訊？
+若 J/L 的關聯接近零、方向不穩定或受到少數行政里影響，這同樣是合法研究成果。
+
+不得為了使道路拓樸成為研究主角而搜尋新的有利模型。
+
+七、Unit 7.3｜路口與非路口事故負擔
+7.1 研究動機
+Chapter 6 已發現每公里道路交會節點數增加1個，與路口事故比例約＋1.65 pp的局部平均關聯相容。
+
+但比例提高可能來自：
+- 路口事故數較多。
+- 非路口事故數較少。
+- 兩類事故數皆較多，但路口事故增加幅度較大。
+- 兩類事故數皆較少，但非路口事故減少幅度較大。
+上述為可能情境，不是已知的事故生成機制。
+
+本次必須將事故比例與事故數量連結，而不是再單純建立大量比例模型。
+7.2 三項主要 Count Outcome
+ID	Outcome
+L1	位置分類有效事故總數 \(N_i^V\)
+L2	路口事故數 \(N_i^I\)
+L3	非路口事故數 \(N_i^O\)
+
+三者使用共同有效位置分類契約。
+
+即使原位置分類有效總數與44,212件全部事故數非常接近，也不得直接省略有效位置事故總量模型。
+
+它是後續數量與比例比較的重要基準。
+7.3 Baseline 與 Topology 模型
+對三項 Outcome 分別建立：
+Baseline
+\[
+E[N_i^k|X_i]
+=
+\exp\left(
+\alpha_k+\beta_k'X_i+
+\gamma_k\log A_i+\delta_{k,d(i)}
+\right)
+\]
+
+Add J/L
+\[
+E[N_i^k|X_i,JF_i]
+=
+\exp\left(
+\alpha_k+\beta_k'X_i+
+\theta_kJF_i+
+\gamma_k\log A_i+\delta_{k,d(i)}
+\right)
+\]
+
+其中：
+\[
+k\in\{V,I,O\}
+\]
+
+預計最多新增六個主要 PPML 模型。
+
+若某基準模型與既有模型具有完全相同的有效資料、設計矩陣及估計契約，應直接重用，不得重複擬合。
+
+本次以自由面積模型作為主要位置事故數量規格。
+
+不得在未獲授權下全面擴充所有位置×Offset 組合。
+7.4 路口比例模型
+優先重用已保存的：
+- 原路口事故 Fractional Logit。
+- EXT-I2-intersection。
+- EXT-I2-JU-intersection。
+確認樣本、位置分母及道路拓樸變數完全相容。
+
+只有發現必要口徑不相容時，才允許在預算內建立最多兩個共同樣本橋接比例模型。
+
+不得重新擬合已具備相同契約的有效模型。
+
+7.5 事故數量與比例整合
+這是 Unit 7.3 最核心的分析。
+
+在觀測資料中：
+\[
+N_i^V=N_i^I+N_i^O
+\]
+
+\[
+P_i^I=\frac{N_i^I}{N_i^I+N_i^O}
+\]
+
+兩個恆等式必須精確成立。
+
+但是，分別估計的三個 PPML 模型，不必然滿足：
+\[
+\hat{\mu}_i^V
+=
+\hat{\mu}_i^I+\hat{\mu}_i^O
+\]
+
+因此必須區分：
+A. 觀測事故比例
+\[
+P_i^I=
+\frac{N_i^I}{N_i^I+N_i^O}
+\]
+
+B. Fractional Logit 條件比例
+\[
+\hat{p}_i^F
+\]
+
+C. 由兩個位置 Count 模型導出的條件平均數量比
+\[
+\hat{p}_i^C=
+\frac{\hat{\mu}_i^I}
+{\hat{\mu}_i^I+\hat{\mu}_i^O}
+\]
+
+C 不必然等於 A 或 B。
+
+尤其：
+\[
+E\left[\frac{N^I}{N^I+N^O}\middle|X\right]
+\]
+
+通常不等於：
+\[
+\frac{E[N^I|X]}
+{E[N^I|X]+E[N^O|X]}
+\]
+
+必須清楚說明等里比例 estimand、條件平均數量比及事故加權比例的差異。
+
+不得強迫模型估計滿足原觀測資料的加總恆等式。
+Count–Composition Bridge
+針對道路密度、主要道路比例及 J/L，建立統一比較：
+解釋變數	路口事故數 CMR	非路口事故數 CMR	有效事故總數 CMR	路口比例 AME
+Road Density				
+Major Road Ratio				
+Junction Frequency				
+
+並額外保存：
+- 原模型數量比。
+- 拓樸擴充模型數量比。
+- 在合法共同支持區域的標準化條件比較。
+- Fractional Logit 條件比例的相容性。
+- 三個獨立 Count 模型的加總偏離。
+不得隱藏 Count 模型與 Fractional Logit 模型的矛盾結果。
+
+7.6 路口與非路口關聯的實質判斷
+對 J/L 的研究結果，至少區分以下情境。
+路口事故數	非路口事故數	可能的描述性意義
+正向	負向	兩類事故負擔呈不同方向
+正向	正向且幅度較小	整體事故較多，路口事故關聯較大
+負向且幅度較小	負向	整體事故較少，但相對路口組成較高
+相近	相近	未呈現明確位置特定關聯
+方向敏感	方向敏感	無足夠穩健證據支持固定結論
+
+此表僅供組織證據。
+
+實際分類不能僅依係數正負或微小數值差異決定，還須考慮實質幅度及敏感度。
+
+目前沒有正式統計推論資格，因此不能將兩個係數的點估計差異描述為已證實的統計異質性。
+研究貢獻重點
+本次最重要的研究成果不是「道路交會頻率與路口事故比例呈正向關聯」本身。
+
+而是能否進一步回答：
+
+道路交會頻率較高的行政里，究竟伴隨怎樣的路口與非路口事故負擔差異？
+
+即使研究發現兩者關聯相近，也應據實保留，並重新評估道路拓樸與事故位置的實質研究意義。
+
+八、本次研究的穩健性分析
+本次不需要複製 Chapter 6 的全部127項穩健性模型。
+
+應將穩健性分析集中於真正重要的道路拓樸關聯。
+8.1 測量定義敏感度
+比較：
+\[
+JF_i=\frac{J_i}{L_{topology,i}}
+\]
+
+與：
+\[
+JF_i^{JU}=\frac{J_i+U_i}{L_{topology,i}}
+\]
+
+優先覆蓋 Unit 7.2 的四個拓樸擴充模型，以及 Unit 7.3 的三個位置 Count 拓樸擴充模型。
+
+最多新增七個模型。
+
+路口比例模型的 J+U 結果優先重用既有 EXT-I2-JU。
+
+報告：
+- J/L 與 J+U/L 的關聯方向。
+- CMR 與 AME 的幅度變化。
+- 道路密度及主要道路比例的關聯變化。
+- 不確定節點在各行政里的集中程度。
+- 是否影響核心研究判斷。
+8.2 年度穩健性
+優先對以下四個拓樸擴充模型進行2024及2025年度比較：
+Outcome	年度模型數量
+事故總數	2
+路口事故數	2
+非路口事故數	2
+路口事故比例	2
+Total	8
+
+年度模型維持原研究的：
+- 固定行政里地理範圍。
+- 年度人口資料。
+- 道路環境測量口徑。
+- 行政區固定效果。
+- 合法零值及分母處理。
+道路拓樸來自歷史單一快照，不應將年度比較解釋為道路網絡隨時間改變的研究。
+
+年度模型也不是兩個完全獨立的研究重複樣本。
+
+比較 CMR、比例 AME 及對應尺度效果量。
+
+不得直接將一年期與兩年期的 Count AME 當成相同尺度進行比較。
+8.3 Leave-One-District-Out
+對以下四項核心模型進行12次行政區排除：
+- 事故總數拓樸擴充模型。
+- 路口事故數拓樸擴充模型。
+- 非路口事故數拓樸擴充模型。
+- 路口事故比例拓樸擴充模型。
+最多48個 LODO 模型。
+
+至少報告：
+- Full-sample estimate。
+- Minimum。
+- Maximum。
+- Median。
+- Direction-preserved count。
+- 最大影響行政區。
+- 有效模型數。
+- 失敗原因。
+LODO range 是描述性敏感度範圍，不是 Confidence Interval。
+
+不得因特定行政區造成方向反轉，就將該行政區從主要模型中移除。
+8.4 道路長度相容性敏感度
+若 Unit 7.1 發現原道路密度與拓樸道路長度存在需要處理的實質差異，可建立使用相容道路長度定義的敏感度規格。
+
+最多三個模型，優先考慮：
+- 事故總數。
+- 路口事故數。
+- 非路口事故數。
+必須重新核對主要道路比例的分子及分母口徑。
+
+不得為了取得數學上的一致性，而靜默修改原道路密度或主要道路比例。
+
+若資料不足以建立完全相容的道路變數，應記錄限制並暫緩此規格。
+8.5 本次暫緩的穩健性分析
+以下工作留待 Unit 7.7：
+- 完整空間配對敏感度。
+- 低事故分母敏感度的全面擴充。
+- 替代事故納入規則。
+- 時間區塊 Bootstrap 正式驗證。
+- 新核心比較的正式統計推論。
+- 新假說家族的多重比較校正。
+本次不得因部分新增結果不符合預期，而額外擴充上述規格。
+
+九、模型擬合預算與數值資格
+9.1 新增模型預算
+Chapter 7 必須建立獨立模型預算，不得混入原 Chapter 6 的222次真實模型擬合紀錄。
+
+本次授權上限如下：
+工作	新增模型上限
+Unit 7.2 主要拓樸擴充模型	4
+Unit 7.3 三項位置 Count 的基準及擴充模型	6
+必要的共同樣本橋接比例模型	2
+J+U 測量敏感度	7
+年度比較	8
+LODO	48
+道路長度相容性敏感度	3
+合計規格上限	78
+有條件數值修復額度	12
+真實模型擬合總上限	90
+
+額外允許最多12次小型人工資料方法驗證擬合。
+
+不授權新的大規模 Monte Carlo。
+
+不授權正式 Bootstrap 重抽樣。
+
+以上是最高授權額度，不是必須使用完畢的工作量。
+
+既有模型可以重用時，應重用並減少實際擬合次數。
+
+不得將未使用的某類模型預算自行移作新的研究問題。
+
+如果需要額外建立共同樣本基準、修復模型或擴充規格，且無法在已凍結的預算內完成，應將該項工作標記為 Deferred。
+9.2 模型數值資格
+完整沿用 Unit 6.1、6.5及6.5A 已核准的模型數值資格契約。
+
+尤其須檢查：
+- 有效樣本。
+- 有限估計解。
+- Design matrix rank。
+- Hessian qualification。
+- Score norm。
+- 參數有限性。
+- Overflow。
+- Separation／existence risk。
+- Objective qualification。
+不得自行放寬原 PPML 數值資格門檻。
+
+優先使用已完成驗證的 Damped Newton 方法，以及原 Fractional Logit 合法估計 Helper。
+
+如採用不同 solver，必須先完成必要人工資料驗證。
+
+不得使用：
+- 未授權的 pseudoinverse。
+- Ridge penalty 掩蓋原模型問題。
+- 任意參數 clipping。
+- 任意刪除極端行政里。
+- 降低收斂要求使模型通過。
+新增的12次修復額度須逐次登記。
+
+保留所有失敗模型、初始結果、修復方法及最終資格，不得覆寫歷史失敗紀錄。
+9.3 擬合 Ledger
+建立：
+chapter7_fit_ledger.csv
+
+chapter7_model_result_resolution_registry.csv
+
+chapter7_model_failure_registry.csv
+
+chapter7_model_budget_audit.json
+
+
+每次模型擬合至少保存：
+- Unique Model ID。
+- Attempt ID。
+- Research Unit。
+- Model specification。
+- Sample fingerprint。
+- Outcome fingerprint。
+- Solver。
+- Execution status。
+- Numerical qualification。
+- Failure reason。
+- Effective result mapping。
+每次實際 optimizer 呼叫及修復均須計入預算。
+
+十、統計推論處理原則
+本次 Unit 7.1–7.3 不以取得正式統計推論作為必要成功條件。
+10.1 允許的研究成果
+允許呈現：
+- 描述統計。
+- Pearson／Spearman correlation。
+- 條件關聯點估計。
+- AME。
+- CMR。
+- 描述性模型擬合比較。
+- 支持度診斷。
+- LODO range。
+- 年度方向比較。
+- 測量敏感度。
+- 描述性 Moran's I。
+10.2 不允許的研究成果
+不得將下列結果列為正式統計研究結論：
+- 未合格的標準誤。
+- 未合格的 Confidence Interval。
+- 未合格的 Wald test。
+- 未合格的 p-value。
+- 顯著性星號。
+- 未合格的係數差異檢定。
+- 因果效果。
+- 交通暴露風險。
+本次不得新增正式 covariance 方法搜尋、Monte Carlo 或 Bootstrap 運算。
+10.3 保留未來時間推論所需資訊
+為 Unit 7.7 保留：
+- 新模型完整 score。
+- Hessian。
+- 有效設計矩陣。
+- Outcome sufficient statistics。
+- 行政里及時間資料映射。
+- Offset contract。
+- AME gradient。
+- CMR transformation。
+- 位置分類分母及其時間加總資訊。
+建立：
+chapter7_temporal_inference_handoff.json
+
+chapter7_future_contrast_registry.csv
+
+
+說明新模型是否能與 Unit 6.5B 已驗證的日×里資料連結。
+
+本次只建立交接，不執行時間 Bootstrap。
+
+後續 Unit 7.7 必須重新確認時間過程推論的理論假設及有限樣本資格，不能直接套用尚未通過驗證的方法。
+
+原 Chapter 6 的 Holm family 維持11項。
+
+Chapter 7 新增探索性比較不得混入原家族，也不得利用新結果回溯改寫舊假說。
+
+十一、研究視覺化要求
+本次圖表應優先服務研究問題及最終海報，而不是追求圖表數量。
+11.1 Unit 7.1 圖表
+Figure	內容
+F01	道路密度、主要道路比例、J/L 的概念比較
+F02	臺北市行政里道路交會頻率地圖
+F03	道路密度與 J/L 的散佈圖
+F04	核心都市環境變數相關矩陣
+F05	道路拓樸變數共同支持度與極端值診斷
+F06	J/L 與 J+U/L 的測量差異
+F07	路口、非路口及有效位置事故資料分母核對
+
+不得將概念示意圖冒充實際行政里道路網絡。
+11.2 Unit 7.2 圖表
+Figure	內容
+F08	J/L 與四項事故負擔的條件關聯
+F09	原道路密度關聯與加入 J/L 後的比較
+F10	原主要道路比例關聯與加入 J/L 後的比較
+F11	道路密度、主要道路比例、J/L 的整合效果量比較
+F12	J/L 合理實際變動尺度的標準化條件比較
+F13	道路拓樸定義敏感度
+
+其中 F08 必須清楚區分：
+- 事故總數。
+- 受傷總人次。
+- 每年每平方公里事故數。
+- 每件有效事故受傷人次。
+即使採用百分比尺度，也必須標明不同 estimand。
+11.3 Unit 7.3 圖表
+Figure	內容
+F14	路口事故數行政里地圖
+F15	非路口事故數行政里地圖
+F16	路口事故比例行政里地圖
+F17	道路結構與路口、非路口事故數的條件關聯
+F18	Count–Composition Bridge
+F19	模型估計位置組成與 Fractional Logit 的比較
+F20	核心模型年度穩健性
+F21	核心模型 LODO 敏感度
+F22	研究問題與證據資格總覽
+
+地圖應清楚區分 Count、Density 及 Proportion。
+
+不得使用事故數地圖直接宣稱某地區的交通風險較高。
+
+不同地圖需要比較時，應考慮共同色階及合理的資料分布，不得透過各圖獨立調色誇大差異。
+
+圖表數量可依實際資訊價值合併，不需要強制22張圖全部獨立製作。
+
+若無法取得某項分析資格，應如實說明，而非生成假的結果圖表。
+
+十二、最終海報候選成果
+本次研究完成後，額外建立一份精簡的 Poster Candidate Registry。
+
+最多提出四項主要圖表候選。
+
+建議優先考慮以下四個方向，但不得事先預設結果必然支持原研究故事。
+Poster Candidate	核心問題
+P01	道路密度與交會頻率是否衡量不同道路環境資訊？
+P02	道路拓樸與事故負擔的關聯為何？
+P03	路口與非路口事故是否具有不同的道路結構關聯？
+P04	核心結果在年度、行政區及測量定義下是否維持？
+
+每項候選圖表須附：
+- 一句研究問題。
+- 一句實證結果。
+- 一句研究意義。
+- 一句必要限制。
+- 原始資料及模型來源。
+- 建議海報圖表形式。
+- 是否仍需 Unit 7.7 驗證。
+不得新增未經核准的正式 Research Finding 編號。
+
+本次不製作最終海報。
+
+十三、Notebook 與 Repository 交付規格
+13.1 正式 Notebook
+建議建立三份正式分析 Notebook：
+finding/taipei_focused_road_network_research_design.ipynb
+
+finding/taipei_road_network_structure_accident_burden.ipynb
+
+finding/taipei_intersection_nonintersection_accident_burden.ipynb
+
+
+對應 Assets 目錄：
+finding/assets/taipei_focused_road_network_research_design/
+
+finding/assets/taipei_road_network_structure_accident_burden/
+
+finding/assets/taipei_intersection_nonintersection_accident_burden/
+
+
+若需要新增資料準備 Notebook，放置於 data/code/，並遵循既有資料工程規格。
+
+正式資料層建議使用：
+data/processed/chapter7_focused_analysis/
+
+
+不得覆寫原 A、B、C 或 association 資料集。
+
+實際路徑可依 Repository 慣例調整，但須保留完整 Registry。
+13.2 Notebook 內容
+遵循教師正式 Template。
+
+至少包含：
+1. Background。
+2. Research Questions。
+3. Packages。
+4. Data Sources。
+5. Original and Processed Data。
+6. First 10 Rows。
+7. Variable Summary。
+8. The actual analysis starts below。
+9. Model Specifications。
+10. Main Results。
+11. Numerical Qualification。
+12. Robustness and Sensitivity。
+13. Research Interpretation。
+14. Research Limitations。
+15. Conclusion and Handoff。
+正式圖表及 Markdown 使用繁體中文，重要術語保留英文。
+
+沿用 Microsoft JhengHei 字型及既有視覺規格。
+13.3 Mode A 與 Mode B
+延續原研究的執行方式。
+- Mode A：讀取已封存分析成果、資料表及圖表。
+- Mode B：完整重新執行研究。
+正式 Notebook 需完成 Mode A 的乾淨 Kernel 執行驗證。
+
+不得因驗證 Notebook 而重複執行全部真實模型。
+
+如果 Full Mode B 尚未驗證，必須據實標示。
+
+十四、主要輸出資料及研究文件
+14.1 Unit 7.1
+chapter7_road_network_descriptive_statistics.csv
+
+chapter7_road_length_reconciliation.csv
+
+chapter7_topology_support_diagnostics.csv
+
+chapter7_design_matrix_diagnostics.csv
+
+chapter7_outcome_denominator_audit.csv
+
+chapter7_location_count_reconciliation.csv
+
+chapter7_data_readiness_registry.json
+
+chapter7_model_specification_registry.csv
+
+chapter7_research_design_completion.md
+
+
+14.2 Unit 7.2
+chapter7_burden_model_results.csv
+
+chapter7_burden_effect_registry.csv
+
+chapter7_burden_baseline_topology_comparison.csv
+
+chapter7_burden_support_standardization.csv
+
+chapter7_burden_measurement_sensitivity.csv
+
+chapter7_burden_annual_comparison.csv
+
+chapter7_burden_lodo_results.csv
+
+chapter7_burden_residual_diagnostics.csv
+
+chapter7_road_network_burden_completion.md
+
+
+14.3 Unit 7.3
+chapter7_location_outcome_registry.csv
+
+chapter7_location_count_model_results.csv
+
+chapter7_location_count_effect_registry.csv
+
+chapter7_location_fractional_model_reference.csv
+
+chapter7_location_baseline_topology_comparison.csv
+
+chapter7_count_composition_bridge.csv
+
+chapter7_location_model_additivity_diagnostics.csv
+
+chapter7_location_annual_comparison.csv
+
+chapter7_location_lodo_results.csv
+
+chapter7_location_measurement_sensitivity.csv
+
+chapter7_location_burden_completion.md
+
+
+14.4 整合輸出
+chapter7_batch1_evidence_matrix.csv
+
+chapter7_batch1_poster_candidate_registry.csv
+
+chapter7_temporal_inference_handoff.json
+
+chapter7_unit74_75_readiness.json
+
+chapter7_batch1_completion_report.md
+
+chapter7_batch1_three_minute_research_summary.md
+
+chapter7_batch1_student_decision_handoff.json
+
+chapter7_batch1_checkpoint.json
+
+chapter7_batch1_independent_verification.json
+
+delivery_manifest.json
+
+
+實際命名可依 Repository 慣例調整，但不得覆寫前序版本。
+
+十五、研究方向調整與 PROJECT 更新
+本次允許依學生明示決策更新 PROJECT.md 的現行研究狀態，並建立新的版本化 Roadmap。
+
+必須記錄：
+- Chapter 6 已正式完成有條件驗收。
+- Unit 6.5B 為 Orange。
+- 原11項正式推論仍為 NA。
+- 不新增 Unit 6.5C。
+- 時間 Bootstrap 延至 Unit 7.7。
+- Chapter 7 深入研究主軸調整。
+- 不新增碰撞方式及分群分析。
+- 不執行原預測研究。
+- 新版 Chapter 7–9 規劃。
+- 正式研究完成度為75%。
+原研究架構、Findings、驗收歷史及 Roadmap 均須完整保留。
+
+PROJECT 只允許更新必要的現行狀態欄位及追加本次學生決策紀錄，不得刪除或重寫歷史內容。
+
+建立：
+chapter6_final_student_acceptance.json
+
+research_roadmap_revision_4_0_approved.json
+
+chapter7_focused_research_direction_approved.json
+
+chapter7_batch1_student_authorization.json
+
+
+版本編號以 Repository 現有版本為準。
+
+若已存在同名檔案，應建立合法的新版本，不得覆寫。
+
+學生核准的是研究方向及 Roadmap，不代表新模型已驗收，也不代表正式研究題目已修改。
+
+本次 Unit 7.1–7.3 執行完畢後，正式進度仍保持75%，等待學生驗收。
+
+可以提出 Unit 7.1–7.8 的內部權重分配及預計驗收後進度，但不得自行核准新的單元權重。
+
+十六、研究成果保護及執行限制
+本次不得：
+1. 修改原始事故資料。
+2. 覆寫既有正式處理資料。
+3. 覆寫原174個有效模型。
+4. 修改原48個 PPML 失敗紀錄。
+5. 修改 Chapter 6 已保存的模型結果及比較家族。
+6. 重新執行 Unit 6.5B Monte Carlo。
+7. 重新尋找空間統計推論方法。
+8. 執行正式時間 Bootstrap。
+9. 新增碰撞方式相關研究。
+10. 新增分群模型。
+11. 執行預測模型。
+12. 新增外部實證資料來源。
+13. 執行完整7.4時間研究。
+14. 執行7.5時空聯合研究。
+15. 執行7.6實際行政里案例研究。
+16. 核准新的 Finding。
+17. 修改正式研究題目。
+18. 自動安裝、更新或移除 Python 套件。
+19. 修改系統安全設定或既有 Python 環境。
+20. 執行任何 Git stage、commit、push、merge、reset 等寫入操作。
+允許以唯讀方式檢查 Git 狀態及歷史。
+
+執行環境沿用 Repository 既有 .venv、Jupyter Kernel、套件及教師要求。
+
+若發現必要套件缺失，提出最小變更需求，等待學生決策。
+
+十七、Chapter 7 後續研究決策機制
+本次完成後，不得僅根據 J/L 是否為正向決定研究是否成功。
+
+建立以下 Decision Matrix。
+結果	研究判斷	後續建議
+A	道路拓樸與事故負擔具有穩健且實質的條件關聯	優先深入時間與位置
+B	道路拓樸主要與事故位置組成有關，總量關聯有限	聚焦路口與非路口的時空結構
+C	道路拓樸與事故總量有關，但路口及非路口關聯相近	聚焦事故負擔及道路結構，不強調位置差異
+D	道路拓樸關聯幅度小，或對年度及行政區高度敏感	降低道路拓樸的核心研究地位
+E	資料支持度、測量或數值資格不足	停止受影響研究，重新評估範圍
+
+上述結果為證據組織架構，不是正式推論資格。
+
+不得以統計不顯著作為分類標準，因目前尚無正式推論。
+實質重要性原則
+評估時應同時考量：
+- 關聯幅度。
+- 原 Outcome 基準規模。
+- 解釋變數實際分布。
+- 合理展示增量。
+- 年度一致性。
+- LODO 敏感度。
+- 道路拓樸測量不確定性。
+- 與既有模型比較後的新增資訊。
+- 交通研究概念上的可解釋性。
+若尚無外部政策門檻或具有交通工程意義的最小效果標準，不得自行聲稱某個數值一定重要或一定不重要。
+
+可以在 Unit 7.1 凍結明確的操作性比較準則，但須說明其研究用途及限制。
+
+十八、Unit 7.4及7.5交接要求
+本次只建立後續研究準備度，不執行新模型。
+
+Unit 7.3 完成後，評估：
+後續研究	必須回答的準備問題
+7.4 各時段事故負擔	目前哪些道路變數值得深入時間異質性？
+7.4 平假日分析	是否有必要區分日期類型及不同觀測日數？
+7.5 時間×位置	路口與非路口的結果是否支持聯合研究？
+7.5 細分時段	每個行政里的事故分母是否足夠？
+7.6 地理案例	哪些不依賴 Outcome 的選擇規則適合案例研究？
+7.7 時間推論	哪些核心模型值得投入時間 Bootstrap 驗證？
+
+針對7.4及7.5提出三種研究範圍：
+- 最小必要範圍。
+- 建議範圍。
+- 完整擴充範圍。
+每種方案說明研究收益、資料限制、預估模型數量及與目前核心問題的關聯。
+
+不得自行選擇並執行下一階段。
+
+十九、最終驗收矩陣
+至少核對以下45項標準。
+ID	驗收標準
+01	正確接續 Unit 6.5B
+02	正確記錄學生 Chapter 6 驗收
+03	新版 Roadmap 正確生效
+04	正式研究進度為75%
+05	原研究架構及歷史紀錄保留
+06	原174模型完整保護
+07	原11項正式推論保持 NA
+08	新研究問題明確定義
+09	道路環境變數來源正確
+10	道路長度口徑完整核對
+11	J/L 定義正確
+12	J+U/L 定義正確
+13	道路變數共同支持度審查
+14	共線性及有效設計審查
+15	原事故總數完整核對
+16	原有效受傷分母完整核對
+17	位置有效事故分母正確
+18	路口與非路口分類互斥
+19	位置有效事故數加總正確
+20	未知位置未任意歸類
+21	合法零值處理
+22	新模型研究契約事前凍結
+23	模型預算事前凍結
+24	原基準模型優先重用
+25	四項事故負擔模型完成或具明確阻礙
+26	三項位置 Count 模型完成或具明確阻礙
+27	新模型數值資格完整
+28	CMR 計算正確
+29	AME 計算及單位正確
+30	基準與拓樸模型比較口徑一致
+31	Count–Composition Bridge 正確
+32	不強迫獨立模型滿足加總恆等式
+33	J+U 敏感度完成或合理暫緩
+34	年度比較完成或具明確阻礙
+35	LODO 完成或具明確阻礙
+36	研究反證完整保留
+37	未合格推論不當作正式結果
+38	未進行因果或暴露風險宣稱
+39	時間推論交接完成
+40	海報候選成果完成
+41	正式 Notebook 乾淨執行
+42	新模型擬合預算合法
+43	獨立驗證及 Manifest 完整
+44	未提前執行7.4–7.8
+45	未核准新 Finding，Git 零寫入
+
+驗收結果使用：
+- Pass。
+- Qualified pass。
+- Fail。
+- Blocked。
+- Not Applicable。
+不得以全數通過作為必須達成的研究績效。
+
+如核心模型失敗，必須提供失敗紀錄及其對研究結論的影響。
+
+二十、執行順序與 Checkpoint
+依序執行：
+Phase	工作內容
+P00	Repository 及前序研究狀態審查
+P01	記錄學生正式驗收及新版 Roadmap
+P02	道路拓樸與原道路環境資料核對
+P03	事故負擔及位置分母建置
+P04	資料支持度與方法資格審查
+P05	凍結研究模型、比較、預算及停止條件
+P06	Unit 7.1 交付
+P07	Unit 7.2 主要模型
+P08	Unit 7.2 模型比較與實質重要性分析
+P09	Unit 7.2 交付
+P10	Unit 7.3 位置 Count 模型
+P11	Count–Composition Bridge
+P12	主要測量、年度及 LODO 穩健性
+P13	Unit 7.3 交付
+P14	證據矩陣及海報候選
+P15	獨立驗證
+P16	下一階段研究準備度
+P17	Final Student Decision Handoff
+STOP	等待人工研究決策
+
+每個階段須保存 checkpoint。
+
+若受到模型失敗、執行中斷或額度限制影響，應能從最近合法 checkpoint 繼續，不得重複計入或無條件重新執行已完成模型。
+
+若某項研究受阻，可以繼續其他獨立且已通過資格的工作。
+
+若 Unit 7.1 發現道路拓樸或事故位置資料存在重大錯誤，必須停止所有受影響模型。
+
+二十一、最終 Completion Report 格式
+任務完成後，以繁體中文提供以下報告。
+A. Executive Summary
+以300–500字說明：
+- 本次是否完成7.1–7.3。
+- 道路交會結構是否具有額外關聯資訊。
+- 路口及非路口事故負擔是否呈現不同關聯。
+- 是否有必要進入7.4及7.5。
+- 最重要的研究限制。
+B. Unit 7.1 — Research Design
+說明資料支持度、變數定義、分母審查、模型規格及研究資格。
+C. Unit 7.2 — Road Network & Accident Burden
+提供完整比較表。
+Outcome	J/L CMR	J/L AME	原 RD CMR	新 RD CMR	原 MR CMR	新 MR CMR
+事故總數						
+受傷總人次						
+事故空間集中						
+每件有效事故受傷負擔						
+
+附上明確單位及模型資格。
+D. Unit 7.3 — Intersection & Nonintersection
+提供：
+Variable	位置有效事故總數	路口事故數	非路口事故數	路口事故比例
+Road Density				
+Major Road Ratio				
+Junction Frequency				
+
+說明數量與比例是否支持相容的研究解讀，以及模型間是否存在重要差異。
+E. Robustness
+呈現：
+- 道路拓樸定義敏感度。
+- 年度比較。
+- LODO。
+- 主要反證。
+- 失敗模型。
+- 有效樣本及數值資格。
+F. Research Interpretation
+回答：
+1. 道路交會頻率是否提供額外資訊？
+2. 原道路密度研究結果是否需要修訂？
+3. 道路功能組成的研究地位是否改變？
+4. 道路拓樸與事故位置的關聯是否具有足夠實質意義？
+5. 哪些結果適合作為最終海報主軸？
+6. 哪些結果不值得繼續投入研究資源？
+G. Poster Candidates
+最多提出四個核心成果候選。
+
+不得核准為正式 Finding。
+H. Chapter 7 Next Steps
+提供7.4及7.5的三種後續研究範圍及成本效益比較。
+I. Verification
+報告：
+- 新模型預算。
+- 實際擬合次數。
+- 失敗及修復次數。
+- 獨立驗證項目。
+- 前序保護。
+- Notebook 執行狀態。
+- Full Mode B 驗證狀態。
+- Manifest。
+- Git 狀態。
+J. Final Student Decisions
+明確列出待學生確認的研究決策。
+K. STOP
+完成 Unit 7.1–7.3 後立即停止。
+
+不得自動進入7.4、7.5或其他研究階段。
+
+請直接開始執行 P00。
+
+本次任務的成功標準不是讓道路拓樸成為具有統計顯著性的解釋變數，而是建立足夠可信、可重現且具有實質研究意義的證據，以判斷道路網絡結構是否值得成為後續交通事故時空研究的核心。
+
+如果實證結果不支持原本預期，請據實呈現，並提出縮減或重新聚焦研究的建議。

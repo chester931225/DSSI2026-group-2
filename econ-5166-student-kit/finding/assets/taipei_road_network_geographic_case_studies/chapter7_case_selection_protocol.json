@@ -1,0 +1,47 @@
+{
+  "strict": {
+    "RD": 0.25,
+    "control_max": 0.75,
+    "RMS": 0.5,
+    "target_min": 0.75
+  },
+  "one_fallback": {
+    "RD": 0.4,
+    "control_max": 1.0,
+    "RMS": 0.65,
+    "target_min": 0.5
+  },
+  "scale": "Fixed full456 sample SD ddof1, raw population density and log area",
+  "same_district": true,
+  "A_controls": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_major_road_ratio",
+    "log_fixed_area"
+  ],
+  "B_controls": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "junction_frequency",
+    "log_fixed_area"
+  ],
+  "ranking": [
+    "strict before fallback",
+    "compatible target-specific local support before others",
+    "combined control/RD RMS ascending",
+    "target gap descending",
+    "ordered village IDs ascending"
+  ],
+  "support": "A: prefer both original131; B: symmetric MR endpoints within observed MR range of original same-district control-neighbor z-radius2 with >=8 neighbors. Neither is necessary/sufficient matching validity.",
+  "no_outcome_access_before_freeze": true,
+  "knowledge_limit": "Research team has seen citywide outputs; algorithm is outcome-blind, not whole-study blinding",
+  "geography_availability": [
+    "fixed raw boundary SHP",
+    "regional historical PBF road cache",
+    "original node ledger",
+    "original S0 accident assignment; read only after selection"
+  ],
+  "no_case_substitution": true
+}

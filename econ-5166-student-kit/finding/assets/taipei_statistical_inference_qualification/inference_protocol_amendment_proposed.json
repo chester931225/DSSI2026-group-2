@@ -1,0 +1,91 @@
+{
+  "historical_contracts_unchanged": true,
+  "current_unit_proposal_frozen_under_user_delegated_design": true,
+  "targets": [
+    {
+      "target": "A",
+      "name": "Finite observed population",
+      "fixed": "456 villages, X, and observed 2024–2025 outcomes",
+      "random": "None for description of this realized dataset",
+      "repetition": "No sampling distribution asserted",
+      "parameter": "Finite realized conditional projection and equal-village AME",
+      "permanent_spatial_heterogeneity": "Described, not sampled",
+      "generalization": "These observations and definitions only",
+      "excludes": "Causal or individual risk; sampling SE without a stochastic model"
+    },
+    {
+      "target": "B",
+      "name": "Fixed-design spatial process",
+      "fixed": "456 locations, X, FE, own denominators and offsets as specified",
+      "random": "A new spatial outcome field at these locations",
+      "repetition": "Repeated spatial fields under explicit conditional mean and dependence assumptions",
+      "parameter": "Conditional mean parameter, or defined pseudo-true projection under misspecification",
+      "permanent_spatial_heterogeneity": "Included only if explicitly randomized in the spatial process",
+      "generalization": "Same design and stated spatial process; increasing-domain arguments require a credible embedding",
+      "excludes": "Random sampling of villages, other cities, causal identification"
+    },
+    {
+      "target": "C",
+      "name": "Fixed-city temporal process",
+      "fixed": "City, X, geography and calendar target",
+      "random": "Joint citywide daily sufficient-statistic vectors",
+      "repetition": "Another comparable time path, preserving common-day shocks and numerator–denominator dependence",
+      "parameter": "Long-run or finite-calendar smooth estimating-equation target; not automatically the B parameter",
+      "permanent_spatial_heterogeneity": "Conditioned on; persistent omitted place effects are not sampled by time blocks",
+      "generalization": "Comparable calendar/time regime only",
+      "excludes": "Unmodeled year/season changes, arbitrary future years, permanent spatial uncertainty"
+    }
+  ],
+  "revised_numeric_gates": [
+    [
+      "Fixed456 city",
+      "Overly categorical if used as impossibility",
+      "Revise",
+      "Fixed-design stochastic outcomes allow model-based target B; finite sample and sequence embedding still needed"
+    ],
+    [
+      "1000m isolates",
+      "Overly categorical if diagonal ignored",
+      "Revise",
+      "Diagonal kernel term remains; examine distance coverage and omitted longer-range dependence"
+    ],
+    [
+      "Full covariance singular",
+      "Overly restrictive for lower-dimensional restrictions",
+      "Revise",
+      "Use RVR or GVG positivity/rank; all11 cluster submatrices presently positive, not a coverage guarantee"
+    ],
+    [
+      "T5 five-AME closure",
+      "Expected singularity",
+      "Preserve closure, revise inverse gate",
+      "Use original df4 coefficient restrictions; never invert all5 closed AMEs"
+    ],
+    [
+      "Finite-G and crossdistrict dependence",
+      "Substantive unresolved restriction",
+      "Preserve",
+      "12 cluster means do not certify independent clusters or small-G accuracy"
+    ],
+    [
+      "Numerical PSD vs inference",
+      "Substantive distinction correct",
+      "Preserve",
+      "A legal matrix needs model assumptions, finite-sample evidence and target match"
+    ],
+    [
+      "Original numerical point thresholds",
+      "No change authorized/needed",
+      "Preserve",
+      "All174 effective results fixed; no real fits"
+    ],
+    [
+      "Holm family",
+      "Correct fixed family",
+      "Preserve",
+      "11 original two-sided restrictions, df4 for age T5; NA remains NA"
+    ]
+  ],
+  "formal_inference_requires": "G1+G2+G3+G4",
+  "student_final_acceptance": false
+}

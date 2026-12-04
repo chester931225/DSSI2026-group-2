@@ -1,0 +1,35 @@
+{
+  "checkpoint": "P03",
+  "description": "Pooled456, annual912 and source S0 mapping saved; location-valid denominator independently reconciled to A8/TL10/daily",
+  "UTC": "2026-12-03T08:11:00.806000+00:00",
+  "official_progress": 0.75,
+  "Chapter6_conditional_student_acceptance": true,
+  "formal_inference_qualified": false,
+  "authorized_units": [
+    "7.1",
+    "7.2",
+    "7.3"
+  ],
+  "units74_to78_authorized": false,
+  "Git_writes": 0,
+  "data_files": [
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv",
+      "rows": 456,
+      "columns": 32,
+      "sha256": "6332945a97c2e531233f82118343b02ba97d66b13c1c797c03613763f8f5e283"
+    },
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv",
+      "rows": 912,
+      "columns": 33,
+      "sha256": "36bc4328b8f74ed6b04bd37cefc10d7dd75bbfb7eea54966b2ed1bc08d07c171"
+    },
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv",
+      "rows": 44212,
+      "columns": 15,
+      "sha256": "444d6daceb3bd0530ad8b10480dcf3cf782151b33525e1a37b679c2e78ac991a"
+    }
+  ]
+}

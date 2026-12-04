@@ -1,0 +1,70 @@
+{
+  "Chapter7_execution_authorized": false,
+  "reusable_framework_only": true,
+  "matrix": [
+    {
+      "future_model": "Future PPML count",
+      "possible_task": "道路交會節點數與事故負擔",
+      "reusable": "Target A/B/C distinction; exact input/fit/result IDs; projected RVR/GVG gates; fixed family/NA rules; charged artificial validation and finite-sample reporting",
+      "must_revalidate": "New positive-y existence/rank, own offset, score/H, score/IF spatial dependence and finite-sample calibration",
+      "automatic_transfer": false,
+      "current_method_status": "No formally qualified universal method",
+      "execution_authorized": false
+    },
+    {
+      "future_model": "Future fractional response",
+      "possible_task": "路口附近／平假日事故比例",
+      "reusable": "Target A/B/C distinction; exact input/fit/result IDs; projected RVR/GVG gates; fixed family/NA rules; charged artificial validation and finite-sample reporting",
+      "must_revalidate": "Own numerator/denominator, boundary/zero-N domain, complete own score covariance and target-specific MC",
+      "automatic_transfer": false,
+      "current_method_status": "No formally qualified universal method",
+      "execution_authorized": false
+    },
+    {
+      "future_model": "Future composition",
+      "possible_task": "事故型態或空間組成",
+      "reusable": "Target A/B/C distinction; exact input/fit/result IDs; projected RVR/GVG gates; fixed family/NA rules; charged artificial validation and finite-sample reporting",
+      "must_revalidate": "Mutually exclusive complete classes, own closure/reference, joint restrictions and all-component AME",
+      "automatic_transfer": false,
+      "current_method_status": "No formally qualified universal method",
+      "execution_authorized": false
+    },
+    {
+      "future_model": "Future rare outcome",
+      "possible_task": "稀有事故或稀疏夜間事件",
+      "reusable": "Target A/B/C distinction; exact input/fit/result IDs; projected RVR/GVG gates; fixed family/NA rules; charged artificial validation and finite-sample reporting",
+      "must_revalidate": "Finite solution/separation, low denominator, effective information, count mean and dependence calibration",
+      "automatic_transfer": false,
+      "current_method_status": "No formally qualified universal method",
+      "execution_authorized": false
+    },
+    {
+      "future_model": "Future support contrast",
+      "possible_task": "群組差異或不典型里比較",
+      "reusable": "Target A/B/C distinction; exact input/fit/result IDs; projected RVR/GVG gates; fixed family/NA rules; charged artificial validation and finite-sample reporting",
+      "must_revalidate": "Define contrasts before results, common support/leverage, dependence-aware joint family",
+      "automatic_transfer": false,
+      "current_method_status": "No formally qualified universal method",
+      "execution_authorized": false
+    },
+    {
+      "future_model": "Road-source changed model",
+      "possible_task": "新路口／道路規格",
+      "reusable": "Target A/B/C distinction; exact input/fit/result IDs; projected RVR/GVG gates; fixed family/NA rules; charged artificial validation and finite-sample reporting",
+      "must_revalidate": "Definition, compatible length/area, isolated source provenance, new specification and budget authorization",
+      "automatic_transfer": false,
+      "current_method_status": "No formally qualified universal method",
+      "execution_authorized": false
+    }
+  ],
+  "minimum_gates": [
+    "Define target",
+    "Verify own data/denominators and point solution",
+    "Derive own scores/IF and restrictions",
+    "Audit dependence and support",
+    "Validate theory and finite sample for that design",
+    "Freeze family and method before actual inference",
+    "Retain failures and uncertainty not covered"
+  ],
+  "permanent_spatial_uncertainty": "Not covered by temporal resampling conditional on place effects"
+}

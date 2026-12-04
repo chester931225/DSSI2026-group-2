@@ -1,0 +1,22 @@
+{
+  "fixed_before_real_fit": true,
+  "source": "Road/control distribution only; no accident outcome used",
+  "JF_P25": 6.177314072223648,
+  "JF_P75": 9.580224276538095,
+  "JF_IQR": 3.4029102043144466,
+  "controls": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "rule": "Within same district, ten nearest other villages in global zscore5 controls, Euclidean distance<=2; need>=8 neighbors; target endpoints within min/max of own+neighbors observed JF",
+  "minimum_supported_villages": 30,
+  "minimum_supported_districts": 6,
+  "supported_villages": 131,
+  "supported_districts": 11,
+  "standardization_eligible": true,
+  "one_JF_increment_supported_N": 257,
+  "limitation": "Operational local interval support, not proof of joint positivity or engineering intervention; no relaxation after outcomes"
+}

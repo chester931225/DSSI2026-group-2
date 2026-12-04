@@ -1,0 +1,90 @@
+{
+  "data_files": [
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv",
+      "rows": 456,
+      "columns": 32,
+      "sha256": "6332945a97c2e531233f82118343b02ba97d66b13c1c797c03613763f8f5e283"
+    },
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv",
+      "rows": 912,
+      "columns": 33,
+      "sha256": "36bc4328b8f74ed6b04bd37cefc10d7dd75bbfb7eea54966b2ed1bc08d07c171"
+    },
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv",
+      "rows": 44212,
+      "columns": 15,
+      "sha256": "444d6daceb3bd0530ad8b10480dcf3cf782151b33525e1a37b679c2e78ac991a"
+    }
+  ],
+  "rows_pooled": 456,
+  "rows_annual": 912,
+  "S0_records": 44212,
+  "count_columns": [
+    "observed_accident_count",
+    "location_valid_count",
+    "intersection_count",
+    "nonintersection_count",
+    "location_unknown_count",
+    "injuries_observed_sum",
+    "injuries_valid_accident_count"
+  ],
+  "source_id_mapping_one_to_one": true,
+  "location_count_identities_exact": true,
+  "A8_TL10_daily_contract_audit": [
+    {
+      "period": "pooled",
+      "all_accidents": 44212,
+      "position_valid": 44197,
+      "position_unknown": 15,
+      "intersection": 26899,
+      "nonintersection": 17298,
+      "A8_intersection_denominator": 44197,
+      "TL10_time_position_denominator": 44197,
+      "daily_original_intersection_denominator": 44197,
+      "location_valid_but_collision_invalid": 0,
+      "location_invalid_but_collision_valid": 0,
+      "position_valid_but_time_invalid": 0,
+      "injuries_observed_sum": 58663,
+      "injuries_valid_accidents": 44211
+    },
+    {
+      "period": "2024",
+      "all_accidents": 21920,
+      "position_valid": 21914,
+      "position_unknown": 6,
+      "intersection": 13312,
+      "nonintersection": 8602,
+      "A8_intersection_denominator": 21914,
+      "TL10_time_position_denominator": 21914,
+      "daily_original_intersection_denominator": 21914,
+      "location_valid_but_collision_invalid": 0,
+      "location_invalid_but_collision_valid": 0,
+      "position_valid_but_time_invalid": 0,
+      "injuries_observed_sum": 29153,
+      "injuries_valid_accidents": 21920
+    },
+    {
+      "period": "2025",
+      "all_accidents": 22292,
+      "position_valid": 22283,
+      "position_unknown": 9,
+      "intersection": 13587,
+      "nonintersection": 8696,
+      "A8_intersection_denominator": 22283,
+      "TL10_time_position_denominator": 22283,
+      "daily_original_intersection_denominator": 22283,
+      "location_valid_but_collision_invalid": 0,
+      "location_invalid_but_collision_valid": 0,
+      "position_valid_but_time_invalid": 0,
+      "injuries_observed_sum": 29510,
+      "injuries_valid_accidents": 22291
+    }
+  ],
+  "source_intersection_definition_unchanged": true,
+  "accidents_not_matched_to_OSM_nodes": true,
+  "new_time_or_collision_analysis": false,
+  "original_data_overwritten": false
+}

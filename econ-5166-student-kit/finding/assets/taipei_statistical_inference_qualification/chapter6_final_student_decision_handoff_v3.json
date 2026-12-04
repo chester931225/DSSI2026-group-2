@@ -1,0 +1,29 @@
+{
+  "status": "completed_pending_student_review",
+  "overall": "Orange",
+  "formal_qualified_comparisons": 0,
+  "formal_p_all_NA": true,
+  "numeric_gate_revisions": [
+    "Fixed city not impossibility",
+    "Isolates retain diagonal",
+    "Contrast-specific RVR/GVG instead of full-rank blanket rejection",
+    "T5 closure retained"
+  ],
+  "methods": "HAC diagnostic; temporal/bootstrap/SCPC deferred",
+  "MC_attempts": 14000,
+  "method_fits": 14,
+  "new_real_refits": 0,
+  "extra_real_HAC_evaluations": 14,
+  "official_progress": 0.79,
+  "Unit64_65_65A_65B_final_acceptance": false,
+  "Chapter7_authorized": false,
+  "Finding_approval": false,
+  "pending_decisions": [
+    "Accept finite-sample evidence and honest formal-NA scope",
+    "Review Unit64/65/65A/65B separately; decide progress only after acceptance",
+    "Whether later authorize Chapter7 bounded evidence integration",
+    "No automatic new simulation, source or optimizer search"
+  ],
+  "Git_writes": 0,
+  "stop": true
+}

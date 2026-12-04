@@ -1,0 +1,10 @@
+{
+  "ratio": "dS/dw_t = sum_i X_i*(A_it - y_observed_i*N_it)/N_i; equal village objective. Sum_t=0. Using fitted mean instead would leave denominator/misspecification terms wrong.",
+  "T5": "Same formula for every category; concatenate4nonreference score blocks; full5 composition retained",
+  "count": "Raw date score sum_i X_i*(Y_it-mu_i/T), then center across T dates. mu and area-time offset fixed when total period fixed.",
+  "validN_offset_future": "For J with varying Nvalid offset derivative is sum_i X_i*(J_it-exp(Xb)*Nvalid_it), centered. This model is not among7primary; no new empirical application.",
+  "normalization": "H is original summed village bread. Daily contributions sum0; use H^{-1}sum_t(multiplier_t*contribution_t), no extra division by n or T.",
+  "uncertainty_target": "Temporal repeated process conditional on geography/calendar mean structure; does not include permanent omitted spatial heterogeneity",
+  "actual_bootstrap_draws": 0,
+  "source_semantics_preserved": true
+}

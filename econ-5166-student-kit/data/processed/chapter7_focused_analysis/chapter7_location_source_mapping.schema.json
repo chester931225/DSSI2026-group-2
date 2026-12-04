@@ -1,0 +1,43 @@
+{
+  "data_path": "data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv",
+  "ordered_columns": [
+    "record_id",
+    "source_year",
+    "village_id",
+    "accident_date",
+    "accident_position_code",
+    "accident_position_valid",
+    "intersection",
+    "intersection_valid",
+    "observed_accident_count",
+    "location_valid_count",
+    "intersection_count",
+    "nonintersection_count",
+    "location_unknown_count",
+    "injuries_observed_sum",
+    "injuries_valid_accident_count"
+  ],
+  "rows": 44212,
+  "SHA": "444d6daceb3bd0530ad8b10480dcf3cf782151b33525e1a37b679c2e78ac991a",
+  "definitions": {
+    "record_id": "原source record ID；須和source_year共同唯一",
+    "source_year": "原來源年，類別key",
+    "village_id": "原固定行政里碼，類別ID；與原S0／B1／B3一對一配對",
+    "accident_date": "原觀測日期YYYY-MM-DD；僅作來源配對／未分析時間型態",
+    "accident_position_code": "原事故位置編碼，類別，未知保持原缺失",
+    "accident_position_valid": "原位置碼合法旗標，類別Boolean",
+    "intersection": "原位置是否路口及附近旗標；無效位置不當False觀測",
+    "intersection_valid": "原路口分類合法旗標，類別Boolean",
+    "observed_accident_count": "原S0事故紀錄總件數；包含未知位置，合法零保留",
+    "location_valid_count": "原intersection_valid=True之件數V=I+O，不依碰撞類別篩選",
+    "intersection_count": "原有效intersection=True件數I；含路口附近，非OSM點配對",
+    "nonintersection_count": "原有效intersection=False件數O；未知不得歸入",
+    "location_unknown_count": "原位置無效件數=N-V，獨立保留",
+    "injuries_observed_sum": "已知合法受傷和，觀測人次而非獨立人數；不代表完整嚴重度",
+    "injuries_valid_accident_count": "原受傷合法事故件數；pooled44211，與總事故44212分開"
+  },
+  "key": [
+    "record_id",
+    "source_year"
+  ]
+}

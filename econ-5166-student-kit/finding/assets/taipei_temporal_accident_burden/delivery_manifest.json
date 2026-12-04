@@ -1,0 +1,1971 @@
+{
+  "unit": "Chapter7 Batch2 Units7.4–7.5",
+  "UTC": "2026-12-03T10:11:55.097507+00:00",
+  "files": {
+    "data/code/chapter7_batch2_preparation.py": {
+      "bytes": 10498,
+      "sha256": "516d6bf118c4d3d771577d3fc7d06fb7f9e985167f452c54fc2f393b735d5e62"
+    },
+    "data/code/prepare_chapter7_temporal_joint_datasets.ipynb": {
+      "bytes": 394139,
+      "sha256": "6e57621649b9e8869cba03c1c2e4d8210d718cd034f70b91253704dad972ee17"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_daily_temporal_joint.csv.gz": {
+      "bytes": 1106559,
+      "sha256": "86f65b33213e4d9dd0d6abb56aea2d6158cd4571678a0db39d47f32f1cb3f693"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_daily_temporal_joint.csv.gz.schema.json": {
+      "bytes": 2834,
+      "sha256": "eef5f5a82d3febc1b86418411bdd0567a993b346bcd18ed5022d89ce1f57981d"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_event_temporal_joint_mapping.csv": {
+      "bytes": 5602716,
+      "sha256": "df8c718687557acb3ed65b9e3f50cfc0cb16c8142f7d3d5c17d4900a3e870985"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_event_temporal_joint_mapping.csv.schema.json": {
+      "bytes": 1115,
+      "sha256": "45747f07d73a62e8cd719f7f8904f1a6dcea1fbfaeb67071ef4a51c6cd1654cf"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_annual.csv": {
+      "bytes": 391536,
+      "sha256": "07b10a833abcbe2fc7dac0de1e3a2ccef80a715d39674aaa32616d66fa765ce0"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_annual.csv.schema.json": {
+      "bytes": 6136,
+      "sha256": "54a282ea446cf4d216112177d449af96080ce86bcb7ff2f6c7e61eadeb28c084"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_documentation.ipynb": {
+      "bytes": 254033,
+      "sha256": "a2f3ddaf61f591e0e564624f601d3ed6b42c1c653c965aa9073d1da76c1f98ae"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_pooled.csv": {
+      "bytes": 198534,
+      "sha256": "f2248b2b2cd2ea0a76e161be8b6f451664f1518e672cb97a09671d984745b293"
+    },
+    "data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_pooled.csv.schema.json": {
+      "bytes": 6030,
+      "sha256": "3dea9fd5e19e20cde7090dc3084650c518f60e4fb77bc5d92c791fbec9540090"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_common_support_endpoint_predictions.npz": {
+      "bytes": 41167,
+      "sha256": "55a4524ecfaf4c380c6f221a93a3b050eb77234f1f3b42948dcd1be2541a244f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_future_coefficient_contrast_matrices.npz": {
+      "bytes": 5411,
+      "sha256": "f4aff705fd0b77a4ecf4563cd4ad5ec9b51da44a7becacf81e4a8297365c9c6e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_annual_comparison.csv": {
+      "bytes": 51749,
+      "sha256": "02957f9ade1f7ac316d3f56d03cb6e2af68392b62e7bfc24814a05e57fdad2cf"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_common_support_results.csv": {
+      "bytes": 1749,
+      "sha256": "3bbe1a5d973013c794c939963d5a6d95ab8a9071a7d96aaae1731e0d6770877d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_count_composition_bridge.csv": {
+      "bytes": 1251,
+      "sha256": "195fac1efe85b9c81e8a151c0959bd0f0f7d137942f7fa2536b2eee844c51091"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_count_effect_registry.csv": {
+      "bytes": 76188,
+      "sha256": "c0d1fb422d7576050ff7e8878d8f19a302178a32f6b917e36a327827be5ae0f6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_count_model_results.csv": {
+      "bytes": 9365,
+      "sha256": "14f1f08b3ff3536c06f6397ff704d96c4f938d442c520633735fbb157d305c39"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_counterevidence_registry.csv": {
+      "bytes": 6719,
+      "sha256": "05bb72a7cb15fb8437f921f0c67f6543b77dbf389347840422f2b59786aab667"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_derived_ratio_families.csv": {
+      "bytes": 30217,
+      "sha256": "4f1e98e02cae8db4ecb652b72fd4398d1b14dd6eb44d106f0cadd8d0f50e6774"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_measurement_sensitivity.csv": {
+      "bytes": 26108,
+      "sha256": "2e77ae00f55fba7ef6ac69739f6825d935a62eab3a993d9ba31abb5e05835324"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_model_additivity_diagnostics.csv": {
+      "bytes": 431658,
+      "sha256": "292651bb13276e97acc7735dad46adae3f525660e9048ecfebef2cd9955c53f7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_model_additivity_summary.csv": {
+      "bytes": 1194,
+      "sha256": "b5422ab1b183c0dade518535730a460c8325ead8491936d1c2ece85ce4d10c96"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_model_largest_differences.csv": {
+      "bytes": 9296,
+      "sha256": "7fe9042cfe58b9363055ced85137e79925146d537276421a86094d6ff3bae411"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_relative_absolute_effects.csv": {
+      "bytes": 76188,
+      "sha256": "c0d1fb422d7576050ff7e8878d8f19a302178a32f6b917e36a327827be5ae0f6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/chapter7_joint_relative_association.csv": {
+      "bytes": 7714,
+      "sha256": "efcf29e94bae8deb15bc2467f55860881a6c8ee84029a99e633b0bf218733660"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F08.png": {
+      "bytes": 66124,
+      "sha256": "b3e1f86d552a4ef44c1aa8b0e7d33d4dc7c7a77c2d94e3136e02503b542d2a82"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F09.png": {
+      "bytes": 53571,
+      "sha256": "5ae2669d24738a21e023711f1de161d4a50eda320121fb019c2c04bfe7aaaeea"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F10.png": {
+      "bytes": 60105,
+      "sha256": "aa78ee5f85071509a3c401cae1bbde6ce36c9d559455cd396a447eb8a55c7137"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F11.png": {
+      "bytes": 53273,
+      "sha256": "6ceae6c1ea6d4318580ced92fb882de9fa153dafbb053fc209ce1952419f9c4c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F12.png": {
+      "bytes": 54455,
+      "sha256": "088748b3a4306c6eeb4c925d6f5c11c70914b678134d16546c2a9aa5d2388534"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F13.png": {
+      "bytes": 144064,
+      "sha256": "ff510ed05b3fb56cb78f58e93e596e17ce6bf14a4a53937a5e8182566d9560dd"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F14.png": {
+      "bytes": 112877,
+      "sha256": "5023f3923d217328ad4923809ef3d7045f6b2121709415790fe59b55c7e60912"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F15.png": {
+      "bytes": 45450,
+      "sha256": "0e90b4d61022cf8f094d4b67d42fde98a2154dbd75ee22975d8df38bd55e6150"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F16.png": {
+      "bytes": 43810,
+      "sha256": "b3743733641f342285543d59125ebb23b2a46803bb5c7cb8dda3d3e2471f925b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F17.png": {
+      "bytes": 96942,
+      "sha256": "435d89e0fdea25a4a8b9755dde11692c51bbb604cab94669c15c03b1d030ef6a"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/F18.png": {
+      "bytes": 88521,
+      "sha256": "ee2155968dbfd21c684cd9878f93a392e45ffc3d74396e75480f3187e5abe904"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-01_composition_arrays.npz": {
+      "bytes": 2159996,
+      "sha256": "f881c7368e09ba9af7691cf9fd9c937f5fa78b0d42d2c4104b9e103632642dad"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-01_count_derived_composition.csv": {
+      "bytes": 12344,
+      "sha256": "244d845df2eeaac7ecb2a54c8b7f1df82c16d35949886672953418136836985e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-02_composition_arrays.npz": {
+      "bytes": 2160240,
+      "sha256": "827df3a561fc81b4d7f423796ce4731c98c5a756555c03147f05b325f97e5ec8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-02_count_derived_composition.csv": {
+      "bytes": 12325,
+      "sha256": "f9fd3b271bea01b2c2cdc540573d5b16f5e5daf9ca80cfde8f62cf9731d917ec"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-02_relative_association.csv": {
+      "bytes": 7715,
+      "sha256": "e6c783aceaeb8ffdff60065a00cd8c24d30d94d7dfb2cf3ecab7ed4025b8a4dd"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-03_composition_arrays.npz": {
+      "bytes": 2161401,
+      "sha256": "b31312cea6058e0eb83f7b81bdc828cd28eaaa976a4478d8073a88d2d97b5b0c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-03_count_derived_composition.csv": {
+      "bytes": 12333,
+      "sha256": "3c070b19100cc80238845e7d467bb3a8e06062c78d5c11a48c908d23b997df2c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-03_relative_association.csv": {
+      "bytes": 7731,
+      "sha256": "e2344391c4d7ea59896fcafe69e6e4e71f315909c4d54121106fa40ccb4e5caa"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-04_composition_arrays.npz": {
+      "bytes": 2161106,
+      "sha256": "fd990860c4ca1bec85ac0599083aad186990150e7c2cf6534ee565b19f5a695e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-04_count_derived_composition.csv": {
+      "bytes": 12316,
+      "sha256": "9a867a637850878d23c4dc2d194e917448bcea1a851212c7e6fdbf0ed7e54e70"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/M75-04_relative_association.csv": {
+      "bytes": 7759,
+      "sha256": "fd932a1ac9dae707d891e6e7d50c0ede8d6967d012869faa7cf5de9c71398069"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-I.json": {
+      "bytes": 7912,
+      "sha256": "d1d49d2c92e902856619016f25db08b0f44fd7856ddaa9f380a2123a7e29ea3f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-I.npz": {
+      "bytes": 75147,
+      "sha256": "3b8899f3f1354981399d4cbe1b5d3c0f5044403e5f657683c9e5f6cb59f19c05"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-I_effect_gradients.npz": {
+      "bytes": 2513,
+      "sha256": "d044803a2d26fe46adaa0412f98909379d060eb0cef1e742f7e853d8544a25e4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-I_effects.csv": {
+      "bytes": 2148,
+      "sha256": "02e1e39a90e5221b1d50483589d251caee142df364a09061ad4779c83cbf466d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "22b9f618c1299e01c5434f8de0f665b38ffe2fc54bc70ed1359b38f6b2687d30"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-I_inputs.npz": {
+      "bytes": 33918,
+      "sha256": "06f36baec992217518bf2bdfcc246b463659239647d027e880e67f72c8dc9cfb"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-I_pending.json": {
+      "bytes": 6297,
+      "sha256": "9cd827b930cafce25785db27c8c0d66f7571d71487946cc18505759044226607"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-O.json": {
+      "bytes": 7917,
+      "sha256": "e01a331c60cd18da3ca0d325e133441cd8cfb790e160924ad3e1e32601294b33"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-O.npz": {
+      "bytes": 75208,
+      "sha256": "b9cab3a98768fb3ad197ba8017ded52dea6b5cf556c69eb57f4b89c0b0f554d8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-O_effect_gradients.npz": {
+      "bytes": 2504,
+      "sha256": "336c446a124921963f170157b9446d39116caa8feb7a4e7cf13accaee1206065"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-O_effects.csv": {
+      "bytes": 2156,
+      "sha256": "b09bc2c69e125977c75309f7bedb5f4f2d1382814257a28f7672dc312e740d97"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "72feb5559e1af63a0c63466c7caec3ec2ed8df762c808421a1f23f5925686b29"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-O_inputs.npz": {
+      "bytes": 33800,
+      "sha256": "1225d716b011fd101795c7fb2e3cb7697d93b861bbeeb16109381bbad2251b60"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T1-O_pending.json": {
+      "bytes": 6302,
+      "sha256": "f22b3f1119d5c043371e187a39804fe84c31f8d34130272565092b96949cec73"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-I.json": {
+      "bytes": 7925,
+      "sha256": "b38c6f4c4720fc2a7fa1de44b223dd1f3308e81fa5ef432d16172b0ca8d6c854"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-I.npz": {
+      "bytes": 75358,
+      "sha256": "97dc614c864a585c67988e2c4813cf63b6f7f2233f914d280c31d388c7dc3040"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-I_effect_gradients.npz": {
+      "bytes": 2508,
+      "sha256": "f46f53b41620c545c1fb3f6c9d43176701acec390eead3da663834582755ce4e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-I_effects.csv": {
+      "bytes": 2146,
+      "sha256": "8cb48de68575745f03339c8d9534ada62ed64f633318b04a6b2977c1bdc07272"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "3ae4e5fa54757f91532daed364808f489f6f077d68ecfd91852c0b0e71777f13"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-I_inputs.npz": {
+      "bytes": 34224,
+      "sha256": "3147ea566137983f151076a3da73dd8ca423b59aedc2cebad7773d290c8dda89"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-I_pending.json": {
+      "bytes": 6313,
+      "sha256": "6af8a198ea314d980f18672aa75dc4c4e601a6587e2becd4a8bf18d546f4fdab"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-O.json": {
+      "bytes": 7928,
+      "sha256": "7fd8a85745cfa62f67fe8f3f342ee0a520f3627a1b28a000cdbeaae3e937c048"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-O.npz": {
+      "bytes": 75266,
+      "sha256": "9c717e214065df5eed37d3a1eb0b6f3bccc7e2fa833320b586676821a0a358af"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-O_effect_gradients.npz": {
+      "bytes": 2512,
+      "sha256": "8ffaa4f837b19bde20bd02dfdaaffe6086d18a360d4af19d69334d7dfc986e9c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-O_effects.csv": {
+      "bytes": 2139,
+      "sha256": "b18408c2aec05974e1b9758f8985f21bf41e32ec727e8ba538a53007b0c991b9"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "9efa76c5c5fa91e3e9862816bec6369c1b66ec041e6a47e8cd6ab7e2b8ae2da3"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-O_inputs.npz": {
+      "bytes": 34071,
+      "sha256": "ae2f2c11fc734daceefdfb7de8d67be7a65e76cd121ffa5b2d5b782c87b34f0b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T2-O_pending.json": {
+      "bytes": 6318,
+      "sha256": "de1338c57a78339d526d0162dc2708a9d2cd7cd6a056aa5f74329ced81227106"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-I.json": {
+      "bytes": 7934,
+      "sha256": "b2f4802b94c77388a8f609bc2b804b345afe6eb15e64b0ff8d9d789e5026ef6f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-I.npz": {
+      "bytes": 75211,
+      "sha256": "08155c1130a4105f026c78eb68ea80393cd0ad8614065954bbe16e4b74950c08"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-I_effect_gradients.npz": {
+      "bytes": 2504,
+      "sha256": "79555607012a2c4be3bd5653e53ddf4c3d67702e46531e26d8ba968712242dde"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-I_effects.csv": {
+      "bytes": 2137,
+      "sha256": "5659756688436020d267c1cfe1fe976cf0eab3ac42440bbf2e313c4c9e434211"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "a792ce4ab133e38343e95d7bd8c757fe845932f23d12e79e2fc52ff5faf2ede3"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-I_inputs.npz": {
+      "bytes": 33886,
+      "sha256": "1e3eb5890f6e0439b5637e8b6f015db60d4429b4f4397d46a41265584109064e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-I_pending.json": {
+      "bytes": 6322,
+      "sha256": "0fd655660d6a0f439fbd16176109b9cfcc130c8c988500e04c6b8068658890f9"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-O.json": {
+      "bytes": 7938,
+      "sha256": "80c438438b63d8549c702bac364b33acbc1dc4f9c863ad63e642c59b80d7e2c3"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-O.npz": {
+      "bytes": 75102,
+      "sha256": "b64b9148d195aec96909d393929ea4a94610f8f4cdff60b96125a5bacc2cdb88"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-O_effect_gradients.npz": {
+      "bytes": 2504,
+      "sha256": "6323d3165e83bfec711bbcc1af2760c6884edd566b75a4eadab9fc62dc0b312c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-O_effects.csv": {
+      "bytes": 2150,
+      "sha256": "b425e2aea9db7b102913f21980f1b6f4e751f146b941c04abce1759b8059215f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-O_initial.npz": {
+      "bytes": 366,
+      "sha256": "81116b40a5b599f4d30e59bd76731c6423c6beb1f455954cbbe5c2fd2007a1e2"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-O_inputs.npz": {
+      "bytes": 33785,
+      "sha256": "58dd8c3a8c46c96414aa778d2492ed3588c1ebdcb897c4a2bed390d9f3ac500d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T3-O_pending.json": {
+      "bytes": 6323,
+      "sha256": "cd8deaea8276a5bf7a35687a92a2a7f6f65d8c894239073fcfdac96d16253390"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-I.json": {
+      "bytes": 7930,
+      "sha256": "08676c4c165bde583b6046fa6d2ef42834a08f1624d12f3f35bc1343d0f3e6f9"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-I.npz": {
+      "bytes": 75187,
+      "sha256": "5fcc796cdd64e1206a28708f2d63957f2936ffa99633724bfd35f1ff031fc702"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-I_effect_gradients.npz": {
+      "bytes": 2476,
+      "sha256": "d295fb2632eb8487e6ebcaaed711fa607710a777b119b139787bcde517078132"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-I_effects.csv": {
+      "bytes": 2153,
+      "sha256": "e6f67d43185b28374cad7f889e78a1fb0a906b3371e4f6af04d17d3a159ac6f8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "335d409fb75429eca3a48df7127b33c08275171ec01d4226ad9429d8ab0ce753"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-I_inputs.npz": {
+      "bytes": 33799,
+      "sha256": "d6e65abdd7fbdf609950fff6c8bc3a48d0d84943e203da53ac6d846714728277"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-I_pending.json": {
+      "bytes": 6317,
+      "sha256": "33aab0d6bf9dcc29071ead7ab8172db7e5e8441ddbbf9d810f7dc335b09fdf7a"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-O.json": {
+      "bytes": 7923,
+      "sha256": "9d4ae05b11bb0fb3bb0a5864a29313b2f6b258c0e21c84ff3f7952d7e37c3437"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-O.npz": {
+      "bytes": 75293,
+      "sha256": "f0100710aea7ea2769a3c4de38a375b689b747753088c19975603e3bf9c68dc5"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-O_effect_gradients.npz": {
+      "bytes": 2510,
+      "sha256": "7498c116ea090665982b0794e143a3cec1cae5640623f0818e150b86d0b787a6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-O_effects.csv": {
+      "bytes": 2164,
+      "sha256": "c3b121d8f31baf9101d9fb60ac2fa8a755b0da43946e05117530a10faff1d9d4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "dd136e7edd16431327e0b5d674cfe6d9d5892b48df6c587e184dadd9df963943"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-O_inputs.npz": {
+      "bytes": 33730,
+      "sha256": "baa8200df4df7a5e135eda27b3cbece22d79837975fd9981ced54d12edfa9739"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T4-O_pending.json": {
+      "bytes": 6307,
+      "sha256": "3f618231679f262364864542628b4b80c69984e3accdce60b4b53c96b36e8ced"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-I.json": {
+      "bytes": 7909,
+      "sha256": "49c8955fdf426574215babf61aab77752c477ebaf83ebfd51500f5acd8ef1fed"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-I.npz": {
+      "bytes": 75168,
+      "sha256": "2540d458dec16340f42ef7c1b623d717e903e398208cd1742c049e2fe45117f5"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-I_effect_gradients.npz": {
+      "bytes": 2467,
+      "sha256": "b9993afa85160934fa96515465d03c71093e062256e5d6bf39dac1741a0763e7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-I_effects.csv": {
+      "bytes": 2157,
+      "sha256": "3f72da67b0ded8b4603f7573adcc6fac878abc9579d8a64c06098505099d8d8b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "bfb2b2e9313840629fcae601bf745e7687042806beb7b09d832d526a7a810801"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-I_inputs.npz": {
+      "bytes": 33785,
+      "sha256": "a4c85f29bc4f07e3b93216f2382c43e8e09803ec8693dd1fa9d3640f473d8843"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-I_pending.json": {
+      "bytes": 6291,
+      "sha256": "c1ed2cb3df29903bd984f42dedf999ef6c5901b348ad30b17d43edf8519b4e5d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-O.json": {
+      "bytes": 7883,
+      "sha256": "6fea612c33aa365632e2052af3cddb85ad1da592163103493c2df30113bf57c1"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-O.npz": {
+      "bytes": 75106,
+      "sha256": "140ea86a3357b4eae43669c3cec4f42749cb97a6c63bcd9ef5e94255ca2736aa"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-O_effect_gradients.npz": {
+      "bytes": 2476,
+      "sha256": "f304ff1e82966f1d9025bb4b5085544e94fb30666ffe1ff3840f7783422a3875"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-O_effects.csv": {
+      "bytes": 2169,
+      "sha256": "efd3d3c52301602973f7689afc2026296c11ff18797b61801de99236cb63a617"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "c5126bba9745636d0593e5800ee66bebee39bf964fe458c5e5c81b9d573820e8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-O_inputs.npz": {
+      "bytes": 33595,
+      "sha256": "861b82e1e95c6fb633246075f3ca9a7ef81386985b1797dcbeddb9580a9148ed"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-01__T5-O_pending.json": {
+      "bytes": 6275,
+      "sha256": "e3ae2ecd05258aa5d142b1246249f3d947e1cbb9337b297e193dd8e4c33c9593"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-I.json": {
+      "bytes": 6587,
+      "sha256": "50e4815d9dd821fc1af19351a305f8b4315cffae48f3be9be7e97a83a24138e0"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-I.npz": {
+      "bytes": 75200,
+      "sha256": "38d358ba5450de7ecfe9e36ea76bce5e1f50fd6632ebb6cd1d4a0ca28a273eae"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-I_effect_gradients.npz": {
+      "bytes": 2515,
+      "sha256": "86d85e6da47fe9e55f75227c9463ad740127fe61d22c679a50a1dee95c450007"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-I_effects.csv": {
+      "bytes": 2147,
+      "sha256": "4d1a6adf2f508340ce96dee2d2e30eb5cf6d10bec38c5fdd13f3529c941f9397"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "f7bc425e7da8dbcc6ba4dfdef1850681af62ae32f2ebb67c93402e94d247d370"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-I_inputs.npz": {
+      "bytes": 33918,
+      "sha256": "0ee888344e06e4ba718dff5ed787bf62d7629ba8cf885a39d42f84a790da60d7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-I_pending.json": {
+      "bytes": 4968,
+      "sha256": "b334eb7b96ffca1940251abf8802f5bc5a2bc5006f7521bdef432fcb0d2f4160"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-O.json": {
+      "bytes": 6592,
+      "sha256": "fffcef2a9491d69549165ae1d3020b640fccefaa72e5dde8b8ca7484349055ab"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-O.npz": {
+      "bytes": 75153,
+      "sha256": "9d60472d66aaa2c0f53e0c1f895e5ec6333441c6cd5118f5512ff0e2e878bc09"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-O_effect_gradients.npz": {
+      "bytes": 2513,
+      "sha256": "d38ce6dd266d79ed588649249cf8d0da74c3e2c6a1da90b767a0bfd686153801"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-O_effects.csv": {
+      "bytes": 2147,
+      "sha256": "329f28b9e2f0307b9c5bd75055b1771942a50c3aa687edd6b03d660cbc838d60"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "fd39f257a8af0f40572610137f172ef0303ff1cb8118ee0a5f8bec55604c4caa"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-O_inputs.npz": {
+      "bytes": 33800,
+      "sha256": "bd81f49e15065a4003a3329a25ad9147d65216678cec16c4eed2ce01596f2ba2"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T1-O_pending.json": {
+      "bytes": 4980,
+      "sha256": "2d9e9023b48ed8f0747959ec587a5082b7946d2147128498b10b0436d7bc37af"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-I.json": {
+      "bytes": 6594,
+      "sha256": "b613e545a919ab27393d367a766f66cd0935efd8f3d1e25830c71f1ca333b284"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-I.npz": {
+      "bytes": 75308,
+      "sha256": "6866f6bfc52990984a8c6949670f3d774d151f59577d2c936e229b47d136352b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-I_effect_gradients.npz": {
+      "bytes": 2510,
+      "sha256": "23e3c9da5793f5048a6525190c5d9598a0aaf650243259d2deec97ab59c367f7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-I_effects.csv": {
+      "bytes": 2146,
+      "sha256": "292321090c5cad0c2e5bff0ea22ca5407687fe348079be26177f8d239f653930"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "a2f598e1824fcd6c3799659a27aa2880e7741b816257d15f927010e3e3129f86"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-I_inputs.npz": {
+      "bytes": 34224,
+      "sha256": "dc0b1545224b692cf2d446fac17a41e66f95a7579847a54811345536deb2b728"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-I_pending.json": {
+      "bytes": 4979,
+      "sha256": "8133e94ece99483f0f434f98677a9cecaeacaf9dd76fd6d9fe6abc3a7e4b5929"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-O.json": {
+      "bytes": 6584,
+      "sha256": "84efeda5d5a1074ca7ca1a4ea6dbf606818d797c23ab8ae63442fab89f95afc8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-O.npz": {
+      "bytes": 75291,
+      "sha256": "622964f8219d07dd1b5badeac09608af4ccffd9f5e1a03f6776b5a46032f977d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-O_effect_gradients.npz": {
+      "bytes": 2516,
+      "sha256": "b14ffea238564601b47e45a5e0d48eb856ac1904e52936c6772a5338a8a0dc02"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-O_effects.csv": {
+      "bytes": 2147,
+      "sha256": "35af86e2e2ca74485721f6f40411e26d9defd98ef0546adf0242afc0d810e79b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "20a60ccffbec70243a6130573b6d00058c2f3471a2c86dce5ac17c702e7e81e6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-O_inputs.npz": {
+      "bytes": 34071,
+      "sha256": "e8074fb8f188cbdd6ab2e9312707ef98fda365e18b60e2d939c0ef9d868b5b0c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T2-O_pending.json": {
+      "bytes": 4969,
+      "sha256": "97e6b0d1a9e1e3ac1376367118becd3c47c5566ba45a575f356f5d51f7fb6f22"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-I.json": {
+      "bytes": 6587,
+      "sha256": "f5a50ba468a4218d3df47940747d9365546ec1455e8526dcda385284ba2bb731"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-I.npz": {
+      "bytes": 75241,
+      "sha256": "097493dc868d51b184aa0678f52e7d68fc6dc8ca83f670d6a792cca09ef82c83"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-I_effect_gradients.npz": {
+      "bytes": 2508,
+      "sha256": "422479eefa0e28555c80b4b0417f8547f905b4f5125d8a4977be3f4f47d377e5"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-I_effects.csv": {
+      "bytes": 2135,
+      "sha256": "6cc3c9df8ce377743aa385efd750305468d3e5ab6044d0228ca3b26f023176fe"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "ff50966ab09a88071689194a53dc976f059a3ef091d9e599cd279a88998189fa"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-I_inputs.npz": {
+      "bytes": 33886,
+      "sha256": "8a2fe12c3960c3a18d7783481783df90873efdf0b1fe65bef9c471e35e260dbd"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-I_pending.json": {
+      "bytes": 4968,
+      "sha256": "aed5e96724546629e9794f5a5e8870d6d6d389ef1dd27fc41a696dd09fae56f8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-O.json": {
+      "bytes": 6601,
+      "sha256": "5f2c9c323a0177fbcf224735e8faf3685861d99d508b9b8b9ff41d5be4f65bd3"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-O.npz": {
+      "bytes": 75140,
+      "sha256": "21304379fdfb58a418f272ab78bb41483669fb78dd321f4122e2d587afe49777"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-O_effect_gradients.npz": {
+      "bytes": 2502,
+      "sha256": "3317a3e2827fd7bb6f3c66231e74aae25eb2d11263f2a35efe2c8ffa2439d352"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-O_effects.csv": {
+      "bytes": 2153,
+      "sha256": "0066754eeaafb68f54c20e21016317d5cd22ebffeb54ed59bff65003ce6173a9"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "d3cb0e069958e324726d8360ebb4b86bdf6a23334d38ca22dc0bfaad6db31704"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-O_inputs.npz": {
+      "bytes": 33785,
+      "sha256": "a0e8469704f4f6361dbc1d8883ea65f6dafe094e56df661a5e9ca44251855855"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T3-O_pending.json": {
+      "bytes": 4984,
+      "sha256": "ef8157be29b133bdd0ce4ff2eab1bf244bb19d008cb91622269902ba11ab92e7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-I.json": {
+      "bytes": 6610,
+      "sha256": "a209d844a560c11b71aabfd4877b7c0598c97c344c85094735de7efc1b6ae682"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-I.npz": {
+      "bytes": 75228,
+      "sha256": "422c3fe035cec0332d51c766bb2882eb5c4b87105a2b7b0ee45c3d4830a6a3c5"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-I_effect_gradients.npz": {
+      "bytes": 2488,
+      "sha256": "025e36551ba7af04a66ba7c7ae3089a06b0460e26e4268007aa52e371de61678"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-I_effects.csv": {
+      "bytes": 2163,
+      "sha256": "67f33f24b6437674491969581f44d05a8c2133b06c17ec3d2ed98ff3e25be6bf"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "1ff2aab78bcb4b251cd8db8e349ba041acdd13781d9413c96f698069301b7b7c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-I_inputs.npz": {
+      "bytes": 33799,
+      "sha256": "76a3ebbf91c3a43ac6151c73ef563d3df90f3f0f664e9997f80c171e9fd36831"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-I_pending.json": {
+      "bytes": 4994,
+      "sha256": "d4e50faa1e05d1fce89125b9613454ad94fbd1ffb6f08a408b49f9b9b433336d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-O.json": {
+      "bytes": 6582,
+      "sha256": "cea9bc2a2b48a7a076499647d1956a08411435f4beaeb00ff125ff8ae557057a"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-O.npz": {
+      "bytes": 75236,
+      "sha256": "e521ece72797b917fd015acfac5cf76a10888fd8de511df6c179abebea977cc9"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-O_effect_gradients.npz": {
+      "bytes": 2504,
+      "sha256": "2d308c30d1d5502c6c4d0e6c13a80b626fec444c083c5b013985a0c6d84ceb5d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-O_effects.csv": {
+      "bytes": 2155,
+      "sha256": "7f9d85c939e56db79353ec53b1386c1e06cb58a394d41edb89fbd32955bee283"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-O_initial.npz": {
+      "bytes": 366,
+      "sha256": "8f9f635aedb5e04c7f749af9cfe318f9fcd68fbd79b80001795db43e91c99ffa"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-O_inputs.npz": {
+      "bytes": 33730,
+      "sha256": "4da72e8106f21337a863ada9f28d0e7e9d4e1221420f68914ea91dae2429754d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T4-O_pending.json": {
+      "bytes": 4964,
+      "sha256": "f1dc316890f8d128d2f22995c26380d7f72e9d4f372e5cfa44420df7b5073134"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-I.json": {
+      "bytes": 6609,
+      "sha256": "eec4b2ca4c91c2a96d6929085767ce2fbbaa211b627be216175981560c02a78d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-I.npz": {
+      "bytes": 75180,
+      "sha256": "e467e6bb137bba341d15e8c9ff560f786ef3d68df9e2b2abb43eabf0781ded23"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-I_effect_gradients.npz": {
+      "bytes": 2461,
+      "sha256": "e04f8ec14f44c4c1f8f6309eb141eda12172f6b357c53469d2ead87c7c7af2d4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-I_effects.csv": {
+      "bytes": 2151,
+      "sha256": "a41f8f6aa0ce4a158050b450c93f9659945f57977a07e6c0a7ebb731fe60ccbb"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "6c67d85cd50e0f359ebf5fa9744d40718ed5a9ed8a1a8f4b3da2894f08fe773c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-I_inputs.npz": {
+      "bytes": 33785,
+      "sha256": "fbdc4dd30d2a0b2e94b1201b37a22042244fcf5f847fe9b06d38229edf703618"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-I_pending.json": {
+      "bytes": 4988,
+      "sha256": "0571ae1b498b4b5109e7777db25b7feefdddedc27a66f77c59e3e0f402589f42"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-O.json": {
+      "bytes": 6566,
+      "sha256": "4f892e58d0a51882aa44cc3fd7e060823b199ba3295bcdace054a6aad7b1086c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-O.npz": {
+      "bytes": 74997,
+      "sha256": "4ae83a0c65b9e3cf5fbfe98fa95bc3d1b720bef049634f0bcb4c1378ddb88787"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-O_effect_gradients.npz": {
+      "bytes": 2467,
+      "sha256": "0cb610da11a01ae57e05005dc9fbfb91ff6cb643c35673c5b92d842058f833ff"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-O_effects.csv": {
+      "bytes": 2165,
+      "sha256": "5c2b0e49560fc58581624b347a03755dc1afb82e88c0d6e5194c6c56a7ef2ec2"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "0691621619b71c1e4294cd9215dc3a93dd99944d5486185eb13e642d1bb41d72"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-O_inputs.npz": {
+      "bytes": 33595,
+      "sha256": "9f81176377d2f4792f39aec717955d64bd1b61ee8ee4ed1227d15b92b9352e04"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-02__T5-O_pending.json": {
+      "bytes": 4952,
+      "sha256": "7dd3446142cf61650896da4135cabd3b4d88097326e0e6c570ee398d99606677"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-I.json": {
+      "bytes": 6542,
+      "sha256": "0d844c506aa6e4030a1fb4c50fa75808db0de5310c5e85c3549bc8fa3ad4e53e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-I.npz": {
+      "bytes": 75028,
+      "sha256": "7d0015ce1d4fa3b465a3f62e702afd0fd71fd91d5d4b08b30b22b7b78bec1fe5"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-I_effect_gradients.npz": {
+      "bytes": 2511,
+      "sha256": "178cdf9cef011b79e8eb6446ba4d92e6dfc38590e122f802fbade31269655f85"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-I_effects.csv": {
+      "bytes": 2142,
+      "sha256": "0bc0ea23ee14bc7454968822943503a8c1d4e3c3b2b11fec8877d7c15c2a95e4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "462308864198139c61e29586613fdfddc21d93d8a61cd0dca68dc2151719e4b8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-I_inputs.npz": {
+      "bytes": 33529,
+      "sha256": "bbdfb17a0aa3f46951b3299be6e8f006f1cafd368c3643ab50dc19579377733b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-I_pending.json": {
+      "bytes": 4925,
+      "sha256": "dc4864ef44e1a35538a1cd8bb0e1cd6cca1fe2e8233ad8ec59e1550cfb3583ac"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-O.json": {
+      "bytes": 6545,
+      "sha256": "d8306ea4558edb8db72f68a04389e1e70dc9661dfb6735bfb3deda121410ab73"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-O.npz": {
+      "bytes": 74831,
+      "sha256": "6629719e001b25e2c49e177cbe16b8da183fbd8ce4035882d963de986311d32f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-O_effect_gradients.npz": {
+      "bytes": 2510,
+      "sha256": "faad22a654eab832e5038a7b84bd4e8a2aa4773126ab5f2133bfa80f099defc6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-O_effects.csv": {
+      "bytes": 2161,
+      "sha256": "682d3322ca6e6b13a1d43578b440c093b19c6810a048ea50e2cc868d3c868ff7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "ccdab43494bf346e54267213afa040174ffcc739d62264f8737e05b34b6ad358"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-O_inputs.npz": {
+      "bytes": 33449,
+      "sha256": "8c3b6f83c7c84cf09d4f7c81fbb73739d0c7043df8d15afbf8a6d0cf44c74096"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T1-O_pending.json": {
+      "bytes": 4940,
+      "sha256": "6aec916612574c4e364999b242894b01db869418b0ffab6d743d17ffde9399f5"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-I.json": {
+      "bytes": 6565,
+      "sha256": "b31a2578016840143248b2529a81caf416e325db8ce660edff65dd7fcfe2c7a8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-I.npz": {
+      "bytes": 75062,
+      "sha256": "f6f442aeb707c64c6f021568ce11c3add67b7e17c02ab655b0ace8c28e4dd665"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-I_effect_gradients.npz": {
+      "bytes": 2511,
+      "sha256": "063175d4a5403b06c2d9bceef4e091fa10b2e08ed3d0d6ee7019fbe146c7e49e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-I_effects.csv": {
+      "bytes": 2132,
+      "sha256": "5a16789209c71935e44345b8b0711f016fc65812cbb18cecefd775d1eddb6950"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "8ec994e36aafaf6063a08500df245c096f26b2ccc9512d517c8a26a912abdbd7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-I_inputs.npz": {
+      "bytes": 33823,
+      "sha256": "4cde092947e2c82228e5132914f8d97258b85fbbec094064d164596a7dbf0f3a"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-I_pending.json": {
+      "bytes": 4953,
+      "sha256": "c953240ba01a3cebb74b3da9b5e38c701501c483de59bd2926431cd4b805c933"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-O.json": {
+      "bytes": 6558,
+      "sha256": "69c395d0fb2204f7e0e2c755d3f4784a7980ce4f450979d066ca130954788005"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-O.npz": {
+      "bytes": 75132,
+      "sha256": "bc83f3bfa1982e755279f935030d63788b63b3fe8ec83f04c1ed229eb52540d1"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-O_effect_gradients.npz": {
+      "bytes": 2508,
+      "sha256": "c7ff9ab1b2b2f74f5c39f2041777052762692c74a3f5ad05ac71027777eda60b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-O_effects.csv": {
+      "bytes": 2116,
+      "sha256": "563e6aea9096053feb859568e5ea7a213458f3bfaa3eab788cca276886c77cd7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "b831ce3e391f6b89eaa4b41433940b3da9e3541991e63da48cc9552a79b5b824"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-O_inputs.npz": {
+      "bytes": 33680,
+      "sha256": "bb06a99aa8e3e5e9052a9031093af2bf69f3fdd81a57009744bc857856d555b2"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T2-O_pending.json": {
+      "bytes": 4944,
+      "sha256": "a154e6a8b456c682940f107e1cbfdcc26d82bfb2c20753f857fda1cb12fabc42"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-I.json": {
+      "bytes": 6564,
+      "sha256": "bda86b052b60b5b395f5c30d96a80fe000b91ff12048376a8b9358fce161e12c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-I.npz": {
+      "bytes": 74871,
+      "sha256": "347cf1ab75f0be6874f37a212cf3fb7008db37956feeb7e55bb10b79360750b8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-I_effect_gradients.npz": {
+      "bytes": 2484,
+      "sha256": "37af8905b9eb169290c329a7955b73b4f1558a57c71bcb9d60ea11668e3b2641"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-I_effects.csv": {
+      "bytes": 2130,
+      "sha256": "79f31267a1e1ca2db5ac409d1aaf314840127c33fcad64c190d66322339b5434"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "f2811e2c9609141e41153299149b2973174a7806aebb94561341fa1b629983dd"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-I_inputs.npz": {
+      "bytes": 33493,
+      "sha256": "605468ec77f450e2b76d836627cf618f426362b52ff0e0bd5a8cfabfaca44abc"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-I_pending.json": {
+      "bytes": 4955,
+      "sha256": "d87f8dd518185942dd9714a08f023558e582e2f76fb2a426be7eb4593ed5fcec"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-O.json": {
+      "bytes": 6567,
+      "sha256": "3480a9d64898abb3a38a294ae7d21bf14fe56ea4c4ed6a2e63f2d0e79ccd50e6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-O.npz": {
+      "bytes": 74922,
+      "sha256": "0a1620abe1dd8b7650ac1d61ba9bc09432cf4b963bfece2ee52344258de921d6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-O_effect_gradients.npz": {
+      "bytes": 2506,
+      "sha256": "7090f7da5df3d64bc45bf3a9963e51d90b8254c9b61a8c9538b54c6b3ff7185c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-O_effects.csv": {
+      "bytes": 2142,
+      "sha256": "87298fb3b4fb902e609b6d5b4a5b13c2bc2a1b914b127d9baff9859fb18d890c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "339746afd54bb1198689803d0676cce10dc6d48cbfff0cec6975fe07f5237953"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-O_inputs.npz": {
+      "bytes": 33442,
+      "sha256": "81a966cbab41a5347bae119f426178dd9d7af844442c2f39edb3a80fb0aa95b8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T3-O_pending.json": {
+      "bytes": 4951,
+      "sha256": "7883cbb4fa5b1597a55a256cee42a99276d8a53823b45a5a4f308a775b60cbde"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-I.json": {
+      "bytes": 6572,
+      "sha256": "3f6671301801eee85fb1541f1b87c19604f12128dbfacf512a79c01381d14b0c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-I.npz": {
+      "bytes": 74861,
+      "sha256": "d719318081452a17bb3c8735d03a593d2a29dc2bef2500e1c9a201218de1222e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-I_effect_gradients.npz": {
+      "bytes": 2505,
+      "sha256": "bedf904a83f0dbcab7dd9da98f9fc85c1b29f99c817dcf60450797d20ae29748"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-I_effects.csv": {
+      "bytes": 2151,
+      "sha256": "1c0cc76df4795eee0737e679429d238025f601fd57cb4b6e1ccd2470e30d913e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "3f4c578a6c999d4d49c051dd6cbc48deb44bc7bae8696887b9f9b582b3b46130"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-I_inputs.npz": {
+      "bytes": 33486,
+      "sha256": "a585eb89e0d053af6cbb7fda7a984ab40fbbd0733febc51b374ea7da4de8cfe0"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-I_pending.json": {
+      "bytes": 4961,
+      "sha256": "e2806c96d7b868f211bd1447f4d7c4aae0d1d0af439ba87869502af8420fc666"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-O.json": {
+      "bytes": 6553,
+      "sha256": "18ecb9c86f267f205f901bd1a8c92287fc12c9547f054ecd56860b93925347bf"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-O.npz": {
+      "bytes": 74930,
+      "sha256": "0ece2db1d62425b107838020cbe3e31cd96c4131a7290dd811bb4e17fdf80fde"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-O_effect_gradients.npz": {
+      "bytes": 2461,
+      "sha256": "11c9aad2741241cc89c82b46c22d98946a28e7698ebcbff7f0975020d2b1f566"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-O_effects.csv": {
+      "bytes": 2161,
+      "sha256": "c1e087020de7db15ca3b19fe07a413e814609a68b9bca8fe84a4f0c74e16a655"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-O_initial.npz": {
+      "bytes": 366,
+      "sha256": "221ece551b557376dfb43eb493f672d8541ff133dd624fec5bade1b5478e9f88"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-O_inputs.npz": {
+      "bytes": 33387,
+      "sha256": "0811e555960c553f4e74ebf69f710e2268b53c38283835ef2233e17e39a0a40f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T4-O_pending.json": {
+      "bytes": 4940,
+      "sha256": "62cc48f024d02efb0d37a4bed215f133f2e8b17118f1b0c5d00ed036468f5d87"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-I.json": {
+      "bytes": 6541,
+      "sha256": "c5f161ab004ec6e5f0731a113798ef5b39b42e54c9279fc86c52ccaebf8cc65f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-I.npz": {
+      "bytes": 74951,
+      "sha256": "00517357048409ee6ffd4c939ce0f83b128db194bbc5e9f7f4354ad9407a479e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-I_effect_gradients.npz": {
+      "bytes": 2494,
+      "sha256": "b6ae42146a96d73521a0d1b8307ffad3c95b2675b4b890ee6fae7bfbddadc2af"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-I_effects.csv": {
+      "bytes": 2147,
+      "sha256": "5d3852685dbf0ad3794bf7f0201bbe22f8764983d53a467f6ac0f645d079d6b4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "3da57af2de69b60378a76ac852c5524d9470e53697e895220034c5c4a43956d8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-I_inputs.npz": {
+      "bytes": 33412,
+      "sha256": "87f82456de468f98e343d3f35a3709b4213143c63fe1eec4420c92fa83aed327"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-I_pending.json": {
+      "bytes": 4920,
+      "sha256": "9cf846f69919c9dc46da77f48e86ded041039635c89a5e836ca4b083cad2169d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-O.json": {
+      "bytes": 7893,
+      "sha256": "b45550e6741ef2af88353235f2a46c925fd17c24305e4cf1018afc61cf2aca03"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-O.npz": {
+      "bytes": 74739,
+      "sha256": "1859a502e1c81b437264d3dc8c2b5f7aa75373f60b225bf4e8fc30a8687d9cca"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-O_effect_gradients.npz": {
+      "bytes": 2453,
+      "sha256": "79fa242a0b202aa6673e0eab520dd269404a436b4df92706d51a89bf8c7c021c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-O_effects.csv": {
+      "bytes": 2176,
+      "sha256": "51535bfb33f0fb5d410651d1803f09b756bb2134ddda58fdd819baa5ef6ee0be"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "91117b318731970132c710d660309c2e4edef5438f94ad8af20c9db062b7ef19"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-O_inputs.npz": {
+      "bytes": 33324,
+      "sha256": "41f78214acd4d66818e33b7aa488e5702dcfbd899774ca546adba1fd97d3b93a"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-03__T5-O_pending.json": {
+      "bytes": 6276,
+      "sha256": "35177594c65e7d32d72a5267bd709575a75d84e9e8593b5d9dca8a9628094a35"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-I.json": {
+      "bytes": 6543,
+      "sha256": "86b2897b94c68c2db46d3707f82d4b602d27dcfde40e5da788cc2fed28c3b2a2"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-I.npz": {
+      "bytes": 75039,
+      "sha256": "7750f3ce1d4cc8af04b57a74544e63edc09522770ac3736febfaba13ede188de"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-I_effect_gradients.npz": {
+      "bytes": 2471,
+      "sha256": "2a3ef41f383352d871e95e153ce2463dc4c997af4331697124c6bd6157d622d2"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-I_effects.csv": {
+      "bytes": 2159,
+      "sha256": "4486f3a1270422885ee62add950c396078586d6d80d7071e944136eee664660a"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "6fb2ea10039bdfa97ac3d3dcf522e303a35cd9bd50fb79172b97548f312e4cdd"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-I_inputs.npz": {
+      "bytes": 33580,
+      "sha256": "f5c2a168b47d200bcad92a55e80c4ddce0239814d8b392d1ea43d7fa02e5b610"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-I_pending.json": {
+      "bytes": 4932,
+      "sha256": "3c12c2a570737d7790b1e5da3ce7dfa9d748fa2f4e9ba9b69403c756c6c0ff3f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-O.json": {
+      "bytes": 6558,
+      "sha256": "ccd72e58089a3be871e6db279499b976255e57c703a0a05e77e6d0d6ecbe6b3c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-O.npz": {
+      "bytes": 74977,
+      "sha256": "738de5471e4b99aa1fddbe2f5c03a8909e1be7688f39984c02e3757318c8248e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-O_effect_gradients.npz": {
+      "bytes": 2502,
+      "sha256": "1254e409be974424879fb8e80ad9f80a4bd9192eddc31ed7e19c38fe3da3a370"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-O_effects.csv": {
+      "bytes": 2151,
+      "sha256": "d57c60a8491eec83edbfd46bc9a958e6dc82bb5a44822cbf962f72b844cd9d60"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "089c6fb75217cfd8ed46affa621cfa9f4b79e0e403c58b3057e593b6f22bc445"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-O_inputs.npz": {
+      "bytes": 33450,
+      "sha256": "055f617526ef6c201317384d817bd5a97c99934f22b7fc7aa606399cec32330e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T1-O_pending.json": {
+      "bytes": 4943,
+      "sha256": "7f94775068d66626cdcbbaf4e210ca3b7bfc9818252c7594bfb0550a7a1a022e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-I.json": {
+      "bytes": 6554,
+      "sha256": "ad28a44bf53807942c96e3dfdf33fc1938ed156961c31c0cd8f7f0072b33caeb"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-I.npz": {
+      "bytes": 75110,
+      "sha256": "3672825042c97edbe9996e4c1f041574975c0ee4dd664ae3972a698bc49ecdab"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-I_effect_gradients.npz": {
+      "bytes": 2511,
+      "sha256": "8dc84ba75fca3acc9b2af4f879f56642000c69f99ef57563b95c3e6c4a8e7da4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-I_effects.csv": {
+      "bytes": 2133,
+      "sha256": "f80112ebc873bea8830e0970f7808188d9e0d0101f7c54dda8238f4996b1ee90"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "47039e34e8a7a38f51a5d105ee687b6ccd131804b1d62753f2fb833d293eb7ef"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-I_inputs.npz": {
+      "bytes": 33836,
+      "sha256": "b6200f0fa8b8f4f03dfefecbbfd7c725ab6375db98fe85084c82cf1d44a00552"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-I_pending.json": {
+      "bytes": 4940,
+      "sha256": "a9ea2e8b11a3d03e43f362ebeb85f5d5d6bd266986d3e9268063185ee783db06"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-O.json": {
+      "bytes": 6563,
+      "sha256": "c99def20351e9aed67a8d06a2c82377cc37437d6c38817bd4c62ebca0a9ad108"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-O.npz": {
+      "bytes": 74934,
+      "sha256": "6420f87bcb8164aa9ac3a074dedbb6ea40f48c837dfccf4258fbb1620e49b507"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-O_effect_gradients.npz": {
+      "bytes": 2508,
+      "sha256": "e371544c3d01b7ddffdc39c2129c5b1d37ba502ae911a87d8f2603c9e873f0d4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-O_effects.csv": {
+      "bytes": 2134,
+      "sha256": "3c5183bf514d3b4d3bfe2485864ab10ba066dae1ad8c6a9d316d6a795297d0bd"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "14d0a00262fb783fee1e5a43b8b293b981d6a3de74e1c9e264041d55e64efd42"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-O_inputs.npz": {
+      "bytes": 33689,
+      "sha256": "d16dc1204a1916895b99846d39d90407c2cb018c397943db3f13223f17f76e65"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T2-O_pending.json": {
+      "bytes": 4956,
+      "sha256": "cb91f7f904b0609994654bd6dcd3227a0751378eda3bd7351c0935ee9d18d375"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-I.json": {
+      "bytes": 6579,
+      "sha256": "0dee4aefdf54532762f01523d9dd3afb158092138a27a9f0b44a11508fbca958"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-I.npz": {
+      "bytes": 74994,
+      "sha256": "d7adcf1eb97bbc2633118fd3f97ee7c817c5ea1aa173f3dd789be29b1aa02b46"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-I_effect_gradients.npz": {
+      "bytes": 2448,
+      "sha256": "8d8f9d4a69f4549430fd5b03328e78158c7f844cc7c9221a0b27cd61b7f5bbd5"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-I_effects.csv": {
+      "bytes": 2141,
+      "sha256": "96941c9999fe16df427edadbf8e279de43e1b7f43efb0a83869412e7c384dd7c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-I_initial.npz": {
+      "bytes": 366,
+      "sha256": "82d47f798f68b32b55cc9df376b5af55576638eb84b0907c84a6dede028b6997"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-I_inputs.npz": {
+      "bytes": 33546,
+      "sha256": "9abc794c0bf73c277ea834f594f4e59696172cc706f643d7d5a473bbe2923f44"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-I_pending.json": {
+      "bytes": 4973,
+      "sha256": "6f8f4e2ee2fa9e04ce774ebfad9636e308f1bd21bc54f85f0d1d82e8a7a75985"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-O.json": {
+      "bytes": 6573,
+      "sha256": "20b1b1581ac4a814a001d89a5b5efab9662b611fefb2bce250a5092da75fecf2"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-O.npz": {
+      "bytes": 74897,
+      "sha256": "e980ddd63cbb1373b24e49d9bb9442c191bb6af9bbc0b1ff50ee2df5f212d68f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-O_effect_gradients.npz": {
+      "bytes": 2505,
+      "sha256": "6de3a2cce99039ca0b4c39a0c5a8e3dfccc9674a954925fbfbfe2be24b924ad7"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-O_effects.csv": {
+      "bytes": 2162,
+      "sha256": "435625d14ac68a811cdcd7f0306038f5b0eed24ee8cd03f62fdc639bb59407f3"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "29e947dcf9c2ab228ee100e12fa5c19203df0a73f484c2e0dde41847dbd5f07e"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-O_inputs.npz": {
+      "bytes": 33441,
+      "sha256": "47f044bb7c9fc2785fa7367983702a36e869644b44b1ecef66ac21cc74b7ea2b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T3-O_pending.json": {
+      "bytes": 4965,
+      "sha256": "687ea5457009fa002837a6f9b5a91777d9f44772902956c58fb878a988e08ee1"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-I.json": {
+      "bytes": 6564,
+      "sha256": "84acc9bb638d6685abdec698fd9084b715ec2debb15e3ca99cd2320bf9767cfd"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-I.npz": {
+      "bytes": 74981,
+      "sha256": "4dbd6e3b9ab314763f5ec7a854fdbe9074ab475704f2257ea38d4bc0f63425fc"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-I_effect_gradients.npz": {
+      "bytes": 2507,
+      "sha256": "69fee44d0cdf2b8fbef720c009d2a74cdbb74493b5513bb94b5b839f971d9a5c"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-I_effects.csv": {
+      "bytes": 2141,
+      "sha256": "f98ed2e11764fb62d1b32c7ae4a6cd6060f3459be42fabfe1a438b8916e4d0c9"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "71de05985e61edf138616196f65c09ee6ce4d4c69a43db41a2c9c6287f0b2801"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-I_inputs.npz": {
+      "bytes": 33471,
+      "sha256": "9de888f0052034ff20be90976ec62901a8f41cf45524e49d45b1b46a4f56b010"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-I_pending.json": {
+      "bytes": 4953,
+      "sha256": "4cbe40979ae94ea5133b1e112b07b005f37260151f7bf0f222c9a832f9fe3721"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-O.json": {
+      "bytes": 6559,
+      "sha256": "7416c89ebbda951d815b7be0ed1ee26f9b988e777382c70d7cf146a9cb356759"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-O.npz": {
+      "bytes": 74970,
+      "sha256": "e70acbe7aebbf0787f3184febc48bbcef7f8d0b2e2314d2e0023e5fdad9d50e6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-O_effect_gradients.npz": {
+      "bytes": 2506,
+      "sha256": "a73aa9df8a40bcf90e79de89ece0e1e850895b16c42d57124714c0ca5ffadd3d"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-O_effects.csv": {
+      "bytes": 2153,
+      "sha256": "e3ba6eba8bc8ea6763bdc53f34c97bd96cdfbb54a3de52fa948962a1a6ebb106"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-O_initial.npz": {
+      "bytes": 366,
+      "sha256": "28294ef84b100e18cfc6b3b1b73de10473bd56a694581bdc6742cdaf61e4fcd8"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-O_inputs.npz": {
+      "bytes": 33376,
+      "sha256": "dafee4897283f6b25c531b922dc025b99053882e02f34832a8801ce8fd037817"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T4-O_pending.json": {
+      "bytes": 4942,
+      "sha256": "83a1ffa1b4fdaacc3549c33d6e7f615280cd0ecb7511e8bd7a696433d6b2fb11"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-I.json": {
+      "bytes": 6557,
+      "sha256": "918de5ed318041a002940666f5772b88d1e44459870e6a620ad8a2f3edb0e3c9"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-I.npz": {
+      "bytes": 74762,
+      "sha256": "161ba986993e9f7433dd7dc37eba4538edbe431055b041becbec3250d66578b6"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-I_effect_gradients.npz": {
+      "bytes": 2502,
+      "sha256": "59f1173b04c829f94b662ff0652bcd0d297441164fedd1388c102d90405095ed"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-I_effects.csv": {
+      "bytes": 2158,
+      "sha256": "285387c3893b070579bc4c78376d747ab8b461bad79cc736147ced64ffd2679b"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-I_initial.npz": {
+      "bytes": 367,
+      "sha256": "87d219caa0681eb1ffeddca0d3cb52bf046e89ba85eb6ea35418b336bc752058"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-I_inputs.npz": {
+      "bytes": 33401,
+      "sha256": "966cc3a48b5d3772a6ead8f5e4383786f393c90264e50a8b530c13fe992c3ff4"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-I_pending.json": {
+      "bytes": 4946,
+      "sha256": "5c458ce340b7bca7ea47d96ce04a124082b6fa9ffc61bd36a02b828bb49d5e26"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-O.json": {
+      "bytes": 7874,
+      "sha256": "f9556cc589b6f46361a4bee9083b939647a9cb3593848a1226d5ce486e20fa35"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-O.npz": {
+      "bytes": 74823,
+      "sha256": "280bf53a9c0c89d33212607640e889b2138ca4999c0af16e9b64189558345193"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-O_effect_gradients.npz": {
+      "bytes": 2502,
+      "sha256": "4e12efdc1a44ee5e044db40e9cb2e7ea18d9a9593c68c0bcdfd0989b8de620d3"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-O_effects.csv": {
+      "bytes": 2159,
+      "sha256": "99d2ca3ff722ec4d9cb334f7c872b4ea58196a2415c35cace4bd304ac5311021"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-O_initial.npz": {
+      "bytes": 367,
+      "sha256": "ace0c12c6c99e20487713427f63c5c07822807ac86fbf6c33efad535f0e10f0f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-O_inputs.npz": {
+      "bytes": 33293,
+      "sha256": "796cc088c7ab3b444615ed4a3b0e72d303a9341493a22c582f9ce62925dd175f"
+    },
+    "finding/assets/taipei_joint_spatiotemporal_accident_burden/models/M75-04__T5-O_pending.json": {
+      "bytes": 6258,
+      "sha256": "d25a23d183eb1fc3c8a67d7b2256836f202befd8f401e28b425e9b34ef018955"
+    },
+    "finding/assets/taipei_temporal_accident_burden/authorized_request.txt": {
+      "bytes": 51288,
+      "sha256": "f49a68d663c1969b49a2729cbe56eb039f883a5c1bb0ae5f81b6d27f3cff7d2f"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch1_common_support_environment_review.csv": {
+      "bytes": 4301,
+      "sha256": "bdf3f82014c67ecb2e59aafadad1d9a4a2b09746a9a5d5a4d2c0e049da7b9569"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch1_common_support_review.csv": {
+      "bytes": 1074,
+      "sha256": "e253d2b30b3c61eaf53be423117d0ea49c3f86dcfbf8e3223fbf9f910f24e200"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch1_count_composition_bridge_review.csv": {
+      "bytes": 4951,
+      "sha256": "37b86cecf0b923917c9c2817f1dadcfac7617e0c95b440b7fdadca1e2209fce7"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch1_evidence_review_addendum.md": {
+      "bytes": 1000,
+      "sha256": "885744cdfaf28726c52c107b862969a0df48eb832d6dc91d9e45b4162648eb59"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch1_student_acceptance.json": {
+      "bytes": 256,
+      "sha256": "d02b16d8f4f115e5170587dbf2646def86ee6fd0e4e400770a9406e4fcf554ca"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch1_support_exclusions.csv": {
+      "bytes": 100500,
+      "sha256": "eabf8060127b12b1f019dca356445108e8a69f1fe9db1aba1af9c324dda72c2d"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_artificial_method_validation.json": {
+      "bytes": 351,
+      "sha256": "518ce33108bf2f7a7c2a9ee5daf8210a0d42add8b829438600bf1d251d049ddf"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_attempt_ledger.json": {
+      "bytes": 14294,
+      "sha256": "6e9d43d34e7633d8cfe3297f6ce4058a13e23666c7e35bc3b10f936f1a877e48"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_budget_audit.json": {
+      "bytes": 457,
+      "sha256": "23597e1a32e63a1d3c5fcbbd0e51e65bda4b70bd71b364801b6da0b6eaa6723d"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_checkpoint.json": {
+      "bytes": 556,
+      "sha256": "8b9d40d5150d359baeddc10e45dbbedc4460afedf0a68ae6289d4e729b3514e2"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_contrast_registry.csv": {
+      "bytes": 4534,
+      "sha256": "772d11d7431dc12d0951eefb8872f34b5198fc006e939ede311df68c9a3cecd6"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_evidence_matrix.csv": {
+      "bytes": 1081,
+      "sha256": "1e570cbe97233459b4fb90516102ab6bc2f8d33cf2f248c7f3a3571fcc580cc1"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_figure_registry.csv": {
+      "bytes": 3465,
+      "sha256": "aa610c7f0d1ee4416be7d835f081ef1f687293209864615c538d530add16228d"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_final_git_audit.json": {
+      "bytes": 3173,
+      "sha256": "1b8df8bad518487d37f9d1b82900ec8ec931eda38f4902feada5a252440e7519"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_fit_ledger.csv": {
+      "bytes": 6121,
+      "sha256": "7daf69384f89e42b09ae29700c1a150c926eac05cecf84afb82d50f19f383d92"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_formal_inference_status.json": {
+      "bytes": 436,
+      "sha256": "f848315f3a7f4dff195357ca5dcf35af4761133e309907f2297cd2318f5b96e0"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_frozen_protocol.json": {
+      "bytes": 3507,
+      "sha256": "77ff1fbe6d3ff9705dc1a16df6e47d2f7fff59912ba4b0a97bcbd9d65e8912e5"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_independent_verification.json": {
+      "bytes": 4679,
+      "sha256": "25593b20804eaf4794b53f175776b9cca12c57d347453fccd6d29191c4b6d404"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_model_budget.csv": {
+      "bytes": 193,
+      "sha256": "b5aa735f4fd182ab75a1f070d3fa71d74126d30696641dd375f23f02d3f555bc"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_model_failure_registry.csv": {
+      "bytes": 17,
+      "sha256": "72ef800bfc54f510a52b90b63ef9f814bada76e1f2ebda87b6b43280b0e48677"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_model_result_resolution_registry.csv": {
+      "bytes": 13343,
+      "sha256": "30ad30f3f7b073f886a23d00c36d018b53b8de739d8e784cbd48508a853d0a06"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_model_specification_registry.csv": {
+      "bytes": 5950,
+      "sha256": "d5e399a4e1fa34a325a399716b3272adeafd0b2b5914c7d4da04b60b46b52365"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_negative_authorization_tests.json": {
+      "bytes": 2464,
+      "sha256": "f4c1ab7d77f7bbb475e7db512f92904189d0c43706959f7affae79271d3332b7"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_outcome_registry.csv": {
+      "bytes": 2334,
+      "sha256": "fb70158777879ec6b4e7eeb1ca2929be986ff18e81b882be7966240dccbe9195"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_packaging_correction.json": {
+      "bytes": 453,
+      "sha256": "2271c07ab160cfb8c63a7722cce5c83dbfe197605070d27ace9a1bbda022ad72"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_poster_candidate_registry.csv": {
+      "bytes": 1467,
+      "sha256": "d3d0e7de8c1d455ae720bfc86e2c158218d2aaf6891ed223030d07f9dfda8fdd"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_protocol_binding.json": {
+      "bytes": 1399,
+      "sha256": "9ab1d7b4b763f0454feb628572be17fdc871fc0913a85d8f1141c767b56a5d65"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_review_guard.json": {
+      "bytes": 143,
+      "sha256": "934f65bb6c455597677ad5df5dc3cde4fdc4508ca38c0ebf23785f4856a28a49"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_sample_contract.json": {
+      "bytes": 698,
+      "sha256": "0b02641af5ac8b1bd0d5864b60a34a503ac0d162cb7aba1843f3858596df3b76"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_student_authorization.json": {
+      "bytes": 524,
+      "sha256": "d2e72ed51f7fa7a49e3e3d2e0d589843a408cf3ea759ff4bae572ec7ce27ab27"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_student_decision_handoff.json": {
+      "bytes": 2138,
+      "sha256": "ceb29d20db264586d2a89c6278a3d3394e006f14b3b11645864b240699c2b7b5"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_support_qualification.json": {
+      "bytes": 688,
+      "sha256": "03efba740b705d6ac69de417e66b05f01cf1e98a8f514048162213ff095b85c1"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_technical_acceptance_45.csv": {
+      "bytes": 12503,
+      "sha256": "91b79051fe52450f37046d4878155ea9d433ce8a7410bc4152261e5fa0465fa2"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_batch2_visual_review.json": {
+      "bytes": 589,
+      "sha256": "eb8e4384854a45b639eaa8bd0e0507f9262e1a6c64fbddc0f4dde1dd87a17ba2"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_calendar_day_contract.csv": {
+      "bytes": 272,
+      "sha256": "d12735ff402a44077fc8f38dc50cf9a2976b065afbe18f3df19aa0985c314879"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_future_primary_contrast_candidates.csv": {
+      "bytes": 752,
+      "sha256": "8d3c84eef0d096fceef3ea293c180d0dd768bc7b06288d516194be3bde30ca31"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_integrated_poster_blocks_proposal.csv": {
+      "bytes": 283,
+      "sha256": "87105bc9ce5d2f4cd04af0a69a692b2a55cf540814ec5e51b56387edc6090952"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_bootstrap_readiness.csv": {
+      "bytes": 773,
+      "sha256": "2764b51621ea678d9552c2dc66ea48692e261a564fd4792bb0a397c97752937c"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_composition_bridge.csv": {
+      "bytes": 5682,
+      "sha256": "e5b166ca68602881594cd80727a3a8267348614c99c6e77ea3fd7894b9a61d81"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_core_CMR_matrix.csv": {
+      "bytes": 700,
+      "sha256": "e8afd23da74037267f62ca96af32114f5017a36b56a6b5480e6f031bff1e9415"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_count_effect_registry.csv": {
+      "bytes": 13326,
+      "sha256": "1454e3d5d0bf0905349acc7d4f98c590ca36ae5f297d376da595d54bc8f78ec3"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_count_model_results.csv": {
+      "bytes": 1822,
+      "sha256": "aaae223ed86baae2d5b8e4565ecea2b5b10327535b6d2f30b6eda74ac35a7cce"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_data_validation.json": {
+      "bytes": 7388,
+      "sha256": "7a20e087dd96401c5b3ff8872a5b4cf018923c215b6761a6915d5ba7c2037e66"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_joint_data_dictionary.csv": {
+      "bytes": 23408,
+      "sha256": "ff4dd8d0e0214aea312097afcea30f399a37a994032a778f1ca8ab4c5efb4b43"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_joint_design_diagnostics.csv": {
+      "bytes": 642,
+      "sha256": "ee0bf721914b4f388618014042d9c16eb74d66e9fd2de2c70a1d4e4a9897f076"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_joint_district_counts.csv": {
+      "bytes": 18295,
+      "sha256": "d8326f0043c9a27fe629229397959561e4da80d8c6164649323a7892de7a1466"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_joint_inference_handoff.json": {
+      "bytes": 8755,
+      "sha256": "dbbfeda7ad034c5d0a7997fda561959ae3349358e9d398fdcc0bd4cc11bd4569"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_joint_sparsity_diagnostics.csv": {
+      "bytes": 29217,
+      "sha256": "e1e24b0e8167b04363d4e5d2c6849e0903bdbc2eb3efadbac6621d1797a8c8e3"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_location_denominator_audit.csv": {
+      "bytes": 252654,
+      "sha256": "f356cb57a461e29fdea597709c415d45bdb42c40c4ca5216a055b38b290745d7"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_outcome_reconciliation.csv": {
+      "bytes": 2481,
+      "sha256": "f101ed5191db851334bc368cf498073316f3407e9de0c3e70000643f05f51a4b"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_temporal_relative_absolute_comparison.csv": {
+      "bytes": 13326,
+      "sha256": "1454e3d5d0bf0905349acc7d4f98c590ca36ae5f297d376da595d54bc8f78ec3"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_unit76_case_selection_handoff.json": {
+      "bytes": 675,
+      "sha256": "e2189c135d04bcd9c9ddbe8089ad00287969bb4b3130be2721c5209bb357691a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_unit77_readiness.json": {
+      "bytes": 1918,
+      "sha256": "05465b0274f7a787705a9d7263f156953b920fd3877893facc77bfb05212aa26"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_unit_weight_allocation_approved.json": {
+      "bytes": 328,
+      "sha256": "c996d444fed118cb4e9627a26630ff3cd7077dd271b4b2d70b0e42ccc62a51cf"
+    },
+    "finding/assets/taipei_temporal_accident_burden/chapter7_weekday_weekend_results.csv": {
+      "bytes": 3979,
+      "sha256": "f2eebf26475c98a95c2ac45219256b9e3be34b5e30a9543f2757b7862df12e9e"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P00.json": {
+      "bytes": 386,
+      "sha256": "289f272627a773ec75fe0f1d53f2a6bdb27fcb303f5cba54f485d21e1406af26"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P01.json": {
+      "bytes": 379,
+      "sha256": "4a2b7ff32409d6056e7927711c094f6696bf7e058ce77275aaadacac3c726e70"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P02.json": {
+      "bytes": 406,
+      "sha256": "0f603c0d1398b91286847a368c5fe1288ebcacdfb79a556e4915ca0c65596d68"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P03.json": {
+      "bytes": 367,
+      "sha256": "330d4d884603296a76a4030f64b5d549a35f8f2642025dfd5d2663eee7033b16"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P04.json": {
+      "bytes": 375,
+      "sha256": "441e99a365fb4165155ac832bb420d96a96deb324bcab3a759cc1bbfe2efe0b3"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P05.json": {
+      "bytes": 357,
+      "sha256": "3d00ee7fa07637b94538ec2bd5c1023a38d7f7f45f1b80ce081a208d40c408be"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P06.json": {
+      "bytes": 374,
+      "sha256": "e9f8e1300b8c1ed17351f9ca624109909c87ad860f92633cc49fc91a71de1b04"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P07.json": {
+      "bytes": 388,
+      "sha256": "5183457237e8ffa53c4e47aaeb898cc1c77c16fface84ffe8c90fe9b8a19ee28"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P08.json": {
+      "bytes": 412,
+      "sha256": "374236dcbdf376bac116ce3ab7cdb969bf1155d9006e7dc750dae3f249605d71"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P09.json": {
+      "bytes": 373,
+      "sha256": "3f62ce15ef59a01acc8c8c59725e865b5e3651f3bf05573c5d1cb7ad6f56dce9"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P10.json": {
+      "bytes": 373,
+      "sha256": "5ba96b2af727826bd6e5ded2f746aa4da9628aeb96ccee37fb0bbc73c85c7da6"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P11.json": {
+      "bytes": 381,
+      "sha256": "6225e5260559567539eeb6cb6f37f8ad40d51e0e42542918113abd36565929ac"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P12.json": {
+      "bytes": 373,
+      "sha256": "7bac96adeaacbf1427f8ba7fd7f24fa64ae1632afa5c20f08ba89e3e8ef0047c"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P13.json": {
+      "bytes": 376,
+      "sha256": "79f43c3c256899ea498b7d4ea462a29af454a2e99950e2bbf3e03ac84b6822ee"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P14.json": {
+      "bytes": 373,
+      "sha256": "01a0ba1a2d75d6b73cb97eaa47957884d7b168e9a5ecaee15dc59423375961fd"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P15.json": {
+      "bytes": 373,
+      "sha256": "368a4d51d848e938b5f8b396e60e271561da079f4f158115ce92ef0877bb48e0"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P16.json": {
+      "bytes": 370,
+      "sha256": "fd3bfb9b97928bf667fc09111ebe064caff37c376111bf75185043913a26ff88"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P17.json": {
+      "bytes": 362,
+      "sha256": "1f899dcc95d4b5f04735331583ee82fc48557543be4c8fd9e808dd096cfd096f"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P18.json": {
+      "bytes": 366,
+      "sha256": "adf413eea345bc2040dded601793f382524b3209ed2b926c75a7be7798317353"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P19.json": {
+      "bytes": 461,
+      "sha256": "2fdcad96f20efb82c2c267f6fe331cee0e4564da369af2fd9948180d6789fd4a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/checkpoint_P20.json": {
+      "bytes": 556,
+      "sha256": "8b9d40d5150d359baeddc10e45dbbedc4460afedf0a68ae6289d4e729b3514e2"
+    },
+    "finding/assets/taipei_temporal_accident_burden/F01.png": {
+      "bytes": 91264,
+      "sha256": "89140930937eee5cf459b8304d7467239783200c641ae63c8a2a06a88b8f69ed"
+    },
+    "finding/assets/taipei_temporal_accident_burden/F02.png": {
+      "bytes": 46988,
+      "sha256": "e152926db54905f020b5cd15ed0f6df7fda8f905d3fd1ea68d91998077057b51"
+    },
+    "finding/assets/taipei_temporal_accident_burden/F03.png": {
+      "bytes": 61528,
+      "sha256": "32addee52b22a6040093bd5252b906e8c7e4c216e25978fe738efe664ee78b8a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/F04.png": {
+      "bytes": 87065,
+      "sha256": "1e6795096e5ae370d3dfd16cb6b67bd6d5e70f6d774201a5cd5b63a33e218345"
+    },
+    "finding/assets/taipei_temporal_accident_burden/F05.png": {
+      "bytes": 89460,
+      "sha256": "08c695eb5473354031bef485efb5810911405ca14f744df04e87df21e2405b71"
+    },
+    "finding/assets/taipei_temporal_accident_burden/F06.png": {
+      "bytes": 85771,
+      "sha256": "a3df32e52f658292f0712ef9e777e98970be383b694bd8b860de2ef035135c35"
+    },
+    "finding/assets/taipei_temporal_accident_burden/F07.png": {
+      "bytes": 66072,
+      "sha256": "6d0de23ba4312a4993f8545b721b16004e02840b976ef8cb57398c98cdd84f4a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/M74-01_composition_arrays.npz": {
+      "bytes": 698756,
+      "sha256": "fbe5cfadc3e4dfb6d8e4cae93b88a945ea75042848809a3ae41a2b7e67035f5a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/M74-01_count_derived_composition.csv": {
+      "bytes": 6165,
+      "sha256": "ac2aa4cc98314568bc77bed3f8af554b99a04e473dcd700b7f02e4a031a17f6d"
+    },
+    "finding/assets/taipei_temporal_accident_burden/M74-02_composition_arrays.npz": {
+      "bytes": 124269,
+      "sha256": "3726cf61a26bf6c20d37a6e328ee62374493047364422e10ac2b35ee8f873b6a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/M74-02_count_derived_composition.csv": {
+      "bytes": 2514,
+      "sha256": "a526ca0d1812b8a194af20fe26ec7f355266b5cdcb21b320a8763a5ad3720336"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T1.json": {
+      "bytes": 7934,
+      "sha256": "10f2486c2f1c9781633af971c08bb9d5d365914a4c95754a1382d598326e6b78"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T1.npz": {
+      "bytes": 75285,
+      "sha256": "45b503cfe5a2b726c7dcfb7c84b86c55c0c6f38cc8bc7820bf5544db3ef8dbcf"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T1_effect_gradients.npz": {
+      "bytes": 2519,
+      "sha256": "83243a8468cc19945750e7efa56c71bc869a18dc7fffb3fe8cb32ee6138f0a2e"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T1_effects.csv": {
+      "bytes": 2126,
+      "sha256": "c8f263ee72eabd7091d2cde2f6a47cf158280f0b182947c4b6e886caef166d19"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T1_initial.npz": {
+      "bytes": 367,
+      "sha256": "43119b1f8f986f5c2880a27942540e61225dd8e6389b16502d95a9a764cf2776"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T1_inputs.npz": {
+      "bytes": 34020,
+      "sha256": "68230f1e7b1a62dcf68a21a7b06be484d70723a611cf88afd332fdbeb7f8f518"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T1_pending.json": {
+      "bytes": 6334,
+      "sha256": "9b322dfd5b221a7796fa5900754b44f3203c60176002b65e02285759dc490b3d"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T2.json": {
+      "bytes": 6560,
+      "sha256": "18fb1937973a7ae090292cfda7870fb59bcee9a985d1e06c16705f8a2a1e397d"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T2.npz": {
+      "bytes": 75497,
+      "sha256": "a44ac9c8da7e0786c72c09af3c5652be05f5812c62edf1d78f43e721e97bc6e8"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T2_effect_gradients.npz": {
+      "bytes": 2513,
+      "sha256": "3d9763464331598a1d733f938596ced250f841a90a46e4c8d462f2a09171c5f9"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T2_effects.csv": {
+      "bytes": 2103,
+      "sha256": "6f215cdac28d91d4e650e885db9dbfcb66606da4e55f8fcc0566e122fe4da951"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T2_initial.npz": {
+      "bytes": 367,
+      "sha256": "6ed2c3f53778e771821891b57ac3f0dd913f0ec26bf70df299fc5491c4da67a0"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T2_inputs.npz": {
+      "bytes": 34366,
+      "sha256": "446cda109c4bdc744f257287baafb2ed2cb9900bf4b2069a2782d33040035ee8"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T2_pending.json": {
+      "bytes": 4957,
+      "sha256": "353a576b6b36fc8cf2aca27285cab1bff45747cfa5ed5f9556eb590fd11f980a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T3.json": {
+      "bytes": 7921,
+      "sha256": "b9fa500c40339ebeaaef2610f452cbcaaf715f8c5d1d3ec65e10cfdf156f6106"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T3.npz": {
+      "bytes": 75341,
+      "sha256": "9515964bad3fa7b6dbd27e61fee6d86a5cc629f74fbb23ea115fae8f1344827e"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T3_effect_gradients.npz": {
+      "bytes": 2516,
+      "sha256": "8a5ac11a4d0b13270a6af4d4cb1d2cfee296e27e039aaf5bc1692fee5b2dad21"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T3_effects.csv": {
+      "bytes": 2115,
+      "sha256": "1f7b6118daef5be720686d50bbd685c075c380d4af3de17dddc1103d754d970c"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T3_initial.npz": {
+      "bytes": 367,
+      "sha256": "98a4cc9520c1d3da40983f0f641a8215b0da1c72f41dd88f4b55f20ce5773571"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T3_inputs.npz": {
+      "bytes": 34014,
+      "sha256": "2601ac2f6e9940c859ffeed0e25c69587521b1c8dd7fc11b3d0bc3237eaf049a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T3_pending.json": {
+      "bytes": 6314,
+      "sha256": "b857be967585e5792fb315ecda884786436fea0a49ca960846bcd232c9de1486"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T4.json": {
+      "bytes": 6567,
+      "sha256": "235834168ea98e024ce1cb1adce644f0b0ab3f602721af6666c562ebd6796377"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T4.npz": {
+      "bytes": 75357,
+      "sha256": "83678dc05d44f2df4d90bcb1a2acf008bacd9beaad78f2cd9f9f780ebaff3160"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T4_effect_gradients.npz": {
+      "bytes": 2510,
+      "sha256": "9d430407f28dd78574dd6d029f10cc69260ae31778ef1aaa9c4752cb107aaa82"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T4_effects.csv": {
+      "bytes": 2132,
+      "sha256": "bc422d5502ae225ccf114f55fb72af77fdb26e4003d1edcfc2a27900f174bbb3"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T4_initial.npz": {
+      "bytes": 367,
+      "sha256": "daa10dd3490f0612584773569974719e67e5b24a5a2344910f7007597b471607"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T4_inputs.npz": {
+      "bytes": 33942,
+      "sha256": "97e12fd4ccb630b234fb28d60fec46c00ff7618570f986a46a2520cfaf88f0b6"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T4_pending.json": {
+      "bytes": 4958,
+      "sha256": "af665ac4c198dd9d56b4a94dfc691a9dbf045a01a5b9d1fd233ecfe0c8d961b1"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T5.json": {
+      "bytes": 7892,
+      "sha256": "0d6abdf6dceed8bc0688c0f02ad27cde745088e8f6d905a2de245a18fc9e2fad"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T5.npz": {
+      "bytes": 75095,
+      "sha256": "e0b14bcad382691537ab4a4093c1bcd13e7cf865793b0ed87d1fec783e87e994"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T5_effect_gradients.npz": {
+      "bytes": 2506,
+      "sha256": "d342ec613eef0cb84dfec884d307f68149edc09ee0eab08088b05204247ec72e"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T5_effects.csv": {
+      "bytes": 2126,
+      "sha256": "4f35f2174597309ad97caa2148f3dbb420dd11cd061c6d33ae921bed66b792c0"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T5_initial.npz": {
+      "bytes": 367,
+      "sha256": "99f511cdc3b9e5c82a9d6166e84f42ff91ce6ba3ae7630524fba956c486288a7"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T5_inputs.npz": {
+      "bytes": 33870,
+      "sha256": "bd6be64b0abe6e13f8e90c4d2bcc3f9e2c3ff0425fa19b2cd3ed757bd063764f"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-01__T5_pending.json": {
+      "bytes": 6282,
+      "sha256": "f31d3364a860148aabc28a20ac88a946c72d6410d744e15e3bf53e2cab8cd26e"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WD.json": {
+      "bytes": 6596,
+      "sha256": "b460f80ac81619dec8f9e53bc421a8b2a82629262273b0ef3c0fa83c669e1bae"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WD.npz": {
+      "bytes": 75533,
+      "sha256": "7e79934d8c11586ad79af3363c30e349c1711b88a4502f85c1d3b2313a34da2f"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WD_effect_gradients.npz": {
+      "bytes": 2516,
+      "sha256": "26faeb83dde9630f68c827bcd0ea1316391f5fb9aec9d8128fc9eb3c790ef4a9"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WD_effects.csv": {
+      "bytes": 2113,
+      "sha256": "a7066885aac49794fa977bdb45550bb6d0b2e3017e076d9aa93009d17231899f"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WD_initial.npz": {
+      "bytes": 367,
+      "sha256": "391a4bd365ee7c46b81788693ea9b8ffc783f2e10d8c90b8c8640bcb6e348be0"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WD_inputs.npz": {
+      "bytes": 34487,
+      "sha256": "f9044d1df71d50f29a83265192304de3b82ed6b2d90f855296fa5ffe13e10204"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WD_pending.json": {
+      "bytes": 4979,
+      "sha256": "a3b1eb0a1f6cda2ddac7c8facb4336c93acd16db6de1a6ce69f7d7d1a32f89ed"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WE.json": {
+      "bytes": 6545,
+      "sha256": "d3ef204cad6e4c995df1071f1cb178a5817638cfda0c0c32559d5e89e3ac1f6d"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WE.npz": {
+      "bytes": 75303,
+      "sha256": "7e29ae5bd6c287a7afdac8f9bc1fbd7d98eb25658d2907c8856fc00be69b9d5f"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WE_effect_gradients.npz": {
+      "bytes": 2508,
+      "sha256": "408e5e4067f8585fb55c2c90b827964fba733fe57865926b93ad91a4d4b81a95"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WE_effects.csv": {
+      "bytes": 2117,
+      "sha256": "f36167de51202a050bcf699be759a3428c63c41655ebdf5541a622375d8ef1c5"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WE_initial.npz": {
+      "bytes": 367,
+      "sha256": "b83f5025133ec2ad02e0ba02b8165914d20d63186c11ec17110244eca847dda2"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WE_inputs.npz": {
+      "bytes": 34146,
+      "sha256": "0db325ba171bae20910922db89d4578943bc92795e39d715c42e4177dc50d8df"
+    },
+    "finding/assets/taipei_temporal_accident_burden/models/M74-02__WE_pending.json": {
+      "bytes": 4926,
+      "sha256": "8dd05a6f297da1b54e94c9dcaf6741e91886dd609e4178300a5ada81572d5c57"
+    },
+    "finding/assets/taipei_temporal_accident_burden/notebook_execution.json": {
+      "bytes": 2220,
+      "sha256": "c9b9874ce0f75bc425f612ab6fe07469546e121402482ee9c8141790c35f6a87"
+    },
+    "finding/assets/taipei_temporal_accident_burden/PROJECT_before_batch2.bin": {
+      "bytes": 431215,
+      "sha256": "6c8de8237f8166d727c6bd7cf8912cefff39788b561ca4fb22c521d937dd6234"
+    },
+    "finding/assets/taipei_temporal_accident_burden/PROJECT_change_record.json": {
+      "bytes": 5463,
+      "sha256": "eeff4cd0a8ac21abeff0efb385aaafbc1609b361291c30e8e7cde491362d4413"
+    },
+    "finding/assets/taipei_temporal_accident_burden/protected_previous_artifacts.json": {
+      "bytes": 1227784,
+      "sha256": "95c3d4a74df6b3e1f738e7cbcdbbefdffeeffba383d1346db0f0096429619c6b"
+    },
+    "finding/assets/taipei_temporal_accident_burden/starting_git_state.json": {
+      "bytes": 2334,
+      "sha256": "f46f1a12a76a541ba98796614a3e570e95fdae7b5da0f77c6fcf4ca30831efc6"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN01.json": {
+      "bytes": 6398,
+      "sha256": "e8b5f7dd221a4a59b102e12a34cd05b3e4444e51e07fa79b6523978abb54040a"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN01.npz": {
+      "bytes": 62698,
+      "sha256": "36e01db5083a265ee1507a1448c104b2d16b98205ce773a5735bdfcff6110121"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN01_inputs.npz": {
+      "bytes": 24295,
+      "sha256": "a0ef88d2aee3007afad337dae63545c1e0943f927cf584043408a3aa7870ccee"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN02.json": {
+      "bytes": 6399,
+      "sha256": "9f533b580ee10f37ef710f6b686ed1bad58411de686f65b9c734efccffb27b5e"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN02.npz": {
+      "bytes": 62672,
+      "sha256": "b64e8fe100bb2f97305689ce6aa1ae420460d168dcec64628b1415f27ed115cf"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN02_inputs.npz": {
+      "bytes": 24315,
+      "sha256": "31a6bd7faa8859803c505ccbb686a96da49e299bf08514a6906014bc7a48aae0"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN03.json": {
+      "bytes": 6411,
+      "sha256": "fda1952300c19621a0af4add9a07ef6f32a50f4f06c90e249607c0a3d28315b8"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN03.npz": {
+      "bytes": 62777,
+      "sha256": "a9d267608073cd1480cb686c08c8d26d6a1b93d52ff895aea2acedb212a3a4e1"
+    },
+    "finding/assets/taipei_temporal_accident_burden/synthetic/SYN03_inputs.npz": {
+      "bytes": 24390,
+      "sha256": "2d6615e2e3e66cc8ee2fc24317fce4212a813a869eab50e530d34c58c8ff31f5"
+    },
+    "finding/chapter7_batch2_analysis.py": {
+      "bytes": 13942,
+      "sha256": "96422f3a27ec027dd013effc7ef659c06e802a87c2daf881b163e3e921e8f937"
+    },
+    "finding/chapter7_batch2_control.py": {
+      "bytes": 10099,
+      "sha256": "84dc4ae358d393b5d1bdbc0c6b7b397ab42d257431ef083b9f0cc9dadab6ca85"
+    },
+    "finding/chapter7_batch2_delivery.py": {
+      "bytes": 36028,
+      "sha256": "752cfe0f04a1cab503a22f3c51d9230c2c9de3107b8c78f554fe38db4fc2d8ff"
+    },
+    "finding/chapter7_batch2_finalize.py": {
+      "bytes": 11733,
+      "sha256": "0178c4fb85c4aac72d4f1682ce85341232d0919e774bdf9fb519532037158b68"
+    },
+    "finding/chapter7_batch2_models.py": {
+      "bytes": 14504,
+      "sha256": "61aae7fb577f07891690003a9d68048578db2d0369eaa8168d98728f1e9a22ec"
+    },
+    "finding/chapter7_batch2_notebooks.py": {
+      "bytes": 14636,
+      "sha256": "06ecb758be95492fba6095ff0d1d6e3f5c995a0a743d6e8ae17513ecd5cc7b58"
+    },
+    "finding/chapter7_batch2_verify.py": {
+      "bytes": 16522,
+      "sha256": "5fb44ee28168140277aa1392b443249bae72a1afcfe557a956ca3d383098a130"
+    },
+    "finding/taipei_joint_spatiotemporal_accident_burden.ipynb": {
+      "bytes": 1622003,
+      "sha256": "3b8a412574f2c86adfbe43da9aca9a8e9e0bf7f7fa1ff798f0eb1832446074c8"
+    },
+    "finding/taipei_temporal_accident_burden.ipynb": {
+      "bytes": 1135408,
+      "sha256": "912cbccba112c85e2104cecb576ebefaee972c1fdf2cb41d42977d349e7b7c6e"
+    },
+    "PROJECT.md": {
+      "bytes": 435243,
+      "sha256": "209103df3456b0aa9f0873f48322418f5d34a3f3591607a1ac6163e16d3ab78d"
+    }
+  },
+  "excluded_to_avoid_cycles": [
+    "Manifest itself",
+    "post-seal verification",
+    "four narrative reports andtwo unit copies, separately pinned postseal"
+  ],
+  "prior_Batch1_expected_manifest_SHA": "a74365bfa7a9bf0c9bbd72034d8c52cc407e3f348e2aa0bc6b92fa377825183a",
+  "official_progress": 0.83,
+  "technical_student_acceptance": false,
+  "stop": true
+}

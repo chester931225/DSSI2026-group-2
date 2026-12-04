@@ -1,0 +1,5 @@
+scenario,phi,sigma,regional_phi,regional_sigma,calendar_amplitude,regime_variance,role,replicates,full_PPML_fits_per_replicate,seed_base,one_step_reference_replicates
+DGP-T0,0,0,0,0,0.12,False,"Required baseline, within conditional centered-error path",150,3,770000,10
+DGP-T1,0,0.20000000000000001,0,0.12,0.22,False,"Required calendar/heteroskedastic independent shocks, extension beyond literal stationary theorem",150,3,780000,10
+DGP-T2,0.45000000000000001,0.22,0.25,0.12,0.22,False,Required short-medium dependence/common shocks,150,3,790000,10
+DGP-T3,0.84999999999999998,0.34999999999999998,0.59999999999999998,0.20000000000000001,0.22,True,"Required adverse but plausible unknown dependence/regime sensitivity; outside literal stationary theorem, not optional discarded stress",150,3,800000,10

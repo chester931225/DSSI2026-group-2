@@ -1,0 +1,81 @@
+data_path,column,stored_dtype,definition,missing_N,role
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,village_id,str,原固定行政里碼，類別ID；與原S0／B1／B3一對一配對,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,district_name,str,原行政區中文名，類別,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,standard_village_name,str,原標準里名，類別；非跨區唯一key,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,population_district_code,str,原人口行政區代碼，類別；完整樣本FE基準63000010,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,population_density,float64,原登記人口／固定km²；展示+10000人/km²，非流動人口暴露,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,elderly_ratio,float64,原高齡登記人口比；展示+.10，比例0–1,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,children_ratio,float64,原幼年登記人口比；展示+.05，比例0–1,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,osm_road_density,float64,原15類effective road km／固定km²；展示+5,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,osm_major_road_ratio,float64,原六類major effective L／同一effective L；展示+.10,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,fixed_area_km2,float64,原固定geometry面積km²；不使用AREA重修界，logA可自由估計,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,osm_road_length_km,float64,原effective聯集道路長度km,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,osm_major_road_length_km,float64,原六類major effective聯集km,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,osm_inclusive_road_length_m,float64,原inclusive道路聯集m，不做共界effective扣除,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,osm_inclusive_major_road_length_m,float64,原六類major inclusive道路聯集m,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,period,str,pooled或年度，類別；不可當連續數值,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,period_years,int64,pooled=2，年度=1；offset及觀測期間單位,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,observed_accident_count,int64,原S0事故紀錄總件數；包含未知位置，合法零保留,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,location_valid_count,int64,原intersection_valid=True之件數V=I+O，不依碰撞類別篩選,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,intersection_count,int64,原有效intersection=True件數I；含路口附近，非OSM點配對,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,nonintersection_count,int64,原有效intersection=False件數O；未知不得歸入,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,location_unknown_count,int64,原位置無效件數=N-V，獨立保留,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,injuries_observed_sum,int64,已知合法受傷和，觀測人次而非獨立人數；不代表完整嚴重度,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,injuries_valid_accident_count,int64,原受傷合法事故件數；pooled44211，與總事故44212分開,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,J_VB1,int64,原INT-S1普通拓樸NodeJ、VB-S1，不是實體路口真值,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,U_VB1,int64,原不確定NodeU、VB-S1；理由含通行、height及Way表示,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,compatible_road_length_km,float64,原同快照15類inclusive聯集km；JF分母，正值456里,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,junction_frequency,float64,J_VB1／相容inclusive km；展示+1節點/km,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,junction_frequency_JU,float64,(J_VB1+U_VB1)／相容inclusive km；替代測量，不是真值上界,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,uncertainty_share,float64,U/(J+U)，不是誤判率,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,intersection_ratio,float64,I/V；V=0為NA，只排除該fraction，count零保留,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,accidents_per_year_fixed_km2,float64,原N／(period_years×固定km²)；空間集中描述，非交通暴露風險,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv,injuries_per_valid_accident,float64,原受傷觀測和／受傷有效事故；分母0時NA,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,village_id,str,原固定行政里碼，類別ID；與原S0／B1／B3一對一配對,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,district_name,str,原行政區中文名，類別,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,standard_village_name,str,原標準里名，類別；非跨區唯一key,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,population_district_code,str,原人口行政區代碼，類別；完整樣本FE基準63000010,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,population_density,float64,原登記人口／固定km²；展示+10000人/km²，非流動人口暴露,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,elderly_ratio,float64,原高齡登記人口比；展示+.10，比例0–1,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,children_ratio,float64,原幼年登記人口比；展示+.05，比例0–1,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,osm_road_density,float64,原15類effective road km／固定km²；展示+5,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,osm_major_road_ratio,float64,原六類major effective L／同一effective L；展示+.10,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,fixed_area_km2,float64,原固定geometry面積km²；不使用AREA重修界，logA可自由估計,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,osm_road_length_km,float64,原effective聯集道路長度km,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,osm_major_road_length_km,float64,原六類major effective聯集km,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,osm_inclusive_road_length_m,float64,原inclusive道路聯集m，不做共界effective扣除,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,osm_inclusive_major_road_length_m,float64,原六類major inclusive道路聯集m,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,period,str,pooled或年度，類別；不可當連續數值,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,period_years,int64,pooled=2，年度=1；offset及觀測期間單位,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,observed_accident_count,int64,原S0事故紀錄總件數；包含未知位置，合法零保留,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,location_valid_count,int64,原intersection_valid=True之件數V=I+O，不依碰撞類別篩選,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,intersection_count,int64,原有效intersection=True件數I；含路口附近，非OSM點配對,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,nonintersection_count,int64,原有效intersection=False件數O；未知不得歸入,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,location_unknown_count,int64,原位置無效件數=N-V，獨立保留,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,injuries_observed_sum,int64,已知合法受傷和，觀測人次而非獨立人數；不代表完整嚴重度,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,injuries_valid_accident_count,int64,原受傷合法事故件數；pooled44211，與總事故44212分開,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,J_VB1,int64,原INT-S1普通拓樸NodeJ、VB-S1，不是實體路口真值,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,U_VB1,int64,原不確定NodeU、VB-S1；理由含通行、height及Way表示,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,compatible_road_length_km,float64,原同快照15類inclusive聯集km；JF分母，正值456里,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,junction_frequency,float64,J_VB1／相容inclusive km；展示+1節點/km,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,junction_frequency_JU,float64,(J_VB1+U_VB1)／相容inclusive km；替代測量，不是真值上界,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,uncertainty_share,float64,U/(J+U)，不是誤判率,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,intersection_ratio,float64,I/V；V=0為NA，只排除該fraction，count零保留,1,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,accidents_per_year_fixed_km2,float64,原N／(period_years×固定km²)；空間集中描述，非交通暴露風險,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,injuries_per_valid_accident,float64,原受傷觀測和／受傷有效事故；分母0時NA,1,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv,year,int64,2024/2025年度類別，人口用實際年、道路固定快照,0,Analysis data
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,record_id,str,原source record ID；須和source_year共同唯一,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,source_year,str,原來源年，類別key,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,village_id,str,原固定行政里碼，類別ID；與原S0／B1／B3一對一配對,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,accident_date,str,原觀測日期YYYY-MM-DD；僅作來源配對／未分析時間型態,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,accident_position_code,float64,原事故位置編碼，類別，未知保持原缺失,15,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,accident_position_valid,bool,原位置碼合法旗標，類別Boolean,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,intersection,object,原位置是否路口及附近旗標；無效位置不當False觀測,15,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,intersection_valid,bool,原路口分類合法旗標，類別Boolean,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,observed_accident_count,int64,原S0事故紀錄總件數；包含未知位置，合法零保留,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,location_valid_count,int64,原intersection_valid=True之件數V=I+O，不依碰撞類別篩選,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,intersection_count,int64,原有效intersection=True件數I；含路口附近，非OSM點配對,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,nonintersection_count,int64,原有效intersection=False件數O；未知不得歸入,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,location_unknown_count,int64,原位置無效件數=N-V，獨立保留,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,injuries_observed_sum,int64,已知合法受傷和，觀測人次而非獨立人數；不代表完整嚴重度,0,"Source lineage audit, not a new accident outcome"
+data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv,injuries_valid_accident_count,int64,原受傷合法事故件數；pooled44211，與總事故44212分開,0,"Source lineage audit, not a new accident outcome"

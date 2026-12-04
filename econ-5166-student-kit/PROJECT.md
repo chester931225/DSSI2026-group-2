@@ -174,8 +174,8 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | --- | --- |
 | Data sources / documentation | [事故官方來源](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)：[2024 CSV](data/raw/113年-臺北市死傷交通事故明細.csv)、[2025 CSV](data/raw/114年-臺北市死傷交通事故明細.csv)、[事故對照表](data/raw/事故對照表.pdf)；[人口 CSV](data/raw/112迄今各里人口數按年齡分.csv)及[官方說明](https://data.taipei/dataset/detail?id=a6394e3f-3514-4542-87bd-de4310a40db3)；[里界 SHP](data/raw/G97_A_CAVLGE_P.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=6b17b31d-4e16-495e-95b1-9fd1f47c80d8)；[細計-面](data/raw/細計-面.shp)、[細計-文](data/raw/細計-文.shp)及[官方來源（學生提供）](https://data.taipei/dataset/detail?id=3bab0a01-7936-4218-8cb5-f74dfcb43dda)。四個官方來源網址均由學生於 Unit 0.4 提供／確認；都市計畫本機六檔已於Unit 1.4與2026-04-09官方細計資源逐bytes核對一致；原下載日期、計畫生效日與其他圖資歷史適用性仍未認證，詳下表。Unit 0.5 已建立並執行[兩年事故及 PDF 說明](data/raw/taipei_2024_2025_crashes_raw_documentation.ipynb)、[人口說明](data/raw/taipei_population_age_raw_documentation.ipynb)、[里界說明](data/raw/taipei_village_boundaries_raw_documentation.ipynb)及[都市計畫說明](data/raw/taipei_urban_planning_raw_documentation.ipynb)；15 個來源實體檔（含 GIS 配套）逐檔列於 Data Artifacts。新增[Unit 1.1事故驗證](data/code/taipei_2024_2025_crash_validation.ipynb)、[Unit 1.2里界驗證](data/code/taipei_village_boundary_validation.ipynb)及[Unit 1.3人口驗證／crosswalk處理](data/code/taipei_population_validation.ipynb)；[crosswalk說明](data/processed/village_crosswalk_documentation.ipynb)與[新增官方碼表證據說明](data/raw/unit13_official_code_evidence_documentation.ipynb)銜接實際檔案，新增[Unit 1.4都市計畫來源／CRS驗證](data/code/taipei_urban_planning_crs_validation.ipynb)與[官方證據包說明](data/raw/unit14_urban_planning_evidence_documentation.ipynb)；四份既有原始文件不改寫。2026-11-25 已查閱四官方頁的機關、欄名及更新日期；網頁更新日與本機下載／版本證明分開記錄。 |
 | Unit of observation | Final Annual為specification＋village_id＋year唯一3648×490，Final Pooled為specification＋village_id唯一1824×490；各規格／年度完整456里。S0 Annual912／Pooled456，S1必要穩健性、S2/S3地理配對敏感度，不作獨立樣本。固定10碼CPTVID為共同鍵，B1依相應12／24月資料連接，B2／B3按village_id重複固定快照，不形成年度獨立環境觀測。 |
-| Current task / target variables | Unit6.5A R25：明示驗收Unit6.3，正式進度79%；48原失敗PPML各一次Newton修復均合格，174唯一模型皆有合格有效結果；222累計真實擬合、20累計人工。新27cov／12Moran完成，正式11項推論NA；等待6.4／6.5／6.5A人工審查，STOP。 |
-| Assignment constraints | 原171核心＋4拓樸不重設；另48修復與4人工預算已各用滿。原126合格／174歷史端點／B27及829欄保持；Score≤1e-7及原樣本／權重／offset／FE不變。無資料擴張、NB2、新Finding、Chapter7/9或Git寫入；進度79%不自動升88%。 |
+| Current task / target variables | Chapter7 Batch3??????7.4?7.5?????87%?7.6????X-only???7.7??????????????????????Orange??TC??NA??????????P21??STOP? |
+| Assignment constraints | ?294?????342??????14000MC?11???????6?????1920MC??120?????????refit0???draw0?????????????matching?7.8?Chapter8?9?Finding?????????89.5%??????Git??0? |
 
 ### Known Data Issues and Verification Status
 
@@ -913,8 +913,8 @@ Unit 0.5 銜接註：本節原「待審查」敘述保留當時狀態；學生�
 | --- | --- |
 | Data sources / documentation | [臺北市資料大平臺－臺北市死傷交通事故資料](https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735)，提供機關為臺北市政府警察局交通大隊；目前檔案為民國 114 年（2025 年）。代碼定義見 [事故對照表](data/raw/事故對照表.pdf)，完整檢查見 [原始資料說明](data/raw/taipei_2025_casualty_crashes_documentation.ipynb)。 |
 | Unit of observation | 檔案每列皆為 `當事人序號 = 1`；2026-10-16 核對 22,762 列，完整列及「年月日時分＋肇事地點＋座標」候選鍵均無重複。敘述性統計暫以每列一事故；因無官方事故識別碼，觀察單位與路口彙整仍未獲官方確認。 |
-| Current task / target variables | 目前六週研究主線為 PCA＋k-means 夜間事故情境 segmentation。2026-11-06 已完成[夜間事故 PCA 與分群比較](finding/夜間事故PCA與分群比較.ipynb)及[K=5群組profile與照明比較](finding/夜間事故五群profile與照明比較.ipynb)。主要K=5分成秋冬傍晚50型、夏季晚間50型、深夜凌晨型、春季晚間50型與低速限晚間型；一般與區塊加權規格ARI=0.843、最佳對齊一致率93.2%，但群組主要由季節、時段及速限區分，道路型態差異較弱。深夜凌晨型照明未開啟／故障與無照明合計10.12%，24小時內死亡事故15/1,186（1.26%），均為五群最高；照明與群組關聯強度很小（Cramér’s V=0.051），全樣本死亡事故僅26件，不作因果解讀。preliminary report可暫以K=5呈現，並以K=2、K=6及後續地理／速限0檢查作敏感度。 |
-| Assignment constraints | 六週內以 PCA、階層式分群輔助選群及 k-means 主分析為必要範圍；GMM、prediction 與 counterfactual analysis 不列為必要主分析。分群不得使用照明或傷亡結果；最終群數須綜合 elbow、silhouette、穩定性與可解釋性決定。沒有車流量及非事故道路資料，因此不稱事故率、不預測全市道路事故風險，也不推論照明改善的因果效果。事故單位、類別轉碼、罕見類別處理及重傷辨識仍須於正式分析前確認。 |
+| Current task / target variables | Chapter7 Batch1：7.1–7.3聚焦道路密度、主要道路比與拓樸J/L之事故負擔及位置件數；73新模型數值合格、正式推論NA。Roadmap4.0正式進度75%；本批次技術交付待學生審查，交付即STOP。 |
+| Assignment constraints | 原Chapter6的174有效Model ID、222真實嘗試、14,000 MC與11項正式NA保持。Chapter7獨立上限78規格、12修復、90真實optimizer及12小型人工測試；實際73真實＋4人工、修復0。無新MC／bootstrap／covariance搜尋／Finding／Git寫入；7.4–7.8及Chapter8／9未授權。 |
 
 ### Research Evolution and Artifact Index
 
@@ -1502,3 +1502,110 @@ LODO84（59合格）、年度14（10合格）、低N8（全合格）、GEO18（9
 | 詹明翰／謝子詮／曾翊涵（原共同作者；DA／DE／PM預定職責，個別人工工作未確認）；Codex協助 | Unit6.5A程式、數值資格、完整反證、Notebook、交接與PROJECT脈絡；學生／教師／全組驗收分開。 | 待提交（由學生VS Code檢閱／stage／commit／push；Codex無Git寫入） |
 
 最新R25完成本次授權技術交付、待人工研究決策，立即STOP。83%／88%依單元最終驗收另定，Chapter7/9與Unit6.5B均未授權。
+
+
+## Unit 6.5B — 推論資格與有限樣本驗證（2026-12-03）
+
+學生明示授權本輪獨立預算與方法設計。原174有效模型及所有歷史端點完整保持；固定城市不是推論不可能，kernel自身對角與低維RVR／GVG應單獨檢查。原11個cluster低維限制數值均合法，不等於12群或跨區相依已解決。
+
+14人工方法fit、14000 MC人工估計完成，7模型×4空間DGP×null／alternative×250；全部數值合格，但88組比較×方法沒有任何組通過全部8個預定cell。原Wendland1km TypeI範圍3.6%–22.8%，最低coverage77.2%；未按p或SE挑方法。原11正式SE／CI／Wald／p及Holm仍NA，不當無關聯。時間共同block缺獨立時間DGP驗證而Deferred。新增14真實HAC covariance位置，無真實fit或正式bootstrap。
+
+來源731日均有紀錄，建立兩份隔離充分統計並恢復原15計數欄pooled／annual；不變更原來源、分母、T5／碰撞定義或研究問題。16圖、正式分析Notebook及兩份資料Notebook均以ModeA saved-output乾淨review；FullModeB／跨機器未驗證。原資料品質、交通暴露及因果限制保持。
+
+[正式Notebook](finding/taipei_statistical_inference_qualification.ipynb)／[完成報告](report/taipei-statistical-inference-qualification-completion.md)／[Chapter6資格報告](report/chapter6-final-inference-qualification-report.md)／[3分鐘摘要](report/taipei-unit65b-three-minute-summary.md)／[學生交接](finding/assets/taipei_statistical_inference_qualification/chapter6_final_student_decision_handoff_v3.json)。
+
+### Data Artifacts — Unit 6.5B
+
+| Data file | Documentation | Producing notebook / code | Role | Definition | Validation | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [taipei_daily_village_sufficient_statistics.csv](data/processed/unit65b_inference/taipei_daily_village_sufficient_statistics.csv) | [共用資料文件](data/processed/unit65b_inference/taipei_daily_sufficient_statistics_documentation.ipynb) | [處理Notebook](data/code/prepare_unit65b_daily_sufficient_statistics.ipynb)／[實際producer](data/code/unit65b_temporal_preparation.py) | 原11比較日×里充分統計333336×18 | 原S0既有來源之隔離重表達；非新研究變數 | 731日來源存在；keys／T5閉合／15計數pooled及annual恢復；不宣稱現實通報完整 | `c975716c6c291993e614d4e4c8023b5520d726d3d33431fa7d639fa44e0e9ee0` |
+| [taipei_daily_city_sufficient_statistics.csv](data/processed/unit65b_inference/taipei_daily_city_sufficient_statistics.csv) | [共用資料文件](data/processed/unit65b_inference/taipei_daily_sufficient_statistics_documentation.ipynb) | [處理Notebook](data/code/prepare_unit65b_daily_sufficient_statistics.ipynb)／[實際producer](data/code/unit65b_temporal_preparation.py) | 同一充分統計城市731日彙總 | 原S0既有來源之隔離重表達；非新研究變數 | 731日來源存在；keys／T5閉合／15計數pooled及annual恢復；不宣稱現實通報完整 | `7b98c0907c4d457c45e6866ccfdd9057b07aad799be7a4fa51365cb9018bd6e6` |
+
+### Key Contributions — Unit 6.5B（Pending）
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（共同作者；DA／DE／PM預定職責，個別人工工作未確認）；Codex協助 | 本輪方法閱讀、閘門重審、日充分統計、人工／MC驗證、圖表、Notebook、獨立核對與交接 | 待提交；學生VS Code自行檢閱／stage／commit／push；Codex無Git寫入，cached origin非即時push證據 |
+
+整體Orange是技術研究資格，不是人工驗收。Unit6.4／6.5／6.5A／6.5B與教授／全組審查Pending，正式進度79%；83%／88%須對應人工驗收。僅交付Chapter7可重用框架，未執行Chapter7／8／9、新Finding或方法擴張。I15完成後STOP。
+
+
+## Chapter7 Batch1 — 學生正式決策與技術交付（2026-12-03）
+
+學生接受Chapter6 Orange限制，有條件驗收6.4／6.5A與6.5／6.5B；原11項正式SE／CI／Wald／p仍NA。結束空間推論方法搜尋，6.5C不啟動。Roadmap4.0：0–6章75%、第7章15%、第8／9章各5%；舊88%歷史保留，正式75%保持。
+
+本輪7.1–7.3：道路分母核對、來源位置分母建置、73新模型及4小型人工方法測試、22圖、三研究Notebook、處理與共用資料文件、完整反證及交接完成；修復／失敗0。JF與I較明顯，O受JU／刪區影響；沒有正式顯著性、因果或暴露風險結論。原正式中英文題目保持，聚焦新題只供Chapter8審查。
+
+[整合報告](report/chapter7_batch1_completion_report.md)／[研究設計](finding/taipei_focused_road_network_research_design.ipynb)／[道路負擔](finding/taipei_road_network_structure_accident_burden.ipynb)／[位置負擔](finding/taipei_intersection_nonintersection_accident_burden.ipynb)／[最終交接](finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_student_decision_handoff.json)。正式推論NA；學生本批次驗收Pending，進度75%；7.4–7.8／Chapter8–9未執行。
+
+### Data Artifacts — Chapter7 Batch1
+
+| Data file | Documentation | Producing notebook / code | Role | Definition | Validation | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| [chapter7_focused_pooled.csv](data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv) | [共用資料文件](data/processed/chapter7_focused_analysis/chapter7_focused_analysis_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter7_focused_analysis.ipynb)／[實際producer](data/code/chapter7_batch1_preparation.py) | analysis | 456×32；原S0位置件數／原道路與人口，來源期及分母分開 | 精確key／原分母／重開SHA已核對 | `6332945a97c2e531233f82118343b02ba97d66b13c1c797c03613763f8f5e283` |
+| [chapter7_focused_annual.csv](data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv) | [共用資料文件](data/processed/chapter7_focused_analysis/chapter7_focused_analysis_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter7_focused_analysis.ipynb)／[實際producer](data/code/chapter7_batch1_preparation.py) | analysis | 912×33；原S0位置件數／原道路與人口，來源期及分母分開 | 精確key／原分母／重開SHA已核對 | `36bc4328b8f74ed6b04bd37cefc10d7dd75bbfb7eea54966b2ed1bc08d07c171` |
+| [chapter7_location_source_mapping.csv](data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv) | [共用資料文件](data/processed/chapter7_focused_analysis/chapter7_focused_analysis_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter7_focused_analysis.ipynb)／[實際producer](data/code/chapter7_batch1_preparation.py) | source lineage audit | 44212×15；原S0位置件數／原道路與人口，來源期及分母分開 | 精確key／原分母／重開SHA已核對 | `444d6daceb3bd0530ad8b10480dcf3cf782151b33525e1a37b679c2e78ac991a` |
+
+### Key Contributions — Chapter7 Batch1（Pending）
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（共同作者；DA／DE／PM預定責任，個別人工工作未確認）；Codex協助 | 本輪隔離資料、方法／模型、反證、圖表、Notebook、獨立核對與交接；教授／全組及學生最終驗收未自動核准 | 待提交；學生VS Code自行檢閱／stage／commit／push；Codex無Git寫入 |
+
+本批次保存交付即STOP。候選海報不是新Finding；7.4／7.5三範圍僅提案；7.7時間推論另授權。
+
+
+## Chapter7 Batch2 — 時間與位置聯合負擔（2026-12-03）
+
+學生正式驗收7.1–7.3及限制，採用2%／3%／3%權重，正式83%；7.4／7.5各2%之87%僅在後續學生驗收後登錄。正式中英文題目保持。
+
+前序count/fraction橋接唯讀核對：JF count-derived AME.738713pp、局部界.796138pp，原fraction1.651481pp；estimand與自由面積規格不同，並未重擬。131支持里集合保持。
+
+完整T5、WD2及TL10六規格以47個獨立19參數PPML區塊估計；原數值門檻通過，3人工測試、修復／失敗0。RD五時段與十類為正；JF非路口測量及年度反證完整保留。正式SE／CI／Wald／p仍NA。新日×里層不覆寫原6.5B資料；沒有國定假日外部來源、三重交叉研究或bootstrap。
+
+[完成報告](report/chapter7_batch2_completion_report.md)／[時間Notebook](finding/taipei_temporal_accident_burden.ipynb)／[聯合Notebook](finding/taipei_joint_spatiotemporal_accident_burden.ipynb)／[最終交接](finding/assets/taipei_temporal_accident_burden/chapter7_batch2_student_decision_handoff.json)。
+
+### Data Artifacts — Chapter7 Batch2
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| chapter7_temporal_joint_pooled.csv | analysis | [chapter7_temporal_joint_pooled.csv](data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_pooled.csv) | [共用文件](data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter7_temporal_joint_datasets.ipynb)／[實際producer](data/code/chapter7_batch2_preparation.py) | 重開SHA／keys／原件數／時間位置閉合，456×58 | `f2248b2b2cd2ea0a76e161be8b6f451664f1518e672cb97a09671d984745b293` |
+| chapter7_temporal_joint_annual.csv | analysis | [chapter7_temporal_joint_annual.csv](data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_annual.csv) | [共用文件](data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter7_temporal_joint_datasets.ipynb)／[實際producer](data/code/chapter7_batch2_preparation.py) | 重開SHA／keys／原件數／時間位置閉合，912×59 | `07b10a833abcbe2fc7dac0de1e3a2ccef80a715d39674aaa32616d66fa765ce0` |
+| chapter7_daily_temporal_joint.csv.gz | sufficient statistics | [chapter7_daily_temporal_joint.csv.gz](data/processed/chapter7_temporal_joint_analysis/chapter7_daily_temporal_joint.csv.gz) | [共用文件](data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter7_temporal_joint_datasets.ipynb)／[實際producer](data/code/chapter7_batch2_preparation.py) | 重開SHA／keys／原件數／時間位置閉合，333336×31 | `86f65b33213e4d9dd0d6abb56aea2d6158cd4571678a0db39d47f32f1cb3f693` |
+| chapter7_event_temporal_joint_mapping.csv | source lineage audit | [chapter7_event_temporal_joint_mapping.csv](data/processed/chapter7_temporal_joint_analysis/chapter7_event_temporal_joint_mapping.csv) | [共用文件](data/processed/chapter7_temporal_joint_analysis/chapter7_temporal_joint_documentation.ipynb) | [處理Notebook](data/code/prepare_chapter7_temporal_joint_datasets.ipynb)／[實際producer](data/code/chapter7_batch2_preparation.py) | 重開SHA／keys／原件數／時間位置閉合，44212×8 | `df8c718687557acb3ed65b9e3f50cfc0cb16c8142f7d3d5c17d4900a3e870985` |
+
+### Key Contributions — Chapter7 Batch2（Pending）
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| 詹明翰／謝子詮／曾翊涵（共同作者；DA／DE／PM為預定職責；個別人工未確認）；Codex協助 | 唯讀橋接核對、隔離資料、模型／反證、圖表／Notebook、獨立驗證與交接；學生／教授／全組驗收分開 | 待提交；學生VS Code自行stage／commit／push；Codex無Git寫入 |
+
+本批次交付即STOP。海報候選不是Finding；7.6案例與7.7推論只交接，未啟動。
+
+
+## Chapter7 Batch3 ? Unit7.6?7.7 technical delivery (2026-12-03)
+
+??????7.4?7.5????????87%?7.6?????X-only?????Outcome?7.7?14?Gaussian dependent-multiplier one-step???????6????fit?1920MC optimizer??120?????????299400??????draw??????????????draw???Orange?????SE/CI/p NA??11?????????????????????
+
+[????](report/chapter7_batch3_completion_report.md)?[?????](report/chapter7_batch3_three_minute_research_summary.md)?[??Notebook](finding/taipei_road_network_geographic_case_studies.ipynb)?[????Notebook](finding/taipei_final_temporal_inference_qualification.ipynb)?88%?89.5%??????Unit7.8?Chapter8?9?????????????
+
+### Batch3 Data Artifacts
+
+| Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
+| --- | --- | --- | --- | --- | --- | --- |
+| case_fixed_boundaries.gpkg | ??????????.gpkg | [case_fixed_boundaries.gpkg](data/processed/chapter7_case_temporal_inference/case_fixed_boundaries.gpkg) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | 5d9110d8313e35cf59cb3fdb76cd6f772e1c05bd7d52ca219477a51d5c71a7ab |
+| case_historical_roads.gpkg | ??????????.gpkg | [case_historical_roads.gpkg](data/processed/chapter7_case_temporal_inference/case_historical_roads.gpkg) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | 5bbccd3d630809d19778281de9a17d380a8bfbb1736f740317011d81e4954542 |
+| case_original_J_U_nodes.csv | ??????????.csv | [case_original_J_U_nodes.csv](data/processed/chapter7_case_temporal_inference/case_original_J_U_nodes.csv) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | e053bc0172da79b10b27b0db8befac83a5f0c21e2ee015da2d3d25a4d38b629f |
+| case_S0_accident_points.csv | ??????????.csv | [case_S0_accident_points.csv](data/processed/chapter7_case_temporal_inference/case_S0_accident_points.csv) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | 708cf61732c3748ee13ada9b0d03eb2e66b10e2bd3f92e6091974ef615695cdb |
+| chapter7_case_selected_village_profiles.csv | ??????????.csv | [chapter7_case_selected_village_profiles.csv](data/processed/chapter7_case_temporal_inference/chapter7_case_selected_village_profiles.csv) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | 1f28a104a4c80bcbcdcd7a792dbf5438fb50120003a1b0f27a123154971708e5 |
+| chapter7_case_selection_X_only.csv | ??????????.csv | [chapter7_case_selection_X_only.csv](data/processed/chapter7_case_temporal_inference/chapter7_case_selection_X_only.csv) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | 0f3d29a55d894cbe223d966ed9eb6be54c3576924158812f43b8eabc2047833b |
+| chapter7_daily_temporal_inference.csv | ??????????.csv | [chapter7_daily_temporal_inference.csv](data/processed/chapter7_case_temporal_inference/chapter7_daily_temporal_inference.csv) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | 2ea69a16715ab0e94c4e485d7e7dafb19d13442c05507382b469114bd3a3b78d |
+| temporal_score_inputs.npz | ??????????.npz | [temporal_score_inputs.npz](data/processed/chapter7_case_temporal_inference/temporal_score_inputs.npz) | [????](data/processed/chapter7_case_temporal_inference/chapter7_case_temporal_inference_documentation.ipynb) | [??Notebook](data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb) | ???SHA?keys?????????????????? | 03827f96fa73ed1d1328a2fc8cb639de7357d72a065fa0c8e5b3dec184154786 |
+
+### Batch3 Key Contributions ? pending student Git recording
+
+| Name | Contribution | Commit reference |
+| --- | --- | --- |
+| ??????????????????????????? | ???????????????????Codex??????????????DA/DE/PM??????? | ????????VSCode???stage?commit?push? |
+
+??????????Finding??????????????????Pending?ModeA??saved-output?FullModeB???????????????????Git????cachedorigin?????push??????`Complete Chapter 7 Batch 3 geographic cases and final temporal inference qualification`?

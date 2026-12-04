@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "villages": 4,
+  "pairs": 2,
+  "files": {
+    "data/processed/chapter7_case_temporal_inference/case_fixed_boundaries.gpkg": {
+      "sha256": "5d9110d8313e35cf59cb3fdb76cd6f772e1c05bd7d52ca219477a51d5c71a7ab",
+      "rows": null
+    },
+    "data/processed/chapter7_case_temporal_inference/case_historical_roads.gpkg": {
+      "sha256": "5bbccd3d630809d19778281de9a17d380a8bfbb1736f740317011d81e4954542",
+      "rows": null
+    },
+    "data/processed/chapter7_case_temporal_inference/case_original_J_U_nodes.csv": {
+      "sha256": "e053bc0172da79b10b27b0db8befac83a5f0c21e2ee015da2d3d25a4d38b629f",
+      "rows": 227
+    },
+    "data/processed/chapter7_case_temporal_inference/case_S0_accident_points.csv": {
+      "sha256": "708cf61732c3748ee13ada9b0d03eb2e66b10e2bd3f92e6091974ef615695cdb",
+      "rows": 166
+    },
+    "data/processed/chapter7_case_temporal_inference/chapter7_case_selected_village_profiles.csv": {
+      "sha256": "1f28a104a4c80bcbcdcd7a792dbf5438fb50120003a1b0f27a123154971708e5",
+      "rows": 4
+    },
+    "data/processed/chapter7_case_temporal_inference/chapter7_case_selection_X_only.csv": {
+      "sha256": "0f3d29a55d894cbe223d966ed9eb6be54c3576924158812f43b8eabc2047833b",
+      "rows": 456
+    }
+  },
+  "first_case_outcome_access": {
+    "UTC": "2026-12-03T12:03:05.263081+00:00",
+    "selection_SHA": "87c2225367988e1d78ebb7c7aa6ef0fcbfcc92273c0fa7d1f830c2d07701c8b0",
+    "selected_ids": [
+      "6301100026",
+      "6301100039",
+      "6301100045",
+      "6301100050"
+    ],
+    "no_selection_changes": true
+  },
+  "no_new_geographic_matching": true,
+  "CRS": "EPSG:3826",
+  "road_major_classes": [
+    "motorway",
+    "motorway_link",
+    "primary",
+    "primary_link",
+    "trunk",
+    "trunk_link"
+  ]
+}

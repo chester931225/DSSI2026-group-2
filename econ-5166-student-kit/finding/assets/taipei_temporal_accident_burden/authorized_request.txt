@@ -1,0 +1,1619 @@
+Codex Master Prompt — Chapter 7 Batch 2
+Unit 7.4–7.5：Temporal and Joint Spatiotemporal Accident Burden Analysis
+一、任務背景與學生授權
+你現在是本研究專案的資料科學研究助理、統計方法研究助理及程式開發協作者。
+
+本研究為 ECON5166 資料科學與社會研究課程專題。
+
+研究團隊：
+- DA：詹明翰
+- DE：謝子詮
+- PM：曾翊涵
+三人均為研究共同作者。不得透過角色、程式作者或 Git 紀錄推定個別人工貢獻，不得冒充教授或其他組員的正式驗收。
+
+請從 Chapter 7 Batch 1 的 P17 最終交付狀態接續執行。
+1.1 學生正式研究決策
+我正式確認：
+1. 驗收 Unit 7.1–7.3 的研究成果及其限制。
+2. 採用先前提出的 Unit 內部權重，正式研究進度更新至83%。
+3. 維持道路密度為核心研究變數，道路交會頻率為重要補充。
+4. 降低每件事故受傷負擔及碰撞方式的後續研究優先度。
+5. 核對既有 Count–Composition Bridge 及共同支持區域效果量，不重新擬合既有模型。
+6. 採用修訂後的建議方案，以事故數量為主、比例為輔，執行 Unit 7.4及7.5。
+7. 資料支持度不足時，允許依事前凍結規則縮減時空分類及模型複雜度。
+8. 時間區塊 Bootstrap 保留至 Unit 7.7 另行授權。
+9. 完成 Unit 7.4及7.5後停止，等待人工審查。
+本次正式研究方向為：
+
+都市道路結構與交通事故時空分布及負擔的關聯。
+
+本次不代表正式研究題目已完成文字修訂，也不代表新的 Research Finding 已獲核准。
+1.2 執行範圍
+本次授權：
+- Unit 7.3 既有成果的唯讀補充核對。
+- Unit 7.4 事故時間分布及負擔研究。
+- Unit 7.5 事故時間與位置聯合研究。
+- Unit 7.6、7.7 所需的交接準備。
+允許依序批次執行，不需要每個階段完成後重新詢問學生。
+
+完成後必須停止。
+
+二、前序研究狀態
+2.1 Repository 審查
+首先閱讀：
+- AGENTS.md
+- PROJECT.md
+- FINDING-RULES.md
+- README.md
+- Repository 內適用的 stat-analysis、data-preparation、data-processing、maintain-project-context skills。
+- 教師提供的正式 Notebook Template。
+- Chapter 6 最終交付及推論資格報告。
+- Chapter 7 Batch 1 研究設計、資料契約、模型規格、Completion Report、Checkpoint 及 Manifest。
+優先核對以下檔案：
+report/chapter7_batch1_completion_report.md
+
+finding/taipei_focused_road_network_research_design.ipynb
+
+finding/taipei_road_network_structure_accident_burden.ipynb
+
+finding/taipei_intersection_nonintersection_accident_burden.ipynb
+
+data/processed/chapter7_focused_analysis/
+
+chapter7_count_composition_bridge.csv
+
+chapter7_burden_support_standardization.csv
+
+chapter7_batch1_student_decision_handoff.json
+
+chapter7_unit74_75_readiness.json
+
+chapter7_temporal_inference_handoff.json
+
+chapter7_batch1_checkpoint.json
+
+chapter7_batch1_independent_verification.json
+
+
+實際路徑及檔名以 Repository 為準。
+
+前一階段 Manifest 的預期 SHA256：
+a74365bfa7a9bf0c9bbd72034d8c52cc407e3f348e2aa0bc6b92fa377825183a
+
+
+所有前序資料及有效模型須透過實際 Registry 與 Manifest 核對，不得直接依本 Prompt 建立假資料。
+2.2 預期研究狀態
+項目	預期數值
+行政里	456
+行政區	12
+研究期間	2024–2025
+完整日曆日	731
+2024年事故數	21,920
+2025年事故數	22,292
+觀測事故總數	44,212
+觀測受傷人次	58,663
+位置分類有效事故	44,197
+路口事故	26,899
+非路口事故	17,298
+未知位置事故	15
+Chapter 6 合格模型	174
+Chapter 7 Batch 1 新模型	73
+Batch 1 失敗及修復	0
+J/L 四分位端點共同支持區域	131里、11區
+前序正式研究進度	75%
+本次學生驗收後正式進度	83%
+
+以上數值為待核對的前序狀態。
+2.3 前序核心研究結果
+道路密度 RD 的展示增量為＋5 km/km²。
+
+主要道路比例 MR 的展示增量為＋10 pp。
+
+道路交會頻率 J/L 的展示增量為＋1節點/km。
+事故負擔拓樸擴充模型
+Outcome	RD CMR	MR CMR	J/L CMR
+事故總數	1.299476	1.080283	1.030091
+受傷觀測人次	1.299040	1.095492	1.033344
+事故空間集中	1.468509	1.082700	1.103201
+每件有效事故受傷負擔	1.000628	1.013960	1.002514
+
+事故位置模型
+Variable	位置有效事故 CMR	路口 CMR	非路口 CMR	路口比例 AME
+RD	1.299476	1.313173	1.282456	+1.61516 pp
+MR	1.080303	1.071672	1.090312	+0.08855 pp
+J/L	1.030018	1.042389	1.009717	+1.65148 pp
+
+必須保留的反證
+- 非路口 J/L 的 LODO AME 範圍為−0.09195至＋0.66494件。
+- 排除北投區後，非路口 J/L 關聯方向反轉。
+- 非路口 CMR 由保守 J 定義的1.009717變為 J+U 定義的1.048001。
+- MR 與路口比例的關聯僅7/12 LODO 結果維持相同方向。
+- 原三個位置 Count 模型的預測數量不具有強制加總一致性。
+- 最大逐里預測加總差約8.468件。
+不得在本次研究敘事中省略上述反證。
+
+三、本次核心研究問題
+本次不再增加都市環境變數，而是深入理解既有道路結構與事故負擔關聯的時間及位置分布。
+ID	Focused Research Question
+FRQ5	道路密度與事故總數的正向條件關聯，是否普遍存在於各時段？
+FRQ6	道路功能組成及交會頻率，是否伴隨不同的事故時間分布？
+FRQ7	人口年齡結構與事故時段比例的既有關聯，是否也反映在各時段事故數量？
+FRQ8	都市環境與事故負擔的關聯，是否隨平日及週末而異？
+FRQ9	道路密度、主要道路比例及交會頻率的關聯，是否具有特定時間×位置的分布特徵？
+FRQ10	上述時空關聯是否對道路拓樸定義及研究年度敏感？
+
+其中 FRQ5、FRQ9 為本批次主要研究問題。
+
+其他研究問題用於補充及解釋，不應擴張為新的獨立大型研究。
+
+本次為既有結果引導的探索性延伸研究，不得回溯宣稱為整份研究開始前的預註冊分析。
+
+四、Phase P00–P02｜學生驗收與前序結果補充核對
+4.1 正式記錄學生驗收
+建立版本化的學生驗收紀錄：
+chapter7_batch1_student_acceptance.json
+
+chapter7_unit_weight_allocation_approved.json
+
+chapter7_batch2_student_authorization.json
+
+
+更新 PROJECT.md 的必要現行狀態欄位，保留全部歷史紀錄。
+
+正式記錄：
+- Unit 7.1–7.3 已驗收。
+- 新版正式研究完成度83%。
+- 道路密度維持核心。
+- 道路交會頻率為重要補充。
+- 正式統計推論仍未取得資格。
+4.2 Count–Composition Bridge 補充核對
+此次必須先解決 Batch 1 報告中尚未充分呈現的數量與比例關聯幅度差異。
+
+使用已保存的合格 PPML 及 Fractional Logit 結果，不重新擬合模型。
+
+定義：
+\[
+q_i(X)=
+\frac{\hat{\mu}_i^I(X)}
+{\hat{\mu}_i^I(X)+\hat{\mu}_i^O(X)}
+\]
+
+其中：
+- \(\hat{\mu}_i^I\)：路口事故條件平均數量。
+- \(\hat{\mu}_i^O\)：非路口事故條件平均數量。
+對任一解釋變數 \(x\)，若兩個模型對應相同的 log-linear 規格：
+\[
+\frac{\partial q_i}{\partial x}
+=
+q_i(1-q_i)(\beta_I-\beta_O)
+\]
+
+對展示增量 \(\Delta x\)，令：
+\[
+d=(\beta_I-\beta_O)\Delta x
+\]
+
+則局部比例關聯的理論絕對上限為：
+\[
+\left|q_i(1-q_i)d\right|
+\leq \frac{|d|}{4}
+\]
+
+以已保存的 J/L CMR 為例：
+\[
+d=
+\log\left(\frac{1.042389}{1.009717}\right)
+\]
+
+其局部比例關聯上限約為0.80 pp。
+
+上述數值只作待核對的近似參考，正式計算須使用原未四捨五入的參數。
+
+然而，既有等里 Fractional Logit 的 J/L AME 為＋1.65148 pp。
+
+請完整核對兩者差異。
+必須產出
+統計量	說明
+Fractional Logit AME	原等里局部比例關聯
+Count-derived share AME	由兩個 PPML 條件平均數量導出的局部關聯
+Exact finite contrast	對相同展示增量計算的精確條件比例差異
+Equal-village average	各行政里等權平均
+Aggregate model-implied share	全體預測路口數／預測有效事故數
+Common-support contrast	限定於合法共同支持區域
+Estimand difference	不同估計目標及權重的差異
+
+不得將局部 AME 與精確有限差分混為同一效果量。
+
+不得直接將：
+\[
+E[N^I/N^V\mid X]
+\]
+
+與：
+\[
+E[N^I\mid X]/E[N^V\mid X]
+\]
+
+視為相同估計目標。
+
+若發現實作錯誤，停止受影響研究並保存錯誤證據；若差異源於不同 estimand，則保留兩者，不強迫結果一致。
+4.3 共同支持區域效果量核對
+重新讀取原事前凍結的131里、11區共同支持區域。
+
+核對並呈現：
+- 原 J/L P25 與 P75 的實際數值。
+- 四分位距。
+- 131里與456里的都市環境差異。
+- 排除行政里及行政區的原因。
+- 四項事故負擔的標準化條件比較。
+- 路口與非路口事故的標準化條件比較。
+- 原分布及支持區域限制。
+不得重新選取更有利的共同支持區域。
+
+不得將131里的結果無條件外推至全部456里。
+
+不得將固定其他變數的模型比較解釋為實際道路工程介入。
+
+建立：
+chapter7_batch1_count_composition_bridge_review.csv
+
+chapter7_batch1_common_support_review.csv
+
+chapter7_batch1_evidence_review_addendum.md
+
+
+本階段真實模型擬合次數必須為0。
+
+五、Phase P03–P05｜時間及位置資料建置
+5.1 完整 T5 時間組成
+沿用原研究已核准的 T5 分類。
+ID	時段	時間範圍	每日小時數
+T1	晨間	06:00–09:00	3
+T2	日間	09:00–17:00	8
+T3	晚尖峰	17:00–19:00	2
+T4	晚間	19:00–22:00	3
+T5	深夜	22:00–翌日06:00	8
+Total	完整日		24
+
+必須沿用原左閉右開區間及跨午夜時間分類規則。
+
+特別注意：
+- 晨間06:00–09:00與原 A8 早尖峰07:00–09:00不同。
+- 不得覆寫原 A8 定義。
+- 深夜跨午夜分類須維持原事故發生日曆日契約。
+- 不得將晨間或晚尖峰直接認定為通勤事故。
+- 不得根據結果重新選擇時段切點。
+5.2 時間事故數量
+對每個行政里建立：
+\[
+N_{it},\quad t=1,\ldots,5
+\]
+
+其中 \(N_{it}\) 為第 \(i\) 個行政里於第 \(t\) 個時段的觀測事故數。
+
+必須驗證：
+\[
+N_i=\sum_{t=1}^{5}N_{it}
+\]
+
+完整 T5 的 pooled 事故總數預期為44,212件。
+
+建立時間組成：
+\[
+p_{it}=\frac{N_{it}}{N_i}
+\]
+
+若 \(N_i=0\)，比例保留 NA，Count Outcome 仍保留合法零值。
+5.3 平日與週末
+依既有星期分類規則建立：
+- Weekday：星期一至星期五。
+- Weekend：星期六及星期日。
+不得將 Weekend 稱為完整國定假日或所有休假日。
+
+預期731個日曆日包含：
+日期類型	預期日數	預期事故數
+平日	523	34,488
+週末	208	9,724
+Total	731	44,212
+
+須使用實際資料重新核對。
+
+必須同時保存：
+\[
+N_{i,WD},\quad N_{i,WE}
+\]
+
+及：
+\[
+Rate_{i,WD}=\frac{N_{i,WD}}{D_{WD}}
+\]
+
+\[
+Rate_{i,WE}=\frac{N_{i,WE}}{D_{WE}}
+\]
+
+平日與週末的事故總數不能直接比較，而不考慮不同觀測日數。
+
+每日平均事故數只是日曆時間標準化，不代表每次出行事故風險。
+
+本次不新增國定假日外部資料。
+5.4 TL10 時間×位置聯合組成
+使用既有合法時間及位置分類建立：
+\[
+N_{it\ell}
+\]
+
+其中：
+\[
+t\in\{T1,T2,T3,T4,T5\}
+\]
+
+\[
+\ell\in\{I,O\}
+\]
+
+I 為路口，O 為非路口。
+時段	路口事故	非路口事故
+晨間	T1-I	T1-O
+日間	T2-I	T2-O
+晚尖峰	T3-I	T3-O
+晚間	T4-I	T4-O
+深夜	T5-I	T5-O
+
+完整 TL10 預期涵蓋44,197件位置分類有效事故。
+
+必須驗證：
+\[
+\sum_tN_{itI}=N_i^I
+\]
+
+\[
+\sum_tN_{itO}=N_i^O
+\]
+
+\[
+\sum_t\sum_\ell N_{it\ell}=N_i^V
+\]
+
+其中：
+\[
+N_i^V=N_i^I+N_i^O
+\]
+
+未知位置事故必須另外保存，不得自動分類為非路口。
+5.5 T5 與 TL10 分母差異
+本次必須明確區分：
+資料層	事故分母
+完整 T5	所有時間有效事故
+TL10	時間及位置共同有效事故
+TL10 時間邊際	從 TL10 加總得到的時間有效位置事故
+原位置模型	原位置分類有效事故
+
+即使完整 T5 與 TL10 只差15件事故，仍須保存逐里、逐年、逐時段差異。
+
+不得將兩個資料層的分母視為完全相同。
+
+不得因碰撞分類缺失而刪除原本時間及位置有效的事故。
+5.6 建立完整日×里資料映射
+優先使用 Unit 6.5B 已建置的731日×456里共同時間資料。
+
+檢查是否已包含：
+- 每日事故總數。
+- 每日 T5 事故數。
+- 每日路口及非路口事故數。
+- 每日 TL10 聯合事故數。
+- 每日有效及未知位置分母。
+- 平日及週末分類。
+若既有資料未保存完整 TL10 的每日交叉統計，允許透過原始合法事故資料建立新版本補充資料層。
+
+不得覆寫 Unit 6.5B 原時間資料。
+
+本次可建立未來時間推論所需 sufficient statistics，但不執行 Bootstrap。
+
+六、Phase P06｜資料支持度及模型可行性
+6.1 稀疏性審查
+完整檢查 T5、WD2 及 TL10。
+
+每個 Outcome 至少報告：
+- 總事故數。
+- 有效行政里數。
+- 零事故行政里數及比例。
+- 正事故行政里數。
+- 平均數及中位數。
+- P25、P75、Min、Max。
+- 行政區內事故數。
+- 各年度事故數。
+- 每個行政區是否存在全部零值。
+- 核心道路變數的支持範圍。
+- Design matrix rank。
+- Positive-outcome design rank。
+- Separation／finite-solution risk。
+- Leverage。
+- 可識別參數數量。
+合法零值不是刪除行政里的理由。
+6.2 參數規模審查
+若使用完整時段交互作用的堆疊模型，不能因為只呼叫一次 optimizer，就宣稱模型規模很小。
+
+以原五個核心解釋變數、J/L、自由面積項、截距及11個行政區虛擬變數為例，單一類別預期包含19個參數。
+Model	類別數	完整交互作用預期參數數量
+T5	5	95
+WD2	2	38
+TL10	10	190
+
+以上須依實際設計矩陣核對。
+
+堆疊後的456×10＝4,560列不是4,560個獨立行政里，也不得將其直接當成正式推論的獨立樣本數。
+6.3 事前縮減規則
+原則上優先保留完整 T5 及 TL10。
+
+如果完整規格在新增模型擬合前即無法通過資料支持度審查，可以考慮以下事先限定的縮減方案。
+替代時段	原時段組合	每日小時數
+晨間及晚尖峰時窗	T1＋T3	5
+日間	T2	8
+晚間及深夜	T4＋T5	11
+
+此三類組合為操作性時段分類，不代表事故當事人的實際通勤狀態。
+
+縮減後的聯合分類為 T3×Location，共六類。
+
+必須：
+1. 保留原 T5 及 TL10 描述資料。
+2. 在首次新增實證擬合前確定縮減決策。
+3. 說明被合併時段的概念及資訊損失。
+4. 對年度、J+U 敏感度使用相同時段定義。
+5. 不得因完整模型結果不符合預期才改用縮減規格。
+若模型已開始擬合後才發現有限解不存在或數值失敗，須依預算及失敗政策處理，不得自行改變研究分類以取得有利結果。
+6.4 資料資格閘門
+在凍結契約前，至少評估：
+- 設計矩陣是否完整滿秩。
+- Positive-outcome design 是否提供足夠有限解支持。
+- 行政區固定效果是否存在全零或識別問題。
+- 每個類別的正事故行政里數是否足以支撐參數維度。
+- 是否有足夠都市環境共同支持。
+- 年度模型是否具有相容規格。
+可以使用操作性門檻，例如正事故行政里數至少為該類別參數數量的兩倍，作為保守的事前篩選條件。
+
+但必須說明這不是統計推論充分條件，也不得取代實際有限解及 Hessian 檢查。
+
+若完整 TL10 與縮減後六類規格均不具資料資格，應停止聯合模型研究，保留描述性成果。
+
+不得無限嘗試新的時段合併方式。
+
+七、Phase P07｜凍結六項研究規格
+本次採用修訂後的六規格方案。
+Model ID	研究內容	主要用途
+M74-01	Pooled T5 PPML	各時段事故負擔
+M74-02	Pooled WD2 PPML	平日與週末每日事故負擔
+M75-01	Pooled TL10 PPML	主要時空聯合模型
+M75-02	Pooled TL10 JU PPML	道路拓樸測量敏感度
+M75-03	2024 TL10 PPML	年度反證
+M75-04	2025 TL10 PPML	年度反證
+
+若 Unit 7.1 資料契約與本次實際資料審查支持縮減後的聯合分類，應在首次實證擬合前統一調整 M75 系列。
+
+本次不新增獨立碰撞方式模型，不新增全面性的比例模型。
+
+原 T5 Fractional Logit、路口比例模型及既有事故負擔模型作為比較基準。
+規格說明
+上述六個規格是本次學生授權下的新執行方案。
+
+它們不必與 Batch 1 提出的原六規格內容完全相同；若存在差異，須於規格凍結文件中建立明確對照，說明本次「數量為主、比例為輔」的修訂理由。
+
+建立：
+chapter7_batch2_model_specification_registry.csv
+
+chapter7_batch2_outcome_registry.csv
+
+chapter7_batch2_sample_contract.json
+
+chapter7_batch2_support_qualification.json
+
+chapter7_batch2_contrast_registry.csv
+
+chapter7_batch2_model_budget.csv
+
+chapter7_batch2_frozen_protocol.json
+
+
+正式擬合前封存 SHA256。
+
+八、整合式 PPML 模型方法
+8.1 核心解釋變數
+延續 Batch 1：
+\[
+X_i=
+\begin{pmatrix}
+PopDensity_i\\
+Elderly_i\\
+Children_i\\
+RD_i\\
+MR_i\\
+JF_i
+\end{pmatrix}
+\]
+
+所有變數來源、尺度、道路長度口徑及行政區編碼維持已驗收版本。
+
+年度模型沿用年度人口資料，固定道路拓樸快照及固定行政里地理範圍。
+
+不得將道路快照視為已觀測到2024至2025年道路網絡的實際變化。
+8.2 完整類別交互作用模型
+對任一事故分類 \(k\)，定義：
+\[
+\mu_{ik}=E[N_{ik}\mid X_i,A_i,d(i)]
+\]
+
+主要規格：
+\[
+\log\mu_{ik}
+=
+\alpha_k+\beta_k'X_i+
+\gamma_k\log A_i+\delta_{k,d(i)}
+\]
+
+允許：
+- 類別特定截距。
+- 類別特定道路環境關聯。
+- 類別特定人口環境關聯。
+- 類別特定自由面積係數。
+- 類別特定行政區固定效果。
+此完整交互作用規格在目標函數可分離、無跨類別限制時，與分別對各類別估計相同 PPML 模型在數學上等價。
+
+因此，不得宣稱使用堆疊模型本身就能：
+- 解決稀疏性。
+- 增加獨立樣本數。
+- 自動處理時間及位置相依。
+- 提供合法的跨類別係數差異檢定。
+其主要價值是統一研究規格、結果組織及效果量比較。
+8.3 觀測時間處理
+主 Count 模型維持原自由面積設計，以研究觀測事故數量。
+
+不同時段持續時間及年度觀測日數必須在描述性效果量中標準化。
+
+例如：
+\[
+\hat{r}_{it}
+=
+\frac{\hat{\mu}_{it}}{D\times h_t}
+\]
+
+其中 \(D\) 為觀測日數，\(h_t\) 為每日時段小時數。
+
+若在具有完整類別截距的模型使用固定的類別觀測時間 Offset，必須說明其與截距的數學關係。
+
+不得把相同模型的 Offset 重新表達，當成一項新的獨立穩健性證據。
+
+若研究各日期類型每日事故負擔，可使用：
+\[
+\log\mu_{ig}
+=
+\log D_g+\alpha_g+\beta_g'X_i+
+\gamma_g\log A_i+\delta_{g,d(i)}
+\]
+
+其中 \(g\) 為 Weekday 或 Weekend。
+
+上述觀測時間 Offset 不代表已控制交通流量或交通暴露。
+8.4 效果量
+道路及人口變數的展示增量維持：
+Variable	Increment
+人口密度	10,000人/km²
+高齡人口比例	10 pp
+幼年人口比例	5 pp
+道路密度	5 km/km²
+主要道路比例	10 pp
+J/L	1節點/km
+
+對第 \(k\) 類事故：
+\[
+CMR_{jk}=\exp(\beta_{jk}\Delta x_j)
+\]
+
+\[
+CMRpercent_{jk}
+=
+100(CMR_{jk}-1)
+\]
+
+局部平均邊際關聯：
+\[
+AME_{jk}
+=
+\frac{1}{n_k}
+\sum_i\hat{\mu}_{ik}\beta_{jk}\Delta x_j
+\]
+
+另可計算精確有限條件差異：
+\[
+FD_{jk}
+=
+\frac{1}{n_k}
+\sum_i\hat{\mu}_{ik}
+\left[\exp(\beta_{jk}\Delta x_j)-1\right]
+\]
+
+AME 與 FD 必須分開保存，不得混稱。
+
+各類別事故基準數量可能差異很大。因此必須同時呈現：
+- 相對關聯：CMR。
+- 絕對關聯：件數 AME 或 FD。
+- 原平均事故數。
+- 日曆時間標準化事故數。
+- 各類別所占事故組成。
+不得僅因某時段具有較大 CMR，就宣稱該時段承擔最多額外事故負擔。
+
+九、Unit 7.4｜事故時間分布與負擔
+9.1 M74-01：完整 T5 事故計數模型
+主要回答：
+
+道路密度與事故負擔的正向關聯，究竟是普遍存在於五個時段，還是集中於特定時段？
+
+完整產出下列核心結果矩陣。
+時段	RD CMR	MR CMR	J/L CMR	Elderly CMR	Children CMR
+晨間					
+日間					
+晚尖峰					
+晚間					
+深夜					
+
+人口密度結果仍須完整保存，不得因主要圖表空間限制而刪除。
+
+每個時間類別另報告：
+- 事故總數。
+- 每里平均事故數。
+- 每日平均事故數。
+- 每日每時段小時平均事故數。
+- 局部 AME。
+- 精確有限差異。
+- 條件平均事故組成。
+核心研究比較
+需要回答：
+1. RD 在各時段的方向是否相同？
+2. RD 的相對關聯及絕對事故負擔是否呈現不同排序？
+3. MR 是否呈現某些時間特定的關聯？
+4. J/L 的補充關聯是否集中於特定時段？
+5. 道路交會頻率是否提供道路密度之外的時間分布資訊？
+不得僅挑選具有最大 CMR 的單一時段作為最終 Finding。
+9.2 人口年齡結構與時間事故負擔
+原 T5 Fractional Logit 的高齡人口比例展示增量為＋10 pp。
+
+原完整 AME 為：
+時段	原高齡人口比例 AME
+晨間	−3.15763 pp
+日間	+4.66871 pp
+晚尖峰	−1.12726 pp
+晚間	−0.69578 pp
+深夜	+0.31196 pp
+
+本次必須與新 Count 模型比較。
+
+重點回答：
+- 日間事故占比較高，是否伴隨較大的日間事故數條件平均？
+- 晨間事故占比較低，是否伴隨較小的晨間事故數條件平均？
+- 各時段事故總量是否可能同時具有正向關聯，只是關聯幅度不同？
+- 幼年人口比例的既有組成結果是否與事故數量模型相容？
+原 Fractional Logit 未加入 J/L，而本次 Count 模型加入 J/L，因此兩者差異同時可能反映估計目標及模型規格差異。
+
+不得將全部差異歸因於比例模型與 Count 模型的 estimand。
+
+不得新增模型只為迫使兩者一致。
+
+不得由行政里高齡或幼年人口比例推論事故當事人的實際年齡或行為。
+9.3 M74-02：平日與週末事故負擔
+研究道路環境在 Weekday 與 Weekend 下的條件關聯。
+Variable	平日 CMR	週末 CMR	平日每日事故 AME	週末每日事故 AME
+RD				
+MR				
+J/L				
+人口密度				
+高齡人口比例				
+幼年人口比例				
+
+同時報告平日與週末：
+- 原總事故數。
+- 每日事故數。
+- 日曆日數。
+- 模型條件平均。
+- 相對及絕對關聯。
+不得將平日與週末差異直接解釋為通勤與休閒活動差異，因目前缺乏旅次目的及交通暴露資料。
+
+本次不進一步執行平日／週末×T5×位置的三重細分研究。
+9.4 Unit 7.4 研究交付
+建立：
+chapter7_temporal_count_model_results.csv
+
+chapter7_temporal_count_effect_registry.csv
+
+chapter7_temporal_relative_absolute_comparison.csv
+
+chapter7_temporal_composition_bridge.csv
+
+chapter7_weekday_weekend_results.csv
+
+chapter7_temporal_accident_burden_completion.md
+
+
+
+十、Unit 7.5｜時間與位置聯合研究
+10.1 M75-01：主要 TL10 PPML
+使用完整十個時間×位置事故類別。
+
+主要問題：
+
+同一道路結構變數的事故負擔關聯，是否在不同時間及不同道路位置具有不同幅度？
+
+完整產出以下三張主要研究矩陣。
+Matrix A — Road Density
+時段	路口事故 CMR	非路口事故 CMR
+晨間		
+日間		
+晚尖峰		
+晚間		
+深夜		
+
+Matrix B — Major Road Ratio
+相同五時段×兩位置結構。
+Matrix C — Junction Frequency
+相同五時段×兩位置結構。
+
+除 CMR 以外，每張矩陣須有對應的：
+- CMR percent。
+- Count AME。
+- Exact finite difference。
+- 原事故數。
+- 原平均事故數。
+- 每日及每觀測小時標準化效果量。
+- 模型數值資格。
+- 資料支持度狀態。
+不得僅報告正向結果。
+10.2 路口與非路口的相對關聯比較
+對任一時段 \(t\) 及變數 \(x_j\)，定義：
+\[
+D_{tj}=
+(\beta_{tI,j}-\beta_{tO,j})\Delta x_j
+\]
+
+其指數轉換：
+\[
+R_{tj}=\exp(D_{tj})
+\]
+
+表示該變數展示增量所對應的路口／非路口條件平均數量比的倍率變化。
+
+例如：
+- \(R_{tj}=1\)：兩類事故 CMR 相同。
+- \(R_{tj}>1\)：路口事故 CMR 大於非路口。
+- \(R_{tj}<1\)：非路口事故 CMR 大於路口。
+上述僅是點估計比較，不是正式係數差異檢定。
+
+若兩類事故的基準數量不同，較大 CMR 不一定代表較大絕對事故件數差異。
+
+必須同時呈現各時段路口與非路口的絕對關聯。
+10.3 事故數量與組成的整合
+由 TL10 Count 模型導出的條件平均數量定義為：
+\[
+\hat{\mu}_{it\ell}
+\]
+
+可以建立完整模型組成：
+\[
+\hat{p}_{it\ell}^{C}
+=
+\frac{\hat{\mu}_{it\ell}}
+{\sum_t\sum_\ell\hat{\mu}_{it\ell}}
+\]
+
+並進一步導出四種不同的模型比例。
+指標	所回答的問題
+\(P^C(T=t,L=\ell\mid X)\)	該時間及位置組合占全部有效事故的比例
+\(P^C(T=t\mid X)\)	該時段占全部有效事故的比例
+\(P^C(L=I\mid T=t,X)\)	該時段事故中路口事故的占比
+\(P^C(T=t\mid L=I,X)\)	全部路口事故中該時段的占比
+
+上述 \(P^C\) 為 Count 模型導出的條件平均數量比，不是已直接估計的條件比例期望。
+
+必須保留各種比例的分母及解釋差異。
+
+對完整 \(K\) 類組成：
+\[
+\frac{\partial \hat{p}_{ik}^{C}}{\partial x_j}
+=
+\hat{p}_{ik}^{C}
+\left(
+\beta_{kj}-
+\sum_{r=1}^{K}\hat{p}_{ir}^{C}\beta_{rj}
+\right)
+\]
+
+對各類別的局部組成效果應滿足：
+\[
+\sum_{k=1}^{K}
+\frac{\partial \hat{p}_{ik}^{C}}{\partial x_j}=0
+\]
+
+請以解析公式及有限差分獨立核對。
+
+此外，應驗證：
+- 模型導出比例位於0至1。
+- 完整組成加總為1。
+- 邊際組成與聯合組成加總一致。
+- 無效或零分母具有合法處理。
+- 不使用 pseudocount 或 clipping 強行通過。
+10.4 與前序總量、位置及時間模型比較
+本次須建立跨研究層級的結果橋接。
+比較	目的
+TL10 加總 vs Batch 1 位置有效事故模型	檢查聯合模型及總量模型的相容性
+TL10 路口邊際 vs Batch 1 路口模型	檢查位置事故數量差異
+TL10 非路口邊際 vs Batch 1 非路口模型	檢查不穩定關聯
+TL10 時間邊際 vs M74-01 T5	檢查分母及模型規格差異
+TL10 導出路口比例 vs 原 Fractional Logit	比較不同 estimand
+
+分別估計的模型不必然滿足預測加總恆等式。
+
+不得因模型加總不一致就任意重新分配事故數量。
+
+請報告：
+- 逐里模型加總差。
+- 全市模型加總差。
+- Absolute difference。
+- Relative difference。
+- 主要差異行政里。
+- 對模型組成及研究解讀的影響。
+對於由多個類別模型加總形成的條件總量，其有限變動 CMR 應依各類別原條件平均數量加權計算，而不是直接平均各類別 CMR。
+
+例如：
+\[
+CMR_i^{total}
+=
+\frac{
+\sum_k\hat{\mu}_{ik}\exp(\beta_{kj}\Delta x_j)
+}{
+\sum_k\hat{\mu}_{ik}
+}
+\]
+
+不得將其解釋為獨立總量 PPML 模型的單一係數 CMR。
+
+十一、Unit 7.5｜測量及年度穩健性
+11.1 M75-02：J+U 道路拓樸測量敏感度
+將主要模型中的：
+\[
+JF_i=\frac{J_i}{L_{topology,i}}
+\]
+
+替換為：
+\[
+JF_i^{JU}=\frac{J_i+U_i}{L_{topology,i}}
+\]
+
+除此以外，其他研究規格保持一致。
+
+比較完整十個時間×位置類別的：
+- J/L 與 J+U/L 的 CMR。
+- AME。
+- 精確有限差異。
+- 路口／非路口相對關聯。
+- 道路密度關聯。
+- 主要道路比例關聯。
+- 模型導出比例。
+尤其注意前序研究已發現非路口事故對交會節點定義較為敏感。
+
+不得將 J+U 視為真實路口數的統計上界。
+
+不得挑選較符合原研究預期的道路拓樸定義。
+11.2 M75-03、M75-04：年度比較
+分別建立2024及2025年的完整聯合模型。
+
+保持：
+- 相同時段分類。
+- 相同位置定義。
+- 相同道路拓樸定義。
+- 相同展示增量。
+- 固定行政里邊界。
+- 原年度人口資料。
+- 原行政區固定效果契約。
+預期2024年共有366個日曆日，2025年365日。
+
+須依實際資料核對。
+
+各年度合法零事故行政里須保留於 Count 模型。
+
+年度比較主要使用：
+- CMR。
+- CMR percent。
+- 每年或每日標準化的絕對效果量。
+- 路口與非路口相對關聯。
+- 模型導出組成。
+不得將一年期 Count AME 與兩年期 Count AME 直接視為相同觀測尺度。
+
+不得將兩年相同方向解釋為統計上獨立的重複驗證。
+
+如果某年度特定類別因資料支持不足而無法估計，須保留該反證，不得僅報告另一年度。
+11.3 穩健性完整證據矩陣
+建立：
+時段×位置	Pooled J	Pooled JU	2024 J	2025 J	方向一致性	資格
+T1-I						
+T1-O						
+T2-I						
+T2-O						
+T3-I						
+T3-O						
+T4-I						
+T4-O						
+T5-I						
+T5-O						
+
+RD、MR、J/L 三項道路變數均須建立完整矩陣。
+
+人口環境變數結果亦須保存於完整資料表。
+
+若某些類別具有很小的關聯幅度，即使方向完全一致，也不得直接認定具有高度研究價值。
+本次不執行
+- 新增全套 LODO。
+- 全面替代空間配對。
+- 新的大規模 Monte Carlo。
+- 時間 Bootstrap。
+- 空間 covariance 方法搜尋。
+- 所有時間×位置×日期類型交叉模型。
+上述工作如有必要，留待 Unit 7.7 另行授權。
+
+十二、模型預算及數值資格
+12.1 模型規格與實際擬合次數
+本次最多六項主要研究規格。
+
+必須區分：
+- Research specification。
+- Outcome component。
+- Independent parameter block。
+- Optimizer invocation。
+- Failed attempt。
+- Numerical remediation。
+不能將一個包含十個獨立 PPML 參數區塊的規格，無條件只登記為一次擬合工作。
+研究規格	預期類別數	若分區塊估計的擬合上限
+M74-01	5	5
+M74-02	2	2
+M75-01	10	10
+M75-02	10	10
+M75-03	10	10
+M75-04	10	10
+Total		47
+
+允許使用：
+- 完整堆疊、區塊可分離的聯合求解。
+- 與上述目標函數等價的分區塊估計。
+必須在首次真實模型擬合前，凍結主要執行策略。
+
+不得先完成整套堆疊模型，再為了驗證而重複估計所有分區塊模型。
+
+完整堆疊求解亦須登記實際包含的參數區塊及其個別數值資格。
+本次總預算
+運算項目	授權上限
+前序模型重新擬合	0
+新增研究規格	6
+新增主要真實 optimizer 呼叫	47
+有條件數值修復	6
+真實 optimizer 呼叫總上限	53
+小型人工資料方法驗證擬合	12
+新 Monte Carlo 擬合	0
+正式 Bootstrap draws	0
+
+若採用縮減時間規格，應相應減少實際研究工作量。
+
+未使用額度不得轉移至其他未授權研究問題。
+
+若需要改變模型結構或超出修復預算，應標記 Blocked 或 Deferred，等待人工審查。
+12.2 數值資格要求
+沿用 Unit 6.1、6.5A 及 Chapter 7 Batch 1 已核准的數值契約。
+
+重點檢查：
+- Outcome 及 design matrix 正確。
+- 合法有限估計解。
+- Positive-outcome design 支持。
+- Score infinity norm。
+- Hessian positive definiteness。
+- Hessian condition number。
+- Minimum eigenvalue。
+- 參數有限性。
+- Overflow／underflow。
+- Objective qualification。
+- Separation risk。
+- 設計矩陣滿秩。
+完整堆疊模型的整體 score 合格，不代表每個事故類別的 score 都合格。
+
+每個獨立參數區塊均須依原適用的權重及正規化契約獨立檢查。
+
+不得利用整體樣本數或整體事故數稀釋某個稀疏類別的數值誤差。
+
+優先使用已驗證的 Damped Newton PPML 方法。
+
+不得自行：
+- 放寬收斂門檻。
+- 增加 ridge penalty。
+- 使用未授權 pseudoinverse。
+- 任意截斷參數。
+- 刪除極端行政里。
+- 對零事故數加常數。
+12.3 人工資料方法驗證
+如果使用新的堆疊模型 Helper，先以人工資料驗證：
+1. 完整類別交互作用的 design matrix。
+2. 與獨立區塊模型的目標函數等價性。
+3. Score 及 Hessian。
+4. Offset 處理。
+5. 合法零事故數。
+6. 係數及 CMR 轉換。
+7. Count-derived composition。
+8. 完整比例梯度加總為零。
+9. Exact finite contrast。
+10. 不合格區塊拒絕規則。
+11. 結果序列化及重新讀取。
+12. 模型預算 Ledger。
+不得使用真實模型進行未計入預算的除錯擬合。
+
+十三、實質重要性及研究結論判斷
+這是本次研究的核心要求。
+
+本次不能只產出十個類別的迴歸係數，必須從完整證據回答研究問題。
+13.1 Road Density：普遍負擔或時空特定負擔？
+判斷以下可能情境。
+情境	解讀
+各時段、位置均呈現較大正向關聯	道路密度主要伴隨普遍較高的事故負擔
+多數類別正向，但少數類別幅度明顯較大	道路密度關聯可能具有時間或位置上的集中
+相對關聯與絕對負擔排序不同	基準事故數量影響實質事故負擔
+關聯方向高度敏感	不支持穩定的時空負擔故事
+
+不得事後選擇有利類別作為代表全部事故的結論。
+13.2 Junction Frequency：額外總量或位置特定資訊？
+判斷：
+- J/L 是否主要補充路口事故負擔資訊？
+- J/L 是否在非路口事故也具有相容關聯？
+- 關聯是否集中於某些時段？
+- J+U 是否改變原路口／非路口相對關聯？
+- 年度反證是否支持相同研究解讀？
+- J/L 的資訊是否足以支持其作為海報核心結果？
+若結果不支持，不得強行將道路交會結構作為最主要的研究結論。
+13.3 Major Road Ratio：道路功能組成
+研究 MR 是否具有不同時空分布的描述性關聯。
+
+尤其須保留原路口比例關聯不穩定的證據。
+
+不得因某個新類別的 MR 方向符合預期，就忽略先前的測量及地理反證。
+13.4 人口結構與事故時間
+將人口環境的研究定位維持為：
+- 重要控制及解釋資訊。
+- 事故時間分布的補充研究。
+- 對原高齡人口比例 T5 結果的深化。
+不得擴張為獨立的人口年齡事故風險研究。
+13.5 實際共同支持區域
+沿用 Unit 7.1 已凍結的 J/L 共同支持區域。
+
+若需要對 RD 或 MR 建立額外的合理實際變動尺度，應在首次模型擬合前僅根據解釋變數分布確定。
+
+可使用：
+- P25 至 P75。
+- 實際四分位距。
+- 原展示增量。
+- 合法聯合支持區域。
+不得根據 Outcome 或效果方向選取比較樣本。
+
+所有標準化結果須說明適用行政里數及其與全市456里的差異。
+
+沒有具交通工程依據的最小重要差異門檻時，不得自行宣稱某個點估計具有已確認的政策重要性。
+
+十四、正式統計推論與 Unit 7.7 交接
+14.1 本次推論狀態
+Unit 6.5B 為 Orange。
+
+因此本次所有新增模型仍以有界的條件關聯描述為主。
+
+不得呈現未取得資格的：
+- 正式 SE。
+- 正式 Confidence Interval。
+- Wald statistic。
+- raw p-value。
+- adjusted p-value。
+- 顯著性星號。
+- 跨時段係數差異檢定。
+- 跨位置係數差異檢定。
+不得將完整交互作用模型的點估計差異稱為已證實的統計異質性。
+
+原 Chapter 6 的11項比較及 Holm family 不變。
+
+不得將新增研究比較混入原假說家族。
+14.2 優先保留未來推論資料
+本次須為各新模型保存：
+- Model specification。
+- Design matrix。
+- Outcome vector。
+- Class indicator。
+- 原解釋變數及固定效果映射。
+- Score contributions。
+- Hessian。
+- AME gradient。
+- Count-derived composition gradient。
+- CMR contrast。
+- 跨類別 coefficient contrast。
+- 每日 sufficient statistics。
+- 日×里×時間×位置映射。
+- 有效事故分母及日曆時間契約。
+建立：
+chapter7_temporal_joint_inference_handoff.json
+
+chapter7_future_primary_contrast_candidates.csv
+
+chapter7_temporal_bootstrap_readiness.csv
+
+
+14.3 Unit 7.7 推論範圍建議
+完成本次分析後，提出有限的正式推論候選。
+
+優先評估具有明確研究問題的比較，例如：
+- 道路密度與事故總負擔。
+- 道路密度與完整時間負擔。
+- 道路密度的路口／非路口關聯差異。
+- J/L 的路口／非路口關聯差異。
+- J/L 的時間×位置聯合關聯。
+不得把全部類別、全部變數的係數都視為需要獨立正式檢定的主要假說。
+
+未來比較家族應依研究問題及已聲明的探索性研究性質建立，不得依本次點估計大小挑選較容易取得顯著性的比較。
+
+本次僅提出建議，不核准新正式假說家族，不執行任何正式 Bootstrap。
+
+十五、研究圖表與最終海報候選
+圖表應優先回答問題，避免再次因視覺化數量過多而分散研究重心。
+15.1 Unit 7.4 圖表
+Figure	內容
+F01	完整五時段事故數及比例
+F02	各時段每觀測小時事故數
+F03	道路密度與各時段事故負擔的關聯
+F04	主要道路比例與 J/L 的時間關聯
+F05	高齡人口比例與時間事故數量及組成比較
+F06	平日與週末每日事故負擔比較
+F07	相對關聯與絕對事故負擔比較
+
+F05 必須標示原比例模型與新 Count 模型的規格差異。
+
+F07 應幫助讀者理解，較大的百分比差異不一定代表較大的實際事故件數差異。
+15.2 Unit 7.5 圖表
+Figure	內容
+F08	原始時間×位置事故數 Heatmap
+F09	時間×位置日曆時間標準化事故數
+F10	RD 時空 CMR Heatmap
+F11	MR 時空 CMR Heatmap
+F12	J/L 時空 CMR Heatmap
+F13	路口與非路口事故絕對負擔比較
+F14	各時段路口／非路口相對關聯
+F15	Count-derived composition 與既有比例模型比較
+F16	J/L 與 J+U/L 測量敏感度
+F17	2024及2025年度反證
+F18	完整研究證據矩陣
+
+圖表可依資訊價值合併，不要求強制製作18張獨立圖。
+
+Heatmap 應使用具有明確意義的色彩中心：
+- CMR 以1為中心。
+- CMR percent 以0為中心。
+- AME 以0為中心。
+若不同道路變數使用共同色階，須標示展示增量不同，不得將色彩深淺直接當成變數重要性排名。
+
+未合格或受阻的格子應標示 NA 或 Blocked，不得當成零關聯。
+
+不得使用未取得正式推論資格的誤差線。
+15.3 海報整合候選
+本次最多提出四項新增海報候選。
+ID	研究問題
+P05	道路密度關聯是否普遍存在於不同時段？
+P06	道路環境與事故負擔的關聯是否存在時間及位置上的差異？
+P07	道路交會頻率提供哪些補充資訊，存在哪些反證？
+P08	相對關聯、絕對負擔及事故組成的解讀有何差異？
+
+須與 Batch 1 的四個海報候選整合，避免最終形成八個彼此獨立的研究故事。
+
+建議從所有候選中評估哪些可合併為三至四個主要成果區塊。
+
+每項候選須有：
+- 核心問題。
+- 實際數值。
+- 研究意義。
+- 必要限制。
+- 來源模型。
+- 穩健性證據。
+- 建議圖表。
+- 後續推論需求。
+不得在本次核准正式 Finding 或製作最終海報。
+
+十六、Notebook 與資料交付
+16.1 正式 Notebook
+建立：
+finding/taipei_temporal_accident_burden.ipynb
+
+finding/taipei_joint_spatiotemporal_accident_burden.ipynb
+
+
+如需要新增資料準備 Notebook，建議使用：
+data/code/prepare_chapter7_temporal_joint_datasets.ipynb
+
+
+配套 Assets：
+finding/assets/taipei_temporal_accident_burden/
+
+finding/assets/taipei_joint_spatiotemporal_accident_burden/
+
+
+補充資料層：
+data/processed/chapter7_temporal_joint_analysis/
+
+
+實際路徑可依 Repository 慣例調整。
+
+不得覆寫既有正式資料層及 Notebook。
+16.2 Notebook 格式
+遵循教師 Template，至少包含：
+1. Background。
+2. Research Questions。
+3. Packages。
+4. Original Data。
+5. Processed Data。
+6. First 10 Rows。
+7. Variable Summary。
+8. The actual analysis starts below。
+9. Data Support Diagnostics。
+10. Model Specifications。
+11. Numerical Qualification。
+12. Relative and Absolute Effects。
+13. Count–Composition Bridge。
+14. Robustness and Counterevidence。
+15. Research Interpretation。
+16. Research Limitations。
+17. Conclusion and Handoff。
+Markdown 及正式圖表使用繁體中文，重要統計術語保留英文。
+
+沿用 Microsoft JhengHei 字型及前序研究視覺規格。
+16.3 Mode A／Mode B
+正式 Notebook 延續：
+- Mode A：讀取已封存成果。
+- Mode B：完整重新執行研究。
+正式交付須使用乾淨 Kernel 驗證 Mode A。
+
+不得為 Notebook 驗證重新執行全部真實模型。
+
+Full Mode B 若未實際完整驗證，必須據實說明。
+16.4 主要研究輸出
+至少建立以下資料表及 Registry：
+chapter7_temporal_outcome_reconciliation.csv
+
+chapter7_temporal_location_denominator_audit.csv
+
+chapter7_temporal_joint_sparsity_diagnostics.csv
+
+chapter7_temporal_joint_design_diagnostics.csv
+
+chapter7_batch2_frozen_protocol.json
+
+chapter7_batch2_model_specification_registry.csv
+
+chapter7_batch2_fit_ledger.csv
+
+chapter7_batch2_model_result_resolution_registry.csv
+
+chapter7_batch2_model_failure_registry.csv
+
+chapter7_temporal_count_effect_registry.csv
+
+chapter7_weekday_weekend_results.csv
+
+chapter7_joint_count_model_results.csv
+
+chapter7_joint_count_effect_registry.csv
+
+chapter7_joint_relative_absolute_effects.csv
+
+chapter7_joint_count_composition_bridge.csv
+
+chapter7_joint_model_additivity_diagnostics.csv
+
+chapter7_joint_common_support_results.csv
+
+chapter7_joint_measurement_sensitivity.csv
+
+chapter7_joint_annual_comparison.csv
+
+chapter7_joint_counterevidence_registry.csv
+
+chapter7_batch2_evidence_matrix.csv
+
+chapter7_batch2_poster_candidate_registry.csv
+
+chapter7_temporal_joint_inference_handoff.json
+
+chapter7_unit76_case_selection_handoff.json
+
+chapter7_unit77_readiness.json
+
+
+若某項研究未取得資格，應保存受阻原因及對應狀態，而不是生成虛假的結果資料表。
+
+十七、Unit 7.6、7.7 後續交接
+17.1 地理案例研究準備
+本次不執行 Unit 7.6，但需提出合理的案例選擇方案。
+
+候選案例研究方向：
+- 道路密度相近、J/L 不同的行政里。
+- 道路密度相近、主要道路比例不同的行政里。
+- 不同道路結構但人口環境相近的行政里。
+案例選擇規則應優先根據都市環境變數及共同支持度確定，而不是選取最能支持迴歸結果的行政里。
+
+本次可以保存案例選擇規則、必要資料及候選資格。
+
+不得提前選定並完成正式案例地圖、地理研究敘事或新的實證案例分析。
+17.2 統計推論研究準備
+提供 Unit 7.7 的成本效益建議：
+方案	內容
+最小方案	核心模型反證審查及有限地理穩健性
+建議方案	上述工作加上少量核心模型的時間 Bootstrap 資格研究
+完整方案	擴充時間推論及多類別聯合限制驗證
+
+明確說明：
+- 各方案的研究收益。
+- 理論及資料限制。
+- 所需人工方法驗證。
+- Monte Carlo 預算建議。
+- Bootstrap 是否需要完整重新擬合。
+- 哪些研究比較即使無正式推論仍可描述。
+- 無法建立推論資格時的研究停止條件。
+不得自行執行上述方案。
+
+十八、Repository 保護及禁止事項
+本次不得：
+1. 修改原始事故資料。
+2. 修改已完成 A、B、C 資料集。
+3. 覆寫 Chapter 6 的174個有效模型。
+4. 覆寫 Chapter 7 Batch 1 的73個有效模型。
+5. 修改歷史模型失敗紀錄。
+6. 修改原六組假說及11項主要比較。
+7. 重新執行 Unit 6.5B 模擬。
+8. 重新尋找 Spatial HAC 規格。
+9. 執行正式時間 Bootstrap。
+10. 新增碰撞方式研究。
+11. 新增分群研究。
+12. 執行預測模型。
+13. 新增外部都市環境實證資料。
+14. 新增完整時間×位置×日期類型三重交叉研究。
+15. 提前執行 Unit 7.6–7.8。
+16. 核准正式 Finding。
+17. 修改正式研究題目。
+18. 自動安裝、更新或移除套件。
+19. 修改系統安全設定或 Python 環境。
+20. 執行 Git stage、commit、push、merge、reset 等寫入操作。
+允許唯讀檢查 Git 狀態及歷史。
+
+PROJECT 的修改僅限學生明示核准的狀態更新及本次執行紀錄追加。
+
+十九、研究執行順序及停止條件
+Phase	工作內容
+P00	前序成果及 Repository 核對
+P01	記錄學生正式驗收及83%進度
+P02	Count–Composition Bridge 與共同支持區域補充核對
+P03	完整 T5 及 WD2 資料審查
+P04	TL10 聯合資料及共同分母審查
+P05	日×里資料映射及推論交接準備
+P06	稀疏性、支持度及有限解資格
+P07	凍結六項研究規格及預算
+P08	必要人工方法驗證
+P09	M74-01 T5 主要計數模型
+P10	M74-02 平日與週末模型
+P11	Unit 7.4 完成報告
+P12	M75-01 時空聯合主要模型
+P13	Count–Composition Bridge 及跨模型比較
+P14	M75-02 J+U 測量敏感度
+P15	M75-03、04 年度比較
+P16	Unit 7.5 完成報告
+P17	完整證據及海報候選整合
+P18	Unit 7.6、7.7 交接準備
+P19	獨立驗證、Notebook、Manifest
+P20	Final Student Decision Handoff
+STOP	等待人工審查
+
+每個階段保存 Checkpoint。
+
+若執行受到額度限制或中斷，須從最近合法 Checkpoint 接續。
+
+不得重複執行已完成的有效模型。
+特別停止條件
+出現下列情況時，停止受影響工作：
+- 原始資料及正式資料無法一致核對。
+- Count–Composition Bridge 存在重大實作錯誤。
+- 有效位置及時間分母存在未解釋差異。
+- 完整及縮減規格皆不具資料資格。
+- 模型不存在有限解。
+- 必須修改原數值契約才能取得結果。
+- 超出擬合預算。
+- 需要額外套件或環境修改。
+- 發現重大前序成果保護問題。
+獨立且已取得資格的其他工作可繼續。
+
+不得因研究結果接近零、與預期相反或缺乏顯著性而停止或重新搜尋有利規格。
+
+二十、最終驗收矩陣
+至少核對以下45項標準。
+ID	驗收標準
+01	正確接續 Batch 1 P17
+02	正確記錄學生驗收
+03	正式進度更新至83%
+04	原 Chapter 6 成果完整保持
+05	原 Batch 1 成果完整保持
+06	Count–Composition Bridge 完整核對
+07	原131里共同支持區域完整保持
+08	前序模型重新擬合為0
+09	T5 分類正確
+10	Weekday／Weekend 定義正確
+11	日曆日數正確
+12	完整事故數加總正確
+13	TL10 分類正確
+14	時間與位置邊際加總正確
+15	未知位置事故獨立保留
+16	T5 與 TL10 分母差異完整揭露
+17	稀疏性診斷完整
+18	設計矩陣及參數規模正確
+19	合法零值完整保持
+20	分類縮減規則事前確定
+21	六項研究規格事前凍結
+22	模型預算合法
+23	人工方法驗證完整
+24	各參數區塊數值資格完整
+25	T5 計數模型完成或合法受阻
+26	平日週末模型完成或合法受阻
+27	TL10 主要模型完成或合法受阻
+28	J+U 測量比較完成或合法受阻
+29	2024年度反證完整
+30	2025年度反證完整
+31	CMR 計算正確
+32	AME 與精確有限差分正確區分
+33	日曆時間標準化正確
+34	跨類別相對關聯比較正確
+35	Count-derived composition 正確
+36	完整組成梯度加總限制正確
+37	不同模型加總差異完整保留
+38	相對及絕對事故負擔完整比較
+39	原研究反證完整保留
+40	無未合格正式推論或因果宣稱
+41	海報候選研究價值審查完成
+42	Unit 7.6、7.7 交接完成
+43	Notebook 乾淨執行
+44	獨立驗證及 Manifest 完整
+45	未提前執行後續 Unit，Git 零寫入
+
+使用：
+- Pass。
+- Qualified pass。
+- Fail。
+- Blocked。
+- Not Applicable。
+不得隱藏失敗或為取得全數 Pass 而降低原研究資格。
+
+二十一、研究進度及 PROJECT 更新
+本次正式核准的研究權重：
+Unit	權重	累計驗收進度
+Chapter 0–6	75%	75%
+7.1	2%	77%
+7.2	3%	80%
+7.3	3%	83%
+7.4	2%	85%
+7.5	2%	87%
+7.6	1%	88%
+7.7	1.5%	89.5%
+7.8	0.5%	90%
+Chapter 8	5%	95%
+Chapter 9	5%	100%
+
+本次開始時正式研究進度更新至83%。
+
+本次完成後，若 Unit 7.4及7.5均通過技術資格，可提出學生驗收後累計87%的建議。
+
+但在學生正式驗收前，正式研究進度仍保持83%。
+
+不得自行核准87%。
+
+二十二、最終 Completion Report
+建立：
+report/chapter7_batch2_completion_report.md
+
+report/chapter7_batch2_three_minute_research_summary.md
+
+chapter7_batch2_student_decision_handoff.json
+
+chapter7_batch2_checkpoint.json
+
+chapter7_batch2_independent_verification.json
+
+delivery_manifest.json
+
+
+最終以繁體中文回報。
+A. Executive Summary
+以300–500字回答：
+- Unit 7.4及7.5是否完成。
+- 道路密度關聯是否普遍存在於各時段。
+- J/L 是否提供時間及位置上的補充資訊。
+- 哪些結果具有較大實質研究價值。
+- 哪些反證限制研究解讀。
+- 是否建議結束主要實證模型擴充。
+B. Previous Evidence Review
+完整報告：
+- 原 Count–Composition Bridge 核對。
+- 約0.80 pp 與1.65 pp 差異的實際來源。
+- 131里共同支持區域效果量。
+- 是否需要修正原先研究解讀。
+- 前序模型重新擬合次數。
+C. Unit 7.4 — Temporal Accident Burden
+提供完整 T5 效果矩陣、事故量、相對及絕對關聯。
+
+說明人口年齡結構與時間事故數量的關聯是否與原比例結果相容。
+
+提供平日與週末比較。
+D. Unit 7.5 — Joint Spatiotemporal Accident Burden
+提供 RD、MR、J/L 三張完整時間×位置效果矩陣。
+
+說明：
+- 各時段路口與非路口事故負擔差異。
+- 相對關聯與絕對關聯的差異。
+- Count-derived composition。
+- 與原時間、位置及總量模型的相容性。
+E. Robustness and Counterevidence
+完整呈現：
+- J+U 敏感度。
+- 2024及2025年度比較。
+- 方向反轉。
+- 關聯幅度敏感性。
+- 稀疏類別。
+- 數值不合格類別。
+- 未能完成的研究比較。
+F. Research Interpretation
+明確回答：
+1. 道路密度主要伴隨普遍較高的事故負擔，還是特定時空負擔？
+2. 道路交會頻率是否具有可解釋的時間及位置特徵？
+3. 主要道路比例是否具有穩定且值得呈現的額外資訊？
+4. 事故數量研究是否增加了原比例研究的解釋深度？
+5. 哪些研究結果應保留為核心？
+6. 哪些結果應降為補充或研究限制？
+7. 是否仍有必要新增其他實證研究？
+G. Poster Candidates
+整合 Batch 1、Batch 2 的候選結果。
+
+提出最多三至四項最終海報核心成果建議及其完整證據來源。
+
+所有候選仍須等待學生正式核准。
+H. Next Steps
+提出：
+- Unit 7.6 地理案例研究方案。
+- Unit 7.7 有限穩健性及時間推論方案。
+- 必要研究成本。
+- 最小及建議模型範圍。
+- 正式推論再次受阻時的替代方案。
+I. Verification
+完整提供：
+- 模型規格數。
+- 參數區塊數。
+- 真實 optimizer 呼叫數。
+- 人工方法測試數。
+- 失敗及修復次數。
+- 前序保護數量。
+- 獨立驗證數量及項目類別。
+- Notebook 乾淨 Kernel 狀態。
+- Full Mode B 狀態。
+- Manifest 及 SHA256。
+- Git 寫入次數。
+不得將大量逐格數值檢查的數量等同於同等數量的獨立統計理論證據。
+J. Final Student Decisions
+列出需學生確認的研究決策。
+K. STOP
+完成 Unit 7.4及7.5後停止。
+
+不得提前進入 Unit 7.6、7.7、7.8、Chapter 8 或 Chapter 9。
+
+請直接開始執行 P00，依序完成所有已取得資格及授權的工作。
+
+本次研究的成功標準，不是找出某個事故時段具有最大的效果量，而是以完整且可比較的證據，理解都市道路結構與事故負擔的關聯是否具有時間及位置上的特徵。
+
+如果完整研究結果顯示道路密度主要伴隨各時段及位置普遍較大的事故負擔，而道路交會頻率只提供有限補充，亦應據實呈現。
+
+不需要強迫研究發現明確的事故時空異質性。

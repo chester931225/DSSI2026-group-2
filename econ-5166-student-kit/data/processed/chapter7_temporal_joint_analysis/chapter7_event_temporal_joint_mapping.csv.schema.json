@@ -1,0 +1,30 @@
+{
+  "path": "data/processed/chapter7_temporal_joint_analysis/chapter7_event_temporal_joint_mapping.csv",
+  "rows": 44212,
+  "columns": [
+    "record_id",
+    "source_year",
+    "village_id",
+    "accident_date",
+    "hour",
+    "time_class",
+    "location_class",
+    "date_type"
+  ],
+  "key": [
+    "record_id",
+    "source_year"
+  ],
+  "sha256": "df8c718687557acb3ed65b9e3f50cfc0cb16c8142f7d3d5c17d4900a3e870985",
+  "definitions": {
+    "record_id": "原source record ID；須和source_year共同唯一",
+    "source_year": "原來源年，類別key",
+    "village_id": "原固定行政里碼，類別ID；與原S0／B1／B3一對一配對",
+    "accident_date": "原觀測日期YYYY-MM-DD；僅作來源配對／未分析時間型態",
+    "hour": "原0–23整點，僅用原時間分類，不重選切點",
+    "time_class": "原T1–T5，左閉右開，跨午夜仍原日曆日",
+    "location_class": "I路口及附近、O有效非路口、U位置未知，三類互斥",
+    "date_type": "WD週一至五、WE六日；無外部國定假日"
+  },
+  "role": "source lineage audit"
+}

@@ -1,0 +1,60 @@
+{
+  "version": "1.0",
+  "UTC": "2026-12-03T09:49:18.603340+00:00",
+  "questions": {
+    "FRQ5": "RD association across complete time counts",
+    "FRQ6": "MR/JF temporal distribution",
+    "FRQ7": "Ages count vs priorT5 proportions",
+    "FRQ8": "Weekday/weekend day-standardized burden",
+    "FRQ9": "Road time×location burden",
+    "FRQ10": "JU andannual counterevidence"
+  },
+  "primary": [
+    "FRQ5",
+    "FRQ9"
+  ],
+  "strategy": "47 separable parameter blocks; no stacked optimizer and no second fit for equivalence audit",
+  "full_categories_retained": true,
+  "class_reduction": "Not needed; all pooled/annual positiveN>=2q,positive-y rankq and no allzeroFE",
+  "solver": {
+    "id": "PPML-DampedNewton-v1.0",
+    "parameter_transform": "identity on saved reporting-increment coordinates; no further fitted scaling",
+    "initialization": "exact saved legal finite BFGS endpoint (artificial: fixed perturbation)",
+    "linear_solve": "Cholesky on H/sum(w), RHS s/sum(w); no inverse or penalty",
+    "initial_step": 1.0,
+    "backtracking_factor": 0.5,
+    "Armijo": 0.0001,
+    "maximum_updates": 50,
+    "maximum_backtracking": 25,
+    "score_infinity_per_weight": 1e-07,
+    "minimum_H_eigen_per_weight": 1e-10,
+    "maximum_H_condition": 1000000000000.0,
+    "maximum_abs_parameter": 25,
+    "stop": "original qualification met; otherwise stop on illegal curvature/line search/max updates; no restart",
+    "objective": "sum w*(exp(Xb+offset)-y*(Xb+offset)); minimize; equivalent to negative Q",
+    "stable_difference": "sum w*((y-mu)*z-mu*(expm1(z)-z)); maximize Q difference, Armijo >= c*alpha*s_direction",
+    "small_z_series": "abs(z)<1e-3: sum z**k/k!, k2..12, longdouble accumulation",
+    "serialization": "dict arrays theta,X,y,weights,offset,score,H,prediction + diagnostics/objective/trace; caller atomic JSON/NPZ",
+    "charging": "reserve before fit invocation, each ID once; callbacks save current same-attempt state; no interrupted optimizer restart"
+  },
+  "initialization": "M74 andpooledTL: savedBatch1 Ntop coefficients plus intercept log(new class observed total/old response total); WD also subtract logD. JU uses corresponding pooledJ coefficients mappedJFtoJU. Annual uses corresponding pooledJ coefficients plus log(class annual observed total/pooled class observed total).",
+  "numeric_normalization": "Each block uses unit weights summed456, never stackedN or countsum",
+  "repair": "At most6, one fixedDampedNewton continuation per failed block with finite saved endpoint, legaltheta andcurvature but score>1e-7; no retry on exception",
+  "synthetic_tests": 3,
+  "point_only": true,
+  "formal_SE_CI_Wald_LR_p": null,
+  "no_new_covariance_MC_bootstrap": true,
+  "AME_FD": "AME=theta_j*meanmu; FD=expm1(theta_j)*meanmu; day/hour normalize by actualD×h; do not compare pooled vs annual rawAME",
+  "I_O": "R=exp(thetaI-thetaO), pointcontrast not hypothesis test",
+  "composition": "p=mu/summu; dp/dincrement=p*(theta_k-sump theta); fullparametergradient archived",
+  "support131": "Frozen original exact membership,P25/P75; onlyJF standardization",
+  "new_empirical_sources": 0,
+  "Batch1sixproposal_revision": "Original sixproposal included composition fits; current explicit studentrevision usesT5/WD2PPML andfourTL10PPML, countprimary/fractionreference; no newfraction fit",
+  "old_model_refits": 0,
+  "official_progress": 0.83,
+  "stop_after": [
+    "7.4",
+    "7.5"
+  ],
+  "future_units": "Handoff only"
+}

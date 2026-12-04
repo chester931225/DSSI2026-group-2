@@ -1,0 +1,9 @@
+{
+  "starting_SHA": "44fc577d0f8fbc1307c630bb9fc6dcbf381f88109524afe5e1e96d334a3d5feb",
+  "replacements": {
+    "| Current task / target variables | Unit6.5A R25：明示驗收Unit6.3，正式進度79%；48原失敗PPML各一次Newton修復均合格，174唯一模型皆有合格有效結果；222累計真實擬合、20累計人工。新27cov／12Moran完成，正式11項推論NA；等待6.4／6.5／6.5A人工審查，STOP。 |": "| Current task / target variables | Unit6.5B：14人工方法fit與14000 MC完成；原11比較未取得正式推論共同資格，SE／CI／Wald／p皆NA。固定城市與contrast-specific數值閘門已重審，時間bootstrap暫緩。正式進度79%，本次技術交付待人工審查，STOP。 |",
+    "| Assignment constraints | 原171核心＋4拓樸不重設；另48修復與4人工預算已各用滿。原126合格／174歷史端點／B27及829欄保持；Score≤1e-7及原樣本／權重／offset／FE不變。無資料擴張、NB2、新Finding、Chapter7/9或Git寫入；進度79%不自動升88%。 |": "| Assignment constraints | 原174有效模型／222歷史真實嘗試、6H／11比較與829欄保持；本輪真實refit0、新substantive模型0，額外HAC14／14，人工方法14／28、MC14000／28000。正式bootstrap draws0；Finding、Chapter7/8/9與Git寫入0，進度79%不自動增加。 |"
+  },
+  "append_bytes": 3838,
+  "only_two_current_rows_and_append": true
+}

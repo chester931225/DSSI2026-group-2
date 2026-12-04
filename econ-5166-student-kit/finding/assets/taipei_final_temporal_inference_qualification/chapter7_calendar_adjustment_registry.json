@@ -1,0 +1,22 @@
+{
+  "columns": [
+    "Intercept",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "year2025",
+    "annual_sin",
+    "annual_cos"
+  ],
+  "dimension": 10,
+  "rank": 10,
+  "trend": false,
+  "fit": "QR projection of daily aggregate scores only; not substantive optimizer",
+  "preserves_original_theta": true,
+  "does_not_establish_stationarity": true,
+  "calendar_matrix_SHA_source": "03827f96fa73ed1d1328a2fc8cb639de7357d72a065fa0c8e5b3dec184154786",
+  "residual_sum_max": 1.5188561519607902e-10
+}

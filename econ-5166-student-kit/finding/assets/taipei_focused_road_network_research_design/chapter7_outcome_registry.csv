@@ -1,0 +1,5 @@
+outcome,count_column,baseline,free_area,offset,count_AME_unit,rate_AME_unit,traffic_exposure,full_severity
+Y1,observed_accident_count,P-N-freeA-S3,True,none,Observed count or injury observations / village / period,Not applicable,False,False
+Y2,injuries_observed_sum,P-J-freeA-S3,True,none,Observed count or injury observations / village / period,Not applicable,False,False
+Y3,observed_accident_count,P-N-areaTime-S3,False,areaTime,Observed count or injury observations / village / period,Observed accidents / year / fixed km2,False,False
+Y4,injuries_observed_sum,P-J-validN-S3,False,validInjuryN,Observed count or injury observations / village / period,Observed injury observations / injury-valid accident,False,False

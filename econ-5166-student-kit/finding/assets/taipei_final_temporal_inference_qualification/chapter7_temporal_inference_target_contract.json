@@ -1,0 +1,15 @@
+{
+  "A": "Observed2024–2025 finite-period descriptions unchanged",
+  "B": "Fixed456 X, geography, FE, place-specific temporal means and731-day calendar. Parameter solves sum_i x_i(sum_t E Y_it - exp(x_i theta))=0. New comparable joint time path under stated calendar and weak-dependence assumptions. Place residual misspecification is conditioned upon.",
+  "C": "Spatial superpopulation, other cities and permanent place-effect sampling excluded",
+  "scope": "Final exploratory qualification selected after observed point estimates; not original preregistration",
+  "implicit_derivation": "g(theta,m)=sum_i x_i(exp(x_i theta)-T*m_i)=0; derivative w.r.t. daily aggregate h is T H^-1. Linear perturbation of total score is H^-1 sum_t xi_t residual_score_t; no extra456/T factor.",
+  "calendar_derivation": "h_t=sum_i x_i Y_it. Assume E h_t=Z_t A plus centered weakly dependent errors. Estimate A by fixed-dimension OLS only for covariance nuisance, r=M_Z h. Original theta is unchanged, Z includes intercept so sum r=0. This removes fixed place residual and deterministic score means from perturbations, not from fitted substantive counts. Nuisance estimation negligible only under appropriate growing-T regularity; finite-sample removal can bias variance downward.",
+  "not_handled": [
+    "traffic exposure",
+    "road measurement",
+    "causality",
+    "unknown regimes outside comparable time path",
+    "permanent spatial uncertainty"
+  ]
+}

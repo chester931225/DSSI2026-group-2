@@ -1,0 +1,2038 @@
+Codex Master Prompt — Chapter 7 Batch 3
+Unit 7.6–7.7：Geographic Case Studies & Final Temporal Inference Qualification
+一、任務背景與學生授權
+你現在是本研究專案的資料科學研究助理、統計方法研究助理、地理空間分析研究助理及程式開發協作者。
+
+本研究為 ECON5166 資料科學與社會研究課程專題。
+
+研究團隊：
+- DA：詹明翰
+- DE：謝子詮
+- PM：曾翊涵
+三人均為研究共同作者。不得透過角色、程式作者或 Git 紀錄推定個別人工貢獻，不得冒充教授或其他組員的正式驗收。
+
+請從 Chapter 7 Batch 2 的 P20 最終交付狀態接續執行。
+1.1 學生正式研究決策
+我正式確認：
+1. 驗收 Unit 7.4–7.5，接受目前研究結果及限制。
+2. 正式研究完成度更新至87%。
+3. 結束主要實證模型擴充，不再新增研究主題。
+4. 採用道路密度、時間尺度及道路結構補充資訊作為海報核心。
+5. 執行 Unit 7.6，最多兩組、四個行政里的描述性地理案例。
+6. 採用修訂後的建議方案，執行 Unit 7.7 有界時間 Bootstrap 資格研究。
+7. 優先驗證事故總數及路口／非路口核心比較，不全面檢定所有模型。
+8. 若正式推論再次受阻，接受描述性研究定位並結束方法搜尋。
+9. 批次執行 Unit 7.6–7.7，完成後停止，等待人工審查。
+上述決策為本次正式執行授權。
+
+不得將上述決策解讀為：
+- 正式統計推論已取得資格。
+- 最終研究題目已完成文字修改。
+- 新的 Research Finding 已獲核准。
+- 最終海報已完成核准。
+- Unit 7.8、Chapter 8 或 Chapter 9 已獲執行授權。
+1.2 本次執行目標
+本次任務包含兩個互相獨立、但共同服務最終研究的工作。
+Unit 7.6 — Geographic Case Studies
+將既有道路結構與事故負擔研究結果，轉化成具有實際地理意義的行政里案例。
+Unit 7.7 — Final Statistical Inference Qualification
+評估在固定臺北市行政里及都市環境條件下，是否能透過全市共同時間重抽樣，對少量核心條件關聯進行具有明確假設及限制的統計推論。
+
+本次不以取得統計顯著性作為研究成功條件。
+
+二、Repository 與前序研究核對
+首先閱讀：
+- AGENTS.md
+- PROJECT.md
+- FINDING-RULES.md
+- README.md
+- Repository 內適用的 stat-analysis、data-preparation、data-processing、maintain-project-context skills。
+- 教師提供的正式 Notebook Template。
+- Unit 6.2B 道路拓樸資料建置成果。
+- Unit 6.5A 數值修復成果。
+- Unit 6.5B 統計推論資格研究。
+- Chapter 7 Batch 1、Batch 2 全部正式報告及研究契約。
+優先定位：
+report/chapter7_batch1_completion_report.md
+
+report/chapter7_batch2_completion_report.md
+
+report/chapter7_batch2_three_minute_research_summary.md
+
+report/taipei-statistical-inference-qualification-completion.md
+
+finding/taipei_statistical_inference_qualification.ipynb
+
+finding/taipei_road_network_structure_accident_burden.ipynb
+
+finding/taipei_intersection_nonintersection_accident_burden.ipynb
+
+finding/taipei_temporal_accident_burden.ipynb
+
+finding/taipei_joint_spatiotemporal_accident_burden.ipynb
+
+data/processed/chapter7_focused_analysis/
+
+data/processed/chapter7_temporal_joint_analysis/
+
+
+以及：
+chapter7_unit76_case_selection_handoff.json
+
+chapter7_unit77_readiness.json
+
+chapter7_temporal_joint_inference_handoff.json
+
+chapter7_future_primary_contrast_candidates.csv
+
+chapter7_batch2_frozen_protocol.json
+
+chapter7_batch2_student_decision_handoff.json
+
+chapter7_batch2_checkpoint.json
+
+chapter7_batch2_independent_verification.json
+
+delivery_manifest.json
+
+
+檔案位置以實際 Repository 為準。
+2.1 前序 Manifest
+Chapter 7 Batch 2 正式 Manifest 預期 SHA256：
+72754149f653e8a886120d7ca6ee00fe61ff79739da144f9fa250f08a24833d9
+
+
+預期封存489份交付檔。
+
+必須透過實際 Manifest、Checkpoint 及有效模型 Registry 核對，不得僅依本 Prompt 推定完整性。
+2.2 預期研究狀態
+項目	預期數值
+行政里	456
+行政區	12
+研究期間	2024–2025
+日曆日	731
+2024年事故數	21,920
+2025年事故數	22,292
+觀測事故總數	44,212
+位置有效事故	44,197
+路口事故	26,899
+非路口事故	17,298
+未知位置事故	15
+觀測受傷人次	58,663
+Chapter 6 有效模型	174
+Chapter 7 Batch 1 有效模型	73
+Chapter 7 Batch 2 有效模型	47
+累計有效模型	294
+累計歷史真實模型擬合	342
+Unit 6.5B Monte Carlo 擬合	14,000
+原主要比較	11
+原主要比較正式推論合格數	0
+原 J/L 共同支持區域	131里、11區
+前序正式研究進度	83%
+本次學生驗收後正式進度	87%
+
+所有數字均須實際核對。
+2.3 前序成果保護
+原294個有效模型、歷史失敗紀錄、正式研究資料、道路拓樸資料及推論資格報告均不得覆寫。
+
+本次不得重新估計原模型，只允許讀取有效估計結果、計算衍生統計量，以及在明確授權範圍內執行人工資料方法驗證。
+
+三、前序核心研究證據
+本次案例研究及統計推論應服務以下已完成的研究成果。
+3.1 道路密度與普遍事故負擔
+道路密度增加5 km/km²時，各時段事故數量的條件平均百分比差異為：
+時段	CMR percent
+晨間	+28.29%
+日間	+29.03%
+晚尖峰	+35.13%
+晚間	+29.78%
+深夜	+29.51%
+
+道路密度在完整十個時間×位置類別，以及 J、JU、2024、2025 四種規格下，40個點估計均維持正向。
+
+上述屬描述性方向一致證據，不等同正式統計推論，也不代表40次獨立研究驗證。
+3.2 相對與絕對事故負擔
+時段	觀測事故數	RD CMR percent	RD 精確 FD
+晨間	7,406	+28.29%	+4.60件
+日間	20,455	+29.03%	+13.02件
+晚尖峰	6,659	+35.13%	+5.13件
+晚間	5,578	+29.78%	+3.64件
+深夜	4,114	+29.51%	+2.66件
+
+RD 展示增量為5 km/km²。
+
+FD 單位為每里／兩年。
+
+晚尖峰具有較大的相對關聯及每觀測小時標準化關聯，日間則具有較大的累積絕對件數關聯。
+
+不得將觀測小時當成實際交通暴露。
+3.3 道路交會頻率與事故位置
+每公里道路交會節點增加1個：
+Outcome	CMR percent
+事故總數	+3.01%
+路口事故數	+4.24%
+非路口事故數	+0.97%
+
+原等里 Fractional Logit 的路口比例 AME 為＋1.651481 pp。
+
+由兩個 Count 模型導出的路口比例 AME 為＋0.738713 pp，局部理論上限為0.796138 pp。
+
+兩者估計目標及模型規格不同，不能當成相同效果量。
+3.4 必須保留的反證
+- 非路口 J/L 的 LODO 關聯在排除北投區後反向。
+- 非路口 CMR 由 J 定義1.009717變為 JU 定義1.048001。
+- J/L 的五個非路口時段中，四個至少出現一次測量或年度方向不一致。
+- J/L 的路口時段在四種規格均維持正向，但未取得路口／非路口正式差異檢定資格。
+- 主要道路比例的原路口比例關聯僅7/12 LODO 同向。
+- 主要道路比例的十個時空 Count 類別，在四種規格下均為正向點估計。
+- 每件事故受傷負擔的新增道路結構關聯相對有限。
+- 原131里共同支持區域不能外推至全部456里。
+本次案例及方法研究不得省略上述反證。
+
+四、Unit 7.6｜實際行政里地理案例研究
+4.1 研究目的
+本單元不新增統計模型，而是利用已完成的道路、人口、事故及地理資料，將抽象研究結果轉化為具有實際都市環境意義的案例比較。
+
+研究重點：
+1. 道路密度相近的行政里，是否可能具有明顯不同的道路交會結構？
+2. 道路密度相近的行政里，是否可能具有不同的道路功能組成？
+3. 上述道路結構差異，在實際道路網絡及事故空間分布中如何呈現？
+4. 實際案例是否與全市條件關聯結果相容，或提供值得保留的反例？
+本單元為描述性案例研究，不是因果 Matching Design。
+
+不得使用案例配對宣稱已控制所有混淆因素。
+4.2 案例研究範圍
+最多選擇兩組、四個不同的行政里。
+Case Pair	主要比較變數	優先維持相近條件
+Pair A	道路交會頻率 J/L	道路密度、主要道路比例、人口環境、面積、行政區
+Pair B	主要道路比例 MR	道路密度、道路交會頻率、人口環境、面積、行政區
+
+如果只有一組通過資格，僅研究一組。
+
+如果沒有任何合理案例，不得強行選擇，應完整報告無法取得具有適當比較性的案例。
+
+不得新增第三組案例。
+4.3 案例選擇的資料隔離
+建立 Outcome-blind case selection procedure。
+
+第一階段只能讀取：
+- 行政里識別碼。
+- 行政區。
+- 道路密度。
+- 主要道路比例。
+- 道路交會頻率。
+- 不確定交會節點比例。
+- 人口密度。
+- 高齡人口比例。
+- 幼年人口比例。
+- 行政里面積。
+- 既有共同支持度資訊。
+- 道路及地理資料可用性。
+第一階段不得讀取：
+- 事故總數。
+- 受傷人次。
+- 路口事故比例。
+- 各時段事故數。
+- 模型殘差。
+- 預測事故數。
+- 任何事故 Outcome 導出的案例排序指標。
+即使前序 Notebook 已包含上述資訊，也不得使用它們作為案例選擇條件。
+
+必須說明本研究團隊已接觸全市研究成果，因此這是本次案例演算法的 Outcome-blind selection，而不是整份研究真正的雙盲設計。
+4.4 案例選擇規則
+優先使用以下操作性規則，於首次檢視案例 Outcome 之前凍結。
+第一層：基本資格
+- 兩個行政里位於相同行政區。
+- 道路拓樸及道路長度資料完整。
+- 人口環境資料完整。
+- 固定行政里面積為正。
+- 所有必要地理資料具備合法來源。
+第二層：道路密度相近
+優先要求：
+\[
+|z(RD_i)-z(RD_j)|\leq 0.25
+\]
+
+其中標準化尺度使用全456里的事先固定分布。
+第三層：其他環境條件相近
+對 Pair A，控制條件包括：
+\[
+Z^A=
+(PopDensity,Elderly,Children,MR,\log A)
+\]
+
+對 Pair B，控制條件包括：
+\[
+Z^B=
+(PopDensity,Elderly,Children,JF,\log A)
+\]
+
+建議使用標準化 Euclidean distance 或 RMS distance。
+
+優先要求：
+- 各控制變數的絕對標準化差異不超過0.75。
+- 控制變數的整體 RMS distance 不超過0.50。
+第四層：主要比較變數具有合理差異
+Pair A：
+\[
+|z(JF_i)-z(JF_j)|\geq 0.75
+\]
+
+Pair B：
+\[
+|z(MR_i)-z(MR_j)|\geq 0.75
+\]
+
+以上為案例研究的操作性門檻，不代表正式 Matching 的通用充分條件。
+
+若需根據實際 X 分布調整，必須在讀取任何候選案例 Outcome 前完成，並留下理由及版本紀錄。
+4.5 有界的替代規則
+如果原規則完全找不到案例，可使用一次事先限定的替代規則：
+- RD 差異放寬至0.40 SD。
+- 控制變數單項差異上限放寬至1.00 SD。
+- 控制變數 RMS distance 放寬至0.65。
+- 主要比較變數差異下限放寬至0.50 SD。
+- 仍維持同一行政區。
+不得無限制調整 caliper。
+
+不得為了取得支持原研究結論的案例，而進一步放寬條件。
+
+若替代規則仍無合格案例，停止該組研究。
+4.6 排序及 Tie-breaking
+候選案例應優先選擇其他環境條件較相近、主要比較變數具有足夠差異的配對。
+
+例如：
+1. 優先使用原始較嚴格資格。
+2. 優先符合相關共同支持度要求。
+3. 依控制條件及 RD 距離由小至大排序。
+4. 距離相同時，優先主要比較變數差距較大者。
+5. 仍相同時，依固定行政里識別碼排序。
+Pair A、Pair B 不得重複使用行政里。
+
+若無法形成兩組互不重複的合法配對，優先保留 Pair A。
+
+不得在看過事故結果後重新排序或替換案例。
+
+建立：
+chapter7_case_selection_protocol.json
+
+chapter7_case_candidate_registry.csv
+
+chapter7_case_pair_ranking.csv
+
+chapter7_case_selection_frozen.json
+
+chapter7_case_selection_exclusion_registry.csv
+
+
+在首次檢視已選案例的事故 Outcome 前，封存選擇契約、案例識別碼及 SHA256。
+4.7 共同支持區域的使用限制
+原131里共同支持區域是為 J/L 全市 P25 至 P75 的標準化端點比較所建立。
+
+應保留其研究意義，但不得將其自動視為任何地理配對的必要充分條件。
+
+Pair A 可優先考慮具有相容支持條件的行政里。
+
+Pair B 必須重新依其 MR 比較目標檢查支持度，不能將 J/L 的131里支持區域直接套用。
+
+案例配對與模型標準化比較為不同研究設計，兩者不得混稱。
+
+五、Unit 7.6｜地理資料及案例分析
+5.1 既有地理資料重用
+優先使用 Repository 內已建置的：
+- 固定行政里邊界。
+- 原始合法事故空間配對結果。
+- 原 OSM 道路網絡。
+- 主要道路分類。
+- 普通道路拓樸交會節點。
+- 不確定交會節點。
+- 原 S0 事故納入契約。
+- 固定 CRS 及道路長度口徑。
+沿用 EPSG:3826 或原已核准的等價地理處理方式。
+
+不得重新下載目前版本的 OSM 資料替代歷史快照。
+
+不得將2025年初道路快照解釋為已觀測到兩年內每個時間點的道路狀態。
+
+如果案例地圖需要使用已保存的原始 PBF、SHP 或其他來源檔案，必須重新核對其 Manifest 及來源合法性。
+
+本次不新增外部實證資料來源。
+5.2 案例基本比較表
+每組案例至少建立：
+Variable	Village A	Village B	Difference
+行政區			
+固定行政里面積			
+登記人口密度			
+高齡人口比例			
+幼年人口比例			
+道路總長度			
+道路密度 RD			
+主要道路比例 MR			
+普通交會節點數 J			
+不確定節點數 U			
+每公里交會節點 J/L			
+寬鬆定義 JU/L			
+不確定交會節點比例			
+
+清楚區分道路密度使用的道路長度與拓樸交會頻率使用的相容道路長度。
+
+不得因個別案例的道路邊界情況，而靜默修改原有變數。
+5.3 事故負擔比較
+選定案例並封存後，才允許讀取以下 Outcome。
+Outcome	Village A	Village B
+2024年事故數		
+2025年事故數		
+兩年事故總數		
+每年每平方公里事故數		
+位置有效事故數		
+路口事故數		
+非路口事故數		
+路口事故比例		
+未知位置事故數		
+
+受傷總人次可作背景補充，但不新增每件事故嚴重程度研究。
+
+若某個案例的事故數較少，應標示有限觀測數造成的組成不穩定。
+
+不得因實際案例結果與原迴歸方向不同而替換案例。
+5.4 事故時間比較
+沿用完整 T5：
+- 晨間06–09。
+- 日間09–17。
+- 晚尖峰17–19。
+- 晚間19–22。
+- 深夜22–06。
+每組案例呈現：
+- 各時段事故數。
+- 各時段事故比例。
+- 每觀測小時事故數。
+- 時間×位置完整事故數。
+平日及週末僅作簡要補充。
+
+不得新增案例專屬迴歸、假說檢定或事故預測模型。
+5.5 既有模型預測值作為背景
+可以使用已保存的合格模型參數，計算已選案例的 fitted mean。
+
+但必須：
+- 使用原模型及原設計矩陣。
+- 不重新擬合模型。
+- 不修改行政區固定效果。
+- 不重新挑選解釋變數。
+- 不建立新的 out-of-sample prediction claim。
+- 不將單一案例符合模型結果視為模型獲得外部驗證。
+應清楚區分：
+1. 實際觀測事故數。
+2. 原模型條件平均估計。
+3. 實際值與模型條件平均的差異。
+兩者不一致時，也應完整保留。
+
+六、Unit 7.6｜地圖及海報候選圖表
+6.1 每組案例的道路網絡圖
+地圖至少包含：
+- 行政里固定邊界。
+- 普通道路網絡。
+- 主要道路。
+- 保守定義 J 的普通拓樸交會節點。
+- 不確定 U 節點。
+- 必要比例尺。
+- 北向指示。
+- 圖例。
+- 資料來源及道路快照日期。
+J、U 必須使用不同符號。
+
+不得將所有道路交叉幾何直接畫成實際交通路口。
+6.2 每組案例的事故空間分布圖
+呈現：
+- 已通過原 S0 納入規則的事故位置。
+- 路口位置類別事故。
+- 非路口位置類別事故。
+- 未知位置事故的合法標示。
+必須說明「路口事故」是來源資料的位置分類，不代表每件事故都已實際匹配到最近的 OSM 交會節點。
+
+不得自行建立新的事故—交會節點空間匹配分析。
+
+事故點若過度重疊，可使用共同尺度的合法聚合圖層，但須保留原事故件數及分類完整性。
+
+地圖不得揭露不必要的個人識別資料。
+6.3 地圖可比較性
+同一案例組應優先維持：
+- 相同地圖比例尺。
+- 相同道路線寬規格。
+- 相同節點符號尺寸。
+- 相同事故點或聚合符號規格。
+- 相同圖例。
+- 相同或明確可比較的色階。
+- 相同資料來源及期間。
+若行政里形狀、面積或位置造成不同地圖視窗，應明確標示差異。
+
+不得藉不同縮放比例誇大道路密集程度。
+6.4 地理案例整合圖
+建議每組案例製作一張整合式圖表：
+- 上方：兩里道路環境及事故空間分布。
+- 下方：道路結構及事故負擔比較。
+- 補充：完整時間組成或 T5×位置小型矩陣。
+- 圖下注記：案例選擇規則及非因果限制。
+每組最多一張主要整合海報候選圖。
+
+其他完整地圖及資料表保留於 Notebook 與研究附錄。
+6.5 案例結果資格
+每組案例最終標示：
+Status	定義
+Illustrative compatibility	案例結果與全市條件關聯具有描述性相容
+Illustrative counterexample	案例結果呈現不同方向或值得注意的反例
+Mixed evidence	不同事故衡量方式具有不同結果
+Not eligible	缺乏足夠可比較性或地理資料資格
+
+不得將案例結果當成全市研究的統計代表。
+
+七、Unit 7.7｜最終統計推論研究定位
+7.1 本次唯一新增方法家族
+本次僅研究：
+
+Temporal Block / Dependent Multiplier Bootstrap under Fixed Spatial Design
+
+即固定臺北市行政里及都市環境條件，利用共同時間過程中的事故變動研究估計不確定性。
+
+可以比較時間區塊重抽樣與時間相依 multiplier 的理論適用性，但正式實作及驗證最多選擇一個主要方法。
+
+優先考慮 score-based dependent multiplier 或經過理論審查的區塊式 one-step 方法，以避免大規模重新擬合模型。
+
+不得再執行：
+- Spatial HAC 頻寬搜尋。
+- 空間 Bootstrap 方法擴充。
+- SCPC 實證研究。
+- Wild Cluster Bootstrap 新研究。
+- HC0／HC1 作為替代正式推論。
+- 無限制的 covariance specification search。
+若時間方法不合格，停止方法研究。
+7.2 推論目標
+必須區分以下三種研究目標。
+Target A — Observed-period description
+描述2024–2025年實際觀測事故與固定都市環境的條件關聯。
+
+此為目前已具備資格的描述性研究。
+Target B — Conditional temporal-process inference
+固定456個行政里的地理、道路、人口環境及原模型設計矩陣。
+
+將事故數量視為在聲明的時間過程假設下形成的隨機觀測。
+
+對該時間過程平均事故數量所對應的模型參數或 pseudo-true parameter 進行推論。
+Target C — Spatial superpopulation inference
+推論其他行政里、其他城市或永久性空間異質性下的關聯。
+
+本次不處理 Target C。
+
+時間重抽樣不能自動將 Target B 擴展至 Target C。
+7.3 不能解決的問題
+即使時間推論取得資格，也不得聲稱已處理：
+- 未觀測永久性空間異質性。
+- 道路測量誤差。
+- 登記人口與實際流動人口差異。
+- 交通暴露缺失。
+- 道路建設內生性。
+- 因果辨識。
+- 其他城市的可外推性。
+- 超出研究時間制度的未來事故過程。
+若無法明確定義可辯護的 Target B，應於理論資格閘門停止，不執行正式 Bootstrap。
+
+八、Unit 7.7｜優先研究模型及主要比較
+本次只選取已保存的三個核心 PPML 模型。
+Model	Outcome
+C7B-Y1-JF	全部觀測事故總數
+C7L-I-JF	路口事故數
+C7L-O-JF	非路口事故數
+
+實際 Model ID 須與有效 Registry 核對。
+
+三個模型均沿用：
+- 原五項都市環境變數。
+- J/L。
+- 自由面積項。
+- 行政區固定效果。
+- 原456里樣本。
+- 原數值資格契約。
+不得重新估計新的 substantive model。
+8.1 核心比較
+建立獨立於 Chapter 6 的新增推論候選家族。
+ID	比較	虛無假說
+TC01	道路密度與事故總數	RD 展示增量係數為0
+TC02	交會頻率與路口事故數	J/L 展示增量係數為0
+TC03	交會頻率的路口／非路口關聯差異	兩個位置模型的 J/L 展示增量係數相同
+
+TC01
+\[
+H_0:\beta_{N,RD}\Delta RD=0
+\]
+
+其中：
+\[
+\Delta RD=5\text{ km/km}^2
+\]
+
+TC02
+\[
+H_0:\beta_{I,JF}\Delta JF=0
+\]
+
+其中：
+\[
+\Delta JF=1\text{節點/km}
+\]
+
+TC03
+\[
+H_0:
+(\beta_{I,JF}-\beta_{O,JF})\Delta JF=0
+\]
+
+TC03 的主要效果量為：
+\[
+R_{JF}=
+\exp\left[
+(\beta_{I,JF}-\beta_{O,JF})\Delta JF
+\right]
+\]
+
+原點估計約為：
+\[
+R_{JF}
+=\frac{1.042389}{1.009717}
+\approx1.03236
+\]
+
+因此，原模型中交會頻率增加1單位，路口相對非路口的條件平均數量比約提高3.24%。
+
+這仍是待建立推論資格的描述性點估計。
+8.2 推論家族限制
+本次最多三個主要比較。
+
+不得把：
+- 全部六個解釋變數。
+- 五時段完整比較。
+- 十個時間×位置類別。
+- 全部47個 Batch 2 模型。
+都納入正式推論。
+
+五時段聯合推論只保留為未執行研究候選。
+
+本研究是在接觸既有點估計後選定核心研究問題，因此不得稱為原始事前預註冊假說。
+
+應稱為事先凍結的最終探索性推論資格研究。
+
+九、Unit 7.7｜統計方法及理論適用性審查
+在正式實作前，先閱讀 Unit 6.5B 的已保存統計文獻及方法資格報告。
+
+重點核對：
+- Dependent Wild Bootstrap。
+- Block Bootstrap for dependent time series。
+- Fixed-design inference。
+- Smooth-function approximation。
+- Nonlinear M-estimation。
+- Score-based multiplier inference。
+- One-step approximation。
+- 非平穩性及確定性季節結構下的時間推論。
+優先核對 Unit 6.5B 已取得的 Shao 等相關方法文獻。
+
+若需要補充文獻，允許新增統計方法來源，但不得新增交通實證資料。
+
+每項理論必須說明：
+項目	審查要求
+推論目標	是否對應固定地理條件下的時間過程
+估計量	是否適用原 PPML estimating equations
+時間相依	允許何種序列相依
+跨里相依	如何保留全市共同衝擊
+季節性	是否需要平穩性或去除確定性季節成分
+樣本尺度	731日是否具有足夠有效資訊
+One-step	何種條件下可近似完整重擬
+聯合比較	是否能保留路口與非路口估計量的共同變動
+非平穩性	哪些時間制度改變將使方法不再適用
+
+不得將只閱讀摘要的文獻宣稱為已驗證完整定理。
+
+不得捏造文獻、頁碼或方法適用條件。
+
+若方法理論僅適用平穩線性時間序列，不得無條件移植至本研究的非線性、固定空間設計模型。
+
+建立：
+chapter7_temporal_inference_literature_registry.csv
+
+chapter7_temporal_inference_target_contract.json
+
+chapter7_temporal_method_eligibility.csv
+
+
+只有具有明確理論適用路徑的方法，才可進入人工方法及有限樣本驗證。
+
+十、Unit 7.7｜每日資料與 Score 重建
+10.1 日×里資料
+使用 Unit 6.5B 及 Chapter 7 Batch 2 已驗證的每日 sufficient statistics。
+
+預期：
+\[
+731\times456=333,336
+\]
+
+個日×里位置。
+
+此為資料位置數量，不是獨立樣本數。
+
+每日資料至少包含：
+\[
+Y_{it}^{N}
+\]
+
+\[
+Y_{it}^{I}
+\]
+
+\[
+Y_{it}^{O}
+\]
+
+\[
+Y_{it}^{U}
+\]
+
+分別為全部事故、路口事故、非路口事故及未知位置事故數。
+
+必須驗證：
+\[
+Y_{it}^{N}
+=
+Y_{it}^{I}+Y_{it}^{O}+Y_{it}^{U}
+\]
+
+以及：
+\[
+Y_i^k=\sum_{t=1}^{731}Y_{it}^{k}
+\]
+
+其中：
+\[
+k\in\{N,I,O,U\}
+\]
+
+每日資料加總須精確回復原有效模型的 Outcome。
+
+不得將未知位置15件事故刪除後，仍宣稱事故總數模型的分母為44,212件。
+10.2 固定模型設計
+讀取各核心模型原已保存的：
+- 設計矩陣。
+- 參數。
+- Outcome。
+- Fitted mean。
+- Score。
+- Hessian。
+- 變數尺度及轉換方式。
+- 行政區固定效果映射。
+設第 \(k\) 個模型：
+\[
+\mu_{ik}(\theta_k)
+=
+\exp(x_i'\theta_k)
+\]
+
+此處 \(x_i\) 已包含原截距、核心解釋變數、自由面積項及行政區固定效果。
+
+原 PPML Score：
+\[
+S_k(\theta_k)
+=
+\sum_i x_i
+\left[
+Y_i^k-\mu_{ik}(\theta_k)
+\right]
+\]
+
+負 Hessian：
+\[
+H_k(\theta_k)
+=
+\sum_i
+\mu_{ik}(\theta_k)x_ix_i'
+\]
+
+所有公式須與 Repository 的實際權重、標準化及參數契約核對。
+
+不得因重新表示 Score 而重複除以456或731。
+10.3 時間 Score 分解
+研究如何將固定兩年觀測期的原 Score 分解成可用於時間推論的日層級統計量。
+
+在等日曆時間分配的代數表示下：
+\[
+s_{kt}
+=
+\sum_i x_i
+\left[
+Y_{it}^{k}
+-\frac{\hat{\mu}_{ik}}{T}
+\right]
+\]
+
+其中：
+\[
+T=731
+\]
+
+則：
+\[
+\sum_t s_{kt}
+=
+S_k(\hat{\theta}_k)
+\]
+
+必須以實際資料精確核對上述加總關係。
+
+但上述分解僅是代數表示，不代表每日期望事故數必然相同。
+
+星期、月份、年度及長期時間變化仍須另外處理。
+10.4 不得將永久空間殘差當成時間隨機衝擊
+特別檢查原模型的逐里殘差：
+\[
+e_{ik}
+=
+Y_i^k-\hat{\mu}_{ik}
+\]
+
+其不必逐里為零。
+
+本次目標為固定都市環境下的時間過程推論，不能藉由時間重抽樣讓永久性空間模型錯配任意成為隨機變動。
+
+必須明確區分：
+- 時間事故生成變動。
+- 確定性日曆平均結構。
+- 兩年觀測期條件平均。
+- 永久性空間異質性。
+- 模型規格錯配。
+若採用 score centering、calendar residualization 或其他 nuisance adjustment，必須推導其如何保留正確的推論目標。
+
+不得僅因調整後估計標準誤變小，就採用該方法。
+
+十一、時間相依與季節性診斷
+11.1 必要診斷
+至少分析：
+- 全市每日事故總數。
+- 全市每日路口事故數。
+- 全市每日非路口事故數。
+- 星期幾平均事故量。
+- 月份及年度差異。
+- 日層級事故數 ACF。
+- 原模型日層級 Score。
+- TC01、TC02、TC03 的線性化影響量。
+- 各核心比較的跨時間相依。
+- 路口及非路口共同時間衝擊。
+- 潛在時間趨勢及結構改變。
+不得只依全市每日事故數 ACF 決定三項推論的全部相依結構。
+11.2 日曆時間調整
+候選方案應優先考慮有限且可解釋的確定性日曆設計，例如：
+- 星期虛擬變數。
+- 年度虛擬變數。
+- 預先固定的低維年度季節 Fourier terms。
+必要時考慮有限的趨勢項。
+
+應在正式模擬前凍結是否調整、調整方式及參數維度。
+
+不得使用大量事後挑選的時間虛擬變數，將所有低頻時間變動消除。
+
+不能僅憑殘差 ACF 較小，就宣稱時間平穩性已成立。
+
+若日曆調整會改變推論目標，必須明確重新說明，而不是將其當成沒有影響的資料前處理。
+
+日曆調整僅屬時間推論 nuisance procedure，不得另立新的都市事故實證 Finding。
+11.3 候選 Block length
+優先考慮：
+Block length	約當不重疊區塊數
+7日	104
+14日	52
+28日	26
+
+上述僅為粗略資訊尺度，不是實際有效獨立樣本數。
+
+根據理論、日曆週期、Score 相依及可用時間資訊，事前選定一個主要區塊長度或 multiplier bandwidth。
+
+7、14、28日可用於資格與敏感度診斷，但不得依正式 p-value 選擇長度。
+
+本次 Monte Carlo 預算只支持一個主要方法的完整資格驗證。
+
+未經相應驗證的其他長度，不得視為替代正式推論方法。
+
+十二、共同時間重抽樣與 One-step 方法
+12.1 共同時間結構
+每次重抽樣或 multiplier perturbation，必須讓：
+- 全部456個行政里。
+- 全部三個核心模型。
+- 路口與非路口事故。
+- 全部共同日期統計量。
+使用完全相同的時間區塊或 multiplier 序列。
+
+不得：
+- 為每個行政里獨立抽取日期。
+- 為每個 Outcome 獨立抽取日期。
+- 對路口與非路口模型各自獨立執行 Bootstrap 後，再直接合併標準誤。
+- 對事故逐筆 iid 重抽。
+- 對行政里 iid 重抽。
+TC03 的核心要求，是保存路口與非路口估計量之間的共同變動。
+12.2 One-step approximation
+若採用 Score-based multiplier 方法，則可考慮：
+\[
+\Delta\theta_k^{*(b)}
+=
+H_k^{-1}
+\sum_{t=1}^{T}
+\xi_t^{(b)}\tilde{s}_{kt}
+\]
+
+其中：
+- \(\xi_t^{(b)}\) 為第 \(b\) 次抽樣的合法時間相依 multiplier。
+- \(\tilde{s}_{kt}\) 為依事前凍結規格完成時間中心化或日曆調整的 Score contribution。
+- \(H_k\) 為原模型負 Hessian。
+此式是待驗證的線性化方法，不是已證明適用於本研究的正式推論程序。
+
+實作時：
+- 使用合法線性方程求解。
+- 不直接使用未授權 pseudoinverse。
+- 保留原 Hessian 資格。
+- 明確處理 Score normalization。
+- 檢查 multiplier 的均值、變異及時間 covariance。
+- 使用固定 Random seed。
+- 保留三個模型的共同抽樣序列。
+若使用具有相依結構的 Gaussian multiplier，應說明線性化抽樣分布與相應 Gaussian variance approximation 的關係。
+
+不得將單純的線性 Gaussian perturbation 宣稱為已完成完整非線性模型 Bootstrap，或宣稱自動具有更高階的有限樣本修正效果。
+12.3 核心比較的 Bootstrap perturbation
+TC01：
+\[
+\Delta\psi_1^{*(b)}
+=
+\Delta RD\cdot
+\Delta\beta_{N,RD}^{*(b)}
+\]
+
+TC02：
+\[
+\Delta\psi_2^{*(b)}
+=
+\Delta JF\cdot
+\Delta\beta_{I,JF}^{*(b)}
+\]
+
+TC03：
+\[
+\Delta\psi_3^{*(b)}
+=
+\Delta JF
+\left(
+\Delta\beta_{I,JF}^{*(b)}
+-
+\Delta\beta_{O,JF}^{*(b)}
+\right)
+\]
+
+對 TC03 不得忽略兩個模型 perturbation 的 covariance。
+
+必須保存共同 draws 及三個核心比較的共同抽樣分布。
+12.4 方法名稱及解釋
+若最終方法採用 Score multiplier，應明確稱為：
+
+Temporal dependent-multiplier one-step inference
+
+若使用共同日期區塊重新抽樣，才依實際演算法稱為：
+
+Temporal block bootstrap
+
+不得將不同演算法統稱為已完成完整重擬的 Bootstrap。
+
+十三、Unit 7.7｜模擬契約及運算預算
+13.1 本次總預算
+本次採用有界的修訂後建議方案。
+運算項目	授權上限
+新增主要實證模型	0
+原294模型重新擬合	0
+新增地理敏感度實證模型	0
+小型人工方法驗證擬合	8
+Monte Carlo 人工模型擬合	2,000
+正式 Bootstrap 共同 draws	499
+真實 Bootstrap 樣本完整重新擬合	0
+正式候選時間推論方法家族	1
+正式主要比較	3
+
+不得使用先前未使用的 Monte Carlo 或模型修復預算擴充本次研究。
+
+若方法必須重新擬合真實 Bootstrap 樣本才能建立足夠資格，且人工對照不足以支持 one-step 方法，應將該方法標記為 Deferred 或 Blocked。
+
+不得自行新增真實 Bootstrap refit。
+13.2 擬合預算計算
+每個人工樣本的：
+- 全事故模型。
+- 路口事故模型。
+- 非路口事故模型。
+若各自使用 optimizer，應計為三次模型擬合。
+
+不得將三個模型包裝為一個 Bootstrap replicate，便只計一次 optimizer。
+
+任何失敗、重試、人工完整重擬及必要的 pseudo-true parameter 數值求解，都應依實際呼叫計入對應預算。
+13.3 建議 Monte Carlo 配置
+優先考慮四種必要時間 DGP，每種150次人工樣本。
+\[
+4\times150\times3=1800
+\]
+
+共1,800次主要人工模型擬合。
+
+其餘最多200次，可於凍結契約時分配至：
+- 人工 one-step 與完整重擬對照。
+- 必要的 pseudo-true target 計算。
+- 有限的 Alternative 或 partial-null DGP。
+- 已事先規劃的必要方法診斷。
+不得在檢視正式資格驗證結果後，將剩餘預算用於反覆重跑不合格情境。
+
+如果無法在2,000次擬合預算內，同時建立合理的 DGP、必要方法驗證及有效樣本精度，應縮減研究目標或據實標記推論資格不足。
+
+不得宣稱150次模擬可以提供非常精確的有限樣本保證。
+13.4 Bootstrap 內層抽樣預算
+Monte Carlo 中的 multiplier draws 與真實資料正式 draws 必須分開計算。
+
+每個人工樣本最多499次共同 multiplier draws。
+
+所有三項比較共享同一批 draws。
+
+建議總內層抽樣上限為350,000次共同 draws，並於正式模擬前凍結實際預算。
+
+不得啟動無上限 nested bootstrap。
+
+若內層需要完整 optimizer，仍必須計入2,000次擬合預算。
+
+正式真實資料共同 draws 最多499次，且只允許在方法取得資格後執行。
+13.5 凍結方法契約
+在首次正式 Monte Carlo 前，建立：
+chapter7_temporal_inference_frozen_protocol.json
+
+chapter7_temporal_inference_contrast_registry.csv
+
+chapter7_temporal_simulation_design_registry.csv
+
+chapter7_temporal_inference_budget.csv
+
+chapter7_temporal_inference_method_priority.json
+
+
+凍結：
+- 推論目標。
+- 主要三個模型。
+- 三項比較。
+- 時間方法。
+- Block length 或 multiplier bandwidth。
+- 日曆調整方式。
+- DGP。
+- Null 與 Alternative。
+- 模擬次數。
+- Random seeds。
+- One-step 驗證門檻。
+- Type I Error 門檻。
+- Coverage 門檻。
+- Failure handling。
+- 停止條件。
+- 多重比較方法。
+保存 SHA256。
+
+不得依正式模擬結果或真實 p-value 更改上述規格。
+
+十四、人工時間 DGP 與有限樣本驗證
+14.1 人工資料研究目的
+本次模擬必須直接驗證時間推論方法。
+
+不得重用 Unit 6.5B 的純空間 Monte Carlo 結果，便宣稱時間 Bootstrap 已通過資格。
+
+人工資料應模擬：
+- 456里固定空間設計。
+- 731日固定日曆期間。
+- 每日整數事故數。
+- 路口與非路口事故分類。
+- 未知位置事故。
+- 跨里共同時間衝擊。
+- 同日不同事故類別的共同變動。
+- 星期及季節性。
+- 時間序列相依。
+- 有限時間樣本。
+14.2 必要 DGP 情境
+至少考慮以下四種情境。
+Scenario	主要特徵	驗證目的
+DGP-T0	確定性日曆結構下相對簡單的時間生成過程	基準方法表現
+DGP-T1	星期、季節性及異質變異	日曆調整適用性
+DGP-T2	短中期序列相依及跨里共同衝擊	共同時間重抽樣能力
+DGP-T3	較強時間相依、區域共同衝擊及有限制度變動	方法在較不利情境下的限制
+
+各情境的實際參數須在首次正式 Monte Carlo 前凍結。
+
+可參考實際事故時間分布及 Score 診斷選擇具有研究意義的人工情境，但不得將實際診斷當成已知真實 DGP。
+
+對每個情境，必須明確聲明：
+- 是否位於所選方法的理論適用範圍。
+- 是否為合理必要情境。
+- 是否僅為超出方法適用範圍的壓力測試。
+必要情境與額外壓力測試必須事前分類，不能在看到失敗結果後，才將不利情境改為不重要的壓力測試。
+14.3 完整事故及位置分類的生成一致性
+人工資料必須維持：
+\[
+Y_{it}^{N}
+=
+Y_{it}^{I}+Y_{it}^{O}+Y_{it}^{U}
+\]
+
+不得獨立模擬三個原本存在加總關係的事故 Outcome。
+
+應先生成路口、非路口及未知位置事故，再加總成全部事故，或使用其他具有合法共同生成結構的方法。
+
+必須保留：
+- Count Outcome 為非負整數。
+- 合法零事故數。
+- 類別加總一致。
+- 合理的事故量尺度。
+- 共同時間衝擊。
+- 固定都市環境設計。
+不得透過 clipping 修正不合法人工事故數。
+14.4 明確的真實參數
+人工 DGP 必須具有可確認的真實目標。
+
+例如，可在共同 log-linear 平均結構下設定：
+\[
+E[Y_i^{I}\mid X_i]
+=
+c_I\exp(x_i'\theta)
+\]
+
+\[
+E[Y_i^{O}\mid X_i]
+=
+c_O\exp(x_i'\theta)
+\]
+
+\[
+E[Y_i^{U}\mid X_i]
+=
+c_U\exp(x_i'\theta)
+\]
+
+則：
+\[
+E[Y_i^{N}\mid X_i]
+=
+(c_I+c_O+c_U)\exp(x_i'\theta)
+\]
+
+可以建立三個 PPML 模型具有已知真實係數的 Null DGP。
+
+允許使用不同的日曆時間分配及共同隨機衝擊，只要完整觀測期間的條件平均目標維持正確。
+
+如果使用乘法式 latent stochastic shocks，必須考慮其期望值正規化，避免非線性轉換使原指定條件平均發生改變。
+
+如果 Alternative DGP 使用不同的路口及非路口係數，則事故總量的條件平均可能不再具有完全相同的 log-linear 形式。
+
+此時不得直接把人工生成的 latent coefficient 當作全部事故模型的真實參數。
+
+應由已知人工條件平均，求出對應的 pseudo-true parameter，並保存合法目標值。
+
+必要數值求解計入預算。
+14.5 Null 與 Alternative
+主要驗證須涵蓋三個核心比較的 Null rejection behavior。
+
+優先使用已知 Null DGP 研究 Type I Error。
+
+若預算允許，可事先加入有限 Alternative 或 partial-null 情境，以檢查：
+- 非零條件關聯下的 CI Coverage。
+- 其他比較為非零時，真正 Null 比較的表現。
+- 檢定能力。
+- Holm family-level behavior。
+Alternative 若因預算而不足，只可宣稱完成已驗證範圍的有限樣本校準，不得宣稱已完整建立所有參數配置下的檢定可靠性。
+
+十五、人工 One-step 精度及數值驗證
+15.1 小型人工方法驗證
+最多8次人工擬合。
+
+應覆蓋：
+- 原 PPML Score 與 Hessian。
+- 日 Score 加總契約。
+- 日期中心化。
+- 共用 multiplier 序列。
+- 模型間 covariance。
+- 三項 contrast。
+- CMR 指數轉換。
+- 結果序列化及重現性。
+可使用無擬合的解析測試補充。
+15.2 One-step 與完整重擬對照
+正式 Monte Carlo 前，預先安排人工資料上的非線性重擬對照預算。
+
+對照必須符合實際推論方法。
+
+如果方法為普通時間區塊 Bootstrap，應比較：
+- 使用相同人工日期抽樣所形成的完整合法模型重擬。
+- 相應 one-step approximation。
+如果方法為 dependent score multiplier，應確認其對應的完整非線性 estimating equation perturbation 是否具有合法定義。
+
+不得將不相容的普通區塊抽樣重擬，宣稱為 score multiplier 的精確對照。
+
+若 multiplier 形成的數值擾動無法對應合法非負事故資料，不能任意截斷負值後當成完整 PPML Bootstrap。
+
+可在有理論支持時，求解相應的非線性擾動 estimating equation，但須明確區分其與一般 Count 資料重擬的差別。
+
+無法建立適當精度驗證時，方法應保留為 Diagnostic only 或 Blocked。
+15.3 建議精度審查
+至少報告：
+- One-step 與參照求解的參數差異。
+- 三項核心比較的 perturbation 差異。
+- 差異相對於人工參照分布標準差的比例。
+- 平均及最大近似誤差。
+- 是否在較稀疏的非路口 Outcome 中失效。
+- 原估計 Hessian 及參照 Hessian 差異。
+- 近似失敗次數。
+建議於正式模擬前制定操作性門檻，例如：
+- 比較量的近似誤差 RMSE 不超過參照擾動 SD 的10%。
+- 近似誤差平均絕對偏差不超過參照擾動 SD 的5%。
+- 不得出現未處理的數值失敗或明顯極端偏差。
+以上為建議操作性門檻，應依實際方法及人工驗證設計評估後凍結。
+
+不得在看到正式結果後放寬。
+
+十六、Monte Carlo 評估與資格閘門
+16.1 必須呈現的評估指標
+各必要 DGP × 主要比較至少報告：
+- 有效模擬次數。
+- Type I Error。
+- 95% Confidence Interval Coverage。
+- Monte Carlo Standard Error。
+- Wilson uncertainty interval。
+- Empirical SD。
+- Mean estimated SE 或相應分布尺度。
+- Relative SE bias。
+- Average CI width。
+- One-step accuracy。
+- Numerical failure rate。
+- 推論拒絕原因。
+若方法的檢定與信賴區間互為反演，Type I Error 與 Coverage 在 Null 下可能為互補指標，不得將其描述為兩套完全獨立的支持證據。
+16.2 建議有限樣本資格門檻
+沿用 Unit 6.5B 的主要操作性標準：
+指標	資格門檻
+Nominal Type I Error	5%
+實際 Type I Error	不高於7.5%
+Type I Error Wilson 上界	不高於10%
+Nominal CI Coverage	95%
+實際 CI Coverage	不低於92.5%
+Coverage Wilson 下界	不低於90%
+有效模擬比例	至少99%
+
+所有重要必要情境應分別接受檢查。
+
+不得以跨情境平均表現掩蓋特定合理情境中的嚴重失效。
+
+每個情境150次模擬仍具有明顯 Monte Carlo uncertainty。
+
+若不確定區間無法提供足夠資格支持，應判定證據不足，而不是將模擬結果視為精確真值。
+16.3 模擬失敗處理
+任何人工模型或推論抽樣失敗均須保留。
+
+不得只使用成功模擬作為唯一評估基礎。
+
+至少呈現：
+- 原計畫模擬分母。
+- 成功模擬分母。
+- 成功樣本條件下的表現。
+- 將失敗納入的保守失效界線。
+不得未經授權重新生成替代人工樣本。
+16.4 正式推論四層資格
+Gate	內容
+G1	理論與推論目標相容
+G2	人工數值及方法驗證
+G3	有限樣本 Type I Error、Coverage 及近似精度
+G4	實際731日研究資料的相依及日曆條件相容
+
+只有四層皆通過，才能取得有限的時間過程推論資格。
+
+正式資格狀態：
+- QUALIFIED_UNDER_STATED_TEMPORAL_ASSUMPTIONS
+- DIAGNOSTIC_ONLY
+- BLOCKED
+- DEFERRED
+即使有限樣本模擬通過，也不能將其解釋為已證明真實事故生成過程完全符合人工 DGP。
+
+十七、正式 Bootstrap 應用
+本階段只有在前述資格閘門通過後才允許執行。
+17.1 真實資料共同 draws
+最多執行499次。
+
+同一抽樣序列應共同用於三個核心模型。
+
+保持：
+- 固定都市環境設計矩陣。
+- 固定行政里地理結構。
+- 原模型估計結果。
+- 原事故分類分母。
+- 事前凍結的時間方法。
+- 原展示增量。
+不得為每項比較選擇不同的有利抽樣規格。
+17.2 信賴區間及 p-value
+必須在正式 Monte Carlo 之前凍結信賴區間與檢定建構方式，並在人工及真實資料中使用一致的方法。
+
+若採用對稱 centered bootstrap contrast，可考慮：
+\[
+\psi_j=\text{原核心對比}
+\]
+
+\[
+\Delta\psi_j^{*(b)}
+=
+\text{以原估計量為中心的合法擾動}
+\]
+
+雙尾 Bootstrap p-value 可依適用方法計算為：
+\[
+\hat p_j=
+\frac{
+1+\sum_{b=1}^{B}
+1\left\{
+|\Delta\psi_j^{*(b)}|
+\geq|\hat\psi_j|
+\right\}
+}{
+B+1
+}
+\]
+
+但須先確認該 centered null approximation 具備適當理論資格，並以完全相同的程序通過有限樣本驗證。
+
+不能將原參數 Bootstrap 分布未中心化就直接當成零假說分布。
+
+若使用 studentization、basic interval 或其他推論程序，同樣需要事前明確定義及驗證。
+
+以499次 draws 而言，p-value 的最小報告解析度為：
+\[
+\frac{1}{500}=0.002
+\]
+
+不得報告 p-value 等於0。
+
+不得使用不必要的小數精度掩蓋 Bootstrap Monte Carlo error。
+17.3 效果量及區間轉換
+TC01、TC02 在 log CMR 尺度建立合法推論後，可以使用：
+\[
+CMR=\exp(\psi)
+\]
+
+及相應的區間端點轉換。
+
+TC03 使用：
+\[
+R=\exp(\psi_3)
+\]
+
+其虛無假說對應：
+\[
+R=1
+\]
+
+必須區分：
+- 原 log-scale contrast。
+- CMR。
+- CMR percentage difference。
+- Ratio of CMRs。
+本次不自動延伸至全部 AME 或其他模型衍生效果量的正式信賴區間。
+17.4 不合格比較
+未取得資格者：
+- 保留原描述性點估計。
+- 正式 SE 維持 NA。
+- 正式 CI 維持 NA。
+- 正式 p-value 維持 NA。
+- 明確記錄受阻原因。
+不得以一般 HC1、原 Spatial HAC 或其他未合格方法補填正式結果。
+
+如果只有 TC01 合格，便只允許 TC01 取得正式推論資格。
+
+不得為了讓三項比較都有結果，而降低其餘比較的資格要求。
+
+十八、多重比較及原 Chapter 6 保護
+18.1 原假說家族
+Chapter 6 的原11項主要比較保持不變。
+
+原11項正式推論維持 NA。
+
+不得因新時間方法取得資格，就回溯將 Chapter 6 原空間推論資格改為通過。
+18.2 本次推論家族
+本次 TC01–TC03 為固定三項的獨立探索性比較家族。
+
+使用：
+\[
+\alpha=0.05
+\]
+
+及 Holm correction。
+
+三項比較須對應同一個清楚定義的時間推論目標。
+
+若部分比較受阻：
+- 家族大小仍保留3。
+- 未取得資格的正式 raw p 與 adjusted p 保持 NA。
+- 可以使用內部 placeholder 1 維持保守校正計算。
+- 必須明確標示 placeholder 不是真實 p-value。
+若不同結果無法形成相容的推論目標，不能任意合併 p-value，應據實限制或停止正式家族推論。
+
+Pointwise 95% CI 不得宣稱為 simultaneous confidence intervals。
+
+本次推論即使合格，也只能稱為具有明確方法條件的探索性統計推論。
+
+十九、有限穩健性與研究證據整合
+本次 Unit 7.7 除時間推論外，應完成核心研究證據的有限穩健性審查。
+
+優先重用已完成的研究，不新增實證模型。
+19.1 必須整合的證據
+Evidence	原研究來源
+道路密度與事故總數	Chapter 6、Unit 7.2
+道路密度與受傷總人次	Chapter 6、Unit 7.2
+道路密度與事故空間集中	Chapter 6、Unit 7.2
+路口及非路口事故關聯	Unit 7.3
+五時段事故負擔	Unit 7.4
+時間×位置聯合研究	Unit 7.5
+J/JU 測量敏感度	Unit 7.2–7.5
+年度穩健性	Chapter 6、Unit 7.2–7.5
+LODO	Chapter 6、Unit 7.2–7.3
+Count–Composition Bridge	Unit 7.3–7.5
+共同支持區域	Unit 7.1、7.4–7.5
+地理案例	Unit 7.6
+空間推論反證	Unit 6.5B
+時間推論資格	Unit 7.7
+
+19.2 跨類別差異的穩健性
+除了個別係數方向，應利用已保存的相容模型計算下列衍生比較：
+\[
+R_{tj}
+=
+\frac{CMR_{tI,j}}{CMR_{tO,j}}
+\]
+
+針對 RD、MR、J/L，分別比較：
+- Pooled J。
+- Pooled JU。
+- 2024 J。
+- 2025 J。
+目的是確認「路口相對非路口的關聯較大」這項描述性結論，是否本身具有一致性。
+
+不能只因路口與非路口的個別係數都為正，就宣稱兩者相對差異也穩健。
+
+不需要重新擬合任何模型。
+
+若既有 LODO 模型的排除行政區、樣本及模型契約完全相容，也應建立配對式 LODO contrast。
+
+不得將不同排除樣本的最大值及最小值任意相減，冒充係數差異的穩健性範圍。
+
+所有上述比較仍屬描述性敏感度，除非另行通過本次正式時間推論資格。
+19.3 地理案例與全市結果的整合
+必須回答：
+- 案例是否呈現道路量與道路結構的概念差異？
+- 案例是否與全市研究結果相容？
+- 是否存在有研究價值的反例？
+- 案例在不同事故尺度下是否得到不同解讀？
+- 案例是否適合最終海報？
+不得因個別案例與全市結果一致而提升全市統計推論資格。
+
+也不得因個別案例不一致便推翻全市條件關聯。
+
+二十、最終統計推論停止決策
+本次必須建立明確的最終決策矩陣。
+結果	資格	後續處理
+Green	三項核心比較皆通過時間推論資格	在明確時間過程假設下保留正式推論
+Yellow	僅部分比較通過，或推論適用範圍高度有限	保留合格比較，其餘維持 NA
+Orange	數值診斷可用，但理論、有限樣本或真實設計資格不足	接受描述性研究定位
+Red	資料、數值實作或前序成果保護存在重大問題	停止受影響研究，等待人工審查
+
+上述顏色為本次方法資格分類，不等於研究品質總評。
+
+即使取得 Green，仍不得宣稱：
+- 已解決全部空間推論問題。
+- 原 Chapter 6 的11項比較已全部取得資格。
+- 已建立因果辨識。
+- 已估計交通暴露風險。
+如果最終為 Orange，不得：
+- 新增 Unit 7.7A、7.7B 或其他補救單元。
+- 再擴充 Monte Carlo。
+- 重新搜尋 Spatial HAC。
+- 改用 HC1 取得顯著性。
+- 重新調整時間 Block length 追求通過。
+- 選擇性刪除不利 DGP。
+- 新增其他研究主題。
+依學生正式決策，本次為最後一次有界統計推論方法搜尋。
+
+若無法取得正式推論資格，應完成描述性研究的交接，而非無限制延長研究。
+
+二十一、Unit 7.6–7.7 研究圖表
+本次圖表應以最終海報及完整研究報告的實際需求為準。
+21.1 Unit 7.6
+Figure	內容
+F01	案例選擇規則與候選資料支持度
+F02	Pair A 道路環境比較
+F03	Pair A 事故位置分布
+F04	Pair A 時間及事故負擔比較
+F05	Pair B 道路環境比較
+F06	Pair B 事故位置分布
+F07	Pair B 時間及事故負擔比較
+F08	案例與全市研究證據的相容性
+
+若只有一組案例合格，其他案例圖表標示 Not Applicable。
+21.2 Unit 7.7
+Figure	內容
+F09	全市每日事故時間序列
+F10	原時間 Score 及 calendar adjustment
+F11	三項主要比較的時間 Influence 診斷
+F12	共同時間區塊／multiplier 方法示意
+F13	人工時間 DGP 示意
+F14	Monte Carlo Type I Error
+F15	Monte Carlo Coverage
+F16	One-step 與完整人工參照求解比較
+F17	方法資格矩陣
+F18	三項主要比較最終資格
+F19	路口／非路口相對關聯的敏感度
+F20	全研究核心證據與限制總覽
+
+圖表可以合併。
+
+不要求強制產出20張圖。
+
+若正式推論未合格，F18 只呈現原點估計及資格狀態，不得繪製假的 Confidence Interval。
+
+Synthetic 圖表及 Observed Data 圖表必須清楚區分。
+
+二十二、正式 Notebook 與資料交付
+22.1 建議 Notebook
+finding/taipei_road_network_geographic_case_studies.ipynb
+
+finding/taipei_final_temporal_inference_qualification.ipynb
+
+
+若有必要新增資料準備 Notebook：
+data/code/prepare_chapter7_case_temporal_inference_datasets.ipynb
+
+
+對應 Assets：
+finding/assets/taipei_road_network_geographic_case_studies/
+
+finding/assets/taipei_final_temporal_inference_qualification/
+
+
+補充資料層：
+data/processed/chapter7_case_temporal_inference/
+
+
+實際命名可依 Repository 慣例調整，但不得覆寫既有 Notebook 或正式資料。
+22.2 Notebook 內容
+遵循教師正式 Template。
+
+至少包含：
+1. Background。
+2. Research Questions。
+3. Packages。
+4. Original Data。
+5. Processed Data。
+6. First 10 Rows。
+7. Variable Summary。
+8. The actual analysis starts below。
+9. Research Design。
+10. Case Selection／Inference Target。
+11. Main Results。
+12. Method Qualification。
+13. Robustness and Counterevidence。
+14. Research Interpretation。
+15. Research Limitations。
+16. Conclusion and Handoff。
+圖表及 Markdown 使用繁體中文，重要統計術語保留英文。
+
+延續 Microsoft JhengHei 字型及既有研究視覺規格。
+22.3 Mode A／Mode B
+保持：
+- Mode A：讀取已保存成果。
+- Mode B：完整研究重現。
+所有新 Notebook 必須完成 Mode A 乾淨 Kernel 執行。
+
+不得因 Notebook 驗證重新執行 Monte Carlo 或正式 Bootstrap。
+
+Full Mode B 若未實際驗證，必須明確標示。
+
+完整跨機器可重現性留待 Chapter 9。
+
+二十三、主要研究交付檔案
+23.1 Unit 7.6
+chapter7_case_selection_protocol.json
+
+chapter7_case_candidate_registry.csv
+
+chapter7_case_pair_ranking.csv
+
+chapter7_case_selection_frozen.json
+
+chapter7_case_selection_exclusion_registry.csv
+
+chapter7_case_environment_comparison.csv
+
+chapter7_case_accident_burden.csv
+
+chapter7_case_temporal_comparison.csv
+
+chapter7_case_joint_spatiotemporal_counts.csv
+
+chapter7_case_existing_model_comparison.csv
+
+chapter7_case_map_source_registry.csv
+
+chapter7_case_evidence_qualification.csv
+
+chapter7_case_poster_candidate_registry.csv
+
+chapter7_geographic_case_studies_completion.md
+
+
+23.2 Unit 7.7
+chapter7_temporal_inference_target_contract.json
+
+chapter7_temporal_inference_literature_registry.csv
+
+chapter7_temporal_method_eligibility.csv
+
+chapter7_daily_outcome_reconciliation.csv
+
+chapter7_daily_score_reconciliation.csv
+
+chapter7_temporal_score_diagnostics.csv
+
+chapter7_calendar_adjustment_registry.json
+
+chapter7_temporal_inference_frozen_protocol.json
+
+chapter7_temporal_simulation_design_registry.csv
+
+chapter7_temporal_simulation_fit_ledger.csv
+
+chapter7_temporal_simulation_failure_registry.csv
+
+chapter7_temporal_one_step_validation.csv
+
+chapter7_temporal_monte_carlo_type1.csv
+
+chapter7_temporal_monte_carlo_coverage.csv
+
+chapter7_temporal_monte_carlo_se_performance.csv
+
+chapter7_temporal_inference_qualification_registry.csv
+
+chapter7_temporal_bootstrap_draw_registry.json
+
+chapter7_temporal_primary_contrast_results.csv
+
+chapter7_temporal_holm_adjustment_audit.csv
+
+chapter7_temporal_inference_budget_audit.json
+
+chapter7_final_temporal_inference_completion.md
+
+
+若未進入正式 Bootstrap 階段，相關 Registry 必須標示未執行及原因，不得生成假的正式 draws。
+23.3 整合輸出
+chapter7_final_core_evidence_matrix.csv
+
+chapter7_cross_location_contrast_sensitivity.csv
+
+chapter7_final_counterevidence_registry.csv
+
+chapter7_poster_candidate_consolidation.csv
+
+chapter7_unit78_readiness.json
+
+chapter8_research_synthesis_handoff.json
+
+chapter7_batch3_student_decision_handoff.json
+
+chapter7_batch3_checkpoint.json
+
+chapter7_batch3_independent_verification.json
+
+delivery_manifest.json
+
+
+正式報告：
+report/chapter7_batch3_completion_report.md
+
+report/chapter7_batch3_three_minute_research_summary.md
+
+
+
+二十四、最終海報研究證據交接
+本次不製作最終海報，但應更新海報候選成果。
+
+根據學生已確認的方向，整合為以下四個候選區塊。
+區塊	研究重點	暫定成果版面比例
+P-A	道路密度與普遍事故負擔	35%
+P-B	相對、絕對及觀測時間尺度	25%
+P-C	道路功能、交會結構及反證	25%
+P-D	實際行政里案例	15%
+
+以上比例為研究交接建議，並非正式海報排版授權。
+
+每個區塊應附：
+- 核心研究問題。
+- 實際研究數值。
+- 主要圖表。
+- 來源模型及資料。
+- 穩健性證據。
+- 反證。
+- 正式推論資格。
+- 必要限制。
+- 適合海報使用的一至兩句研究解讀。
+若時間推論未取得資格，應提出如何以描述性研究方式誠實呈現結果。
+
+例如使用：
+- 條件平均差異。
+- 描述性方向一致。
+- 規格敏感度。
+- 不同年度結果。
+- LODO range。
+- 觀測事故件數。
+不得將上述敏感度範圍偽裝成 Confidence Interval。
+
+不得在海報候選中使用未合格顯著性星號或因果表述。
+
+二十五、獨立驗證要求
+建立獨立驗證程序，不得僅讓生產程式自行確認輸出。
+25.1 地理案例獨立核對
+至少確認：
+- 案例選擇資料不包含 Outcome。
+- 原始凍結規則及 SHA 完整。
+- 案例符合指定 caliper。
+- 候選排序及 tie-breaking 正確。
+- 沒有 Outcome 導向的案例替換。
+- 每組最多兩里。
+- 全部最多四里。
+- 原地理來源完整。
+- 原道路變數及事故分母正確。
+- 案例圖表與資料表一致。
+- 未新增事故—道路節點匹配模型。
+25.2 統計方法獨立核對
+至少確認：
+- 日×里事故總數及分類加總。
+- 三個原模型的有效參數。
+- 原 Score 重建。
+- 日 Score 加總。
+- 原 Hessian。
+- 線性方程求解。
+- Calendar adjustment。
+- Multiplier 或區塊序列共用。
+- 三個 contrast 的解析式。
+- 路口與非路口共同 covariance。
+- One-step 精度。
+- 人工 DGP 真實目標。
+- 模擬失敗分母。
+- Type I Error。
+- Coverage。
+- Monte Carlo uncertainty。
+- 正式 Bootstrap 預算。
+- p-value 計算。
+- Holm 家族大小。
+- 未合格結果的 NA 保護。
+不得為了驗證而重新執行未授權 optimizer。
+
+大量逐格資料檢查必須與獨立方法驗證分開計數，不得將其解釋為同等數量的統計理論證據。
+
+二十六、研究成果保護及禁止事項
+本次不得：
+1. 修改原始事故資料。
+2. 覆寫既有正式處理資料。
+3. 覆寫原294個有效模型。
+4. 重新擬合既有真實實證模型。
+5. 新增主要實證研究規格。
+6. 新增碰撞方式分析。
+7. 新增分群分析。
+8. 執行預測模型。
+9. 新增道路或交通實證資料來源。
+10. 重建原道路拓樸定義。
+11. 新增道路事故空間匹配研究。
+12. 依事故 Outcome 選擇地理案例。
+13. 重新執行 Unit 6.5B Monte Carlo。
+14. 搜尋新的空間推論方法。
+15. 超出時間推論預算。
+16. 對真實 Bootstrap 樣本完整重擬合。
+17. 修改原11項主要比較及 Holm 家族。
+18. 核准新 Finding。
+19. 修改正式研究題目。
+20. 提前執行 Unit 7.8。
+21. 提前執行 Chapter 8或9。
+22. 自動安裝、更新或移除套件。
+23. 修改既有 Python 環境、ACL 或系統安全設定。
+24. 執行 Git stage、commit、push、merge、reset 或其他 Git 寫入。
+允許唯讀檢查 Git 狀態及歷史。
+
+若方法需要新增套件或改變研究環境，應標示受阻並提出最小需求。
+
+不得自行修改環境使研究繼續。
+
+二十七、研究進度及 PROJECT 更新
+本次正式核准的進度：
+Unit	權重	累計驗收進度
+Chapter 0–6	75%	75%
+7.1–7.3	8%	83%
+7.4–7.5	4%	87%
+7.6	1%	88%
+7.7	1.5%	89.5%
+7.8	0.5%	90%
+Chapter 8	5%	95%
+Chapter 9	5%	100%
+
+本次開始時，記錄學生正式驗收 Unit 7.4–7.5，並將正式研究完成度更新至87%。
+
+建立：
+chapter7_batch2_student_acceptance.json
+
+chapter7_batch3_student_authorization.json
+
+
+更新 PROJECT.md 的必要現行狀態。
+
+保留全部歷史研究紀錄。
+
+本次完成後：
+- 正式研究完成度仍為87%。
+- 88%及89.5%為待學生驗收後的進度。
+- 不得自動更新至89.5%。
+- 不得因時間推論未取得資格而撤銷先前已驗收成果。
+若 Unit 7.7 在合法範圍內完成資格審查但最終為 Orange，仍可提議研究工作有條件驗收。
+
+研究方法未取得正式推論資格，不等於該方法研究單元沒有完成。
+
+二十八、執行順序與 Checkpoint
+依序執行以下階段。
+Phase	工作內容
+P00	Repository 及前序成果核對
+P01	學生驗收紀錄及87%進度更新
+P02	案例選擇資料隔離
+P03	凍結案例規則及選擇行政里
+P04	案例地理資料建置
+P05	案例事故負擔及時間比較
+P06	地理案例圖表及海報候選
+P07	Unit 7.6 交付
+P08	Unit 7.7 推論目標及文獻資格
+P09	每日資料與 Score 重建
+P10	時間相依及日曆結構診斷
+P11	凍結時間方法及模擬契約
+P12	人工方法及 One-step 驗證
+P13	有限 Monte Carlo
+P14	正式推論資格審查
+P15	合格比較的正式時間 Bootstrap
+P16	Holm 校正及推論限制
+P17	既有穩健性與反證整合
+P18	Unit 7.7 交付
+P19	海報候選及研究證據交接
+P20	獨立驗證、Notebook、Manifest
+P21	Final Student Decision Handoff
+STOP	等待人工審查
+
+各階段須保存 Checkpoint。
+
+如執行受到 Codex 額度限制或中斷影響，須從最近合法 Checkpoint 接續。
+
+不得：
+- 無條件重新執行已完成模型。
+- 重複計入模擬。
+- 因檔案寫入中斷而重新呼叫已完成 optimizer。
+- 遺失原 Random seed 及抽樣紀錄。
+部分推論階段受阻時，仍可完成不受其影響的地理案例及研究整合工作。
+
+二十九、最終驗收矩陣
+至少核對以下50項標準。
+ID	驗收標準
+01	正確接續 Batch 2 P20
+02	正確記錄學生驗收
+03	正式進度更新至87%
+04	原294個有效模型完整保護
+05	原11項主要比較完整保護
+06	案例選擇規則在 Outcome 前凍結
+07	案例候選資料隔離合法
+08	案例排序及 tie-breaking 正確
+09	案例符合道路環境比較資格
+10	最多兩組、四個行政里
+11	無 Outcome 導向案例替換
+12	原地理資料及道路定義保持
+13	案例事故數及分母正確
+14	案例時間分類正確
+15	地圖比例及符號具有可比較性
+16	不將案例解釋為因果匹配
+17	地理案例反證完整保留
+18	時間推論目標明確
+19	時間方法文獻適用性完成審查
+20	只選擇一個主要推論方法家族
+21	三個核心模型正確重用
+22	三項核心比較明確凍結
+23	每日事故數完整核對
+24	路口與非路口加總正確
+25	日 Score 與原模型 Score 相容
+26	Hessian 及 normalization 正確
+27	Calendar adjustment 理論及實作合法
+28	共同時間相依結構正確保留
+29	跨模型 covariance 正確處理
+30	One-step 方法資格明確
+31	人工方法驗證合法
+32	人工時間 DGP 具有明確真實目標
+33	模擬契約事前凍結
+34	Monte Carlo 擬合不超過2,000
+35	Bootstrap 內層抽樣預算合法
+36	模擬失敗紀錄完整
+37	Type I Error 計算正確
+38	Coverage 與 MC uncertainty 正確
+39	四層推論資格閘門完整
+40	正式 Bootstrap 僅於取得資格後執行
+41	正式共同 draws 不超過499
+42	TC03 共同估計不確定性處理正確
+43	Holm 家族固定3
+44	未取得資格比較維持 NA
+45	不依顯著性選擇方法
+46	核心研究反證完整整合
+47	海報候選及7.8交接完成
+48	Notebook 乾淨執行
+49	獨立驗證、Manifest 及預算合法
+50	未提前進入後續單元，Git 零寫入
+
+驗收標籤：
+- Pass。
+- Qualified pass。
+- Fail。
+- Blocked。
+- Not Applicable。
+若推論方法不合格，不能因此將未實際執行的正式 Bootstrap 標記為 Pass。
+
+應清楚區分「正確遵循停止規則」及「方法本身取得資格」。
+
+三十、最終 Completion Report 格式
+請以繁體中文提供以下完整報告。
+A. Executive Summary
+以300–500字說明：
+- 實際完成的案例數量。
+- 案例的道路環境差異。
+- 地理案例是否與全市研究結果相容。
+- 時間推論方法是否取得資格。
+- 原研究結果是否需要修訂。
+- 最重要的研究限制。
+- 是否建議結束全部統計方法研究。
+B. Geographic Case Selection
+提供：
+- 事前凍結規則。
+- 合格案例候選數量。
+- 最終選擇行政里。
+- 比較變數差異。
+- 控制條件差異。
+- 未納入案例原因。
+- Outcome-blind selection 驗證。
+C. Geographic Case Results
+提供：
+- 實際行政里名稱及行政區。
+- 道路網絡比較。
+- 道路密度。
+- 主要道路比例。
+- 道路交會頻率。
+- 實際事故數。
+- 路口及非路口分布。
+- T5 時間分布。
+- 案例地圖。
+- 與全市研究證據的相容性及反證。
+D. Temporal Inference Target and Method
+說明：
+- 固定空間設計。
+- 時間過程推論目標。
+- 文獻及理論依據。
+- 日 Score 重建。
+- Calendar adjustment。
+- 時間相依程度。
+- 選定區塊長度或 bandwidth。
+- 共同抽樣結構。
+- One-step 方法及限制。
+E. Monte Carlo Results
+提供：
+DGP	Contrast	Type I Error	Coverage	MCSE	Wilson interval	Qualification
+
+另外提供：
+- 實際人工模型擬合次數。
+- One-step 對照結果。
+- 方法失敗原因。
+- 有限樣本驗證精度。
+- 未完成或未獲資格的情境。
+F. Final Formal Inference Results
+ID	Comparison	Point estimate	SE	95% CI	Raw p	Holm p	Qualification
+TC01	RD → 事故總數						
+TC02	J/L → 路口事故數						
+TC03	J/L 路口／非路口差異						
+
+每項合格結果須附推論目標與適用假設。
+
+未取得資格者正式統計量維持 NA。
+G. Robustness and Counterevidence
+整合：
+- 原道路拓樸測量反證。
+- 年度結果。
+- LODO。
+- 路口／非路口相對關聯差異。
+- 實際地理案例反證。
+- 空間推論限制。
+- 時間推論限制。
+H. Research Interpretation
+回答：
+1. 地理案例是否增加道路環境研究的解釋深度？
+2. 道路密度是否仍應為核心研究變數？
+3. J/L 與主要道路比例應保留何種地位？
+4. 是否可以建立可靠的有限時間過程推論？
+5. 哪些研究結果可以用於最終海報？
+6. 哪些結論仍須以描述性方式呈現？
+7. 是否建議正式結束方法研究？
+I. Poster Candidates and Research Handoff
+整合四個海報成果區塊。
+
+提出：
+- 建議最終圖表。
+- 建議核心論述。
+- 必要限制。
+- 尚待 Unit 7.8 確認的事項。
+- Chapter 8 的研究整合準備。
+不得核准正式 Finding。
+J. Verification
+完整報告：
+- 地理案例數量。
+- 人工方法驗證擬合次數。
+- Monte Carlo optimizer 次數。
+- 人工 One-step 參照求解次數。
+- 正式共同 draws。
+- 真實模型 refit 次數。
+- 失敗及修復。
+- 獨立驗證項目。
+- 前序成果保護。
+- Notebook 執行狀態。
+- Full Mode B 狀態。
+- Manifest SHA256。
+- Git 寫入次數。
+K. Final Student Decisions
+列出需要學生確認的研究決策，包括：
+- 是否驗收 Unit 7.6。
+- 是否驗收 Unit 7.7。
+- 是否接受最終推論資格及研究定位。
+- 是否將研究進度更新至89.5%。
+- 是否進入 Unit 7.8。
+- 是否採用四區塊海報候選。
+L. STOP
+完成 Unit 7.6–7.7 後立即停止。
+
+不得自動進入：
+- Unit 7.8。
+- Chapter 8。
+- Chapter 9。
+- 任何新增統計方法研究。
+- 任何新增主要實證研究。
+
+請直接開始執行 P00，依序完成所有已取得資格及授權的工作。
+
+本次任務的成功標準，是將現有道路網絡結構與交通事故負擔研究轉化為清楚、可驗證的地理案例，並完成最後一次有限時間推論資格審查。
+
+如果時間 Bootstrap 無法取得可靠資格，應據實保留 NA，接受描述性研究定位。
+
+不得為取得統計顯著性而擴大研究範圍。
+
+完成交付後停止，等待學生正式審查。
+Prompt 結束

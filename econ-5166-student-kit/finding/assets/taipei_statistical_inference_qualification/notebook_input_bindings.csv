@@ -1,0 +1,4 @@
+dataset,path,sha256,use_columns
+pooled,data/processed/association/taipei_association_pooled.csv,83c15c513857c95adf22619cf6eb69738755b473bd1b32e4446324d112aeea17,"['village_id', 'district_name', 'population_density', 'elderly_ratio', 'children_ratio', 'osm_road_density', 'osm_major_road_ratio', 'observed_accident_count', 'injuries_observed_sum', 'intersection_ratio', 'rear_end_ratio', 'pedestrian_collision_ratio', 'fixed_village_area_km2']"
+daily_village,data/processed/unit65b_inference/taipei_daily_village_sufficient_statistics.csv,c975716c6c291993e614d4e4c8023b5520d726d3d33431fa7d639fa44e0e9ee0,
+daily_city,data/processed/unit65b_inference/taipei_daily_city_sufficient_statistics.csv,7b98c0907c4d457c45e6866ccfdd9057b07aad799be7a4fa51365cb9018bd6e6,

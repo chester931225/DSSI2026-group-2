@@ -1,0 +1,7 @@
+topic,status,requirement
+fixed_design,Conditional path; requires G2/G3/G4,"Daily vector contains every village, arbitrary same-day spatial covariance retained"
+nonlinear_PPML,Conditional path; requires G2/G3/G4,Fixed19-dimensional smooth implicit root; positive-y rank and legal H; nonlinear remainder validated on artificial equations
+calendar,Conditional path; requires G2/G3/G4,Fixed10-column weekday/year/Fourier mean span; residual weak-dependence and variance stability not proven by ACF
+joint_contrast,Conditional path; requires G2/G3/G4,"Joint57-vector and single multiplier stream, TC03 includes I/O covariance"
+bandwidth,Conditional path; requires G2/G3/G4,Bartlett14 fixed before simulation;7/28 diagnostic only
+731days,Conditional path; requires G2/G3/G4,"About52 nonoverlapping14-day spans is information description, not52 independent units"

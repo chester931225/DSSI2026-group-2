@@ -1,0 +1,52 @@
+{
+  "priority": [
+    [
+      "Spatial_HAC",
+      "B",
+      1,
+      "Main finite-sample candidate",
+      "General nonlinear moment sandwich theory under weak dependence; actual fixed irregular design embedding and mean remain assumptions",
+      "All7 models, all11 restrictions, seven kernels/corrections; same synthetic fit reused",
+      "Proceed to numerical and spatial MC"
+    ],
+    [
+      "Temporal_DWB_or_blocks",
+      "C",
+      2,
+      "Priority feasibility, Deferred for formal use",
+      "Stationary smooth mean theory plus derived joint ratio scores; weekday/calendar regime and time DGP not validated",
+      "731daily vectors verified; L7/14/28 diagnostics; no temporal simulation or bootstrap draws authorized for execution by frozen selection",
+      "Deferred: separate temporal DGP including calendar, common shocks, finite blocks required"
+    ],
+    [
+      "Spatial_gaussian_score_multiplier",
+      "B",
+      3,
+      "Deferred, algebraic comparison",
+      "With fixed bread and Gaussian multipliers covariance K, R delta is exactly Gaussian with variance R H^-1 S K S H^-1 R; its chi2 calibration equals the chosen HAC Gaussian approximation",
+      "No independent variance correction; no nonlinear fixed-design bootstrap validity established",
+      "Deferred; do not spend draws replicating an unqualified HAC approximation"
+    ],
+    [
+      "Wild_cluster_bootstrap",
+      "B",
+      4,
+      "Deferred",
+      "Lowdim RVR works numerically; independent-cluster premise and finite12 nonlinear joint calibration not established",
+      "Cluster chi2 diagnostic included in MC, not represented as tested wild bootstrap",
+      "Deferred; no cross-district independence inferred from FE"
+    ],
+    [
+      "SCPC",
+      "B",
+      5,
+      "Deferred",
+      "Reviewed framework linear/scalar, no validated extension to all nonlinear and joint4 restrictions",
+      "No invented critical values or transfer from linear theorem",
+      "Deferred"
+    ]
+  ],
+  "no_method_selection_by_real_p": true,
+  "primary_HAC": "Wendland1000",
+  "temporal_formal": "Deferred"
+}

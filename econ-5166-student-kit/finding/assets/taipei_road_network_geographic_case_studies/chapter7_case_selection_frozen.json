@@ -1,0 +1,55 @@
+{
+  "UTC": "2026-12-03T12:02:31.839743+00:00",
+  "protocol_SHA": "4ea297f4bfe9349b9c2a57d5439a02c653d624e4b55475f21de87217e78e2873",
+  "X_only_SHA": "0f3d29a55d894cbe223d966ed9eb6be54c3576924158812f43b8eabc2047833b",
+  "candidate_SHA": "7aca9fb26c512826cf246ba01eb2b9521364a9e0d3bca5790856d5504e28a193",
+  "ranking_SHA": "aca6d92eb06aa66c7ecd3fd7f822dd90dc7dfea29fe3b80833abcc9f065dd127",
+  "selected": [
+    {
+      "pair": "A",
+      "i": 388,
+      "j": 401,
+      "village1": "6301100026",
+      "village2": "6301100039",
+      "district": "士林區",
+      "RD_sd_difference": 0.0957163302549996,
+      "control_max": 0.3331271392001433,
+      "control_RMS": 0.16739904381645856,
+      "target_sd_difference": 0.7698758584619937,
+      "strict": true,
+      "fallback": true,
+      "target_support": true,
+      "rank_distance": 0.15773068568016352,
+      "exclusion_reason": "eligible_strict",
+      "rank": 1
+    },
+    {
+      "pair": "B",
+      "i": 407,
+      "j": 412,
+      "village1": "6301100045",
+      "village2": "6301100050",
+      "district": "士林區",
+      "RD_sd_difference": 0.11767859823356286,
+      "control_max": 0.17880780450763734,
+      "control_RMS": 0.10543690392564672,
+      "target_sd_difference": 1.1161808377542641,
+      "strict": true,
+      "fallback": true,
+      "target_support": true,
+      "rank_distance": 0.10757397147184086,
+      "exclusion_reason": "eligible_strict",
+      "rank": 1
+    }
+  ],
+  "strict_candidates": {
+    "A": 74,
+    "B": 63
+  },
+  "fallback_candidates": {
+    "A": 329,
+    "B": 259
+  },
+  "outcomes_not_read_by_selection": true,
+  "all_distinct": true
+}

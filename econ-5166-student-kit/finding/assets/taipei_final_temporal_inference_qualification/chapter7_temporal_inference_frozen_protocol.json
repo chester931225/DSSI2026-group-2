@@ -1,0 +1,164 @@
+{
+  "method": "Temporal dependent-multiplier one-step inference",
+  "kernel": "Bartlett covariance max(1-|h|/14,0), stationary length14 Gaussian MA from presample innovations",
+  "bandwidth": 14,
+  "calendar": {
+    "columns": [
+      "Intercept",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri",
+      "Sat",
+      "Sun",
+      "year2025",
+      "annual_sin",
+      "annual_cos"
+    ],
+    "dimension": 10,
+    "rank": 10,
+    "trend": false,
+    "fit": "QR projection of daily aggregate scores only; not substantive optimizer",
+    "preserves_original_theta": true,
+    "does_not_establish_stationarity": true,
+    "calendar_matrix_SHA_source": "03827f96fa73ed1d1328a2fc8cb639de7357d72a065fa0c8e5b3dec184154786",
+    "residual_sum_max": 1.5188561519607902e-10
+  },
+  "specifications": [
+    "C7B-Y1-JF",
+    "C7L-I-JF",
+    "C7L-O-JF"
+  ],
+  "contrasts": [
+    {
+      "contrast_id": "TC01",
+      "model": "C7B-Y1-JF",
+      "variable": "osm_road_density",
+      "increment": 5,
+      "null": "theta_N_RD=0"
+    },
+    {
+      "contrast_id": "TC02",
+      "model": "C7L-I-JF",
+      "variable": "junction_frequency",
+      "increment": 1,
+      "null": "theta_I_JF=0"
+    },
+    {
+      "contrast_id": "TC03",
+      "model": "I jointly O",
+      "variable": "junction_frequency",
+      "increment": 1,
+      "null": "theta_I_JF-theta_O_JF=0"
+    }
+  ],
+  "target": "Fixed-design finite-calendar temporal-process pseudo-true PPML projection; conditional on permanent place means",
+  "main_DGPs": [
+    {
+      "scenario": "DGP-T0",
+      "phi": 0.0,
+      "sigma": 0.0,
+      "regional_phi": 0.0,
+      "regional_sigma": 0.0,
+      "calendar_amplitude": 0.12,
+      "regime_variance": false,
+      "role": "Required baseline, within conditional centered-error path"
+    },
+    {
+      "scenario": "DGP-T1",
+      "phi": 0.0,
+      "sigma": 0.2,
+      "regional_phi": 0.0,
+      "regional_sigma": 0.12,
+      "calendar_amplitude": 0.22,
+      "regime_variance": false,
+      "role": "Required calendar/heteroskedastic independent shocks, extension beyond literal stationary theorem"
+    },
+    {
+      "scenario": "DGP-T2",
+      "phi": 0.45,
+      "sigma": 0.22,
+      "regional_phi": 0.25,
+      "regional_sigma": 0.12,
+      "calendar_amplitude": 0.22,
+      "regime_variance": false,
+      "role": "Required short-medium dependence/common shocks"
+    },
+    {
+      "scenario": "DGP-T3",
+      "phi": 0.85,
+      "sigma": 0.35,
+      "regional_phi": 0.6,
+      "regional_sigma": 0.2,
+      "calendar_amplitude": 0.22,
+      "regime_variance": true,
+      "role": "Required adverse but plausible unknown dependence/regime sensitivity; outside literal stationary theorem, not optional discarded stress"
+    }
+  ],
+  "MC_replicates_per_DGP": 150,
+  "inner_draws_per_replicate": 499,
+  "inner_common_cap": 350000,
+  "formal_draws": 499,
+  "formal_seed": 779999,
+  "method_seed": 779991,
+  "method_fits": 6,
+  "MC_fit_plan": 1920,
+  "one_step_reference": "First10 replicates of every required DGP; first common Gaussian multiplier, nonlinear score-perturbed equation solved separately forN/I/O. Never clipped into count data;120 counted optimizer calls.",
+  "accuracy_gate": {
+    "RMSE_over_reference_SD_max": 0.1,
+    "mean_abs_error_over_reference_SD_max": 0.05,
+    "numerical_failure_max": 0
+  },
+  "inference": "Symmetric centered absolute perturbation critical quantile(.95,linear). CI psi+-q. p=(1+sum(abs(delta)>=abs(psi)))/500. Gaussian linear draws reproduce a variance approximation; not higher-order corrected full nonlinear bootstrap.",
+  "qualification": {
+    "type1_max": 0.075,
+    "type1_Wilson_upper_max": 0.1,
+    "coverage_min": 0.925,
+    "coverage_Wilson_lower_min": 0.9,
+    "valid_fraction_min": 0.99
+  },
+  "Holm_family": 3,
+  "alpha": 0.05,
+  "failure": "No replacement or retries; every attempted optimizer charged before call, per-replicate payload saved before next call; failed samples count in conservative evaluation",
+  "alternatives": "Not included: finite budget focuses joint all-null. No claimed uniform partial-null/power qualification.",
+  "G1": "Conditional smooth-root derivation under explicitly stated calendar residual weak-dependence and stable variance; original stationary theorem alone insufficient",
+  "G4": "Need defensible compatible mean/calendar and residual time regime. ACF/MC cannot certify unknown process. Strong dependence or regime uncertainty retained; if unresolved, formal results NA.",
+  "stop": "Any required G2/G3/G4 deficiency prevents affected formal draws. No method/bandwidth revision, no more search",
+  "budget": [
+    {
+      "kind": "small_method",
+      "cap": 8,
+      "planned": 6
+    },
+    {
+      "kind": "MC_base_optimizer",
+      "cap": 2000,
+      "planned": 1800
+    },
+    {
+      "kind": "MC_perturbed_equation_optimizer",
+      "cap": 200,
+      "planned": 120
+    },
+    {
+      "kind": "MC_total",
+      "cap": 2000,
+      "planned": 1920
+    },
+    {
+      "kind": "MC_joint_inner_draws",
+      "cap": 350000,
+      "planned": 299400
+    },
+    {
+      "kind": "formal_real_common_draws",
+      "cap": 499,
+      "planned": 499
+    },
+    {
+      "kind": "real_refit",
+      "cap": 0,
+      "planned": 0
+    }
+  ]
+}

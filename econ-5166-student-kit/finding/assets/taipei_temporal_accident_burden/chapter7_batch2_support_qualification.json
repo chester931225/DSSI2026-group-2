@@ -1,0 +1,18 @@
+{
+  "full_T5_TL10_gate_pass": true,
+  "retain_full_categories": true,
+  "reduction_not_needed": true,
+  "preregistered_fallback": "Only if full pre-fit gates fail: (T1+T3),T2,(T4+T5), then sixjoint; if bothfail stopjoint; never outcome-selected after fit",
+  "operational_gate": "rankX=q; rankX[y>0]=q; positiveN>=2q; no allzeroFE district; not inference sufficient",
+  "single_class_q": 19,
+  "T5_blocks": 5,
+  "T5_parameters": 95,
+  "WD2_blocks": 2,
+  "WD2_parameters": 38,
+  "TL10_blocks": 10,
+  "TL10_parameters": 190,
+  "independent_villages": 456,
+  "stacked4560_not_independent_sample": true,
+  "frozen_support131_11_preserved": true,
+  "formal_inference": false
+}

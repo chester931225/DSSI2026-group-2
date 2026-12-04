@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "fits": 6,
+  "one_step_error_over_reference_distribution_SD": [
+    0.0016920926498301242,
+    0.013840133113407507,
+    0.014665131952189114
+  ],
+  "finite_count_and_N_IOU": true,
+  "shared_multiplier": true,
+  "perturbed_equation_not_count_bootstrap": true,
+  "numerical_gates_unchanged": true,
+  "serialization_SHA": "94691e275384af23264fd1ad41ac205f5b10c1170243714913f87a8534f0dba4",
+  "normalization": "Pooled H, pooled score; noextra731/456",
+  "initial_accuracy_gate": "Each absolute contrast error <=.10 reference multiplier SD; fuller RMSE and MAE assessed in40MC reference cases",
+  "CMR_transform": "exp(psi), exp(TC03 difference)",
+  "no_real_data_draws": true
+}

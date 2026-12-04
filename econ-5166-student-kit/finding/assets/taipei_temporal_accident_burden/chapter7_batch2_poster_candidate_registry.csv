@@ -1,0 +1,5 @@
+id,question,actual,meaning,limits,models,robustness,figures,future_inference,merge_with_Batch1,Finding_approved
+P05,RD是否普遍伴隨事故負擔？,五時段CMR1.282925–1.351282；TL10皆正,道路量為核心；相對與絕對排序有別,非交通風險／因果；展示增量固定,M74-01;M75-01,JU/2024/2025完整十格,"F03,F07,F10,F17",完整RD時間負擔及有限位置對比,P02,False
+P06,道路功能與時間／位置有何差異？,MR深夜I/O CMR1.112112/1.151529,道路功能保留補充；深夜百分比不等於最大件數,原MR fraction僅7/12刪區同向；非正式異質性檢定,M74-01;M75-01,JU與年度全列,"F04,F11,F13,F14",少量研究導向跨類別對比,P01/P03,False
+P07,JF提供哪些位置資訊與反證？,JF路口1.016544–1.054108；晚間/深夜O為.991162/.987707,重要補充，不能取代RD或單向非路口故事,JU使O皆正；四O年度或測量方向轉；原北投刪區反證保持,M75-01..04;Batch1,全定義／年度矩陣與原LODO,"F12,F16,F17",JF I/O與完整時空聯合限制資格,P04,False
+P08,件數、組成及模型率如何區分？,Batch1JF count-share AME.738713pp vsfraction1.651481pp，上限.796138pp,條件數量比與fraction期望、模型規格不同；局部導數與精確FD分開,131支持里不能外推456；不強迫模型加總,Batch1 I/O/fraction;M74;M75,解析及有限差分、原131支持,"F05,F07,F15",先明定estimand與有限對比，無資格仍可描述,P03,False

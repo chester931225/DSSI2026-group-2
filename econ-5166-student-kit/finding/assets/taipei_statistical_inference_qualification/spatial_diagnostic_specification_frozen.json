@@ -1,0 +1,28 @@
+{
+  "distance_bins_m": [
+    0,
+    250,
+    500,
+    1000,
+    2000,
+    4000,
+    8000,
+    "infinity"
+  ],
+  "pair_rule": "unordered distinct pairs; shared villages mean pairs are not independent samples",
+  "score_metric": "average cross-product divided by global mean squared component",
+  "IF_metric": "same normalized second moment, no iid pair p values",
+  "additional_real_covariance": [
+    {
+      "kernel": "wendland",
+      "bandwidth_m": 4000
+    },
+    {
+      "kernel": "wendland",
+      "bandwidth_m": 8000
+    }
+  ],
+  "rationale": "Original1000m limits can miss intermediate/cross-district dependence; examine two wider scales without selecting by SE/p. Fixed-domain large bandwidth does not certify asymptotic consistency.",
+  "primary_candidate_unchanged": "Wendland1000",
+  "formal_results_viewed": false
+}

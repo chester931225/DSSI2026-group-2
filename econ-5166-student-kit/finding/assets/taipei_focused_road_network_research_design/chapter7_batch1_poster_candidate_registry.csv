@@ -1,0 +1,5 @@
+candidate_id,question,numerical_result,meaning,limitation,source,presentation,future77_need,Finding_approved
+P01,道路總量與交會結構是否相同？,RD–JF r=.471454；JF+freeA maxVIF5.868，滿秩N456,可區分量與結構的有限條件描述,OSM Node非真值、共同道路分母、支持131里,F01–F06；道路核對與設計CSV,概念圖＋散點；避免顯著性星號,若延伸事故推論，逐模型重驗,False
+P02,JF能否補充事故總負擔？,N CMR1.030091；原/新RD1.309382/1.299476；支持IQR約+9.067件,額外關聯保留且小於RD展示增量；兩增量不可等同,條件描述非因果、非暴露風險；JU敏感度,F08–F13；Y1模型與131里標準化,同樣本CMR對照及有限支持標準化,N主模型及新增道路對比需時間資格驗證,False
+P03,較高路口比例對應哪種件數變動？,JF+1：I+4.2389%、O+0.9717%、路口fraction+1.6515pp,兩類皆正的點估計，I相對較大；比例不是總量,模型目標不同，不作正式差異檢定或替代機制,F14–F19；Count–Composition Bridge,件數與比例分面；明確各自分母,I/O/fraction聯合score對比須另驗證,False
+P04,哪些反證改變研究主軸？,O JF LODO−.091953至+.664936件，11/12同向；JU CMR1.048001,非路口關聯受地區與不確定Node定義影響,有限刪區範圍非CI；JU不是上界,F13、F20–F22；全敏感度CSV,主結果與反證並排,優先辨識資料測量與時間變異限制，不能以bootstrap消除,False

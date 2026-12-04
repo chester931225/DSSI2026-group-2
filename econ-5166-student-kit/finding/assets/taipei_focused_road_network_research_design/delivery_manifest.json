@@ -1,0 +1,2959 @@
+{
+  "unit": "Chapter7 Batch1 Units7.1–7.3",
+  "UTC": "2026-12-03T08:40:36.595838+00:00",
+  "files": {
+    "data/code/chapter7_batch1_preparation.py": {
+      "bytes": 19294,
+      "sha256": "8a39d8dfaa4b5e43054fab71a18a01d198007236960682d5738f37e4c4ec18a0"
+    },
+    "data/code/prepare_chapter7_focused_analysis.ipynb": {
+      "bytes": 375819,
+      "sha256": "a465536a8ae7d61927c7687fc004c0d7d41f8423be6e0d198667058d78d59a20"
+    },
+    "data/processed/chapter7_focused_analysis/chapter7_focused_analysis_documentation.ipynb": {
+      "bytes": 186179,
+      "sha256": "45b8c39060fb38b907a8761480af9675f3f639d77d452db28e504360a0bc46b5"
+    },
+    "data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv": {
+      "bytes": 336741,
+      "sha256": "36bc4328b8f74ed6b04bd37cefc10d7dd75bbfb7eea54966b2ed1bc08d07c171"
+    },
+    "data/processed/chapter7_focused_analysis/chapter7_focused_annual.schema.json": {
+      "bytes": 4064,
+      "sha256": "8408800d114553d20abca66327ddfcb5dfeea397b5cba36172eb1539df9999a4"
+    },
+    "data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv": {
+      "bytes": 168877,
+      "sha256": "6332945a97c2e531233f82118343b02ba97d66b13c1c797c03613763f8f5e283"
+    },
+    "data/processed/chapter7_focused_analysis/chapter7_focused_pooled.schema.json": {
+      "bytes": 3971,
+      "sha256": "7dfcae94132ae273841f4df1db4ae0a0aff1db667e6d54a1d56a97b46d4415be"
+    },
+    "data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv": {
+      "bytes": 6474848,
+      "sha256": "444d6daceb3bd0530ad8b10480dcf3cf782151b33525e1a37b679c2e78ac991a"
+    },
+    "data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.schema.json": {
+      "bytes": 2041,
+      "sha256": "8d7ea2105e45b8eb2694e9c898a8f7a2526ca1702cf38114e3ea44e770734e3a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/authorized_request.txt": {
+      "bytes": 46691,
+      "sha256": "a30b1d0717fa30dd1ff38a894e0c95c6a524381b139c9554823911335e151251"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter6_final_student_acceptance.json": {
+      "bytes": 498,
+      "sha256": "e0140c640467e912bda2042a1611ef54460d2d75dbf6c56f408ec6922e74afc7"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_all_robustness_effects.csv": {
+      "bytes": 131838,
+      "sha256": "eb3c775ed0b9497363ba86cfa0e69bed89d88e17002de08af63f16e48047c37e"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_artificial_fit_results.csv": {
+      "bytes": 256,
+      "sha256": "775498e080a5fac8d5d4852a9e19196af5f724b546d06708552e2f3959353c36"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_artificial_method_validation.json": {
+      "bytes": 163,
+      "sha256": "458ad1efeeff7fee5f2025818207ed8b560081a769a9af0707847e1efa04bf69"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_attempt_ledger.json": {
+      "bytes": 51846,
+      "sha256": "e0717bc8de4dfa13a8fc10333277865fd017c7943b522aee3305bbab1f91ef4c"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_checkpoint.json": {
+      "bytes": 630,
+      "sha256": "700122e8c2f96d964770661500e4ff3de5cc0bc0d4845cdf352a144a0aa431cc"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_estimation_complete.json": {
+      "bytes": 147,
+      "sha256": "d0b2511da7a8b123fdf880719bcc25af7cf6414cfb7bce777c6a1b50ae2392ee"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_evidence_matrix.csv": {
+      "bytes": 1034,
+      "sha256": "83c022b6542ea341088972314650af3d91fd4baf63284bf9fc4df8f2aaac620a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_independent_verification.json": {
+      "bytes": 4448,
+      "sha256": "a112604074e27d74ceed9cd3c9edce726c51e3e29bb20b32278f2e585a6a001b"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_poster_candidate_registry.csv": {
+      "bytes": 1496,
+      "sha256": "88b4e7d1d38683a74d16ec3776502e4ff06c8595929733beed33d6eb578e644f"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_student_authorization.json": {
+      "bytes": 864,
+      "sha256": "93ba442d48a6a99ce6bcc307af253522c9212bdad6581b059ff3e8e92c430d3f"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_student_decision_handoff.json": {
+      "bytes": 1839,
+      "sha256": "34a2f086d6d8d113188c04f9d882c02df24c865f0e6b9a4b2db9d1dc40a94b8b"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_batch1_technical_acceptance_45.csv": {
+      "bytes": 11855,
+      "sha256": "2385fae3226a86b5e4e863379e5904b0b9dc0124524d06d6f5d1601329a835ce"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_data_dictionary.csv": {
+      "bytes": 14263,
+      "sha256": "55cc72626fffcb1b12f491a4aa98c77f40fc0335c2b6185e0d742c48d6db81ae"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_data_preparation_validation.json": {
+      "bytes": 3060,
+      "sha256": "5eed8251ec5bd18c02791fd018448538bf9099981218fcc2d819efe3d72fc4d2"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_data_readiness_registry.json": {
+      "bytes": 594,
+      "sha256": "d8ababc067dcb3e172e37f3102a0e9b8247b3a7fc751c181ef9146310d839783"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_design_leverage.csv": {
+      "bytes": 212966,
+      "sha256": "647460efb70f1b60a18871f95be26484b22d835b0103111e421ceefd601218a2"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_design_matrix_diagnostics.csv": {
+      "bytes": 1145,
+      "sha256": "d69f995d3fa4562c42e417c075dabfcc82766d6b4359e2ac1708c66a841765c2"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_environmental_correlations.csv": {
+      "bytes": 1758,
+      "sha256": "fc7a270a37f79522ccfe944f89638d25dd931d9d7e23292d2e748f002ba77a1a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_figure_registry.csv": {
+      "bytes": 6262,
+      "sha256": "a7c2f1df286abf39d1aa72e5f5df7111910522c5a5f8c83b36dd7c1f9d37376a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_final_git_audit.json": {
+      "bytes": 2312,
+      "sha256": "c7b425017d958f46f75542a4af44d3cc8c72bd2b143cad521e1077c777f494d6"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_fit_ledger.csv": {
+      "bytes": 27533,
+      "sha256": "6ec7f2d72677b313dc9c5efaccf046bfd0b2ef9dd14543c00054be874d3e99a9"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_focused_analysis_protocol.json": {
+      "bytes": 3928,
+      "sha256": "5eda83eb6a8ad8a54b77c81437c01ba7978358015833f79a681e1b8815903914"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_focused_research_direction_approved.json": {
+      "bytes": 573,
+      "sha256": "a16c75faec210d11a5d6d4985ffdaf6c823cd8f670478ef89f23892bb5d6bb76"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_formal_inference_qualification.json": {
+      "bytes": 499,
+      "sha256": "2fa0a43436279daf9bfbbf7dc1fb82c0fe49772b6b706f6d9aaf0ad211723e6c"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_future_contrast_registry.csv": {
+      "bytes": 2388,
+      "sha256": "9347b23c4ad3736e13eefe5cb3bf3f8f8998377ebda7012b52dc70e027267b6a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_future_denominator_payload_registry.csv": {
+      "bytes": 38937,
+      "sha256": "f1e403ac9ecef627fbd06155d32f5eeb918f21792895897b1542e7d377057330"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_JF_conditional_residuals.csv": {
+      "bytes": 30851,
+      "sha256": "f02169e0a39467cdf1e618f006a884835acd4ecbea9d63d16aa5f9535fd2f9cd"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_JF_variation_within_RD_bins.csv": {
+      "bytes": 832,
+      "sha256": "150837bcaf786ec68257705b197b2b14c478a5a59281d970f801af62a5b2d886"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_location_count_reconciliation.csv": {
+      "bytes": 32586,
+      "sha256": "e9df3dd3ad68e27c1197140778c13333d054e1333bcc6253b5d706818d514243"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_location_outcome_registry.csv": {
+      "bytes": 592,
+      "sha256": "f9e48a3c3752d4d43d7f094f2e3c79bf98f2127b941e820cd1afa71a3693c790"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_lodo_range_summary.csv": {
+      "bytes": 5723,
+      "sha256": "5fa1bb06d7dcfbd43d4364b91ab18460c979754adf65f5e54d39bfdad9e12782"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_method_validation_scope_clarification.json": {
+      "bytes": 401,
+      "sha256": "abd68714fc840a320aceb16b33596278887e5cffd09da10631d91788022c4c50"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_model_budget.csv": {
+      "bytes": 242,
+      "sha256": "dfece052e1a653012a495e64f80a37c07612b19f101461fb5c019175a834aa65"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_model_budget_audit.json": {
+      "bytes": 634,
+      "sha256": "352ba78e16e67cc107cebabb28073882fd0fc5906aba2bd8efc95a63debab6ac"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_model_failure_registry.csv": {
+      "bytes": 24,
+      "sha256": "e27ea8ccb7272a37fa125cb198ebe99426001b0017448950ffffe9e2657e996d"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_model_result_resolution_registry.csv": {
+      "bytes": 22206,
+      "sha256": "2b01885a223177e91990dd1bb68d3b7163f473a963c64ba4e88dd60417fffd7e"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_model_specification_registry.csv": {
+      "bytes": 14615,
+      "sha256": "e882b1796630f731e79290030e257775aa3ba8cba454f1656e29ec7042627474"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_negative_authorization_tests.json": {
+      "bytes": 3425,
+      "sha256": "a13cfdaa68c9ff6fdfd38e92fb49a0ff92cf70a6c6bc5f9315562d38f968c879"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_outcome_denominator_audit.csv": {
+      "bytes": 540,
+      "sha256": "d39f8691167b2b24155af7fe6aca18b2c05c2f8f0a6692391336a1556a432eee"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_outcome_registry.csv": {
+      "bytes": 723,
+      "sha256": "b212f69fbd197889598e5cb4e0306a66a54023287c19839bd0d1927e39ba9fcd"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_primary_contrast_registry.csv": {
+      "bytes": 2388,
+      "sha256": "9347b23c4ad3736e13eefe5cb3bf3f8f8998377ebda7012b52dc70e027267b6a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_protocol_binding.json": {
+      "bytes": 1780,
+      "sha256": "17a707ed1c116c23341a78216a41a631b5e96e1a4aca8bba0e86d520ad310db5"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_research_questions.json": {
+      "bytes": 504,
+      "sha256": "99c0e9ff9fe148ea9f85eca57b5b43af1a76d5ebc4d206e73254b8c1bdb06087"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_reused_model_registry.csv": {
+      "bytes": 1449,
+      "sha256": "8af15c4b8c98814edf3f313e97dbe6dede3b2194724ebacf4608c67cbaf352bb"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_road_length_reconciliation.csv": {
+      "bytes": 113315,
+      "sha256": "39909c86cbb3c8e78f000c318a71f1a1d426d9d3ef08d9a143b94395b5817822"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_road_network_descriptive_statistics.csv": {
+      "bytes": 2211,
+      "sha256": "2be8b151d47d6ee1e37f7fec70c37da19e4167986b646341d32b1f463079b3dd"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_road_network_variable_registry.csv": {
+      "bytes": 1173,
+      "sha256": "8dbdb878bd1aa6fc55aad4d2e7c632b32ed9677fecd07d8f455d9e838108541a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_robustness_protocol.json": {
+      "bytes": 620,
+      "sha256": "78c50f4f78d3b6c0951364201467fb1abca18f12b5f2b1eb2c87e7f9de37ac32"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_sample_contract.json": {
+      "bytes": 1454,
+      "sha256": "ca98a988d06ee69ad9964ddfb5af62f96f14828934c83f991082d309ae262494"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_saved_review_guard.json": {
+      "bytes": 130,
+      "sha256": "679834978c9479a4cc988619f3c698eeb52b870fb0c614751e22d286f39cf0d5"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_serialization_preflight.json": {
+      "bytes": 101,
+      "sha256": "2c4b7a3ae70bae65e0c0072c11ebd220a9aa57a5ce1d7e92d4d5ea030c323f5e"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_standardization_support_contract.json": {
+      "bytes": 904,
+      "sha256": "1ffb642a524f522c800bf572eea9c1ae2ab3a5136eaa9c0a8b08432aa3650891"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_stop_condition_registry.json": {
+      "bytes": 664,
+      "sha256": "8b66905b484a5ae7be3976cdc09ed96d59e318cc027c636c304276a2123e491c"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_temporal_inference_handoff.json": {
+      "bytes": 41359,
+      "sha256": "67123f31a96d81aa9467695626f7d02395d7b9d4c17b8f8423c1b5e28b6e671e"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_topology_support_diagnostics.csv": {
+      "bytes": 79819,
+      "sha256": "a527ae1f217ebd755070036c0dd1e90f10a31e665879e80872448fbae7b9a552"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_unit74_75_readiness.json": {
+      "bytes": 2853,
+      "sha256": "3c8f408e7fcb5c388253582b12f8962bfb9f5007de369ff70f07c52b4ce706f3"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_VIF_diagnostics.csv": {
+      "bytes": 8928,
+      "sha256": "7b6e62e05cea86846e4af706c14da4ddfd0a62633714f31b3271531223878b72"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_visual_review.json": {
+      "bytes": 625,
+      "sha256": "528212f6858538a42f7891dbe96109f137dfeaf5e6b10eb68213251907707dbf"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_within_between_variation.csv": {
+      "bytes": 755,
+      "sha256": "d06e72efeb1df391251baa0e67ab27cddb6cf92a27902d6bf353f413fc77846d"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/chapter7_X_only_projection_ledger.csv": {
+      "bytes": 496,
+      "sha256": "fc0b2d7823b3700dbbfc689cebb361787a283d92a3eeda21bc719ae699cd9e7d"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P00.json": {
+      "bytes": 484,
+      "sha256": "93a541b5bb140c7859d4b9c6b4ba149d9ea5e4f83a9c761647d8315c35aeadaf"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P01.json": {
+      "bytes": 477,
+      "sha256": "55f84890c43c6745bbaa997f5bf167fcb4ca5981ac6fb97bf947746f7afdf276"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P02.json": {
+      "bytes": 489,
+      "sha256": "b12547002860a591628b7ee82aa83f52774003470d8fc11f33ed705771600e49"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P03.json": {
+      "bytes": 1177,
+      "sha256": "021ae6f9912611122fc7e14c7639a8b8da402a04a40241abd273a00d9b913772"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P04.json": {
+      "bytes": 524,
+      "sha256": "329f4d4ae04a7e086d3da86687def66cf128c345ab960eca0680f763e139507f"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P05.json": {
+      "bytes": 492,
+      "sha256": "6fd1cd25e6d844c22d9043f58db68ff405a7fa0d4b36ab878dafa85efa572eb1"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P06.json": {
+      "bytes": 457,
+      "sha256": "ad43b50f59d1669a7c24e2f8d439eb59a71d22eb2b0261c756cb1758a505210a"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P07.json": {
+      "bytes": 433,
+      "sha256": "34cdae76f5b721706bdb6920f5bf4a51f120e19d89a659962bf6b7044f9704e7"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P08.json": {
+      "bytes": 457,
+      "sha256": "8b80b86f1249e10d3962d11f073b8f64bbe5c1631069fae386f2beed45f3a04b"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P09.json": {
+      "bytes": 451,
+      "sha256": "4357589e77ec7fd57d100b9ebb92083d73fa558420df60265e6fa1a4553b9f0d"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P10.json": {
+      "bytes": 416,
+      "sha256": "52758d708636060df195144f6cb49d3a383acda9b6d152f6a4734fca019a8053"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P11.json": {
+      "bytes": 481,
+      "sha256": "da0c6ff63d5f037c66aeb3f6410b16573f6b9e248876f4638df1e1649ca8ffc3"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P12.json": {
+      "bytes": 431,
+      "sha256": "ed5764b4b86fc006cbf696134d8ebffcd0cbd5f40156f34f0676a1d2e97a1193"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P13.json": {
+      "bytes": 466,
+      "sha256": "b65cdcf9a2a1525169fae7a3767f40dbccc360e5f0d4bc0b881a3cc3cdce8026"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P14.json": {
+      "bytes": 440,
+      "sha256": "1c446927bc4bd4c20700fc01bf39e0a137f426e101073aba2fc033abaf6a14cb"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P15.json": {
+      "bytes": 470,
+      "sha256": "6d1033ad3d7d7a4d8bbb4870245d9f722fdb2a7b29127fd4709821034d7cf264"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P16.json": {
+      "bytes": 482,
+      "sha256": "836c51d6287624f2194350ca6c4fda250cdf5a350ce389f239462c841f36aedc"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/checkpoint_P17.json": {
+      "bytes": 630,
+      "sha256": "700122e8c2f96d964770661500e4ff3de5cc0bc0d4845cdf352a144a0aa431cc"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/F01.png": {
+      "bytes": 95998,
+      "sha256": "30adeab18c09ed8423dc0b0dbef2a61163b7ef63d6c9e952223f8ca5984ea1d3"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/F02.png": {
+      "bytes": 257636,
+      "sha256": "b437457030a6aea38773342564970903da838a0306e9c38d851ee188c35f34a7"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/F03.png": {
+      "bytes": 226763,
+      "sha256": "83ce5b44426c29692c6e32859d462660041a6906a008fb7c8376d19ff872e25f"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/F04.png": {
+      "bytes": 106677,
+      "sha256": "3939870b67b5fc89487e42e7c15db9267d94da51556f682cccf68bbd527e32db"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/F05.png": {
+      "bytes": 132270,
+      "sha256": "70cf93e6ce346f8886765bcc70a611e2f5931312844a49500cfa8d966b03d0bd"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/F06.png": {
+      "bytes": 116592,
+      "sha256": "31474a2a0fc40ec2585bc992ad2b5bb114b0f19c62b7ad7859972c13a52fd8e4"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/F07.png": {
+      "bytes": 63865,
+      "sha256": "97f46cc53fcf0b72939e0120089448453cd0f7f4981898bfd21ba1a5334a6925"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/historical_attempt_accounting_independently_verified.json": {
+      "bytes": 395,
+      "sha256": "870d21723ba21761d4229827b1ef6ea6c1560e6fe2e49aaeee8a686a250e4752"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/notebook_execution.json": {
+      "bytes": 2769,
+      "sha256": "578a90e277187319258e9f88e4eb583a8e33e70656f99a989d9c2a34aea31187"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/predecessor_state_verified.json": {
+      "bytes": 426,
+      "sha256": "c4d6cb2cb405fee913a1472412e031fffd74f4f22311b2c3dbaa582b123b2003"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/PROJECT_before_chapter7_batch1.bin": {
+      "bytes": 428359,
+      "sha256": "c8fdd128faaa58d68f0911a5f693c0586a8d93f9d410045691c0b7b989692c16"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/PROJECT_change_record.json": {
+      "bytes": 6201,
+      "sha256": "cf0a3752ed73281e0e00e68f1366abb118bb69db3362b4cf90aa9f908a2a651d"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/PROJECT_initial_encoding_record.json": {
+      "bytes": 2544,
+      "sha256": "bb221621fb399619b8696e9baa39dc9b5fd6516c02a6bf5143b01547fbace624"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/protected_previous_artifacts.json": {
+      "bytes": 1062026,
+      "sha256": "b371163599da03a5e6596f935ce079ae9c31930c80930c8ecd7081f4dabacf44"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/research_roadmap_revision_4_0_approved.json": {
+      "bytes": 497,
+      "sha256": "e187580fb38b5c445a3cd28dc9b657ccc049b527040d46633f094e80b16bfaee"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/road_length_compatibility_gate.json": {
+      "bytes": 559,
+      "sha256": "a0e7ffb21c3adf60a0b4f67dbb180f075b55868d8ba6872ca16988163680ca81"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/starting_git_state.json": {
+      "bytes": 1263,
+      "sha256": "d06efc0ba2a8704f4554c1ae086ceba484eda5d59cf8e24e66240b1f2511a6e3"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN01.json": {
+      "bytes": 6358,
+      "sha256": "7a1788cefbb86fe5a890ecb5a4cdf69b06f7bb46263c7b84a68f24492bef926b"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN01.npz": {
+      "bytes": 62448,
+      "sha256": "de13e29393f9a27c7d9cbf2947b225d8b1166479c623ee44aa9ea0b5ca4874b4"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN02.json": {
+      "bytes": 6385,
+      "sha256": "5f1122e8af7d7521d6f9715da87b49619c0164f1cc3b3c9c630baad233e1ba47"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN02.npz": {
+      "bytes": 62006,
+      "sha256": "992dd578a483dc816f7dad64307718208b50df9c1efaad76a861f004e58d9d2b"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN03.json": {
+      "bytes": 6233,
+      "sha256": "f42d3b41da78160c576c01d227572be8467dd5cc32052668ab3f8dd5751a1897"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN03.npz": {
+      "bytes": 58630,
+      "sha256": "8f628ce22fc77a4c6a67157fb923c45d75a3390d8b8f74cc685e2225b4f6e75b"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN04.json": {
+      "bytes": 555,
+      "sha256": "e5f2ebe417d416b33584c7f22a07d65997daa02d9ebe8cb22a42d035ace4a90d"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/C7-SYN04.npz": {
+      "bytes": 53778,
+      "sha256": "b87e6ccc340f92e2d46eea4261ceacf10ad9c76fb0b2b9e86558abf33e9ebb12"
+    },
+    "finding/assets/taipei_focused_road_network_research_design/synthetic_models/serialization_preflight.npz": {
+      "bytes": 24816,
+      "sha256": "1749ab080236c6571f6008022adb76b534d3a32c521d62d92fc3b530ae5f102f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_count_composition_bridge.csv": {
+      "bytes": 1067,
+      "sha256": "fdf141b17940c6524cccab0aeb919aea2d18d12778c15ce8273b70e5201ae60f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_annual_comparison.csv": {
+      "bytes": 383,
+      "sha256": "215952c05bc306fabef8079a4d5ef85a48b3928913485f45f0aef5d71c9921b1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_baseline_topology_comparison.csv": {
+      "bytes": 6430,
+      "sha256": "f3b2c3acc2e465e506b5f500b5fde4bd454873d7f86571143052e96ccf553cf3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_count_effect_registry.csv": {
+      "bytes": 6877,
+      "sha256": "696a5863c98021f72c3df62ce44f90debe50d2704d582086c461646185331aff"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_count_model_results.csv": {
+      "bytes": 1695,
+      "sha256": "4dfd1ddc51f90ce9058314f201dafc67c3dcf93b15f5072e7bbc416187645c59"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_fractional_model_reference.csv": {
+      "bytes": 3768,
+      "sha256": "8be21d0fb35bc75ee76e56ce46cb7736cebef502d94bdfaf368377463178aa85"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_lodo_results.csv": {
+      "bytes": 405,
+      "sha256": "7e308a905eca2f6186f5ccdf249fc4e8990ab5341cccd1e8471e6e366bb443a3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_main_comparison_table.csv": {
+      "bytes": 344,
+      "sha256": "c06bb36c8b229a20240cd69ec2a60a841ad0a5619b99a9b7267a4affc808229d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_measurement_sensitivity.csv": {
+      "bytes": 383,
+      "sha256": "215952c05bc306fabef8079a4d5ef85a48b3928913485f45f0aef5d71c9921b1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_model_additivity_diagnostics.csv": {
+      "bytes": 78700,
+      "sha256": "dd5fa87bc56faec1fdd52241adb4de32f3d7a0dca28c80ca4c6e2545614c0ded"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_ratio_estimand_audit.json": {
+      "bytes": 610,
+      "sha256": "060e0c6d872af55eb27ad4a3e4a6b37f8a07cf89cc2ee78ab0ae333e40538718"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_residual_diagnostics.csv": {
+      "bytes": 1794,
+      "sha256": "f4a31a325bc0cb50805832e072e9261cf98f500c82a76da9c4b3ab112af0ba4a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_standardized_predictions.csv": {
+      "bytes": 31783,
+      "sha256": "aa3c148446ba8af1e0fdf18e7fbfe28e76cb527065338512ff36b04482f09ba9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_location_support_standardization.csv": {
+      "bytes": 1057,
+      "sha256": "b4644aebc7c90b2e9501e0eaca6e155fb938bcedb921585aa4edf5567583709d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/chapter7_standardized_count_ratio_bridge.json": {
+      "bytes": 335,
+      "sha256": "e0b7b2ac34d9e6533b9a89786e2f65170386def391bd9020de65577784c6e59e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F14.png": {
+      "bytes": 196617,
+      "sha256": "074e049c0689f3b3c58ce38c31854d11b23670824a608ff6fca5a7994b234d96"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F15.png": {
+      "bytes": 188629,
+      "sha256": "fdc169f49c906e980d694cdf1cbf629e6966b77d74e1abe373fe343ce8f59816"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F16.png": {
+      "bytes": 249361,
+      "sha256": "54cc522ad609d50022c5dfc71c6ecaf683ad04d9d0e24e25882fc4a06033e057"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F17.png": {
+      "bytes": 65031,
+      "sha256": "475508521331df07e7df58365b0371f00d82a8254916c87e1c9b743503a367d6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F18.png": {
+      "bytes": 51766,
+      "sha256": "9b0554053ce9a15804e4c35ed8cbe1e6576c6f36ba87df34f94d1e26c17993a2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F19.png": {
+      "bytes": 88999,
+      "sha256": "fdd344c3290c6d8d78136017d4bd6230a2964d7aa1dc6c60a4d008caba151502"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F20.png": {
+      "bytes": 120743,
+      "sha256": "30f74a1ad17a1550b73a2a49b1cfc88dfdb5e611063c4aed9fb7707d39cca427"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F21.png": {
+      "bytes": 81475,
+      "sha256": "1d9f3effb466339a93e23692eb93872801bbab18f3145bce1123d2e1e76ca910"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/F22.png": {
+      "bytes": 108160,
+      "sha256": "4236bddfa547ed318b95603b0a04629be70cc29c2f4570c99eeb7df31b48736a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO01.json": {
+      "bytes": 2313,
+      "sha256": "559fc736406b64b6f53cc622170b99949dcbd71039283ad449c38d10462cb0b0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO01.npz": {
+      "bytes": 64203,
+      "sha256": "8aa5c1bfeecb0403542ff41e799e24b5721b333935b4d2977e2f2add4987a668"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO01_denominators_and_CMR_transform.npz": {
+      "bytes": 17107,
+      "sha256": "b2e888c05002ddcc6b87072c635c8765694632e2385dc95cfc41bb9f41a3081e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO01_effect_Jacobians.npz": {
+      "bytes": 1248,
+      "sha256": "ad9b2a478096c2886b96bbb8a22df8b32cd8a0743f354eb39ca745d4afd4482e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO01_effects.csv": {
+      "bytes": 1421,
+      "sha256": "f49485816610b0c42b3bb3aae36e5aa657ffd4dd49c25bce41379e49ad71701f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO01_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO01_inputs.npz": {
+      "bytes": 31538,
+      "sha256": "c7beed9507dcc950b6c55ece278ba03503efecd3e289fba07bc64899a2db0772"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO02.json": {
+      "bytes": 2314,
+      "sha256": "6d5aa39b52048e36a5ef0bdf913bf1ed98f89f008b17e2e2edff0dbdc55ccd72"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO02.npz": {
+      "bytes": 63104,
+      "sha256": "f6795a145b7ebc26fbc856331f72eec443835a9f8f2394e98ba0c968d64d73ef"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO02_denominators_and_CMR_transform.npz": {
+      "bytes": 16868,
+      "sha256": "f77d7fa7e942dcee0cb1668da6e85af5d5373588c860235cad66a386dcff94e7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO02_effect_Jacobians.npz": {
+      "bytes": 1241,
+      "sha256": "2a5d05de60f2e2d5f378fa4717b5e8b6632d147f9456aa613243316173c10e98"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO02_effects.csv": {
+      "bytes": 1421,
+      "sha256": "495289db66475fb735afa26f3efee81237b4eac0604b360caa090d7d977f2384"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO02_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO02_inputs.npz": {
+      "bytes": 30981,
+      "sha256": "3a44688c06af311c55670ea0a30d3abf2fcb9192510fa53a8733db56bf787a2a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO03.json": {
+      "bytes": 2313,
+      "sha256": "c35d89baf82b023544962125c58a62d94be385022aebd1d75ba48ea9fa737702"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO03.npz": {
+      "bytes": 61376,
+      "sha256": "3a3794d89a313dab92df81c846f341661c88d0a39fe529ca4696f660b46dc2e6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO03_denominators_and_CMR_transform.npz": {
+      "bytes": 16508,
+      "sha256": "8f65fed5a9d502bb2fd4fd616953f2e75bed5fe052b182696ea3ce59ac9fe4b4"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO03_effect_Jacobians.npz": {
+      "bytes": 1249,
+      "sha256": "4fb8df2548f1d3c06adf0361a574f792f9c8f6eaf7703b4008771d0683eb6d9d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO03_effects.csv": {
+      "bytes": 1422,
+      "sha256": "72f1efc1ffa2b2a41375a82f3a5a8304385dd366f68e8f68c66483fcbf06d976"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO03_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO03_inputs.npz": {
+      "bytes": 30138,
+      "sha256": "b4d7efda695f6127ed483ef9a7d29f5813f3bf757ee372ab979933e33fa65341"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO04.json": {
+      "bytes": 2316,
+      "sha256": "c602d70c29c709afaaeff7a7087d9bf21049b1bd459b30cbf3c7d7e0e6853740"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO04.npz": {
+      "bytes": 62659,
+      "sha256": "be62bbde88d533d688b28c0faa3cacc0e757ede0280903da00a36e008f47104d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO04_denominators_and_CMR_transform.npz": {
+      "bytes": 16828,
+      "sha256": "0b10dd39d27f280969c3354bc5f576c182c417828ba4266fa9a8d9041e20c416"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO04_effect_Jacobians.npz": {
+      "bytes": 1250,
+      "sha256": "16dfed5201acad652e1d36d1c5a3864b3b88bb3ae8d60d2ee52ba9fcd3b3c86f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO04_effects.csv": {
+      "bytes": 1419,
+      "sha256": "e673f8edcc635b6e1224268962807ca8b7d4d87dd1384155a9071e3be135c679"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO04_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO04_inputs.npz": {
+      "bytes": 30718,
+      "sha256": "573bae775f4adb2bdde8d48dd6fdca8288cc8ec7bdbf5ceacdaeec1fec4202cd"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO05.json": {
+      "bytes": 2312,
+      "sha256": "7ac2a9c014fa03996ed3b9e058c5f6963b855fc45b4ad98454fae95e5f5ef180"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO05.npz": {
+      "bytes": 64312,
+      "sha256": "cb711db67030e1c1c78772683c92394278b2d5d1dd3bf86b51c62c0b7301777e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO05_denominators_and_CMR_transform.npz": {
+      "bytes": 17146,
+      "sha256": "4abb022b13931bbe7bf696a848a4b225bf1065004722e2c2d9c08b6819828944"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO05_effect_Jacobians.npz": {
+      "bytes": 1246,
+      "sha256": "73945db36e543f20bef8c49b6ffe77e2240c946a65bcdbf43fa5c58fe4098ca6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO05_effects.csv": {
+      "bytes": 1420,
+      "sha256": "e3e30072b6d7b8f8f0c693a50a61fddf9aaa23511b5bae732577a4b05616de91"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO05_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO05_inputs.npz": {
+      "bytes": 31535,
+      "sha256": "c576a22c23df2e38939e1a307d7bc33ecc2eaf1b1afca61627c95a0c85b22003"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO06.json": {
+      "bytes": 2315,
+      "sha256": "fecf83fe3b693f5701d0236eff87e134856281344da646409cada57a909b3b25"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO06.npz": {
+      "bytes": 65177,
+      "sha256": "11db4839af206b06b7aa5cb1d6c710a4bd227b753810b1aee940106c024c38ed"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO06_denominators_and_CMR_transform.npz": {
+      "bytes": 17354,
+      "sha256": "a611982f1e9da6ff8cc74a068e1e6f5a39c0970004b0a66506c5425c1ae96416"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO06_effect_Jacobians.npz": {
+      "bytes": 1248,
+      "sha256": "204f73e5a10136239f999aae20f61db13d36ff7c719f4927ee83634647cee698"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO06_effects.csv": {
+      "bytes": 1426,
+      "sha256": "57e381c0ea10a2c5fd86c9bffd1acf33397d636d9963e43d2891e07357366771"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO06_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO06_inputs.npz": {
+      "bytes": 31964,
+      "sha256": "96aebf2f21055647935ef8e12f4f8998ded8fd031d8a0b44ace99c85ea5eab54"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO07.json": {
+      "bytes": 2313,
+      "sha256": "6cfdbaca49ac7a49ead496d81c2144ebe03553be361c6e9e48d47030ff51fbe1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO07.npz": {
+      "bytes": 63660,
+      "sha256": "f0c3c14efaf80bfb069815a47250aa1e007621ba57c7e112f7d661aa86aa8154"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO07_denominators_and_CMR_transform.npz": {
+      "bytes": 17032,
+      "sha256": "59f697ae721dc7924e5da1b91b96e8710773feee87af11342bb35d00d50c2b4d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO07_effect_Jacobians.npz": {
+      "bytes": 1245,
+      "sha256": "6689e381ed282e84e495b67b3190b1124a9d42928d85bdc8ed8db3b704bcf512"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO07_effects.csv": {
+      "bytes": 1415,
+      "sha256": "263ae30afa7b4b4b21903bd11f5328777b9ab770383a9c35af4fcf4e318b797c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO07_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO07_inputs.npz": {
+      "bytes": 31230,
+      "sha256": "6ed4e1936b6763197c1966bcf42f196fd01e39ae35004c7b58866adb900d2643"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO08.json": {
+      "bytes": 2314,
+      "sha256": "067e4afb22852010520460027b97b2fd91bfc3733505aeb6d36a6ce35aa65ad8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO08.npz": {
+      "bytes": 62900,
+      "sha256": "1ce33cf7f34429b5687b16a472279f94d1773800b9a7c88992d3c0576b0b74d0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO08_denominators_and_CMR_transform.npz": {
+      "bytes": 16799,
+      "sha256": "c66f58658f9708d42e737535e0b17bbc86f82db58e5ff19e035490d5b0864911"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO08_effect_Jacobians.npz": {
+      "bytes": 1247,
+      "sha256": "989d89b29cb2d7d04581166a61f7e98c3b5d78318a073f264df0d4d231416207"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO08_effects.csv": {
+      "bytes": 1421,
+      "sha256": "4cecddca287738b8d2d27586cd027871e16492d973985ed7360c4dab34157791"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO08_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO08_inputs.npz": {
+      "bytes": 30929,
+      "sha256": "4aee3cf6ab1e30d1abe25505b25af03a204149b415b023ff71047074791ff7fa"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO09.json": {
+      "bytes": 2314,
+      "sha256": "6c506ab9f8e3d2782717b9ffcfe11535e80f1cc4e7126ac7aae30db19573636e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO09.npz": {
+      "bytes": 65939,
+      "sha256": "264d80c3eed9577aced83242dde92d0d6ca97409770b7946bab20ccb3e3d9739"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO09_denominators_and_CMR_transform.npz": {
+      "bytes": 17486,
+      "sha256": "9c920021b28d7705a4234852d066944adb295225509dbb1d768eb7c329551aac"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO09_effect_Jacobians.npz": {
+      "bytes": 1242,
+      "sha256": "19399fb943fb8299fdc9892f1a3c6007025f3afd9df83853f557ebceb9b8274d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO09_effects.csv": {
+      "bytes": 1424,
+      "sha256": "64f36976b27529f1db7781bfb465288baff238a0def90ff7338d13cf969cd28d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO09_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO09_inputs.npz": {
+      "bytes": 32327,
+      "sha256": "51ddde2fb5030746e1d295d25e3d87f39e68ce7bb7fd8b4161531da00c520168"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO10.json": {
+      "bytes": 2314,
+      "sha256": "da48a2a7deabb8bfca276138ddb5c443d4bcc20b6ad938a7c41ec76aa6509f9f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO10.npz": {
+      "bytes": 63402,
+      "sha256": "b22f3c5452c96cfb39e0aff817637867e3564225eebe321dc6ff0ff0431c4cf3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO10_denominators_and_CMR_transform.npz": {
+      "bytes": 16883,
+      "sha256": "4b9fb04f63ed768b394c8401464cacb4b291ec7d1af0b00122849e3e0ccf7ff7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO10_effect_Jacobians.npz": {
+      "bytes": 1246,
+      "sha256": "91f377f000adf95c9fd36d5ea25246545ccfccff422e44c626cffd28235bae1d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO10_effects.csv": {
+      "bytes": 1428,
+      "sha256": "d5eb2938fa249282a9b4936c406611e733145322581f9f2a2107439850d4e61f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO10_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO10_inputs.npz": {
+      "bytes": 31112,
+      "sha256": "a14f507b6b0dad379b3adbf1a16f6d8d57d9557fe0ad4cc18fe9c5caec25eca3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO11.json": {
+      "bytes": 2312,
+      "sha256": "5b1502819362d327d7c8172e989ceb24a69c61707294563162f15f410e181b98"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO11.npz": {
+      "bytes": 61827,
+      "sha256": "b433189423a68e766d3fcff7c54efa7a22943533f2ce2dc3562f293d9ea7edd6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO11_denominators_and_CMR_transform.npz": {
+      "bytes": 16559,
+      "sha256": "93e7e04a80878ca7bd8ddf25cfbd3ac7cff7ef9fac9ee7f66f52030248d8a756"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO11_effect_Jacobians.npz": {
+      "bytes": 1244,
+      "sha256": "371c4459acff6d5d80df653589ec2a6387b0a077dbe70bea36f6af11800a4f46"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO11_effects.csv": {
+      "bytes": 1421,
+      "sha256": "642bca54519af1b4032afe25f6aa5f0a58ca8e7c6c0d2584987c92325a3f08f9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO11_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO11_inputs.npz": {
+      "bytes": 30393,
+      "sha256": "537dc22e3dea480044ab06970e2b147eb517650139f4c756b581087557362ca8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO12.json": {
+      "bytes": 2316,
+      "sha256": "6fcd17060cdb5ba4037eef3b2e7fb0ae8ab5f2110e10fa93a5b890469b927c53"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO12.npz": {
+      "bytes": 63035,
+      "sha256": "d8b131daa5269c595ab0930a631752343a057d88a1da5503951bd9043c014523"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO12_denominators_and_CMR_transform.npz": {
+      "bytes": 16811,
+      "sha256": "0b22463ffb7d2e84e9f0f1a07f4a64926c6b35cc872ac110b5e8df6b086d178f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO12_effect_Jacobians.npz": {
+      "bytes": 1239,
+      "sha256": "5378085c8c30fab7440ee835a7b4349423902d7f22a0d64da0714999e0441b43"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO12_effects.csv": {
+      "bytes": 1418,
+      "sha256": "3e96a1a9ef619d309cbc7e40c90ec859d270cedc71040fe42e978c018bcc54a2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO12_initial.npz": {
+      "bytes": 208,
+      "sha256": "c7b357651d6936645cb95102fbd1082b66b98b3a8023f5dafd1d173417f823a7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-LODO12_inputs.npz": {
+      "bytes": 30964,
+      "sha256": "02629c6d7333d77a46852ddd871959d174c9157e1127fe7f5e1dda2c5186e02e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2024.json": {
+      "bytes": 2341,
+      "sha256": "0864b518c658b5001518fa4607278609d5daa59b08e29eebf4804e2b964eb6e2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2024.npz": {
+      "bytes": 67767,
+      "sha256": "8a3357d163dab31717ddbcc7e2dd64b6cf82027d64f6b01ad89976408acc82fa"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2024_denominators_and_CMR_transform.npz": {
+      "bytes": 17662,
+      "sha256": "94d7b9425c26a4fcb0e4c7726acf1a568723e934413561a00caf520e4d9b63d0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2024_effect_Jacobians.npz": {
+      "bytes": 1287,
+      "sha256": "ff661759c4c95e6c27153c102f6e0d71ada5821564d096fc62b92d3c785b4774"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2024_effects.csv": {
+      "bytes": 1407,
+      "sha256": "5b67e560331ec0ab02ad08252242225b20ca1852ca276455fd6fc7a641b1db09"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2024_initial.npz": {
+      "bytes": 208,
+      "sha256": "e4edad0a4439478b27c15c6ec2cec9f6994a20d96f915d9a7b99344981bba608"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2024_inputs.npz": {
+      "bytes": 32498,
+      "sha256": "92eb29758a2a1fd5347f49cbff8e081126a2baa0842d6b16a0cb98cee99a800a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2025.json": {
+      "bytes": 2339,
+      "sha256": "559b8fe7907cbe0a2d7e7d441a94d302fc06d82cff4b1fce4d4b9502eada1e32"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2025.npz": {
+      "bytes": 67765,
+      "sha256": "09abe2d668d79a32677a378c8a1929c0a60ee8a5a66fa354d6779e277d372755"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2025_denominators_and_CMR_transform.npz": {
+      "bytes": 17663,
+      "sha256": "76165ec0aa2d557e900e6c33647833892b30dc53ef7b250de9857a354dd63aff"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2025_effect_Jacobians.npz": {
+      "bytes": 1289,
+      "sha256": "3bc93db1ff17cb7406571686f8405aa5ab1c54b104ccff13124ca242ae6a5eb8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2025_effects.csv": {
+      "bytes": 1405,
+      "sha256": "2686818f83e6ecb5252e89de3da52e8352f74b462d909d72aa996b31b6c62d31"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2025_initial.npz": {
+      "bytes": 208,
+      "sha256": "e4edad0a4439478b27c15c6ec2cec9f6994a20d96f915d9a7b99344981bba608"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7F-I-JF-Y2025_inputs.npz": {
+      "bytes": 32563,
+      "sha256": "8e94266a0b1d13cb95e095f3e93b89090341b70bcaa2005e6c214084771aab96"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B.json": {
+      "bytes": 8004,
+      "sha256": "375ba894f36083949ff973c4bdb54cd5bc89ee31cacd6d444bd220d9ec4b4ec6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B.npz": {
+      "bytes": 69003,
+      "sha256": "38a88798128f06f2d8f6f5a93bad9b025a2dffde7cf7de8a3f4b1ede7fc0a044"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B_denominators_and_CMR_transform.npz": {
+      "bytes": 18218,
+      "sha256": "6e24a958a2c884e0c0812437e648f3ec411b6b5482714cdbedeae4de166f7661"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B_effect_Jacobians.npz": {
+      "bytes": 1156,
+      "sha256": "80ca58c26fd0ec6ed3ae016998b7912e694b44e1c0ad8cbf72a6fd547a0c3f3a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B_effects.csv": {
+      "bytes": 1214,
+      "sha256": "4a28a0ca9157ee493f8900c21b99310460bdd23652e7da3695e17e07da322996"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B_initial.npz": {
+      "bytes": 358,
+      "sha256": "c5e890f0d7fb3274837489de5358bc5c9b2692306378d9e262febdaf472e7afc"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B_inputs.npz": {
+      "bytes": 29661,
+      "sha256": "e050855ca67ce568d7cc3a4d94f25de664350051a51556b4762d2057b40f0be8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-B_iteration_pending.json": {
+      "bytes": 6182,
+      "sha256": "94119f081c95734232eb50e1a436c121a46b69c07da019bb3b4ea558b4b82d97"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01.json": {
+      "bytes": 6723,
+      "sha256": "b76e43283147d247dfa567855cffbfb3b453159000d83798429829021c1d7073"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01.npz": {
+      "bytes": 70907,
+      "sha256": "6afbbcf05fb79d9c92155219faaf46d0ccc7952166d71c049173596d3210aece"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01_denominators_and_CMR_transform.npz": {
+      "bytes": 17160,
+      "sha256": "299e336e14ece51b3195fa9c3f775d8502ae287671dcdce217af210ba9ec7e12"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01_effect_Jacobians.npz": {
+      "bytes": 1295,
+      "sha256": "9eb8c4c1e682ff6fe2de3970f5e23a218386de15d7b0452eb4629cb347c2187a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01_effects.csv": {
+      "bytes": 1464,
+      "sha256": "19e166fec91ddda3d1ab30fb94b787a0265481761b4f20593d27ec8cb3e4b997"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01_initial.npz": {
+      "bytes": 358,
+      "sha256": "26b97523e35282e8697b6989f2a1c4cefe6878ca92487707c2b69fbbeda43714"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01_inputs.npz": {
+      "bytes": 30949,
+      "sha256": "1afb8739496bd8a2694e2e3f70be73c04c389b101dda96a1c75e0d7999c3c92f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO01_iteration_pending.json": {
+      "bytes": 4896,
+      "sha256": "208505ac6797e115298f370e3ddf5386592203a3bd94662ae7ce73856a102b3e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02.json": {
+      "bytes": 6704,
+      "sha256": "84def84f79b03a096648c3cb60b31e0faadf93a02855e959b2b604fc96a7a752"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02.npz": {
+      "bytes": 69717,
+      "sha256": "aeb16b50f197c496e25ed952732179ec1b4d0ae84c79e110174f5a8ac5d824a8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02_denominators_and_CMR_transform.npz": {
+      "bytes": 16922,
+      "sha256": "fe69307ccd7ff9505d64be495c2d6a3642a3c2055af3fc7b5499e67a943fd7e2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02_effect_Jacobians.npz": {
+      "bytes": 1300,
+      "sha256": "4607412e5bb2b2ec4644b1c390b3fd99da62b9c4fba30a797265c2f23de37cf9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02_effects.csv": {
+      "bytes": 1468,
+      "sha256": "a3f9f5c80c4ec438e03d799033ed19d910584e25405d2992ecefe0d5e5aaa605"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02_initial.npz": {
+      "bytes": 358,
+      "sha256": "ad3f5e34f232903df0b51dd0c05f6a07a621b2d7ef0dcf19c5585b3a065963ca"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02_inputs.npz": {
+      "bytes": 30417,
+      "sha256": "4c11f221a42cc1461c85a2a710833530cb09765701772f9538c559d5dfee075f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO02_iteration_pending.json": {
+      "bytes": 4869,
+      "sha256": "759ae5e3180478a5bd206c6b2e5078f58c34460ba3abba63a559d9bb5f27f7a6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03.json": {
+      "bytes": 6710,
+      "sha256": "5515fc91be010282d1bf2c6624375262d4f9a81a743e03ede5cc8d4441cbf97c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03.npz": {
+      "bytes": 67756,
+      "sha256": "773e893f2d735a7a37c4cb5508706fc144b1db45fda0e9a26d714f44f91a38fb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03_denominators_and_CMR_transform.npz": {
+      "bytes": 16562,
+      "sha256": "e9c39d64a25a13996f9c12f44054cb31675510b7e87f35ca1b06d5d175c35a4e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03_effect_Jacobians.npz": {
+      "bytes": 1292,
+      "sha256": "053207652e966568b6a90c33d0cb8b40cf37237b6d2467d2f854787c22ad186c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03_effects.csv": {
+      "bytes": 1472,
+      "sha256": "87cae95eee15b70984eaffc8436d2d5767cf7ecd15e04826b0ef9ebfcb985cd4"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03_initial.npz": {
+      "bytes": 358,
+      "sha256": "5b14bdf75ec38c0f7580d4c1582d5140dd587d65811345fb0600154ceaa67445"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03_inputs.npz": {
+      "bytes": 29573,
+      "sha256": "0649ee5ecc96bcab3dbbec5e62a621863b0b6ac5f4559c11f76544c62573f2d3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO03_iteration_pending.json": {
+      "bytes": 4880,
+      "sha256": "60875746c64a7f58dc1f41e3f5da2d388d975b3c3410ce6e362360e691967ddf"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04.json": {
+      "bytes": 6714,
+      "sha256": "fdb27a4c3112729214456ba025b0e9f2690dac188270032c951c088cc568aed7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04.npz": {
+      "bytes": 69299,
+      "sha256": "559bb6d22e0e2ae20b3a0c5d4a9ee9d5ee4017db5e395f9d5ae3c3f47396f814"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04_denominators_and_CMR_transform.npz": {
+      "bytes": 16882,
+      "sha256": "48a1e4eff0c95aef07541ab7fa8255db8d18e97121dd6553029db61e877a9efb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04_effect_Jacobians.npz": {
+      "bytes": 1290,
+      "sha256": "80d664086ec67534bb374296ef1f075c58d072bda30c3ec22bb3dcdbeadddbcf"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04_effects.csv": {
+      "bytes": 1463,
+      "sha256": "4197040df73d443aab5452999ca106f92772529599e6a2d4338d50c0252d8ef7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04_initial.npz": {
+      "bytes": 358,
+      "sha256": "e81a454f27eb474eca706dadef27cf0cb64575c13b1b8206b672d1a3f6a877d8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04_inputs.npz": {
+      "bytes": 30236,
+      "sha256": "8c8e21ca0e99ef6a48c22d5956fc360074c2c27f9a0c909ac7942a94fc0a0002"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO04_iteration_pending.json": {
+      "bytes": 4886,
+      "sha256": "f1c41a85dec9af4f8e44c38731bbc8cb21d58ef4c400777fea1a4735a80b5cb2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05.json": {
+      "bytes": 6692,
+      "sha256": "d3d60a3fc0345db7c000a12bfee9cd55f7fe1bbe292da6d92f5b014c417208ac"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05.npz": {
+      "bytes": 71125,
+      "sha256": "7d18f6e568273e90fbcb4b3591623f7cc9f38c802c975e618d1f06974c23c79e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05_denominators_and_CMR_transform.npz": {
+      "bytes": 17199,
+      "sha256": "4cae5f4d50fb4888fd174f92c6ab093f5e0311a69680958781b2d7d0c16d59ee"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05_effect_Jacobians.npz": {
+      "bytes": 1298,
+      "sha256": "9064d6818e152a50dd108c50c2c22f54a011389368a1590f0cc198a6f8427f08"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05_effects.csv": {
+      "bytes": 1465,
+      "sha256": "89d05245d1df2bb27fc2c7579eb7bcc888274b876484b1c1a2503c00f3b4d50c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05_initial.npz": {
+      "bytes": 357,
+      "sha256": "63302f9ed336a6d2813d1064177bb99bcbc57d08ce6ee0079a516b145cafd5e8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05_inputs.npz": {
+      "bytes": 31023,
+      "sha256": "ab0b5637fb2859149d87103ffe50bc501f967b3875925434c8b404ef82037a0c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO05_iteration_pending.json": {
+      "bytes": 4875,
+      "sha256": "779c41e2d2df4ff6226067b91498668c8506dd79fd58749faebe18fd521af120"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06.json": {
+      "bytes": 6717,
+      "sha256": "2930e493765d0c7b84df0564aec7336bbc5b832cb7149687e15407c0f854c8c3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06.npz": {
+      "bytes": 72083,
+      "sha256": "8a98c63bd15720fe2387a3cd56c97d80fe2ca68b85503ead57531281d1bad499"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06_denominators_and_CMR_transform.npz": {
+      "bytes": 17407,
+      "sha256": "eaa6434da2d29e9837a6e9bf5bc2f68cc4637f8c1d1d4efb785da622ede9c083"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06_effect_Jacobians.npz": {
+      "bytes": 1297,
+      "sha256": "fea88dd79ba5f334aa1692bad9405fd20c5dd9497d01d4efa3f9e5a7d40d55de"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06_effects.csv": {
+      "bytes": 1459,
+      "sha256": "0fe7bea7ca15b836b2df59f2eff44d0744bff667bdf7d0849524382b2fc426cf"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06_initial.npz": {
+      "bytes": 358,
+      "sha256": "7460d2115cfdfe316cb8ef878bfd96234724de95b3ccfd4ae265373668ef1bba"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06_inputs.npz": {
+      "bytes": 31422,
+      "sha256": "deecd03b77322f2bd8d96e0a8d51480b1ea7236e6c61a4f179ef0e2b912c4d08"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO06_iteration_pending.json": {
+      "bytes": 4888,
+      "sha256": "3cd1f2d944815314845e3967b48c37d91762cc406495a406632f661c1b127a9d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07.json": {
+      "bytes": 6703,
+      "sha256": "92c43b342522f310802be4fc790504dfe2b9847e18f7c073187f5c0ee25a47bb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07.npz": {
+      "bytes": 70308,
+      "sha256": "c88098d1034ca8d34666b66295520ef9cd4602a5a1a457b7247ab53d2c94b75e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07_denominators_and_CMR_transform.npz": {
+      "bytes": 17087,
+      "sha256": "eb4cc7337599ff459073379054a4f344206a95af64ccca090fc2df8191e2e13a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07_effect_Jacobians.npz": {
+      "bytes": 1301,
+      "sha256": "2508834ef166acf47cb0ae26d3e3033e987596b4be8222e4788ac2d853b043a0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07_effects.csv": {
+      "bytes": 1466,
+      "sha256": "05ecd09f75eeaebd0788c4855a044d85153603a0b8ad5127c1139b645a315b41"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07_initial.npz": {
+      "bytes": 358,
+      "sha256": "c20a77433fd6a2bfada63f7dd7d1bde27128fa45e39db17c5d844cd9a2ab5212"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07_inputs.npz": {
+      "bytes": 30675,
+      "sha256": "2fbd455d6d33b6f4e847971263bb32fe0fd60d94c5fa461fa792d8e8c47d4698"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO07_iteration_pending.json": {
+      "bytes": 4873,
+      "sha256": "4b47f4d70f33a6d6b5472962f0a2ef57d6a0edd4fb49cbedfe3442155c58c780"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08.json": {
+      "bytes": 6705,
+      "sha256": "3c8e9634da56330360406c9ca7b6bdf0ebc5dface26a81ed3e41bc9caab7cc4d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08.npz": {
+      "bytes": 69359,
+      "sha256": "9d9557df3a136c330ad515379872d157b226c200432526204dc4e2794c8f4727"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08_denominators_and_CMR_transform.npz": {
+      "bytes": 16852,
+      "sha256": "9b3db398d71a58997cf81019631dee52164afe881472c7f4d1bed419cab23704"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08_effect_Jacobians.npz": {
+      "bytes": 1294,
+      "sha256": "307bb677322a9278c7900b11f2c24da44dab6dc571c349171f461f1ec7266713"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08_effects.csv": {
+      "bytes": 1462,
+      "sha256": "65264e7ccc28db06ae81c4387bbc8fc2b96ab09585c469e2ab1a8671ee242120"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08_initial.npz": {
+      "bytes": 357,
+      "sha256": "2e9df0202e3ccdfae5c87e89b3644f01ae14cc549a637db7e5b16ad07a4ff1c8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08_inputs.npz": {
+      "bytes": 30260,
+      "sha256": "ff5a4c0996bd924aa4f11387df77f1423dffb9b317f7e3560fa8d6c544c0983f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO08_iteration_pending.json": {
+      "bytes": 4870,
+      "sha256": "1917a609262f5275f59bfd74fefbecb20f21509699214ba3969a593c68e91998"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09.json": {
+      "bytes": 6729,
+      "sha256": "6a6aeef9febc65c2be0a5fec67f40319a59a14c5c431223bae8a93d201fc7bb9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09.npz": {
+      "bytes": 72863,
+      "sha256": "5f1bafbe84d056b1586d57837cf7b6be7e43cd212711f07abd106e54260d816f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09_denominators_and_CMR_transform.npz": {
+      "bytes": 17539,
+      "sha256": "f2c81a2437559f558dd540d4b489da8ea37809d0d999aa9938c84e40471b004c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09_effect_Jacobians.npz": {
+      "bytes": 1302,
+      "sha256": "834fa0342e0f53b50cb24a21b4b53eb08a26df9976f5a9b3f394cf1f4a27ec26"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09_effects.csv": {
+      "bytes": 1463,
+      "sha256": "5384a1acf3c48b3a393dfd7c89d03d50b97966ce4f6c718cf7a849c970cc9567"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09_initial.npz": {
+      "bytes": 358,
+      "sha256": "8408f364815fbd229b28ca736e4949ac631fb6f9f0ac8b8204812f062c4fcc41"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09_inputs.npz": {
+      "bytes": 31766,
+      "sha256": "a3e73506205da3a39e859c0095a0d81e803649065aafad67678c51e3dcfe51a1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO09_iteration_pending.json": {
+      "bytes": 4888,
+      "sha256": "8a79420298c5684c8c042b34c8eee9c5f6729a89e14e10513d53bef4fc594804"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10.json": {
+      "bytes": 6719,
+      "sha256": "4db921d57d85d8966eab24947beac7fc29786c9b2176fb9647e642ad551cbcfb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10.npz": {
+      "bytes": 70010,
+      "sha256": "a24a2fbcced2fb5033a576e4b1ff31992927dc1edb1861a2399fb0f8e5523099"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10_denominators_and_CMR_transform.npz": {
+      "bytes": 16936,
+      "sha256": "52268ea6a2af649b92a3782dbb38c6c75d541ed0ae5c6bb1a14cbbf7d22f5b32"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10_effect_Jacobians.npz": {
+      "bytes": 1305,
+      "sha256": "7a674d6bf38f01cc2aaa856ad679d1d1bf5e9b183f403865b8c8ce1cde929dca"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10_effects.csv": {
+      "bytes": 1468,
+      "sha256": "08254f9b62a73ca25937eeb08210d028f449e00965efcdfbf74fba1c0643f236"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10_initial.npz": {
+      "bytes": 358,
+      "sha256": "5c6bb7d5a92dca17f15619fa791ddb170ac24cde51a8dcb0b92c8d93a9d324bb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10_inputs.npz": {
+      "bytes": 30548,
+      "sha256": "99ebacd3fd21d4c173156826499013d5d67dea27f01708d055e52a27bb7aa39c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO10_iteration_pending.json": {
+      "bytes": 4887,
+      "sha256": "d1299e223dddfec6102062eed19feeba54ffcbe031fc48c25c9cedfc5135c07d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11.json": {
+      "bytes": 6703,
+      "sha256": "cb506582b0689c6e37b038a122fc6a9e0cec5ac28bdf9e2f0aa6d20a99653bb0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11.npz": {
+      "bytes": 68135,
+      "sha256": "e9b7e52266f2ee2d34cd05da511bc5d3de7a9476733b645ec9164572939e0244"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11_denominators_and_CMR_transform.npz": {
+      "bytes": 16612,
+      "sha256": "f2b7f9406a205f4462f5991f270e73066b6b6b031e7a6538fa98b065a3b2d55e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11_effect_Jacobians.npz": {
+      "bytes": 1297,
+      "sha256": "3f96fad6f5a3d8a196ba1a800a1f2d0ef4a12f1f71cb2bf3843d6a783f448721"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11_effects.csv": {
+      "bytes": 1462,
+      "sha256": "9ee397164047952d02fd2f71ae264beaaa42b2173593a644e8b54a7e431138e9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11_initial.npz": {
+      "bytes": 357,
+      "sha256": "ec82f386f5f2bb66c9cb714471f0c156f67da142ece04f75631e88c9ca0e460a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11_inputs.npz": {
+      "bytes": 29733,
+      "sha256": "8fdd284f1e339172ae0ff01b2e881f60a61cb6ee7a4fdb6c40ab93f39d37ac7f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO11_iteration_pending.json": {
+      "bytes": 4870,
+      "sha256": "d350503e2821af7b9924d021ce4cc53acd85f163d060674e97d3bf51b24bc8ad"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12.json": {
+      "bytes": 6709,
+      "sha256": "8bf86fd95ad90e258b7f4fb76f695a44310a0128ec64c2a4a4cc2d12942b2390"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12.npz": {
+      "bytes": 69532,
+      "sha256": "29b5dcbcba68422cfd73eaefd3ad96d6e07f4cd8076b22c1e1f4ffafca14f4be"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12_denominators_and_CMR_transform.npz": {
+      "bytes": 16864,
+      "sha256": "2e68af5925cbe49549e9c7883bd6d2a18137835d7d36f606847c581c4a7880ca"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12_effect_Jacobians.npz": {
+      "bytes": 1296,
+      "sha256": "ace307dcc3f1a0841e6beb7cc6e8947ea6a3b79ee43c8d9b51237fd85baf4464"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12_effects.csv": {
+      "bytes": 1465,
+      "sha256": "0d458bc8519092aa76c04d262884f7e204375b7045d11b958b026cdd3366c72e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12_initial.npz": {
+      "bytes": 358,
+      "sha256": "ef3944022dce7320c918b6aa38cda842bea50c372d81d27d9e03579925084475"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12_inputs.npz": {
+      "bytes": 30357,
+      "sha256": "0fd66dd297112f295cd0c72af08e03a83db6637520eacdf722285ceb31481520"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-LODO12_iteration_pending.json": {
+      "bytes": 4873,
+      "sha256": "80256e1133b644fc749c97c8aa3e4b52da90cc713f7db2930d523ecd7a7e076f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024.json": {
+      "bytes": 6840,
+      "sha256": "144f63ec183c20d83d3d7a796d55a321bdd39622116e388ed3a6a9a32fc543aa"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024.npz": {
+      "bytes": 76043,
+      "sha256": "618f6033386b67f4d10a52eb9770907f91207e2df91c0ac57835a1f7dce4cebd"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024_denominators_and_CMR_transform.npz": {
+      "bytes": 17715,
+      "sha256": "2f2fd42ed81b23cc52d4d496a295f6e3eb55b8fde5e973368e584477425c7c28"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024_effect_Jacobians.npz": {
+      "bytes": 1330,
+      "sha256": "96191f569d64eb8eb7ecc6f6073ef435f23e290617ec8f247a7f297522554a9e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024_effects.csv": {
+      "bytes": 1445,
+      "sha256": "41ad5fee93e0851af09ef5272ea09ee370b4237947467e402d3a418384e4f67a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024_initial.npz": {
+      "bytes": 366,
+      "sha256": "03ee8f69d6bd5a223e8f1d91518ecd0725ae4230efe7aff1200b2d325eaa7b34"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024_inputs.npz": {
+      "bytes": 32961,
+      "sha256": "94f2b582c6c703e5d7d73b337621d05dcc7bef764db5742291b8d2d20bd11f9d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2024_iteration_pending.json": {
+      "bytes": 5009,
+      "sha256": "3fdd27eff7a0c2b49cb27dd9ad991a993446cc14f7f37220ead3c7776ed8e53d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025.json": {
+      "bytes": 6835,
+      "sha256": "e7cd511cf5d3756faa4ebca54cd4f614d4eb397e1f7ea1d79b5ee562631b8cb8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025.npz": {
+      "bytes": 76073,
+      "sha256": "026158f882fbf399ff8a3884d379151cd453097bf506b32500ac94314af1e872"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025_denominators_and_CMR_transform.npz": {
+      "bytes": 17744,
+      "sha256": "64d415e255a90279109ffe37750b70b0428ca69714901ea85dcb72120801cb76"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025_effect_Jacobians.npz": {
+      "bytes": 1338,
+      "sha256": "8d2f9d50bbe20c419aa79c098f13fe9fa156e80576a1f05074d86b0aa701952b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025_effects.csv": {
+      "bytes": 1446,
+      "sha256": "037f53645bdef7ab214a4b1c3b48ae3437d68ed7f568587e97c856a56b1ee6b0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025_initial.npz": {
+      "bytes": 366,
+      "sha256": "03ee8f69d6bd5a223e8f1d91518ecd0725ae4230efe7aff1200b2d325eaa7b34"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025_inputs.npz": {
+      "bytes": 32973,
+      "sha256": "ba45bfc451a6b4b65dac1f33aeaff31a903fd0f08332b610e968e535457c5253"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF-Y2025_iteration_pending.json": {
+      "bytes": 5004,
+      "sha256": "35c58cdfa66e6ed95d34aae31f50605630b8d25b59b5b90407da9e8d9e907eb9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF.json": {
+      "bytes": 6806,
+      "sha256": "26a0d7cef73d861e68d93ff616d6c884d821d9c86b7affb2b8874354995035f4"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF.npz": {
+      "bytes": 76214,
+      "sha256": "99a0a1565dfbf3e53c4c9293968a056d5519075afb1bba9ee5823b6627589f1b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF_denominators_and_CMR_transform.npz": {
+      "bytes": 18229,
+      "sha256": "054d192bc9a7910a311513dddd6ba364fe7a6e2f10dc5ddc301ae05a35782a0b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF_effect_Jacobians.npz": {
+      "bytes": 1340,
+      "sha256": "81b69f05cfaabccbe521121c11555ddb43f66df2f28c7345d648f8640823a7c9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF_effects.csv": {
+      "bytes": 1421,
+      "sha256": "e369e950980103d225d30edd2b45fbe38250ee67f43cc94a4fc11f8d8925cc67"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF_initial.npz": {
+      "bytes": 359,
+      "sha256": "688fb5b195b22b685b7cc0e9e67af1ac3226d7c9ae0ae71fb921dcee0720a78d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF_inputs.npz": {
+      "bytes": 33168,
+      "sha256": "1d92179f2bc42893433de38b9674d54692251f59960049d189dcbcc1cde74e06"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JF_iteration_pending.json": {
+      "bytes": 4974,
+      "sha256": "1a7a0c931cf8fac4eaf1ed254171b5de7341b4247b385313e859579e5111cbb0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU.json": {
+      "bytes": 6828,
+      "sha256": "baab707f0ba645802d3d6cd5d760406d8ad079fc24761921734f1a881bbea915"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU.npz": {
+      "bytes": 76226,
+      "sha256": "d9fa90ab973349432dbef14a7a1dfa06b71553ce03173cda8ddbd37197cd9153"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU_denominators_and_CMR_transform.npz": {
+      "bytes": 18230,
+      "sha256": "1a6e536bde5134bbd26fdb3d6ba78a3c0b94d7d42935b13d854737fe1d26d04c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU_effect_Jacobians.npz": {
+      "bytes": 1345,
+      "sha256": "1d74b2dac349fa641c739b4921fa34eed5b8692286e6362f90c51e40844603c0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU_effects.csv": {
+      "bytes": 1433,
+      "sha256": "76309ab1a105ca50915afae0c68bbcb7ca6c9ba7b18b1a42b864944e16d8d504"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU_initial.npz": {
+      "bytes": 366,
+      "sha256": "cf62332e7826b2d12707553203cd585699dd6aea214070be30f9054b8ab086be"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU_inputs.npz": {
+      "bytes": 33167,
+      "sha256": "92019f3c702f584c3d7b7b4f3ae3982617ff5e83bc7382be3dbb32bda80fe10a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-I-JU_iteration_pending.json": {
+      "bytes": 5009,
+      "sha256": "ae94fda22ea2671ba8ffcf1f199c28dabdaa2233a186f7b1114a09807ee00a4a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B.json": {
+      "bytes": 7996,
+      "sha256": "b09fd3c7d51a74749c95f4a64a60ae15b3fad3857635be831e8cdb0dd3837baf"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B.npz": {
+      "bytes": 68893,
+      "sha256": "8c89d45f1d693b4cd01b25e25d14267f4ed8fe07944ed7789eab47788de1a41a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B_denominators_and_CMR_transform.npz": {
+      "bytes": 18218,
+      "sha256": "979872efad617c28a121b045b99000a89959c3dd16f6471429c361b8ed77d6e3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B_effect_Jacobians.npz": {
+      "bytes": 1145,
+      "sha256": "1fcc42c922930ed7e95b6a811db48031a25e497bd6ac14315edf75bf559092ec"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B_effects.csv": {
+      "bytes": 1214,
+      "sha256": "5afd0ad761abfe7103c9a9d4a77036172ac83d0342295857fce97f61eb3dc19e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B_initial.npz": {
+      "bytes": 358,
+      "sha256": "739f29c9ba0616845404c66b5263e108b2544e737b1c89a5cdcfdfa2312a3508"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B_inputs.npz": {
+      "bytes": 29583,
+      "sha256": "4fe9e48de52f39577f4153f9ac5ce65ecbe94ac9826c09d1109260b95018d1a2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-B_iteration_pending.json": {
+      "bytes": 6169,
+      "sha256": "5586bc18e9b6414a2b6325e4e50b213f8c20cee200ed84c527282361817b090d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01.json": {
+      "bytes": 6722,
+      "sha256": "e2511283f6928c3018c98e4c8c9f9e23b1b22149da2f727aa460710dd32ad827"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01.npz": {
+      "bytes": 70853,
+      "sha256": "f19cb4e514742032244d9b60e9efead808277f385b5097d73f076992a2b10507"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01_denominators_and_CMR_transform.npz": {
+      "bytes": 17161,
+      "sha256": "6afb39e1e798b22fe70f4c78027c17c63c2847b15c4889dc1e450c7dd048c160"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01_effect_Jacobians.npz": {
+      "bytes": 1293,
+      "sha256": "9bbf2a1ff44a2490a4ab82af838b8516350be03a997ac1b9792f585dcb5e880d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01_effects.csv": {
+      "bytes": 1461,
+      "sha256": "087793069c361242b6398f45cd091e5f874179b39c7015259ddefa99a4f7c616"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01_initial.npz": {
+      "bytes": 360,
+      "sha256": "be45c09fd10c58e838173379cd6bd2808ae6c1c3b44de0edf12760fbd1757df6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01_inputs.npz": {
+      "bytes": 30885,
+      "sha256": "bbd74fd4786b589155f58a0667e96cc51a22dd6b8080732048c90f51945c4c17"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO01_iteration_pending.json": {
+      "bytes": 4881,
+      "sha256": "9716596d45eef19045ddefcf3c980ddf1c40bfa19d4b09bd70df34b75fa438c1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02.json": {
+      "bytes": 6686,
+      "sha256": "5d7bc514fc4fe082bf6473a365ac1fbda5ea11588782dd75cb2bd1fa7bc559fb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02.npz": {
+      "bytes": 69666,
+      "sha256": "419ea23924c8d6fc37394ec37c7bdcdc2bb35d9ac0633062e504a0054c5e7a61"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02_denominators_and_CMR_transform.npz": {
+      "bytes": 16921,
+      "sha256": "934f28c43867e47a709a5816fc044623fe95a9e2ae566c2ce6754cf06d42a808"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02_effect_Jacobians.npz": {
+      "bytes": 1300,
+      "sha256": "b032d4eb711774b753588bbf63edfdb2070d16ef476b8d81738e753236098dfa"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02_effects.csv": {
+      "bytes": 1467,
+      "sha256": "f1d0b3add153d32c512bbb9ddc8072382eea707109a6f4b0e0ed0f3a0700f6b9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02_initial.npz": {
+      "bytes": 359,
+      "sha256": "a46df77f0829ec05182301188105f9e384ea6e774f8c64836e0d5ef811129a23"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02_inputs.npz": {
+      "bytes": 30319,
+      "sha256": "4a75446ddba1af300ad4793f5f150401df3af220780ed3ab96ba68ff88d3865a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO02_iteration_pending.json": {
+      "bytes": 4855,
+      "sha256": "e1244fb037db2025c0543576fed5bd631aa9cc1dbc3f0d2b012c75c5f311b9e8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03.json": {
+      "bytes": 6710,
+      "sha256": "6d3da6ced398481f7e4b3404fe2e8bb1e2025a52386082bbff9b55b78befc3eb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03.npz": {
+      "bytes": 67718,
+      "sha256": "3f1e7ebe58f1e818b9fc603d1e5d42709226ceeefe57f0e1e4228e29087ed8d8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03_denominators_and_CMR_transform.npz": {
+      "bytes": 16561,
+      "sha256": "7ca2ecffcb95ac9150ef0f8bef7505358578e8684b7170a38ca4c5e26437a1e3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03_effect_Jacobians.npz": {
+      "bytes": 1297,
+      "sha256": "3698659bf1906730db8b0ae0291ee3d760be7249ac67b8036f9f1d49accfc145"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03_effects.csv": {
+      "bytes": 1465,
+      "sha256": "cf36fbb6b6b80d7896b2f65640f9ef81648b7a05a19d0d0536fbc419719fabaf"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03_initial.npz": {
+      "bytes": 359,
+      "sha256": "fd2904f9378a9a725da2dc7f08abd5b44d2453d419a8bc774a5c5e0ed582d30b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03_inputs.npz": {
+      "bytes": 29513,
+      "sha256": "702062390f120890259964d1940507c20420e0e5a06f741138c7456b67be51a0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO03_iteration_pending.json": {
+      "bytes": 4877,
+      "sha256": "6368fa7f2c40a8621e7d9a0706d2f998da884f525af481d7be33fdd9e48a8575"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04.json": {
+      "bytes": 6704,
+      "sha256": "b8574585e30832263fbb5fb4597b0c1d4d36e6970be7a33ab54e0794da43c9e1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04.npz": {
+      "bytes": 69321,
+      "sha256": "98b3a218b5fff13b362bc9fc2536e67674fe978c6a61743e23bd7082d2105ce6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04_denominators_and_CMR_transform.npz": {
+      "bytes": 16881,
+      "sha256": "354311a4fd1096d8117aab4c3fbbda8fe0ffb17e5f80adeada92175130ba8d86"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04_effect_Jacobians.npz": {
+      "bytes": 1299,
+      "sha256": "c07fe9c7f71060140f3a86ded9d434b85ea9f76b88e5430c3b349ccfec015d43"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04_effects.csv": {
+      "bytes": 1461,
+      "sha256": "bab10fdc3709fd5abce7b33091d741c6b1cf14bea201f420ebc0b87c60602d0d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04_initial.npz": {
+      "bytes": 359,
+      "sha256": "fc768a9157ba65f3d57caa06473bf43166f0c17e530e14e7cf1e910bd1981437"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04_inputs.npz": {
+      "bytes": 30144,
+      "sha256": "48dcc9561b204e68b3dfb524a2b9c8b45d0238d7deb3b130f6937d2116464e66"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO04_iteration_pending.json": {
+      "bytes": 4872,
+      "sha256": "585646e907aa899d87b521ee038bf07dda2d86c0d05d5677fb9e1beee7c31fe2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05.json": {
+      "bytes": 6708,
+      "sha256": "c945bc1bf347d4f92089e09c0752a929d95f19fb533880e47c30689b4e4dd641"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05.npz": {
+      "bytes": 71076,
+      "sha256": "36ac9841a04ddd4604b871d1657f538a9cc92b138a4ebe102f88a09668d68412"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05_denominators_and_CMR_transform.npz": {
+      "bytes": 17200,
+      "sha256": "b50bb67d021fb2f312803774618dafffab8e6863c8226d125453689e38c04117"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05_effect_Jacobians.npz": {
+      "bytes": 1298,
+      "sha256": "3b18a7c578aa98931690da7e399734d14784bca8e319d3072c60352d487504e1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05_effects.csv": {
+      "bytes": 1462,
+      "sha256": "1d885605e3d82f6d2d890c68604a4da373a81734f81009a5118b2ec7d9ff3373"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05_initial.npz": {
+      "bytes": 359,
+      "sha256": "3c78f2bc1f9ea45e78ae456e7a9b32c53fa302122393c2dcd37e0051e1dfb7e2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05_inputs.npz": {
+      "bytes": 30939,
+      "sha256": "011ee3e94922b1edec135da901698c599e9b3ebe848c4831d86e2b5fb4b881e8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO05_iteration_pending.json": {
+      "bytes": 4873,
+      "sha256": "b4df8d88da35471049c2f9764b31a4a7d365cf42a7dd91d0d8f8e5b5bd267416"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06.json": {
+      "bytes": 6697,
+      "sha256": "8d209d051aa3276e39d894eeb1d222a62d3a6af96ee2b812d92260df4a8da213"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06.npz": {
+      "bytes": 72038,
+      "sha256": "bc1a12aae70b13ac628706c844c0c88cba7f0d7dfa3200946f0ec576eafd3d34"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06_denominators_and_CMR_transform.npz": {
+      "bytes": 17407,
+      "sha256": "935847c5c23f7b21fa06d8c5c2f83dcca4deb9c3e8c7b9039fe28ec2ddcac786"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06_effect_Jacobians.npz": {
+      "bytes": 1294,
+      "sha256": "7c8203dc3d1c1f1a6d23f7cb2f51a59dbb1a1611aeca06dbe26f7d46a9d5d3e1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06_effects.csv": {
+      "bytes": 1464,
+      "sha256": "88c5c92b9b4f35b59405dc9ca7aaac7936014948728daa7bb66e2588f275ff5a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06_initial.npz": {
+      "bytes": 358,
+      "sha256": "d52066f1f745265cd4b9bd8c299ec6e0e36a2807609006bccc89fef7228bba58"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06_inputs.npz": {
+      "bytes": 31354,
+      "sha256": "fc72c6039b6d10f5d153cb5ecd185b08caf1fcbe89a8e830b29b4a8e1ffe90ef"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO06_iteration_pending.json": {
+      "bytes": 4864,
+      "sha256": "fbce3b88938005e742b8fdc27465d8800550e0d06bb88ece9e261556922812c0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07.json": {
+      "bytes": 6694,
+      "sha256": "afce33aea5f4eb6fd21ffa7fd10ff8cbf0db527bec01073dc36ade2f746cd933"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07.npz": {
+      "bytes": 70268,
+      "sha256": "aa9eb3141ecb637f8e277db981cfa9746aeda2850df3f03223ae668c05ce20f5"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07_denominators_and_CMR_transform.npz": {
+      "bytes": 17086,
+      "sha256": "a8f1da8fa7882d8f64482d79e82aeb9b1acabcb0548626197ef5a4eb399d4dd6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07_effect_Jacobians.npz": {
+      "bytes": 1299,
+      "sha256": "f803092c45c8d9e45e5fec7b3ed970238f62948c15faa4adc6d00f327132c16a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07_effects.csv": {
+      "bytes": 1451,
+      "sha256": "5751253a06cbb1207fcf42fc6d674e494d3995b9e0bc2e9f22d85286653cb21a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07_initial.npz": {
+      "bytes": 359,
+      "sha256": "9a7ccde556784ca495746cd412d33da85d64f3aa77a91570364a248b7a99491f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07_inputs.npz": {
+      "bytes": 30605,
+      "sha256": "c50d1bf90aab006eb9ba091df5e193c1b267c3ecf60d3ec0be40cd75d28e5d60"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO07_iteration_pending.json": {
+      "bytes": 4884,
+      "sha256": "79ba4836cabbf45477deefa5b5fd3b2e826e72ad59dc4fca834f36eed1c1be4c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08.json": {
+      "bytes": 6711,
+      "sha256": "1ad80df796d319104eafdb2aae95a47f8ebac2da1ea715b7070dfc099e8343c0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08.npz": {
+      "bytes": 69337,
+      "sha256": "f12b956e2aebdd335700788d6a725f9997c42f6a1ae7e5e69763aa6769634463"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08_denominators_and_CMR_transform.npz": {
+      "bytes": 16851,
+      "sha256": "637fa0aed15ab0155380dfb1aa898971a30216ff547191925529c287d189b1d6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08_effect_Jacobians.npz": {
+      "bytes": 1296,
+      "sha256": "8983839d5215f036b4251d755de898f9c867228040dd08da0c76cd259ed260b1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08_effects.csv": {
+      "bytes": 1455,
+      "sha256": "5ea936ab0ccb67876b603e9704fa6e9389fbee9e7355931bf9b425bd2f864132"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08_initial.npz": {
+      "bytes": 358,
+      "sha256": "f1ad3c2c4374225910f2fd9376ed6d23faeec05f2d6929a566c3f01a26f65d78"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08_inputs.npz": {
+      "bytes": 30188,
+      "sha256": "b4f7984c433f119a4d91e49f3267419cd9b82b2efb9022524c54d5e4ee5b2faf"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO08_iteration_pending.json": {
+      "bytes": 4873,
+      "sha256": "095eaba6ab960322b580af6c38b3224618fa58a45f28192723e4849ce52f1bfe"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09.json": {
+      "bytes": 6732,
+      "sha256": "3495daeb7a33d7164f05d6a079550880b656b5ecd45631376e1e146129971507"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09.npz": {
+      "bytes": 72855,
+      "sha256": "d6dd43311f52eb63330d04749ce00840f24bdebe0ef6b8ea7b9c0914e8056fab"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09_denominators_and_CMR_transform.npz": {
+      "bytes": 17541,
+      "sha256": "026b6cdc44cbdb8bf2cf21ea4febffad561119d2a05cfd79db2a08383047cf3d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09_effect_Jacobians.npz": {
+      "bytes": 1298,
+      "sha256": "707cae9eb5fb7d224b893b5be9ad3afae9e4e11615e3cd112b1f5b0308aa800c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09_effects.csv": {
+      "bytes": 1466,
+      "sha256": "aa8779c8343f65dc0be8970085961d1ecf9abf79a1edbc7d67f5c03630b055bf"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09_initial.npz": {
+      "bytes": 358,
+      "sha256": "e3eddee13bf358e2ed38ed86e3abce50c279eae3d538ade5ec35cfb7141bd70b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09_inputs.npz": {
+      "bytes": 31688,
+      "sha256": "2d09152d69fd71091bbf4b6c0a48385a8cc6372fac5993963ea8e8098fa51c3b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO09_iteration_pending.json": {
+      "bytes": 4895,
+      "sha256": "9dad0ed90ff937ac15b222d4f630a6bf997010409c92d77bc4ca4248f62fff15"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10.json": {
+      "bytes": 6711,
+      "sha256": "040c6bc246cbd7ca45aaff75995a1e1dbfdd82e2d23636a4f6413758367903c6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10.npz": {
+      "bytes": 69998,
+      "sha256": "bff64015e4519f6975cfede686bebb9a368267cad7feb04b12d1e8c25c60d5b2"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10_denominators_and_CMR_transform.npz": {
+      "bytes": 16936,
+      "sha256": "a9d0e2de7ebbf4aa8e0fee2288b31ea4086fd5cdb04c7002cfa1643eae341756"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10_effect_Jacobians.npz": {
+      "bytes": 1293,
+      "sha256": "56c93bff96b36f1d2ca58d751309113d933b546d7563ade41f4b89f20fd85db0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10_effects.csv": {
+      "bytes": 1470,
+      "sha256": "6f58bf0496e5576b3b75d5623cbc9e098d7363d0b180c3d990b26a9801abe06f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10_initial.npz": {
+      "bytes": 358,
+      "sha256": "ab03f4a93a2f9c4309b02e03ffde8b24d53adcec1c5f8b5d024e221645137cba"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10_inputs.npz": {
+      "bytes": 30478,
+      "sha256": "cb65838dee8a69f0260a6ee30b640a538ec9d589b4ae97519990e7c624ebdf3e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO10_iteration_pending.json": {
+      "bytes": 4878,
+      "sha256": "08e4b9f3221198b262618c953da18b2be205925edb8c026728c2595ccfdbef2b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11.json": {
+      "bytes": 6699,
+      "sha256": "974c58720f6443091ab8c46eec05c1eaaf42a76041c1ae53d35d09c9ed67828f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11.npz": {
+      "bytes": 68131,
+      "sha256": "ede72f2d71ef3532d59f008b036f934a8df3c8fa758a52ce62e80e3be8313afa"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11_denominators_and_CMR_transform.npz": {
+      "bytes": 16612,
+      "sha256": "96befa4fa3f902cc7b66871899b39ace1eb7a5f5047dff39dda297405accc1d5"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11_effect_Jacobians.npz": {
+      "bytes": 1295,
+      "sha256": "64a140f978beff9bb34712185ab8be99bcf839db27e63ab9bb5f7e843c4b768b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11_effects.csv": {
+      "bytes": 1465,
+      "sha256": "44a289c0e40023707a78bf5a6e0d046717bdd7bb8f5cf8db0880ad349e7e3991"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11_initial.npz": {
+      "bytes": 359,
+      "sha256": "d8ca7e463ff824d3187efc175e0f6478bf4be2390835c6010c46334bed775814"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11_inputs.npz": {
+      "bytes": 29655,
+      "sha256": "60f4d0abfd184a51579ee149d2a70c06acaff78e5194838207742dfdc5622339"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO11_iteration_pending.json": {
+      "bytes": 4864,
+      "sha256": "13cee5e945e8127fe4748888071067e129b1e07b5a961cf93f8c3ddc1bc699aa"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12.json": {
+      "bytes": 6700,
+      "sha256": "d31c2aa33764ad9e883e210363028907abb52cfd12e14a7d1d114a0e8d2b689e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12.npz": {
+      "bytes": 69529,
+      "sha256": "747ed29b22195eb162223477c6f1e87e563aa7df20fce5cc7d0e0cbb5ce7edab"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12_denominators_and_CMR_transform.npz": {
+      "bytes": 16864,
+      "sha256": "d4fbeb28028ed912a91aa7dac947678a0e6ef4b0a2dd6e20453b0856015c072c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12_effect_Jacobians.npz": {
+      "bytes": 1297,
+      "sha256": "d887d2504ae8981fc73a84dda57911840537e270579ea1ffcd2e3db8945a6e84"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12_effects.csv": {
+      "bytes": 1469,
+      "sha256": "3bfe54d0d6fe7d9af3cc298c97dcff43e549e6fed38c95e7c5211c2d32105f1e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12_initial.npz": {
+      "bytes": 359,
+      "sha256": "f59d1953450371884200b2195416a235b52f5da52a526b226192b735811f0b00"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12_inputs.npz": {
+      "bytes": 30293,
+      "sha256": "4a91e29c1afd934ed69bad2c5da1899072e02601d2e9efb16cfee458866d4902"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-LODO12_iteration_pending.json": {
+      "bytes": 4868,
+      "sha256": "e0d6aceba1b5f85c5a8d1bbf90eeeec2a187e29d8dc9b10fca944761067d659b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024.json": {
+      "bytes": 6833,
+      "sha256": "4a3af114614304f6fa923963f486e2fb2f8a444d342ff63567c158b2bfdac2d9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024.npz": {
+      "bytes": 76027,
+      "sha256": "f3dbd853d6bfc1709735b8b34c24f0142f796363052aea6cbfe11b4d3bba6ee0"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024_denominators_and_CMR_transform.npz": {
+      "bytes": 17715,
+      "sha256": "bb4e22d827e989ba22c92a100fe7886f2ff514fc7121d993f401d561dc405607"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024_effect_Jacobians.npz": {
+      "bytes": 1339,
+      "sha256": "1219086c2c1b23a2530129181f29e87fd7d2fee565962512e9c0030a5f2264d7"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024_effects.csv": {
+      "bytes": 1451,
+      "sha256": "a5839ad7617a46e7f5eb143f89f0099c9688d4723efb76227551811c8081dffc"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024_initial.npz": {
+      "bytes": 367,
+      "sha256": "fb3d0406dc83c1b7495baa8840b1078ba292257f8259272a53a38ff686e9d578"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024_inputs.npz": {
+      "bytes": 32847,
+      "sha256": "aca57d56aa310567ce2f65a55b9fde16b569adb7a0cebaeb7caf936c2c30fe7b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2024_iteration_pending.json": {
+      "bytes": 4996,
+      "sha256": "d65b68b36e33ea3856c2211602294272c4ec94458a126fcf2327a82b037b7dda"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025.json": {
+      "bytes": 6831,
+      "sha256": "609989bba19714bb2d639fe0448c9c67b6e80da57e1cff41462d6a2023a15056"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025.npz": {
+      "bytes": 75969,
+      "sha256": "c3933d867c5200224bfe60ff0ec03e504593027b584c4f18157f9f6d64f18c0c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025_denominators_and_CMR_transform.npz": {
+      "bytes": 17745,
+      "sha256": "c62f1b05799f119e642c53e0a183ca081c5b8454ae7473ecb1be1b2a9f7fa28f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025_effect_Jacobians.npz": {
+      "bytes": 1325,
+      "sha256": "98c24f06a70de097895d80800526e7625e4e0e3d2c9975841a0d6016b72ab9af"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025_effects.csv": {
+      "bytes": 1438,
+      "sha256": "e920f7384b63c00ed67490ba90a48d46ee0bdd4d174b89dcbe3a0bb3fa5ba5f8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025_initial.npz": {
+      "bytes": 367,
+      "sha256": "fb3d0406dc83c1b7495baa8840b1078ba292257f8259272a53a38ff686e9d578"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025_inputs.npz": {
+      "bytes": 32819,
+      "sha256": "e021220ecac8077bbbdaab660be6de1a562341db163555495da662608307e839"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF-Y2025_iteration_pending.json": {
+      "bytes": 4989,
+      "sha256": "10864cd88583bb2a95805d76c8d913f27b70de32f608a9533a99ba00da302210"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF.json": {
+      "bytes": 6830,
+      "sha256": "a8e493aefef3f5d67be2427b351ef854ba1f9d2e194698eec67e0cac31f425ae"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF.npz": {
+      "bytes": 76169,
+      "sha256": "dfd6217a79840b82cda5c327bcd44d9ad6d25cfe20f3d3a2611fedc6a801a46c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF_denominators_and_CMR_transform.npz": {
+      "bytes": 18228,
+      "sha256": "f1f231208c6c3b37004bd5a56cdb1442f52ccbe8f0fdd94b42f046659df4aefc"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF_effect_Jacobians.npz": {
+      "bytes": 1342,
+      "sha256": "03ce3be643df94f919ef266e44c13fc7949eee5586dc60351f18747b1242bf09"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF_effects.csv": {
+      "bytes": 1419,
+      "sha256": "a66cd6b64a3346470d1d99bbedfb252ab92ccd91b6a7329e7f9293133864d002"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF_initial.npz": {
+      "bytes": 360,
+      "sha256": "7a5df81cdc091d101d166405e218ac4d3bc8b70e1ddf857960f436cb452e0b9d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF_inputs.npz": {
+      "bytes": 33090,
+      "sha256": "e1ea4ee2ad223615877ac111fe9aed17731da37d2202f75e34b11423631def3f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JF_iteration_pending.json": {
+      "bytes": 4999,
+      "sha256": "59b023aa5f937d585e2b435523273ca4194d032ba9f792c0ee1cddb066023677"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU.json": {
+      "bytes": 6820,
+      "sha256": "2e0d1246f0fa194031545b5c9aa55c5083806fc52b70881248fd8313da7f932e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU.npz": {
+      "bytes": 76229,
+      "sha256": "516d7dfdb30141b1a0de5b722b26fecfbfcc1fe6633f8da692ec5fda6b283e3c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU_denominators_and_CMR_transform.npz": {
+      "bytes": 18229,
+      "sha256": "583ff13d23ddd6a560d901f00fdae1387f870d261d8d2976b1e886dd443f57d1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU_effect_Jacobians.npz": {
+      "bytes": 1342,
+      "sha256": "4d7136c0cd3cf5926f7a2d29097a2e265cadf8b527f0ae16366ed6df05a70490"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU_effects.csv": {
+      "bytes": 1417,
+      "sha256": "cae38bbc19246935156a65119f372c8e2837b085dff23b2c40b06813128a6681"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU_initial.npz": {
+      "bytes": 367,
+      "sha256": "c01d53e9b81a0a2ededb55dd3f8c6d05050c085ae21e0cf65525bfe20fede8d8"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU_inputs.npz": {
+      "bytes": 33089,
+      "sha256": "9e689402b68a5cc2a443a7666346263b4a12da88066dda777d8d4154dd2cf89d"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-O-JU_iteration_pending.json": {
+      "bytes": 4992,
+      "sha256": "f96c81bdd0d89f3b122c3f867c170059fb90150a4763d0befbe62f8e0914fa2b"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B.json": {
+      "bytes": 5403,
+      "sha256": "73dc8eebfb0ed2024446abc3cde4203a45c34f266e1764d5fa405e827f976d4a"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B.npz": {
+      "bytes": 69105,
+      "sha256": "278bda67c5445dc148584d0f35770e7e545e560b0b38e3c07b93ab3a96bdf5d4"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B_denominators_and_CMR_transform.npz": {
+      "bytes": 18219,
+      "sha256": "2a00f5800f87768f679fb8431ec57ad057123ca55d56f2cb9dfc2bccc8238f8e"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B_effect_Jacobians.npz": {
+      "bytes": 1154,
+      "sha256": "fcea82ab243b23747cc9d386f241de50ba6a9cfdd2b583081d2e352fd70b2a0c"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B_effects.csv": {
+      "bytes": 1212,
+      "sha256": "b65fb848ca039d479f353dd653ceee01b0ff725d3cf423b0a1bf8eaef8fd38d3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B_initial.npz": {
+      "bytes": 358,
+      "sha256": "ce8b210a384ba7465e4da2bed6d58f76edc50ebb15f2949ac30b856ba6f23991"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B_inputs.npz": {
+      "bytes": 29773,
+      "sha256": "2049a1d19740495a7a3c663aef70b59813001c3b2bdf69895c879703d4c626e9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-B_iteration_pending.json": {
+      "bytes": 3579,
+      "sha256": "35739c7a809b9ddb9d37bfd2c86f73043e2dd24f5ac5e09f207892ccb7f90fa1"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF.json": {
+      "bytes": 6817,
+      "sha256": "2678c0bed8aefe5cf9e18b4ab4517c4a093da684f2231794000000741df081dd"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF.npz": {
+      "bytes": 76325,
+      "sha256": "0be23f0394f19032dbeb758f22763422bf59fcd0e5a7681750466e971c9c7904"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF_denominators_and_CMR_transform.npz": {
+      "bytes": 18228,
+      "sha256": "c601cf49c3665d408dafb5bde33a795e4424d84b8d3d7a34a5e932cc027cfd48"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF_effect_Jacobians.npz": {
+      "bytes": 1346,
+      "sha256": "a81a36c3f2db5d7972b2a78087f0410b6be8c9c037751efb09625e0a049a2028"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF_effects.csv": {
+      "bytes": 1427,
+      "sha256": "804efedde7a8afa12a214e5657d4738153e516d723221ef5057b1f30d9df4ca3"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF_initial.npz": {
+      "bytes": 361,
+      "sha256": "f02d986ef26f720e7672afa8d895fa210aa72a6bd626de4575d187f7f1f86ae6"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF_inputs.npz": {
+      "bytes": 33280,
+      "sha256": "219fce927c1aa64c7b5aaaccca595c02d32051956ad873f5e8b0ddca05aaf476"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JF_iteration_pending.json": {
+      "bytes": 4982,
+      "sha256": "a45315009c35523ee84ff734734dd575363e36553c53b7d5d284af615b107c21"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU.json": {
+      "bytes": 6822,
+      "sha256": "dbff04adf368d64598c8ce12aede42539b0f1d366c41249d96f885e0fd70c1bd"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU.npz": {
+      "bytes": 76322,
+      "sha256": "ea0119df20a5915cf3f6f4350ffee157788e10777b45f9cbbc4be77a274608eb"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU_denominators_and_CMR_transform.npz": {
+      "bytes": 18228,
+      "sha256": "a705e3e1b41596761de93c866ddb4fa52b3994d1e9d3b817eda8609c1f6e4478"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU_effect_Jacobians.npz": {
+      "bytes": 1342,
+      "sha256": "3845c44b759a2293d1c492f70557fa25a545594fc37a3484067dd4a4835c635f"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU_effects.csv": {
+      "bytes": 1417,
+      "sha256": "080ee82c1f6da8da6cbe0cfc377aba974d92255be47aafe6cd09c4113d4b3dab"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU_initial.npz": {
+      "bytes": 367,
+      "sha256": "e26efe300ec2cbcae8ab1f46aef4822736671d6f7e1c2e7a26c496d61bd81412"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU_inputs.npz": {
+      "bytes": 33279,
+      "sha256": "4b37f405fb2fd2bb640b061c921f7514f86af4c9853cea09b78b148da2a70be9"
+    },
+    "finding/assets/taipei_intersection_nonintersection_accident_burden/models/C7L-V-JU_iteration_pending.json": {
+      "bytes": 4992,
+      "sha256": "24ac8cdd0805ae8b13becfb344917919e0ebf9031cddf708c40db7bf1e1374cd"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_annual_comparison.csv": {
+      "bytes": 383,
+      "sha256": "215952c05bc306fabef8079a4d5ef85a48b3928913485f45f0aef5d71c9921b1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_baseline_topology_comparison.csv": {
+      "bytes": 9600,
+      "sha256": "c7017faadf9b353b6e7f383da30085e763f68aed76401ba9d86d3b1535ddb47b"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_effect_registry.csv": {
+      "bytes": 10591,
+      "sha256": "e13a31b70bb5b4080398e9dd56120c2f45d444c1eaff062d7be1d776c25ffa25"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_lodo_results.csv": {
+      "bytes": 405,
+      "sha256": "7e308a905eca2f6186f5ccdf249fc4e8990ab5341cccd1e8471e6e366bb443a3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_main_comparison_table.csv": {
+      "bytes": 669,
+      "sha256": "7bfe7a97fb9ee76b700a42ada6444993ccb44f955af92517a08a11b13fc80d0c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_measurement_sensitivity.csv": {
+      "bytes": 383,
+      "sha256": "215952c05bc306fabef8079a4d5ef85a48b3928913485f45f0aef5d71c9921b1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_model_results.csv": {
+      "bytes": 2254,
+      "sha256": "136c35bcc8e8ad3679163252c9b0e2eaafbcef728cb31f3f0ca27f05c8552957"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_residual_diagnostics.csv": {
+      "bytes": 2388,
+      "sha256": "dc9927d4ab56dd7c970c8213ccf17d6fd14c9bd7c0859c9038f9b8e3fd000456"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_standardized_predictions.csv": {
+      "bytes": 30757,
+      "sha256": "72ef0568c765c0a257d0a4c7df85b2b3371dd797bb73ecbbdce026d3f97a0158"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/chapter7_burden_support_standardization.csv": {
+      "bytes": 1105,
+      "sha256": "1ea57a38738411fe82f32c52ba71b438474ab49f9aab599f408cfb87793b18c6"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/F08.png": {
+      "bytes": 58205,
+      "sha256": "df36c93919066cd0063801dd2f74d7620dc061107a3759fa02e63ffe912498b1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/F09.png": {
+      "bytes": 59845,
+      "sha256": "e9d056931ee3fc1861c7cde8a438a547de6f4e823add7c9596b3d27caaa7c662"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/F10.png": {
+      "bytes": 58247,
+      "sha256": "32cd92187f990ecbf020bd4ba9e7d9f8c9e65e0f40455d0f0b6ce5d9f32bc8e8"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/F11.png": {
+      "bytes": 84671,
+      "sha256": "d0999cd47d535bd689f83dd18776d980bd9698cee39699e041458f55d55eefe8"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/F12.png": {
+      "bytes": 165523,
+      "sha256": "61729b73fa4a58742097cd92b8cd8148205dd068ca8b2f62fee272878be517df"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/F13.png": {
+      "bytes": 49198,
+      "sha256": "2b6552711c6768a4ac02f418881531617a2b19e4c0527a3c9c0ad832e20a6b15"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01.json": {
+      "bytes": 6730,
+      "sha256": "4a693c120afc140b56a743318d2a6d911d43973056c4de81ba1575dfb3015db5"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01.npz": {
+      "bytes": 70987,
+      "sha256": "4f1b0cbc84329218b569f3cffeaba69e7f7ac5a1d78cc97107a93f4019a9d054"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01_denominators_and_CMR_transform.npz": {
+      "bytes": 17161,
+      "sha256": "fc5a9d325c2896dad402af88be4b818a31f86c0de255e6cfceea6b2b6eb85019"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01_effect_Jacobians.npz": {
+      "bytes": 1301,
+      "sha256": "0456073521a6e94973133c9e9260a35dd4eea148915a56ac5e590aacb797a3c1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01_effects.csv": {
+      "bytes": 1470,
+      "sha256": "9c53b8399bf0f949f79f5fedcca6886d530a4fafc66ddb136be02116cd6818d8"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01_initial.npz": {
+      "bytes": 359,
+      "sha256": "ad23921ee0528909b29d50784afd1182e8ff93ab13f5d7b246f1d08e78cbeed3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01_inputs.npz": {
+      "bytes": 31045,
+      "sha256": "4dce85074d83b197f6a706622a0a1232e8afcd43fad1d9ca7480b9d7e23228ad"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO01_iteration_pending.json": {
+      "bytes": 4887,
+      "sha256": "25714551af31fb5e615996b2dd2b12b7fc4807311100efc6c10c29c2e3006d41"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02.json": {
+      "bytes": 6709,
+      "sha256": "194ba960657e8505572ca1d5d03c6f2db2bfa0ce6877e232eb89cee3a9e82fc8"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02.npz": {
+      "bytes": 69733,
+      "sha256": "3d5efeb69980dce2e3eccd042f2554f774b5e04d4b47bdb3f91f6c4e2fa3dc1a"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02_denominators_and_CMR_transform.npz": {
+      "bytes": 16921,
+      "sha256": "e6fada5423b3caceecc3bed818099dd77a862884c7543df9b2ca0e64690847c4"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02_effect_Jacobians.npz": {
+      "bytes": 1300,
+      "sha256": "6d350a36b7c7c68f54beee2f2cac56f439e03e83edc3f04e8601615b7ca1662e"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02_effects.csv": {
+      "bytes": 1474,
+      "sha256": "0c872a008bfd6515ae8b332968e7bce85d44613baad040463d959aca328ffd49"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02_initial.npz": {
+      "bytes": 358,
+      "sha256": "0f14fba8535be8b803d4c738c02a6fc955ce5ff56d36e242b74f96720906b534"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02_inputs.npz": {
+      "bytes": 30509,
+      "sha256": "29dfc740c5ba206cf2563842726c36dc25be2b2aa117e1fd60eb9a84b02fadb5"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO02_iteration_pending.json": {
+      "bytes": 4875,
+      "sha256": "c625f087aae2af91fbc5170bb0d7932cce17b94896a0e1fc94e34bc40ed4b0af"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03.json": {
+      "bytes": 6718,
+      "sha256": "1d45f3b073509b48474be226efb4f44e2f41f22d64d3637e6ddd9df45e3bf5bd"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03.npz": {
+      "bytes": 67853,
+      "sha256": "4a0c17fe4224de4bad8c17ae63274be9e61cfbb5f4b87b070592ec579b7e46b0"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03_denominators_and_CMR_transform.npz": {
+      "bytes": 16562,
+      "sha256": "f88e5a5132d9a43b58451c736a676631c441e99ca7c4a67fc79504ca64510feb"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03_effect_Jacobians.npz": {
+      "bytes": 1295,
+      "sha256": "9544a44f779d4169e644ec68f95f54b7bc96e671222a73c97a679b7db135b6b3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03_effects.csv": {
+      "bytes": 1464,
+      "sha256": "7667c03597d9aedd6c78f19899d13889218daab0843d21d1e4345ffc885e9211"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03_initial.npz": {
+      "bytes": 358,
+      "sha256": "2846afcb72d447ffd327c104c8daf00d01141dfa9c6ab73651dbbb9f2204bbe2"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03_inputs.npz": {
+      "bytes": 29683,
+      "sha256": "8c19131d0fd19fcbde45aeb6c8d875c0531cb53e78cbd6d60ac3c75a0801cd33"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO03_iteration_pending.json": {
+      "bytes": 4877,
+      "sha256": "747942e5e31a12f47a0d1c66d336a111f3370250dd3bf4c50481d8cf933e9bea"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04.json": {
+      "bytes": 6716,
+      "sha256": "9e971cc28999f5b1ebac0213f2abfc85e44f320bdfaa3a1e567c509d1998c550"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04.npz": {
+      "bytes": 69392,
+      "sha256": "242331f874113c11df362dddc4f604537a422fa594d79d2457b7fad22d6e3d1b"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04_denominators_and_CMR_transform.npz": {
+      "bytes": 16883,
+      "sha256": "c1f91092c6e93c6b8aaed7b483585e4a35351a72f8a3ba30003fab593057296c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04_effect_Jacobians.npz": {
+      "bytes": 1291,
+      "sha256": "996a33c4f1cdad003fd575e9926c47e35d9496111bffbf1fabdbb2337ef3e3e0"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04_effects.csv": {
+      "bytes": 1466,
+      "sha256": "8f7c5df16a9d514e5ad2f5469d120f6af0d80b1225768b3395f55b8c9b1d87b0"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04_initial.npz": {
+      "bytes": 358,
+      "sha256": "b43c5194dd086babe3a8970e9565b859e63dd50e44ae1b2286e32f88d85f8d71"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04_inputs.npz": {
+      "bytes": 30324,
+      "sha256": "48183593cbbc0e9526f0ed48aabf3221246d3f9c2ca2dd0e5b94d0b6b875823b"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO04_iteration_pending.json": {
+      "bytes": 4873,
+      "sha256": "e88557e1175ecaa93fe8a47b33232a5da74c3ce456ebcbf2a01de6083e6b687e"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05.json": {
+      "bytes": 6714,
+      "sha256": "f2dc27c0af6d55537a259c7d13d9b8bc149c0f5f8088a53f6530b59bd63c42f4"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05.npz": {
+      "bytes": 71170,
+      "sha256": "204c992c48cd4c6327121d24fb1c6d203ee9657b44f1d51fdcad9b2bf118b78c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05_denominators_and_CMR_transform.npz": {
+      "bytes": 17200,
+      "sha256": "5032fd58c9c184cae1f77bf879fab4fa9527328fed2f76c50d3bf2fd5a32da4f"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05_effect_Jacobians.npz": {
+      "bytes": 1292,
+      "sha256": "824bcadec9a13fd50f6786e25694cbe2e187c48b90803a7eea4e2e3879221a3a"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05_effects.csv": {
+      "bytes": 1468,
+      "sha256": "c95c3c85a60c17640b3fcdaee3b51d42dce51752f24ced9b60f324cef5d2be73"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05_initial.npz": {
+      "bytes": 358,
+      "sha256": "beae9ae47b88696b6006d32ed51c0089ac940ceab91d640edff42af95aaeeb77"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05_inputs.npz": {
+      "bytes": 31107,
+      "sha256": "a2a7a84c50d24bc60af9e3e481a54673d94fdb96b243a2c64e39513d9b1fdc2d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO05_iteration_pending.json": {
+      "bytes": 4871,
+      "sha256": "036317f6fe167a4e1131d251a9e1367410f15a2df6e1c4fd6046c91f4a8a11b6"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06.json": {
+      "bytes": 6719,
+      "sha256": "91f982cb393031ed4294253ff1578d9840e8f4b28c1e6b38c8bb9661a7c68927"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06.npz": {
+      "bytes": 72175,
+      "sha256": "04e77213b0c82c1539de8921a288d308ccc3fd936abb0ceeb5900a550f486b73"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06_denominators_and_CMR_transform.npz": {
+      "bytes": 17408,
+      "sha256": "892a26ebbb009e63839d2799ad1c2fa4fa985e9473a6a5947e0ff848c4fd673e"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06_effect_Jacobians.npz": {
+      "bytes": 1297,
+      "sha256": "2b12636dc1d221c511dd1ae10e3359d3ca924ce0dc80623c9af003aa3fe1af65"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06_effects.csv": {
+      "bytes": 1473,
+      "sha256": "e66ad20874d7bab9b7aa32eefa55de33e8cfa2759c4cbd5be70bc2f9a870c76a"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06_initial.npz": {
+      "bytes": 358,
+      "sha256": "a93e57cd7068961a69d45677b74415cdf8d86152aed19fa0a84643bb0b4824fb"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06_inputs.npz": {
+      "bytes": 31524,
+      "sha256": "db697b9dce24433e4cfe46bfe5d6c84ed28b3826ead6697f14ac321de4735c6c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO06_iteration_pending.json": {
+      "bytes": 4876,
+      "sha256": "48aa57523a72a04c802bfb1e74e7af431398485c3f06a515048b562b3f14016d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07.json": {
+      "bytes": 6718,
+      "sha256": "75459fe80a073725ff53bb604e6b95aa6ff2f3601d135894a6e3d381220fb6ef"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07.npz": {
+      "bytes": 70451,
+      "sha256": "a6644eac1a52caf9b30b4c2c78ad28712ba869157254e7e5e729476c83aa7fd4"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07_denominators_and_CMR_transform.npz": {
+      "bytes": 17085,
+      "sha256": "d39db1a07f3137d8d325343e084812cf2a73fd816443f501c6c21ccbe4cd04c9"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07_effect_Jacobians.npz": {
+      "bytes": 1294,
+      "sha256": "ac358d7d0d5e9a69264657824bbb45917f185ef95684971c55840aeaa7b3f638"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07_effects.csv": {
+      "bytes": 1474,
+      "sha256": "ce653f1a8dab756bc1f7d8c1e7c6f936d3acb5ec4d358dcbade111b769695400"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07_initial.npz": {
+      "bytes": 358,
+      "sha256": "a89831d119a6c8a70c0343efbcf11be1316cdfd09d3ad18acbc2c487e900f26d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07_inputs.npz": {
+      "bytes": 30779,
+      "sha256": "1ebe5a474c78fef2efe0bb6b5bb88c4d62b1f7253c97eb390974e37a9d85bd92"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO07_iteration_pending.json": {
+      "bytes": 4879,
+      "sha256": "51549b39b7ab7e2c84c8e52ef2329d04e332d81341aff78acb7d4ddf99a71762"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08.json": {
+      "bytes": 6726,
+      "sha256": "f05ba28eaff819e5aef1da4aedcd7d5ade1d3a3dc6aee063a5cff293662dbff8"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08.npz": {
+      "bytes": 69520,
+      "sha256": "0d89879b80eaed1813fe3876e34d10cc1113cdd1c1f96cf1832f4e949d4fb80d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08_denominators_and_CMR_transform.npz": {
+      "bytes": 16853,
+      "sha256": "513ce3c458909b694b37a868c99627be0335cf67871a52377f2db35aee691927"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08_effect_Jacobians.npz": {
+      "bytes": 1297,
+      "sha256": "ba9ec22acda25a59d4c3d9992ad8da0fadd159020acaddb17ee80f2ad38f645f"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08_effects.csv": {
+      "bytes": 1467,
+      "sha256": "e88cbe2aff94dfa9276c273c4861ab21ed1e8dd34b5b62e23e6f4b9d297fd870"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08_initial.npz": {
+      "bytes": 358,
+      "sha256": "4c8dc8d23a852325ea2cc0e5e3bb321eec56066b23595cf7509dbe72756dfc5b"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08_inputs.npz": {
+      "bytes": 30364,
+      "sha256": "864dda62858979759f5ee30e3c5d16283305c82c75db97564ae010dbb14abd49"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO08_iteration_pending.json": {
+      "bytes": 4878,
+      "sha256": "efa462a18afc262260503e154f545abbd68cae0722b08f8f3220e9da43242af8"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09.json": {
+      "bytes": 6740,
+      "sha256": "8a11387df4f800f55623cbd1f820a5c65430b8bbd66d3cf98a6ec6f09f767dbb"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09.npz": {
+      "bytes": 72999,
+      "sha256": "d6e18a5de012db0a1c9d6ad3dac9bb23f7a414664fd67a3dab9853be31b90f82"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09_denominators_and_CMR_transform.npz": {
+      "bytes": 17539,
+      "sha256": "37a19310b648110518b38ce8f978767290eb8a45fbe26dc97557b9a1a6d8b969"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09_effect_Jacobians.npz": {
+      "bytes": 1293,
+      "sha256": "ca222fd3e9b2b12f894ddb3f9afaf8a46ce7c4dea7c44e74668b6eed62a786e2"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09_effects.csv": {
+      "bytes": 1472,
+      "sha256": "819c618403ffb4e9e44ee99d2f56e879a4969daeb28cd0c457111e1bde1e36c7"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09_initial.npz": {
+      "bytes": 358,
+      "sha256": "b21ec377fe7d88cc0b959f4dcaf885120414859a0fbb48c9b1d46925a94cccd3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09_inputs.npz": {
+      "bytes": 31856,
+      "sha256": "ccac94d20678509ca9a571ed0f61ced73253ee9f6324acc337c8f2bc3e584bf3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO09_iteration_pending.json": {
+      "bytes": 4897,
+      "sha256": "64a39a0330b5ea82b7364d87d818949aa5c58a2274653e8a0e8ff78311daf2bb"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10.json": {
+      "bytes": 6731,
+      "sha256": "0a07877c6ee928ceca6c5720c45f5f04b0745fbe4b2bf115dc1de23d84c88e66"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10.npz": {
+      "bytes": 70099,
+      "sha256": "33b7e0cbddfc63ac3c7c1a6350fcdc852364d0f71042f9485693d3da1ee9026f"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10_denominators_and_CMR_transform.npz": {
+      "bytes": 16936,
+      "sha256": "390f37caa10a9d8585160daf38411f538437800cbe9627ad5e5fb052361542d0"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10_effect_Jacobians.npz": {
+      "bytes": 1296,
+      "sha256": "f135027fb8c94dc9e300dd152923a1230063fabdc190115c0c52ec1887ce078a"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10_effects.csv": {
+      "bytes": 1469,
+      "sha256": "e872cfc576c8782c9735c75ec52e1fab1ce87da4eaf656da172aeaf5a5b81766"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10_initial.npz": {
+      "bytes": 358,
+      "sha256": "1951a20b9eb34b08f0f9c1362d765f791f7a60fc7e6d3e071fdd4b64e0fc1430"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10_inputs.npz": {
+      "bytes": 30638,
+      "sha256": "dfac0d21828210c10c93016746eccdb97c9d92add2f6b15b7d101797529c38c9"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO10_iteration_pending.json": {
+      "bytes": 4887,
+      "sha256": "f815622079bd52ebcd84c61e5856a4ee9f05c6a2b2452287514c81ae079f113a"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11.json": {
+      "bytes": 6717,
+      "sha256": "f4ef78eeb73730ce263a7ba12e2f244383da525754fec9e85832564f943abee5"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11.npz": {
+      "bytes": 68219,
+      "sha256": "67ce110faa5997c8ae5c5bd2d491a58c598c0f80e35ba4d8c140e4878ea3d466"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11_denominators_and_CMR_transform.npz": {
+      "bytes": 16613,
+      "sha256": "6d34dbd3a1b20f24b74536a198e0c19aa77572ec7137d8cf6960424e5d1d7959"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11_effect_Jacobians.npz": {
+      "bytes": 1295,
+      "sha256": "795c145944e7e205ed01b73995b7c11cc077763aa656929418336d86f0e0a8fe"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11_effects.csv": {
+      "bytes": 1475,
+      "sha256": "f50a6189469691139313c5f27c8b67f66ae2f30f0f7021b6933cdaeff604509e"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11_initial.npz": {
+      "bytes": 358,
+      "sha256": "1cd7bb595cec86510729cbe8989846d9b65402f213aa8c6497f538f196e3df40"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11_inputs.npz": {
+      "bytes": 29825,
+      "sha256": "1faff5bcf22fa731c359e852b77da47aaaf378f8cc72da9e4fc65c28a3841491"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO11_iteration_pending.json": {
+      "bytes": 4876,
+      "sha256": "b976465e0a75cde7f43141cdddab86ffae07661e9154e5b7911e559f7c04a7c6"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12.json": {
+      "bytes": 6712,
+      "sha256": "b0bdb197d5ead5ba2d4af7e5f7b7e84a221988987e3ec8214c4de9cd5e5747d7"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12.npz": {
+      "bytes": 69602,
+      "sha256": "4a768e3cc56051f40bc68ff1aeee3a95572d97ef67a7f30d4ac779a301832fb3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12_denominators_and_CMR_transform.npz": {
+      "bytes": 16865,
+      "sha256": "1d77de13ca71f5ca67422f020e8d7ecba41f27563178507904e690457e52a7f9"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12_effect_Jacobians.npz": {
+      "bytes": 1291,
+      "sha256": "50f7033bf0702d4ca07526b1c93ba3c52508ad5dcc3fc74b2b76b0f72aa513a8"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12_effects.csv": {
+      "bytes": 1470,
+      "sha256": "34674f30d7c3d15f92429783e832487013550807c46e2bb668665e276a3ba448"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12_initial.npz": {
+      "bytes": 358,
+      "sha256": "6eeb3dc3f543f113e260725d3ac52c8d24d86b71f484b8030a055351bfc05393"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12_inputs.npz": {
+      "bytes": 30441,
+      "sha256": "371fc53ba3a2964ce0249fe8502ebbda164bece87f0023dbafbc3d8f044e2188"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-LODO12_iteration_pending.json": {
+      "bytes": 4874,
+      "sha256": "a29855dbf0ce592f7142c282a9805577b2f000896dda6e78a49f23199e8fcab3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024.json": {
+      "bytes": 6829,
+      "sha256": "bdcbb02c4b57bee4c6012d544a52883ba600d878d95b64245d1162836e28bdb1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024.npz": {
+      "bytes": 76208,
+      "sha256": "7406b954a66054d80a6bca03d0850c02af500fc2ced52c54c0e0f13dc938aee3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024_denominators_and_CMR_transform.npz": {
+      "bytes": 17715,
+      "sha256": "8579904c93d82982774901113aaa6c5020852188b62642c78ec08b49cd20efa7"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024_effect_Jacobians.npz": {
+      "bytes": 1340,
+      "sha256": "ec739bd9a32c33eaeffd11408683240522c16680e2aec31186cea4a66c23f6ac"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024_effects.csv": {
+      "bytes": 1447,
+      "sha256": "bcc08cdc5dfcedb40ccfaccc5d9a846a721471cd6895fae8ba0e45a7498d04f2"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024_initial.npz": {
+      "bytes": 367,
+      "sha256": "ad467f17660a53b35f686bc9f8df6c638c0fab596df5468ce3ff8c5e26f0f386"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024_inputs.npz": {
+      "bytes": 33111,
+      "sha256": "1408478253369825c094a1cf2ee14e676c3f92a111841293d0d6dcee483ff24b"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2024_iteration_pending.json": {
+      "bytes": 4994,
+      "sha256": "f9d0cb85d057338652d61382efdd855446710fbafaa873eb8403b751b3ef26f7"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025.json": {
+      "bytes": 6840,
+      "sha256": "a653ace0e6745f1c057e7b58b640a7d92fa4c7ef502d7113c2bbbe9b46d86b41"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025.npz": {
+      "bytes": 76164,
+      "sha256": "6f4de9ee1f3613fe5433378d35279768c8b4a5f6f355a9ff66b875de754f9dc3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025_denominators_and_CMR_transform.npz": {
+      "bytes": 17744,
+      "sha256": "fa46fdea083d1d183c0a6ff14342c91e15dcf65ac1d9e4cfdb3a6c4f2ebdf6c3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025_effect_Jacobians.npz": {
+      "bytes": 1338,
+      "sha256": "310ac4aee8b5ea090ece6d9b7a85a5aafee66ee398acecb33904e8304394d927"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025_effects.csv": {
+      "bytes": 1450,
+      "sha256": "f401a4ba9b28992da3e0ceed2e25dabd796cb4de213ff938451e97c23a0eec48"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025_initial.npz": {
+      "bytes": 367,
+      "sha256": "ad467f17660a53b35f686bc9f8df6c638c0fab596df5468ce3ff8c5e26f0f386"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025_inputs.npz": {
+      "bytes": 33107,
+      "sha256": "bc7bdeb7a200855b8acce0fda0d6ce900ec4524de4f00b6146b45c5909e914c1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF-Y2025_iteration_pending.json": {
+      "bytes": 5001,
+      "sha256": "795bd08c00196c9a602d871efb3bd8c0d7787e1e758abdef47b670dfb3d5c71a"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF.json": {
+      "bytes": 6839,
+      "sha256": "9217c8ceff772a56faad707130bda7b70c64dbcb1e3ab1f1786b6671c168c4e4"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF.npz": {
+      "bytes": 76377,
+      "sha256": "fd791c40ce5ae0779570d99c966d4a1528076959892e8553bcaf3298c9932019"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF_denominators_and_CMR_transform.npz": {
+      "bytes": 18228,
+      "sha256": "8b1b61c7162c9fabfc6315ac8a8b54b5de0fb4ffcc6b89f845edf1cc29758aee"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF_effect_Jacobians.npz": {
+      "bytes": 1345,
+      "sha256": "a3e16e94e025eabe6da366bc89bc5f8c9675b6f06aec5ed1590b106ec467e973"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF_effects.csv": {
+      "bytes": 1421,
+      "sha256": "daa9cbba2d4d57b7a53fe827fe592126d43a7aab0be91812a1bdf88a5861c410"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF_initial.npz": {
+      "bytes": 361,
+      "sha256": "6d132e4cdcf28d5da1fd24ad4d5f04ddc0cfe6f91004b4525dfc4a2090932bad"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF_inputs.npz": {
+      "bytes": 33262,
+      "sha256": "645b9dd56e21665fa8a63ff21c02f0dd35047448a19b3b8209f6e5f2560f63f2"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JF_iteration_pending.json": {
+      "bytes": 4991,
+      "sha256": "1faf026dbaff63812e495626debe840edc811559ba8a56bbf846cc28ee9912f5"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU.json": {
+      "bytes": 6830,
+      "sha256": "fd433c5a586f3f16b24d8bcdee1503ece5ff0a944067086a70d8bb29d76329fa"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU.npz": {
+      "bytes": 76338,
+      "sha256": "8faefcc078f7d32fb7adbba61d4c428ea23a6c697d8db24f2da1b25d3acf6611"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU_denominators_and_CMR_transform.npz": {
+      "bytes": 18229,
+      "sha256": "d20f75fea2a2a47c66f5e2256635c9911ec1de3826b19ce2925423faf6add289"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU_effect_Jacobians.npz": {
+      "bytes": 1342,
+      "sha256": "74d233b40c8381f2e878e42382d7c5e6241d071e4456898d65edb4a893a4ceac"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU_effects.csv": {
+      "bytes": 1429,
+      "sha256": "cca473b562cb8dad2ffae843047b783baf8fa04523567c4c0f231561f7b797ac"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU_initial.npz": {
+      "bytes": 366,
+      "sha256": "4af0ca1144191477e3b32fc40ac1567dd6a76127b35eba15c91642519453521d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU_inputs.npz": {
+      "bytes": 33261,
+      "sha256": "75c1fb978d0c79ee0d4f7c3e79a50fa7382a3cab738bcb0649baacc177724a63"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y1-JU_iteration_pending.json": {
+      "bytes": 4990,
+      "sha256": "3954ca1ecbab0541015ca49b74ffc81adeded8d56c21db1e300473ddb9c44b16"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF.json": {
+      "bytes": 6824,
+      "sha256": "ddef7a20999f052a3d76dd83c98f80c0165e658539852a97c79af8433bf3a632"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF.npz": {
+      "bytes": 76432,
+      "sha256": "e35f929abaa7c40205e2e808046791b9fc414e265064253015216d2ead7d3195"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF_denominators_and_CMR_transform.npz": {
+      "bytes": 18228,
+      "sha256": "b1c3b9594649657ff34598adae9fe211bac3c8d3a3c5a1ff8420ed1cc0454546"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF_effect_Jacobians.npz": {
+      "bytes": 1338,
+      "sha256": "5f2a94884acc410824594b802b342459a849092ab37b749e47e4fb91f67f542d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF_effects.csv": {
+      "bytes": 1486,
+      "sha256": "aae671d8d2ee94f677b4cd0b271b97aeb5de0cffbc85ffd4255f6219be9df961"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF_initial.npz": {
+      "bytes": 360,
+      "sha256": "cbbf59347bbe6426eb64257a37a2fc54e67e41724685ec8e491a10d3897495c1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF_inputs.npz": {
+      "bytes": 33354,
+      "sha256": "8dfb656b4ffe7ce6086accfec68c8249d0f851e45e0c61fff5f8bdd473acd47f"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JF_iteration_pending.json": {
+      "bytes": 4975,
+      "sha256": "313e6f03ebeb96dd3376794ad8cf04ff4ffaae35bb341a5eccb4f54862efba43"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU.json": {
+      "bytes": 6830,
+      "sha256": "705f9e8c0ce628f40d943b2f9eb6430abb6181b83321c6113a614ef1ceb6b1f2"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU.npz": {
+      "bytes": 76436,
+      "sha256": "58d6cbcf78b4d9f9e1d50f2fc9f285a0df2d8be7e10f7ee6c7f1ea934e8eb889"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU_denominators_and_CMR_transform.npz": {
+      "bytes": 18229,
+      "sha256": "440d5e221b2770599f57bce17ba01d4db8b3865367feaa292db4e509320907ed"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU_effect_Jacobians.npz": {
+      "bytes": 1341,
+      "sha256": "d50bf31adc29f3f186f5bc3a443f59d1f5f63d4645bb1146b43ec77368e490e0"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU_effects.csv": {
+      "bytes": 1492,
+      "sha256": "0d61e2f8ba36cbf338dfd5523bd7ff353fcf73eb0d75da2ba1bb891d85e8506e"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU_initial.npz": {
+      "bytes": 366,
+      "sha256": "9ffc03a0277ef61a82db96295a477000e6ead9ff09e7d88aae5d8aa6bbf47791"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU_inputs.npz": {
+      "bytes": 33353,
+      "sha256": "5ba4ad7aaabafd7a8cf8ba350c082447f52be201bc54cfa86a54dc4143553a9f"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y2-JU_iteration_pending.json": {
+      "bytes": 4992,
+      "sha256": "b87d0d41e3ad0cf940f22d27b2aa0ce3224c926c73ca5dd78d765d55c6af086f"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF.json": {
+      "bytes": 8008,
+      "sha256": "caa1687cadd2310d510c035215541b88e28e5076d5dc48249cb521fb85ef0d62"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF.npz": {
+      "bytes": 72327,
+      "sha256": "d25da7ff9eed74710368f0240ddcdd6730b6a93308a922197e6371a60feb0f78"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF_denominators_and_CMR_transform.npz": {
+      "bytes": 21709,
+      "sha256": "27ed38914f6fa8214b79a00f487cebc38acecbb62062466a16323b4cbafdc07d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF_effect_Jacobians.npz": {
+      "bytes": 2181,
+      "sha256": "75c219302c3b30f559b02e428e925744b50b1fc801d432215e9642cb9339f71b"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF_effects.csv": {
+      "bytes": 1663,
+      "sha256": "e90ed9c59b56b25bfbf9102d2b8d052ea7aaf058e891a4dc06803b223734832c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF_initial.npz": {
+      "bytes": 351,
+      "sha256": "d383084bb877fb8001b435c9c6a0b2d5d3e3ab88755b0c2616f1ac3698304bb2"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF_inputs.npz": {
+      "bytes": 33163,
+      "sha256": "c1f43c4250474d84d3f3f2cdf5e98f712b2ff13f46223c86479ea3297f291658"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JF_iteration_pending.json": {
+      "bytes": 6152,
+      "sha256": "9afa06bd5c263ca9592b2be656cc21b906beaefa5ab6b1ce889b0201409fdf7c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU.json": {
+      "bytes": 6703,
+      "sha256": "2c18651aa2c1d6d5d8ab8a1fc3df646d40ff2c02e5bc9469282f13b873866c63"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU.npz": {
+      "bytes": 72300,
+      "sha256": "5843c5af454e27610717f72efdd1f00816d43bc34cd68f7d40522a1d062c382c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU_denominators_and_CMR_transform.npz": {
+      "bytes": 21712,
+      "sha256": "614229477ac7f2fbba553c9fd41301a2244edceb687cccb05d9c4931a12ea943"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU_effect_Jacobians.npz": {
+      "bytes": 2177,
+      "sha256": "0fadaeebf43adab8c3bbdbdea0683cca00a6fd66dbb70d9ef21ab8fb162277a3"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU_effects.csv": {
+      "bytes": 1674,
+      "sha256": "c6fffa41216d794fb8c8a775aec1708bd41c5fa5028bc9ea49cbb0878e784634"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU_initial.npz": {
+      "bytes": 359,
+      "sha256": "3ae1695a0bb6c2eab2ed825db11ed94f62cdc6315ba3a5a959ecdaaff749dd29"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU_inputs.npz": {
+      "bytes": 33135,
+      "sha256": "1cad5888f76ac07676788e4841715cceeec8c11ef507c1115d98607fc41e4923"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y3-JU_iteration_pending.json": {
+      "bytes": 4869,
+      "sha256": "d0f4b1feb1f35f64f7655e10fc509578c382517df754c2c18e1940ba87fce88f"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF.json": {
+      "bytes": 5413,
+      "sha256": "63aefae9fbabad49fb8bad741985789d5d7f2620d24d478f6fd4aaf798fc5770"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF.npz": {
+      "bytes": 70912,
+      "sha256": "b645cdfaa807284faf19ffb7fd400f70c7b231acdc9edeb7516e91e64eddf598"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF_denominators_and_CMR_transform.npz": {
+      "bytes": 19313,
+      "sha256": "3cdfc3b9ddaf3cd33c52eae33c73211a07df9c7c3a074562eaad113a59baf5ab"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF_effect_Jacobians.npz": {
+      "bytes": 2169,
+      "sha256": "3a35d7fd07476ea4ba2784c588243c693aa8796ddce6180c8bd4549b52499161"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF_effects.csv": {
+      "bytes": 1867,
+      "sha256": "234fdc1fceb44f634f57817038298da041c1d42bf138527409ddfc6c4e0bbef2"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF_initial.npz": {
+      "bytes": 352,
+      "sha256": "717a97ed333075e7f7126bde206ac7060e71bfae69fd882b090bee28d4e82e1c"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF_inputs.npz": {
+      "bytes": 31698,
+      "sha256": "801ad77eae25eb6b4bf09591ca849578758ff130807104dbf343df6ca37932b4"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JF_iteration_pending.json": {
+      "bytes": 3582,
+      "sha256": "328034a754eba84a905eeb1b2577aeb60c416cfdf1e5622e2dfe90e3f3074cae"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU.json": {
+      "bytes": 5415,
+      "sha256": "378d9597d77e72743f1e1307bb2c7d68449bfdfe320b5c5deccf4b5fa6062a52"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU.npz": {
+      "bytes": 70882,
+      "sha256": "e21d3db853d627a5eabcddf29def69d33829c4c308d236995e8be7b6dc8f6f9e"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU_denominators_and_CMR_transform.npz": {
+      "bytes": 19313,
+      "sha256": "c5c8f7be80dd21f06bbbbf7e514a498091a90c9585d9696ad7c8b7e0b1518de0"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU_effect_Jacobians.npz": {
+      "bytes": 2176,
+      "sha256": "44692a9113d6b3d3db95aec338f083816054fe49fe3782466275e2d1453b1e81"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU_effects.csv": {
+      "bytes": 1868,
+      "sha256": "0afb41be9896c0f711781e65c955cda40dc6f744ed2ac9e28a2bd8b8b624bee1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU_initial.npz": {
+      "bytes": 356,
+      "sha256": "6f8c6316ecd15a1376fe87fd5e8d846083adb8c72a8181c38662d87e45f5102d"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU_inputs.npz": {
+      "bytes": 31670,
+      "sha256": "2fb0ffd3d5642ca51c3974d1b497dc7dab558b9fde9fe5802e33f52adbd451c1"
+    },
+    "finding/assets/taipei_road_network_structure_accident_burden/models/C7B-Y4-JU_iteration_pending.json": {
+      "bytes": 3595,
+      "sha256": "c7129d65cef6b841ad04b37b0b8457a3152c271ee27d9fed17f0fc342c8f98d0"
+    },
+    "finding/chapter7_batch1_analysis.py": {
+      "bytes": 15634,
+      "sha256": "9fcdfd3de0f4f66dc95720c696d692c7c5a110e5269f3298bb83e6bd6ccf77c0"
+    },
+    "finding/chapter7_batch1_control.py": {
+      "bytes": 8721,
+      "sha256": "add14d688fe95189b4fe1a68923f4b524d6792118bb862d9281c6097712db03d"
+    },
+    "finding/chapter7_batch1_delivery.py": {
+      "bytes": 38580,
+      "sha256": "5851bfd36f2d92b3000bdb4a0202755f001eed1e59f71183ee5c6b777f2be840"
+    },
+    "finding/chapter7_batch1_finalize.py": {
+      "bytes": 14670,
+      "sha256": "8c860313d6053c42074c5cf10ea8de188dd82d58312cbe6df2965dcc6827bf55"
+    },
+    "finding/chapter7_batch1_models.py": {
+      "bytes": 26690,
+      "sha256": "4a60bd14f72fc571018de970311764db56f01ab3afa5991cbd4d8ff7ec7c17ef"
+    },
+    "finding/chapter7_batch1_notebooks.py": {
+      "bytes": 26352,
+      "sha256": "bbeda6ada7bff284c8c508ff5fc5b3250eed520b9195a184c7fc80039a97ad53"
+    },
+    "finding/chapter7_batch1_verify.py": {
+      "bytes": 20093,
+      "sha256": "5c1b9993c573283b276788c3ed573f4b1adb59d89bf0ab245cdc398aacd6a285"
+    },
+    "finding/taipei_focused_road_network_research_design.ipynb": {
+      "bytes": 1670304,
+      "sha256": "169215ce1097694cbc380075772fc9da97bd7a0281945396c66147275349801b"
+    },
+    "finding/taipei_intersection_nonintersection_accident_burden.ipynb": {
+      "bytes": 1838112,
+      "sha256": "10711a29cbb62fb05c19ba45c82376c7c0804d0aea3622fcb882281a69610e09"
+    },
+    "finding/taipei_road_network_structure_accident_burden.ipynb": {
+      "bytes": 929125,
+      "sha256": "1db3f2e235ec1b31bc71d4db378a9feda61a357e4b508c1a7639483ee9f52e24"
+    },
+    "PROJECT.md": {
+      "bytes": 431215,
+      "sha256": "6c8de8237f8166d727c6bd7cf8912cefff39788b561ca4fb22c521d937dd6234"
+    }
+  },
+  "excluded_to_avoid_cycles": [
+    "manifest itself",
+    "post-seal verification",
+    "five narrative reports and unit report copies; separately pinned by post-seal file"
+  ],
+  "prior_I15_manifest_SHA": "d18f563585ac8ae41305562cc08cabec366c3f2dd168577fddb63be0464fc0b5",
+  "official_progress": 0.75,
+  "technical_student_acceptance": false,
+  "stop": true
+}

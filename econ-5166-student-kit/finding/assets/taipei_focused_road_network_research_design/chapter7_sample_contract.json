@@ -1,0 +1,40 @@
+{
+  "pooled_N": 456,
+  "annual_N_count": 456,
+  "annual_N_fraction": "Own positive position N; actual per-year eligible sample",
+  "S0": true,
+  "unknown_position": "Separate; never nonintersection",
+  "own_work_weights": 1,
+  "zero_count": "Legal, retained",
+  "zero_ratio_denominator": "NA, excluded only own fraction",
+  "zero_offset": "No add1; block/exclude under named domain contract",
+  "controls": [
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "osm_road_density",
+    "osm_major_road_ratio"
+  ],
+  "district_FE": "Original sorted code, reference first available; 63000010 in full sample",
+  "JF_snapshot": "2025-01-01T21:21:00Z, repeated across years; no road-change interpretation",
+  "data": [
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_focused_pooled.csv",
+      "rows": 456,
+      "columns": 32,
+      "sha256": "6332945a97c2e531233f82118343b02ba97d66b13c1c797c03613763f8f5e283"
+    },
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_focused_annual.csv",
+      "rows": 912,
+      "columns": 33,
+      "sha256": "36bc4328b8f74ed6b04bd37cefc10d7dd75bbfb7eea54966b2ed1bc08d07c171"
+    },
+    {
+      "path": "data/processed/chapter7_focused_analysis/chapter7_location_source_mapping.csv",
+      "rows": 44212,
+      "columns": 15,
+      "sha256": "444d6daceb3bd0530ad8b10480dcf3cf782151b33525e1a37b679c2e78ac991a"
+    }
+  ]
+}

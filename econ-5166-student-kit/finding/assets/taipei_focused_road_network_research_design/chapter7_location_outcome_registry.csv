@@ -1,0 +1,5 @@
+outcome,definition,unknown_not_nonintersection,source
+location_valid_count,N^V=N^I+N^O,True,"Original S0, intersection_valid, no collision-valid exclusion"
+intersection_count,N^I includes original intersection and near-intersection classes,True,"Original S0, intersection_valid, no collision-valid exclusion"
+nonintersection_count,N^O only known valid False,True,"Original S0, intersection_valid, no collision-valid exclusion"
+location_unknown_count,"Ntotal-Nvalid; excluded from location fraction, retained in total",True,"Original S0, intersection_valid, no collision-valid exclusion"

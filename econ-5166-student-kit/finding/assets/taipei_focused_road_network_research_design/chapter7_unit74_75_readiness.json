@@ -1,0 +1,56 @@
+{
+  "status": "Design handoff only; no7.4–7.8 empirical work",
+  "why_time": "JF與I和fraction較明顯而O較弱／敏感；值得提出完整時間與位置組成問題，不能由目前結果推定尖離峰差異",
+  "gates": [
+    "原日×里資料精確ID／分母",
+    "T5與TL10完整閉合及合法零值",
+    "平假日定義與日數／假期來源先核准",
+    "每模型X rank/曲率與來源期相容",
+    "事前預算／停止／對比凍結"
+  ],
+  "options": [
+    {
+      "option": "最小必要",
+      "unit74": "完整T5加入RD/MR/JF的單一等里組成模型",
+      "unit75": "五時段×位置二類的完整10類組成模型",
+      "new_specifications_proposed": 2,
+      "repair_cap": "另議",
+      "benefit": "直接回答道路結構的時間及位置分布，模型最少",
+      "limit": "細分里×時段合法分母與零值尚未審查；無實證結果或推論資格"
+    },
+    {
+      "option": "建議範圍",
+      "unit74": "完整T5主模型＋一個預先定義的平假日二類模型",
+      "unit75": "完整TL10主模型＋JU替代定義＋兩個年度TL10",
+      "new_specifications_proposed": 6,
+      "repair_cap": "另議",
+      "benefit": "以完整組成回答核心，保留主要測量與年度反證",
+      "limit": "日期類型及觀測日數契約先凍結；不另展開所有邊際；同來源非獨立驗證"
+    },
+    {
+      "option": "完整擴充",
+      "unit74": "T5及平假日二類主／JU／兩年度，共8個",
+      "unit75": "TL10與一個平假日×位置4類完整組成，各主／JU／兩年度，共8個",
+      "new_specifications_proposed": 16,
+      "repair_cap": "另議",
+      "benefit": "覆蓋時間、日期類型與位置聯合目標",
+      "limit": "模型多、稀疏分母與共同來源依賴較重；不因本輪正結果自動採用"
+    }
+  ],
+  "recommended_for_student_review": "建議範圍6個規格；尚未授權，若分母不合格縮為最小範圍",
+  "unit76_X_only_selection_rules_proposed": [
+    "在RD與JF五分位交叉層內按village_id排序事前選取",
+    "地理區域平衡、U比例與leverage作事前展示分層；不得依事故殘差或效果挑例"
+  ],
+  "actual_cases_selected": 0,
+  "decision_matrix": {
+    "A": "條件負擔較明確且主要反證有限→提案完整時間／位置",
+    "B": "位置組成較強、總量額外效果較小→優先位置×時間",
+    "C": "總量關聯且I/O相近→保留道路負擔",
+    "D": "效果小或不穩→降低JF或該目標權重",
+    "E": "資料／數值不合格→停止受影響模型"
+  },
+  "current_assessment": "B為主要研究優先序，兼有A的N/I正向與D的O測量／刪區敏感度；不是顯著性分類",
+  "no_external_policy_threshold": true,
+  "approved": false
+}
