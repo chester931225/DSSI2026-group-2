@@ -1,0 +1,13 @@
+# ATER-3.2封存副本與重現路徑
+
+原研究位置是econ-5166-student-kit/data/temp/arterial_traffic_exposure_3_2/；正式副本在finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_2/。ARCHIVAL_SOURCE_MAP.csv逐檔列原相對路徑、原SHA256、封存SHA256及預期Git blob／payload。history/initial_AM兩份歷史診斷對應原evidence/pre_AM_audit/，僅副本路徑縮短以避免Windows深層路徑限制，原bytes不改。
+
+不從正式stage直接執行producer。需要重播時，另建受控獨立副本恢復原data/temp兄弟結構，依source_input_pins.json與source_input_pins_exact_AM_addendum.json取得46＋6份既有精確本機來源。review_input_pins及output_schema_registry記錄保存結果形狀，原original expected SHA不得以新actual取代。code/common.py依原層級與歷史HEAD推導來源，正式commit不同是正常現象，不可為通過重播而改舊HEAD、程式、seal或Git歷史。原研究程式原bytes保存，本輪沒有執行。
+
+依賴包括已接受3.1／3.1B／3.1C交通資格與來源、正式B1／B3環境、temporal joint pooled／annual、保存C7B-Y1-JF模型規格／prediction／sample_ids及原A1／T24精確AM彙整。原事件、原工作簿／OOXML、GIS／PBF／照片、大型Node／Way及完整原生格不包含在本子集，仍需受控本機備份；本輪沒有下載、複製或建立新獨立原始資料備份。OneDrive同步不能取代獨立備份。
+
+完整shared_corridor_background_registry.csv、交通長表及2,580個原局部加權值原件留本機。公開投影保留全部6,441里對及54個原欄，四個省略欄可在完整原件按原SHA取回；不能以投影充當完整來源陣列。全部40Q6精確範圍保留但只能在相同來源層級比較；新版局部權重未建立。原AM初版其餘表、初版圖與提案由原full seal及修訂audit追溯，不把歷史NA誤作現在結果。
+
+本輪verify_archive_subset.py僅讀本包subset，不做研究重播或法律授權認證。Git換行正規化可能使Git payload與本機seal不同；還原時要分別核對原研究SHA、本機封存SHA與Git payload／blob，不能用提交blob直接宣稱原bytes完全一致。不改autocrlf、attributes或ignore以強迫相等。Stage／Commit／Push後實際OID由學生另核對，預期OID不是已提交證據。
+
+正式87%，P21 STOP；不自動進入3.3、不選最終案例。

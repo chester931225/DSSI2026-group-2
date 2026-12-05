@@ -1,0 +1,32 @@
+{
+  "created": "2026-12-05T23:54:27.769883+08:00",
+  "groups": {
+    "ALL_456": 456,
+    "ORIGINAL_104": 104,
+    "NEW_10": 10,
+    "UPDATED_114": 114,
+    "NON_CANDIDATE_342": 342
+  },
+  "no_significance_tests": true,
+  "candidate_burden": {
+    "group": "UPDATED_114",
+    "N": 114,
+    "accidents_sum": 15014,
+    "accidents_per_village_mean": 131.7017543859649,
+    "accidents_per_village_median": 111.5,
+    "injury_person_instances_sum": 19931,
+    "injury_person_instances_per_village_mean": 174.83333333333334,
+    "valid_injury_accidents_sum": 15014,
+    "injuries_per_valid_accident_ratio_of_sums": 1.3274943386172906,
+    "injuries_per_valid_accident_equal_village_mean": 1.32785363368824,
+    "fixed_area_km2_sum": 27.787820966424025,
+    "accidents_per_km2_ratio_of_sums": 540.3086488192575,
+    "annual_accidents_per_km2_ratio_of_sums": 270.15432440962877,
+    "annual_accidents_per_km2_equal_village_mean": 314.33040955964356,
+    "village_share": 0.25,
+    "exposure_accident_rate": NaN,
+    "overlap_with_other_groups": "104/new10 subset114 subset456;342 complement114"
+  },
+  "fixed_common_quintiles": 19,
+  "no_case_threshold_or_ranking": true
+}

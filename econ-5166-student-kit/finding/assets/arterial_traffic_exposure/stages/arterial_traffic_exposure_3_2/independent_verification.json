@@ -1,0 +1,97 @@
+{
+  "created": "2026-12-06T00:19:08.205982+08:00",
+  "status": "PASS",
+  "core_evidence": "evidence/independent_core_verification.json",
+  "core_sha256": "68cfe1296cf4391e91009137f486ad7fc1d5385b6f6fcc001b5c74c007a8a061",
+  "post_AM_evidence": "evidence/independent_final_scope_audit.json",
+  "post_AM_sha256": "97c82dae934f88970250e2d3843c03da719da8eda1d526530f413ced4af8a426",
+  "source_pins_unchanged": 52,
+  "original_research_sealed_members_checked": 405,
+  "existing_formal_and_control_files_unchanged": 522,
+  "Git_metadata_unchanged": 7,
+  "fixed_village_master": 456,
+  "original104_new10_updated114_non342": [
+    104,
+    10,
+    114,
+    342
+  ],
+  "Base6_positive": 218,
+  "positive_geometry": 119,
+  "traffic_roads_pairs_km": [
+    22,
+    104,
+    62.647
+  ],
+  "ordinary_small_and_motorcycle_pairs": [
+    100,
+    100
+  ],
+  "updated114_Q1_Q7": [
+    114,
+    82,
+    114,
+    112,
+    111,
+    11,
+    32
+  ],
+  "original104_Q1_Q7": [
+    104,
+    77,
+    104,
+    102,
+    101,
+    11,
+    27
+  ],
+  "accidents_injuries_valid_denominator": [
+    44212,
+    58663,
+    44211
+  ],
+  "T5_counts": [
+    7406,
+    20455,
+    6659,
+    5578,
+    4114
+  ],
+  "location_unknown": 15,
+  "TL10_valid": 44197,
+  "exact_AM_existing_A1_07_09": 6608,
+  "exact_AM_independent_village_period_checks": 1368,
+  "new_model_fits": 0,
+  "existing_prediction_scalar_replays": 456,
+  "independent_summary_rows": 210,
+  "independent_bin_assignments": 8664,
+  "original_Q6_city_scopes_lineage_pool_pairs": [
+    40,
+    88,
+    8
+  ],
+  "traffic_long_source_rows_preserved": 2808,
+  "no_accident_outcome_in_traffic_long": true,
+  "Notebook_clean_kernel": "Original dssi-urban-crash",
+  "Notebook_code_cells": 8,
+  "Notebook_embedded_matching_PNGs": 13,
+  "offline_figures": 13,
+  "formal_archive_copy_created": false,
+  "Git_writes": 0,
+  "branch": "main",
+  "HEAD": "4ec0ec3d682dde72b4f6e8c6bc5717913e357628",
+  "tracked_and_staged_diff_empty": true,
+  "final_cases_selected": false,
+  "new_accident_road_matching": false,
+  "new_tests_or_inference": false,
+  "progress": 87,
+  "P21": "STOP",
+  "limits": [
+    "Village-level background not segment accident counts",
+    "Same clock window not same date/exposure",
+    "No vehicle aggregate qualification in selected sources",
+    "Shared sources not independence",
+    "No complete flow/AADT/VKT/annual exposure/accident rate",
+    "Technical verification not research acceptance"
+  ]
+}

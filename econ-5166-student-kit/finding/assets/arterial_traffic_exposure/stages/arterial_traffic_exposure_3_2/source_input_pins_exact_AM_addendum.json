@@ -1,0 +1,85 @@
+{
+  "created": "2026-12-06T00:10:29.681880+08:00",
+  "original_Protocol_sha256": "88ed3759b539de856045500cc8d2970e43fa8f5951a3c00c7b9d3467543e84cf",
+  "reason": "Broader saved source metadata audit found originalA1 explicit07-09 counts after initial T5-only availability diagnosis. Original Protocol already permits qualified existing exactAM; no new outcome/model choice or qualification change.",
+  "first_access": "This addendum is frozen before reading these saved count columns",
+  "files": [
+    {
+      "path": "data/processed/taipei_dataset_a_pooled.csv",
+      "sha256": "081c7dd42c94e16a5684f27edaebd310a9c556bae7460783dd87fde8d26ea46a",
+      "bytes": 1362574,
+      "columns": [
+        "specification",
+        "village_id",
+        "observed_accident_count",
+        "morning_peak_numerator",
+        "morning_peak_denominator",
+        "morning_peak_missing_count"
+      ],
+      "existing_expected_sha256": "081c7dd42c94e16a5684f27edaebd310a9c556bae7460783dd87fde8d26ea46a",
+      "expected_source": "Existing PROJECT Data Artifacts verified SHA; source metadata separately pinned",
+      "purpose": "Reuse original07-09 A1 aggregate; independent07h+08h counts check, no raw event parsing or new classification"
+    },
+    {
+      "path": "data/processed/taipei_dataset_a_annual.csv",
+      "sha256": "4e264176c970263777eb4c564f427e1f839a45b31552a37bc4bdbfbed6b09422",
+      "bytes": 2605036,
+      "columns": [
+        "specification",
+        "village_id",
+        "observed_accident_count",
+        "morning_peak_numerator",
+        "morning_peak_denominator",
+        "morning_peak_missing_count",
+        "year"
+      ],
+      "existing_expected_sha256": "4e264176c970263777eb4c564f427e1f839a45b31552a37bc4bdbfbed6b09422",
+      "expected_source": "Existing PROJECT Data Artifacts verified SHA; source metadata separately pinned",
+      "purpose": "Reuse original07-09 A1 aggregate; independent07h+08h counts check, no raw event parsing or new classification"
+    },
+    {
+      "path": "data/processed/unit57_village_feature_counts.csv",
+      "sha256": "f6d03c19cd1379e81eb6365d003c50fa5ec875c44d251137b5a727480e6b538a",
+      "bytes": 3382244,
+      "columns": [
+        "period",
+        "village_id",
+        "T24_n",
+        "T24_7_count",
+        "T24_8_count",
+        "observed_accident_count"
+      ],
+      "existing_expected_sha256": "f6d03c19cd1379e81eb6365d003c50fa5ec875c44d251137b5a727480e6b538a",
+      "expected_source": "Existing PROJECT Data Artifacts verified SHA; source metadata separately pinned",
+      "purpose": "Reuse original07-09 A1 aggregate; independent07h+08h counts check, no raw event parsing or new classification"
+    },
+    {
+      "path": "data/processed/taipei_dataset_a_pooled_schema.json",
+      "sha256": "7878146fac39d4bfabee965b6001d0cf5e101ca1d76778599fec4b480ad59b5a",
+      "bytes": 45328,
+      "columns": [],
+      "existing_expected_sha256": "",
+      "expected_source": "Existing PROJECT Data Artifacts verified SHA; source metadata separately pinned",
+      "purpose": "Reuse original07-09 A1 aggregate; independent07h+08h counts check, no raw event parsing or new classification"
+    },
+    {
+      "path": "data/processed/taipei_dataset_a_annual_schema.json",
+      "sha256": "4d0c5b7b307b1cca4261a9595cd1ca894f549d88e06bed1b0b071dcf7c40fb21",
+      "bytes": 45512,
+      "columns": [],
+      "existing_expected_sha256": "",
+      "expected_source": "Existing PROJECT Data Artifacts verified SHA; source metadata separately pinned",
+      "purpose": "Reuse original07-09 A1 aggregate; independent07h+08h counts check, no raw event parsing or new classification"
+    },
+    {
+      "path": "data/processed/unit57_village_feature_counts.schema.json",
+      "sha256": "196223d2cac95ac4ab9bd977014349c741e4e98113255abf1ad9243710abefd2",
+      "bytes": 38124,
+      "columns": [],
+      "existing_expected_sha256": "",
+      "expected_source": "Existing PROJECT Data Artifacts verified SHA; source metadata separately pinned",
+      "purpose": "Reuse original07-09 A1 aggregate; independent07h+08h counts check, no raw event parsing or new classification"
+    }
+  ],
+  "original_pins_not_overwritten": true
+}

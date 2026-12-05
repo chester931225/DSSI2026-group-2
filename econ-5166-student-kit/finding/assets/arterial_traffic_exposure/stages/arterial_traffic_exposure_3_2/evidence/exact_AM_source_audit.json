@@ -1,0 +1,92 @@
+{
+  "created": "2026-12-06T00:10:30.569903+08:00",
+  "status": "PASS",
+  "qualified_saved_A1_village_periods": 1368,
+  "independent_T24_hour7_plus_hour8_mismatches": 0,
+  "pooled_exact_AM_accidents": 6608,
+  "T1_06_09_unchanged": 7406,
+  "sources_added": 6,
+  "original_Protocol_and_pins_not_changed": true,
+  "initial_tables_preserved": [
+    {
+      "file": "village_master_456.csv",
+      "initial_sha256": "c346f90e661aafc246e9ce69ec2d32b48e6701c1114e6e1cee3bc870cb6bd575",
+      "preserved": "evidence/pre_AM_audit/village_master_456.csv",
+      "final_sha256": "ba0d0e2a8ee78b898f143a96b5154736652b34d3fca4602fcb409fb616d18378"
+    },
+    {
+      "file": "village_master_updated_114.csv",
+      "initial_sha256": "288de387481c95fe83870622c354e47e84e4f797927a4e367842969ce83da72e",
+      "preserved": "evidence/pre_AM_audit/village_master_updated_114.csv",
+      "final_sha256": "fcca8f8eca773ff1130a99fbc29068ac6736c76338495cdf2651b4f6acf57647"
+    },
+    {
+      "file": "village_master_original_104.csv",
+      "initial_sha256": "aa9fd1215ad054a7affdc36a750cc5fc1ee9d7c6c63f19608813f45b85e0ed65",
+      "preserved": "evidence/pre_AM_audit/village_master_original_104.csv",
+      "final_sha256": "9d377815c5a85bc4375a55817ccff78f6f5075fc27f49f5bde5a98579ef417b5"
+    },
+    {
+      "file": "village_master_new_10.csv",
+      "initial_sha256": "66f34bb6ef69f8cd883fc143eff6dfc0ec1188195cf8b0bc464d07e2cdecf334",
+      "preserved": "evidence/pre_AM_audit/village_master_new_10.csv",
+      "final_sha256": "393e9a5736fceacfc5eaed0544ecb70617a76c8e90f86c10a8b4553e8cfbc7e6"
+    },
+    {
+      "file": "village_master_non_candidate_342.csv",
+      "initial_sha256": "2e988909bf76e73305ff642d4f02940dec54fbf4750ffe12e00483dea6a89f79",
+      "preserved": "evidence/pre_AM_audit/village_master_non_candidate_342.csv",
+      "final_sha256": "21ebe3627a3682c12ebb1306cd128041e81a87c4ce113f495f540343b80a811b"
+    },
+    {
+      "file": "village_year_accident_background.csv",
+      "initial_sha256": "51efc7a7e98f62c51ad6990f031788a5844f926c971ebf87ea9187da130524dc",
+      "preserved": "evidence/pre_AM_audit/village_year_accident_background.csv",
+      "final_sha256": "058513a47eaf47beca9cbec0282544221591f3ddefc7f046ded1553c8857589b"
+    },
+    {
+      "file": "traffic_accident_comparability_registry.csv",
+      "initial_sha256": "b027d51c22c5db58b810570b2a64203c23cce1842963d1207cbd75b4c20e2f5c",
+      "preserved": "evidence/pre_AM_audit/traffic_accident_comparability_registry.csv",
+      "final_sha256": "0293de1d1696839304b076d74e16404a3ed4f56e9ba71278dd9175790160fc0b"
+    },
+    {
+      "file": "unresolved_issue_registry.csv",
+      "initial_sha256": "1c9ed76307c12455c398511f6622aeaeae4948eefece4a42e71b8fb4484539c1",
+      "preserved": "evidence/pre_AM_audit/unresolved_issue_registry.csv",
+      "final_sha256": "778666574411361f7a8d7f3155c012bfff7438ffdbdff34ff517b8952d7dad98"
+    },
+    {
+      "file": "ater_3_3_input_readiness_registry.csv",
+      "initial_sha256": "89c7c8f54098fddf48b1b4a53a1cf33c9c1ffe22f97075e1f88d9b13e5988265",
+      "preserved": "evidence/pre_AM_audit/ater_3_3_input_readiness_registry.csv",
+      "final_sha256": "025a5451e4ddf301b2910e6d54cd88af62539f5a76a6dd7e9c132bef601647ab"
+    },
+    {
+      "file": "numeric_variable_summary.csv",
+      "initial_sha256": "ea1f54f1a9ff0d2d315bab847c75a60f16020c33ad22d85de9b6e8999477eff5",
+      "preserved": "evidence/pre_AM_audit/numeric_variable_summary.csv",
+      "final_sha256": "9bd25f0ca61458b0f693cb9c27fe06cb3f38992bea5492c00d8ff66bc57b3ff3"
+    },
+    {
+      "file": "categorical_variable_summary.csv",
+      "initial_sha256": "9713b7c91df504af74b49a701a64667e554601e59c67a4f67c21ff9eec636fbe",
+      "preserved": "evidence/pre_AM_audit/categorical_variable_summary.csv",
+      "final_sha256": "d1f01434413499c552902bb8ff1af3b85a2fedadbf9b1260e172ed02e09b855a"
+    },
+    {
+      "file": "integration_data_dictionary.csv",
+      "initial_sha256": "0c05321975c30be94775fb3f7e531ffabca9638287639ad291d542b4c1b3f4bb",
+      "preserved": "evidence/pre_AM_audit/integration_data_dictionary.csv",
+      "final_sha256": "1dffff02275c29ac06963776d30032ee383ae54a82205efae42fbb5f2383de19"
+    },
+    {
+      "file": "source_data_inventory.csv",
+      "initial_sha256": "9618fa48dd75eeff79c8e513853f0243f314d1e7c889f810266d19a2901ec35a",
+      "preserved": "evidence/pre_AM_audit/source_data_inventory.csv",
+      "final_sha256": "a0d7c9463ba18c3432332179af4135ed147a644c213df92295dd604345f524b0"
+    }
+  ],
+  "no_primaryOutcome_model_Q_or_candidate_change": true,
+  "no_raw_event_or_GIS_processing": true
+}

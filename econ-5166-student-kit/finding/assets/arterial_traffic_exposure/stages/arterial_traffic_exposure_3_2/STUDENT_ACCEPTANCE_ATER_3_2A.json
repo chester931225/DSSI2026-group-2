@@ -1,0 +1,112 @@
+{
+  "task": "ATER-3.2A",
+  "created": "2026-12-06T00:39:19.432408+08:00",
+  "decision_source": "Explicit current user acceptance; not inferred professor or whole-group approval",
+  "Outcome_aware": true,
+  "groups": {
+    "ALL456": 456,
+    "ORIGINAL104": 104,
+    "NEW10": 10,
+    "UPDATED114": 114,
+    "NON342": 342
+  },
+  "accepted_totals": {
+    "city_accidents": 44212,
+    "city_injury_instances": 58663,
+    "valid_injury_accidents": 44211,
+    "candidate_accidents": 15014,
+    "candidate_injury_instances": 19931,
+    "candidate_intersection": 9288,
+    "candidate_nonintersection": 5725,
+    "candidate_unknown": 1,
+    "new10_accidents": 1005,
+    "new10_injury_instances": 1306,
+    "candidate_accident_share_percent_rounded": 33.96,
+    "candidate_injury_share_percent_rounded": 33.98
+  },
+  "accepted_descriptive_scales": {
+    "accidents_per_village_mean": [
+      131.702,
+      85.374
+    ],
+    "annual_per_km2_equal_village_mean": [
+      314.33,
+      175.847
+    ],
+    "annual_ratio_of_group_sums_per_km2_rounded": [
+      270.15,
+      60.64
+    ]
+  },
+  "saved_model": "C7B-Y1-JF",
+  "no_refit": true,
+  "updated114_model": {
+    "above": 68,
+    "below": 46,
+    "mean_raw_residual": 18.342,
+    "OFR_median": 1.078,
+    "MAE": 37.829,
+    "RMSE": 53.922
+  },
+  "non342_model": {
+    "above": 137,
+    "below": 205,
+    "mean_raw_residual": -6.114,
+    "OFR_median": 0.88,
+    "MAE": 38.693,
+    "RMSE": 54.052
+  },
+  "model_interpretation": [
+    "Residual direction differs from absolute fitting gap",
+    "No claim candidates fit worse overall",
+    "Positive residual is not traffic-caused accidents, excess risk or causal effect",
+    "MAE/RMSE are in-sample descriptive diagnostics"
+  ],
+  "updated114_Q1_Q7": [
+    114,
+    82,
+    114,
+    112,
+    111,
+    11,
+    32
+  ],
+  "Q6_pool_pairs": 8,
+  "Q6_city_scopes": 40,
+  "Q6_version_lineage": 88,
+  "shared_pool_unordered_pairs": 6441,
+  "original_cases_outside_pool_no_Q1": [
+    "名山里",
+    "天和里",
+    "新安里",
+    "翠山里"
+  ],
+  "exact_AM_07_09": {
+    "2024": 3258,
+    "2025": 3350,
+    "total": 6608,
+    "T1_06_09_unchanged": 7406,
+    "initial_NA_history_preserved": true
+  },
+  "vehicle_accident_fields": "Five requested fields remain NA; no qualified first-party/all-involved aggregate; event review awaits separate ATER4 authorization",
+  "traffic_source_levels": {
+    "old_saved_local_weighted_strata": 2580,
+    "new_full_updated_weighted_table_found": false,
+    "new_sources": "Endpoint mean proxies only",
+    "later3_3_rule": "Prioritize same source level; never mix incompatible endpoint mean and village local-weighted values",
+    "new_weights_computed": false
+  },
+  "preserved_caveats": [
+    "No traffic-accident association analysis or control of real exposure; no residual explanation established",
+    "No traffic exposure accident rates; dates, windows, directions, nonsynchronous endpoints and shared sources retained",
+    "EI022 and EI064 D unadjusted-count caveats/NA retained",
+    "Q5/Q6 not statistical independence; duplicate backgrounds/versions not independent accidents",
+    "No composite village flow score, case ranking, thresholds, weights or final cases"
+  ],
+  "progress": 87,
+  "P21": "STOP",
+  "TV_P1": "Yellow",
+  "TV_P1R": "B",
+  "spatial_and_temporal": "Orange",
+  "Git_student_operated": true
+}
