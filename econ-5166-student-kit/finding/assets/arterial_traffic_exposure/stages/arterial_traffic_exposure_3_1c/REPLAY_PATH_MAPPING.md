@@ -1,0 +1,9 @@
+# 保存輸出與原研究路徑
+
+原研究根是econ-5166-student-kit/data/temp/arterial_traffic_exposure_3_1c/，正式副本在finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_1c/。ARCHIVAL_SOURCE_MAP.csv逐檔記錄原相對路徑、原SHA、本機副本SHA、預期Git blob與精簡投影身分；不改封存程式以適應目的目錄。原evidence/earlier_attempts/before_conditional_direction_review/的5份所選歷史副本改用較短history/pre_conditional/路徑以避開Windows長路徑限制；重播副本需按映射恢復原路徑，bytes不變。
+
+不要從正式stage直接執行研究producer。若日後另獲授權重播，先在獨立副本恢復原data/temp兄弟目錄結構，按source_input_pins.json取得學生既有受控資料副本，逐一驗證原expected SHA。原code/common.py依層級、固定歷史HEAD與原3.1／3.1B、ATER1／2／2B／2C等來源解析路徑；歷史HEAD不等於未來commit是正常的，不可改舊seal、expected SHA或Git歷史來通過檢查。原授權文字須在原根存在，helper_provenance記錄來源及有限import修改。
+
+原始XLSX／PDF／HTM／照片、完整OOXML、原OSM PBF／Node／Way／restrictions、固定里界與原環境來源並未隨Git子集發布；需要完整來源權限及本機備份。初始native證據不能跳過最終reviewed_native_sources與caveat直接使用。原完整共享來源表、完整舊草稿與full manifest也留本機；新subset只綁定它們的來源身分，不冒充完整備份或可單獨clone重播。
+
+本輪沒有下載、原資料解析、GIS、Notebook執行或交通分析。Notebook可查閱原保存表／圖；正式區verify_archive_subset.py只讀新subset。用未修改的原程式重播仍需另行授權，不能為解決缺檔以近似資料替代。

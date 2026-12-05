@@ -1,0 +1,728 @@
+{
+  "created": "2026-12-05T11:30:47.365345+08:00",
+  "files": {
+    "data/temp/arterial_traffic_exposure_3_1b/output_manifest.json": {
+      "sha256": "9acf970a501d2a78faddae978680b13b4bb93b8b829961bfea34b673adc50e59",
+      "bytes": 11723,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1b/environment_whitelist_456.csv": {
+      "sha256": "2fe4aba9ca177651bd333c321e2d6abf116c0ddef9fbe2886643cc903e71ca72",
+      "bytes": 153883,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1b/full456_quantile_cutpoints.json": {
+      "sha256": "0912fe84e085bbffde2023052b82e737930b979574cf5e98598f28d5ab34bd27",
+      "bytes": 1375,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1b/q6_comparable_peer_audit.csv": {
+      "sha256": "2efab8356c63103793f6b948f4780774b2e7f85ca869b2bdb77a07e49a2d56d8",
+      "bytes": 62508,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1b/q6_unique_village_pairs.csv": {
+      "sha256": "4846e95a934f69400d74720bc05e029abc0f0e0d62aa74fb83d36accb19b74ca",
+      "bytes": 8740,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1b/same_date_multicut_metadata_candidates.csv": {
+      "sha256": "eb4ae0c341e890f3ec98920e19cf8d2d83163200c4da6a312f7d47e60d307a7d",
+      "bytes": 31635,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/output_manifest.json": {
+      "sha256": "99b2dbf6cc1b578bc4c54604781ef9df1eb46c39aced99c2302afbfc58392176",
+      "bytes": 20156,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/evidence/eligible_segment_observations.csv": {
+      "sha256": "e9c1e62dcea441a94112cbb7858f080d15209858881d521f6bb06953438ad280",
+      "bytes": 3553030,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/evidence/segment_identity_annotations.csv": {
+      "sha256": "a924a17cb4cc2ab1602ff30eecf60b5d217aafac381319028221a94900cb2218",
+      "bytes": 349525,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/evidence/original_edge_geometry.csv": {
+      "sha256": "63c9e62d4dc085b73f0f6f3ff5d349c4977ff8bffb71e79b4e275056ea4e5673",
+      "bytes": 949131,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/evidence/effective_edge_village_geometry.csv": {
+      "sha256": "298fb2818273312b11e485d9a61ef0076fcec06f2aa26dcb30cbd6aadf711a9e",
+      "bytes": 254693,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/evidence/original_edge_village_lengths.csv": {
+      "sha256": "b7b257599132c926d2962e06d0c3938e5a6a700b46d66e32e3f7eec1d66ed5dc",
+      "bytes": 142278,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/village_segment_traffic_activity_long.csv": {
+      "sha256": "3a6040f22b2a1b025d83a98e15d1eb08138883acc216f8907819c700d457b090",
+      "bytes": 7382181,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/village_traffic_eligibility_456.csv": {
+      "sha256": "107abf41bcd243492f8d0b88db9727178c0634134474f7e303d205a9ece06259",
+      "bytes": 287636,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/noninteger_native_source_review.csv": {
+      "sha256": "0d8cb73fa6c33f9dbea0d88a5097f33251e72de1453fa18ae28a0cdec5e0cdd7",
+      "bytes": 1388,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/ATER_3_1_Eligibility_Protocol.json": {
+      "sha256": "308a7646214d60ab47f06fbd72537bc097080b1eff450b4b5f151fdb7d853afb",
+      "bytes": 7674,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/cross_year_comparability_registry.csv": {
+      "sha256": "1771503e8fcb39f35844e92453d1ec74ab65b213c31a0b3b0ceb5b77ee1d7f71",
+      "bytes": 900307,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/am_pm_comparability_registry.csv": {
+      "sha256": "68c80bd565171b9c767d6119144d7a1832ac0934b070c502d273ad28df604bbb",
+      "bytes": 1035322,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_3_1/vehicle_comparability_registry.csv": {
+      "sha256": "eae42f9d80822544d778bb1dae193407917f001a248800f56d5e2793049a1734",
+      "bytes": 991623,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/ater1_major_road_survey_coverage/original_node_candidate_inventory.csv": {
+      "sha256": "6f25b9996f10716c259a0f6f799a2b2ee88cee6cf5b65270be89ec043891fbef",
+      "bytes": 355212,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/ater1_major_road_survey_coverage/catalogue_record_site_crosswalk.csv": {
+      "sha256": "71d2d8a54f999065c328dd1aa8c4d2064d73f1f3fa25fdf339b46ef5a25dd6f0",
+      "bytes": 99572,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_2/citywide_topology_continuity_screen.csv": {
+      "sha256": "baf53bc1a54081a1416a9621026f36cb8c67749fa3af1fc17d8da846d4586e1e",
+      "bytes": 3208717,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_2/citywide_topology_node_annotations.csv": {
+      "sha256": "a359ba81f2717f7b682d016ad217edcbf2b92cffc9953af1aa2abb3554d131fb",
+      "bytes": 2615460,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/survey_station_inventory.csv": {
+      "sha256": "84907ff6cab78f5038d7a88ae5ad03e984cc7a94817b496224d895d4bd6aaba4",
+      "bytes": 767867,
+      "purpose": "Existing accepted traffic/geometry/environment or metadata only; no Outcome tables",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI098/EI098.xlsx": {
+      "sha256": "456fd5e4b96519d2cf9df04615fe18fb4f58f0c3e73639b36cb0cd46b56e1f45",
+      "bytes": 782191,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI098/EI098.pdf": {
+      "sha256": "d2e8db1e4debf9209a0e03f29ac7c4890b15eaf922d1b62db0646475ae46b941",
+      "bytes": 89616,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI098/EI098.htm": {
+      "sha256": "61039c6f1a862ea9f6552d40497177b8faf65d05ca1d8cdebf199b79fa0399d4",
+      "bytes": 10499,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI098/EI098.files/sheet001.htm": {
+      "sha256": "eb300d1391fdf3039b597a12ac60993bbb0bd526a396276f5c99976069cfa6c9",
+      "bytes": 1251406,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI098/EI098.files/sheet002.htm": {
+      "sha256": "44fceb8421bfea3a54687b8d416576b2136b3a5ad7193ffa1e5643447aee61cf",
+      "bytes": 127294,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI098/EI098.files/sheet003.htm": {
+      "sha256": "8d02fd7599e2bf9e3b09d7d9c2c1e53c250b17964d7b97209c2407f6796fdb41",
+      "bytes": 48842,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI098/EI098.files/sheet004.htm": {
+      "sha256": "4b3aea6ef4bca7e18c5a6aec0f5a2833ca7e73d68f0c0a9b7a9236ff5d947535",
+      "bytes": 108259,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI001/NI001.xlsx": {
+      "sha256": "f0388785771496e52800f2a6d3e44645105f62c24a07ee5686099f756effa1df",
+      "bytes": 1876444,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI001/NI001.pdf": {
+      "sha256": "331d8d21c1c2895cf0f127f53d8c0f0eb53353695d17210dc69100ba029de9aa",
+      "bytes": 84037,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI001/NI001.htm": {
+      "sha256": "8ee367dd968e7d203f5fa71c26b2e381d0dca2f2093a440aa78cd8798f5b6d28",
+      "bytes": 10499,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI001/NI001.files/sheet001.htm": {
+      "sha256": "62b5ec99258449b24365061a99a7c5b547e136e402024dda4e3d90909d3aa204",
+      "bytes": 2686252,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI001/NI001.files/sheet002.htm": {
+      "sha256": "2935882e10a7b64acce39adb16e7638c331f956acfeba832f1ff26ca908898a7",
+      "bytes": 127953,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI001/NI001.files/sheet003.htm": {
+      "sha256": "5f8305f9609ae54573bec5b6b863e3fb4b32c5eda4aea03a50a52726bf533c43",
+      "bytes": 50269,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI001/NI001.files/sheet004.htm": {
+      "sha256": "53447957159e3efc07827daa977e4f2b363fe622c5d913a21c44467bbbfdb112",
+      "bytes": 119564,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.xlsx": {
+      "sha256": "5ef63b99bf9ac3585584d96e0ce30424f1f26ad8280d498d61c352f35cd95f4b",
+      "bytes": 648109,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.pdf": {
+      "sha256": "83528c0065efb30c1bba0b879fea7c1082e399c0a205ff5ce1296af6b907007f",
+      "bytes": 89742,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.htm": {
+      "sha256": "d347cf788108b99b9b72aeaeb7a821898da84edb7fc78cc95824985677c8f0bf",
+      "bytes": 10499,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.files/sheet001.htm": {
+      "sha256": "b21f17d1cd5b50d25e8d4f07e72ef2b1b1cbaeb54a777834da96f587d250cd7a",
+      "bytes": 1003901,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.files/sheet002.htm": {
+      "sha256": "83c8daf59940c286d78b47dc9b278fff3328de1f638a89566d9c8e898de20843",
+      "bytes": 246368,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.files/sheet003.htm": {
+      "sha256": "2a0383121f4fbe10ecaa476fb70a2377fd15955b0f99b03d3c9adda1136d2d3d",
+      "bytes": 49312,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.files/sheet004.htm": {
+      "sha256": "50461ab5f609cb216722c07e1a7002e12101ff20a47aaa0ad8e21c5d3e72c053",
+      "bytes": 114887,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.xlsx": {
+      "sha256": "bad53473c7fe95b31d1a986bb10015d986d929591ffd6b79cf99f4213ab4856b",
+      "bytes": 623983,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.pdf": {
+      "sha256": "cf2fe05d4345d4aae94a26563c9f4b3fab7fab1abb2f48b007fc9b84c354c900",
+      "bytes": 89380,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.htm": {
+      "sha256": "1ef77c983d939df46e3c54a07920bc2937e176a4767e30c22a60129fec24b223",
+      "bytes": 10499,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.files/sheet001.htm": {
+      "sha256": "a3ef5ed72a36f6cab5b17776fad135d09eb7e00649994a7c31aa69fd4d693aed",
+      "bytes": 971471,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.files/sheet002.htm": {
+      "sha256": "8c9fe8859b92086c0c8b810f23dc2ea41e5076e8e6053c55eb94f91eb0816bbb",
+      "bytes": 246430,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.files/sheet003.htm": {
+      "sha256": "1582ae7e8d8ff71524bda85ec5f620d453753c879fa3566d701d36f884844744",
+      "bytes": 48892,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.files/sheet004.htm": {
+      "sha256": "08702ea8e125d454dc60306b1e6c0f5a45a753e8eba2271e87c4bc23be780bbd",
+      "bytes": 115660,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.xlsx": {
+      "sha256": "b2cd360d2bd8e0907649ea8ac470ef13d3a3090ea3c755aaa0e0cb1a0ea2b430",
+      "bytes": 607876,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.pdf": {
+      "sha256": "bc040b927ef41ad0c3cca1dc7de21b4c099c1c22ffad2328a619ae9690441de4",
+      "bytes": 91531,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.htm": {
+      "sha256": "d347cf788108b99b9b72aeaeb7a821898da84edb7fc78cc95824985677c8f0bf",
+      "bytes": 10499,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.files/sheet001.htm": {
+      "sha256": "2523a8c5888a6434cf9d7eb3774d91e890f2397fa16f008741f7d5411247ea06",
+      "bytes": 947538,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.files/sheet002.htm": {
+      "sha256": "b975fbeae77b04c1f3e7fbf340535f2c773845426d39338a36046d883c9ea9b8",
+      "bytes": 130437,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.files/sheet003.htm": {
+      "sha256": "48d306cf7d2381e65b02e521716d864fe400bda5fe0bef1d6d8a2b2fc6d9b159",
+      "bytes": 49312,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.files/sheet004.htm": {
+      "sha256": "64b666aed7324fbc34627aae3e0396ae8aa6a35fbb7568b3fcd4f56ebc00a31c",
+      "bytes": 114885,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.xlsx": {
+      "sha256": "9000b5926531fce68cd550c9dd9370e55ebd598e958b3c851648dcbc59f066f0",
+      "bytes": 613358,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.pdf": {
+      "sha256": "d5ffec7fec1ad8555b614012291e89274604ed8e42254d6b423536c6f5a20a3b",
+      "bytes": 91404,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.htm": {
+      "sha256": "1ef77c983d939df46e3c54a07920bc2937e176a4767e30c22a60129fec24b223",
+      "bytes": 10499,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.files/sheet001.htm": {
+      "sha256": "3f2271ca08fefd5625ec32bafb6958d606ee35452669fc44898bb1ffc329d43c",
+      "bytes": 955076,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.files/sheet002.htm": {
+      "sha256": "829164697b12cee20bd556bc19891a3318a6baa1bc356f5687e219e3491b6f5d",
+      "bytes": 130478,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.files/sheet003.htm": {
+      "sha256": "ebc1b55f4d809c71a4f7acf2f716a475887c486ad882e6d37479115f5d5e3958",
+      "bytes": 48895,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.files/sheet004.htm": {
+      "sha256": "043c08eb29cd9222e1c14121fa4047df6c47664399129c123865332161109564",
+      "bytes": 115661,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.xlsx": {
+      "sha256": "e6dcc8d74b0eab6d86c02560bb32d72d68cf5ebe5f7ae10e0ce1839cc1405bae",
+      "bytes": 473955,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.pdf": {
+      "sha256": "03ac3622ff03f10bee045fa62af28f47a22f8aba12aa091dae044cf160a52c53",
+      "bytes": 135553,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.htm": {
+      "sha256": "f67725a3d9b003c83a669b09c606ad76d0ef39f929e5565c09157b7f0e395617",
+      "bytes": 10711,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.files/sheet001.htm": {
+      "sha256": "35508b60a1cbb24e55c7bc6b779c1a67a5d0097a95503a11f15dfc03a1d06daa",
+      "bytes": 755674,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.files/sheet002.htm": {
+      "sha256": "ff1f0b55116bbe80f57850f110defb0bd1888fba1495ac2d0eb604de66e0e7e1",
+      "bytes": 140787,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.files/sheet003.htm": {
+      "sha256": "38959716a0a786f1915a5096907c7ee6961cbf8fbbf6cad598517de8b2e21641",
+      "bytes": 49162,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.files/sheet004.htm": {
+      "sha256": "8057527454e48fd21f596e4d49a9402183dec2a2cafdd2d396a913d19b84cbc9",
+      "bytes": 32419,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.files/sheet005.htm": {
+      "sha256": "f83826322247e25c2cbd292e398c271a34a352fefed78ae471753a85532823c1",
+      "bytes": 73077,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.xlsx": {
+      "sha256": "1b49106cfb466e5adebf87ae878d609ff4ee0f0ae061578457d5671a11d1f742",
+      "bytes": 547970,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.pdf": {
+      "sha256": "283e879a29593db4da1ab93e984c02cbe342fdc093f6e78c5a0d4341d4841879",
+      "bytes": 144193,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.htm": {
+      "sha256": "34b3df465baa79586a7f7f7dcfd8bbed10c135cc56f78dc3955f9ff66f0760fb",
+      "bytes": 10467,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.files/sheet001.htm": {
+      "sha256": "01e23b25eeb9b1a4cc1ef534becb8ab9be0f52baa800d40cfd9d986e907b1931",
+      "bytes": 211952,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.files/sheet002.htm": {
+      "sha256": "6088f6c3a1d81781d25582037da35e0e5ab37faddb147246f85fd706ea1440c9",
+      "bytes": 106597,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.files/sheet003.htm": {
+      "sha256": "0350fc270b1802fbf65e87cd80768b93e726015647262eb4ada7467f6f665004",
+      "bytes": 58131,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.files/sheet004.htm": {
+      "sha256": "ba83f588ccc52edadd8653a672fbcf3a3ffa40d109317ed4a19f0499cd834be6",
+      "bytes": 602447,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.xlsx": {
+      "sha256": "1bf86972cbfa9fa843abe3a40aaedbd1cb0299b312c915a9e14bb88c22ab25fb",
+      "bytes": 1220677,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.pdf": {
+      "sha256": "d7c1b2595bcfd8d7e59fc78a56e13d4bc95ed23d6f401229d3a55ff31ac0e12c",
+      "bytes": 144234,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.htm": {
+      "sha256": "09693acb33e89d56613201b1c3a408bc4a9ca32250105dd996e370ac5fb147f8",
+      "bytes": 10711,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.files/sheet001.htm": {
+      "sha256": "4c60ee71b3e160667c790f04de0cb7c84283840a8651a81c6dca23b55520c52d",
+      "bytes": 1843084,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.files/sheet002.htm": {
+      "sha256": "da9b9cc4db95aefafcace958cf96a2b4da9afbb123ab3632e1cb88d014cdb3af",
+      "bytes": 271234,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.files/sheet003.htm": {
+      "sha256": "b026f67cde3af5f84bbc9fcca3f22aba6b35d33f7a081abcca9d63b5d8f4540e",
+      "bytes": 48427,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.files/sheet004.htm": {
+      "sha256": "6d9b311f6017cd9f5d8bbe067777d07a658196a33461954525ebc187621588a4",
+      "bytes": 46729,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.files/sheet005.htm": {
+      "sha256": "cbb454cddf1f06098fc6d331a40c4a1901c325634a3455fa37c63d252b1e7dd7",
+      "bytes": 121682,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.xlsx": {
+      "sha256": "80b69bb63fc4601dd88dec26b9d249b23299c2be40b58f71e711ed38f82c73c9",
+      "bytes": 527461,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.pdf": {
+      "sha256": "14d1551f5c76a5467b9532bb3c50fd4f1acd00d7fa4089ca371057fa58e30330",
+      "bytes": 91704,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.htm": {
+      "sha256": "390c1e803ee07aa6ef890102ea57a44f1c25f330d2808a10ce289fb998a8eed1",
+      "bytes": 10499,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.files/sheet001.htm": {
+      "sha256": "305f1b68ec6b2055f8927bbef79d4c4ac6e204fe94e42658786f9f07ba61b9db",
+      "bytes": 844614,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.files/sheet002.htm": {
+      "sha256": "2b6a187d9a45c58431861db6c92f4ea5c7233804ab3c246c173253cb4048388a",
+      "bytes": 131231,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.files/sheet003.htm": {
+      "sha256": "8bee273fd58c27a9d00f56edba990d618babffcc2b869373084974ee98948673",
+      "bytes": 48869,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.files/sheet004.htm": {
+      "sha256": "b1794166f915bfd7cd712d81f69069e9fae3eb3471cc4d492e3494f4716c4c24",
+      "bytes": 114930,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.xlsx": {
+      "sha256": "8bb486ebef3584c7393d3d28de1c913781d7f69b8348e245cca4a276325410b8",
+      "bytes": 620218,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.pdf": {
+      "sha256": "e67bdfe3e4167f907f39203f7fca8e3b813d1048e8fd9facc48daa6c36a7d8cd",
+      "bytes": 130308,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.htm": {
+      "sha256": "4646355b74550fec12a296b9d9f1b7bea094309c23d6aea57f475d1f38b60104",
+      "bytes": 10711,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.files/sheet001.htm": {
+      "sha256": "4be9f067e990f27ef699e57e60550542820653d980c32cccb0ceea082be473e4",
+      "bytes": 962296,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.files/sheet002.htm": {
+      "sha256": "a5a39b2153d998cf2061cedc8d05c6cac9ca02881f8801ede93206038921f978",
+      "bytes": 136757,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.files/sheet003.htm": {
+      "sha256": "51f0d5685d95f69b3d2ab0d5a00d1553fb714ee6ae1f94169060b20acdcb0b3f",
+      "bytes": 49006,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.files/sheet004.htm": {
+      "sha256": "1d1b2e1e213e8250b6d3de24ee3e8a957cf24af741c9c89f43e414c52d3e3e96",
+      "bytes": 19252,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.files/sheet005.htm": {
+      "sha256": "3523c7c753e8581b8c2df9e0c02538022148b55b8f68b15b10aa303e139139e6",
+      "bytes": 120586,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.xlsx": {
+      "sha256": "871925840c61e6e0b9cd57e5431543b3b65101f64f535d76d741c923dfcf7b76",
+      "bytes": 769116,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.pdf": {
+      "sha256": "c17d00e9783adfc76823251badc26b6f8ab55a4bebdad9c0cf2ea2a14f23f7de",
+      "bytes": 137357,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.htm": {
+      "sha256": "27c8a7fe93926c173f6b34df22c2467510c29822704a458ecec8f0925e6aae66",
+      "bytes": 10711,
+      "purpose": "Only frozen station-year source; raw read after ledger/gate",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.files/sheet001.htm": {
+      "sha256": "9146492bbf710ca01bdd96db6fa41362885b9c783a7f110e82bde7984d64c9fa",
+      "bytes": 1165904,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.files/sheet002.htm": {
+      "sha256": "c8390ecc5be36937946f126cf2efdefc5a6812a6ba9c3877623e08b25d2449bb",
+      "bytes": 142604,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.files/sheet003.htm": {
+      "sha256": "c1ca025c6ec9143be5b4fdda7f8b7a09ce30cd2e4c7c791164c97d13a76e5d44",
+      "bytes": 58947,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.files/sheet004.htm": {
+      "sha256": "07372b7341ec51c376c33ac566c88dbf09f1717595bbf4a9d1dec2b994b4e4de",
+      "bytes": 24694,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.files/sheet005.htm": {
+      "sha256": "70dac5ba47ecf856cfbb9eea70fcc3b8bc775fb329cd8627676c3ff2d2ff6bae",
+      "bytes": 116004,
+      "purpose": "Frozen source HTML worksheet existing attachment",
+      "columns": []
+    },
+    "data/raw/G97_A_CAVLGE_P.shp": {
+      "sha256": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+      "bytes": 765784,
+      "purpose": "Original456 fixed boundaries, no geometry repair",
+      "columns": []
+    },
+    "data/raw/G97_A_CAVLGE_P.shx": {
+      "sha256": "ab7bc5e63229f676d3580b68e98db59b91a2d327c74ca23b0000ca1c568d414e",
+      "bytes": 3748,
+      "purpose": "Original456 fixed boundaries, no geometry repair",
+      "columns": []
+    },
+    "data/raw/G97_A_CAVLGE_P.dbf": {
+      "sha256": "2f43f92e84279a45b2512cf453e9b72f706d1ad1402665c946b1a354f75d8577",
+      "bytes": 272706,
+      "purpose": "Original456 fixed boundaries, no geometry repair",
+      "columns": []
+    },
+    "data/raw/G97_A_CAVLGE_P.prj": {
+      "sha256": "8dac7d82ea889063f9eaa7df408fcaeb7307d32831ea973b6534d0139a4523c5",
+      "bytes": 399,
+      "purpose": "Original456 fixed boundaries, no geometry repair",
+      "columns": []
+    },
+    "data/raw/G97_A_CAVLGE_P.cpg": {
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "bytes": 5,
+      "purpose": "Original456 fixed boundaries, no geometry repair",
+      "columns": []
+    },
+    "data/raw/osm/2025-01-01/taiwan-250101.osm.pbf": {
+      "sha256": "8d599ada093fa2d8fe9ec0480992d1bb0a4d9cd0196051047557e189d36b5f9a",
+      "bytes": 289603818,
+      "purpose": "Original fixed historical PBF local read only",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_2c/ater2c_ooxml.py": {
+      "sha256": "6960d7a198164ef42e7e764a3f85307c55239794f7281b73d3f7bc2a11e37df1",
+      "bytes": 5832,
+      "purpose": "Pure helper copied/adapted, no original producer execution",
+      "columns": []
+    },
+    "data/temp/arterial_traffic_exposure_2c/ater2c_restrictions.py": {
+      "sha256": "631d01f766a9bad0033e99ed1540f76fc34720d34598543a288b0e742e724395",
+      "bytes": 3381,
+      "purpose": "Pure helper copied/adapted, no original producer execution",
+      "columns": []
+    }
+  },
+  "Outcome_prediction_residual_tables_allowed": false,
+  "environment_source": "Only prior3.1B environment_whitelist_456; fixed original cuts",
+  "no_new_download": true
+}

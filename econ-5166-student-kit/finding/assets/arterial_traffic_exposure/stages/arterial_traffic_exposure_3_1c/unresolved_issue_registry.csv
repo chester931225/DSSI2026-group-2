@@ -1,0 +1,9 @@
+﻿id,status,evidence,consequence
+C_POSITION_AND_SCHEMA,UNRESOLVED,NI0132025 original Node span exceeds300m;原调查询表非标准一般层直进原字段，目标八格为空而非0；PBF平面候选不能解除位置/原数口径问题,"Batch C no qualified directional proxy, original cells and2station-year cost retained"
+A_REVERSE_DIRECTION,PARTIAL,内湖路EI098 D为内湖二段来自北侧，原路径另一端对应内湖一段的反向端部方位不符唯一50度诊断；不改角度/转向来补逆向,"Only NI001→EI098 retained, not complete bidirectional corridor"
+D_Q6_DIRECTION,NO_NEW_Q6,Separate Chengde sections haveNW vsN/S inherited8-sector directions; exact same-direction scope absent despite same date/distinct endpoints,Original Q6scopes/pairs remain; no direction relaxation or station replacement
+D_SOURCE_MOTORCYCLE_SCOPE,UNRESOLVED,EI064 D原注明包括机车专用道；不得与纯一般层相加或直接跨站比较,Source values retained; only corresponding metric approach excluded
+D_MODE_CONDITIONAL,UNRESOLVED,Some retained candidate alternatives have original conditional/mode barriers or source-direction gaps; all rules saved,"C rows remain, no chosen shortcut"
+ENV_TAILS,NOT_RESOLVED,Read environmental_support_before_after: qualified new route villages need not be original endpoint-compatible lowRD/largearea metadata villages,Geographic success not proof of environmental-tail closure
+EI022_PRIOR,UNRESOLVED_PRESERVED,Two original114EI022A motorcycle sourceIDs remain fractional/semantically unresolved; exclude for unadjusted claims,"No overwrite of original warnings,NA or qualifications"
+INFERENCE_EXPOSURE,NOT_SUPPORTED,"Different dates, non-synchronous counts, omitted branches, shared sources, operational complexes, fixed2025road snapshot","No wholecity representation, fullflow, unique trips,AADT,VKT,annual exposure,accident rate or independent Q6 claim"

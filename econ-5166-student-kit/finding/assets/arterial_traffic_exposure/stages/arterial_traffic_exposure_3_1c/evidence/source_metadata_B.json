@@ -1,0 +1,450 @@
+[
+  {
+    "batch": "B",
+    "station_year_key": "intersections|EI101|木柵路~興隆路@@2024",
+    "site_proxy": "intersections|EI101|木柵路~興隆路",
+    "calendar_year": "2024",
+    "road_family": "興隆路",
+    "key": "113_EI101",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.xlsx",
+    "source_sha256": "5ef63b99bf9ac3585584d96e0ce30424f1f26ad8280d498d61c352f35cd95f4b",
+    "basic_B2_station_name": "興隆路~木柵路",
+    "basic_B6_date": "45419",
+    "source_date_decoded": "2024-05-07",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2024-05-07"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "木柵路",
+        "family": "木柵路",
+        "lanes": "2",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "興隆路",
+        "family": "興隆路",
+        "lanes": "2",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "木柵路",
+        "family": "木柵路",
+        "lanes": "2",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "興隆路",
+        "family": "興隆路",
+        "lanes": "3",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "木柵路",
+      "C14": "興隆路",
+      "D14": "木柵路",
+      "E14": "興隆路",
+      "A15": "總車道數：",
+      "B15": "2",
+      "C15": "2",
+      "D15": "2",
+      "E15": "3",
+      "G15": "EI101",
+      "H15": "興隆路~木柵路",
+      "A16": "右側慢車道：",
+      "A17": "左側慢車道：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "D方向禁止迴轉(07-09，16-19，例假日除外)。",
+      "A31": "相片A：",
+      "B31": "木柵路"
+    },
+    "contact": "evidence/contacts/113_EI101.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.files/sheet001.htm",
+        "sha256": "b21f17d1cd5b50d25e8d4f07e72ef2b1b1cbaeb54a777834da96f587d250cd7a"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI101/EI101.files/sheet002.htm",
+        "sha256": "83c8daf59940c286d78b47dc9b278fff3328de1f638a89566d9c8e898de20843"
+      }
+    ],
+    "source_formula_count": 0
+  },
+  {
+    "batch": "B",
+    "station_year_key": "intersections|EI110|辛亥路~興隆路@@2024",
+    "site_proxy": "intersections|EI110|辛亥路~興隆路",
+    "calendar_year": "2024",
+    "road_family": "興隆路",
+    "key": "113_EI110",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.xlsx",
+    "source_sha256": "bad53473c7fe95b31d1a986bb10015d986d929591ffd6b79cf99f4213ab4856b",
+    "basic_B2_station_name": "辛亥路~興隆路",
+    "basic_B6_date": "45419",
+    "source_date_decoded": "2024-05-07",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2024-05-07"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "興隆路三段",
+        "family": "興隆路",
+        "lanes": "2",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "辛亥路五段",
+        "family": "辛亥路",
+        "lanes": "2",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "興隆路二段",
+        "family": "興隆路",
+        "lanes": "2",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "辛亥路四段",
+        "family": "辛亥路",
+        "lanes": "2",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "興隆路三段",
+      "C14": "辛亥路五段",
+      "D14": "興隆路二段",
+      "E14": "辛亥路四段",
+      "A15": "總車道數：",
+      "B15": "2",
+      "C15": "2",
+      "D15": "2",
+      "E15": "2",
+      "G15": "EI110",
+      "H15": "辛亥路~興隆路",
+      "A16": "右側慢車道：",
+      "A17": "左側慢車道：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.A方向禁止左轉(公車除外)。",
+      "B25": "2.B方向禁止左轉。",
+      "B26": "3.D方向禁止迴轉。",
+      "A31": "相片A：",
+      "B31": "興隆路三段"
+    },
+    "contact": "evidence/contacts/113_EI110.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.files/sheet001.htm",
+        "sha256": "a3ef5ed72a36f6cab5b17776fad135d09eb7e00649994a7c31aa69fd4d693aed"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI110/EI110.files/sheet002.htm",
+        "sha256": "8c9fe8859b92086c0c8b810f23dc2ea41e5076e8e6053c55eb94f91eb0816bbb"
+      }
+    ],
+    "source_formula_count": 0
+  },
+  {
+    "batch": "B",
+    "station_year_key": "intersections|EI101|木柵路~興隆路@@2025",
+    "site_proxy": "intersections|EI101|木柵路~興隆路",
+    "calendar_year": "2025",
+    "road_family": "興隆路",
+    "key": "114_EI101",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.xlsx",
+    "source_sha256": "b2cd360d2bd8e0907649ea8ac470ef13d3a3090ea3c755aaa0e0cb1a0ea2b430",
+    "basic_B2_station_name": "興隆路~木柵路",
+    "basic_B6_date": "45825",
+    "source_date_decoded": "2025-06-17",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2025-06-17"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "木柵路",
+        "family": "木柵路",
+        "lanes": "2",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "興隆路",
+        "family": "興隆路",
+        "lanes": "2",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "木柵路",
+        "family": "木柵路",
+        "lanes": "2",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "興隆路",
+        "family": "興隆路",
+        "lanes": "3",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "木柵路",
+      "C14": "興隆路",
+      "D14": "木柵路",
+      "E14": "興隆路",
+      "A15": "總車道數：",
+      "B15": "2",
+      "C15": "2",
+      "D15": "2",
+      "E15": "3",
+      "G15": "EI101",
+      "H15": "興隆路~木柵路",
+      "A16": "右側慢車道：",
+      "A17": "左側慢車道：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "D方向禁止迴轉(07-09，16-19，例假日除外)。",
+      "A31": "相片A：",
+      "B31": "木柵路"
+    },
+    "contact": "evidence/contacts/114_EI101.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.files/sheet001.htm",
+        "sha256": "2523a8c5888a6434cf9d7eb3774d91e890f2397fa16f008741f7d5411247ea06"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI101/EI101.files/sheet002.htm",
+        "sha256": "b975fbeae77b04c1f3e7fbf340535f2c773845426d39338a36046d883c9ea9b8"
+      }
+    ],
+    "source_formula_count": 0
+  },
+  {
+    "batch": "B",
+    "station_year_key": "intersections|EI110|辛亥路~興隆路@@2025",
+    "site_proxy": "intersections|EI110|辛亥路~興隆路",
+    "calendar_year": "2025",
+    "road_family": "興隆路",
+    "key": "114_EI110",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.xlsx",
+    "source_sha256": "9000b5926531fce68cd550c9dd9370e55ebd598e958b3c851648dcbc59f066f0",
+    "basic_B2_station_name": "辛亥路~興隆路",
+    "basic_B6_date": "45825",
+    "source_date_decoded": "2025-06-17",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2025-06-17"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "興隆路三段",
+        "family": "興隆路",
+        "lanes": "2",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "辛亥路五段",
+        "family": "辛亥路",
+        "lanes": "2",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "興隆路二段",
+        "family": "興隆路",
+        "lanes": "2",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "辛亥路四段",
+        "family": "辛亥路",
+        "lanes": "2",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "興隆路三段",
+      "C14": "辛亥路五段",
+      "D14": "興隆路二段",
+      "E14": "辛亥路四段",
+      "A15": "總車道數：",
+      "B15": "2",
+      "C15": "2",
+      "D15": "2",
+      "E15": "2",
+      "G15": "EI110",
+      "H15": "辛亥路~興隆路",
+      "A16": "右側慢車道：",
+      "A17": "左側慢車道：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.A方向禁止左轉(公車除外)。",
+      "B25": "2.B方向禁止左轉。",
+      "B26": "3.D方向禁止迴轉。",
+      "A31": "相片A：",
+      "B31": "興隆路三段"
+    },
+    "contact": "evidence/contacts/114_EI110.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.files/sheet001.htm",
+        "sha256": "3f2271ca08fefd5625ec32bafb6958d606ee35452669fc44898bb1ffc329d43c"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI110/EI110.files/sheet002.htm",
+        "sha256": "829164697b12cee20bd556bc19891a3318a6baa1bc356f5687e219e3491b6f5d"
+      }
+    ],
+    "source_formula_count": 0
+  }
+]

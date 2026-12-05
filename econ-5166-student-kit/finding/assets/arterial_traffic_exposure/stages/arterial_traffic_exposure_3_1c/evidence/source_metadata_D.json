@@ -1,0 +1,463 @@
+[
+  {
+    "batch": "D",
+    "station_year_key": "intersections|EI064|承德路~中正路@@2024",
+    "site_proxy": "intersections|EI064|承德路~中正路",
+    "calendar_year": "2024",
+    "road_family": "承德路",
+    "key": "113_EI064",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.xlsx",
+    "source_sha256": "1bf86972cbfa9fa843abe3a40aaedbd1cb0299b312c915a9e14bb88c22ab25fb",
+    "basic_B2_station_name": "中正路~承德路",
+    "basic_B6_date": "45405",
+    "source_date_decoded": "2024-04-23",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2024-04-23"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "中正路",
+        "family": "中正路",
+        "lanes": "6",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "承德路四段",
+        "family": "承德路",
+        "lanes": "6",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "中正路",
+        "family": "中正路",
+        "lanes": "9",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "承德路五段",
+        "family": "承德路",
+        "lanes": "10",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "中正路",
+      "C14": "承德路四段",
+      "D14": "中正路",
+      "E14": "承德路五段",
+      "A15": "總車道數：",
+      "B15": "6",
+      "C15": "6",
+      "D15": "9",
+      "E15": "10",
+      "G15": "EI064",
+      "H15": "中正路~承德路",
+      "A16": "劃分島右側：",
+      "D16": "1",
+      "E16": "1",
+      "A17": "劃分島左側：",
+      "A18": "調撥車道：",
+      "E18": "1",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.ABD方向禁止左轉。",
+      "B25": "2.C方向慢車道代表橋下車流量。",
+      "B26": "3.D方向7-9往南調撥一車道。",
+      "B27": "4.D方向包含機車專用道。",
+      "A31": "相片A：",
+      "B31": "中正路"
+    },
+    "contact": "evidence/contacts/113_EI064.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.files/sheet001.htm",
+        "sha256": "4c60ee71b3e160667c790f04de0cb7c84283840a8651a81c6dca23b55520c52d"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI064/EI064.files/sheet002.htm",
+        "sha256": "da9b9cc4db95aefafcace958cf96a2b4da9afbb123ab3632e1cb88d014cdb3af"
+      }
+    ],
+    "source_formula_count": 0
+  },
+  {
+    "batch": "D",
+    "station_year_key": "intersections|NI013|承德路~基河路@@2024",
+    "site_proxy": "intersections|NI013|承德路~基河路",
+    "calendar_year": "2024",
+    "road_family": "承德路",
+    "key": "113_NI013",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.xlsx",
+    "source_sha256": "80b69bb63fc4601dd88dec26b9d249b23299c2be40b58f71e711ed38f82c73c9",
+    "basic_B2_station_name": "承德路~基河路",
+    "basic_B6_date": "45405",
+    "source_date_decoded": "2024-04-23",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2024-04-23"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "基河路",
+        "family": "基河路",
+        "lanes": "3",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "承德路五段",
+        "family": "承德路",
+        "lanes": "6",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "承德路五段150巷",
+        "family": "承德路150巷",
+        "lanes": "1",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "承德路六段",
+        "family": "承德路",
+        "lanes": "7",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "基河路",
+      "C14": "承德路五段",
+      "D14": "承德路五段150巷",
+      "E14": "承德路六段",
+      "A15": "總車道數：",
+      "B15": "3",
+      "C15": "6",
+      "D15": "1",
+      "E15": "7",
+      "G15": "NI013",
+      "H15": "承德路~基河路",
+      "A16": "右側慢車道：",
+      "A17": "左側慢車道：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.A方向大客車及大貨車(6-9,16-19除外)禁止進入。",
+      "B25": "2.B方向大客車及大貨車(6-9,16-19除外)禁止右轉。",
+      "B26": "3.D方向大客車及大貨車(6-9,16-19除外)禁止左轉。",
+      "A31": "相片A：",
+      "B31": "基河路"
+    },
+    "contact": "evidence/contacts/113_NI013.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.files/sheet001.htm",
+        "sha256": "305f1b68ec6b2055f8927bbef79d4c4ac6e204fe94e42658786f9f07ba61b9db"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI013/NI013.files/sheet002.htm",
+        "sha256": "2b6a187d9a45c58431861db6c92f4ea5c7233804ab3c246c173253cb4048388a"
+      }
+    ],
+    "source_formula_count": 0
+  },
+  {
+    "batch": "D",
+    "station_year_key": "intersections|NI016|承德路~劍潭路@@2024",
+    "site_proxy": "intersections|NI016|承德路~劍潭路",
+    "calendar_year": "2024",
+    "road_family": "承德路",
+    "key": "113_NI016",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.xlsx",
+    "source_sha256": "8bb486ebef3584c7393d3d28de1c913781d7f69b8348e245cca4a276325410b8",
+    "basic_B2_station_name": "承德路-劍潭路",
+    "basic_B6_date": "45405",
+    "source_date_decoded": "2024-04-23",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2024-04-23"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "劍潭路",
+        "family": "劍潭路",
+        "lanes": "5",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "承德路",
+        "family": "承德路",
+        "lanes": "4",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "劍潭路",
+        "family": "劍潭路",
+        "lanes": "2",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "承德路",
+        "family": "承德路",
+        "lanes": "4",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "劍潭路",
+      "C14": "承德路",
+      "D14": "劍潭路",
+      "E14": "承德路",
+      "A15": "總車道數：",
+      "B15": "5",
+      "C15": "4",
+      "D15": "2",
+      "E15": "4",
+      "G15": "NI016",
+      "H15": "承德路-劍潭路",
+      "A16": "劃分島右側：",
+      "A17": "劃分島左側：",
+      "A18": "調撥車道：",
+      "C18": "1",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.A方向:7-9禁止迴轉(假日除外)",
+      "B25": "2.D方向:7-9 17-19禁止迴轉",
+      "B26": "3.D方向(07-09，假日除外)往南調撥一車道",
+      "B27": "4.B方向7-9 17-19 禁止左轉",
+      "A31": "相片A：",
+      "B31": "劍潭路"
+    },
+    "contact": "evidence/contacts/113_NI016.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.files/sheet001.htm",
+        "sha256": "4be9f067e990f27ef699e57e60550542820653d980c32cccb0ceea082be473e4"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI016/NI016.files/sheet002.htm",
+        "sha256": "a5a39b2153d998cf2061cedc8d05c6cac9ca02881f8801ede93206038921f978"
+      }
+    ],
+    "source_formula_count": 0
+  },
+  {
+    "batch": "D",
+    "station_year_key": "intersections|NI017|承德路~通河街@@2024",
+    "site_proxy": "intersections|NI017|承德路~通河街",
+    "calendar_year": "2024",
+    "road_family": "承德路",
+    "key": "113_NI017",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.xlsx",
+    "source_sha256": "871925840c61e6e0b9cd57e5431543b3b65101f64f535d76d741c923dfcf7b76",
+    "basic_B2_station_name": "承德路四段~通河街",
+    "basic_B6_date": "45405",
+    "source_date_decoded": "2024-04-23",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2024-04-23"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "通河街",
+        "family": "通河街",
+        "lanes": "2",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "承德路四段",
+        "family": "承德路",
+        "lanes": "5",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "通河街",
+        "family": "通河街",
+        "lanes": "1",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "承德路四段",
+        "family": "承德路",
+        "lanes": "4",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "通河街",
+      "C14": "承德路四段",
+      "D14": "通河街",
+      "E14": "承德路四段",
+      "A15": "總車道數：",
+      "B15": "2",
+      "C15": "5",
+      "D15": "1",
+      "E15": "4",
+      "G15": "NI017",
+      "H15": "承德路四段~通河街",
+      "A16": "劃分島右側：",
+      "C16": "1",
+      "A17": "劃分島左側：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "C20": "1",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.A方向小型車禁入(7-9)。",
+      "B25": "2.B方向禁左，大客大貨禁右，小型車禁右(7-9)。",
+      "B26": "3.B方向1車道調撥(7-9)。",
+      "B27": "4.D方向禁左。",
+      "A31": "相片A：",
+      "B31": "通河街"
+    },
+    "contact": "evidence/contacts/113_NI017.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.files/sheet001.htm",
+        "sha256": "9146492bbf710ca01bdd96db6fa41362885b9c783a7f110e82bde7984d64c9fa"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/NI017/NI017.files/sheet002.htm",
+        "sha256": "c8390ecc5be36937946f126cf2efdefc5a6812a6ba9c3877623e08b25d2449bb"
+      }
+    ],
+    "source_formula_count": 0
+  }
+]

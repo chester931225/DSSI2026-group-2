@@ -1,0 +1,109 @@
+{
+  "task": "ATER-3.1C-A",
+  "created": "2026-12-05T13:47:30.550784+08:00",
+  "decision_source": "Explicit user acceptance; not inferred professor or whole-group approval",
+  "candidate_population_for_later_design": 114,
+  "original104_flag_and_history_preserved": true,
+  "further_expansion_stopped": true,
+  "baseline": {
+    "fixed_villages": 456,
+    "Base6_positive": 218,
+    "roads": 20,
+    "directed_source_pairs": 99,
+    "Urban_physical_km_rounded": 56.949,
+    "positive_geometry_villages": 108,
+    "nonmicro_villages": 104,
+    "districts": 10,
+    "small_pairs": 95,
+    "motorcycle_pairs": 95,
+    "strict_cross_year_pairs": 65,
+    "Q6_pool_pairs": 8,
+    "full_flow_segments": 0
+  },
+  "updated": {
+    "fixed_villages": 456,
+    "Base6_positive": 218,
+    "roads": 22,
+    "directed_source_pairs": 104,
+    "Urban_physical_km_rounded": 62.647,
+    "positive_geometry_villages": 119,
+    "nonmicro_villages": 114,
+    "districts": 12,
+    "small_pairs": 100,
+    "motorcycle_pairs": 100,
+    "strict_cross_year_pairs": 67,
+    "Q6_pool_pairs": 8,
+    "full_flow_segments": 0
+  },
+  "original104_Q1_Q7": [
+    104,
+    77,
+    104,
+    102,
+    101,
+    11,
+    27
+  ],
+  "updated114_Q1_Q7": [
+    114,
+    82,
+    114,
+    112,
+    111,
+    11,
+    32
+  ],
+  "station_years_authorized_and_reviewed": 12,
+  "batch_costs": {
+    "A": 2,
+    "B": 4,
+    "C": 2,
+    "D": 4
+  },
+  "new_villages_by_corridor": {
+    "Neihu": 2,
+    "Xinglong": 5,
+    "Chengde": 3,
+    "Yanping": 0
+  },
+  "partial_success": {
+    "preliminary_new_pairs": 6,
+    "final_new_pairs": 5,
+    "new_below_original_min_RD": 0,
+    "new_above_original_max_area": 0,
+    "lowest_RD_quintile_before_after": [
+      1,
+      2
+    ],
+    "RD_SMD_rounded_before_after": [
+      0.99,
+      0.913
+    ],
+    "new_Q6_pairs": 0
+  },
+  "future_groups": [
+    "ALL456",
+    "ORIGINAL104",
+    "NEW10",
+    "UPDATED114",
+    "REMAINING342"
+  ],
+  "use_current_fields": [
+    "updated_effective_m",
+    "updated_inclusive_m",
+    "updated_road_families"
+  ],
+  "preserved_caveats": [
+    "104 source pairs are not original104 villages",
+    "114 villages are not representative or independent experiments",
+    "EI022 and EI064 D unresolved motorcycle sources retain unadjusted_count_proxy NA",
+    "Fixed observation date/window/direction/vehicle/lane; endpoints not proven synchronous; shared-source dependence",
+    "Q5/Q6 not statistical independence; no composite village flow score",
+    "No complete flow/annual exposure/AADT/VKT/accident rate"
+  ],
+  "no_further_research_or_Git_write_authorized": true,
+  "progress": 87,
+  "P21": "STOP",
+  "TV_P1": "Yellow",
+  "TV_P1R": "B"
+}

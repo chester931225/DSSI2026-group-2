@@ -1,0 +1,61 @@
+{
+  "created": "2026-12-05T12:01:51.839967+08:00",
+  "status": "PASS",
+  "checks": {
+    "frozen_Protocol_selection_and_pins_unchanged": true,
+    "source_SHA_verified": 120,
+    "unique_station_year_budget": {
+      "actual": 12,
+      "cap": 12,
+      "batches": [
+        2,
+        4,
+        2,
+        4
+      ]
+    },
+    "original_native_cell_readback": {
+      "sources": 96,
+      "complete": 88,
+      "cells": 704,
+      "original_XML_and_HTML_readback": "PASS; native_source_validation records each cell/time; no blank fill",
+      "date_systems": 12,
+      "source_scope_NA_rows": 2
+    },
+    "new_path_original_edges_and_native_context": {
+      "accepted_observations": 56,
+      "accepted_versioned_cores": 10,
+      "raw_Way_edge_checks": 428,
+      "conditional_direction_or_lane_tags_in_accepted_new_edges": 0,
+      "no_invented_connection": true
+    },
+    "inherited_and_updated_geometry": {
+      "original_observations_unchanged": 1440,
+      "added_observations": 56,
+      "original104": 104,
+      "new10": true,
+      "updated114": true,
+      "Base6_positive": 218,
+      "all456_lengths_readback": true,
+      "original_snapshot_preserved": true
+    },
+    "Q6": "40 exact scopes /88 version lineage /9 city unique pairs /8 candidate-pool pairs; original8 preserved;0 new;4 unresolved sourceIDs absent; not independence",
+    "environment_comparison": "50 group summaries and250 fixed-bin rows independently checked; fixed456 cuts unchanged;0 new lowerRD/largearea-tail candidates; lowestRD quintile1->2",
+    "source_and_Git_protection": {
+      "old3_1_members": 108,
+      "old3_1B_members": 64,
+      "formal_control_hashes": 72,
+      "Git_metadata_hashes": 6,
+      "HEAD": "68f730927dfc1bd394441900c0b3941dfb77f0a9",
+      "tracked_and_staged_diffs": "EMPTY",
+      "no_Git_mutations": true
+    }
+  },
+  "Outcome_prediction_residual_reads": 0,
+  "models_MC_bootstrap": 0,
+  "new_downloads": 0,
+  "new_station_years_over_budget": 0,
+  "limits": "Technical finite source/context/geometry verification, not counting-line field truth, unique vehicles, legal coverage completeness, independence or student acceptance",
+  "progress": 87,
+  "P21": "STOP"
+}

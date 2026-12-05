@@ -1,0 +1,8 @@
+"""Record actual Codex source-image and original-node-map inspection, no count-based choices."""
+from common import *
+def main():
+ keys=['114_EI098','114_NI001','113_EI101','114_EI101','113_EI110','114_EI110','114_EI129','114_NI013','113_EI064','113_NI013','113_NI016','113_NI017']
+ assert all((O/'evidence/contacts'/ (k+'.png')).exists() for k in keys)
+ save('evidence/visual_review.json',{'created':now(),'reviewer':'Codex technical visual review, not student/professor/field confirmation','viewed_source_keys':keys,'viewed_original_node_maps':['figures/source_'+b+'_original_nodes.png' for b in ['A','B','C','D']],'scope':'Each existing source North/diagram and first three large embedded images where available; not all embedded objects or现场查核','source_identity_notes':{'A':'EI098 C/D内湖一/二段与NI001 A/C内湖一段，地面道路在高架捷运下，照片路牌与路口布局相容；不把捷运当汽车高架道路。','B':'EI101两年B/D兴隆，基本站名次序兴隆~木栅与目录木栅~兴隆均保留；EI110两年A/C兴隆二/三段，North及照片店面、路标支持相同地面四向复合体。114照片在contact中倒置，未套Office/EXIF旋转，不当原始展示错误或修改原件。','C':'EI129 B/C延平七段与D洲美快速分开；NI013为延平六段、环河北及社中多分支。所有原Node保持，NI013候选集合跨多处/桥头弯支，300m复合体警示不能靠同名或取最近Node解除。原PBF有平面候选才进行2站年来源审查；照片/基本表未解除定位歧义，后续不得升格。','D':'EI064 B/D承德四/五段、NI013 B/D五/六段、NI016与NI017 B/D承德四段；North与照片支持各自原候选道路身分，但调拨、上匝道、桥下及机车专用道限制逐原注记保留。不同站号同名/同号跨年不拼接。'},'approach_overrides':{},'excluded_source_approaches':{},'excluded_source_metric_approaches':{'113_EI064|D|'+MOTO:'基本B27明示D方向包含机车专用道；本机证据未分离该专用道与一般直进机车原生范围，不把此层与纯一般层跨站比较。原数可读及单来源证据照留，小型车不因此排除。'},'no_official_survey_coordinate_or_full_cutline_certification':True,'no_values_used_to_choose_direction_or_sources':True})
+ print('Recorded actual visual review of12 source contacts and4 original Node maps')
+if __name__=='__main__':main()

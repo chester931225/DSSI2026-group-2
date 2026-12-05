@@ -1,0 +1,224 @@
+[
+  {
+    "batch": "C",
+    "station_year_key": "intersections|EI129|洲美快速道路~延平北路7段@@2025",
+    "site_proxy": "intersections|EI129|洲美快速道路~延平北路7段",
+    "calendar_year": "2025",
+    "road_family": "延平北路",
+    "key": "114_EI129",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.xlsx",
+    "source_sha256": "e6dcc8d74b0eab6d86c02560bb32d72d68cf5ebe5f7ae10e0ce1839cc1405bae",
+    "basic_B2_station_name": "洲美快速道路~延平北路7段",
+    "basic_B6_date": "45819",
+    "source_date_decoded": "2025-06-11",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2025-06-11"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "-",
+        "family": "-",
+        "lanes": "-",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "延平北路7段",
+        "family": "延平北路",
+        "lanes": "6",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "延平北路7段",
+        "family": "延平北路",
+        "lanes": "1",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "洲美快速道路",
+        "family": "洲美快速道路",
+        "lanes": "6",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "G13": "站號",
+      "H13": "站名",
+      "A14": "路段名：",
+      "B14": "-",
+      "C14": "延平北路7段",
+      "D14": "延平北路7段",
+      "E14": "洲美快速道路",
+      "A15": "總車道數：",
+      "B15": "-",
+      "C15": "6",
+      "D15": "1",
+      "E15": "6",
+      "G15": "EI129",
+      "H15": "洲美快速道路~延平北路7段",
+      "A16": "劃分島右側：",
+      "E16": "1",
+      "A17": "劃分島左側：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.C方向禁止左轉。",
+      "B25": "2.D方巷內側3車道禁止左右轉。",
+      "A31": "相片A：",
+      "B31": "-"
+    },
+    "contact": "evidence/contacts/114_EI129.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.files/sheet001.htm",
+        "sha256": "35508b60a1cbb24e55c7bc6b779c1a67a5d0097a95503a11f15dfc03a1d06daa"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI129/EI129.files/sheet002.htm",
+        "sha256": "ff1f0b55116bbe80f57850f110defb0bd1888fba1495ac2d0eb604de66e0e7e1"
+      }
+    ],
+    "source_formula_count": 0
+  },
+  {
+    "batch": "C",
+    "station_year_key": "intersections|NI013|延平北路~環河北路~社中街@@2025",
+    "site_proxy": "intersections|NI013|延平北路~環河北路~社中街",
+    "calendar_year": "2025",
+    "road_family": "延平北路",
+    "key": "114_NI013",
+    "source_file": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.xlsx",
+    "source_sha256": "1b49106cfb466e5adebf87ae878d609ff4ee0f0ae061578457d5671a11d1f742",
+    "basic_B2_station_name": "延平北路~環河北路 ~社中街",
+    "basic_B6_date": "45819",
+    "source_date_decoded": "2025-06-11",
+    "catalogue_source_date_match": true,
+    "dates": [
+      "2025-06-11"
+    ],
+    "weekday_conflicts": [],
+    "approaches": [
+      {
+        "approach": "A",
+        "road": "社中街",
+        "family": "社中街",
+        "lanes": "1",
+        "header_cells": [
+          "B13",
+          "B14",
+          "B15"
+        ]
+      },
+      {
+        "approach": "B",
+        "road": "延平北路六段",
+        "family": "延平北路",
+        "lanes": "1",
+        "header_cells": [
+          "C13",
+          "C14",
+          "C15"
+        ]
+      },
+      {
+        "approach": "C",
+        "road": "環河北路三段",
+        "family": "環河北路",
+        "lanes": "4",
+        "header_cells": [
+          "D13",
+          "D14",
+          "D15"
+        ]
+      },
+      {
+        "approach": "D",
+        "road": "延平北路六段",
+        "family": "延平北路",
+        "lanes": "6",
+        "header_cells": [
+          "E13",
+          "E14",
+          "E15"
+        ]
+      }
+    ],
+    "notes": {
+      "A13": "方　向：",
+      "B13": "A",
+      "C13": "B",
+      "D13": "C",
+      "E13": "D",
+      "F13": "E",
+      "A14": "路段名：",
+      "B14": "社中街",
+      "C14": "延平北路六段",
+      "D14": "環河北路三段",
+      "E14": "延平北路六段",
+      "A15": "總車道數：",
+      "B15": "1",
+      "C15": "1",
+      "D15": "4",
+      "E15": "6",
+      "A16": "劃分島右側：",
+      "A17": "劃分島左側：",
+      "A18": "調撥車道：",
+      "A19": "公車專用道：",
+      "A20": "上匝道：",
+      "A21": "下匝道：",
+      "A22": "自行車道：",
+      "A24": "管制：",
+      "B24": "1.B方向禁止左轉",
+      "B25": "2C方向禁止迴轉",
+      "A31": "相片A：",
+      "B31": "社中街"
+    },
+    "contact": "evidence/contacts/114_NI013.png",
+    "PDF": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.pdf",
+    "HTML_refs": [
+      {
+        "sheet": "基本",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.files/sheet001.htm",
+        "sha256": "01e23b25eeb9b1a4cc1ef534becb8ab9be0f52baa800d40cfd9d986e907b1931"
+      },
+      {
+        "sheet": "調查",
+        "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/NI013/NI013.files/sheet002.htm",
+        "sha256": "6088f6c3a1d81781d25582037da35e0e5ab37faddb147246f85fd706ea1440c9"
+      }
+    ],
+    "source_formula_count": 0
+  }
+]
