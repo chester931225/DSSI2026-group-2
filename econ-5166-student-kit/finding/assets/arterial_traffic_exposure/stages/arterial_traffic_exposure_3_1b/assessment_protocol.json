@@ -1,0 +1,72 @@
+{
+  "task": "ATER-3.1B",
+  "created": "2026-12-05T10:31:12.540122+08:00",
+  "frozen_before_distribution_results": true,
+  "outcome_blind": true,
+  "population": 456,
+  "original_candidates": 104,
+  "remaining": 352,
+  "accepted_network": {
+    "corridors": 20,
+    "logical_directed_pairs": 99,
+    "small_pairs": 95,
+    "motorcycle_pairs": 95,
+    "Base6_positive": 218,
+    "Q_definitions": "Immutable prior Q1-Q7"
+  },
+  "features": {
+    "RD": [
+      "道路密度",
+      "km/km²"
+    ],
+    "MR": [
+      "原六類主要道路比例",
+      "0–1"
+    ],
+    "JF": [
+      "普通拓樸交會頻率",
+      "nodes/km"
+    ],
+    "population_density": [
+      "登記人口密度",
+      "persons/km²"
+    ],
+    "elderly_ratio": [
+      "高齡人口比例",
+      "0–1"
+    ],
+    "area_km2": [
+      "固定行政里面積",
+      "km²"
+    ],
+    "road_length_km": [
+      "原effective道路線長",
+      "km"
+    ],
+    "major_road_length_km": [
+      "原Base6 effective主要道路線長",
+      "km"
+    ],
+    "compatible_road_length_km": [
+      "JF相容inclusive道路長度",
+      "km"
+    ],
+    "ordinary_junction_nodes": [
+      "普通原拓樸節點數J",
+      "nodes"
+    ]
+  },
+  "environment_snapshot": "Original pooled2024-25 B1 and fixed2025-01-01 B3/topology; not same-day traffic exposure",
+  "summary": "Village equal weight. N/missing, mean/median/sampleSD ddof1, min/max, linear quantiles0.10,0.25,0.75,0.90. No tests, CI, regressions or clusters.",
+  "SMD": "Primary104 minus352 divided by sqrt((sampleVariance104+sampleVariance352)/2); secondary104-vs456/352-vs456 overlap explicitly labelled. Zero or missing SD denominator=>NA, no threshold-based qualification.",
+  "quintiles": "Four full456 finite-value linear quantiles(.2,.4,.6,.8), lowest bin with x<=cut; retain all5 labelled intervals including structural empty duplicate-cut bins. Equal values never split. Zero and missing separately counted. No forced equal groups.",
+  "environment_gaps": "Candidate observed-range gaps, empty population-nonempty quintile bins and candidate coverage rate vs104/456; no new eligibility cutoff or final-case rank.",
+  "districts": "All12, with user priority6 explicitly named; do not label every priority district peripheral. Top3-by-candidate-count descriptive concentration is not official city-center boundary; retain7 prior named corridor cores.",
+  "Q6": "Use all original40 scoped comparator rows and exact long metadata. Distinguish unordered village pairs, logical comparator pairs, unique inherited directed segments, scoped rows and versioned lineage representations. Membership unchanged. Check bothoriginal104 and two fractional IDs exclusion per scope.",
+  "Q6_environment_similarity": "Per-feature signed/absolute difference standardized by full456 sampleSD, original shared quantile-bin identity, no composite score or matching claim.",
+  "reinforcement": "Only existing catalogue/ranking/original-node/continuity/failure metadata. Exact site+full-name+year identity, existing detailed-ledger union. Proposed cost in unique site-years, no time guess or automatic cap spending. Distinct unreviewed endpoints are possibilities, never qualified routes.",
+  "maps": "Render existing fixed boundary/previous candidate points only; no GIS reconstruction, intersections, new paths or geocoding.",
+  "stop": "Diagnostics and optionsA-D only; no new road review/stations/XLSX parsing/route rebuilding/cases/Outcome/predictions/residuals/ATER3.2/Git or old file edits",
+  "P21": "STOP",
+  "progress": 87
+}

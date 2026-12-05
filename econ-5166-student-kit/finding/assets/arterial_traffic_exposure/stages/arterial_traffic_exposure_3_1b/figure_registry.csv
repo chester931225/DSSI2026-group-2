@@ -1,0 +1,8 @@
+﻿relative_path,title,saved_table_sources,new_GIS_overlay,network_basemap,meaning
+figures/01_district_coverage.png,行政區涵蓋,district_coverage_audit.csv,False,False,Outcome-blind finite audit; no inferential interval or traffic coverage claim
+figures/02_fixed_village_candidate_map.png,固定里候選與Q6分布,environment_whitelist_456.csv; original fixed456 polygons,False,False,Outcome-blind finite audit; no inferential interval or traffic coverage claim
+figures/03_environment_SMD.png,環境SMD,village_environment_SMD.csv,False,False,Outcome-blind finite audit; no inferential interval or traffic coverage claim
+figures/04_common_quantile_representation.png,共同分位配置,village_environment_quantile_coverage.csv,False,False,Outcome-blind finite audit; no inferential interval or traffic coverage claim
+figures/05_environment_ECDF.png,環境累積分布,environment_whitelist_456.csv,False,False,Outcome-blind finite audit; no inferential interval or traffic coverage claim
+figures/06_Q6_environment_differences.png,Q6環境逐特徵差異,q6_peer_environment_similarity.csv,False,False,Outcome-blind finite audit; no inferential interval or traffic coverage claim
+figures/07_Q6_peer_schematic.png,Q6示意依賴圖,q6_unique_village_pairs.csv,False,False,Outcome-blind finite audit; no inferential interval or traffic coverage claim

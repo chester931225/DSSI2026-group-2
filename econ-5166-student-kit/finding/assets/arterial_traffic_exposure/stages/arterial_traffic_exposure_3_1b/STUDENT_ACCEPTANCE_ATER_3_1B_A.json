@@ -1,0 +1,36 @@
+{
+  "created": "2026-12-05T11:09:10.165080+08:00",
+  "decision_source": "Explicit current user request ATER-3.1B-A; report-level acceptance relayed by user, not inferred professor/whole-team approval",
+  "accepted": "Finite outcome-blind candidate coverage gap diagnostic only",
+  "accepted_results": {
+    "original_candidate_ids_unchanged": 104,
+    "Daan_Zhongshan_Datong_candidates": 64,
+    "candidate_mean_RD_rounded": 32.242,
+    "remaining352_mean_RD_rounded": 24.037,
+    "SMD_rounded": 0.99,
+    "villages_below_candidate_min_RD": 57,
+    "villages_above_candidate_max_area": 24,
+    "all_population_nonempty_environment_quintiles_have_candidates": true,
+    "distribution_is_uneven": true,
+    "Q6_city_villages": 12,
+    "Q6_unique_village_pairs": 9,
+    "Q6_original104_villages": 11,
+    "Q6_both_original104_pairs": 8,
+    "Q6_original_scopes": 40,
+    "existing_version_lineage_rows": 88,
+    "EI022_exclusion_changes_Q6_scopes": false
+  },
+  "preserved_caveats": [
+    "40 scopes/88 lineage rows are not independent samples; Q5/Q6 not statistical independence",
+    "All reinforcement roads/station-years are metadata candidates only, no new qualifications",
+    "Dunhua small-car narrative/mode-table discrepancy clarification retained; old qualifications not changed",
+    "No single village flow score, full-flow, annual exposure or accident-rate qualification"
+  ],
+  "not_authorized": [
+    "ATER-3.1C reinforcement execution",
+    "ATER-3.2",
+    "Git stage/commit/push/pull/merge"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}
