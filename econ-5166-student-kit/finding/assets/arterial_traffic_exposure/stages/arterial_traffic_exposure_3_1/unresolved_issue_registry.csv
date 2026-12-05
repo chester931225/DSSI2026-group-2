@@ -1,0 +1,14 @@
+﻿issue_id,status,evidence_or_constraint,handling,resolved_by_more_complex_model
+SOURCE_CUTLINE,UNRESOLVED,"No full inlet/outlet counting line, all-lane completeness or unique trip assurance",Keep named native action layer; no full-flow or rate claims,False
+DATES,PARTIAL,Endpoint dates and calendar weekdays known; same labels do not prove simultaneous surveys,Carry both date sets; compare finite observations only,False
+MOTORCYCLE,PARTIAL,Original straight motorcycle action can be first stage of subsequent two-stage left turn,Do not add separate two-stage or interpret as unique trips,False
+MODE_TOPOLOGY,PARTIAL,Retained-path motorcycle tags/nodes/available restrictions reviewed; outside counting line and complete field legality unverified,No new routing or old failed-path repair,False
+SHARED_SOURCE,CONFIRMED,Many villages share exact counts/endpoints/original edges; same corridor alone also limits design,Use dependency registry; no inferred effective sample size,False
+AGGREGATION,CONDITIONAL_RULE,Only exact date/corridor/direction/year/mode/window strata; conflicting source assignments must beNA,No single per-village comprehensive score,False
+GEOMETRY,PARTIAL,PBF proxy and SHP denominator differ; micro-overlaps/boundaries retained,Separate effective/inclusive/shared; no repair or clipping coverage to100%,False
+URBAN_DENOMINATOR,UNRESOLVED,Trunk and links not automatically qualified; final Urban denominatorNA,Do not infer final coverage from surface-core candidate,False
+PCU,PARTIAL,Published source-specific PCU readout does not establish comparable source conversion,No custom coefficients or cross-year conversion,False
+REPRESENTATIVENESS,UNRESOLVED,"Purposeful finite stations/dates, shared streets and missing neighborhoods","No citywide representativeness, annual trend or causal interpretation",False
+GIT_LINE_ENDINGS,CONFIRMED,Prior baseline277 local files match;159 committed blobs CRLF-to-LF only due core.autocrlf,"Record distinction; preserve old seals, no Git/config repair",False
+NO_FINAL_CASES,PENDING_STUDENT,Q categories overlap;104 original candidates not all suitable for every comparison,Await human acceptance and separate ATER3.2 authorization,False
+FRACTIONAL_SOURCE_VALUES,UNRESOLVED,114EI022 A motorcycle original15min fields include fractional values; no direct adjustment definition in reviewed metadata,"Retain frozen numeric native qualification, prominently mark fields not confirmed unadjusted integer counts; explicit count-use proxyNA and exclusion diagnostic; no rounding/conversion",False

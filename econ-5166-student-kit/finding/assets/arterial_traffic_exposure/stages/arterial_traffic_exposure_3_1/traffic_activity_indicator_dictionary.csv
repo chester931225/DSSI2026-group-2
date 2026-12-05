@@ -1,0 +1,12 @@
+﻿indicator,formula_or_definition,unit,qualified_scope,recommendation,limitations_and_NA
+native_directional_count,Sum exactly8 distinct non-overlapping original15-minute cells,native source vehicle/action events per2h,SHA/sheet/approach/general-lane/straight/vehicle/date/window,KEEP,Source-specific event counts; not unique trips or complete inlet
+endpoint_average_proxy,(upstream_count+downstream_count)/2,native events per2h,Same inherited road direction and accepted retained original path,KEEP_AS_LOCAL_PROXY,Different dates possible; not measured full-segment flow
+endpoint_difference,downstream_count-upstream_count,native events per2h,Same compatible source pair,KEEP_AS_DIAGNOSTIC,"Not net production, conservation error or traffic truth"
+relative_endpoint_difference,"abs(down-up)/((up+down)/2), mean>0 only",ratio,Same two endpoints; mean0=>NA,KEEP_AS_DIAGNOSTIC,Do not remove outliers or select favorable pairs using this value
+village_stratum_proxy,Sum(unique original directed-edge effective_length*source-pair proxy)/sum(unique edge lengths),"native events per2h, length weighted",Village/version/year/vehicle/window/corridor/direction/exact ordered endpoint dates,KEEP_WITH_SCOPED_GROUPS,Multiple endpoint claims per edge or coincident distinct edges=>whole groupNA; no village global scalar
+geometry_proxy_coverage,Nonduplicated effective proxy-line union / matching road effective denominator,ratio,"Base6 or Expanded8 only, year/mode/window explicit",GEOMETRY_DIAGNOSTIC,PBF/SHP differ; >100% flag; zero denominatorNA; not monitored coverage
+Urban_final_coverage,NA,NA,Final adopted Urban denominator remains unresolved,DO_NOT_CREATE,Do not substitute accepted primary/secondary core candidate length
+official_PCU,Read existing named published PCU separately; no new conversion,official PCU/hour or published window,Prior source-specific display evidence only,PARTIAL_READOUT_ONLY,No same-coefficient cross-site/year qualification; no vehicle/PCU mixing
+motorcycle_two_stage,Separate source label; never add to ordinary straight counts,source event,Existing original two-stage evidence,SEPARATE,Straight event may be first leg of later two-stage turn; no unique-trip interpretation
+vehicle_share,NA: no complete mutually exclusive all-vehicle denominator,NA,None,DO_NOT_CREATE,Two native vehicles do not form all traffic composition
+annual_exposure_AADT_VKT_accident_rate,Not estimated,NA,None,DO_NOT_CREATE,"Specified-day peaks do not identify daily/yearly traffic, exposure or accident risk"

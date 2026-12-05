@@ -1,0 +1,1530 @@
+{
+  "created": "2026-12-05T00:07:47.251335+08:00",
+  "protocol_sha256": "308a7646214d60ab47f06fbd72537bc097080b1eff450b4b5f151fdb7d853afb",
+  "inputs": [
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/cumulative_village_case_readiness.csv",
+      "sha256": "6ead728ff7b6c089016f467cbc3645c2516f6fe3ae718b9f8bc9beb55558adc5",
+      "bytes": 1277871,
+      "used_fields": [
+        "original_MR",
+        "original_Base6_positive",
+        "Base6_effective_length_m",
+        "Base6_inclusive_length_m",
+        "Base6_shared_boundary_length_m",
+        "Expanded8_effective_length_m",
+        "Expanded8_inclusive_length_m",
+        "Expanded8_shared_boundary_length_m",
+        "Urban_surface_core_candidate_effective_length_m",
+        "Urban_surface_core_candidate_inclusive_length_m",
+        "Urban_unreviewed_surface_trunk_effective_length_m",
+        "Urban_final_adopted_length_m",
+        "named_survey_road_families",
+        "same_name_survey_site_proxies",
+        "village_id",
+        "district_name",
+        "village_name",
+        "Base6_ATER2_small_effective_m",
+        "Base6_ATER2_small_inclusive_m",
+        "Base6_ATER2_small_shared_boundary_m",
+        "Base6_ATER2_motorcycle_effective_m",
+        "Base6_ATER2_motorcycle_inclusive_m",
+        "Base6_ATER2_motorcycle_shared_boundary_m",
+        "Base6_ATER2_any_effective_m",
+        "Base6_ATER2_any_inclusive_m",
+        "Base6_ATER2_any_shared_boundary_m",
+        "Base6_ATER2B_small_effective_m",
+        "Base6_ATER2B_small_inclusive_m",
+        "Base6_ATER2B_small_shared_boundary_m",
+        "Base6_ATER2B_motorcycle_effective_m",
+        "Base6_ATER2B_motorcycle_inclusive_m",
+        "Base6_ATER2B_motorcycle_shared_boundary_m",
+        "Base6_ATER2B_any_effective_m",
+        "Base6_ATER2B_any_inclusive_m",
+        "Base6_ATER2B_any_shared_boundary_m",
+        "Base6_BEFORE_small_effective_m",
+        "Base6_BEFORE_small_inclusive_m",
+        "Base6_BEFORE_small_shared_boundary_m",
+        "Base6_BEFORE_motorcycle_effective_m",
+        "Base6_BEFORE_motorcycle_inclusive_m",
+        "Base6_BEFORE_motorcycle_shared_boundary_m",
+        "Base6_BEFORE_any_effective_m",
+        "Base6_BEFORE_any_inclusive_m",
+        "Base6_BEFORE_any_shared_boundary_m",
+        "Base6_ATER2C_small_effective_m",
+        "Base6_ATER2C_small_inclusive_m",
+        "Base6_ATER2C_small_shared_boundary_m",
+        "Base6_ATER2C_motorcycle_effective_m",
+        "Base6_ATER2C_motorcycle_inclusive_m",
+        "Base6_ATER2C_motorcycle_shared_boundary_m",
+        "Base6_ATER2C_any_effective_m",
+        "Base6_ATER2C_any_inclusive_m",
+        "Base6_ATER2C_any_shared_boundary_m",
+        "Base6_UNION_small_effective_m",
+        "Base6_UNION_small_inclusive_m",
+        "Base6_UNION_small_shared_boundary_m",
+        "Base6_UNION_motorcycle_effective_m",
+        "Base6_UNION_motorcycle_inclusive_m",
+        "Base6_UNION_motorcycle_shared_boundary_m",
+        "Base6_UNION_any_effective_m",
+        "Base6_UNION_any_inclusive_m",
+        "Base6_UNION_any_shared_boundary_m",
+        "Expanded8_ATER2_small_effective_m",
+        "Expanded8_ATER2_small_inclusive_m",
+        "Expanded8_ATER2_small_shared_boundary_m",
+        "Expanded8_ATER2_motorcycle_effective_m",
+        "Expanded8_ATER2_motorcycle_inclusive_m",
+        "Expanded8_ATER2_motorcycle_shared_boundary_m",
+        "Expanded8_ATER2_any_effective_m",
+        "Expanded8_ATER2_any_inclusive_m",
+        "Expanded8_ATER2_any_shared_boundary_m",
+        "Expanded8_ATER2B_small_effective_m",
+        "Expanded8_ATER2B_small_inclusive_m",
+        "Expanded8_ATER2B_small_shared_boundary_m",
+        "Expanded8_ATER2B_motorcycle_effective_m",
+        "Expanded8_ATER2B_motorcycle_inclusive_m",
+        "Expanded8_ATER2B_motorcycle_shared_boundary_m",
+        "Expanded8_ATER2B_any_effective_m",
+        "Expanded8_ATER2B_any_inclusive_m",
+        "Expanded8_ATER2B_any_shared_boundary_m",
+        "Expanded8_BEFORE_small_effective_m",
+        "Expanded8_BEFORE_small_inclusive_m",
+        "Expanded8_BEFORE_small_shared_boundary_m",
+        "Expanded8_BEFORE_motorcycle_effective_m",
+        "Expanded8_BEFORE_motorcycle_inclusive_m",
+        "Expanded8_BEFORE_motorcycle_shared_boundary_m",
+        "Expanded8_BEFORE_any_effective_m",
+        "Expanded8_BEFORE_any_inclusive_m",
+        "Expanded8_BEFORE_any_shared_boundary_m",
+        "Expanded8_ATER2C_small_effective_m",
+        "Expanded8_ATER2C_small_inclusive_m",
+        "Expanded8_ATER2C_small_shared_boundary_m",
+        "Expanded8_ATER2C_motorcycle_effective_m",
+        "Expanded8_ATER2C_motorcycle_inclusive_m",
+        "Expanded8_ATER2C_motorcycle_shared_boundary_m",
+        "Expanded8_ATER2C_any_effective_m",
+        "Expanded8_ATER2C_any_inclusive_m",
+        "Expanded8_ATER2C_any_shared_boundary_m",
+        "Expanded8_UNION_small_effective_m",
+        "Expanded8_UNION_small_inclusive_m",
+        "Expanded8_UNION_small_shared_boundary_m",
+        "Expanded8_UNION_motorcycle_effective_m",
+        "Expanded8_UNION_motorcycle_inclusive_m",
+        "Expanded8_UNION_motorcycle_shared_boundary_m",
+        "Expanded8_UNION_any_effective_m",
+        "Expanded8_UNION_any_inclusive_m",
+        "Expanded8_UNION_any_shared_boundary_m",
+        "Urban_surface_candidate_ATER2_small_effective_m",
+        "Urban_surface_candidate_ATER2_small_inclusive_m",
+        "Urban_surface_candidate_ATER2_small_shared_boundary_m",
+        "Urban_surface_candidate_ATER2_motorcycle_effective_m",
+        "Urban_surface_candidate_ATER2_motorcycle_inclusive_m",
+        "Urban_surface_candidate_ATER2_motorcycle_shared_boundary_m",
+        "Urban_surface_candidate_ATER2_any_effective_m",
+        "Urban_surface_candidate_ATER2_any_inclusive_m",
+        "Urban_surface_candidate_ATER2_any_shared_boundary_m",
+        "Urban_surface_candidate_ATER2B_small_effective_m",
+        "Urban_surface_candidate_ATER2B_small_inclusive_m",
+        "Urban_surface_candidate_ATER2B_small_shared_boundary_m",
+        "Urban_surface_candidate_ATER2B_motorcycle_effective_m",
+        "Urban_surface_candidate_ATER2B_motorcycle_inclusive_m",
+        "Urban_surface_candidate_ATER2B_motorcycle_shared_boundary_m",
+        "Urban_surface_candidate_ATER2B_any_effective_m",
+        "Urban_surface_candidate_ATER2B_any_inclusive_m",
+        "Urban_surface_candidate_ATER2B_any_shared_boundary_m",
+        "Urban_surface_candidate_BEFORE_small_effective_m",
+        "Urban_surface_candidate_BEFORE_small_inclusive_m",
+        "Urban_surface_candidate_BEFORE_small_shared_boundary_m",
+        "Urban_surface_candidate_BEFORE_motorcycle_effective_m",
+        "Urban_surface_candidate_BEFORE_motorcycle_inclusive_m",
+        "Urban_surface_candidate_BEFORE_motorcycle_shared_boundary_m",
+        "Urban_surface_candidate_BEFORE_any_effective_m",
+        "Urban_surface_candidate_BEFORE_any_inclusive_m",
+        "Urban_surface_candidate_BEFORE_any_shared_boundary_m",
+        "Urban_surface_candidate_ATER2C_small_effective_m",
+        "Urban_surface_candidate_ATER2C_small_inclusive_m",
+        "Urban_surface_candidate_ATER2C_small_shared_boundary_m",
+        "Urban_surface_candidate_ATER2C_motorcycle_effective_m",
+        "Urban_surface_candidate_ATER2C_motorcycle_inclusive_m",
+        "Urban_surface_candidate_ATER2C_motorcycle_shared_boundary_m",
+        "Urban_surface_candidate_ATER2C_any_effective_m",
+        "Urban_surface_candidate_ATER2C_any_inclusive_m",
+        "Urban_surface_candidate_ATER2C_any_shared_boundary_m",
+        "Urban_surface_candidate_UNION_small_effective_m",
+        "Urban_surface_candidate_UNION_small_inclusive_m",
+        "Urban_surface_candidate_UNION_small_shared_boundary_m",
+        "Urban_surface_candidate_UNION_motorcycle_effective_m",
+        "Urban_surface_candidate_UNION_motorcycle_inclusive_m",
+        "Urban_surface_candidate_UNION_motorcycle_shared_boundary_m",
+        "Urban_surface_candidate_UNION_any_effective_m",
+        "Urban_surface_candidate_UNION_any_inclusive_m",
+        "Urban_surface_candidate_UNION_any_shared_boundary_m",
+        "Base6_UNION_small_2024_effective_m",
+        "Base6_UNION_small_2025_effective_m",
+        "Base6_UNION_motorcycle_2024_effective_m",
+        "Base6_UNION_motorcycle_2025_effective_m",
+        "Base6_UNION_any_2024_effective_m",
+        "Base6_UNION_any_2025_effective_m",
+        "Expanded8_UNION_small_2024_effective_m",
+        "Expanded8_UNION_small_2025_effective_m",
+        "Expanded8_UNION_motorcycle_2024_effective_m",
+        "Expanded8_UNION_motorcycle_2025_effective_m",
+        "Expanded8_UNION_any_2024_effective_m",
+        "Expanded8_UNION_any_2025_effective_m",
+        "Urban_surface_candidate_UNION_small_2024_effective_m",
+        "Urban_surface_candidate_UNION_small_2025_effective_m",
+        "Urban_surface_candidate_UNION_motorcycle_2024_effective_m",
+        "Urban_surface_candidate_UNION_motorcycle_2025_effective_m",
+        "Urban_surface_candidate_UNION_any_2024_effective_m",
+        "Urban_surface_candidate_UNION_any_2025_effective_m",
+        "qualified_proxy_segment_ids",
+        "shared_corridors",
+        "source_metric_ids",
+        "core_area_candidates",
+        "date_window_pairs",
+        "previous_nonmicro_candidate",
+        "new_nonmicro_candidate",
+        "micro_span_under10m_warning",
+        "shared_boundary_proxy",
+        "warning_is_selection_threshold",
+        "final_case_selected",
+        "full_directional_flow_qualified_length_m",
+        "actual_monitored_length_m",
+        "annual_coverage",
+        "case_readiness",
+        "Base6_UNION_proxy_to_SHP_road_length_ratio",
+        "Expanded8_UNION_proxy_to_SHP_road_length_ratio",
+        "Urban_surface_candidate_UNION_proxy_to_SHP_road_length_ratio",
+        "ratio_note",
+        "NA_policy"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/cumulative_arterial_segment_registry.csv",
+      "sha256": "d918abf7a194aa4d92c99adf4ce5e8bd5350c89603d3df709b6932862c48618f",
+      "bytes": 182547,
+      "used_fields": [
+        "segment_id",
+        "batch",
+        "version",
+        "corridor",
+        "upstream_site",
+        "downstream_site",
+        "upstream_approach",
+        "downstream_approach",
+        "compatible_original_path_ids",
+        "original_variants",
+        "common_original_edge_count",
+        "contiguous_common_core",
+        "core_length_m",
+        "retained_original_node_ids",
+        "eligible_native_observation_rows",
+        "geometry_status",
+        "counting_line_geometry",
+        "original_complete_length_range_m",
+        "origin",
+        "geometry_available",
+        "directed_pair_id",
+        "original_node_ids",
+        "original_way_ids",
+        "variant_count",
+        "local_classes",
+        "grade_signature",
+        "counting_line_qualification",
+        "full_directional_flow"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/cumulative_segment_village_lengths.csv",
+      "sha256": "73473166b88d037609dda0aaa7d351233f968bbf6766722c1fcc81f1aa20ac00",
+      "bytes": 135742,
+      "used_fields": [
+        "segment_id",
+        "directed_pair_id",
+        "origin",
+        "version",
+        "corridor",
+        "village_id",
+        "effective_m",
+        "inclusive_m",
+        "shared_boundary_m",
+        "micro_under10m_warning"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/directional_vehicle_proxy_qualification.csv",
+      "sha256": "3e0e3e7988dc7889dc059465a335e9c26b9fa03fd93b17a356a305e87c495d98",
+      "bytes": 2807785,
+      "used_fields": [
+        "station_year_key",
+        "site_proxy",
+        "calendar_year",
+        "part",
+        "source_file",
+        "source_sha256",
+        "dates",
+        "weekday_conflicts",
+        "approach",
+        "approach_road",
+        "header_cells",
+        "source_lanes",
+        "start",
+        "end",
+        "window",
+        "corridors",
+        "source_metric_id",
+        "metric",
+        "unit",
+        "source_sheet",
+        "source_cells",
+        "source_values",
+        "header_ranges",
+        "value",
+        "native_qualification",
+        "NA_reason",
+        "count_scope",
+        "motorcycle_two_stage_evidence",
+        "special_lane_same_vehicle_cells",
+        "independent_vehicle_qualification",
+        "physical_first_leg_vs_second_stage_overlap",
+        "html_matches",
+        "pdf_references"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/segment_reconstruction_feasibility.csv",
+      "sha256": "d58df585157f9e518de6eaeda27e61fd2d3a0b0f6d5e5d12c5c04b981733ed03",
+      "bytes": 7189552,
+      "used_fields": [
+        "directed_pair_id",
+        "segment_id",
+        "version",
+        "corridor",
+        "upstream_site",
+        "downstream_site",
+        "calendar_year",
+        "window",
+        "metric",
+        "category",
+        "upstream_candidate_source_ids",
+        "downstream_candidate_source_ids",
+        "reason",
+        "upstream_value",
+        "downstream_value",
+        "mean_proxy",
+        "full_directional_flow",
+        "upstream_source_id",
+        "downstream_source_id",
+        "intervening_qualified_sites",
+        "unit",
+        "upstream_dates",
+        "downstream_dates",
+        "same_date_labels",
+        "synchronous_observation",
+        "downstream_minus_upstream",
+        "intervening_unqualified_reviewed_sites",
+        "restriction_uncertainty",
+        "actual_monitored_length_m"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/cumulative_proxy_observations.csv",
+      "sha256": "5d9b8473b4c19071d1caeb0cd127e966781a6089abebcd916d5f3cf6fa7227f7",
+      "bytes": 2550957,
+      "used_fields": [
+        "origin",
+        "segment_id",
+        "batch",
+        "version",
+        "corridor",
+        "upstream_site",
+        "downstream_site",
+        "upstream_approach",
+        "downstream_approach",
+        "calendar_year",
+        "window",
+        "metric",
+        "status",
+        "source_metric_ids",
+        "upstream_value",
+        "downstream_value",
+        "upstream_dates",
+        "downstream_dates",
+        "unit",
+        "mean_proxy",
+        "downstream_minus_upstream",
+        "reason",
+        "full_directional_flow_qualification",
+        "synchronous_observation",
+        "unobserved_branches_zero_assumed",
+        "directed_pair_id",
+        "category",
+        "upstream_source_id",
+        "downstream_source_id",
+        "same_date_labels",
+        "intervening_unqualified_reviewed_sites",
+        "restriction_uncertainty",
+        "full_directional_flow",
+        "actual_monitored_length_m",
+        "corridor_unique_source_ids",
+        "corridor_unique_observation_mean",
+        "corridor_mean_scope"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/central_proxy_observation_comparisons.csv",
+      "sha256": "08e77ec202061c93006c0f37783889f4cbd310eae40e5f5a9a48aa0f852cdaa9",
+      "bytes": 2063530,
+      "used_fields": [
+        "segment_id",
+        "directed_pair_id",
+        "version",
+        "corridor",
+        "upstream_site",
+        "downstream_site",
+        "calendar_year",
+        "window",
+        "metric",
+        "category",
+        "upstream_source_id",
+        "downstream_source_id",
+        "upstream_value",
+        "downstream_value",
+        "unit",
+        "upstream_dates",
+        "downstream_dates",
+        "same_date_labels",
+        "synchronous_observation",
+        "mean_proxy",
+        "downstream_minus_upstream",
+        "intervening_unqualified_reviewed_sites",
+        "restriction_uncertainty",
+        "reason",
+        "full_directional_flow",
+        "actual_monitored_length_m",
+        "corridor_unique_source_ids",
+        "corridor_unique_observation_mean",
+        "corridor_mean_scope"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/shared_corridor_dependency_registry.csv",
+      "sha256": "53311b972e96d7e4c813d4220628ae3a8a43a91ad07eb5e50896f2b080a5cdf5",
+      "bytes": 847815,
+      "used_fields": [
+        "segment_id",
+        "directed_pair_id",
+        "origin",
+        "version",
+        "corridor",
+        "compatible_village_ids",
+        "village_count",
+        "source_metric_ids",
+        "source_workbook_sha256",
+        "other_segments_sharing_source",
+        "years",
+        "windows",
+        "metrics",
+        "independent_experiments",
+        "note",
+        "source_ids_shared_across_logical_pairs",
+        "source_workbooks_shared_across_corridors",
+        "dependence_note"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/road_definition_sensitivity_comparison.csv",
+      "sha256": "7cec0ff5dd49a197464a4d4ff1d166edde364f43069e585110006664f2b41ca7",
+      "bytes": 15896,
+      "used_fields": [
+        "version",
+        "stage",
+        "metric",
+        "assessed",
+        "corridors",
+        "corridor_count",
+        "qualified_directed_source_pair_groups",
+        "qualified_geometry_records",
+        "proxy_original_line_union_m",
+        "positive_effective_villages",
+        "nonmicro_candidate_villages",
+        "candidate_districts",
+        "candidate_district_count",
+        "dual_year_source_pairs",
+        "full_directional_flow_segments",
+        "actual_monitored_length_m",
+        "annual_exposure",
+        "dual_year_pairs_with_same_vehicle_metric",
+        "source_ids_shared_fraction",
+        "ANY_NATIVE_note"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/village_length_diagnostic_sensitivity.csv",
+      "sha256": "83cf6dd298dd116bdeb9a8c7f2324bb591439ef2f2adbc300de9dff2a9b0d951",
+      "bytes": 26138,
+      "used_fields": [
+        "version",
+        "stage",
+        "metric",
+        "diagnostic_length_m",
+        "village_count",
+        "districts",
+        "not_case_selection_threshold"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/unresolved_issue_registry.csv",
+      "sha256": "9691f8923f1b46db4f494b82f148b9fd90369f962830adf5bdbbac15f6e07aaa",
+      "bytes": 2341,
+      "used_fields": [
+        "issue_id",
+        "status",
+        "issue",
+        "restriction"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/central_urban_coverage_registry.csv",
+      "sha256": "19702401c3f8e3b5a85a7a982fb8f3b1e7e7159f597b6bb3bba80e873a6909ee",
+      "bytes": 755615,
+      "used_fields": [
+        "core_name",
+        "version",
+        "stage",
+        "metric",
+        "definition",
+        "qualified_corridors",
+        "directed_source_pairs",
+        "dual_year_pairs",
+        "proxy_original_line_union_m",
+        "positive_village_ids",
+        "nonmicro_village_ids",
+        "nonmicro_village_names",
+        "nonmicro_villages",
+        "years",
+        "windows",
+        "source_metric_ids",
+        "shared_source_fraction",
+        "full_directional_flow_segments",
+        "actual_monitored_length_m",
+        "official_area_boundary",
+        "limitations",
+        "shared_source_fraction_all_versions",
+        "sharing_denominator"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/core_area_coverage_before_after.csv",
+      "sha256": "6308d983a0301777aeb16bd7024e6dadf3ab496a4f8284d9c53e14c79f9ad33d",
+      "bytes": 148470,
+      "used_fields": [
+        "core_name",
+        "version",
+        "stage",
+        "metric",
+        "definition",
+        "qualified_corridors",
+        "directed_source_pairs",
+        "dual_year_pairs",
+        "proxy_original_line_union_m",
+        "positive_village_ids",
+        "nonmicro_village_ids",
+        "nonmicro_village_names",
+        "nonmicro_villages",
+        "years",
+        "windows",
+        "source_metric_ids",
+        "shared_source_fraction",
+        "full_directional_flow_segments",
+        "actual_monitored_length_m",
+        "official_area_boundary",
+        "limitations",
+        "shared_source_fraction_all_versions",
+        "sharing_denominator"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/central_urban_definition_protocol.json",
+      "sha256": "6b4ab707261f5021575d531f81423c218bc908c086d3a74d8a44f3192ea07a3d",
+      "bytes": 3381,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/central_common_core_original_edges.csv",
+      "sha256": "f64acf4b77d291f0db2aa581b43e1c5c698d0a431a8a759a704107749adc1918",
+      "bytes": 780032,
+      "used_fields": [
+        "core_segment_id",
+        "core_step",
+        "segment_id",
+        "step",
+        "from_node",
+        "to_node",
+        "length",
+        "way_id",
+        "edge_index",
+        "forward",
+        "fclass",
+        "name",
+        "grade"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/cumulative_proxy_paths.gpkg",
+      "sha256": "8eeee4c07592e3048ab7298dea109797844c4c43487e158d7da03749151d4daa",
+      "bytes": 233472,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/output_manifest.json",
+      "sha256": "e4097cef15285ffcc4cef0cdc232313c43f483031beea77ec7194fdb3c4b5c92",
+      "bytes": 219636,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/expansion_before_after_comparison.csv",
+      "sha256": "ff744e0f763fd3267c51e604e2e704203139f16bc68cc0f9f046ef3a813ab191",
+      "bytes": 23169,
+      "used_fields": [
+        "version",
+        "stage",
+        "metric",
+        "assessed",
+        "corridors",
+        "corridor_count",
+        "qualified_directed_source_pair_groups",
+        "qualified_geometry_records",
+        "proxy_original_line_union_m",
+        "positive_effective_villages",
+        "nonmicro_candidate_villages",
+        "candidate_districts",
+        "candidate_district_count",
+        "dual_year_source_pairs",
+        "full_directional_flow_segments",
+        "actual_monitored_length_m",
+        "annual_exposure",
+        "dual_year_pairs_with_same_vehicle_metric",
+        "source_ids_shared_fraction",
+        "ANY_NATIVE_note"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/report_table_B.csv",
+      "sha256": "fe93408087370cc5cf68f715f7bc819b7ba53f26596e760254fbea1cb09547dd",
+      "bytes": 315,
+      "used_fields": [
+        "階段",
+        "幹道",
+        "有向配對",
+        "原線km",
+        "正有效_非微小里",
+        "區數",
+        "Base6非微小里",
+        "同車種雙年度配對",
+        "小型_機車配對",
+        "完整方向量"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/evidence/pbf/local_original_ways.jsonl",
+      "sha256": "d7fc5dc88681a053dab06c77afb87c36b4bd654c7bf235e7bfe289f1afbc7900",
+      "bytes": 11963295,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/evidence/pbf/local_original_nodes.json",
+      "sha256": "7903508b6fbac2e955ef74ad7198d8aa7c28cb43a1eed15ac6fab42257bd04e5",
+      "bytes": 486776187,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/evidence/pbf/local_restriction_relations.json",
+      "sha256": "0cb11d79601d0a2526a7b7d043d162aec1b51aee5501bb355bb14ee78e7141f1",
+      "bytes": 335503,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2c/ater2c_restrictions.py",
+      "sha256": "631d01f766a9bad0033e99ed1540f76fc34720d34598543a288b0e742e724395",
+      "bytes": 3381,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing traffic-only metadata, qualified source strata, exact geometry/mode evidence",
+      "stage": "ATER2C",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/directional_traffic_qualification.csv",
+      "sha256": "e5cf125aaeb03c2d93868c8cf6ade701368d0519349a5adb0b90a0c65e679d68",
+      "bytes": 223152,
+      "used_fields": [
+        "id",
+        "station_code",
+        "site_proxy",
+        "corridor",
+        "calendar_year",
+        "part",
+        "source_file",
+        "source_sha256",
+        "dates",
+        "weekday_conflicts",
+        "approach",
+        "approach_road",
+        "basic_direction_header",
+        "start",
+        "end",
+        "window",
+        "location_status",
+        "cross_year_definition",
+        "duplicate_risk",
+        "metric",
+        "unit",
+        "value",
+        "source_sheet",
+        "source_cells",
+        "source_values",
+        "header_ranges",
+        "count_scope",
+        "arithmetic_qualification",
+        "scope_qualification",
+        "NA_reason",
+        "html_match",
+        "pdf_match",
+        "pdf_evidence_strength",
+        "travel_direction",
+        "corridor_endpoint_comparable",
+        "comparison_scope"
+      ],
+      "purpose": "Existing original12 qualified paths and selected9 station metadata",
+      "stage": "ATER2",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/arterial_segment_registry.csv",
+      "sha256": "3dae62f41f48a0400f7990c457e1e736ecfdf867f93eea6013199c11837f5d4f",
+      "bytes": 44498,
+      "used_fields": [
+        "segment_id",
+        "version",
+        "corridor",
+        "upstream_station",
+        "downstream_station",
+        "path_status",
+        "network_length_m",
+        "NA_reason",
+        "upstream_site_proxy",
+        "downstream_site_proxy",
+        "from_node",
+        "to_node",
+        "original_node_ids",
+        "original_way_ids",
+        "original_names",
+        "local_classes",
+        "grade_signature",
+        "edge_length_sum_m",
+        "intermediate_junction_nodes",
+        "unreviewed_survey_site_candidates",
+        "intermediate_no_catalogue_candidate_nodes",
+        "node_uncertainty_reasons",
+        "compatible_villages",
+        "official_counting_line_position_confirmed",
+        "survey_overlap_risk",
+        "whole_segment_flow_observed",
+        "positive_length_village_ids",
+        "village_inclusive_length_sum_m",
+        "village_effective_length_sum_m",
+        "shared_boundary_length_sum_m",
+        "operational_direction_review",
+        "full_directional_flow_qualified"
+      ],
+      "purpose": "Existing original12 qualified paths and selected9 station metadata",
+      "stage": "ATER2",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/segment_original_directed_edges.csv",
+      "sha256": "4d8af1c5ebdd9d3096a6adc48560a05fe839e8e19c5dfd0e229c5e2c03028d31",
+      "bytes": 126769,
+      "used_fields": [
+        "segment_id",
+        "step",
+        "from_node",
+        "to_node",
+        "length",
+        "way_id",
+        "edge_index",
+        "forward",
+        "fclass",
+        "name",
+        "grade"
+      ],
+      "purpose": "Existing original12 qualified paths and selected9 station metadata",
+      "stage": "ATER2",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/corridor_pilot_selection.csv",
+      "sha256": "1ac870442558b67dacc9db6b7bbf4159cd750233ef71daad915ad0aa5b72fac9",
+      "bytes": 11452,
+      "used_fields": [
+        "corridor",
+        "corridor_rank",
+        "site_order",
+        "station_code",
+        "site_proxy",
+        "calendar_year",
+        "station_year_key",
+        "catalogue_records",
+        "source_files",
+        "candidate_original_nodes",
+        "metadata_dates",
+        "reason",
+        "selection_uses_traffic_values",
+        "selection_uses_accident_outcome",
+        "replace_failures"
+      ],
+      "purpose": "Existing original12 qualified paths and selected9 station metadata",
+      "stage": "ATER2",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/output_manifest.json",
+      "sha256": "d70f6bd0a61a8b777cbc4f85de224ce3a6d780f7371b2c5fed0f665d090f9d92",
+      "bytes": 52732,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing original12 qualified paths and selected9 station metadata",
+      "stage": "ATER2",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2b/directional_vehicle_proxy_qualification.csv",
+      "sha256": "352e070a4c68c95a84637691d73a83c0ddeab0173dfe574bc8fe6b7cd3efc585",
+      "bytes": 884150,
+      "used_fields": [
+        "station_year_key",
+        "site_proxy",
+        "calendar_year",
+        "part",
+        "source_file",
+        "source_sha256",
+        "dates",
+        "weekday_conflicts",
+        "approach",
+        "approach_road",
+        "header_cells",
+        "source_lanes",
+        "start",
+        "end",
+        "window",
+        "corridors",
+        "source_metric_id",
+        "metric",
+        "unit",
+        "source_sheet",
+        "source_cells",
+        "source_values",
+        "header_ranges",
+        "value",
+        "native_qualification",
+        "NA_reason",
+        "count_scope",
+        "motorcycle_two_stage_evidence",
+        "special_lane_same_vehicle_cells",
+        "independent_vehicle_qualification",
+        "physical_first_leg_vs_second_stage_overlap",
+        "html_matches",
+        "pdf_references"
+      ],
+      "purpose": "Previous traffic-only source qualification/edge provenance",
+      "stage": "ATER2B",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2b/common_core_edge_lineage_batch_A.csv",
+      "sha256": "d911be30fbc279e49825542f5635f7eff20d37a8352a2316eccb350765ee823d",
+      "bytes": 89076,
+      "used_fields": [
+        "core_segment_id",
+        "core_step",
+        "segment_id",
+        "step",
+        "from_node",
+        "to_node",
+        "length",
+        "way_id",
+        "edge_index",
+        "forward",
+        "fclass",
+        "name",
+        "grade"
+      ],
+      "purpose": "Previous traffic-only source qualification/edge provenance",
+      "stage": "ATER2B",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2b/common_core_edge_lineage_batch_B.csv",
+      "sha256": "f414ae5fb2386ab9936459bf4cdd228e12d067364ca2ff415947d48611c16d50",
+      "bytes": 97375,
+      "used_fields": [
+        "core_segment_id",
+        "core_step",
+        "segment_id",
+        "step",
+        "from_node",
+        "to_node",
+        "length",
+        "way_id",
+        "edge_index",
+        "forward",
+        "fclass",
+        "name",
+        "grade"
+      ],
+      "purpose": "Previous traffic-only source qualification/edge provenance",
+      "stage": "ATER2B",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2b/common_core_edge_lineage_batch_R.csv",
+      "sha256": "a1588436959b1b00d6451abe2a542875fb9d0ffc6767e362cd6dd831d1c94230",
+      "bytes": 11326,
+      "used_fields": [
+        "core_segment_id",
+        "core_step",
+        "segment_id",
+        "step",
+        "from_node",
+        "to_node",
+        "length",
+        "way_id",
+        "edge_index",
+        "forward",
+        "fclass",
+        "name",
+        "grade"
+      ],
+      "purpose": "Previous traffic-only source qualification/edge provenance",
+      "stage": "ATER2B",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2b/evidence/pbf/local_original_ways.jsonl",
+      "sha256": "6f03507ec17deee570177e08df2dff550131a182efe23553f3b693341e451ac4",
+      "bytes": 501748,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Previous traffic-only source qualification/edge provenance",
+      "stage": "ATER2B",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2b/output_manifest.json",
+      "sha256": "9ccb80730b5624388efe354740e0fb0f10216a34e8f640a4558a1cf70f001941",
+      "bytes": 108834,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Previous traffic-only source qualification/edge provenance",
+      "stage": "ATER2B",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/unit62b/regional_ways.jsonl",
+      "sha256": "4444ad56cf8fd177365b759d0ec65e6cc35582e23c22c75d9c4bcfe48847931a",
+      "bytes": 27217419,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Existing raw Way tags/coordinates for accepted path IDs only",
+      "stage": "HISTORICAL_TOPOLOGY",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/processed/taipei_village_base.csv",
+      "sha256": "db0a225df3568ddb2a47eab1e1d28843e1594dec37956c57eea926e444968209",
+      "bytes": 345137,
+      "used_fields": [
+        "village_id",
+        "boundary_code",
+        "population_code",
+        "district_name",
+        "boundary_village_name",
+        "population_village_name",
+        "standard_village_name",
+        "match_method",
+        "verification_status",
+        "district_code_source",
+        "village_area_m2",
+        "village_area_km2",
+        "source_AREA_attribute",
+        "source_geometry_crs",
+        "geometry_type",
+        "geometry_valid",
+        "interior_hole_count",
+        "positive_overlap_neighbor_count",
+        "positive_overlap_union_m2",
+        "geometry_quality_flag",
+        "fixed_geometry_wkb_sha256",
+        "historical_boundary_code_2024",
+        "historical_district_code_2024",
+        "historical_village_name_2024",
+        "historical_area_m2_2024",
+        "historical_area_km2_2024",
+        "historical_match_status_2024",
+        "historical_source_crs_2024",
+        "historical_fixed_iou_2024",
+        "historical_fixed_symdiff_m2_2024",
+        "historical_geometry_wkb_sha256_2024",
+        "historical_boundary_code_2025",
+        "historical_district_code_2025",
+        "historical_village_name_2025",
+        "historical_area_m2_2025",
+        "historical_area_km2_2025",
+        "historical_match_status_2025",
+        "historical_source_crs_2025",
+        "historical_fixed_iou_2025",
+        "historical_fixed_symdiff_m2_2025",
+        "historical_geometry_wkb_sha256_2025"
+      ],
+      "purpose": "ID/district metadata only; explicit whitelist",
+      "stage": "FIXED_GEOGRAPHY",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/raw/G97_A_CAVLGE_P.shp",
+      "sha256": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+      "bytes": 765784,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Fixed456 original geometry components only",
+      "stage": "FIXED_GEOGRAPHY",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/raw/G97_A_CAVLGE_P.shx",
+      "sha256": "ab7bc5e63229f676d3580b68e98db59b91a2d327c74ca23b0000ca1c568d414e",
+      "bytes": 3748,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Fixed456 original geometry components only",
+      "stage": "FIXED_GEOGRAPHY",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/raw/G97_A_CAVLGE_P.dbf",
+      "sha256": "2f43f92e84279a45b2512cf453e9b72f706d1ad1402665c946b1a354f75d8577",
+      "bytes": 272706,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Fixed456 original geometry components only",
+      "stage": "FIXED_GEOGRAPHY",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/raw/G97_A_CAVLGE_P.prj",
+      "sha256": "8dac7d82ea889063f9eaa7df408fcaeb7307d32831ea973b6534d0139a4523c5",
+      "bytes": 399,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Fixed456 original geometry components only",
+      "stage": "FIXED_GEOGRAPHY",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/raw/G97_A_CAVLGE_P.cpg",
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "bytes": 5,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Fixed456 original geometry components only",
+      "stage": "FIXED_GEOGRAPHY",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI018.json",
+      "sha256": "0111d0da0f228b5e3b78a35084fafd29c8dc922a889d7d92cf138b1fa91cc092",
+      "bytes": 1642685,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI018/EI018.xlsx",
+      "sha256": "7f7e3ded956bc7aa217eab403c078d2545054385e2c9369e6fdf12902370c6b7",
+      "bytes": 1050506,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI001.json",
+      "sha256": "e6dc04cbe0c50573844de7122d7b37d2ce9c75080b4f2e7397b3cc7249f18c9c",
+      "bytes": 1720858,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI001/EI001.xlsx",
+      "sha256": "9f3ca40da4168f5a67492d0040a1323e82502ff5f73b4b6cd1cf85968bab26ce",
+      "bytes": 630787,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI065.json",
+      "sha256": "16067cdda2031bdf095ec0b6cdcb25e532201c7f335eaca67adc908f141f8339",
+      "bytes": 1793492,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI065/EI065.xlsx",
+      "sha256": "188569eb8a71e10176423492f046899a17ca9b561c0ef6f25515efd6b2f8504d",
+      "bytes": 568585,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI031.json",
+      "sha256": "cd7c24cd8a3fd92d51b8ac75d16bcfa99904f8ea16c721be16b16380009d8361",
+      "bytes": 1852248,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI031/EI031.xlsx",
+      "sha256": "7b06b702a73727ba6d8db6b20b516bbac9aaeaf082030a4ccfa52cae4a6e936b",
+      "bytes": 588363,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI032.json",
+      "sha256": "4116e2e819bb159bd25607e57a6c99f851baed8cad695709bae4cab032a6a88c",
+      "bytes": 2275672,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI032/EI032.xlsx",
+      "sha256": "e469150d20e5820cb36df905c90645aa4afff277511d7ab1369d65da9d171f59",
+      "bytes": 715820,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI033.json",
+      "sha256": "9ce57f46e37380712011b205e21040b96837d046eab26eef2ab37ab42eb0c905",
+      "bytes": 1650543,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI033/EI033.xlsx",
+      "sha256": "2573e3a8fb3af858a2e7ff3b02165e08d3c37828e9381a22ab6e2b67f87e9935",
+      "bytes": 581364,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI061.json",
+      "sha256": "510c8c159a7c374013233b5d2e059cc7d4241b4efd8dc11d2b7607b6b3c809de",
+      "bytes": 1642192,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI061/EI061.xlsx",
+      "sha256": "de8b8fe4c86a09f58dc7adc074f19a5bc84080c2e8e9178793852938ddd961e1",
+      "bytes": 637967,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI017.json",
+      "sha256": "362f63fd025f11e3d95efa8ea25390156ef371ffdca5bbe75cbea3b32d3a74ce",
+      "bytes": 1853246,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI017/EI017.xlsx",
+      "sha256": "8dc42017060369e126bf378a554e53c57b04eaca875dacf74355ee4714404fcd",
+      "bytes": 681295,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/113_EI060.json",
+      "sha256": "978ae9166f30622df36d3db750eafc0428c9e2e89f7fc83d0662a8cab0f3d61e",
+      "bytes": 1717697,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/113/intersections/stations/EI060/EI060.xlsx",
+      "sha256": "5a103e49097cc83b26ace2a5d0be82d8ed5ef7492ee0b1e624ea17098124992e",
+      "bytes": 1361948,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI018.json",
+      "sha256": "23e4acb30d8c5190f1d433aa1306844e25ceef68de067f30698304d01284db21",
+      "bytes": 1538798,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI018/EI018.xlsx",
+      "sha256": "48d090e2de807124cfc005a7091ca0bda310aeabd64ae0701ac42516ea24c9de",
+      "bytes": 519174,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI001.json",
+      "sha256": "bc7c82361068d9f4989f9b37097c188aae80af1e29f28e4cb3e9b311659b37f0",
+      "bytes": 1617446,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI001/EI001.xlsx",
+      "sha256": "5919fff62351e8e2929b7afb160218a6a0a1a8b551fea84cb4cfcdfe79df0a60",
+      "bytes": 608121,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI065.json",
+      "sha256": "b3a2885732a616fc075bab9357a665ffa2a32aba5063cc3b24f8af7e8592f200",
+      "bytes": 1693544,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI065/EI065.xlsx",
+      "sha256": "bcc25a0ffef27d60a59ae975cd0510a1c82a8d24be0f266691456a59f2c28b44",
+      "bytes": 546951,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI031.json",
+      "sha256": "e7b2e261da7669a8c0f15f4010ba12707742e71bcdf1856cdfbe629deaae36b1",
+      "bytes": 1744678,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI031/EI031.xlsx",
+      "sha256": "6e08ad0ca19c942d12d90a2d4e46e5b1f053fc81f99ea062de2b299f6e3eafe8",
+      "bytes": 634063,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI032.json",
+      "sha256": "fa18261867f801a2fdee727edeae81e8f03bd8e9a9cf26e09abc753702a1f14b",
+      "bytes": 2175595,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI032/EI032.xlsx",
+      "sha256": "5b7c09ac54352308fbd2f0f8ceda11df4e4db26d1f3ccd3d3e38b1a9e841e6c2",
+      "bytes": 747503,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI033.json",
+      "sha256": "8987191da510531252cc0e5f9af21727ab0f1bc186a9c23d2bdcbe5eec776c99",
+      "bytes": 1549797,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI033/EI033.xlsx",
+      "sha256": "10ee30ccce127065b2daf3cf739fef1dfe3323de21fe55050261d4b3c75fc06c",
+      "bytes": 563107,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI061.json",
+      "sha256": "89e56a97a41b502b14e8f2309210d539af5779a846d1935e4d213d3a4cb4d931",
+      "bytes": 1538845,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI061/EI061.xlsx",
+      "sha256": "8090090a971b3fb431c1c29be1a8d818be8530d7055fa6f5efd1dbfa38029644",
+      "bytes": 590251,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI017.json",
+      "sha256": "e364b8dfa59d0feeee42f867ce7223d2b02dff97d5b790c97c8bc36f45f19b16",
+      "bytes": 1753443,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI017/EI017.xlsx",
+      "sha256": "13d509e31b0b25d460ab86885daa457bba4b23959ffaafdbc1aecb6db861de77",
+      "bytes": 531548,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/arterial_traffic_exposure_2/evidence/workbooks/114_EI060.json",
+      "sha256": "54e3b084a0faae48bb8c654e3ef93dd0668e1bf33e4a759c25b0f2536a68f33d",
+      "bytes": 1616450,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Reused full original OOXML parse for bounded supplement; only general through motorcycle cells used",
+      "stage": "ATER2_PARSE",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    },
+    {
+      "relative_path": "data/temp/traffic_volume_survey_feasibility/114/intersections/stations/EI060/EI060.xlsx",
+      "sha256": "d479ab8e039ae580e90287e21e6947bc968cc77b3b2bdf63bf795b291e45a77c",
+      "bytes": 804025,
+      "used_fields": [
+        "exact tags, identifiers, source cells or geometry only as scoped in purpose"
+      ],
+      "purpose": "Only bounded supplement original workbook, read-only OOXML",
+      "stage": "ACQUISITION",
+      "original_limitations": "Original finite native strata/operational geometry; no full cutline or annual exposure; no accident Outcome."
+    }
+  ],
+  "policy": "Expected immutable; actual never replaces expected. Supplemental18 raw workbooks are within frozen scope."
+}

@@ -1,0 +1,9 @@
+# 原始相對路徑與增量封存的關係
+
+本輪不建立正式副本。建議審查後保存於finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_1/，保留本輪檔名與code/、figures/相對關係。程式只是原bytes的來源封存，不能假定移至正式stages後可原地執行。
+
+重播時請在獨立研究根目錄，將本包恢復至econ-5166-student-kit/data/temp/arterial_traffic_exposure_3_1/。code/control.py依本輪原相對層級找ROOT；不為Git改寫封存程式。按source_input_pins.json恢復原兄弟ATER-2／2B／2C、取得包、unit62b及固定界，逐檔核對expected SHA；純helper額外pins與非整數metadata補充也須恢復。原始完整證據、Way／Node、18份XLSX並不在公開建議子集，缺少時應停止來源重建，只能讀取已保存表格。
+
+新衍生資料有本輪自己的output_manifest；不能用它替換舊full seal或把實際hash覆蓋舊expected。基準Git159檔換行正規化另見git_preflight.json。若學生之後選擇清除Notebook輸出或修路徑，必須另存具名衍生副本、原SHA／衍生SHA及修改規則，不覆寫本包。
+
+本輪只驗證本機有限來源與保存輸出，未驗證跨機器完整重現。提案CSV的restore_relative_path為原封存程式所需位置，不表示已複製。

@@ -1,0 +1,46 @@
+{
+  "created": "2026-12-05T09:59:12.199616+08:00",
+  "decision_source": "Explicit current user instruction ATER-3.1A; report-level acceptance relayed by user",
+  "accepted_artifact": "ATER-3.1 finite traffic eligibility engineering",
+  "accepted_baseline": {
+    "villages": 456,
+    "districts": 12,
+    "Base6_positive": 218,
+    "corridors": 20,
+    "logical_directed_pairs": 99,
+    "Urban_union_km": 56.949,
+    "original_nonmicro_villages": 104,
+    "small_pairs": 95,
+    "motorcycle_pairs": 95,
+    "strict_cross_year_pairs": 65,
+    "Q1_to_Q7_original104": [
+      104,
+      77,
+      104,
+      102,
+      101,
+      11,
+      27
+    ],
+    "length_sensitivity_villages": [
+      104,
+      103,
+      102,
+      95
+    ]
+  },
+  "method_decisions": [
+    "Prefer semantically clear unadjusted_count_proxy for unadjusted counts",
+    "Two114EI022A motorcycle source IDs/associated strata not directly usable for unadjusted-count claims; retain original fractional values/NA/warnings/sensitivity",
+    "Q5/Q6 are not statistical independence",
+    "Keep road/direction/year/mode/window/endpoint-date strata; no single village comprehensive score"
+  ],
+  "not_implied": [
+    "professor/whole-team acceptance",
+    "new full-flow or exposure qualification",
+    "Git stage/commit/push",
+    "ATER3.2 authorization"
+  ],
+  "formal_progress": 87,
+  "P21": "STOP"
+}
