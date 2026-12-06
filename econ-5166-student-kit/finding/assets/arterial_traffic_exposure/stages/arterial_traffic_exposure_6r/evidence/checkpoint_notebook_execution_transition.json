@@ -1,0 +1,39 @@
+{
+  "status": "PASS",
+  "transitions": [
+    {
+      "stage": "arterial_traffic_exposure_4r",
+      "checkpoint": "RCP08",
+      "path": "ATER4R_Review.ipynb",
+      "unexecuted_snapshot_sha256": "71db17adaa2aa97ee2d23f4e3302ffd0a60c79f123ebb7859f2a2e838c1c69d0",
+      "reconstructed_snapshot": "evidence/checkpoint_notebook_execution_history/ATER4R_Review.ipynb",
+      "executed_notebook_sha256": "7f9b62e0f60833dbe7e3ca15ec7d1b263af78148dedb1134f11f01851557b462",
+      "execution_record_sha256": "6621b6819db6e13fecfaa4414526d888e2b934fc73a458de8b4785c21bedfc54",
+      "original_checkpoint_unchanged": true,
+      "explanation": "Presentation checkpoint precedes authorized clean-kernel execution. Exact earlier bytes recovered by removing execution-only state; executed version protected by final seal."
+    },
+    {
+      "stage": "arterial_traffic_exposure_5r",
+      "checkpoint": "RCP16",
+      "path": "ATER5R_Review.ipynb",
+      "unexecuted_snapshot_sha256": "348901b227c95b29fa997c0f8b67b85f36ad678fc83ed9f849c923a15be621cd",
+      "reconstructed_snapshot": "evidence/checkpoint_notebook_execution_history/ATER5R_Review.ipynb",
+      "executed_notebook_sha256": "9e1003275cfbe018847ebe11f18d755b2a9297f149d9f4df37d52c87987a1fb0",
+      "execution_record_sha256": "674590aa4c2930cc10e2fd0f85b042050f36492efc9e9caed45ce274fbe4f751",
+      "original_checkpoint_unchanged": true,
+      "explanation": "Presentation checkpoint precedes authorized clean-kernel execution. Exact earlier bytes recovered by removing execution-only state; executed version protected by final seal."
+    },
+    {
+      "stage": "arterial_traffic_exposure_6r",
+      "checkpoint": "RCP23",
+      "path": "ATER6R_Review.ipynb",
+      "unexecuted_snapshot_sha256": "a9e3342ca503d6ac8efe02cd690d50fd18b55d9b2d7e107a862f35cfaa885d6a",
+      "reconstructed_snapshot": "evidence/checkpoint_notebook_execution_history/ATER6R_Review.ipynb",
+      "executed_notebook_sha256": "48de57022069aaa7b83ed6503936ad59f9cd9ca06f47f76251b2c7f78fdc0c18",
+      "execution_record_sha256": "e77788d93053fe1c04160765eb17edbdceb2b434e388597098fda7c3ee2e6f5c",
+      "original_checkpoint_unchanged": true,
+      "explanation": "Presentation checkpoint precedes authorized clean-kernel execution. Exact earlier bytes recovered by removing execution-only state; executed version protected by final seal."
+    }
+  ],
+  "original_seals_and_expected_SHA_unchanged": true
+}

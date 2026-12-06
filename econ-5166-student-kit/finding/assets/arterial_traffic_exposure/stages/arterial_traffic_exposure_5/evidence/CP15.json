@@ -1,0 +1,38 @@
+{
+  "checkpoint": "CP15",
+  "created": "2026-12-06T14:31:09.749879+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "case_time_window_analysis.csv",
+      "sha256": "4a771e7a7201e7d7cdaaaba71a0dd2b0a42df794c40df9ff86e7cc08e175497d",
+      "bytes": 189132
+    },
+    {
+      "path": "case_vehicle_accident_analysis.csv",
+      "sha256": "18cb9842e1f789f2f7ea8fb7d80b533de420810c78f37fece7ef03dd5b975c44",
+      "bytes": 110056
+    },
+    {
+      "path": "case_direction_qualification_analysis.csv",
+      "sha256": "a7b815ff8d383e4fdcb5fc644297481cba3f4a8710ff94d4c3a0660d89a61a14",
+      "bytes": 15368
+    },
+    {
+      "path": "case_source_dependency_matrix.csv",
+      "sha256": "88fdc4dc01f6a2676fe3e3a8a42caf180df2f5bfcdda3832340d0bffedace16f",
+      "bytes": 13147
+    }
+  ],
+  "next_step": "Inspect actual results, write interpretations, figures and saved-output Notebook",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

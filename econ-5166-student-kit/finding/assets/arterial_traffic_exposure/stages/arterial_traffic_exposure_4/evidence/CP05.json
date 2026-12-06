@@ -1,0 +1,35 @@
+{
+  "checkpoint": "CP05",
+  "created": "2026-12-06T14:24:28.741035+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4_Spatial_Matching_Protocol.json": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+    "ATER_4_Vehicle_Semantics_Protocol.json": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+    "spatial_matching_protocol.json": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128"
+  },
+  "source_pins_sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+  "outputs": [
+    {
+      "path": "accident_spatial_match_registry.csv",
+      "sha256": "52acabcecf41cc3d9bd4717688886dde8b5eae025923f14cd0b20a29ab032d87",
+      "bytes": 1275935
+    },
+    {
+      "path": "accident_road_candidate_registry.csv",
+      "sha256": "e29961054fbab5c2d70e8885efc39c383124f590f3a6e4b9dc3b8967a37024b8",
+      "bytes": 1379589
+    },
+    {
+      "path": "accident_intersection_candidate_registry.csv",
+      "sha256": "7f454168b3e6fb2b82e5c93317a1aa924d0312c5198503770c0d9d7012ba0706",
+      "bytes": 47559
+    }
+  ],
+  "next_step": "Time, vehicle, direction and descriptive sensitivity assessment",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,72 @@
+{
+  "created": "2026-12-06T14:48:23.634596+08:00",
+  "projections": [
+    {
+      "source": "macro_village_background_456.csv",
+      "source_SHA256": "ba0d0e2a8ee78b898f143a96b5154736652b34d3fca4602fcb409fb616d18378",
+      "output": "review_macro_village_background.csv",
+      "columns": [
+        "village_id",
+        "district_name",
+        "village_name",
+        "RD",
+        "MR",
+        "JF",
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "area_km2",
+        "observed_accident_count",
+        "injuries_observed_sum",
+        "injuries_valid_accident_count",
+        "location_valid_count",
+        "intersection_count",
+        "nonintersection_count",
+        "location_unknown_count",
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "T5",
+        "fitted_conditional_mean",
+        "raw_residual",
+        "absolute_residual",
+        "observed_to_fitted_ratio",
+        "updated_114_flag"
+      ],
+      "all_rows_preserved": true
+    },
+    {
+      "source": "final_seven_case_summary.csv",
+      "source_SHA256": "6df3d1598fd7ae110ef7f9ce458397e4f5d41782d104ddf6b8ee30c94e23b58d",
+      "output": "review_final_seven_case_summary.csv",
+      "columns": [
+        "village_id",
+        "district_name",
+        "village_name",
+        "case_role",
+        "RD",
+        "MR",
+        "JF",
+        "population_density",
+        "elderly_ratio",
+        "children_ratio",
+        "area_km2",
+        "observed_accident_count",
+        "fitted_conditional_mean",
+        "raw_residual",
+        "absolute_residual",
+        "observed_to_fitted_ratio",
+        "injuries_observed_sum",
+        "physical_geometry_union_m",
+        "actual_observations",
+        "min_actual_scope_m",
+        "max_actual_scope_m",
+        "spatial_evidence",
+        "reliable_road_attribution"
+      ],
+      "all_rows_preserved": true
+    }
+  ],
+  "new_values_computed": false
+}

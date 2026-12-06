@@ -1,0 +1,38 @@
+{
+  "stage": "arterial_traffic_exposure_5",
+  "original_seal": {
+    "stage": "arterial_traffic_exposure_5",
+    "full_seal_sha256": "edef54953b256990d96b1eb4129cfb72ce4bcbd48a8bdd61ce393444a543db7d",
+    "sealed_members": "71",
+    "core_seal_sha256": "",
+    "core_members": "",
+    "status": "PASS"
+  },
+  "not_published_sources": [
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_5/evidence/presentation_history/ATER5_Review.ipynb",
+      "source_sha256": "99e6d56355a0c3aa1a8f712896911d06ab8bca41d8fe4dfe171c1600af21dd5d",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_5/evidence/presentation_history/figures/11_D_traffic_completeness.png",
+      "source_sha256": "f222b072cb43f8edd442502ea49838fbf61c10974810b8764121b7ba8d0ddcbc",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_5/evidence/presentation_history/figures/15_case_evidence_matrix.png",
+      "source_sha256": "89f6aeda8db041f631f1d490ccce4dffb8462c0c9ba5fa5552a0f72210ae4d08",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_5/runtime/matplotlib/fontlist-v3.11.0.json",
+      "source_sha256": "",
+      "classification": "EXCLUDE_WITH_REASON",
+      "reason": "Runtime/connection material; rebuildable and may contain kernel secrets; never copied"
+    }
+  ],
+  "scope": "Original full/core seal preserved as historical source identity, not a claim all original members are in Git. New archive_subset_manifest has a separate scope; 6RA is new acceptance support."
+}

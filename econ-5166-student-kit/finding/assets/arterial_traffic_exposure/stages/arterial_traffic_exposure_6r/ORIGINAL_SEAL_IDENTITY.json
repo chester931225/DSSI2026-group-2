@@ -1,0 +1,38 @@
+{
+  "stage": "arterial_traffic_exposure_6r",
+  "original_seal": {
+    "stage": "arterial_traffic_exposure_6r",
+    "full_seal_sha256": "0c68edcbd5b4e4322671e0414aab56590b2714af8ede66a22c76471707955137",
+    "sealed_members": "108",
+    "core_seal_sha256": "9ef5edb2b14c8b0291599c035c037c74fd86281213734f476616cf298d1660be",
+    "core_members": "93",
+    "status": "PASS"
+  },
+  "not_published_sources": [
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6r/evidence/checkpoint_notebook_execution_history/ATER4R_Review.ipynb",
+      "source_sha256": "71db17adaa2aa97ee2d23f4e3302ffd0a60c79f123ebb7859f2a2e838c1c69d0",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6r/evidence/checkpoint_notebook_execution_history/ATER5R_Review.ipynb",
+      "source_sha256": "348901b227c95b29fa997c0f8b67b85f36ad678fc83ed9f849c923a15be621cd",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6r/evidence/checkpoint_notebook_execution_history/ATER6R_Review.ipynb",
+      "source_sha256": "a9e3342ca503d6ac8efe02cd690d50fd18b55d9b2d7e107a862f35cfaa885d6a",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6r/runtime/matplotlib/fontlist-v3.11.0.json",
+      "source_sha256": "",
+      "classification": "EXCLUDE_WITH_REASON",
+      "reason": "Runtime/connection material; rebuildable and may contain kernel secrets; never copied"
+    }
+  ],
+  "scope": "Original full/core seal preserved as historical source identity, not a claim all original members are in Git. New archive_subset_manifest has a separate scope; 6RA is new acceptance support."
+}

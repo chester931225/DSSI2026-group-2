@@ -1,0 +1,33 @@
+{
+  "checkpoint": "CP14",
+  "created": "2026-12-06T14:31:08.132503+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "case_D_reference_analysis.csv",
+      "sha256": "302fc234267dcc6718a4dbaa655db596d13f1f50c2df67599f21338557ee86b3",
+      "bytes": 4145
+    },
+    {
+      "path": "case_D_actual_traffic_scopes.csv",
+      "sha256": "4843e6eeed92801165d58dfceb26a56816e9b3f3d4c2498aa64b57955274f85f",
+      "bytes": 74093
+    },
+    {
+      "path": "case_D_strict_main_scope_comparison.csv",
+      "sha256": "a62f7eb567020fb929281608d9c119af56d365a7c1b0b5d452465fdc8a0e4a8c",
+      "bytes": 3733
+    }
+  ],
+  "next_step": "Cross-case time / vehicle / direction / dependency and counterevidence",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

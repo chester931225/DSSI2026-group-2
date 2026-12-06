@@ -1,0 +1,33 @@
+{
+  "checkpoint": "CP18",
+  "created": "2026-12-06T14:42:55.077600+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6_Synthesis_Protocol.json": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8"
+  },
+  "source_pins_sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+  "outputs": [
+    {
+      "path": "original_shilin_case_preservation_registry.csv",
+      "sha256": "133138c73653cad1b7424986d7ae5103c5c75371972203b089a5e6211b49a66a",
+      "bytes": 975
+    },
+    {
+      "path": "original_burden_effects.csv",
+      "sha256": "e13a31b70bb5b4080398e9dd56120c2f45d444c1eaff062d7be1d776c25ffa25",
+      "bytes": 10591
+    },
+    {
+      "path": "original_temporal_inference_qualification.csv",
+      "sha256": "b17f238cae7ca9fef347af8119097708a117bc1579ff3f8547907e725be6cce8",
+      "bytes": 1539
+    }
+  ],
+  "next_step": "Preserve traffic acquisition, date revision and original case thresholds",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

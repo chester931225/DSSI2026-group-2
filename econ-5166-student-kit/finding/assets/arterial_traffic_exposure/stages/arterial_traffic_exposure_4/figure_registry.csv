@@ -1,0 +1,11 @@
+﻿figure,title,source_tables,publication,exact_event_points,attribution
+figures/01_selected_roads_surveys.png,七里原道路／里界／調查Node候選（無事故點）,selected_original_edge_registry.csv; selected_survey_intersection_registry.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/02_original_edges_boundaries.png,研究道路與里界：雙向幾何不重複當事故,selected_original_edge_registry.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/03_ambiguity_geometry_example.png,既有道路／路口幾何的歧義審查範例,selected_survey_intersection_registry.csv; original fixed boundaries,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/04_frozen_matching_flow.png,先metadata及規格，後條件式候選分類,ATER_4_Spatial_Matching_Protocol.json,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/05_distance_sensitivity.png,距離擴大也增加多候選；沒有依結果選主要距離,spatial_sensitivity_city_case_totals.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/06_exclusive_spatial_classes.png,七里互斥空間候選分類（每情境各755）,spatial_match_distance_sensitivity.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/07_event_reconciliation_flow.png,755操作性事件保留原里、原年及原研究鍵,village_accident_reconciliation.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/08_event_party_structure.png,第一當事人與全部涉及：未取得完整事件連結,accident_person_event_linkage_audit.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/09_vehicle_qualification.png,車種未知不補0；事故代碼組與原生直進事件僅部分相容,vehicle_qualification_summary.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/10_time_direction_qualification.png,時間可建構，行駛方位仍未確認,accident_exact_time_window_registry.csv; accident_direction_qualification_registry.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。

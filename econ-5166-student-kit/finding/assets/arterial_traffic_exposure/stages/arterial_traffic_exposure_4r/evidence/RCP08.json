@@ -1,0 +1,35 @@
+{
+  "checkpoint": "RCP08",
+  "created": "2026-12-06T16:58:07.546158+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4R_Spatial_Proximity_Protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2",
+    "spatial_proximity_protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2"
+  },
+  "source_pins_sha256": "957d26a5da6106f9132a6c258902505b8c1a7f21c08ce1b62c78fd828830ee07",
+  "outputs": [
+    {
+      "path": "ATER_4R_Completion_Report.md",
+      "sha256": "cf478f96927979ee9497d417402dfcf34562b6e6850e99594db9110462180b21",
+      "bytes": 16619
+    },
+    {
+      "path": "ATER4R_Review.ipynb",
+      "sha256": "71db17adaa2aa97ee2d23f4e3302ffd0a60c79f123ebb7859f2a2e838c1c69d0",
+      "bytes": 11740
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "d1862526bf7116534694e98d3df933335ef1ea3724cfddebdc0abefa2c510020",
+      "bytes": 2518
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Clean saved-output kernel; independent verify and seal",
+  "progress": 87,
+  "P21": "STOP"
+}

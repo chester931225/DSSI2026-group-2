@@ -1,0 +1,28 @@
+{
+  "checkpoint": "CP11",
+  "created": "2026-12-06T14:31:07.629329+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "case_A_model_gap_analysis.csv",
+      "sha256": "6eea639201c317d2fac0bb0231bdcb8ce5b67de55c8ec4130d365be0213947d6",
+      "bytes": 5274
+    },
+    {
+      "path": "case_A_accident_gap_decomposition.csv",
+      "sha256": "fd7196863c8151be6b1ef0d5a95aa17abb709a11a7484d4579f25f0da7d26833",
+      "bytes": 1556
+    }
+  ],
+  "next_step": "Three fixed Case B scopes, no 2024 traffic inference",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

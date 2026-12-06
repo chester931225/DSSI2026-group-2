@@ -1,0 +1,34 @@
+{
+  "checkpoint": "RCP20",
+  "created": "2026-12-06T17:06:15.510538+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6R_Synthesis_Protocol.json": "80fb067fa45a8f280b9a963144005661e2a395c9a0f870deb1380f4de90cb641"
+  },
+  "source_pins_sha256": "514022fbce585331cc57a096f1052b36078e23e8651ce655d095b46e24713db5",
+  "outputs": [
+    {
+      "path": "final_revised_evidence_registry.csv",
+      "sha256": "974dc24f50d66f6c90196d0b353e75fed9d15ff62e53ce47409d6b1202a1b8dd",
+      "bytes": 6900
+    },
+    {
+      "path": "original_to_revised_finding_crosswalk.csv",
+      "sha256": "88341b2c8bd3c50b4e99cea3866a5578df57b93bcbe23fa99adace0923c7089f",
+      "bytes": 6050
+    },
+    {
+      "path": "final_research_question_answers.csv",
+      "sha256": "df929b30c7d2aa8bb431b9295ea571f359c44899d4b56eb88123e7cfe1f93b3e",
+      "bytes": 4682
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Full19-section narrative and final figures",
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,80 @@
+{
+  "stage": "arterial_traffic_exposure_4r",
+  "original_seal": {
+    "stage": "arterial_traffic_exposure_4r",
+    "full_seal_sha256": "bd0f1d31f9bb9b74b52c65117040b84f5bde88254a335f51179f76ed9519962c",
+    "sealed_members": "56",
+    "core_seal_sha256": "",
+    "core_members": "",
+    "status": "PASS"
+  },
+  "not_published_sources": [
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/accident_spatial_proximity_registry.csv",
+      "source_sha256": "bce50a5b542b6936ca43e21fa626e2386fd634de8a4cfe9f4b209eb12b830454",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/numerator_denominator_alignment_registry.csv",
+      "source_sha256": "4eb1556818bb312189205721a9cd79e6bca88a3d278906bb09dcc647b3680fd1",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/observation_event_time_vehicle_linkage.csv",
+      "source_sha256": "0446904ce4172efbe2af0e6461892b9bcbc0e8e7c42d5fd6ce72fed9dcb9477e",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/observation_specific_proximity_registry.csv",
+      "source_sha256": "6a49774393ee584ac680d4744afd063a3b0a0694177ad99039b2d48a0e32ab17",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/original_spatial_class_preservation_registry.csv",
+      "source_sha256": "1fb9ea04dcfc2788e3f4cda7bbd4547277080fa3f6cf00f2fdd89236caf03c16",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/protection_baseline.json",
+      "source_sha256": "d6037a84d2ce14be5d0fa1ad01bfd9c42305e385b9dfb5b97ba535d583ef9207",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/road_candidate_ambiguity_diagnostic.csv",
+      "source_sha256": "220e657092a6a84af27b39900058b20a530490ebf8f127b367145658bf32c929",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/road_family_candidate_set_registry.csv",
+      "source_sha256": "eabc6d0cf8724c4cd134dff7d2429636eaa1460e7c0c97d66c6eeb9e7e124fac",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/runtime/matplotlib/fontlist-v3.11.0.json",
+      "source_sha256": "",
+      "classification": "EXCLUDE_WITH_REASON",
+      "reason": "Runtime/connection material; rebuildable and may contain kernel secrets; never copied"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/scope_geometry_definition_registry.csv",
+      "source_sha256": "a324e3b4405a3ae787c52c3872836d98a960965513fc5a6f93255854859300ff",
+      "classification": "HOLD",
+      "reason": "Detailed original spatial/Node/Way evidence not needed in ordinary Git subset; preserve pinned local originals"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_4r/spatial_proximity_time_vehicle_registry.csv",
+      "source_sha256": "1e5b7bd3d1ccd2213297e5f8dcb75e481a5a21dfecda9e624f323a9ea0674c1e",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    }
+  ],
+  "scope": "Original full/core seal preserved as historical source identity, not a claim all original members are in Git. New archive_subset_manifest has a separate scope; 6RA is new acceptance support."
+}

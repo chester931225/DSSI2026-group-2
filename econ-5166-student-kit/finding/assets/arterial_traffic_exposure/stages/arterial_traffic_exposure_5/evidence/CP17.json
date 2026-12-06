@@ -1,0 +1,33 @@
+{
+  "checkpoint": "CP17",
+  "created": "2026-12-06T14:37:18.298984+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "610a1b59c4d3903408a3f9dae4eae3623575bcca43945eb43b6b0054ddb37010",
+      "bytes": 662
+    },
+    {
+      "path": "ATER_5_Completion_Report.md",
+      "sha256": "70d03e1d71a3fd22e631d5aee0f121a95e41ccecd91242ebe3bdfe45eebfedc1",
+      "bytes": 19837
+    },
+    {
+      "path": "ATER5_Review.ipynb",
+      "sha256": "77935d7c66c2ffe4bd58c3bf1ab82671d60c591b4b40050f6c25127ec0ee4c50",
+      "bytes": 1489059
+    }
+  ],
+  "next_step": "Local seal ATER-5, then authorized ATER-6 synthesis",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

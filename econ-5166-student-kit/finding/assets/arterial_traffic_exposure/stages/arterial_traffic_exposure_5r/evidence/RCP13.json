@@ -1,0 +1,29 @@
+{
+  "checkpoint": "RCP13",
+  "created": "2026-12-06T17:00:31.863450+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5R_Analysis_Protocol.json": "3453a8ec91beb9b32175fdb5d5ba14fa8dde21f0adcc6123571c60854932af03"
+  },
+  "source_pins_sha256": "57d16f4fdc60a788f074f188ce50aee27835873292cd1ff94a8e0983d6396608",
+  "outputs": [
+    {
+      "path": "case_C1_count_share_concentration_comparison.csv",
+      "sha256": "1b2c8fc1bc358f9be770302012e0c320baa61cb738245f634946422b505090e3",
+      "bytes": 4568
+    },
+    {
+      "path": "case_C1_accident_type_comparison.csv",
+      "sha256": "809f3d256ac6f8a280ab204e9123a0664ad8c8aecae0ade56429d949591ca68f",
+      "bytes": 25729
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Case D",
+  "progress": 87,
+  "P21": "STOP"
+}

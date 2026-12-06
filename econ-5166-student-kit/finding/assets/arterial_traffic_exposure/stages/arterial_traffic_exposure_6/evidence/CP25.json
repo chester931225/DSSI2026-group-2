@@ -1,0 +1,80 @@
+{
+  "checkpoint": "CP25",
+  "created": "2026-12-06T15:16:52.360765+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6_Synthesis_Protocol.json": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8"
+  },
+  "source_pins_sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+  "input_core_manifest_sha256": "886e4fd94b88bae489638f45734d8f2d322a5ebe503f2e5ea36480cdf6cf8c60",
+  "outputs": [
+    {
+      "path": "ATER_6_Completion_Report.md",
+      "sha256": "106a7802b38f966923e818d92f7a79abd80360b1fb0124d2bdf05be91a7f3808",
+      "bytes": 40225
+    },
+    {
+      "path": "FINAL_DELIVERY_STATUS.md",
+      "sha256": "50b2b89cc4bebf275f916366a16456226efcd0fa00e705c66562004c1833854d",
+      "bytes": 1202
+    },
+    {
+      "path": "proposed_git_archive_allowlist.csv",
+      "sha256": "4bc08ba4c9c94f09c9236c467dd49d1313b74c80dbf40b30f95dff0997a748cc",
+      "bytes": 152576
+    },
+    {
+      "path": "proposed_publication_review.csv",
+      "sha256": "747399595e8583fea7c094240f338a87e9577edd8249751ab39249b54f197d7a",
+      "bytes": 180833
+    },
+    {
+      "path": "proposed_archive_source_mapping.csv",
+      "sha256": "db79566b594e987fd8674c763bd5b5fe256da723595beea550fcdb1b703f0d52",
+      "bytes": 89535
+    },
+    {
+      "path": "reproduction_dependency_registry.csv",
+      "sha256": "54016e67e64cb5c0e3844eec76a3cdbf8a4176fcbdc478bf188afc00ba61a506",
+      "bytes": 67595
+    },
+    {
+      "path": "proposed_public_derivative_registry.csv",
+      "sha256": "3f2209d331b960b2daa9d196f2fd9f5216905ad4a984f5dd0b26e38cc5c60263",
+      "bytes": 1964
+    },
+    {
+      "path": "publication_hold_registry.csv",
+      "sha256": "e769cee941487fcd722bae2fe2bc5a54a1e3540f3240383c6be57908aee4b908",
+      "bytes": 27455
+    },
+    {
+      "path": "publication_proposal_snapshot.json",
+      "sha256": "cff017cfd644682191d4d0c21b5b28fc4ac6159cd22f857c3c74c27577558362",
+      "bytes": 2955
+    },
+    {
+      "path": "publication_closeout_addendum.csv",
+      "sha256": "8b3ad2df75a107c15d9dcf723e8cb7208d223797d4985ce9f6676c1b265ea8ff",
+      "bytes": 2518
+    },
+    {
+      "path": "git_manual_execution_guide.md",
+      "sha256": "1dae08443c28eea986889b23893462d1d4123b979fb71ccc201c25ed9a589935",
+      "bytes": 1789
+    },
+    {
+      "path": "evidence/final_closeout_verification.json",
+      "sha256": "d6fe9f90af848fc4f0ce4d82efc77a93d9cac596404827b0e48185cb19fd5a50",
+      "bytes": 2434
+    }
+  ],
+  "next_step": "STOP; ChatGPT/student research review, then separately authorized incremental archival; all Git writes by student",
+  "limits": [
+    "Conditional exploratory spatial results; datum/precision uncertified",
+    "No reliable road/direction/exposure qualification",
+    "Proposal only; no publication permission"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,28 @@
+{
+  "checkpoint": "CP24",
+  "created": "2026-12-06T15:16:29.406048+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6_Synthesis_Protocol.json": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8"
+  },
+  "source_pins_sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "0ef8c2abb9d33dee25e127f9cc7899dee1f4c4a07a3cc688419168781feb8eab",
+      "bytes": 1204
+    },
+    {
+      "path": "research_core_manifest.json",
+      "sha256": "886e4fd94b88bae489638f45734d8f2d322a5ebe503f2e5ea36480cdf6cf8c60",
+      "bytes": 14127
+    }
+  ],
+  "next_step": "CP25 proposal / final Completion only; no new research or Git writes",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

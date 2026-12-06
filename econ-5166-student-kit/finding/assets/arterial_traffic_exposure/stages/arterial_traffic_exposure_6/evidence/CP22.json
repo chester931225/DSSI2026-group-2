@@ -1,0 +1,33 @@
+{
+  "checkpoint": "CP22",
+  "created": "2026-12-06T14:42:55.308149+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6_Synthesis_Protocol.json": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8"
+  },
+  "source_pins_sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+  "outputs": [
+    {
+      "path": "final_research_limitation_registry.csv",
+      "sha256": "0aea6937556520e2524edd03e863800eb7610a96acd92f666ab9a4e0e9079695",
+      "bytes": 6473
+    },
+    {
+      "path": "policy_implication_evidence_registry.csv",
+      "sha256": "f55e324c643e2a14d8edf338404f284475b91da7efa26103e8b46abb7ffc7cdc",
+      "bytes": 911
+    },
+    {
+      "path": "research_question_answer_registry.csv",
+      "sha256": "0de561d687216fecf2e79527244b8270f0cad24ae2964438315d9e81b0186524",
+      "bytes": 3499
+    }
+  ],
+  "next_step": "Prepare reused/new figure index, complete narrative and saved-output Notebook",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

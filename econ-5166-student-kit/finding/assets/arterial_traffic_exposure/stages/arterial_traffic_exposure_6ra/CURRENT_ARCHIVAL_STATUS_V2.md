@@ -1,0 +1,9 @@
+# 6RA現行封存驗證入口 — v2
+
+本輪獨立驗證發現v1共同verifier將CSV來源的bytes字串直接與整數檔案大小比較，造成false failure；與研究數字、來源SHA或複製bytes無關。原verifier、原七subset、原共同seal及全部原正式／研究bytes保持，不覆寫已seal成員。
+
+請使用verify_joint_archive_subset_v2.py與archive_joint_subset_manifest.v2.json作為現行共同封存驗證；它將容量明確轉int。v2 joint包含全部v1正式檔（含v1 joint）、本說明、v2 verifier、v2學生指南及6RA archive_subset_manifest.v2.json，排除v2 joint自身。6RA原subset只包含當時成員，新v2 subset補綁後續新增物件，不冒稱原seal已含它們。
+
+現行完整白名單549檔：新stage檔546，導航修改仍3，刪除0。v1學生指南544檔是先前工程快照，現行應讀git_manual_execution_guide.v2.md。診斷原ACP11 expected及output SHA不改，v1白名單／清冊原bytes保存history/ACP11_v1，diagnostic_version_transition_registry.json明列合法版本轉換與v1 snapshot；ACP11R綁定v2。最終獨立驗證及診斷outer seal封存現行Completion、白名單與驗證結果。
+
+原研究六階段及F05／F06／SCI等已接受結果均未改。研究EMPIRICAL_RESEARCH_ACCEPTED_AND_CLOSED；archive狀態須最後獨立驗證PASS，Git待學生，正式87%、P21 STOP及Yellow/B/Orange不變。

@@ -1,0 +1,26 @@
+{
+  "checkpoint": "CP01",
+  "created": "2026-12-06T14:19:31.914798+08:00",
+  "status": "PASS",
+  "Protocols": {},
+  "source_pins_sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+  "outputs": [
+    {
+      "path": "source_input_pins.json",
+      "sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+      "bytes": 36813
+    },
+    {
+      "path": "evidence/official_crs_datum_review.json",
+      "sha256": "6c255ad819b7d687dba7f01ed7ebfa905a1fcf86afb93eb7495151c5d78ce4f8",
+      "bytes": 1304
+    }
+  ],
+  "next_step": "Freeze conditional spatial and vehicle specifications",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

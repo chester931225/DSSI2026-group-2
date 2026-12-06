@@ -1,0 +1,79 @@
+{
+  "status": "PASS",
+  "created": "2026-12-06T15:16:52.359763+08:00",
+  "scope": "Independent closeout only; no producer, kernel, fitting, source parsing or spatial rematching",
+  "core_sealed_members_verified": {
+    "arterial_traffic_exposure_4": 84,
+    "arterial_traffic_exposure_5": 71,
+    "arterial_traffic_exposure_6": 77
+  },
+  "total_core_members_verified": 232,
+  "source_pin_references_verified": 99,
+  "original_protected_identities_verified": 2148,
+  "Git_metadata_unchanged": 7,
+  "proposal_snapshot_files": 239,
+  "proposal_candidate_files": 201,
+  "proposal_candidate_bytes": 9822205,
+  "HOLD_files": 35,
+  "new_formal_archive_copies": 0,
+  "new_subset_or_git_blob_claims": 0,
+  "review_projections": [
+    {
+      "source": "macro_village_background_456.csv",
+      "output": "review_macro_village_background.csv",
+      "rows": 456,
+      "columns": 27,
+      "all_rows_order_preserved": true,
+      "non_numeric_difference_count": 0,
+      "numeric_serialization_difference_cells": 0,
+      "max_numeric_difference": "0"
+    },
+    {
+      "source": "final_seven_case_summary.csv",
+      "output": "review_final_seven_case_summary.csv",
+      "rows": 7,
+      "columns": 23,
+      "all_rows_order_preserved": true,
+      "non_numeric_difference_count": 0,
+      "numeric_serialization_difference_cells": 0,
+      "max_numeric_difference": "0"
+    }
+  ],
+  "notebooks": [
+    {
+      "stage": "arterial_traffic_exposure_4",
+      "code_cells": 18,
+      "embedded_PNGs": 10,
+      "all_final_image_bytes_match": true
+    },
+    {
+      "stage": "arterial_traffic_exposure_5",
+      "code_cells": 25,
+      "embedded_PNGs": 15,
+      "all_final_image_bytes_match": true
+    },
+    {
+      "stage": "arterial_traffic_exposure_6",
+      "code_cells": 31,
+      "embedded_PNGs": 22,
+      "all_final_image_bytes_match": true
+    }
+  ],
+  "Completion_required_tables": 13,
+  "explicit_answers": 20,
+  "spatial_candidate_rows": 8339,
+  "late_completeness_supplement": 3,
+  "exclusive_classifications_changed": 0,
+  "primary_distance": "PRIMARY_DISTANCE_UNRESOLVED",
+  "reliable_road_attribution": false,
+  "tracked_diff": [],
+  "staged_diff": [],
+  "conflicts": 0,
+  "HEAD": "0af02e5c164d46e58818705a32e98cdcd7134dda",
+  "branch": "main",
+  "Git_writes": false,
+  "publication_permission": "PENDING_STUDENT_PRIVACY_AND_RIGHTS_REVIEW",
+  "research_acceptance": "PENDING_HUMAN_REVIEW",
+  "progress": 87,
+  "P21": "STOP"
+}

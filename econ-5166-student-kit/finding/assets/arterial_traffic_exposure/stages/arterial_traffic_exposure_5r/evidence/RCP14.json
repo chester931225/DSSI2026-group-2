@@ -1,0 +1,29 @@
+{
+  "checkpoint": "RCP14",
+  "created": "2026-12-06T17:00:31.913502+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5R_Analysis_Protocol.json": "3453a8ec91beb9b32175fdb5d5ba14fa8dde21f0adcc6123571c60854932af03"
+  },
+  "source_pins_sha256": "57d16f4fdc60a788f074f188ce50aee27835873292cd1ff94a8e0983d6396608",
+  "outputs": [
+    {
+      "path": "case_D_main_strict_proximity_comparison.csv",
+      "sha256": "b1fe9a9265ac55eb925d838cc666140f76674747a6f2be90d13d0b74e730a680",
+      "bytes": 3337
+    },
+    {
+      "path": "case_D_observation_specific_analysis.csv",
+      "sha256": "3170b0f71a22b4530ad870ec74a7610f6e44aa27c29de51830205d4b4e0f4f3f",
+      "bytes": 117116
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Cross-case sensitivity / source dependence",
+  "progress": 87,
+  "P21": "STOP"
+}

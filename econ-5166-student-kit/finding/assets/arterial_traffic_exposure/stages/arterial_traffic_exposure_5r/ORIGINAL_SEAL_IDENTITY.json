@@ -1,0 +1,26 @@
+{
+  "stage": "arterial_traffic_exposure_5r",
+  "original_seal": {
+    "stage": "arterial_traffic_exposure_5r",
+    "full_seal_sha256": "088003d0d6a5b2d2c0b3f07c595a767e87b3d9f4d469f4ac722a88f3d724a8a9",
+    "sealed_members": "72",
+    "core_seal_sha256": "",
+    "core_members": "",
+    "status": "PASS"
+  },
+  "not_published_sources": [
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_5r/evidence/figure_mapping_before_clarification.csv",
+      "source_sha256": "85e8766e5e1650b46ee3482c6822ba86b44406b740972613167845f0df00734c",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_5r/runtime/matplotlib/fontlist-v3.11.0.json",
+      "source_sha256": "",
+      "classification": "EXCLUDE_WITH_REASON",
+      "reason": "Runtime/connection material; rebuildable and may contain kernel secrets; never copied"
+    }
+  ],
+  "scope": "Original full/core seal preserved as historical source identity, not a claim all original members are in Git. New archive_subset_manifest has a separate scope; 6RA is new acceptance support."
+}

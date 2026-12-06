@@ -1,0 +1,532 @@
+{
+  "stage": "arterial_traffic_exposure_5",
+  "created": "2026-12-06T18:47:56.691252+08:00",
+  "scope": "All this stage members created before this subset; self and later 6RA joint explicitly excluded",
+  "files": [
+    {
+      "stage_relative_path": "ATER5_Review.ipynb",
+      "bytes": 1489059,
+      "local_archive_sha256": "77935d7c66c2ffe4bd58c3bf1ab82671d60c591b4b40050f6c25127ec0ee4c50",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "77935d7c66c2ffe4bd58c3bf1ab82671d60c591b4b40050f6c25127ec0ee4c50"
+    },
+    {
+      "stage_relative_path": "ATER_5_Analysis_Protocol.json",
+      "bytes": 1275,
+      "local_archive_sha256": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+    },
+    {
+      "stage_relative_path": "ATER_5_Completion_Report.md",
+      "bytes": 19837,
+      "local_archive_sha256": "70d03e1d71a3fd22e631d5aee0f121a95e41ccecd91242ebe3bdfe45eebfedc1",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "70d03e1d71a3fd22e631d5aee0f121a95e41ccecd91242ebe3bdfe45eebfedc1"
+    },
+    {
+      "stage_relative_path": "case_A_accident_gap_decomposition.csv",
+      "bytes": 1556,
+      "local_archive_sha256": "fd7196863c8151be6b1ef0d5a95aa17abb709a11a7484d4579f25f0da7d26833",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "fd7196863c8151be6b1ef0d5a95aa17abb709a11a7484d4579f25f0da7d26833"
+    },
+    {
+      "stage_relative_path": "case_A_model_gap_analysis.csv",
+      "bytes": 5274,
+      "local_archive_sha256": "6eea639201c317d2fac0bb0231bdcb8ce5b67de55c8ec4130d365be0213947d6",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "6eea639201c317d2fac0bb0231bdcb8ce5b67de55c8ec4130d365be0213947d6"
+    },
+    {
+      "stage_relative_path": "case_B_compatible_accident_background.csv",
+      "bytes": 2256,
+      "local_archive_sha256": "aeb7fb9480a8bd793506c53f20eb399e1170f320249feef48efbab04c536d96f",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "aeb7fb9480a8bd793506c53f20eb399e1170f320249feef48efbab04c536d96f"
+    },
+    {
+      "stage_relative_path": "case_B_traffic_activity_comparison.csv",
+      "bytes": 1241,
+      "local_archive_sha256": "5433684eda1a3b266ec60ac9d0106deffb4da0ba0ffc3e9ee25678a1ddd46157",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "5433684eda1a3b266ec60ac9d0106deffb4da0ba0ffc3e9ee25678a1ddd46157"
+    },
+    {
+      "stage_relative_path": "case_B_village_vehicle_clock_background.csv",
+      "bytes": 806,
+      "local_archive_sha256": "99b92425e7ddc9675036dcca9cd24b028c586798dc548fc6ed1b0d44762d1613",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "99b92425e7ddc9675036dcca9cd24b028c586798dc548fc6ed1b0d44762d1613"
+    },
+    {
+      "stage_relative_path": "case_C1_same_day_sensitivity.csv",
+      "bytes": 8826,
+      "local_archive_sha256": "19459e329a1ec99da992ec1b6fa3d540eded6582c6b1e6cccc3df624851f251c",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "19459e329a1ec99da992ec1b6fa3d540eded6582c6b1e6cccc3df624851f251c"
+    },
+    {
+      "stage_relative_path": "case_C1_shared_activity_analysis.csv",
+      "bytes": 59365,
+      "local_archive_sha256": "0004f0f4b1ae462dd69e7775dac533e75ea72fe759934d58df8a20b925e10491",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "0004f0f4b1ae462dd69e7775dac533e75ea72fe759934d58df8a20b925e10491"
+    },
+    {
+      "stage_relative_path": "case_D_actual_traffic_scopes.csv",
+      "bytes": 74093,
+      "local_archive_sha256": "4843e6eeed92801165d58dfceb26a56816e9b3f3d4c2498aa64b57955274f85f",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "4843e6eeed92801165d58dfceb26a56816e9b3f3d4c2498aa64b57955274f85f"
+    },
+    {
+      "stage_relative_path": "case_D_reference_analysis.csv",
+      "bytes": 4145,
+      "local_archive_sha256": "302fc234267dcc6718a4dbaa655db596d13f1f50c2df67599f21338557ee86b3",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "302fc234267dcc6718a4dbaa655db596d13f1f50c2df67599f21338557ee86b3"
+    },
+    {
+      "stage_relative_path": "case_D_strict_main_scope_comparison.csv",
+      "bytes": 3733,
+      "local_archive_sha256": "a62f7eb567020fb929281608d9c119af56d365a7c1b0b5d452465fdc8a0e4a8c",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "a62f7eb567020fb929281608d9c119af56d365a7c1b0b5d452465fdc8a0e4a8c"
+    },
+    {
+      "stage_relative_path": "case_direction_qualification_analysis.csv",
+      "bytes": 15368,
+      "local_archive_sha256": "a7b815ff8d383e4fdcb5fc644297481cba3f4a8710ff94d4c3a0660d89a61a14",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "a7b815ff8d383e4fdcb5fc644297481cba3f4a8710ff94d4c3a0660d89a61a14"
+    },
+    {
+      "stage_relative_path": "case_environment_actual_differences.csv",
+      "bytes": 3856,
+      "local_archive_sha256": "01c36e116ae08ce4cab4bc872c7d173536610076fad42d8ca9cf8a239df6d2ac",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "01c36e116ae08ce4cab4bc872c7d173536610076fad42d8ca9cf8a239df6d2ac"
+    },
+    {
+      "stage_relative_path": "case_evidence_qualification_registry.csv",
+      "bytes": 3797,
+      "local_archive_sha256": "bac997120c15b11ffa1d8b51463ccdaa7f5453e338fca9a232f9ce5ef6b2c722",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "bac997120c15b11ffa1d8b51463ccdaa7f5453e338fca9a232f9ce5ef6b2c722"
+    },
+    {
+      "stage_relative_path": "case_geometric_length_comparison.csv",
+      "bytes": 1936,
+      "local_archive_sha256": "22560398f6768cf9c17e3ad34ec0cc1ea4ca392569c01e40d4859f865604c313",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "22560398f6768cf9c17e3ad34ec0cc1ea4ca392569c01e40d4859f865604c313"
+    },
+    {
+      "stage_relative_path": "case_interpretation_cards/Case_A.md",
+      "bytes": 701,
+      "local_archive_sha256": "d05dd5955885d6916b4c9eafee1cb12eaea2d247a979763867d4c353d13e2a39",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "d05dd5955885d6916b4c9eafee1cb12eaea2d247a979763867d4c353d13e2a39"
+    },
+    {
+      "stage_relative_path": "case_interpretation_cards/Case_B.md",
+      "bytes": 887,
+      "local_archive_sha256": "f131756e3044bcbeb5026bc6c01a6bc96df1fec9f01bc3bfab66f5922e00ca2d",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "f131756e3044bcbeb5026bc6c01a6bc96df1fec9f01bc3bfab66f5922e00ca2d"
+    },
+    {
+      "stage_relative_path": "case_interpretation_cards/Case_C1.md",
+      "bytes": 853,
+      "local_archive_sha256": "46e2fd1550dc339551af9819d6adee60efb0bdb11e9ab662a5ab6339f420424a",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "46e2fd1550dc339551af9819d6adee60efb0bdb11e9ab662a5ab6339f420424a"
+    },
+    {
+      "stage_relative_path": "case_interpretation_cards/Case_D.md",
+      "bytes": 734,
+      "local_archive_sha256": "fc6e755eddb173ea60e20d292e30f5551ed3b60412710e44a4b5fc1f1787ccb0",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "fc6e755eddb173ea60e20d292e30f5551ed3b60412710e44a4b5fc1f1787ccb0"
+    },
+    {
+      "stage_relative_path": "case_source_dependency_matrix.csv",
+      "bytes": 13147,
+      "local_archive_sha256": "88fdc4dc01f6a2676fe3e3a8a42caf180df2f5bfcdda3832340d0bffedace16f",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "88fdc4dc01f6a2676fe3e3a8a42caf180df2f5bfcdda3832340d0bffedace16f"
+    },
+    {
+      "stage_relative_path": "case_spatial_sensitivity_analysis.csv",
+      "bytes": 14138,
+      "local_archive_sha256": "9a4e5dfe96794a3228e4c7c6d973bb3f4ffbc1145367964ad18d889bba3cd6fa",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "9a4e5dfe96794a3228e4c7c6d973bb3f4ffbc1145367964ad18d889bba3cd6fa"
+    },
+    {
+      "stage_relative_path": "case_time_window_analysis.csv",
+      "bytes": 189132,
+      "local_archive_sha256": "4a771e7a7201e7d7cdaaaba71a0dd2b0a42df794c40df9ff86e7cc08e175497d",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "4a771e7a7201e7d7cdaaaba71a0dd2b0a42df794c40df9ff86e7cc08e175497d"
+    },
+    {
+      "stage_relative_path": "case_vehicle_accident_analysis.csv",
+      "bytes": 110056,
+      "local_archive_sha256": "18cb9842e1f789f2f7ea8fb7d80b533de420810c78f37fece7ef03dd5b975c44",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "18cb9842e1f789f2f7ea8fb7d80b533de420810c78f37fece7ef03dd5b975c44"
+    },
+    {
+      "stage_relative_path": "categorical_variable_summary.csv",
+      "bytes": 22058,
+      "local_archive_sha256": "9f0a3e2593e07b0ba1b4a91fd10bc3a3705ac18533a77876dcdb2fca0578e190",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "9f0a3e2593e07b0ba1b4a91fd10bc3a3705ac18533a77876dcdb2fca0578e190"
+    },
+    {
+      "stage_relative_path": "code/analyze.py",
+      "bytes": 13767,
+      "local_archive_sha256": "91607b9916bdaded86c910bc23e41c7560fd09f9b98c5db888ee1b2a1c15e357",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "91607b9916bdaded86c910bc23e41c7560fd09f9b98c5db888ee1b2a1c15e357"
+    },
+    {
+      "stage_relative_path": "code/closeout.py",
+      "bytes": 271,
+      "local_archive_sha256": "b58dfc9f8c5bf4fd32f6b3f0d0c034c8f2d1ee301a80d066b7c33f612c6a0192",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "b58dfc9f8c5bf4fd32f6b3f0d0c034c8f2d1ee301a80d066b7c33f612c6a0192"
+    },
+    {
+      "stage_relative_path": "code/common5.py",
+      "bytes": 283,
+      "local_archive_sha256": "2409f5a4e4da11c444d96c324debd19fbb78b9b0170961b011b72d8db9d16ed6",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "2409f5a4e4da11c444d96c324debd19fbb78b9b0170961b011b72d8db9d16ed6"
+    },
+    {
+      "stage_relative_path": "code/execute_refined.py",
+      "bytes": 1006,
+      "local_archive_sha256": "7599072ec5486e29b1f7de1fbe75ac19bb3d69270b55b5b9c9b699a06ccf5e3b",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "7599072ec5486e29b1f7de1fbe75ac19bb3d69270b55b5b9c9b699a06ccf5e3b"
+    },
+    {
+      "stage_relative_path": "code/present.py",
+      "bytes": 20857,
+      "local_archive_sha256": "acf2394d518217a908713bd5c84b6ac4b63b153f44625d30ebf796df8ffb3e24",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "acf2394d518217a908713bd5c84b6ac4b63b153f44625d30ebf796df8ffb3e24"
+    },
+    {
+      "stage_relative_path": "code/refine_presentation.py",
+      "bytes": 3110,
+      "local_archive_sha256": "c235b1bccb4112fdc54edd5e66b443e0682f0f97b8a1718ef085f1c56ce4503c",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "c235b1bccb4112fdc54edd5e66b443e0682f0f97b8a1718ef085f1c56ce4503c"
+    },
+    {
+      "stage_relative_path": "code/verify.py",
+      "bytes": 6292,
+      "local_archive_sha256": "4300d1f1d0c73090711dd5898b2f2869cd17a00cccfd8fc8b0129d009679ebef",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "4300d1f1d0c73090711dd5898b2f2869cd17a00cccfd8fc8b0129d009679ebef"
+    },
+    {
+      "stage_relative_path": "evidence/CP10.json",
+      "bytes": 872,
+      "local_archive_sha256": "2994e998916d084313f4cdb2ca801262190a0bd72471c656a866b8ca763ff81b",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "2994e998916d084313f4cdb2ca801262190a0bd72471c656a866b8ca763ff81b"
+    },
+    {
+      "stage_relative_path": "evidence/CP11.json",
+      "bytes": 906,
+      "local_archive_sha256": "54fa171a6eef9856596a65bb3a61118badee9c404363e45b67ce2281784dc2bf",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "54fa171a6eef9856596a65bb3a61118badee9c404363e45b67ce2281784dc2bf"
+    },
+    {
+      "stage_relative_path": "evidence/CP12.json",
+      "bytes": 919,
+      "local_archive_sha256": "da4ea9735fce8967d4f0cb03bbd82b374ee172ea14b92c2935e4f15ccd142e09",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "da4ea9735fce8967d4f0cb03bbd82b374ee172ea14b92c2935e4f15ccd142e09"
+    },
+    {
+      "stage_relative_path": "evidence/CP13.json",
+      "bytes": 1085,
+      "local_archive_sha256": "8a406ab481bbc2f4fc3174f5d3b96dc8408b1f3280cc4de41b982a88246e52e5",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "8a406ab481bbc2f4fc3174f5d3b96dc8408b1f3280cc4de41b982a88246e52e5"
+    },
+    {
+      "stage_relative_path": "evidence/CP14.json",
+      "bytes": 1094,
+      "local_archive_sha256": "64434c354b41f9f78626f5b462b04affbfaef82e674c26e2bea7f8909649f42c",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "64434c354b41f9f78626f5b462b04affbfaef82e674c26e2bea7f8909649f42c"
+    },
+    {
+      "stage_relative_path": "evidence/CP15.json",
+      "bytes": 1281,
+      "local_archive_sha256": "bfdcc069299cd69afb5f743a1b26eb1d8b46633f096f58117e3866b841ca6fa9",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "bfdcc069299cd69afb5f743a1b26eb1d8b46633f096f58117e3866b841ca6fa9"
+    },
+    {
+      "stage_relative_path": "evidence/CP16.json",
+      "bytes": 1228,
+      "local_archive_sha256": "cb2b4847eb277472b27abb3f1ad5aa514a9225002eba7bd5a4355aab0d288f0e",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "cb2b4847eb277472b27abb3f1ad5aa514a9225002eba7bd5a4355aab0d288f0e"
+    },
+    {
+      "stage_relative_path": "evidence/CP16_presentation_revision.json",
+      "bytes": 870,
+      "local_archive_sha256": "8db080a71e815775b3410372aef06939d20f25a92a56faecf0979f21d4f2535d",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "8db080a71e815775b3410372aef06939d20f25a92a56faecf0979f21d4f2535d"
+    },
+    {
+      "stage_relative_path": "evidence/CP17.json",
+      "bytes": 1051,
+      "local_archive_sha256": "ac36536b04395583541533c559484016aea8664092856a61e03fc36e99fee3d5",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "ac36536b04395583541533c559484016aea8664092856a61e03fc36e99fee3d5"
+    },
+    {
+      "stage_relative_path": "evidence/notebook_execution.final.json",
+      "bytes": 278,
+      "local_archive_sha256": "72243d163934c21c7dc027814cbc8d7d2bcf1c0c7734f2a5176f4093fe12c9ee",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "72243d163934c21c7dc027814cbc8d7d2bcf1c0c7734f2a5176f4093fe12c9ee"
+    },
+    {
+      "stage_relative_path": "evidence/notebook_execution.json",
+      "bytes": 174,
+      "local_archive_sha256": "f4193443f51af8e1a0f98b51b5e245d5fd4a01208510e2e8bb0702c0a6f13fc8",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "f4193443f51af8e1a0f98b51b5e245d5fd4a01208510e2e8bb0702c0a6f13fc8"
+    },
+    {
+      "stage_relative_path": "figure_registry.csv",
+      "bytes": 5137,
+      "local_archive_sha256": "8aebab59fc73b1f5b205259f7e8ac0b6e54ae32e52f956c843b07b840bbf093c",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "8aebab59fc73b1f5b205259f7e8ac0b6e54ae32e52f956c843b07b840bbf093c"
+    },
+    {
+      "stage_relative_path": "figures/01_environment_background.png",
+      "bytes": 61731,
+      "local_archive_sha256": "197c05cc9faa59bd4e0605690039ab2150a73eced1d182a7c4475464dc9ab2a1",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "197c05cc9faa59bd4e0605690039ab2150a73eced1d182a7c4475464dc9ab2a1"
+    },
+    {
+      "stage_relative_path": "figures/02_observed_model_background.png",
+      "bytes": 48370,
+      "local_archive_sha256": "be0d6bfce982c8b3626eae5b0ca3a6e878e46fb3b7ca52894a935925ac4e1ae2",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "be0d6bfce982c8b3626eae5b0ca3a6e878e46fb3b7ca52894a935925ac4e1ae2"
+    },
+    {
+      "stage_relative_path": "figures/03_A_signed_gap_decomposition.png",
+      "bytes": 65037,
+      "local_archive_sha256": "d3c91d4502c90dc3e06514c8fb4fdeecd383a51468ba69de2bf196d480cee3cb",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "d3c91d4502c90dc3e06514c8fb4fdeecd383a51468ba69de2bf196d480cee3cb"
+    },
+    {
+      "stage_relative_path": "figures/04_A_road_other_ambiguity.png",
+      "bytes": 80350,
+      "local_archive_sha256": "5714ab97dd997ae7658bd379646e1a931bcb626a0f03b9314e0823d10f77e641",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "5714ab97dd997ae7658bd379646e1a931bcb626a0f03b9314e0823d10f77e641"
+    },
+    {
+      "stage_relative_path": "figures/05_B_three_native_proxies.png",
+      "bytes": 61019,
+      "local_archive_sha256": "8d4d33075e3f5edb704f18bbf0d350a97578984c8e0fac80e39f0030358c8c69",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "8d4d33075e3f5edb704f18bbf0d350a97578984c8e0fac80e39f0030358c8c69"
+    },
+    {
+      "stage_relative_path": "figures/06_B_vehicle_clock_background.png",
+      "bytes": 66460,
+      "local_archive_sha256": "dd66d7477be01ef47fd43da9ba13221ae3f1d3bb3342a4e877d66991277f854a",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "dd66d7477be01ef47fd43da9ba13221ae3f1d3bb3342a4e877d66991277f854a"
+    },
+    {
+      "stage_relative_path": "figures/07_B_background_counterpattern.png",
+      "bytes": 51599,
+      "local_archive_sha256": "f5227f72fb2b6c9933323b9baca7ed23bbd7ea3e8b78bf3b1c0fad8926e92da0",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "f5227f72fb2b6c9933323b9baca7ed23bbd7ea3e8b78bf3b1c0fad8926e92da0"
+    },
+    {
+      "stage_relative_path": "figures/08_C1_shared_sources_environment.png",
+      "bytes": 53947,
+      "local_archive_sha256": "fe86b2b81b7c1cfa9cb8617a8f1522428b7bd7ccfda129d5cd2806ea6a7ed635",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "fe86b2b81b7c1cfa9cb8617a8f1522428b7bd7ccfda129d5cd2806ea6a7ed635"
+    },
+    {
+      "stage_relative_path": "figures/09_C1_spatial_background.png",
+      "bytes": 80232,
+      "local_archive_sha256": "f041b01fad8f32101d955f71135e9c041bd3eba4be672e546b54fb0b3e39dc64",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "f041b01fad8f32101d955f71135e9c041bd3eba4be672e546b54fb0b3e39dc64"
+    },
+    {
+      "stage_relative_path": "figures/10_C1_2024_same_day_sensitivity.png",
+      "bytes": 44727,
+      "local_archive_sha256": "ec8ee558fb50cc6c30ff8d20bc5f9a7edbfeecacfc6a97604132b5274d5b9fc4",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "ec8ee558fb50cc6c30ff8d20bc5f9a7edbfeecacfc6a97604132b5274d5b9fc4"
+    },
+    {
+      "stage_relative_path": "figures/11_D_traffic_completeness.png",
+      "bytes": 61042,
+      "local_archive_sha256": "67e28fa7a682ca87443a95646c4c4b37dbe9ed15739a3a7f64c2cdfdf937f4b7",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "67e28fa7a682ca87443a95646c4c4b37dbe9ed15739a3a7f64c2cdfdf937f4b7"
+    },
+    {
+      "stage_relative_path": "figures/12_D_main_strict_spatial.png",
+      "bytes": 70463,
+      "local_archive_sha256": "94d8765727eb5102322f11725ac4d8e43de3bea869f68c1cb633564aab0ca5ce",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "94d8765727eb5102322f11725ac4d8e43de3bea869f68c1cb633564aab0ca5ce"
+    },
+    {
+      "stage_relative_path": "figures/13_case_spatial_sensitivity.png",
+      "bytes": 51795,
+      "local_archive_sha256": "e1831706cb23b1699d89939d929c1924fb7f9730bd703aacd37129e33f9d1c8e",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "e1831706cb23b1699d89939d929c1924fb7f9730bd703aacd37129e33f9d1c8e"
+    },
+    {
+      "stage_relative_path": "figures/14_shared_source_dependency.png",
+      "bytes": 53082,
+      "local_archive_sha256": "8918ed39b044e42f449cb27dd87cc6c2f9fc88cf103f523bf8ffdcb3591ac7d1",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "8918ed39b044e42f449cb27dd87cc6c2f9fc88cf103f523bf8ffdcb3591ac7d1"
+    },
+    {
+      "stage_relative_path": "figures/15_case_evidence_matrix.png",
+      "bytes": 96179,
+      "local_archive_sha256": "3ece2caf193f850331cd5a0040f16ca82fba05da94bc3d6051fef6e0a70b35fb",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "3ece2caf193f850331cd5a0040f16ca82fba05da94bc3d6051fef6e0a70b35fb"
+    },
+    {
+      "stage_relative_path": "final_seven_village_background.csv",
+      "bytes": 13224,
+      "local_archive_sha256": "a1f4ee9466343735bc334b9e6ba801a4c6a7e50bbcdfda5badef7e25b6bc3238",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "a1f4ee9466343735bc334b9e6ba801a4c6a7e50bbcdfda5badef7e25b6bc3238"
+    },
+    {
+      "stage_relative_path": "hypothesis_support_and_counterevidence_registry.csv",
+      "bytes": 3797,
+      "local_archive_sha256": "bac997120c15b11ffa1d8b51463ccdaa7f5453e338fca9a232f9ce5ef6b2c722",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "bac997120c15b11ffa1d8b51463ccdaa7f5453e338fca9a232f9ce5ef6b2c722"
+    },
+    {
+      "stage_relative_path": "independent_verification.json",
+      "bytes": 662,
+      "local_archive_sha256": "610a1b59c4d3903408a3f9dae4eae3623575bcca43945eb43b6b0054ddb37010",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "610a1b59c4d3903408a3f9dae4eae3623575bcca43945eb43b6b0054ddb37010"
+    },
+    {
+      "stage_relative_path": "numeric_variable_summary.csv",
+      "bytes": 17209,
+      "local_archive_sha256": "f1bbee8327e9eb6369ff631ba9799aff6fab5c5437af9a40b5814ec6674d1e3d",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "f1bbee8327e9eb6369ff631ba9799aff6fab5c5437af9a40b5814ec6674d1e3d"
+    },
+    {
+      "stage_relative_path": "original_location_vs_survey_spatial_classes.csv",
+      "bytes": 4014,
+      "local_archive_sha256": "56849a55aa44b1d30fba49967c8b7ded839426f68c28c97751a19debde5b4599",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "56849a55aa44b1d30fba49967c8b7ded839426f68c28c97751a19debde5b4599"
+    },
+    {
+      "stage_relative_path": "output_manifest.json",
+      "bytes": 12777,
+      "local_archive_sha256": "edef54953b256990d96b1eb4129cfb72ce4bcbd48a8bdd61ce393444a543db7d",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "edef54953b256990d96b1eb4129cfb72ce4bcbd48a8bdd61ce393444a543db7d"
+    },
+    {
+      "stage_relative_path": "processing_attempt_log.json",
+      "bytes": 3,
+      "local_archive_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "stage_relative_path": "README.md",
+      "bytes": 515,
+      "local_archive_sha256": "fbb6451677bde480c371f0d1fd9a536a0572cbde385227b38e2703924480d531",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "fbb6451677bde480c371f0d1fd9a536a0572cbde385227b38e2703924480d531"
+    },
+    {
+      "stage_relative_path": "source_input_pins.json",
+      "bytes": 4175,
+      "local_archive_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+      "classification": "EXACT_COPY",
+      "original_research_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a"
+    },
+    {
+      "stage_relative_path": "LICENSE_AND_SOURCE_NOTICES.md",
+      "bytes": 1633,
+      "local_archive_sha256": "48d443b65f6659c52f4dd612527e094e6459bc1c4fb3e144d2b86d01e7dd953a",
+      "classification": "GENERATED_SUPPORT",
+      "original_research_sha256": ""
+    },
+    {
+      "stage_relative_path": "verify_archive_subset.py",
+      "bytes": 608,
+      "local_archive_sha256": "eee09dd38b46039278f4b3667682c983f635a5a9369e12a1148b109f60701616",
+      "classification": "GENERATED_SUPPORT",
+      "original_research_sha256": ""
+    },
+    {
+      "stage_relative_path": "ARCHIVAL_SOURCE_MAP.csv",
+      "bytes": 30568,
+      "local_archive_sha256": "b5d163dca63fea8d03d76e83801f5123be9589f591b116cc713d1b239a2163a6",
+      "classification": "GENERATED_SUPPORT",
+      "original_research_sha256": ""
+    },
+    {
+      "stage_relative_path": "ORIGINAL_SEAL_IDENTITY.json",
+      "bytes": 2122,
+      "local_archive_sha256": "ba05c66b5fa4b575ab39f5c999e01015e539847e694c1d6fa5369bf42f025845",
+      "classification": "GENERATED_SUPPORT",
+      "original_research_sha256": ""
+    },
+    {
+      "stage_relative_path": "REPLAY_PATH_MAPPING.md",
+      "bytes": 1436,
+      "local_archive_sha256": "ed9f5db725ca15f80c5c328ad6d4b048fab90af18c0266c3ae141a05bd1504c7",
+      "classification": "GENERATED_SUPPORT",
+      "original_research_sha256": ""
+    },
+    {
+      "stage_relative_path": "ARCHIVE_README.md",
+      "bytes": 1710,
+      "local_archive_sha256": "c43db47cb3fbef66831e019b53b08b2ba14313b0180f2c0b6d2534be2d1e396b",
+      "classification": "GENERATED_SUPPORT",
+      "original_research_sha256": ""
+    }
+  ]
+}

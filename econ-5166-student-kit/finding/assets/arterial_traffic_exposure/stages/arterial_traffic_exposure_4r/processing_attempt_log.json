@@ -1,0 +1,11 @@
+{
+  "events": [
+    {
+      "stage": "RCP06",
+      "error": "Assertion incorrectly required full source observation edges to equal village effective clipped edge subset",
+      "resolution": "Use only exact existing effective edges intersecting original observation IDs; no routing or eligibility change",
+      "completed_RCP02_05_reused_without_overwrite": true
+    }
+  ],
+  "original_sources_immutable": true
+}

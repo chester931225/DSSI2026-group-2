@@ -1,0 +1,34 @@
+{
+  "checkpoint": "RCP16",
+  "created": "2026-12-06T17:02:59.894963+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5R_Analysis_Protocol.json": "3453a8ec91beb9b32175fdb5d5ba14fa8dde21f0adcc6123571c60854932af03"
+  },
+  "source_pins_sha256": "57d16f4fdc60a788f074f188ce50aee27835873292cd1ff94a8e0983d6396608",
+  "outputs": [
+    {
+      "path": "ATER_5R_Completion_Report.md",
+      "sha256": "fe9e7d057e106c241e14bdeecf0d5a9ef7df5e01891338d365046ce649924fce",
+      "bytes": 20182
+    },
+    {
+      "path": "ATER5R_Review.ipynb",
+      "sha256": "348901b227c95b29fa997c0f8b67b85f36ad678fc83ed9f849c923a15be621cd",
+      "bytes": 19875
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "db6bff195fddd473e41f31281ff4ca462e3501465780d1f2488f13b9c7ff1ff5",
+      "bytes": 5840
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Clean review / independent verification / seal",
+  "progress": 87,
+  "P21": "STOP"
+}

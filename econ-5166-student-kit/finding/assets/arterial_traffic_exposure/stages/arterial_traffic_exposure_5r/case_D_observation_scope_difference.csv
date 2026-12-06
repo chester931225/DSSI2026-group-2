@@ -1,0 +1,4 @@
+﻿case_role,regime,rows,consistent_rows,different_rows,MAIN_only_rows,reverse_rows,affected_distinct_events,affected_observations,reason
+D,ALL_EVENT_OBSERVATION_CONTEXTS,12384,11224,1160,1160,0,41,24,MAIN uses union; per-observation uses its own original edges and endpoints
+D,SAME_YEAR_AND_CLOCK,972,874,98,98,0,15,18,MAIN uses union; per-observation uses its own original edges and endpoints
+D,SAME_YEAR_CLOCK_FIRST_PARTY_VEHICLE,369,334,35,35,0,12,12,MAIN uses union; per-observation uses its own original edges and endpoints

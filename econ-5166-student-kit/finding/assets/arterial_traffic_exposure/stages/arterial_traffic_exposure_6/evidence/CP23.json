@@ -1,0 +1,48 @@
+{
+  "checkpoint": "CP23",
+  "created": "2026-12-06T14:48:26.461622+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6_Synthesis_Protocol.json": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8"
+  },
+  "source_pins_sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+  "outputs": [
+    {
+      "path": "ATER_6_Integrated_Research_Report.md",
+      "sha256": "64dd33c92ab9f2c7bde50dbf0cdde5b4cc42e666d4f56f2737a60bfc5e051440",
+      "bytes": 28998
+    },
+    {
+      "path": "ATER_6_Finding_Index.md",
+      "sha256": "c673d32a243b53e5c0abaacd6553741a60b3cf4a8dba8db972e5d7d40942bd20",
+      "bytes": 5454
+    },
+    {
+      "path": "ATER_6_Presentation_Storyline.md",
+      "sha256": "6b4e9a7f318398eca9fa5662d9b5f8574946cac3d37efa5947f0f8c72b1d4622",
+      "bytes": 4075
+    },
+    {
+      "path": "final_figure_registry.csv",
+      "sha256": "97a9cb08abaa57a0b4007c7ed4264dcceb76b8a6007a333618786b9856e16904",
+      "bytes": 11514
+    },
+    {
+      "path": "final_table_registry.csv",
+      "sha256": "eb6b91dcf90c23735614a541395bac50f1bbabdfa979bd07ec46933cde89f5ac",
+      "bytes": 13017
+    },
+    {
+      "path": "ATER6_Review.ipynb",
+      "sha256": "507181d0f3423f705234b1f09af4b4cdb2cf4fd875f5cd4f5ab0c2e58955870a",
+      "bytes": 21187
+    }
+  ],
+  "next_step": "Independent actual-result and semantic verification; core seal then CP25 proposal",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,30 @@
+{
+  "checkpoint": "RCP05",
+  "created": "2026-12-06T16:55:30.764261+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4R_Spatial_Proximity_Protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2",
+    "spatial_proximity_protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2"
+  },
+  "source_pins_sha256": "957d26a5da6106f9132a6c258902505b8c1a7f21c08ce1b62c78fd828830ee07",
+  "outputs": [
+    {
+      "path": "spatial_proximity_time_vehicle_registry.csv",
+      "sha256": "1e5b7bd3d1ccd2213297e5f8dcb75e481a5a21dfecda9e624f323a9ea0674c1e",
+      "bytes": 2979197
+    },
+    {
+      "path": "observation_event_time_vehicle_linkage.csv",
+      "sha256": "0446904ce4172efbe2af0e6461892b9bcbc0e8e7c42d5fd6ce72fed9dcb9477e",
+      "bytes": 6830749
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Fixed geometry areas / alignment",
+  "progress": 87,
+  "P21": "STOP"
+}

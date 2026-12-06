@@ -1,0 +1,29 @@
+{
+  "checkpoint": "RCP12",
+  "created": "2026-12-06T17:00:29.890747+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5R_Analysis_Protocol.json": "3453a8ec91beb9b32175fdb5d5ba14fa8dde21f0adcc6123571c60854932af03"
+  },
+  "source_pins_sha256": "57d16f4fdc60a788f074f188ce50aee27835873292cd1ff94a8e0983d6396608",
+  "outputs": [
+    {
+      "path": "case_B_observation_specific_traffic_accident_background.csv",
+      "sha256": "22083ae964b60835f3d218582a61f69d0fb404d749f8a0f67dfda337c9941d70",
+      "bytes": 32701
+    },
+    {
+      "path": "case_B_whole_village_to_local_comparison.csv",
+      "sha256": "d8ee01f15d1853d663e47205e92ad0b2812d10af94671af1e8e93b3325fa7d1e",
+      "bytes": 1105
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Case C1",
+  "progress": 87,
+  "P21": "STOP"
+}

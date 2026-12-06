@@ -1,0 +1,25 @@
+{
+  "created": "2026-12-06T18:33:22.103341+08:00",
+  "scope": "ATER-6RA acceptance/addenda and selective six-stage exact copies/necessary derivatives",
+  "formal_stages": [
+    "arterial_traffic_exposure_4",
+    "arterial_traffic_exposure_5",
+    "arterial_traffic_exposure_6",
+    "arterial_traffic_exposure_4r",
+    "arterial_traffic_exposure_5r",
+    "arterial_traffic_exposure_6r",
+    "arterial_traffic_exposure_6ra"
+  ],
+  "only_authorized_navigation": [
+    "report/arterial-traffic-exposure-archival-index.md",
+    "data/code/arterial_traffic_exposure/README.md",
+    "data/processed/arterial_traffic_exposure/README.md"
+  ],
+  "empirical_producers": false,
+  "Notebook_execution": false,
+  "expected_blob_readonly": true,
+  "old_manifests_immutable": true,
+  "layering": "Stage subsets exclude self/joint; joint includes subsets/navigation; diagnostic outer seals final reports and allowlist",
+  "progress": 87,
+  "P21": "STOP"
+}

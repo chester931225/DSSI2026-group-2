@@ -1,0 +1,114 @@
+{
+  "created": "2026-12-06T15:16:40.570298+08:00",
+  "scope": "Only three new packages; snapshot before these proposal/final-closeout files",
+  "snapshot_rows": 239,
+  "candidate_files": 201,
+  "candidate_bytes": 9822205,
+  "HOLD_files": 35,
+  "excluded_runtime_files": 3,
+  "counts": [
+    {
+      "stage": "arterial_traffic_exposure_4",
+      "classification": "EXACT_COPY",
+      "files": 62,
+      "bytes": 2942131
+    },
+    {
+      "stage": "arterial_traffic_exposure_4",
+      "classification": "EXCLUDE_WITH_REASON",
+      "files": 1,
+      "bytes": 180517
+    },
+    {
+      "stage": "arterial_traffic_exposure_4",
+      "classification": "HOLD",
+      "files": 23,
+      "bytes": 10183992
+    },
+    {
+      "stage": "arterial_traffic_exposure_5",
+      "classification": "EXACT_COPY",
+      "files": 68,
+      "bytes": 3098242
+    },
+    {
+      "stage": "arterial_traffic_exposure_5",
+      "classification": "EXCLUDE_WITH_REASON",
+      "files": 1,
+      "bytes": 180517
+    },
+    {
+      "stage": "arterial_traffic_exposure_5",
+      "classification": "HOLD",
+      "files": 4,
+      "bytes": 1606440
+    },
+    {
+      "stage": "arterial_traffic_exposure_6",
+      "classification": "EXACT_COPY",
+      "files": 69,
+      "bytes": 3654961
+    },
+    {
+      "stage": "arterial_traffic_exposure_6",
+      "classification": "EXCLUDE_WITH_REASON",
+      "files": 1,
+      "bytes": 180517
+    },
+    {
+      "stage": "arterial_traffic_exposure_6",
+      "classification": "HOLD",
+      "files": 8,
+      "bytes": 2516495
+    },
+    {
+      "stage": "arterial_traffic_exposure_6",
+      "classification": "PUBLIC_DERIVATIVE",
+      "files": 2,
+      "bytes": 126871
+    }
+  ],
+  "notebook_review": [
+    {
+      "stage": "arterial_traffic_exposure_4",
+      "path": "ATER4_Review.ipynb",
+      "code_cells": 18,
+      "embedded_PNGs": 10,
+      "executed": true,
+      "event_field_output": false,
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage": "arterial_traffic_exposure_5",
+      "path": "ATER5_Review.ipynb",
+      "code_cells": 25,
+      "embedded_PNGs": 15,
+      "executed": true,
+      "event_field_output": false,
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage": "arterial_traffic_exposure_5",
+      "path": "evidence/presentation_history/ATER5_Review.ipynb",
+      "code_cells": 25,
+      "embedded_PNGs": 15,
+      "executed": true,
+      "event_field_output": false,
+      "classification": "HOLD"
+    },
+    {
+      "stage": "arterial_traffic_exposure_6",
+      "path": "ATER6_Review.ipynb",
+      "code_cells": 31,
+      "embedded_PNGs": 22,
+      "executed": true,
+      "event_field_output": false,
+      "classification": "EXACT_COPY"
+    }
+  ],
+  "no_formal_archive_created": true,
+  "no_Git_blob_or_subset_calculated": true,
+  "caution": "Per-file review proposal, not publication permission. Closeout addendum is not a self-referential exact allowlist.",
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,54 @@
+{
+  "created": "2026-12-06T14:19:31.966546+08:00",
+  "source_codebook_sha256": "f40ded1ded1c816a38f421bc972cdc1320bbd280e647792207ec037d05fd3670",
+  "codebook_applicability": "Official linked form after 112.07.01, both years",
+  "civilian_small_codes": [
+    "B01",
+    "B02",
+    "B03",
+    "B11",
+    "B12",
+    "B13"
+  ],
+  "ordinary_motorcycle_codes": [
+    "C03",
+    "C04",
+    "C05"
+  ],
+  "exclusions": {
+    "heavy_motorcycle": [
+      "C01",
+      "C02"
+    ],
+    "military": [
+      "D01",
+      "D02",
+      "D03"
+    ],
+    "special": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "slow": [
+      "F01",
+      "F02",
+      "F03",
+      "F04",
+      "F05",
+      "F06",
+      "F07"
+    ]
+  },
+  "known_other": "All remaining officially labelled codes false for these explicitly civilian/ordinary code groups; unknown codes -> NA",
+  "traffic_compatibility": "PARTIAL: official accident code groups are interpretable but not certified identical to source traffic general-lane through categories; no lane/action/direction equivalence",
+  "event_key": "Unchanged original record_id (year+source SHA+logical first-party source row). Operational research event, not official event ID. Never deduplicate by time/coordinate signature.",
+  "all_party_rule": "No official event ID in either local raw schema. Do not assign additional parties via time+coordinates. Link each original first party directly via source row. First-party TRUE implies any-involvement TRUE lower bound; otherwise any-involvement UNKNOWN, never FALSE from incomplete parties. Both groups UNKNOWN. Full-party linkage remains unresolved.",
+  "first_party_not_fault": true,
+  "missing_injury_not_zero": true,
+  "AM": "07:00<=time<09:00",
+  "PM": "17:00<=time<19:00",
+  "T5_unchanged": true
+}

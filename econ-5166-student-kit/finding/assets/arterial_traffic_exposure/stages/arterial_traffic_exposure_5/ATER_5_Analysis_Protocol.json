@@ -1,0 +1,34 @@
+{
+  "created": "2026-12-06T14:31:07.455102+08:00",
+  "source4_seal_sha256": "44ece03914902b7b7428ecd16d1b93efa54b0f7372988ba91d5ce8fc52b60bc0",
+  "cases": [
+    "6300600008",
+    "6300600011",
+    "6300400010",
+    "6300400025",
+    "6300300012",
+    "6300300014",
+    "6300300041"
+  ],
+  "research_questions": [
+    "A: signed 78-event difference decomposition",
+    "B: exactly three MAIN W14 2025 scopes",
+    "C1: C-FULL 2024+2025 and C-SAMEDAY 2024 only",
+    "D: MAIN24 / STRICT16 separated"
+  ],
+  "primary_distance": "PRIMARY_DISTANCE_UNRESOLVED",
+  "distances_m": [
+    10,
+    20,
+    30
+  ],
+  "spatial_evidence": "CONDITIONAL_EXPLORATORY_ONLY",
+  "first_party_groups": "Official accident code subgroups; native vehicle/lane/action equivalence PARTIAL",
+  "any_involvement": "First-party-implied lower bound; additional parties and simultaneous involvement unknown",
+  "direction": "All original directions UNKNOWN, no directional accident comparison",
+  "traffic": "Original single-pair endpoint averages; no 2580-weighted-layer mixing, no new weighting",
+  "density": "NA: uncertified spatial attribution and compatible non-endpoint denominator",
+  "no_case_or_protocol_changes": true,
+  "no_models_tests_or_rates": true,
+  "original_expected_preserved": true
+}

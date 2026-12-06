@@ -1,0 +1,48 @@
+{
+  "created": "2026-12-06T16:55:15.753051+08:00",
+  "exploratory_after_original_results": true,
+  "events": 755,
+  "original_I_O_U_and_membership_unchanged": true,
+  "original_match_rows": 2781,
+  "complete_candidates": 8339,
+  "observations": 62,
+  "radii_m": [
+    10,
+    20,
+    30
+  ],
+  "primary_distance": "PRIMARY_DISTANCE_UNRESOLVED",
+  "coordinate_policy": "Existing Unit2.2 working assumption only; datum/accuracy uncertified",
+  "proximity_classes": [
+    "ROAD_ONLY",
+    "SURVEY_ONLY",
+    "BOTH",
+    "NEITHER",
+    "UNKNOWN"
+  ],
+  "proximity_rule": "Original saved candidate IDs and flags; edge/site intersections for each observation; UNKNOWN distinct",
+  "candidate_family_rule": "Existing named family/UNNAMED_WAY definition; no empty-set ALL; L/U are conditional qualifications only",
+  "geometry": {
+    "CRS": "EPSG:3826 fixed working",
+    "buffer_quad_segs": 256,
+    "independent_quad_segs": 512,
+    "max_relative_area_difference": 0.0001,
+    "numerator": "Original membership retained; separate polygon-covered events for SCI; exact distances decide continuous search membership",
+    "denominator": "Fixed village polygon and clipped union of original effective edges and all original endpoint Node candidates",
+    "area_approximation": "Inscribed high-resolution circular buffers; preserve convergence and point/polygon approximation discrepancies; no 2*r*length proxy"
+  },
+  "SCI": "(compatible near events / compatible all-village subgroup events) / (clipped union area / original village area)",
+  "SCI_zero_policy": "N/A/A_near <=0 or unresolved alignment => NA; near=0 with valid denominators => observed0, not risk0",
+  "vehicle_rule": "Original official first-party groups only; other known/unknown separate; any-involved positive lower bound",
+  "direction": "UNKNOWN; not filled from traffic",
+  "time": "Original T5, exact07-09/17-19, dates and official office calendar preserved",
+  "forbidden": [
+    "new routing",
+    "full background search",
+    "new traffic data",
+    "models/tests",
+    "nearest assignment",
+    "exposure rates",
+    "Git mutation"
+  ]
+}

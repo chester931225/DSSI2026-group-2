@@ -1,0 +1,79 @@
+{
+  "checkpoint": "RCP25",
+  "created": "2026-12-06T17:16:41.587006+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6R_Synthesis_Protocol.json": "80fb067fa45a8f280b9a963144005661e2a395c9a0f870deb1380f4de90cb641"
+  },
+  "source_pins_sha256": "514022fbce585331cc57a096f1052b36078e23e8651ce655d095b46e24713db5",
+  "outputs": [
+    {
+      "path": "proposed_git_archive_allowlist.csv",
+      "sha256": "b90daa298baf152824f96b9e1def6afd1f3f706e307d662e8c655b479ef3e04f",
+      "bytes": 330475
+    },
+    {
+      "path": "proposed_publication_review.csv",
+      "sha256": "6d5cb124fd6672b728853f24a7a6d518625f280f4308a546eb1a6f394856c2a4",
+      "bytes": 375242
+    },
+    {
+      "path": "proposed_archive_source_mapping.csv",
+      "sha256": "0b8334be3086768603608f05767038daa6c4d764e39756cb1bcdcfd2fa2ab89b",
+      "bytes": 122461
+    },
+    {
+      "path": "proposed_public_derivative_registry.csv",
+      "sha256": "3f2209d331b960b2daa9d196f2fd9f5216905ad4a984f5dd0b26e38cc5c60263",
+      "bytes": 1964
+    },
+    {
+      "path": "publication_hold_registry.csv",
+      "sha256": "af562d1d5dc024b4564de5452c04736d670f417ab4d2d7c1031d4a34f9973d35",
+      "bytes": 42524
+    },
+    {
+      "path": "reproduction_dependency_registry.csv",
+      "sha256": "16dac19fc88d7f4f8c5419cf469b39c99c793eb3ee9403eb52e4f1119199a89e",
+      "bytes": 303911
+    },
+    {
+      "path": "publication_closeout_addendum.csv",
+      "sha256": "6eb81d2c92071b83aeb477670d0b90f28e04af39c0702bd4ad4f50e6c37f1e20",
+      "bytes": 2107
+    },
+    {
+      "path": "publication_proposal_snapshot.json",
+      "sha256": "19cf134c49b1701e84ce7fd951cae05fe757c20794027d821786984e3ddcf7ab",
+      "bytes": 3168
+    },
+    {
+      "path": "git_manual_execution_guide.md",
+      "sha256": "11e53097bcbdca14da24adce15c0d63305fa46dead92a28ab64eee78e49d728f",
+      "bytes": 1666
+    },
+    {
+      "path": "ATER_6R_Completion_Report.md",
+      "sha256": "03e80b9b0918aab063dcf42ebae528002bcca41dfce6e602dfa637769def2cd2",
+      "bytes": 215608
+    },
+    {
+      "path": "FINAL_DELIVERY_STATUS.md",
+      "sha256": "aa55bfb7d55b25ab4e61d623e251b7101fc4c1b574809a767b978cbd2dd61052",
+      "bytes": 1178
+    },
+    {
+      "path": "evidence/final_closeout_verification.json",
+      "sha256": "bf049375500ab8c6794345d499ba1350a80bdbd429ea812ac10cae3eb515a2ea",
+      "bytes": 656
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "STOP; ChatGPT/student final research review; separate future archival authorization",
+  "progress": 87,
+  "P21": "STOP"
+}

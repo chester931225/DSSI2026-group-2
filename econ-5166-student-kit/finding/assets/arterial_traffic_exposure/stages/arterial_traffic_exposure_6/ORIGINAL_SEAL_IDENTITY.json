@@ -1,0 +1,44 @@
+{
+  "stage": "arterial_traffic_exposure_6",
+  "original_seal": {
+    "stage": "arterial_traffic_exposure_6",
+    "full_seal_sha256": "453f2cb4ba8e1768505feb7ec60c818ad03695ee60bf7594e3e88f221df1075f",
+    "sealed_members": "92",
+    "core_seal_sha256": "886e4fd94b88bae489638f45734d8f2d322a5ebe503f2e5ea36480cdf6cf8c60",
+    "core_members": "77",
+    "status": "PASS"
+  },
+  "not_published_sources": [
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6/evidence/earlier_attempts/integrated_before_spatial_completeness_addendum.md",
+      "source_sha256": "64dd33c92ab9f2c7bde50dbf0cdde5b4cc42e666d4f56f2737a60bfc5e051440",
+      "classification": "HOLD",
+      "reason": "Controlled protection/source capture or earlier snapshot; final corrections/logs and SHA provenance retained"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/accident_road_candidate_registry.complete.csv",
+      "source_sha256": "d4e70b38f1f698d7dff389e3536faab9ccc6f290d5f43f4b291b639ca7770e61",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/exclusive_classification_independent_audit.csv",
+      "source_sha256": "120219758875b2f32a8c138c752e3c6910c91371d5a863dc0eaf478a6b21ee5a",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/omitted_near_30m_candidates.csv",
+      "source_sha256": "e03ebd84e1c60e5bf439d467511816037161ed292a4a9d35f53c1b0bbeec63a7",
+      "classification": "HOLD",
+      "reason": "Event-key or precise event/date/coordinate linkage; even hashed event keys remain linkable"
+    },
+    {
+      "source_relative_path": "econ-5166-student-kit/data/temp/arterial_traffic_exposure_6/runtime/matplotlib/fontlist-v3.11.0.json",
+      "source_sha256": "",
+      "classification": "EXCLUDE_WITH_REASON",
+      "reason": "Runtime/connection material; rebuildable and may contain kernel secrets; never copied"
+    }
+  ],
+  "scope": "Original full/core seal preserved as historical source identity, not a claim all original members are in Git. New archive_subset_manifest has a separate scope; 6RA is new acceptance support."
+}

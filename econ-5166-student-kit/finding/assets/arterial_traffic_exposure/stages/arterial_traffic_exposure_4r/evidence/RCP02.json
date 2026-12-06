@@ -1,0 +1,30 @@
+{
+  "checkpoint": "RCP02",
+  "created": "2026-12-06T16:55:27.041324+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4R_Spatial_Proximity_Protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2",
+    "spatial_proximity_protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2"
+  },
+  "source_pins_sha256": "957d26a5da6106f9132a6c258902505b8c1a7f21c08ce1b62c78fd828830ee07",
+  "outputs": [
+    {
+      "path": "road_candidate_ambiguity_diagnostic.csv",
+      "sha256": "220e657092a6a84af27b39900058b20a530490ebf8f127b367145658bf32c929",
+      "bytes": 690859
+    },
+    {
+      "path": "road_family_candidate_set_registry.csv",
+      "sha256": "eabc6d0cf8724c4cd134dff7d2429636eaa1460e7c0c97d66c6eeb9e7e124fac",
+      "bytes": 579114
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Four-way proximity",
+  "progress": 87,
+  "P21": "STOP"
+}

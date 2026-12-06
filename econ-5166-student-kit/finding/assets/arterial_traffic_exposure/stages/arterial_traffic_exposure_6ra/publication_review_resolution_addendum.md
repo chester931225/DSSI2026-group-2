@@ -1,0 +1,5 @@
+# 發布審查欄位適用範圍
+
+publication_review_registry.final.csv逐來源唯一分類為準。aggregate_privacy_review中的彙整資料說明只適用於EXACT_COPY／PUBLIC_DERIVATIVE候選，不適用HOLD事件表；HOLD列的具名reason及實際CSV_columns明示事件鍵、精確時地及連結風險，不認定其匿名。小計數及跨表差分仍可重建彙整數，因此不提供絕對匿名或法律保證；本輪未移除數值冒充完整結果。
+
+本輪0個新增PUBLIC_DERIVATIVE。原6階段既存review_投影表按原bytes精確保存，原投影規則仍由原研究registry記錄，不重算或冒充本輪新衍生。HOLD不刪除；runtime排除不當研究證據。新接受文字、清冊及verifier為GENERATED_SUPPORT。生成導覽／seal中的來源檔名與SHA不等於逐事故資料公開。

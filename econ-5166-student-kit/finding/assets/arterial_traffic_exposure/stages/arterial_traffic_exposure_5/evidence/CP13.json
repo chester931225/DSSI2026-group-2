@@ -1,0 +1,33 @@
+{
+  "checkpoint": "CP13",
+  "created": "2026-12-06T14:31:08.054700+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "case_C1_shared_activity_analysis.csv",
+      "sha256": "0004f0f4b1ae462dd69e7775dac533e75ea72fe759934d58df8a20b925e10491",
+      "bytes": 59365
+    },
+    {
+      "path": "case_C1_same_day_sensitivity.csv",
+      "sha256": "19459e329a1ec99da992ec1b6fa3d540eded6582c6b1e6cccc3df624851f251c",
+      "bytes": 8826
+    },
+    {
+      "path": "case_environment_actual_differences.csv",
+      "sha256": "01c36e116ae08ce4cab4bc872c7d173536610076fad42d8ca9cf8a239df6d2ac",
+      "bytes": 3856
+    }
+  ],
+  "next_step": "D MAIN vs actual STRICT subset; no control-group claim",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,18 @@
+{
+  "created": "2026-12-06T14:19:31.899082+08:00",
+  "official_form_bytes_match_existing_codebook": true,
+  "official_form_sha256": "f40ded1ded1c816a38f421bc972cdc1320bbd280e647792207ec037d05fd3670",
+  "official_after_date": "112.07.01; source landing page links this form for 2024 and 2025 resources",
+  "reviewed_urls": [
+    "https://data.taipei/dataset/detail?id=2f238b4f-1b27-4085-93e9-d684ef0e2735",
+    "https://data.gov.tw/dataset/130110",
+    "https://www-ws.gov.taipei/001/Upload/467/relfile/32284/5040008/7ddb52e9-ebae-4834-b41a-5f41d5074279.pdf"
+  ],
+  "finding": "Dataset metadata describes X/Y but does not identify a datum or accuracy; linked blank official report form supplies vehicle/position meanings, not coordinate precision. Bounded official search did not resolve CRS. Absence in these sources is not proof no other document exists.",
+  "previous_crs_statement": "EPSG:4326 working assumption; source datum uncertified",
+  "CRS_status": "WORKING_ASSUMPTION_NOT_CERTIFIED",
+  "actual_position_precision": "UNRESOLVED",
+  "primary_distance": "PRIMARY_DISTANCE_UNRESOLVED",
+  "fallback": "Student expressly authorizes existing Unit2.2 saved projected points for conditional 10/20/30m descriptions only; no reliable road attribution granted",
+  "outcome_lookup_before_freeze": false
+}

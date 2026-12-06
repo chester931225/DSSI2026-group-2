@@ -1,0 +1,56 @@
+{
+  "created": "2026-12-06T14:19:31.945804+08:00",
+  "stage": "ATER-4",
+  "fixed_villages": [
+    "6300600008",
+    "6300600011",
+    "6300400010",
+    "6300400025",
+    "6300300012",
+    "6300300014",
+    "6300300041"
+  ],
+  "expected_original_accidents": {
+    "6300600008": 75,
+    "6300600011": 153,
+    "6300400010": 115,
+    "6300400025": 98,
+    "6300300012": 40,
+    "6300300014": 102,
+    "6300300041": 172
+  },
+  "source_datum": "UNCERTIFIED; use existing Unit2.2 projected coordinates without altering them",
+  "student_fallback_authorized": true,
+  "primary_distance": "PRIMARY_DISTANCE_UNRESOLVED",
+  "distances_m": [
+    10,
+    20,
+    30
+  ],
+  "reliable_road_attribution_granted": false,
+  "spatial_evidence": "CONDITIONAL_EXPLORATORY_ONLY",
+  "classification_priority": [
+    "INVALID_OR_MISSING_COORDINATE",
+    "AMBIGUOUS",
+    "SELECTED_SURVEY_INTERSECTION",
+    "SELECTED_SEGMENT_NON_ENDPOINT",
+    "OTHER_ROAD_CANDIDATE",
+    "OUTSIDE_SELECTED_SCOPE",
+    "UNMATCHED"
+  ],
+  "selected_geometry": "Only saved effective village x original edge geometry used by accepted Plan A roles; directions collapsed only for physical accident deduplication. MAIN and STRICT scopes separate.",
+  "survey_intersection": "All original Node candidates for an exact accepted endpoint identity, radius union only; no invented center or hull, no similar-name additions. Multiple distinct endpoint complexes within radius -> ambiguous.",
+  "ambiguity": "Multiple distinct road families; multiple disconnected parallel same-family lines; bridge/tunnel/nonzero-layer or ramp candidates; conflicting survey complexes; candidate selected shared-boundary edge. At a unique accepted endpoint complex, intersecting at-grade road families are expected and may be tagged survey-intersection; unresolved grade/parallel/site identity still ambiguous.",
+  "other_roads": "Unique contiguous at-grade mapped non-selected road candidate, still conditional; never certified OTHER_CONFIRMED_ROAD under unresolved datum.",
+  "boundary": "Preserve original S0 village. Distance to boundary flag separate; exact shared-road evidence or multiple original containing polygons -> ambiguity, not reassignment.",
+  "direction": "No cardinal direction in original accident schema. All events DIRECTION_UNKNOWN; generic through/turn code is not compass direction.",
+  "density": "No road accident density without fully compatible unique non-endpoint numerator and denominator. Main road density remains NA under uncertified attribution.",
+  "prohibited": [
+    "nearest-road forced assignment",
+    "snap",
+    "boundary repair",
+    "source overwrite",
+    "outcome-driven CRS/distance choice",
+    "new traffic parsing"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "checkpoint": "CP19",
+  "created": "2026-12-06T14:42:55.130629+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6_Synthesis_Protocol.json": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8"
+  },
+  "source_pins_sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+  "outputs": [
+    {
+      "path": "traffic_data_research_history.csv",
+      "sha256": "e520436ea366bf008718a33ae7c5b81fd92bce3d2d12fe9e281fc525f8216550",
+      "bytes": 2443
+    },
+    {
+      "path": "original_case_selection_thresholds.csv",
+      "sha256": "3238dc02148c9e3c79bbeb06603369966fc0ddd581c2d8ab26dcf268dbf82cdb",
+      "bytes": 428
+    },
+    {
+      "path": "original_date_scenario_definitions.csv",
+      "sha256": "865aa5c8140fb5b580bc21f6aaa42e66731e2cb44447eca19b9ba75384b43f98",
+      "bytes": 343
+    }
+  ],
+  "next_step": "Integrate actual sealed ATER-5 case results",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

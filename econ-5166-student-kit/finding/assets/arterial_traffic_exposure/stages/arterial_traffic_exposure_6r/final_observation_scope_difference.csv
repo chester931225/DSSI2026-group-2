@@ -1,0 +1,13 @@
+﻿case_role,regime,rows,consistent_rows,different_rows,MAIN_only_rows,reverse_rows,affected_distinct_events,affected_observations,reason
+A,ALL_EVENT_OBSERVATION_CONTEXTS,5472,5472,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+A,SAME_YEAR_AND_CLOCK,426,426,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+A,SAME_YEAR_CLOCK_FIRST_PARTY_VEHICLE,183,183,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+B,ALL_EVENT_OBSERVATION_CONTEXTS,1917,1917,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+B,SAME_YEAR_AND_CLOCK,153,153,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+B,SAME_YEAR_CLOCK_FIRST_PARTY_VEHICLE,60,60,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+C1,ALL_EVENT_OBSERVATION_CONTEXTS,3408,3408,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+C1,SAME_YEAR_AND_CLOCK,216,216,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+C1,SAME_YEAR_CLOCK_FIRST_PARTY_VEHICLE,99,99,0,0,0,0,0,MAIN uses union; per-observation uses its own original edges and endpoints
+D,ALL_EVENT_OBSERVATION_CONTEXTS,12384,11224,1160,1160,0,41,24,MAIN uses union; per-observation uses its own original edges and endpoints
+D,SAME_YEAR_AND_CLOCK,972,874,98,98,0,15,18,MAIN uses union; per-observation uses its own original edges and endpoints
+D,SAME_YEAR_CLOCK_FIRST_PARTY_VEHICLE,369,334,35,35,0,12,12,MAIN uses union; per-observation uses its own original edges and endpoints

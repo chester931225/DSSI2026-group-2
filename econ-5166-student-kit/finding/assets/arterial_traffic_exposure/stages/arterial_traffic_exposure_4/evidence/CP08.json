@@ -1,0 +1,35 @@
+{
+  "checkpoint": "CP08",
+  "created": "2026-12-06T14:27:13.603644+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4_Spatial_Matching_Protocol.json": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+    "ATER_4_Vehicle_Semantics_Protocol.json": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+    "spatial_matching_protocol.json": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128"
+  },
+  "source_pins_sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+  "outputs": [
+    {
+      "path": "ATER_4_Completion_Report.md",
+      "sha256": "20adfcded2080f93f7f5b3c5482335d3a14f5aedde83eb9a404dcf0248f7c5ad",
+      "bytes": 8241
+    },
+    {
+      "path": "ATER4_Review.ipynb",
+      "sha256": "81b510bd547b9540a1594add31ac9fedea8ad276f7a545af282a09d6afbfb2f4",
+      "bytes": 11954
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "461f34ea35a835de09f4429fc970d4d6dc3e6926514b4c0ee369d6aca0ab20eb",
+      "bytes": 3478
+    }
+  ],
+  "next_step": "Clean saved-output Notebook review, independent verification, local seal",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

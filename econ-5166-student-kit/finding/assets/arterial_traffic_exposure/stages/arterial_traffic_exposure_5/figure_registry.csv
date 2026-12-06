@@ -1,0 +1,16 @@
+﻿figure,title,source_tables,publication,exact_event_points,attribution
+figures/01_environment_background.png,七里原道路環境：定義及尺度分開,final_seven_village_background.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/02_observed_model_background.png,全里擬合背景不等於道路／時間型態已解釋,final_seven_village_background.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/03_A_signed_gap_decomposition.png,A：78件全里差距主要仍在歧義分類,case_A_accident_gap_decomposition.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/04_A_road_other_ambiguity.png,A：候選共享路段與其他／未知背景分開,case_A_accident_gap_decomposition.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/05_B_three_native_proxies.png,B：只有三個MAIN×W14合格比較範圍,case_B_traffic_activity_comparison.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/06_B_vehicle_clock_background.png,B：事故官方車種子群背景；非原生直進事件相同分母,case_B_village_vehicle_clock_background.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/07_B_background_counterpattern.png,B：全里AM背景與交通代理方向相反；不同尺度不作效果推論,case_B_traffic_activity_comparison.csv; case_B_compatible_accident_background.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/08_C1_shared_sources_environment.png,C1：原MR差最大；來源共享不構成暴露控制,case_environment_actual_differences.csv; case_C1_shared_activity_analysis.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/09_C1_spatial_background.png,C1：古莊全里較多，但空間歧義不能忽略,case_C1_same_day_sensitivity.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/10_C1_2024_same_day_sensitivity.png,C1：40／102 → 18／47；年度組成同時改變，非日期落差獨立效果,case_C1_same_day_sensitivity.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/11_D_traffic_completeness.png,D：24筆MAIN，僅16筆原STRICT且有效長≥200m,case_D_actual_traffic_scopes.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/12_D_main_strict_spatial.png,D：總量擬合良好不代表各道路／方向已擬合,case_D_strict_main_scope_comparison.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/13_case_spatial_sensitivity.png,所有距離保留；0為未取得該分類，非真實道路事故0,case_spatial_sensitivity_analysis.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/14_shared_source_dependency.png,七里原生來源依賴；0只指未直接共用此ID層,case_source_dependency_matrix.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。
+figures/15_case_evidence_matrix.png,四類案例互補，但未建立交通活動與事故的直接關聯,case_evidence_qualification_registry.csv,REVIEW_AGGREGATE_ONLY,False,臺北市警察局交通大隊／交工處／固定里界；©OpenStreetMap contributors / ODbL。工作datum未認證；條件式探索，非交通暴露事故率。

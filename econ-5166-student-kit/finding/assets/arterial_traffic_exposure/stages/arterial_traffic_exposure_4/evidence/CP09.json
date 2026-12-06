@@ -1,0 +1,35 @@
+{
+  "checkpoint": "CP09",
+  "created": "2026-12-06T14:31:04.356597+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4_Spatial_Matching_Protocol.json": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+    "ATER_4_Vehicle_Semantics_Protocol.json": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+    "spatial_matching_protocol.json": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128"
+  },
+  "source_pins_sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "5d8e695658f3adf598293d4f08662a8591a0a2733e1d0d1ece7608c517dc2ef9",
+      "bytes": 868
+    },
+    {
+      "path": "ATER_4_Completion_Report.md",
+      "sha256": "20adfcded2080f93f7f5b3c5482335d3a14f5aedde83eb9a404dcf0248f7c5ad",
+      "bytes": 8241
+    },
+    {
+      "path": "ATER4_Review.ipynb",
+      "sha256": "f26a1cb678e5c3def1537443cd40c4e21a1b80401467568c9c467e91803af6f7",
+      "bytes": 1079358
+    }
+  ],
+  "next_step": "Seal ATER-4 then proceed to authorized ATER-5",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

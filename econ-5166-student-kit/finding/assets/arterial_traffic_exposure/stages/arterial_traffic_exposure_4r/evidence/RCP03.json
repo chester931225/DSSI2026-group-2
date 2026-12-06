@@ -1,0 +1,30 @@
+{
+  "checkpoint": "RCP03",
+  "created": "2026-12-06T16:55:27.157129+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4R_Spatial_Proximity_Protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2",
+    "spatial_proximity_protocol.json": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2"
+  },
+  "source_pins_sha256": "957d26a5da6106f9132a6c258902505b8c1a7f21c08ce1b62c78fd828830ee07",
+  "outputs": [
+    {
+      "path": "accident_spatial_proximity_registry.csv",
+      "sha256": "bce50a5b542b6936ca43e21fa626e2386fd634de8a4cfe9f4b209eb12b830454",
+      "bytes": 1345205
+    },
+    {
+      "path": "village_proximity_summary.csv",
+      "sha256": "6761ccc367d70f8e282deb4a50b048e19342d376f4944641f487d31880a5d6c5",
+      "bytes": 1453
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Observation-specific intersections",
+  "progress": 87,
+  "P21": "STOP"
+}

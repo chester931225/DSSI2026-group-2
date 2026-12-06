@@ -1,0 +1,29 @@
+{
+  "checkpoint": "RCP18",
+  "created": "2026-12-06T17:06:15.405809+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6R_Synthesis_Protocol.json": "80fb067fa45a8f280b9a963144005661e2a395c9a0f870deb1380f4de90cb641"
+  },
+  "source_pins_sha256": "514022fbce585331cc57a096f1052b36078e23e8651ce655d095b46e24713db5",
+  "outputs": [
+    {
+      "path": "source_input_pins.json",
+      "sha256": "514022fbce585331cc57a096f1052b36078e23e8651ce655d095b46e24713db5",
+      "bytes": 60556
+    },
+    {
+      "path": "original_shilin_case_preservation_registry.csv",
+      "sha256": "133138c73653cad1b7424986d7ae5103c5c75371972203b089a5e6211b49a66a",
+      "bytes": 975
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Connect original and revised evidence",
+  "progress": 87,
+  "P21": "STOP"
+}

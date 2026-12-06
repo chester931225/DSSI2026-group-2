@@ -1,0 +1,1565 @@
+{
+  "files": [
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/accident_spatial_proximity_registry.csv",
+      "bytes": 1345205,
+      "sha256": "bce50a5b542b6936ca43e21fa626e2386fd634de8a4cfe9f4b209eb12b830454",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/ATER4R_Review.ipynb",
+      "bytes": 847346,
+      "sha256": "7f9b62e0f60833dbe7e3ca15ec7d1b263af78148dedb1134f11f01851557b462",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/ATER_4R_Completion_Report.md",
+      "bytes": 16619,
+      "sha256": "cf478f96927979ee9497d417402dfcf34562b6e6850e99594db9110462180b21",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/ATER_4R_Spatial_Proximity_Protocol.json",
+      "bytes": 2109,
+      "sha256": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/categorical_variable_summary.csv",
+      "bytes": 12714,
+      "sha256": "3647130e2fdbd1572e1b5342611b35fb21f2c1ae5e832eff11d132a2ffd7d2b8",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/code/build.py",
+      "bytes": 18468,
+      "sha256": "f8f19e594583f20c1ef69c5cdc6d715d336f12c0e2766dc011653b354fd842d3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/code/commonR.py",
+      "bytes": 1855,
+      "sha256": "d80ca39083e173a12ea4eea6945358413bf21d912da3abc4912fc502a8ca8520",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/code/freeze.py",
+      "bytes": 4704,
+      "sha256": "f3735153813fb771f14e280a0dfe1e1074fb87a153fe7cf15f13bb3e532c4fa8",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/code/review.py",
+      "bytes": 12713,
+      "sha256": "96a108654adaa9494ce7697c2001f60c0faa9261ca0f512b054f98282eec6d2d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/notebook_execution.json",
+      "bytes": 173,
+      "sha256": "6621b6819db6e13fecfaa4414526d888e2b934fc73a458de8b4785c21bedfc54",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP00.json",
+      "bytes": 798,
+      "sha256": "d9a88c14fc6fd33a49d499ff0164c03bc03a7f7a3791c264e60609614d2c46a8",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP01.json",
+      "bytes": 1071,
+      "sha256": "c906065c46e350e1eee3a0f2268c6d03bd05db7edae0c7046d215c14e02f9801",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP02.json",
+      "bytes": 1058,
+      "sha256": "d6a1cccdd3c7f17f371c42a7c556b591e36f5a8d0284328d3f9c8ab63c1931e4",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP03.json",
+      "bytes": 1064,
+      "sha256": "5599337998174118df5d764e226e1eb87dfa52623f49dd2d44d3756a3a2f7817",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP04.json",
+      "bytes": 1088,
+      "sha256": "3c09c9e5556cd12aa3a05ad4bad90251fab0eeb1bd2914fc67a1a2c03f123c51",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP05.json",
+      "bytes": 1082,
+      "sha256": "9032aa6f163807133d1b4171c531164694dd943924d8c0ec60ac4da0f7729f07",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP06.json",
+      "bytes": 1252,
+      "sha256": "b639a644fc57c2fc79e05367d5a304d8f1957d9e64b4f677ca2f49cca228238b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP07.json",
+      "bytes": 1277,
+      "sha256": "91a97f3126d2a8620217faf85b2f94444643ed0837c8612b7fb7ff96aebe91f4",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP08.json",
+      "bytes": 1216,
+      "sha256": "9a7b77714bacc817cdbb3304f2cd566ed0c45cee4ffce9743ee167c509cc38cb",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/evidence/RCP09.json",
+      "bytes": 871,
+      "sha256": "1af7b83b2cd80e655f39f57d8e54034eadea05fe4f1ced9177557212dc08f5a6",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/external_review_numeric_reconciliation.csv",
+      "bytes": 1145,
+      "sha256": "79fc1a524d60e1fea9fcbdaf1fe81bf3b6a4674a63437338278f49c0c6251517",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figure_registry.csv",
+      "bytes": 2518,
+      "sha256": "d1862526bf7116534694e98d3df933335ef1ea3724cfddebdc0abefa2c510020",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figures/01_unique_and_proximity.png",
+      "bytes": 70316,
+      "sha256": "45623822be04ed905a7b0d89fd98e8e5760e0bb792f302db9c1d32904700876a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figures/02_four_proximity_classes.png",
+      "bytes": 71696,
+      "sha256": "0b5b488e2a35ab97b9f444bc9cb7035226839dc388bc7705ed25b3430db19b81",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figures/03_candidate_ambiguity.png",
+      "bytes": 78604,
+      "sha256": "7778808895944288f2b6487a5f866712259a8b5000a13977c5a31d3828fe37aa",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figures/04_family_qualifications.png",
+      "bytes": 66096,
+      "sha256": "4225ba496da6c96ee83cf2fe4e8d16846823b2df9960098067d6a3bc3625e20d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figures/05_area_share.png",
+      "bytes": 67518,
+      "sha256": "b9e2b1220e9c174528e210768affb7b27669a4f841cfec7dfcd5ac93b2eec956",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figures/06_SCI.png",
+      "bytes": 61320,
+      "sha256": "04f5683382cb8a4fdc5741b008775b642252649e65ecf7b06ecad9e04eb74f05",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/figures/07_observation_scope_difference.png",
+      "bytes": 40564,
+      "sha256": "f9ba122bd27e3c2e8786c21f79043ad0343c67c253fa122ff9a24cad5b8b6951",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/geometry_buffer_precision_audit.csv",
+      "bytes": 31546,
+      "sha256": "6a487867ca887e95765c5dc549869ab6eec4e0363974f91bc5880b8acddd7b98",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/geometry_union_area_registry.csv",
+      "bytes": 64771,
+      "sha256": "a3fa585374497c02fcbdc248d6e0bcc83dc13c925a1196399066117e8fd3d7ae",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/git_preflight.json",
+      "bytes": 935,
+      "sha256": "aa918658ddf6fd18cbdd28a328c514186817ab85a6fb5539102e2cfb2e1a3b99",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/independent_verification.json",
+      "bytes": 642,
+      "sha256": "093731bc6897171eb0d6782a585029e906b4536793c0d90b83474b8ba41c77c6",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/location_text_availability_review.csv",
+      "bytes": 331,
+      "sha256": "ab12e754e314bc6027fbe12de9475caa78a9bbd0c91dd5636051d9f2f8ffb26c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/numerator_denominator_alignment_registry.csv",
+      "bytes": 8270489,
+      "sha256": "4eb1556818bb312189205721a9cd79e6bca88a3d278906bb09dcc647b3680fd1",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/numeric_variable_summary.csv",
+      "bytes": 7724,
+      "sha256": "878c2033519edc2fdf4d773b95c5b05876c16a306acbcf01f85f0342c0b4f4c7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/observation_event_time_vehicle_linkage.csv",
+      "bytes": 6830749,
+      "sha256": "0446904ce4172efbe2af0e6461892b9bcbc0e8e7c42d5fd6ce72fed9dcb9477e",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/observation_main_scope_difference_audit.csv",
+      "bytes": 1651,
+      "sha256": "5fa78bf3e22bf0cad87b6af60390446b12502283c61ae2c968311c095596a6de",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/observation_scope_key_registry.csv",
+      "bytes": 215701,
+      "sha256": "5e8ccb3891e559390c7e48ae4d41473f39c2a0d902a88638af68d020b1c99082",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/observation_specific_proximity_registry.csv",
+      "bytes": 4928331,
+      "sha256": "6a49774393ee584ac680d4744afd063a3b0a0694177ad99039b2d48a0e32ab17",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/original_schema_semantics_review.csv",
+      "bytes": 6234,
+      "sha256": "a339d9fd68f1840466a6367ec25a3c060e3af1e0883c23668c94075097991046",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/original_spatial_class_preservation_registry.csv",
+      "bytes": 330348,
+      "sha256": "1fb9ea04dcfc2788e3f4cda7bbd4547277080fa3f6cf00f2fdd89236caf03c16",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/output_manifest.json",
+      "bytes": 9970,
+      "sha256": "bd0f1d31f9bb9b74b52c65117040b84f5bde88254a335f51179f76ed9519962c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/processing_attempt_log.json",
+      "bytes": 426,
+      "sha256": "03fd8a288135c54f698ca0dd3c248992d25b52f0fb62345e2968cfe77a29f558",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/protection_baseline.json",
+      "bytes": 448975,
+      "sha256": "d6037a84d2ce14be5d0fa1ad01bfd9c42305e385b9dfb5b97ba535d583ef9207",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/README.md",
+      "bytes": 471,
+      "sha256": "4438e41d18c16dc5cd4b79653d04a360e852fdd3b8021cf77ddb8819bfe94439",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/road_candidate_ambiguity_diagnostic.csv",
+      "bytes": 690859,
+      "sha256": "220e657092a6a84af27b39900058b20a530490ebf8f127b367145658bf32c929",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/road_family_candidate_count_range.csv",
+      "bytes": 1060,
+      "sha256": "25a7f384d2f18f551a64cf3cb887992d421c009efa89f36e145c57a2f256e16a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/road_family_candidate_set_registry.csv",
+      "bytes": 579114,
+      "sha256": "eabc6d0cf8724c4cd134dff7d2429636eaa1460e7c0c97d66c6eeb9e7e124fac",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/scope_geometry_definition_registry.csv",
+      "bytes": 77247,
+      "sha256": "a324e3b4405a3ae787c52c3872836d98a960965513fc5a6f93255854859300ff",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/source_input_pins.json",
+      "bytes": 77007,
+      "sha256": "957d26a5da6106f9132a6c258902505b8c1a7f21c08ce1b62c78fd828830ee07",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/spatial_concentration_index_registry.csv",
+      "bytes": 144233,
+      "sha256": "8c84f78032298e4c29c894d6735f02317a78126e9b836e38fac148724f9a0f9c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/spatial_proximity_protocol.json",
+      "bytes": 2109,
+      "sha256": "14764c75cbf03137a341aba9076de78a3509bf392ebb52d7119a74a549d085b2",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/spatial_proximity_time_vehicle_registry.csv",
+      "bytes": 2979197,
+      "sha256": "1e5b7bd3d1ccd2213297e5f8dcb75e481a5a21dfecda9e624f323a9ea0674c1e",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/student_authorization_ATER456R.txt",
+      "bytes": 52009,
+      "sha256": "e7c70293dc349b37d90bf7cda877c45e96a427e9f55f0e3929b23e19c38a4b85",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/unnamed_road_class_diagnostic.csv",
+      "bytes": 280,
+      "sha256": "b8e344d0e192e94b9e30820d9112668117d6d963ed15a339e5f45aa3c8d5e892",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4r/village_proximity_summary.csv",
+      "bytes": 1453,
+      "sha256": "6761ccc367d70f8e282deb4a50b048e19342d376f4944641f487d31880a5d6c5",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/all_case_time_vehicle_position_background.csv",
+      "bytes": 107708,
+      "sha256": "0a028c77edd63c19390a380d93fc95a51ebc41a928e7ede96d2e3fdfc35df119",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/ATER5R_Review.ipynb",
+      "bytes": 1981466,
+      "sha256": "9e1003275cfbe018847ebe11f18d755b2a9297f149d9f4df37d52c87987a1fb0",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/ATER_5R_Analysis_Protocol.json",
+      "bytes": 795,
+      "sha256": "3453a8ec91beb9b32175fdb5d5ba14fa8dde21f0adcc6123571c60854932af03",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/ATER_5R_Completion_Report.md",
+      "bytes": 20182,
+      "sha256": "fe9e7d057e106c241e14bdeecf0d5a9ef7df5e01891338d365046ce649924fce",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_A_original_location_gap_decomposition.csv",
+      "bytes": 1648,
+      "sha256": "82199c1435ffba72bf1a5e448f22b42909c60175cab9625127be712658b04082",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_A_revised_gap_decomposition.csv",
+      "bytes": 540,
+      "sha256": "1cb316863482603156372d65c5e6a70be42a297270f42c190942f7eea974943d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_A_scope_and_concentration_comparison.csv",
+      "bytes": 3320,
+      "sha256": "f8218b0750d1ace6482550a5b9a3e49c90455065828020501339b5421b63a888",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_A_time_gap_decomposition.csv",
+      "bytes": 3494,
+      "sha256": "0751fa0e568eaa011a02391d32bd4d51d512120301cfff06e2f1e6f953e1eb91",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_A_vehicle_gap_decomposition.csv",
+      "bytes": 2514,
+      "sha256": "54da801e1d79670449ecb08ac969a97e86f0505da5a40196cec765f829cc858b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_B_observation_specific_traffic_accident_background.csv",
+      "bytes": 32701,
+      "sha256": "22083ae964b60835f3d218582a61f69d0fb404d749f8a0f67dfda337c9941d70",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_B_scope_area_and_concentration_comparison.csv",
+      "bytes": 32701,
+      "sha256": "22083ae964b60835f3d218582a61f69d0fb404d749f8a0f67dfda337c9941d70",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_B_vehicle_time_proximity_comparison.csv",
+      "bytes": 21908,
+      "sha256": "74f6bd6fc7de1d58da36bcf1a6484f90a29fa2b8849a190505b86c070f217dfa",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_B_whole_village_to_local_comparison.csv",
+      "bytes": 1105,
+      "sha256": "d8ee01f15d1853d663e47205e92ad0b2812d10af94671af1e8e93b3325fa7d1e",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_C1_accident_type_comparison.csv",
+      "bytes": 25729,
+      "sha256": "809f3d256ac6f8a280ab204e9123a0664ad8c8aecae0ade56429d949591ca68f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_C1_count_share_concentration_comparison.csv",
+      "bytes": 4568,
+      "sha256": "1b2c8fc1bc358f9be770302012e0c320baa61cb738245f634946422b505090e3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_C1_year_and_date_sensitivity.csv",
+      "bytes": 4568,
+      "sha256": "1b2c8fc1bc358f9be770302012e0c320baa61cb738245f634946422b505090e3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_D_main_strict_proximity_comparison.csv",
+      "bytes": 3337,
+      "sha256": "b1fe9a9265ac55eb925d838cc666140f76674747a6f2be90d13d0b74e730a680",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_D_observation_scope_difference.csv",
+      "bytes": 530,
+      "sha256": "974ab40700ea2eeeb1394b0ff9856a5a6608c3a7b1b4f5fff5cdb8b58bd75b61",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_D_observation_specific_analysis.csv",
+      "bytes": 117116,
+      "sha256": "3170b0f71a22b4530ad870ec74a7610f6e44aa27c29de51830205d4b4e0f4f3f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_environment_comparison.csv",
+      "bytes": 3856,
+      "sha256": "01c36e116ae08ce4cab4bc872c7d173536610076fad42d8ca9cf8a239df6d2ac",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_evidence_qualification_registry.csv",
+      "bytes": 1001,
+      "sha256": "68b0ef109cc4196c80ac553090257483822c12915fe1d298917e0a1acc385f4d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_geometric_length_comparison.csv",
+      "bytes": 1936,
+      "sha256": "22560398f6768cf9c17e3ad34ec0cc1ea4ca392569c01e40d4859f865604c313",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_source_dependency_registry.csv",
+      "bytes": 13147,
+      "sha256": "88fdc4dc01f6a2676fe3e3a8a42caf180df2f5bfcdda3832340d0bffedace16f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/case_village_model_background.csv",
+      "bytes": 2801,
+      "sha256": "304bf261e4e4e62f6bfe3dd84a7aa1033166de437284def136aca8a7a339126c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/categorical_variable_summary.csv",
+      "bytes": 23890,
+      "sha256": "da4acad1dfd265cd0d65de8a08022c89d8733122ff3b06b764f020a2c044321c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/code/analyze.py",
+      "bytes": 11170,
+      "sha256": "4e57b4ba27d1225e4176660b2067d4d5a4bcacbc104d817e23bc5f87c4fa6df9",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/code/common5R.py",
+      "bytes": 164,
+      "sha256": "15fbb81bc3bb74244ee1fb80473bfbb30548dbbb60c818fc1e492b338f525979",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/code/review.py",
+      "bytes": 16789,
+      "sha256": "9a3dba685c544b1e714b6bbd5c9b09a96c69f96cdb2cb40da486ad4befbe4623",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/cross_case_metric_sensitivity.csv",
+      "bytes": 8232,
+      "sha256": "67a629a2c56a245ed37797ea5e6a77e528858973c8767e1f8eafcd2474f4c98b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/cross_case_proximity_comparison.csv",
+      "bytes": 1453,
+      "sha256": "6761ccc367d70f8e282deb4a50b048e19342d376f4944641f487d31880a5d6c5",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/cross_case_radius_year_metric_sensitivity.csv",
+      "bytes": 8232,
+      "sha256": "67a629a2c56a245ed37797ea5e6a77e528858973c8767e1f8eafcd2474f4c98b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/figure_mapping_before_clarification.csv",
+      "bytes": 2401,
+      "sha256": "85e8766e5e1650b46ee3482c6822ba86b44406b740972613167845f0df00734c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/notebook_execution.json",
+      "bytes": 174,
+      "sha256": "674590aa4c2930cc10e2fd0f85b042050f36492efc9e9caed45ce274fbe4f751",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP10.json",
+      "bytes": 901,
+      "sha256": "ce99f5ca6e6cbd2c6d6a8de6ac10d7c4e6ce0f38cff314824a93cdeee142b21d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP11.json",
+      "bytes": 917,
+      "sha256": "8e3f36ef8df81cf6aaa95d659ff6287c31e5abe66787cbce9f652875582d2a2b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP12.json",
+      "bytes": 954,
+      "sha256": "d9e736853315639fcf1b23b0bfeb7c0086ada84060e678095bcb6ce5664139f6",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP13.json",
+      "bytes": 934,
+      "sha256": "a24d050cac9938022f384e019617374e4f17a9413c8c3a0028dd4401fd06ca22",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP14.json",
+      "bytes": 970,
+      "sha256": "1afff6342dd49d90b7d29817f573e43627db8a0f9b78047fb5b9090c777cf935",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP15.json",
+      "bytes": 964,
+      "sha256": "bcab6f7a247a528d1dadbdaa978b0612edd895b492966dcb594abb5991b79827",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP16.json",
+      "bytes": 1092,
+      "sha256": "04a27f0a828a39444cf99d50c7598ff980325799c17a94264e2f9776e12c052f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/evidence/RCP17.json",
+      "bytes": 749,
+      "sha256": "86ec5d143fd75308db110c4aa27a2bad90e395eee142a5c96cc0d66d8fa674ca",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figure_registry.csv",
+      "bytes": 5840,
+      "sha256": "db6bff195fddd473e41f31281ff4ca462e3501465780d1f2488f13b9c7ff1ff5",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/01_unique_and_proximity.png",
+      "bytes": 70316,
+      "sha256": "45623822be04ed905a7b0d89fd98e8e5760e0bb792f302db9c1d32904700876a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/02_ambiguity.png",
+      "bytes": 78604,
+      "sha256": "7778808895944288f2b6487a5f866712259a8b5000a13977c5a31d3828fe37aa",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/03_four_classes.png",
+      "bytes": 71696,
+      "sha256": "0b5b488e2a35ab97b9f444bc9cb7035226839dc388bc7705ed25b3430db19b81",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/04_A_gap.png",
+      "bytes": 42873,
+      "sha256": "519dc87bceeb39e688ce058b971da94ac049738d853d7667895ee36fa71810fd",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/05_A_time.png",
+      "bytes": 43123,
+      "sha256": "bb0d1187999ffc250d08f949d314e4536c060c21194e6e8cd5b00dc2a312a03d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/06_A_vehicle.png",
+      "bytes": 42785,
+      "sha256": "507c71ede32a818f0f3f9acc92421016b35fd3e0adc92b7483c30ab785ae88f2",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/07_A_position.png",
+      "bytes": 41869,
+      "sha256": "272b80c7edbfca896f2f1e4d001ffc1de7fa27cbb0e9b2bba51870ba4a1c66d5",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/08_B_traffic.png",
+      "bytes": 73772,
+      "sha256": "ffc7f5c9ac9387cf4c4e831aca2bb256c441c82e807562265f1804965d32c2e0",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/09_B_local_counts.png",
+      "bytes": 83558,
+      "sha256": "fe9093ea1f9b0c989f0fd9f51edc718cb82949a83266d7e3375f3bc5e10d6fc2",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/10_B_SCI.png",
+      "bytes": 98110,
+      "sha256": "0853c4b6c02ef570cc2d112b4c7a67c1758aed5290c18c934d1d4b3169564376",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/11_B_share.png",
+      "bytes": 99860,
+      "sha256": "a783fbd91c18fd6eae82c33c862a1738d5fc988e44fd42f215eefcd73822aeac",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/12_C1_metrics.png",
+      "bytes": 63469,
+      "sha256": "ab8f469141ca47fc12c48eb247268bbefb42ecfbc0a25662cb861ac94f33ba31",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/13_C1_years.png",
+      "bytes": 60006,
+      "sha256": "f73b584f57324986036bd7869c6080975020c3618778da54df69eb5b211b30b7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/14_C1_environment.png",
+      "bytes": 47952,
+      "sha256": "c5a7fee5a878a09431ab1d49bc9e2fa791b9b157518ddf5edcd0ccc40f670cf7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/15_D_scopes.png",
+      "bytes": 40520,
+      "sha256": "74ecb4b240fbb6584b6238c9acbe02107cbbdceb9fb688947499487a4ca626a4",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/16_D_observations.png",
+      "bytes": 43150,
+      "sha256": "c79ef577b23b7e9305a1f5529e40fd7adac53fe60bce08049c960151dc8d215f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/17_seven_area_share.png",
+      "bytes": 67518,
+      "sha256": "b9e2b1220e9c174528e210768affb7b27669a4f841cfec7dfcd5ac93b2eec956",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/figures/18_seven_SCI.png",
+      "bytes": 61320,
+      "sha256": "04f5683382cb8a4fdc5741b008775b642252649e65ecf7b06ecad9e04eb74f05",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/independent_verification.json",
+      "bytes": 525,
+      "sha256": "55f0e88fad1106dcb91bc7d2efc2fa3fb81913b2f1fd88bb6d01ce07e9864ffd",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/numeric_variable_summary.csv",
+      "bytes": 9791,
+      "sha256": "61f7d082091e0869a79e790aeb67cfce3b9b7bca145bfb57b2320f657d1f7634",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/output_manifest.json",
+      "bytes": 12858,
+      "sha256": "088003d0d6a5b2d2c0b3f07c595a767e87b3d9f4d469f4ac722a88f3d724a8a9",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/processing_attempt_log.json",
+      "bytes": 204,
+      "sha256": "1476121ca6a4d99bf4539985eb0c62c576c24b5614eb25bb77d9440c51927e0c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/README.md",
+      "bytes": 369,
+      "sha256": "f26647ccd7014bb36eabbd0d1037a385cf730bb1601f4f1b4f016c521432f6c7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/requested_figure_coverage.csv",
+      "bytes": 2542,
+      "sha256": "30b79118a60f3f0110188cbb8bf543aaf08a4575fdaef1a13394bea95c4dc447",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/revised_case_interpretation_cards/Case_A.md",
+      "bytes": 3358,
+      "sha256": "bdcc674dfd599d3af89782b58e2b36813260be84274be6ac6b5a01f85efd54ca",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/revised_case_interpretation_cards/Case_B.md",
+      "bytes": 48627,
+      "sha256": "4181f795ce84215c8d5a7fbb04af270d0896d1d50f5cff415922c71ea134a07b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/revised_case_interpretation_cards/Case_C1.md",
+      "bytes": 7892,
+      "sha256": "96764a72a735a61256f4e91be7596c6f0fee2a1dc40997ffea0e8a8d691c8673",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/revised_case_interpretation_cards/Case_D.md",
+      "bytes": 6334,
+      "sha256": "25260f16fe59db149750dd758fc55c6c4d3726bf8249cf76444e337aa9d04b26",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/revised_hypothesis_support_and_counterevidence.csv",
+      "bytes": 1001,
+      "sha256": "68b0ef109cc4196c80ac553090257483822c12915fe1d298917e0a1acc385f4d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/source_input_pins.json",
+      "bytes": 16497,
+      "sha256": "57d16f4fdc60a788f074f188ce50aee27835873292cd1ff94a8e0983d6396608",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5r/support_and_counterevidence_registry.csv",
+      "bytes": 1001,
+      "sha256": "68b0ef109cc4196c80ac553090257483822c12915fe1d298917e0a1acc385f4d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER6_Review.ipynb",
+      "bytes": 2514848,
+      "sha256": "7dd461dbcaa1b5412c53cb4e46f1a3cb8e522dc57ddc37b08c234c1e4fa9f9e8",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Completion_Report.md",
+      "bytes": 40225,
+      "sha256": "106a7802b38f966923e818d92f7a79abd80360b1fb0124d2bdf05be91a7f3808",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Finding_Index.md",
+      "bytes": 5454,
+      "sha256": "c673d32a243b53e5c0abaacd6553741a60b3cf4a8dba8db972e5d7d40942bd20",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Integrated_Research_Report.md",
+      "bytes": 29966,
+      "sha256": "4048b947ef0daf740ac4d9ffa871f588aadc8f4a167b7129c15948d6516aebc7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Presentation_Storyline.md",
+      "bytes": 4075,
+      "sha256": "6b4e9a7f318398eca9fa5662d9b5f8574946cac3d37efa5947f0f8c72b1d4622",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Synthesis_Protocol.json",
+      "bytes": 1060,
+      "sha256": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/categorical_variable_summary.csv",
+      "bytes": 25354,
+      "sha256": "127f40c6f2c26a749a3bf74c249d93fa037497df481e5e92bfe7acdef7daba1d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/common6.py",
+      "bytes": 652,
+      "sha256": "17cf410ec8a66ffbb3614bdf842221a73240edb3e91bb4d641d8dbd573c43aed",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/deliver_report.py",
+      "bytes": 24583,
+      "sha256": "dc0c87a7c72656d872c22572dfb6a17f5c7c6a8c1789288947052666b32fa204",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/final_verify_and_seal.py",
+      "bytes": 10846,
+      "sha256": "dabceeb4afb4f5b930d6206e0ae9b5454be6939671877c51577130c71f98ff9a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/present.py",
+      "bytes": 9572,
+      "sha256": "c2763c32fd3bc38811e358a48077de57c751eb75d3b2fe2db8828ed0661a5b8a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/publication_closeout.py",
+      "bytes": 27252,
+      "sha256": "cf9d6c5275fc73efdf3c4fd7c09395006013d68706cad342dfc7f71449974f35",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/seal_core.py",
+      "bytes": 918,
+      "sha256": "5c3bb1ce2bd8f5e67c1148f2d41db9d1ec4652f24f9d057697471a6e864e31e3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/spatial_completeness_addendum.py",
+      "bytes": 6388,
+      "sha256": "22ee2d88a4bd8ad910bf3889f519d45524e33da8f20978fb965cf2dec72a62f7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/synthesize.py",
+      "bytes": 27157,
+      "sha256": "6265e7eee1e50533ce1256504771515a0458bfeb1170a80f65dba58a85c484e3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/verify.py",
+      "bytes": 9195,
+      "sha256": "04780a076686f6fc6770cdcc598dd0080b02dbc36fdbc820a14efe45811ec101",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/cross_case_research_question_matrix.csv",
+      "bytes": 2891,
+      "sha256": "c9952c1b4fab12f36673a61d41f9ea2c7cfa9ca71964d973ed41a3fb638dfeb4",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP18.json",
+      "bytes": 1114,
+      "sha256": "7da8c91905ae36e45210a4fb2722c1bd22d4bebe4f59db3f2f103543b4339f2c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP19.json",
+      "bytes": 1074,
+      "sha256": "e9914cd5c8b86e76beedb049a85f119f988c316617329cf9442658ca8b09992e",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP20.json",
+      "bytes": 913,
+      "sha256": "e74e3709d6749703a4f4a0912f891fb5c52be094e4c9c0c0f29c3b4e01f39e6b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP21.json",
+      "bytes": 1101,
+      "sha256": "2f62b9e58e15a4da675f384af5513a2df97c690d0c2e602ca6966c90b0ec76d3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP22.json",
+      "bytes": 1115,
+      "sha256": "7ab8643b261a6ff1fccec0077cd8232bb62ff1edd1770478d9bc62e6c844bc9d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP23.json",
+      "bytes": 1572,
+      "sha256": "71b780a2367c93c86d4e005d41cafc8e82022595116249751eae04d5189a3e32",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP24.json",
+      "bytes": 914,
+      "sha256": "f6b0168cc3229d072ca4e487e96ac9e7ff08b3217c1f1370111bcdad15ad28c5",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP25.json",
+      "bytes": 2820,
+      "sha256": "3116dff62f4b865af1b2ebf17385fb65961c2aeab101816f37cee311e5179c92",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/earlier_attempts/integrated_before_spatial_completeness_addendum.md",
+      "bytes": 28998,
+      "sha256": "64dd33c92ab9f2c7bde50dbf0cdde5b4cc42e666d4f56f2737a60bfc5e051440",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/figure_input_pins.json",
+      "bytes": 3778,
+      "sha256": "04de909427dd8b9093701790ef08a960efaa7399f96e41b368280d0ffcfafdf5",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/final_closeout_verification.json",
+      "bytes": 2434,
+      "sha256": "d6fe9f90af848fc4f0ce4d82efc77a93d9cac596404827b0e48185cb19fd5a50",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/notebook_execution.json",
+      "bytes": 174,
+      "sha256": "d93923b511ee11f40d009f3265f0076802d4aae4ea9f73c41e1409f08a5ae76f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/accident_road_candidate_registry.complete.csv",
+      "bytes": 1380073,
+      "sha256": "d4e70b38f1f698d7dff389e3536faab9ccc6f290d5f43f4b291b639ca7770e61",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/exclusive_classification_independent_audit.csv",
+      "bytes": 422242,
+      "sha256": "120219758875b2f32a8c138c752e3c6910c91371d5a863dc0eaf478a6b21ee5a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/omitted_near_30m_candidates.csv",
+      "bytes": 589,
+      "sha256": "e03ebd84e1c60e5bf439d467511816037161ed292a4a9d35f53c1b0bbeec63a7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/verification.json",
+      "bytes": 794,
+      "sha256": "c98b572d1987104428e4302fa60c64e546b375e5cf979f55d72a50251a29537d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figure_registry.csv",
+      "bytes": 11514,
+      "sha256": "97a9cb08abaa57a0b4007c7ed4264dcceb76b8a6007a333618786b9856e16904",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/01_research_framework.png",
+      "bytes": 80330,
+      "sha256": "156bb7b1513ed66ede4e10ee7e7fbb6f0703934e389624bf4dd4199fcb1ac7ba",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/04_macro_saved_point_estimates.png",
+      "bytes": 58057,
+      "sha256": "5690b61ac1cef0a147765f7094b97db927fff957b6112b0a88bbaae6b29a746d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/05_macro_location_temporal.png",
+      "bytes": 63732,
+      "sha256": "ad9cac0652bfbaf8958bd4a75624849a43fafe765b294489f36000fba565f5ab",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/06_shilin_pair_A_aggregate.png",
+      "bytes": 71638,
+      "sha256": "9aafe1817bc6c7c990ba92517bc6d889865b47e9399972be1aacd89952a737b3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/07_shilin_pair_B_aggregate.png",
+      "bytes": 70463,
+      "sha256": "d4b74c5fcca7e515b0684fbf087c565eb9c5eac13991245e3cf4077447f4eb39",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/08_traffic_candidate_flow.png",
+      "bytes": 75470,
+      "sha256": "8f38342f089bd998fb997665dca8953d83dc4570036bd7d1d56504a8b1c43b56",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/11_case_selection_plain_language.png",
+      "bytes": 78900,
+      "sha256": "1a5bb716011e3a0d29ef8130107b88addb5210af45ef877dcaa30e3b58dca39f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/17_integrated_evidence_matrix.png",
+      "bytes": 86886,
+      "sha256": "6c8ff8bcd821dc855da298e729a5527e0385cb3bafa669966c3f73f6fc48a813",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/18_limitations_and_implications.png",
+      "bytes": 87551,
+      "sha256": "b3b0cf48fcdd9dc44f9aaf572e9559dbaf9702d0a02b68eeb28af0a433fd729a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/22_competing_geometry_example.png",
+      "bytes": 73067,
+      "sha256": "34d687ae623f01f652aa9a7c70c68c9924b4d7bfc3068464abbd90061080d7dd",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/FINAL_DELIVERY_STATUS.md",
+      "bytes": 1202,
+      "sha256": "50b2b89cc4bebf275f916366a16456226efcd0fa00e705c66562004c1833854d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_figure_registry.csv",
+      "bytes": 11514,
+      "sha256": "97a9cb08abaa57a0b4007c7ed4264dcceb76b8a6007a333618786b9856e16904",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_research_limitation_registry.csv",
+      "bytes": 6473,
+      "sha256": "0aea6937556520e2524edd03e863800eb7610a96acd92f666ab9a4e0e9079695",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_seven_case_summary.csv",
+      "bytes": 14087,
+      "sha256": "6df3d1598fd7ae110ef7f9ce458397e4f5d41782d104ddf6b8ee30c94e23b58d",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_table_registry.csv",
+      "bytes": 13017,
+      "sha256": "eb6b91dcf90c23735614a541395bac50f1bbabdfa979bd07ec46933cde89f5ac",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/git_manual_execution_guide.md",
+      "bytes": 1789,
+      "sha256": "1dae08443c28eea986889b23893462d1d4123b979fb71ccc201c25ed9a589935",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/independent_verification.json",
+      "bytes": 1204,
+      "sha256": "0ef8c2abb9d33dee25e127f9cc7899dee1f4c4a07a3cc688419168781feb8eab",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/integrated_research_evidence_registry.csv",
+      "bytes": 10608,
+      "sha256": "4a442bfc5095f5d7c5b499882885f524ce682902dc8e67524d2c429bdf51e266",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/macro_micro_evidence_comparison.csv",
+      "bytes": 1509,
+      "sha256": "ef36d5f7b5491ecaa9dc04db934ca7013c19696410e86e9a877c2086daafc696",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/macro_target_scale_clarification.csv",
+      "bytes": 537,
+      "sha256": "f321aaeb427e92d0c851193778d350072716900f0ec1cb133f02d19c9fad8eea",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/macro_village_background_456.csv",
+      "bytes": 629127,
+      "sha256": "ba0d0e2a8ee78b898f143a96b5154736652b34d3fca4602fcb409fb616d18378",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/numeric_variable_summary.csv",
+      "bytes": 10020,
+      "sha256": "f934e450e4f06c6e129784d2c0afd8a82df3f10d3047e0a4320037aa68ff8bed",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_burden_effects.csv",
+      "bytes": 10591,
+      "sha256": "e13a31b70bb5b4080398e9dd56120c2f45d444c1eaff062d7be1d776c25ffa25",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_case_selection_thresholds.csv",
+      "bytes": 428,
+      "sha256": "3238dc02148c9e3c79bbeb06603369966fc0ddd581c2d8ab26dcf268dbf82cdb",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_date_scenario_definitions.csv",
+      "bytes": 343,
+      "sha256": "865aa5c8140fb5b580bc21f6aaa42e66731e2cb44447eca19b9ba75384b43f98",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_fractional_model_reference.csv",
+      "bytes": 3768,
+      "sha256": "8be21d0fb35bc75ee76e56ce46cb7736cebef502d94bdfaf368377463178aa85",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_joint_time_location_effects.csv",
+      "bytes": 76188,
+      "sha256": "c0d1fb422d7576050ff7e8878d8f19a302178a32f6b917e36a327827be5ae0f6",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_location_count_composition_bridge.csv",
+      "bytes": 1067,
+      "sha256": "fdf141b17940c6524cccab0aeb919aea2d18d12778c15ce8273b70e5201ae60f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_location_effects.csv",
+      "bytes": 6877,
+      "sha256": "696a5863c98021f72c3df62ce44f90debe50d2704d582086c461646185331aff",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_accident_burdens.csv",
+      "bytes": 2670,
+      "sha256": "af48335fb809eab51463f856737210cf08722b0a91cce5c19ce2f0d1dbaad06b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_case_preservation_registry.csv",
+      "bytes": 975,
+      "sha256": "133138c73653cad1b7424986d7ae5103c5c75371972203b089a5e6211b49a66a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_environment_values.csv",
+      "bytes": 3066,
+      "sha256": "30861153ed3630b3eda9d2321b337628017f562d4cb588008fdcf7f4e5ace001",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_evidence_qualification.csv",
+      "bytes": 831,
+      "sha256": "ef6c583d03b1a766a4b999472943cb56b97c2b4a6a672fa17d3b9f0058fd7e3b",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_temporal_counts.csv",
+      "bytes": 1596,
+      "sha256": "924b26c81c4c7cc1f0c34a0ee9b0eebfc71961a5dce1167dbeb05b967162e9eb",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_temporal_effects.csv",
+      "bytes": 13326,
+      "sha256": "1454e3d5d0bf0905349acc7d4f98c590ca36ae5f297d376da595d54bc8f78ec3",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_temporal_inference_qualification.csv",
+      "bytes": 1539,
+      "sha256": "b17f238cae7ca9fef347af8119097708a117bc1579ff3f8547907e725be6cce8",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_temporal_primary_contrasts.csv",
+      "bytes": 812,
+      "sha256": "79ee3ad5d3b7bf04d120c1c43889c44cd86a00a30f330420ceffd89cfdb259c0",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_weekday_weekend_effects.csv",
+      "bytes": 3979,
+      "sha256": "f2eebf26475c98a95c2ac45219256b9e3be34b5e30a9543f2757b7862df12e9e",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/output_manifest.json",
+      "bytes": 16945,
+      "sha256": "453f2cb4ba8e1768505feb7ec60c818ad03695ee60bf7594e3e88f221df1075f",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/policy_implication_evidence_registry.csv",
+      "bytes": 911,
+      "sha256": "f55e324c643e2a14d8edf338404f284475b91da7efa26103e8b46abb7ffc7cdc",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/presentation_slide_registry.csv",
+      "bytes": 2397,
+      "sha256": "78f77641db353315d83f271bf5430b9fc04af80abed244ca18336226a8304610",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/processing_attempt_log.json",
+      "bytes": 391,
+      "sha256": "7102b2f6f7113bc483b1347d1edb5f998e657970e8eeb341cd72fadf9a4d49f7",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_archive_source_mapping.csv",
+      "bytes": 89535,
+      "sha256": "db79566b594e987fd8674c763bd5b5fe256da723595beea550fcdb1b703f0d52",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_git_archive_allowlist.csv",
+      "bytes": 152576,
+      "sha256": "4bc08ba4c9c94f09c9236c467dd49d1313b74c80dbf40b30f95dff0997a748cc",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_public_derivative_registry.csv",
+      "bytes": 1964,
+      "sha256": "3f2209d331b960b2daa9d196f2fd9f5216905ad4a984f5dd0b26e38cc5c60263",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_publication_review.csv",
+      "bytes": 180833,
+      "sha256": "747399595e8583fea7c094240f338a87e9577edd8249751ab39249b54f197d7a",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/publication_closeout_addendum.csv",
+      "bytes": 2518,
+      "sha256": "8b3ad2df75a107c15d9dcf723e8cb7208d223797d4985ce9f6676c1b265ea8ff",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/publication_hold_registry.csv",
+      "bytes": 27455,
+      "sha256": "e769cee941487fcd722bae2fe2bc5a54a1e3540f3240383c6be57908aee4b908",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/publication_proposal_snapshot.json",
+      "bytes": 2955,
+      "sha256": "cff017cfd644682191d4d0c21b5b28fc4ac6159cd22f857c3c74c27577558362",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/README.md",
+      "bytes": 568,
+      "sha256": "0b327727907ba217fae40e54dc23c98a1eba3bd7d35ded4348795c242dcb0243",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/reproduction_dependency_registry.csv",
+      "bytes": 67595,
+      "sha256": "54016e67e64cb5c0e3844eec76a3cdbf8a4176fcbdc478bf188afc00ba61a506",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/research_core_manifest.json",
+      "bytes": 14127,
+      "sha256": "886e4fd94b88bae489638f45734d8f2d322a5ebe503f2e5ea36480cdf6cf8c60",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/research_question_answer_registry.csv",
+      "bytes": 3499,
+      "sha256": "0de561d687216fecf2e79527244b8270f0cad24ae2964438315d9e81b0186524",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/research_support_and_counterevidence.csv",
+      "bytes": 3831,
+      "sha256": "705a1095aa41228be1950082a0b95b9b8e4e5407f89398f39e10b60650d88b87",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/review_final_seven_case_summary.csv",
+      "bytes": 2801,
+      "sha256": "304bf261e4e4e62f6bfe3dd84a7aa1033166de437284def136aca8a7a339126c",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/review_macro_village_background.csv",
+      "bytes": 124070,
+      "sha256": "45c212b5e9992655438cd7c558637b9fadc6729a7e16357a04976ecc2be6eff1",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/review_table_projection_registry.json",
+      "bytes": 1939,
+      "sha256": "8c999bca0f5749cbef95e394d3130bfa701523fe239b1fc4df571c41088951cd",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/source_input_pins.json",
+      "bytes": 12928,
+      "sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+      "columns": null,
+      "role": "read-only research source"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/traffic_data_research_history.csv",
+      "bytes": 2443,
+      "sha256": "e520436ea366bf008718a33ae7c5b81fd92bce3d2d12fe9e281fc525f8216550",
+      "columns": null,
+      "role": "read-only research source"
+    }
+  ]
+}

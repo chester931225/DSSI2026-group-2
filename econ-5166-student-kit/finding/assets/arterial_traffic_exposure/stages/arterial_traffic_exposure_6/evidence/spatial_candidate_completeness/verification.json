@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "created": "2026-12-06T14:53:55.725064+08:00",
+  "original_candidate_table_sha256": "e29961054fbab5c2d70e8885efc39c383124f590f3a6e4b9dc3b8967a37024b8",
+  "original_rows": 8336,
+  "supplemental_rows": 3,
+  "complete_rows": 8339,
+  "complete_candidate_sets": 927,
+  "independent_classifications": 2781,
+  "changed_exclusive_classes": 0,
+  "source4_5_seals_unchanged": true,
+  "reason": "Inscribed polygon buffer prefilter omitted three candidates near30m; exact all-line distance audit supplements them. All affected rows were and remain AMBIGUOUS. No threshold, result count, selected case or source changed.",
+  "canonical_full_candidate_reading": "Read complete.csv with this provenance, not the sealed initial candidate table alone",
+  "privacy": "HOLD_EVENT_LEVEL"
+}

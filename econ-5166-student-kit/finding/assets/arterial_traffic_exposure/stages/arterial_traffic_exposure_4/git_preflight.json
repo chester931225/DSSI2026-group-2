@@ -1,0 +1,43 @@
+{
+  "created": "2026-12-06T14:13:16.911352+08:00",
+  "supporting_commit": "0af02e5c164d46e58818705a32e98cdcd7134dda",
+  "current_HEAD": "0af02e5c164d46e58818705a32e98cdcd7134dda",
+  "commit_subject": "feat(ater): review temporal comparability and revise case selection design",
+  "added": 448,
+  "modified": 3,
+  "deleted": 0,
+  "commit_files_verified": 451,
+  "actual_blob_matches": 451,
+  "local_archive_hash_matches": 451,
+  "remote_main_observed": "0af02e5c164d46e58818705a32e98cdcd7134dda",
+  "remote_evidence": "Successful read-only git ls-remote --heads origin main in this turn; no fetch",
+  "remote_verification_scope": "Start-of-task observation, not perpetual current state",
+  "protected_identity_count": 2148,
+  "formal_file_count": 1084,
+  "formal_bytes": 246072546,
+  "navigation_transitions": [
+    {
+      "path": "econ-5166-student-kit/data/code/arterial_traffic_exposure/README.md",
+      "previous_expected_sha256": "bd4433f5707cf83e078e20f0e1b59d664d6a9e13db45822b59b74500184dddd3",
+      "authorized_current_sha256": "02d9822688adde2fcbce4aea90b26469cf211f5c101f2d3c826c7c4e782806dc",
+      "evidence": "ATER-3.4RA allowlist + verified student commit"
+    },
+    {
+      "path": "econ-5166-student-kit/data/processed/arterial_traffic_exposure/README.md",
+      "previous_expected_sha256": "d6d342123d1f6e0ab4e350eadd13601a0f4a3863a1be1ec6508f2a9ab0f52c35",
+      "authorized_current_sha256": "f39ffbe0bdea75a6b3d89bb05ee2719499aa66c92fadfde3592586d5f44116a9",
+      "evidence": "ATER-3.4RA allowlist + verified student commit"
+    },
+    {
+      "path": "econ-5166-student-kit/report/arterial-traffic-exposure-archival-index.md",
+      "previous_expected_sha256": "cc804d7e32d9d190ea0bc5d2e97ca3b4b2cef15b0dd2e7dfd41fbfb1b92a132c",
+      "authorized_current_sha256": "c82880d18f68e15c7dbff0ec0f00fef30eb0acbf6d843bb1a89519c50ed3c693",
+      "evidence": "ATER-3.4RA allowlist + verified student commit"
+    }
+  ],
+  "tracked_diff": [],
+  "staged_diff": [],
+  "conflicts": 0,
+  "Git_writes": false,
+  "original_analysis_executed": false
+}

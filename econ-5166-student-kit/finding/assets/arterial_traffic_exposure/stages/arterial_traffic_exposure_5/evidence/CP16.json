@@ -1,0 +1,38 @@
+{
+  "checkpoint": "CP16",
+  "created": "2026-12-06T14:34:10.518444+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "ATER_5_Completion_Report.md",
+      "sha256": "70d03e1d71a3fd22e631d5aee0f121a95e41ccecd91242ebe3bdfe45eebfedc1",
+      "bytes": 19837
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "8aebab59fc73b1f5b205259f7e8ac0b6e54ae32e52f956c843b07b840bbf093c",
+      "bytes": 5137
+    },
+    {
+      "path": "ATER5_Review.ipynb",
+      "sha256": "3f40e5aeaffb767fb57ecbfebc1c69f72b78fa7dea97b5a144ff7e5eaa497f40",
+      "bytes": 16270
+    },
+    {
+      "path": "case_evidence_qualification_registry.csv",
+      "sha256": "bac997120c15b11ffa1d8b51463ccdaa7f5453e338fca9a232f9ce5ef6b2c722",
+      "bytes": 3797
+    }
+  ],
+  "next_step": "Clean Review, independent verification, local seal before ATER-6",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

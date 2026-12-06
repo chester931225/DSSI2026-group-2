@@ -1,0 +1,28 @@
+{
+  "checkpoint": "CP12",
+  "created": "2026-12-06T14:31:07.758572+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "case_B_traffic_activity_comparison.csv",
+      "sha256": "5433684eda1a3b266ec60ac9d0106deffb4da0ba0ffc3e9ee25678a1ddd46157",
+      "bytes": 1241
+    },
+    {
+      "path": "case_B_compatible_accident_background.csv",
+      "sha256": "aeb7fb9480a8bd793506c53f20eb399e1170f320249feef48efbab04c536d96f",
+      "bytes": 2256
+    }
+  ],
+  "next_step": "C1 shared sources and 2024 same-day-only sensitivity",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

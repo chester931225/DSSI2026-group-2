@@ -1,0 +1,40 @@
+{
+  "checkpoint": "CP03",
+  "created": "2026-12-06T14:21:33.479473+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4_Spatial_Matching_Protocol.json": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+    "ATER_4_Vehicle_Semantics_Protocol.json": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+    "spatial_matching_protocol.json": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128"
+  },
+  "source_pins_sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+  "outputs": [
+    {
+      "path": "micro_accident_event_registry.csv",
+      "sha256": "24de8eec2ec7de12e723221d06fb1e89abec08710abaad41e15580ce98349472",
+      "bytes": 472649
+    },
+    {
+      "path": "village_accident_reconciliation.csv",
+      "sha256": "b2b4207db13dddb9d66d7fa741a7b8e69e614354cb8f8940e638ee7d58497912",
+      "bytes": 858
+    },
+    {
+      "path": "accident_event_key_audit.csv",
+      "sha256": "319272dae47ed34190425f096a20583b7edf6510e19db1f49adf44ec0ac41d62",
+      "bytes": 285
+    },
+    {
+      "path": "accident_person_event_linkage_audit.csv",
+      "sha256": "e7a82b490fb3b606336de67c0656a67ce516699305b2c71c56a41ea2502e0b76",
+      "bytes": 878
+    }
+  ],
+  "next_step": "Build accepted role-specific saved road/intersection candidate units",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

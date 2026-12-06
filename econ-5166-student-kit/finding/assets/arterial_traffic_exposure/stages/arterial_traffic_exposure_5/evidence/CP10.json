@@ -1,0 +1,28 @@
+{
+  "checkpoint": "CP10",
+  "created": "2026-12-06T14:31:07.461110+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5_Analysis_Protocol.json": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3"
+  },
+  "source_pins_sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+  "outputs": [
+    {
+      "path": "ATER_5_Analysis_Protocol.json",
+      "sha256": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3",
+      "bytes": 1275
+    },
+    {
+      "path": "source_input_pins.json",
+      "sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+      "bytes": 4175
+    }
+  ],
+  "next_step": "Fixed Case A signed decomposition",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

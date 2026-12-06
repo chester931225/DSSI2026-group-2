@@ -1,0 +1,24 @@
+{
+  "checkpoint": "RCP21",
+  "created": "2026-12-06T17:10:02.547592+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_6R_Synthesis_Protocol.json": "80fb067fa45a8f280b9a963144005661e2a395c9a0f870deb1380f4de90cb641"
+  },
+  "source_pins_sha256": "514022fbce585331cc57a096f1052b36078e23e8651ce655d095b46e24713db5",
+  "outputs": [
+    {
+      "path": "ATER_6R_Final_Integrated_Research_Report.md",
+      "sha256": "0e26d865f0d14e3463904deac74321fce416d8b70afbeb55055ee2cc35f85ee1",
+      "bytes": 97507
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Final Finding index / presentation storyline",
+  "progress": 87,
+  "P21": "STOP"
+}

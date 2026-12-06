@@ -1,0 +1,4 @@
+﻿source,CRS,datum_certified,precision_m,qualification,basis
+Accidents 2024 and 2025,EPSG:4326 working assumption; source datum uncertified,False,,CONDITIONAL_EXPLORATORY,Original Unit2.2 + bounded official lookup + new explicit student fallback
+Fixed original 456 village boundaries,EPSG:3826,True,,PRJ_SUPPORTED_FIXED_GEOMETRY,Original PRJ and schema; no repair
+Original OSM roads / selected source edges,EPSG:4326 to saved EPSG:3826,True,,SOURCE_COORDINATE_SYSTEM_NOT_SURVEY_CUTLINE_CERTIFICATION,OSM source / saved original Node-Way geometry

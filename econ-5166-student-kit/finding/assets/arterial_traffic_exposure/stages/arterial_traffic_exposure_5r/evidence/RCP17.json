@@ -1,0 +1,24 @@
+{
+  "checkpoint": "RCP17",
+  "created": "2026-12-06T17:03:58.054262+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_5R_Analysis_Protocol.json": "3453a8ec91beb9b32175fdb5d5ba14fa8dde21f0adcc6123571c60854932af03"
+  },
+  "source_pins_sha256": "57d16f4fdc60a788f074f188ce50aee27835873292cd1ff94a8e0983d6396608",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "55f0e88fad1106dcb91bc7d2efc2fa3fb81913b2f1fd88bb6d01ce07e9864ffd",
+      "bytes": 525
+    }
+  ],
+  "limits": [
+    "Post-result exploratory revision",
+    "CRS/precision uncertified; PRIMARY_DISTANCE_UNRESOLVED",
+    "Proximity is not road attribution; SCI not exposure rate"
+  ],
+  "next_step": "Seal5R then6R",
+  "progress": 87,
+  "P21": "STOP"
+}

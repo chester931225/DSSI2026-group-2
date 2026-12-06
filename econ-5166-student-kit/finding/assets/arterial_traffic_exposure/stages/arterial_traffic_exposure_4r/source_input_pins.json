@@ -1,0 +1,1821 @@
+{
+  "files": [
+    {
+      "path": "data/processed/taipei_crash_spatial_assignment_2024_2025_schema.json",
+      "bytes": 37204,
+      "sha256": "d43e0e3bcc1af2b7683d9466ccb4c441c39a6d9ce56f957b0ed5a89c1b487ad3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/processed/taipei_crashes_2024_2025_standardized.csv",
+      "bytes": 50400834,
+      "sha256": "b2ac0704068319b74f9aef2a28ad810d0cef473894a2a5cd23976f3fa7d2c252",
+      "columns": [
+        "record_id",
+        "source_year",
+        "accident_location_text"
+      ],
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/processed/taipei_crashes_2024_2025_standardized_schema.json",
+      "bytes": 230186,
+      "sha256": "c3f064b3572d940489bdc86bb5c49dfaea8a228a3e7addbc8f9544bad324b650",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/raw/G97_A_CAVLGE_P.cpg",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/raw/G97_A_CAVLGE_P.dbf",
+      "bytes": 272706,
+      "sha256": "2f43f92e84279a45b2512cf453e9b72f706d1ad1402665c946b1a354f75d8577",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/raw/G97_A_CAVLGE_P.prj",
+      "bytes": 399,
+      "sha256": "8dac7d82ea889063f9eaa7df408fcaeb7307d32831ea973b6534d0139a4523c5",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/raw/G97_A_CAVLGE_P.shp",
+      "bytes": 765784,
+      "sha256": "f7fb4813a2283198ca564f5686823c454c5fd832d2f6981a2ee88a94719be3cc",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/raw/G97_A_CAVLGE_P.shx",
+      "bytes": 3748,
+      "sha256": "ab7bc5e63229f676d3580b68e98db59b91a2d327c74ca23b0000ca1c568d414e",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_3_3r/official_calendar_daytype_731.csv",
+      "bytes": 105021,
+      "sha256": "1bc7057652dc621bd49a12cce4534bb1e7882f2bf6180b6a9fb645672eb931da",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accepted_role_traffic_scope_registry.csv",
+      "bytes": 211655,
+      "sha256": "f78fd7d19b06572e5c56fa3feba62ee94bb623d5d17dfe2bb7f6a876c5c6eb1c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_boundary_registry.csv",
+      "bytes": 410742,
+      "sha256": "a679bf8ac1b55c074812d32a11a39afe53fba01d8e3e528a006c38af17974af3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_coordinate_quality_registry.csv",
+      "bytes": 169846,
+      "sha256": "b00b5589fe9e3972929ba46c16729f9d4a3b3aa1811a5344f235a9a69dcd8d13",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_direction_qualification_registry.csv",
+      "bytes": 175333,
+      "sha256": "e2c6da0823f173b43143ec0d002b5bed5d50d95c46f9025836d42c41ca1b0bac",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_event_key_audit.csv",
+      "bytes": 285,
+      "sha256": "319272dae47ed34190425f096a20583b7edf6510e19db1f49adf44ec0ac41d62",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_event_vehicle_registry.csv",
+      "bytes": 219701,
+      "sha256": "4f9e7a527dbd18260e01012c284df47d83774acd377c4dd5d408cab21e703f65",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_exact_time_window_registry.csv",
+      "bytes": 120180,
+      "sha256": "d2da9e6ea1b5eecd28c05e4d575bcb804ff441740ec90221499758d99eb97d57",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_intersection_candidate_registry.csv",
+      "bytes": 47559,
+      "sha256": "7f454168b3e6fb2b82e5c93317a1aa924d0312c5198503770c0d9d7012ba0706",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_person_event_linkage_audit.csv",
+      "bytes": 878,
+      "sha256": "e7a82b490fb3b606336de67c0656a67ce516699305b2c71c56a41ea2502e0b76",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_road_candidate_registry.csv",
+      "bytes": 1379589,
+      "sha256": "e29961054fbab5c2d70e8885efc39c383124f590f3a6e4b9dc3b8967a37024b8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_spatial_ambiguity_registry.csv",
+      "bytes": 1202259,
+      "sha256": "979743ecb44dce7b00a8f9a58d05ab61b9501c0ffde2cd42ace17f561025a78b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/accident_spatial_match_registry.csv",
+      "bytes": 1275935,
+      "sha256": "52acabcecf41cc3d9bd4717688886dde8b5eae025923f14cd0b20a29ab032d87",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/ATER4_Review.ipynb",
+      "bytes": 1079358,
+      "sha256": "f26a1cb678e5c3def1537443cd40c4e21a1b80401467568c9c467e91803af6f7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/ATER_4_Completion_Report.md",
+      "bytes": 8241,
+      "sha256": "20adfcded2080f93f7f5b3c5482335d3a14f5aedde83eb9a404dcf0248f7c5ad",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/ATER_4_Spatial_Matching_Protocol.json",
+      "bytes": 2703,
+      "sha256": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/ATER_4_Vehicle_Semantics_Protocol.json",
+      "bytes": 1799,
+      "sha256": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/case_accident_background_registry.csv",
+      "bytes": 13224,
+      "sha256": "a1f4ee9466343735bc334b9e6ba801a4c6a7e50bbcdfda5badef7e25b6bc3238",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/categorical_variable_summary.csv",
+      "bytes": 6696,
+      "sha256": "aeb0e33f01b6218cda1730cd2250d2b1d5e5c56adcf69bd70cc6c357b1f8a8c5",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/closeout.py",
+      "bytes": 342,
+      "sha256": "b2f6a99a6a927039e2b5703b64b52641622344aa724f58a86593df9f421b5b91",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/common.py",
+      "bytes": 8594,
+      "sha256": "8dd388950b4519ed465669765ab4f0570dd250c268620da3c50bc8575105838f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/construct.py",
+      "bytes": 9242,
+      "sha256": "8db68f27f6b5dd3c851540e76d46aa19bc5f4d9b979acdb1159bdbdc293f61a9",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/execute_review.py",
+      "bytes": 239,
+      "sha256": "1b161ae83fe0c8f5b47071088b230a481ca437d702952d9730ef09ae2c8854ae",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/fetch_official_metadata.py",
+      "bytes": 1765,
+      "sha256": "29086d7b445aaf01b805e2247c32d6b159e009fba8c333df6edb59e7884232bc",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/freeze.py",
+      "bytes": 12581,
+      "sha256": "d9507ca6d33814447de9ae78e146c5b78364c04b9c8d7247e4562ce5e3fb2bea",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/matching.py",
+      "bytes": 13645,
+      "sha256": "d2792d5599838366cb4f09c2dca7667f1079bdd5392edbb4de72e0a41e85d526",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/preflight.py",
+      "bytes": 7785,
+      "sha256": "d509dfda7ddbbc500e78d519509527580417fb1033bd62df2770c17893b5e1e9",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/present.py",
+      "bytes": 12092,
+      "sha256": "c4cfa7dfa1dbc397938ec5f331dcb48d78d335b3d551511c0ba77041ecb92e4b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/code/verify.py",
+      "bytes": 7501,
+      "sha256": "6127d4618d83aa555eb0cc5f1a0c8cca3b3d5a3485a854cd61794bcf6015bd61",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/background_geometry_source.json",
+      "bytes": 396,
+      "sha256": "4d839211f1f26d5a3613d2a2e2636b66b498a52f81dc660c64e6e0f99a3242fa",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/background_road_geometry.csv",
+      "bytes": 2376161,
+      "sha256": "81ebf3e011f52baf908ebf81af3f2f2cb743a4cfbb089c522489e42fc5e76b43",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP00.json",
+      "bytes": 517,
+      "sha256": "8e075b1a870a853d401ce2a7ace3d2a3647749861c0169966f8576b30fd8dca0",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP01.json",
+      "bytes": 796,
+      "sha256": "4fe8ffb8f77c4f88178db29ca1868005c5f2a035f7b3789aa56af8708be3270b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP02.json",
+      "bytes": 1188,
+      "sha256": "d5646139400629ea5c6195e20aae3ffd7f2fd5d2a4ed29d9e62465525e747678",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP03.json",
+      "bytes": 1488,
+      "sha256": "c2cce266eb5b53f380056592dd293a0596d440e48c86f5f4ca8156c57e670858",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP04.json",
+      "bytes": 1314,
+      "sha256": "c2aef7ec1debcbb9ce5d146be8aecb2dd796d6223a5d5b8620a0c660d823ff77",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP05.json",
+      "bytes": 1336,
+      "sha256": "efbf6bf1fb1436dcb1c6ff33d539693f7e5db9bc8a40d64691dbfbeace3e5e01",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP06.json",
+      "bytes": 1326,
+      "sha256": "54bbdf1a8b9e445a4d8c0c1d54b96f4541a12e53e4945defed26b40d98c1034f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP07.json",
+      "bytes": 1324,
+      "sha256": "490c2074f6ca11c960576bc0ef2e15648a1dfad1e22c8b6e5f012963bc60facc",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP08.json",
+      "bytes": 1288,
+      "sha256": "864ed01adaadca88c5f7e25fdceeb0fc3ee576ac71d57c219e639fafea99aa7e",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/CP09.json",
+      "bytes": 1272,
+      "sha256": "3e31c06fdb18eb8378545d10d3392774ef1f83574d0a5fc229cee50834d1597c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/notebook_execution.json",
+      "bytes": 174,
+      "sha256": "380c1e81667ec1d45e4a7ce9ad5a98fb0bf4bb57201756ecef207413b425eae7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/official_crs_datum_review.json",
+      "bytes": 1304,
+      "sha256": "6c255ad819b7d687dba7f01ed7ebfa905a1fcf86afb93eb7495151c5d78ce4f8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/official_crs_lookup/capture_manifest.json",
+      "bytes": 1730,
+      "sha256": "49e368278c5ae26811645f521b7908b22abe0a75e46dd696468910382ef81fa3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/official_crs_lookup/national_catalogue.html",
+      "bytes": 580870,
+      "sha256": "436f59248f9e936b1e1214f942aafba006f7cd206fc01d7e474ca90062bd9276",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/official_crs_lookup/official_report_form_after_1120701.pdf",
+      "bytes": 487979,
+      "sha256": "f40ded1ded1c816a38f421bc972cdc1320bbd280e647792207ec037d05fd3670",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/official_crs_lookup/taipei_dataset.html",
+      "bytes": 114339,
+      "sha256": "d4a7f62864d85b282fc60ea2a4b391eace084613f478973af89c025f86c36576",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/protected_source_identity_review.csv",
+      "bytes": 535083,
+      "sha256": "70dfb6bfea1fc6ed87f8c27b875f0cd4217098055329efa00fdae003a6de98f8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/evidence/supporting_commit_identity_review.csv",
+      "bytes": 127985,
+      "sha256": "ec21eedc5541b0eb25b0fa8c1e6c8167389023028cbcb38101880419453b43e3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figure_registry.csv",
+      "bytes": 3478,
+      "sha256": "461f34ea35a835de09f4429fc970d4d6dc3e6926514b4c0ee369d6aca0ab20eb",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/01_selected_roads_surveys.png",
+      "bytes": 125352,
+      "sha256": "4057ae0166d15aeadb74f7eba0a4a91972063a8544745c4b260f8228d54254f4",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/02_original_edges_boundaries.png",
+      "bytes": 105871,
+      "sha256": "040d7b44db25b0df228cfa20f24dfa4daf7c33c71810f3c80c802851c89f1ce7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/03_ambiguity_geometry_example.png",
+      "bytes": 66202,
+      "sha256": "4329bb0ddc328e4c681b190d2d9b819004860202e6e8e4a34f7a81c76929ad11",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/04_frozen_matching_flow.png",
+      "bytes": 47765,
+      "sha256": "584ffdc81c669f37c8b505270dfe8aeb710fa372fc7c4695f6ae251f4bec8384",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/05_distance_sensitivity.png",
+      "bytes": 59104,
+      "sha256": "433065311db4a1d54700569d7ecd9f04240f65e2b708bea1ee23783c30a24aff",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/06_exclusive_spatial_classes.png",
+      "bytes": 89096,
+      "sha256": "35e4b1635d264b546b0502afcf7b18d13ca7d7e2de3e10e7efb0e698d4620e06",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/07_event_reconciliation_flow.png",
+      "bytes": 45549,
+      "sha256": "beb6d1914fc662609552a1ba9de9ba1d1e99e41c4b30bf115f14c07599837091",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/08_event_party_structure.png",
+      "bytes": 46544,
+      "sha256": "8cd8f02c40cb1f4782abf5668ae60744410d822b9b59e605d06b6d4af048e1c8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/09_vehicle_qualification.png",
+      "bytes": 67498,
+      "sha256": "dff7d9da43a8f9eb619198dbcaf6dca29daa53be8adf01538d10a196b140c132",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/figures/10_time_direction_qualification.png",
+      "bytes": 55522,
+      "sha256": "a685bacf35397416d11b16cee0f92b83a0572c73bb50998c1be24b056441d32b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/git_preflight.json",
+      "bytes": 2059,
+      "sha256": "f4c2b056256f00673f13a6f57f6a2864245fd93d27da90b22c6b64da3d5a7475",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/independent_verification.json",
+      "bytes": 868,
+      "sha256": "5d8e695658f3adf598293d4f08662a8591a0a2733e1d0d1ece7608c517dc2ef9",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/micro_accident_event_registry.csv",
+      "bytes": 472649,
+      "sha256": "24de8eec2ec7de12e723221d06fb1e89abec08710abaad41e15580ce98349472",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/micro_analysis_readiness_registry.csv",
+      "bytes": 671,
+      "sha256": "edefdbab3564a1cf44e0d4d616dd0b6f50cec4fb4c5c23bc54020e86165cfce3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/numeric_variable_summary.csv",
+      "bytes": 3658,
+      "sha256": "b5ad46de7bc08a0787b0fb01c54db17ec52beb6baf40f14b3f0a7e5ba00c5b77",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/output_manifest.json",
+      "bytes": 15033,
+      "sha256": "44ece03914902b7b7428ecd16d1b93efa54b0f7372988ba91d5ce8fc52b60bc0",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/processing_attempt_log.json",
+      "bytes": 1281,
+      "sha256": "2c1bae9c1e22e5529daecdec5e03e195c5928c5f8a1b3594da4fe852753c6925",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/protection_baseline.json",
+      "bytes": 408221,
+      "sha256": "a1714478a392525a5f16c74753459fae441cdffd68b3f0113fbb11b76cd85c3d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/README.md",
+      "bytes": 574,
+      "sha256": "9bf53682155231a823675c621ed2c988c0c8b4f070c58b44bb63d1cc7eb10a15",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/selected_case_analysis_unit_registry.csv",
+      "bytes": 1936,
+      "sha256": "22560398f6768cf9c17e3ad34ec0cc1ea4ca392569c01e40d4859f865604c313",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/selected_original_edge_registry.csv",
+      "bytes": 43330,
+      "sha256": "6ee05145f403d76c177cb30e98fadacc2bb1d9ac01592832b7ded5146a0bf2ed",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/selected_survey_intersection_registry.csv",
+      "bytes": 9624,
+      "sha256": "23857a3a81b7c4df76d04a9ca7a55ec95030e77107f70b15c8ae977a7d3b5d2b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/source_input_pins.json",
+      "bytes": 36813,
+      "sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/spatial_match_distance_sensitivity.csv",
+      "bytes": 14138,
+      "sha256": "9a4e5dfe96794a3228e4c7c6d973bb3f4ffbc1145367964ad18d889bba3cd6fa",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/spatial_matching_protocol.json",
+      "bytes": 148,
+      "sha256": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/spatial_metadata_and_precision_registry.csv",
+      "bytes": 547,
+      "sha256": "07a59fe915c0a349adbff9ee4c5ffab4bd199edb4d926264a67c48d6a432b5c9",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/spatial_sensitivity_city_case_totals.csv",
+      "bytes": 230,
+      "sha256": "81a29f82af24a9527559f37786a07c89dfebe99b3fac80ed586add57c035a0bb",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/student_authorization_ATER456.txt",
+      "bytes": 62387,
+      "sha256": "6bb47b4c6541a1fa8f3c0a3313bf25442df0855d06a9b78d7c7f983c71cd6e3d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/student_crs_addendum.md",
+      "bytes": 934,
+      "sha256": "0632b367eac78c75c22dbd3ab199ebd717afdd80293ea22a678bef412d0f454d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/time_qualification_summary.csv",
+      "bytes": 7117,
+      "sha256": "dd73a4c4eba42816159543bf704a37e7df0309ea61631fcd1d643d07b9af249c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/traffic_accident_comparability_registry.csv",
+      "bytes": 675096,
+      "sha256": "2c13c956759e6fb60eb90fb392f06a81d443e89ea9cf7b69289974aae0c6f2b3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/traffic_accident_vehicle_compatibility.csv",
+      "bytes": 446,
+      "sha256": "7bf51f8415e1ab2dc71c6cad82c84be37c7d33d71ebb215075ec85247382c94d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/vehicle_qualification_summary.csv",
+      "bytes": 3603,
+      "sha256": "76918bad268ae484c9ef7ab5ff9bee105925461c53fed5266ea62f55d9c03480",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/vehicle_semantics_crosswalk_2024.csv",
+      "bytes": 7141,
+      "sha256": "cd8ead8dd25cd4d3ade26077cfb7b2ba852254b1aead3b39dc644aa603dd2310",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/vehicle_semantics_crosswalk_2025.csv",
+      "bytes": 7141,
+      "sha256": "22fc8ef3bcd6699a357c01956e49eb63fe28cb695279cd6751358dc057d973f4",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_4/village_accident_reconciliation.csv",
+      "bytes": 858,
+      "sha256": "b2b4207db13dddb9d66d7fa741a7b8e69e614354cb8f8940e638ee7d58497912",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/ATER5_Review.ipynb",
+      "bytes": 1489059,
+      "sha256": "77935d7c66c2ffe4bd58c3bf1ab82671d60c591b4b40050f6c25127ec0ee4c50",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/ATER_5_Analysis_Protocol.json",
+      "bytes": 1275,
+      "sha256": "47ba7d189001ee56e1041a19a67b02448005a97a6747777f6bf09ee9fdf354f3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/ATER_5_Completion_Report.md",
+      "bytes": 19837,
+      "sha256": "70d03e1d71a3fd22e631d5aee0f121a95e41ccecd91242ebe3bdfe45eebfedc1",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_A_accident_gap_decomposition.csv",
+      "bytes": 1556,
+      "sha256": "fd7196863c8151be6b1ef0d5a95aa17abb709a11a7484d4579f25f0da7d26833",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_A_model_gap_analysis.csv",
+      "bytes": 5274,
+      "sha256": "6eea639201c317d2fac0bb0231bdcb8ce5b67de55c8ec4130d365be0213947d6",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_B_compatible_accident_background.csv",
+      "bytes": 2256,
+      "sha256": "aeb7fb9480a8bd793506c53f20eb399e1170f320249feef48efbab04c536d96f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_B_traffic_activity_comparison.csv",
+      "bytes": 1241,
+      "sha256": "5433684eda1a3b266ec60ac9d0106deffb4da0ba0ffc3e9ee25678a1ddd46157",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_B_village_vehicle_clock_background.csv",
+      "bytes": 806,
+      "sha256": "99b92425e7ddc9675036dcca9cd24b028c586798dc548fc6ed1b0d44762d1613",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_C1_same_day_sensitivity.csv",
+      "bytes": 8826,
+      "sha256": "19459e329a1ec99da992ec1b6fa3d540eded6582c6b1e6cccc3df624851f251c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_C1_shared_activity_analysis.csv",
+      "bytes": 59365,
+      "sha256": "0004f0f4b1ae462dd69e7775dac533e75ea72fe759934d58df8a20b925e10491",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_D_actual_traffic_scopes.csv",
+      "bytes": 74093,
+      "sha256": "4843e6eeed92801165d58dfceb26a56816e9b3f3d4c2498aa64b57955274f85f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_D_reference_analysis.csv",
+      "bytes": 4145,
+      "sha256": "302fc234267dcc6718a4dbaa655db596d13f1f50c2df67599f21338557ee86b3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_D_strict_main_scope_comparison.csv",
+      "bytes": 3733,
+      "sha256": "a62f7eb567020fb929281608d9c119af56d365a7c1b0b5d452465fdc8a0e4a8c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_direction_qualification_analysis.csv",
+      "bytes": 15368,
+      "sha256": "a7b815ff8d383e4fdcb5fc644297481cba3f4a8710ff94d4c3a0660d89a61a14",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_environment_actual_differences.csv",
+      "bytes": 3856,
+      "sha256": "01c36e116ae08ce4cab4bc872c7d173536610076fad42d8ca9cf8a239df6d2ac",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_evidence_qualification_registry.csv",
+      "bytes": 3797,
+      "sha256": "bac997120c15b11ffa1d8b51463ccdaa7f5453e338fca9a232f9ce5ef6b2c722",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_geometric_length_comparison.csv",
+      "bytes": 1936,
+      "sha256": "22560398f6768cf9c17e3ad34ec0cc1ea4ca392569c01e40d4859f865604c313",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_interpretation_cards/Case_A.md",
+      "bytes": 701,
+      "sha256": "d05dd5955885d6916b4c9eafee1cb12eaea2d247a979763867d4c353d13e2a39",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_interpretation_cards/Case_B.md",
+      "bytes": 887,
+      "sha256": "f131756e3044bcbeb5026bc6c01a6bc96df1fec9f01bc3bfab66f5922e00ca2d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_interpretation_cards/Case_C1.md",
+      "bytes": 853,
+      "sha256": "46e2fd1550dc339551af9819d6adee60efb0bdb11e9ab662a5ab6339f420424a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_interpretation_cards/Case_D.md",
+      "bytes": 734,
+      "sha256": "fc6e755eddb173ea60e20d292e30f5551ed3b60412710e44a4b5fc1f1787ccb0",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_source_dependency_matrix.csv",
+      "bytes": 13147,
+      "sha256": "88fdc4dc01f6a2676fe3e3a8a42caf180df2f5bfcdda3832340d0bffedace16f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_spatial_sensitivity_analysis.csv",
+      "bytes": 14138,
+      "sha256": "9a4e5dfe96794a3228e4c7c6d973bb3f4ffbc1145367964ad18d889bba3cd6fa",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_time_window_analysis.csv",
+      "bytes": 189132,
+      "sha256": "4a771e7a7201e7d7cdaaaba71a0dd2b0a42df794c40df9ff86e7cc08e175497d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/case_vehicle_accident_analysis.csv",
+      "bytes": 110056,
+      "sha256": "18cb9842e1f789f2f7ea8fb7d80b533de420810c78f37fece7ef03dd5b975c44",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/categorical_variable_summary.csv",
+      "bytes": 22058,
+      "sha256": "9f0a3e2593e07b0ba1b4a91fd10bc3a3705ac18533a77876dcdb2fca0578e190",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/code/analyze.py",
+      "bytes": 13767,
+      "sha256": "91607b9916bdaded86c910bc23e41c7560fd09f9b98c5db888ee1b2a1c15e357",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/code/closeout.py",
+      "bytes": 271,
+      "sha256": "b58dfc9f8c5bf4fd32f6b3f0d0c034c8f2d1ee301a80d066b7c33f612c6a0192",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/code/common5.py",
+      "bytes": 283,
+      "sha256": "2409f5a4e4da11c444d96c324debd19fbb78b9b0170961b011b72d8db9d16ed6",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/code/execute_refined.py",
+      "bytes": 1006,
+      "sha256": "7599072ec5486e29b1f7de1fbe75ac19bb3d69270b55b5b9c9b699a06ccf5e3b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/code/present.py",
+      "bytes": 20857,
+      "sha256": "acf2394d518217a908713bd5c84b6ac4b63b153f44625d30ebf796df8ffb3e24",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/code/refine_presentation.py",
+      "bytes": 3110,
+      "sha256": "c235b1bccb4112fdc54edd5e66b443e0682f0f97b8a1718ef085f1c56ce4503c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/code/verify.py",
+      "bytes": 6292,
+      "sha256": "4300d1f1d0c73090711dd5898b2f2869cd17a00cccfd8fc8b0129d009679ebef",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP10.json",
+      "bytes": 872,
+      "sha256": "2994e998916d084313f4cdb2ca801262190a0bd72471c656a866b8ca763ff81b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP11.json",
+      "bytes": 906,
+      "sha256": "54fa171a6eef9856596a65bb3a61118badee9c404363e45b67ce2281784dc2bf",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP12.json",
+      "bytes": 919,
+      "sha256": "da4ea9735fce8967d4f0cb03bbd82b374ee172ea14b92c2935e4f15ccd142e09",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP13.json",
+      "bytes": 1085,
+      "sha256": "8a406ab481bbc2f4fc3174f5d3b96dc8408b1f3280cc4de41b982a88246e52e5",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP14.json",
+      "bytes": 1094,
+      "sha256": "64434c354b41f9f78626f5b462b04affbfaef82e674c26e2bea7f8909649f42c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP15.json",
+      "bytes": 1281,
+      "sha256": "bfdcc069299cd69afb5f743a1b26eb1d8b46633f096f58117e3866b841ca6fa9",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP16.json",
+      "bytes": 1228,
+      "sha256": "cb2b4847eb277472b27abb3f1ad5aa514a9225002eba7bd5a4355aab0d288f0e",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP16_presentation_revision.json",
+      "bytes": 870,
+      "sha256": "8db080a71e815775b3410372aef06939d20f25a92a56faecf0979f21d4f2535d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/CP17.json",
+      "bytes": 1051,
+      "sha256": "ac36536b04395583541533c559484016aea8664092856a61e03fc36e99fee3d5",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/notebook_execution.final.json",
+      "bytes": 278,
+      "sha256": "72243d163934c21c7dc027814cbc8d7d2bcf1c0c7734f2a5176f4093fe12c9ee",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/notebook_execution.json",
+      "bytes": 174,
+      "sha256": "f4193443f51af8e1a0f98b51b5e245d5fd4a01208510e2e8bb0702c0a6f13fc8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/presentation_history/ATER5_Review.ipynb",
+      "bytes": 1458991,
+      "sha256": "99e6d56355a0c3aa1a8f712896911d06ab8bca41d8fe4dfe171c1600af21dd5d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/presentation_history/figures/11_D_traffic_completeness.png",
+      "bytes": 54632,
+      "sha256": "f222b072cb43f8edd442502ea49838fbf61c10974810b8764121b7ba8d0ddcbc",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/evidence/presentation_history/figures/15_case_evidence_matrix.png",
+      "bytes": 80040,
+      "sha256": "89f6aeda8db041f631f1d490ccce4dffb8462c0c9ba5fa5552a0f72210ae4d08",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figure_registry.csv",
+      "bytes": 5137,
+      "sha256": "8aebab59fc73b1f5b205259f7e8ac0b6e54ae32e52f956c843b07b840bbf093c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/01_environment_background.png",
+      "bytes": 61731,
+      "sha256": "197c05cc9faa59bd4e0605690039ab2150a73eced1d182a7c4475464dc9ab2a1",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/02_observed_model_background.png",
+      "bytes": 48370,
+      "sha256": "be0d6bfce982c8b3626eae5b0ca3a6e878e46fb3b7ca52894a935925ac4e1ae2",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/03_A_signed_gap_decomposition.png",
+      "bytes": 65037,
+      "sha256": "d3c91d4502c90dc3e06514c8fb4fdeecd383a51468ba69de2bf196d480cee3cb",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/04_A_road_other_ambiguity.png",
+      "bytes": 80350,
+      "sha256": "5714ab97dd997ae7658bd379646e1a931bcb626a0f03b9314e0823d10f77e641",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/05_B_three_native_proxies.png",
+      "bytes": 61019,
+      "sha256": "8d4d33075e3f5edb704f18bbf0d350a97578984c8e0fac80e39f0030358c8c69",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/06_B_vehicle_clock_background.png",
+      "bytes": 66460,
+      "sha256": "dd66d7477be01ef47fd43da9ba13221ae3f1d3bb3342a4e877d66991277f854a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/07_B_background_counterpattern.png",
+      "bytes": 51599,
+      "sha256": "f5227f72fb2b6c9933323b9baca7ed23bbd7ea3e8b78bf3b1c0fad8926e92da0",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/08_C1_shared_sources_environment.png",
+      "bytes": 53947,
+      "sha256": "fe86b2b81b7c1cfa9cb8617a8f1522428b7bd7ccfda129d5cd2806ea6a7ed635",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/09_C1_spatial_background.png",
+      "bytes": 80232,
+      "sha256": "f041b01fad8f32101d955f71135e9c041bd3eba4be672e546b54fb0b3e39dc64",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/10_C1_2024_same_day_sensitivity.png",
+      "bytes": 44727,
+      "sha256": "ec8ee558fb50cc6c30ff8d20bc5f9a7edbfeecacfc6a97604132b5274d5b9fc4",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/11_D_traffic_completeness.png",
+      "bytes": 61042,
+      "sha256": "67e28fa7a682ca87443a95646c4c4b37dbe9ed15739a3a7f64c2cdfdf937f4b7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/12_D_main_strict_spatial.png",
+      "bytes": 70463,
+      "sha256": "94d8765727eb5102322f11725ac4d8e43de3bea869f68c1cb633564aab0ca5ce",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/13_case_spatial_sensitivity.png",
+      "bytes": 51795,
+      "sha256": "e1831706cb23b1699d89939d929c1924fb7f9730bd703aacd37129e33f9d1c8e",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/14_shared_source_dependency.png",
+      "bytes": 53082,
+      "sha256": "8918ed39b044e42f449cb27dd87cc6c2f9fc88cf103f523bf8ffdcb3591ac7d1",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/figures/15_case_evidence_matrix.png",
+      "bytes": 96179,
+      "sha256": "3ece2caf193f850331cd5a0040f16ca82fba05da94bc3d6051fef6e0a70b35fb",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/final_seven_village_background.csv",
+      "bytes": 13224,
+      "sha256": "a1f4ee9466343735bc334b9e6ba801a4c6a7e50bbcdfda5badef7e25b6bc3238",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/hypothesis_support_and_counterevidence_registry.csv",
+      "bytes": 3797,
+      "sha256": "bac997120c15b11ffa1d8b51463ccdaa7f5453e338fca9a232f9ce5ef6b2c722",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/independent_verification.json",
+      "bytes": 662,
+      "sha256": "610a1b59c4d3903408a3f9dae4eae3623575bcca43945eb43b6b0054ddb37010",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/numeric_variable_summary.csv",
+      "bytes": 17209,
+      "sha256": "f1bbee8327e9eb6369ff631ba9799aff6fab5c5437af9a40b5814ec6674d1e3d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/original_location_vs_survey_spatial_classes.csv",
+      "bytes": 4014,
+      "sha256": "56849a55aa44b1d30fba49967c8b7ded839426f68c28c97751a19debde5b4599",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/output_manifest.json",
+      "bytes": 12777,
+      "sha256": "edef54953b256990d96b1eb4129cfb72ce4bcbd48a8bdd61ce393444a543db7d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/processing_attempt_log.json",
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/README.md",
+      "bytes": 515,
+      "sha256": "fbb6451677bde480c371f0d1fd9a536a0572cbde385227b38e2703924480d531",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_5/source_input_pins.json",
+      "bytes": 4175,
+      "sha256": "f0df2117901e68ca2d7ae54cef13f2154782e1e28358c3d816d2e6138e030d9a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER6_Review.ipynb",
+      "bytes": 2514848,
+      "sha256": "7dd461dbcaa1b5412c53cb4e46f1a3cb8e522dc57ddc37b08c234c1e4fa9f9e8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Completion_Report.md",
+      "bytes": 40225,
+      "sha256": "106a7802b38f966923e818d92f7a79abd80360b1fb0124d2bdf05be91a7f3808",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Finding_Index.md",
+      "bytes": 5454,
+      "sha256": "c673d32a243b53e5c0abaacd6553741a60b3cf4a8dba8db972e5d7d40942bd20",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Integrated_Research_Report.md",
+      "bytes": 29966,
+      "sha256": "4048b947ef0daf740ac4d9ffa871f588aadc8f4a167b7129c15948d6516aebc7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Presentation_Storyline.md",
+      "bytes": 4075,
+      "sha256": "6b4e9a7f318398eca9fa5662d9b5f8574946cac3d37efa5947f0f8c72b1d4622",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/ATER_6_Synthesis_Protocol.json",
+      "bytes": 1060,
+      "sha256": "e26a0bf7042e586223c57e9d29cc35574ad925c6b35338b1bac563d35fc37ab8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/categorical_variable_summary.csv",
+      "bytes": 25354,
+      "sha256": "127f40c6f2c26a749a3bf74c249d93fa037497df481e5e92bfe7acdef7daba1d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/common6.py",
+      "bytes": 652,
+      "sha256": "17cf410ec8a66ffbb3614bdf842221a73240edb3e91bb4d641d8dbd573c43aed",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/deliver_report.py",
+      "bytes": 24583,
+      "sha256": "dc0c87a7c72656d872c22572dfb6a17f5c7c6a8c1789288947052666b32fa204",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/final_verify_and_seal.py",
+      "bytes": 10846,
+      "sha256": "dabceeb4afb4f5b930d6206e0ae9b5454be6939671877c51577130c71f98ff9a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/present.py",
+      "bytes": 9572,
+      "sha256": "c2763c32fd3bc38811e358a48077de57c751eb75d3b2fe2db8828ed0661a5b8a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/publication_closeout.py",
+      "bytes": 27252,
+      "sha256": "cf9d6c5275fc73efdf3c4fd7c09395006013d68706cad342dfc7f71449974f35",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/seal_core.py",
+      "bytes": 918,
+      "sha256": "5c3bb1ce2bd8f5e67c1148f2d41db9d1ec4652f24f9d057697471a6e864e31e3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/spatial_completeness_addendum.py",
+      "bytes": 6388,
+      "sha256": "22ee2d88a4bd8ad910bf3889f519d45524e33da8f20978fb965cf2dec72a62f7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/synthesize.py",
+      "bytes": 27157,
+      "sha256": "6265e7eee1e50533ce1256504771515a0458bfeb1170a80f65dba58a85c484e3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/code/verify.py",
+      "bytes": 9195,
+      "sha256": "04780a076686f6fc6770cdcc598dd0080b02dbc36fdbc820a14efe45811ec101",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/cross_case_research_question_matrix.csv",
+      "bytes": 2891,
+      "sha256": "c9952c1b4fab12f36673a61d41f9ea2c7cfa9ca71964d973ed41a3fb638dfeb4",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP18.json",
+      "bytes": 1114,
+      "sha256": "7da8c91905ae36e45210a4fb2722c1bd22d4bebe4f59db3f2f103543b4339f2c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP19.json",
+      "bytes": 1074,
+      "sha256": "e9914cd5c8b86e76beedb049a85f119f988c316617329cf9442658ca8b09992e",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP20.json",
+      "bytes": 913,
+      "sha256": "e74e3709d6749703a4f4a0912f891fb5c52be094e4c9c0c0f29c3b4e01f39e6b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP21.json",
+      "bytes": 1101,
+      "sha256": "2f62b9e58e15a4da675f384af5513a2df97c690d0c2e602ca6966c90b0ec76d3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP22.json",
+      "bytes": 1115,
+      "sha256": "7ab8643b261a6ff1fccec0077cd8232bb62ff1edd1770478d9bc62e6c844bc9d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP23.json",
+      "bytes": 1572,
+      "sha256": "71b780a2367c93c86d4e005d41cafc8e82022595116249751eae04d5189a3e32",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP24.json",
+      "bytes": 914,
+      "sha256": "f6b0168cc3229d072ca4e487e96ac9e7ff08b3217c1f1370111bcdad15ad28c5",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/CP25.json",
+      "bytes": 2820,
+      "sha256": "3116dff62f4b865af1b2ebf17385fb65961c2aeab101816f37cee311e5179c92",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/earlier_attempts/integrated_before_spatial_completeness_addendum.md",
+      "bytes": 28998,
+      "sha256": "64dd33c92ab9f2c7bde50dbf0cdde5b4cc42e666d4f56f2737a60bfc5e051440",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/figure_input_pins.json",
+      "bytes": 3778,
+      "sha256": "04de909427dd8b9093701790ef08a960efaa7399f96e41b368280d0ffcfafdf5",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/final_closeout_verification.json",
+      "bytes": 2434,
+      "sha256": "d6fe9f90af848fc4f0ce4d82efc77a93d9cac596404827b0e48185cb19fd5a50",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/notebook_execution.json",
+      "bytes": 174,
+      "sha256": "d93923b511ee11f40d009f3265f0076802d4aae4ea9f73c41e1409f08a5ae76f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/accident_road_candidate_registry.complete.csv",
+      "bytes": 1380073,
+      "sha256": "d4e70b38f1f698d7dff389e3536faab9ccc6f290d5f43f4b291b639ca7770e61",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/exclusive_classification_independent_audit.csv",
+      "bytes": 422242,
+      "sha256": "120219758875b2f32a8c138c752e3c6910c91371d5a863dc0eaf478a6b21ee5a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/omitted_near_30m_candidates.csv",
+      "bytes": 589,
+      "sha256": "e03ebd84e1c60e5bf439d467511816037161ed292a4a9d35f53c1b0bbeec63a7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/evidence/spatial_candidate_completeness/verification.json",
+      "bytes": 794,
+      "sha256": "c98b572d1987104428e4302fa60c64e546b375e5cf979f55d72a50251a29537d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figure_registry.csv",
+      "bytes": 11514,
+      "sha256": "97a9cb08abaa57a0b4007c7ed4264dcceb76b8a6007a333618786b9856e16904",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/01_research_framework.png",
+      "bytes": 80330,
+      "sha256": "156bb7b1513ed66ede4e10ee7e7fbb6f0703934e389624bf4dd4199fcb1ac7ba",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/04_macro_saved_point_estimates.png",
+      "bytes": 58057,
+      "sha256": "5690b61ac1cef0a147765f7094b97db927fff957b6112b0a88bbaae6b29a746d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/05_macro_location_temporal.png",
+      "bytes": 63732,
+      "sha256": "ad9cac0652bfbaf8958bd4a75624849a43fafe765b294489f36000fba565f5ab",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/06_shilin_pair_A_aggregate.png",
+      "bytes": 71638,
+      "sha256": "9aafe1817bc6c7c990ba92517bc6d889865b47e9399972be1aacd89952a737b3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/07_shilin_pair_B_aggregate.png",
+      "bytes": 70463,
+      "sha256": "d4b74c5fcca7e515b0684fbf087c565eb9c5eac13991245e3cf4077447f4eb39",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/08_traffic_candidate_flow.png",
+      "bytes": 75470,
+      "sha256": "8f38342f089bd998fb997665dca8953d83dc4570036bd7d1d56504a8b1c43b56",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/11_case_selection_plain_language.png",
+      "bytes": 78900,
+      "sha256": "1a5bb716011e3a0d29ef8130107b88addb5210af45ef877dcaa30e3b58dca39f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/17_integrated_evidence_matrix.png",
+      "bytes": 86886,
+      "sha256": "6c8ff8bcd821dc855da298e729a5527e0385cb3bafa669966c3f73f6fc48a813",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/18_limitations_and_implications.png",
+      "bytes": 87551,
+      "sha256": "b3b0cf48fcdd9dc44f9aaf572e9559dbaf9702d0a02b68eeb28af0a433fd729a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/figures/22_competing_geometry_example.png",
+      "bytes": 73067,
+      "sha256": "34d687ae623f01f652aa9a7c70c68c9924b4d7bfc3068464abbd90061080d7dd",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/FINAL_DELIVERY_STATUS.md",
+      "bytes": 1202,
+      "sha256": "50b2b89cc4bebf275f916366a16456226efcd0fa00e705c66562004c1833854d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_figure_registry.csv",
+      "bytes": 11514,
+      "sha256": "97a9cb08abaa57a0b4007c7ed4264dcceb76b8a6007a333618786b9856e16904",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_research_limitation_registry.csv",
+      "bytes": 6473,
+      "sha256": "0aea6937556520e2524edd03e863800eb7610a96acd92f666ab9a4e0e9079695",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_seven_case_summary.csv",
+      "bytes": 14087,
+      "sha256": "6df3d1598fd7ae110ef7f9ce458397e4f5d41782d104ddf6b8ee30c94e23b58d",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/final_table_registry.csv",
+      "bytes": 13017,
+      "sha256": "eb6b91dcf90c23735614a541395bac50f1bbabdfa979bd07ec46933cde89f5ac",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/git_manual_execution_guide.md",
+      "bytes": 1789,
+      "sha256": "1dae08443c28eea986889b23893462d1d4123b979fb71ccc201c25ed9a589935",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/independent_verification.json",
+      "bytes": 1204,
+      "sha256": "0ef8c2abb9d33dee25e127f9cc7899dee1f4c4a07a3cc688419168781feb8eab",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/integrated_research_evidence_registry.csv",
+      "bytes": 10608,
+      "sha256": "4a442bfc5095f5d7c5b499882885f524ce682902dc8e67524d2c429bdf51e266",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/macro_micro_evidence_comparison.csv",
+      "bytes": 1509,
+      "sha256": "ef36d5f7b5491ecaa9dc04db934ca7013c19696410e86e9a877c2086daafc696",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/macro_target_scale_clarification.csv",
+      "bytes": 537,
+      "sha256": "f321aaeb427e92d0c851193778d350072716900f0ec1cb133f02d19c9fad8eea",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/macro_village_background_456.csv",
+      "bytes": 629127,
+      "sha256": "ba0d0e2a8ee78b898f143a96b5154736652b34d3fca4602fcb409fb616d18378",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/numeric_variable_summary.csv",
+      "bytes": 10020,
+      "sha256": "f934e450e4f06c6e129784d2c0afd8a82df3f10d3047e0a4320037aa68ff8bed",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_burden_effects.csv",
+      "bytes": 10591,
+      "sha256": "e13a31b70bb5b4080398e9dd56120c2f45d444c1eaff062d7be1d776c25ffa25",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_case_selection_thresholds.csv",
+      "bytes": 428,
+      "sha256": "3238dc02148c9e3c79bbeb06603369966fc0ddd581c2d8ab26dcf268dbf82cdb",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_date_scenario_definitions.csv",
+      "bytes": 343,
+      "sha256": "865aa5c8140fb5b580bc21f6aaa42e66731e2cb44447eca19b9ba75384b43f98",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_fractional_model_reference.csv",
+      "bytes": 3768,
+      "sha256": "8be21d0fb35bc75ee76e56ce46cb7736cebef502d94bdfaf368377463178aa85",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_joint_time_location_effects.csv",
+      "bytes": 76188,
+      "sha256": "c0d1fb422d7576050ff7e8878d8f19a302178a32f6b917e36a327827be5ae0f6",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_location_count_composition_bridge.csv",
+      "bytes": 1067,
+      "sha256": "fdf141b17940c6524cccab0aeb919aea2d18d12778c15ce8273b70e5201ae60f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_location_effects.csv",
+      "bytes": 6877,
+      "sha256": "696a5863c98021f72c3df62ce44f90debe50d2704d582086c461646185331aff",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_accident_burdens.csv",
+      "bytes": 2670,
+      "sha256": "af48335fb809eab51463f856737210cf08722b0a91cce5c19ce2f0d1dbaad06b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_case_preservation_registry.csv",
+      "bytes": 975,
+      "sha256": "133138c73653cad1b7424986d7ae5103c5c75371972203b089a5e6211b49a66a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_environment_values.csv",
+      "bytes": 3066,
+      "sha256": "30861153ed3630b3eda9d2321b337628017f562d4cb588008fdcf7f4e5ace001",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_evidence_qualification.csv",
+      "bytes": 831,
+      "sha256": "ef6c583d03b1a766a4b999472943cb56b97c2b4a6a672fa17d3b9f0058fd7e3b",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_shilin_temporal_counts.csv",
+      "bytes": 1596,
+      "sha256": "924b26c81c4c7cc1f0c34a0ee9b0eebfc71961a5dce1167dbeb05b967162e9eb",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_temporal_effects.csv",
+      "bytes": 13326,
+      "sha256": "1454e3d5d0bf0905349acc7d4f98c590ca36ae5f297d376da595d54bc8f78ec3",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_temporal_inference_qualification.csv",
+      "bytes": 1539,
+      "sha256": "b17f238cae7ca9fef347af8119097708a117bc1579ff3f8547907e725be6cce8",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_temporal_primary_contrasts.csv",
+      "bytes": 812,
+      "sha256": "79ee3ad5d3b7bf04d120c1c43889c44cd86a00a30f330420ceffd89cfdb259c0",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/original_weekday_weekend_effects.csv",
+      "bytes": 3979,
+      "sha256": "f2eebf26475c98a95c2ac45219256b9e3be34b5e30a9543f2757b7862df12e9e",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/output_manifest.json",
+      "bytes": 16945,
+      "sha256": "453f2cb4ba8e1768505feb7ec60c818ad03695ee60bf7594e3e88f221df1075f",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/policy_implication_evidence_registry.csv",
+      "bytes": 911,
+      "sha256": "f55e324c643e2a14d8edf338404f284475b91da7efa26103e8b46abb7ffc7cdc",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/presentation_slide_registry.csv",
+      "bytes": 2397,
+      "sha256": "78f77641db353315d83f271bf5430b9fc04af80abed244ca18336226a8304610",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/processing_attempt_log.json",
+      "bytes": 391,
+      "sha256": "7102b2f6f7113bc483b1347d1edb5f998e657970e8eeb341cd72fadf9a4d49f7",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_archive_source_mapping.csv",
+      "bytes": 89535,
+      "sha256": "db79566b594e987fd8674c763bd5b5fe256da723595beea550fcdb1b703f0d52",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_git_archive_allowlist.csv",
+      "bytes": 152576,
+      "sha256": "4bc08ba4c9c94f09c9236c467dd49d1313b74c80dbf40b30f95dff0997a748cc",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_public_derivative_registry.csv",
+      "bytes": 1964,
+      "sha256": "3f2209d331b960b2daa9d196f2fd9f5216905ad4a984f5dd0b26e38cc5c60263",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/proposed_publication_review.csv",
+      "bytes": 180833,
+      "sha256": "747399595e8583fea7c094240f338a87e9577edd8249751ab39249b54f197d7a",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/publication_closeout_addendum.csv",
+      "bytes": 2518,
+      "sha256": "8b3ad2df75a107c15d9dcf723e8cb7208d223797d4985ce9f6676c1b265ea8ff",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/publication_hold_registry.csv",
+      "bytes": 27455,
+      "sha256": "e769cee941487fcd722bae2fe2bc5a54a1e3540f3240383c6be57908aee4b908",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/publication_proposal_snapshot.json",
+      "bytes": 2955,
+      "sha256": "cff017cfd644682191d4d0c21b5b28fc4ac6159cd22f857c3c74c27577558362",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/README.md",
+      "bytes": 568,
+      "sha256": "0b327727907ba217fae40e54dc23c98a1eba3bd7d35ded4348795c242dcb0243",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/reproduction_dependency_registry.csv",
+      "bytes": 67595,
+      "sha256": "54016e67e64cb5c0e3844eec76a3cdbf8a4176fcbdc478bf188afc00ba61a506",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/research_core_manifest.json",
+      "bytes": 14127,
+      "sha256": "886e4fd94b88bae489638f45734d8f2d322a5ebe503f2e5ea36480cdf6cf8c60",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/research_question_answer_registry.csv",
+      "bytes": 3499,
+      "sha256": "0de561d687216fecf2e79527244b8270f0cad24ae2964438315d9e81b0186524",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/research_support_and_counterevidence.csv",
+      "bytes": 3831,
+      "sha256": "705a1095aa41228be1950082a0b95b9b8e4e5407f89398f39e10b60650d88b87",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/review_final_seven_case_summary.csv",
+      "bytes": 2801,
+      "sha256": "304bf261e4e4e62f6bfe3dd84a7aa1033166de437284def136aca8a7a339126c",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/review_macro_village_background.csv",
+      "bytes": 124070,
+      "sha256": "45c212b5e9992655438cd7c558637b9fadc6729a7e16357a04976ecc2be6eff1",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/review_table_projection_registry.json",
+      "bytes": 1939,
+      "sha256": "8c999bca0f5749cbef95e394d3130bfa701523fe239b1fc4df571c41088951cd",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/source_input_pins.json",
+      "bytes": 12928,
+      "sha256": "c3a1bced14ea1057cd86f3c807ca986846883910826020f79f6da76bbbd71ccf",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    },
+    {
+      "path": "data/temp/arterial_traffic_exposure_6/traffic_data_research_history.csv",
+      "bytes": 2443,
+      "sha256": "e520436ea366bf008718a33ae7c5b81fd92bce3d2d12fe9e281fc525f8216550",
+      "columns": null,
+      "role": "Fixed read-only source; old producer never executed"
+    }
+  ]
+}

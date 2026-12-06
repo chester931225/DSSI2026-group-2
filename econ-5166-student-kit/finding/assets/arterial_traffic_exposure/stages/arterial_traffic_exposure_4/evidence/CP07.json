@@ -1,0 +1,35 @@
+{
+  "checkpoint": "CP07",
+  "created": "2026-12-06T14:24:29.836663+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4_Spatial_Matching_Protocol.json": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+    "ATER_4_Vehicle_Semantics_Protocol.json": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+    "spatial_matching_protocol.json": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128"
+  },
+  "source_pins_sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+  "outputs": [
+    {
+      "path": "spatial_match_distance_sensitivity.csv",
+      "sha256": "9a4e5dfe96794a3228e4c7c6d973bb3f4ffbc1145367964ad18d889bba3cd6fa",
+      "bytes": 14138
+    },
+    {
+      "path": "traffic_accident_comparability_registry.csv",
+      "sha256": "2c13c956759e6fb60eb90fb392f06a81d443e89ea9cf7b69289974aae0c6f2b3",
+      "bytes": 675096
+    },
+    {
+      "path": "micro_analysis_readiness_registry.csv",
+      "sha256": "edefdbab3564a1cf44e0d4d616dd0b6f50cec4fb4c5c23bc54020e86165cfce3",
+      "bytes": 671
+    }
+  ],
+  "next_step": "Aggregate-only figures / saved-output Review Notebook",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

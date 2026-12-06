@@ -1,0 +1,431 @@
+{
+  "stage": "ATER-4",
+  "created": "2026-12-06T14:31:04.710323+08:00",
+  "status": "TECHNICALLY_VALID_WITH_RESEARCH_LIMITATIONS",
+  "files": [
+    {
+      "relative_path": "accepted_role_traffic_scope_registry.csv",
+      "sha256": "f78fd7d19b06572e5c56fa3feba62ee94bb623d5d17dfe2bb7f6a876c5c6eb1c",
+      "bytes": 211655
+    },
+    {
+      "relative_path": "accident_boundary_registry.csv",
+      "sha256": "a679bf8ac1b55c074812d32a11a39afe53fba01d8e3e528a006c38af17974af3",
+      "bytes": 410742
+    },
+    {
+      "relative_path": "accident_coordinate_quality_registry.csv",
+      "sha256": "b00b5589fe9e3972929ba46c16729f9d4a3b3aa1811a5344f235a9a69dcd8d13",
+      "bytes": 169846
+    },
+    {
+      "relative_path": "accident_direction_qualification_registry.csv",
+      "sha256": "e2c6da0823f173b43143ec0d002b5bed5d50d95c46f9025836d42c41ca1b0bac",
+      "bytes": 175333
+    },
+    {
+      "relative_path": "accident_event_key_audit.csv",
+      "sha256": "319272dae47ed34190425f096a20583b7edf6510e19db1f49adf44ec0ac41d62",
+      "bytes": 285
+    },
+    {
+      "relative_path": "accident_event_vehicle_registry.csv",
+      "sha256": "4f9e7a527dbd18260e01012c284df47d83774acd377c4dd5d408cab21e703f65",
+      "bytes": 219701
+    },
+    {
+      "relative_path": "accident_exact_time_window_registry.csv",
+      "sha256": "d2da9e6ea1b5eecd28c05e4d575bcb804ff441740ec90221499758d99eb97d57",
+      "bytes": 120180
+    },
+    {
+      "relative_path": "accident_intersection_candidate_registry.csv",
+      "sha256": "7f454168b3e6fb2b82e5c93317a1aa924d0312c5198503770c0d9d7012ba0706",
+      "bytes": 47559
+    },
+    {
+      "relative_path": "accident_person_event_linkage_audit.csv",
+      "sha256": "e7a82b490fb3b606336de67c0656a67ce516699305b2c71c56a41ea2502e0b76",
+      "bytes": 878
+    },
+    {
+      "relative_path": "accident_road_candidate_registry.csv",
+      "sha256": "e29961054fbab5c2d70e8885efc39c383124f590f3a6e4b9dc3b8967a37024b8",
+      "bytes": 1379589
+    },
+    {
+      "relative_path": "accident_spatial_ambiguity_registry.csv",
+      "sha256": "979743ecb44dce7b00a8f9a58d05ab61b9501c0ffde2cd42ace17f561025a78b",
+      "bytes": 1202259
+    },
+    {
+      "relative_path": "accident_spatial_match_registry.csv",
+      "sha256": "52acabcecf41cc3d9bd4717688886dde8b5eae025923f14cd0b20a29ab032d87",
+      "bytes": 1275935
+    },
+    {
+      "relative_path": "ATER4_Review.ipynb",
+      "sha256": "f26a1cb678e5c3def1537443cd40c4e21a1b80401467568c9c467e91803af6f7",
+      "bytes": 1079358
+    },
+    {
+      "relative_path": "ATER_4_Completion_Report.md",
+      "sha256": "20adfcded2080f93f7f5b3c5482335d3a14f5aedde83eb9a404dcf0248f7c5ad",
+      "bytes": 8241
+    },
+    {
+      "relative_path": "ATER_4_Spatial_Matching_Protocol.json",
+      "sha256": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+      "bytes": 2703
+    },
+    {
+      "relative_path": "ATER_4_Vehicle_Semantics_Protocol.json",
+      "sha256": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+      "bytes": 1799
+    },
+    {
+      "relative_path": "case_accident_background_registry.csv",
+      "sha256": "a1f4ee9466343735bc334b9e6ba801a4c6a7e50bbcdfda5badef7e25b6bc3238",
+      "bytes": 13224
+    },
+    {
+      "relative_path": "categorical_variable_summary.csv",
+      "sha256": "aeb0e33f01b6218cda1730cd2250d2b1d5e5c56adcf69bd70cc6c357b1f8a8c5",
+      "bytes": 6696
+    },
+    {
+      "relative_path": "code/closeout.py",
+      "sha256": "b2f6a99a6a927039e2b5703b64b52641622344aa724f58a86593df9f421b5b91",
+      "bytes": 342
+    },
+    {
+      "relative_path": "code/common.py",
+      "sha256": "8dd388950b4519ed465669765ab4f0570dd250c268620da3c50bc8575105838f",
+      "bytes": 8594
+    },
+    {
+      "relative_path": "code/construct.py",
+      "sha256": "8db68f27f6b5dd3c851540e76d46aa19bc5f4d9b979acdb1159bdbdc293f61a9",
+      "bytes": 9242
+    },
+    {
+      "relative_path": "code/execute_review.py",
+      "sha256": "1b161ae83fe0c8f5b47071088b230a481ca437d702952d9730ef09ae2c8854ae",
+      "bytes": 239
+    },
+    {
+      "relative_path": "code/fetch_official_metadata.py",
+      "sha256": "29086d7b445aaf01b805e2247c32d6b159e009fba8c333df6edb59e7884232bc",
+      "bytes": 1765
+    },
+    {
+      "relative_path": "code/freeze.py",
+      "sha256": "d9507ca6d33814447de9ae78e146c5b78364c04b9c8d7247e4562ce5e3fb2bea",
+      "bytes": 12581
+    },
+    {
+      "relative_path": "code/matching.py",
+      "sha256": "d2792d5599838366cb4f09c2dca7667f1079bdd5392edbb4de72e0a41e85d526",
+      "bytes": 13645
+    },
+    {
+      "relative_path": "code/preflight.py",
+      "sha256": "d509dfda7ddbbc500e78d519509527580417fb1033bd62df2770c17893b5e1e9",
+      "bytes": 7785
+    },
+    {
+      "relative_path": "code/present.py",
+      "sha256": "c4cfa7dfa1dbc397938ec5f331dcb48d78d335b3d551511c0ba77041ecb92e4b",
+      "bytes": 12092
+    },
+    {
+      "relative_path": "code/verify.py",
+      "sha256": "6127d4618d83aa555eb0cc5f1a0c8cca3b3d5a3485a854cd61794bcf6015bd61",
+      "bytes": 7501
+    },
+    {
+      "relative_path": "evidence/background_geometry_source.json",
+      "sha256": "4d839211f1f26d5a3613d2a2e2636b66b498a52f81dc660c64e6e0f99a3242fa",
+      "bytes": 396
+    },
+    {
+      "relative_path": "evidence/background_road_geometry.csv",
+      "sha256": "81ebf3e011f52baf908ebf81af3f2f2cb743a4cfbb089c522489e42fc5e76b43",
+      "bytes": 2376161
+    },
+    {
+      "relative_path": "evidence/CP00.json",
+      "sha256": "8e075b1a870a853d401ce2a7ace3d2a3647749861c0169966f8576b30fd8dca0",
+      "bytes": 517
+    },
+    {
+      "relative_path": "evidence/CP01.json",
+      "sha256": "4fe8ffb8f77c4f88178db29ca1868005c5f2a035f7b3789aa56af8708be3270b",
+      "bytes": 796
+    },
+    {
+      "relative_path": "evidence/CP02.json",
+      "sha256": "d5646139400629ea5c6195e20aae3ffd7f2fd5d2a4ed29d9e62465525e747678",
+      "bytes": 1188
+    },
+    {
+      "relative_path": "evidence/CP03.json",
+      "sha256": "c2cce266eb5b53f380056592dd293a0596d440e48c86f5f4ca8156c57e670858",
+      "bytes": 1488
+    },
+    {
+      "relative_path": "evidence/CP04.json",
+      "sha256": "c2aef7ec1debcbb9ce5d146be8aecb2dd796d6223a5d5b8620a0c660d823ff77",
+      "bytes": 1314
+    },
+    {
+      "relative_path": "evidence/CP05.json",
+      "sha256": "efbf6bf1fb1436dcb1c6ff33d539693f7e5db9bc8a40d64691dbfbeace3e5e01",
+      "bytes": 1336
+    },
+    {
+      "relative_path": "evidence/CP06.json",
+      "sha256": "54bbdf1a8b9e445a4d8c0c1d54b96f4541a12e53e4945defed26b40d98c1034f",
+      "bytes": 1326
+    },
+    {
+      "relative_path": "evidence/CP07.json",
+      "sha256": "490c2074f6ca11c960576bc0ef2e15648a1dfad1e22c8b6e5f012963bc60facc",
+      "bytes": 1324
+    },
+    {
+      "relative_path": "evidence/CP08.json",
+      "sha256": "864ed01adaadca88c5f7e25fdceeb0fc3ee576ac71d57c219e639fafea99aa7e",
+      "bytes": 1288
+    },
+    {
+      "relative_path": "evidence/CP09.json",
+      "sha256": "3e31c06fdb18eb8378545d10d3392774ef1f83574d0a5fc229cee50834d1597c",
+      "bytes": 1272
+    },
+    {
+      "relative_path": "evidence/notebook_execution.json",
+      "sha256": "380c1e81667ec1d45e4a7ce9ad5a98fb0bf4bb57201756ecef207413b425eae7",
+      "bytes": 174
+    },
+    {
+      "relative_path": "evidence/official_crs_datum_review.json",
+      "sha256": "6c255ad819b7d687dba7f01ed7ebfa905a1fcf86afb93eb7495151c5d78ce4f8",
+      "bytes": 1304
+    },
+    {
+      "relative_path": "evidence/official_crs_lookup/capture_manifest.json",
+      "sha256": "49e368278c5ae26811645f521b7908b22abe0a75e46dd696468910382ef81fa3",
+      "bytes": 1730
+    },
+    {
+      "relative_path": "evidence/official_crs_lookup/national_catalogue.html",
+      "sha256": "436f59248f9e936b1e1214f942aafba006f7cd206fc01d7e474ca90062bd9276",
+      "bytes": 580870
+    },
+    {
+      "relative_path": "evidence/official_crs_lookup/official_report_form_after_1120701.pdf",
+      "sha256": "f40ded1ded1c816a38f421bc972cdc1320bbd280e647792207ec037d05fd3670",
+      "bytes": 487979
+    },
+    {
+      "relative_path": "evidence/official_crs_lookup/taipei_dataset.html",
+      "sha256": "d4a7f62864d85b282fc60ea2a4b391eace084613f478973af89c025f86c36576",
+      "bytes": 114339
+    },
+    {
+      "relative_path": "evidence/protected_source_identity_review.csv",
+      "sha256": "70dfb6bfea1fc6ed87f8c27b875f0cd4217098055329efa00fdae003a6de98f8",
+      "bytes": 535083
+    },
+    {
+      "relative_path": "evidence/supporting_commit_identity_review.csv",
+      "sha256": "ec21eedc5541b0eb25b0fa8c1e6c8167389023028cbcb38101880419453b43e3",
+      "bytes": 127985
+    },
+    {
+      "relative_path": "figure_registry.csv",
+      "sha256": "461f34ea35a835de09f4429fc970d4d6dc3e6926514b4c0ee369d6aca0ab20eb",
+      "bytes": 3478
+    },
+    {
+      "relative_path": "figures/01_selected_roads_surveys.png",
+      "sha256": "4057ae0166d15aeadb74f7eba0a4a91972063a8544745c4b260f8228d54254f4",
+      "bytes": 125352
+    },
+    {
+      "relative_path": "figures/02_original_edges_boundaries.png",
+      "sha256": "040d7b44db25b0df228cfa20f24dfa4daf7c33c71810f3c80c802851c89f1ce7",
+      "bytes": 105871
+    },
+    {
+      "relative_path": "figures/03_ambiguity_geometry_example.png",
+      "sha256": "4329bb0ddc328e4c681b190d2d9b819004860202e6e8e4a34f7a81c76929ad11",
+      "bytes": 66202
+    },
+    {
+      "relative_path": "figures/04_frozen_matching_flow.png",
+      "sha256": "584ffdc81c669f37c8b505270dfe8aeb710fa372fc7c4695f6ae251f4bec8384",
+      "bytes": 47765
+    },
+    {
+      "relative_path": "figures/05_distance_sensitivity.png",
+      "sha256": "433065311db4a1d54700569d7ecd9f04240f65e2b708bea1ee23783c30a24aff",
+      "bytes": 59104
+    },
+    {
+      "relative_path": "figures/06_exclusive_spatial_classes.png",
+      "sha256": "35e4b1635d264b546b0502afcf7b18d13ca7d7e2de3e10e7efb0e698d4620e06",
+      "bytes": 89096
+    },
+    {
+      "relative_path": "figures/07_event_reconciliation_flow.png",
+      "sha256": "beb6d1914fc662609552a1ba9de9ba1d1e99e41c4b30bf115f14c07599837091",
+      "bytes": 45549
+    },
+    {
+      "relative_path": "figures/08_event_party_structure.png",
+      "sha256": "8cd8f02c40cb1f4782abf5668ae60744410d822b9b59e605d06b6d4af048e1c8",
+      "bytes": 46544
+    },
+    {
+      "relative_path": "figures/09_vehicle_qualification.png",
+      "sha256": "dff7d9da43a8f9eb619198dbcaf6dca29daa53be8adf01538d10a196b140c132",
+      "bytes": 67498
+    },
+    {
+      "relative_path": "figures/10_time_direction_qualification.png",
+      "sha256": "a685bacf35397416d11b16cee0f92b83a0572c73bb50998c1be24b056441d32b",
+      "bytes": 55522
+    },
+    {
+      "relative_path": "git_preflight.json",
+      "sha256": "f4c2b056256f00673f13a6f57f6a2864245fd93d27da90b22c6b64da3d5a7475",
+      "bytes": 2059
+    },
+    {
+      "relative_path": "independent_verification.json",
+      "sha256": "5d8e695658f3adf598293d4f08662a8591a0a2733e1d0d1ece7608c517dc2ef9",
+      "bytes": 868
+    },
+    {
+      "relative_path": "micro_accident_event_registry.csv",
+      "sha256": "24de8eec2ec7de12e723221d06fb1e89abec08710abaad41e15580ce98349472",
+      "bytes": 472649
+    },
+    {
+      "relative_path": "micro_analysis_readiness_registry.csv",
+      "sha256": "edefdbab3564a1cf44e0d4d616dd0b6f50cec4fb4c5c23bc54020e86165cfce3",
+      "bytes": 671
+    },
+    {
+      "relative_path": "numeric_variable_summary.csv",
+      "sha256": "b5ad46de7bc08a0787b0fb01c54db17ec52beb6baf40f14b3f0a7e5ba00c5b77",
+      "bytes": 3658
+    },
+    {
+      "relative_path": "processing_attempt_log.json",
+      "sha256": "2c1bae9c1e22e5529daecdec5e03e195c5928c5f8a1b3594da4fe852753c6925",
+      "bytes": 1281
+    },
+    {
+      "relative_path": "protection_baseline.json",
+      "sha256": "a1714478a392525a5f16c74753459fae441cdffd68b3f0113fbb11b76cd85c3d",
+      "bytes": 408221
+    },
+    {
+      "relative_path": "README.md",
+      "sha256": "9bf53682155231a823675c621ed2c988c0c8b4f070c58b44bb63d1cc7eb10a15",
+      "bytes": 574
+    },
+    {
+      "relative_path": "selected_case_analysis_unit_registry.csv",
+      "sha256": "22560398f6768cf9c17e3ad34ec0cc1ea4ca392569c01e40d4859f865604c313",
+      "bytes": 1936
+    },
+    {
+      "relative_path": "selected_original_edge_registry.csv",
+      "sha256": "6ee05145f403d76c177cb30e98fadacc2bb1d9ac01592832b7ded5146a0bf2ed",
+      "bytes": 43330
+    },
+    {
+      "relative_path": "selected_survey_intersection_registry.csv",
+      "sha256": "23857a3a81b7c4df76d04a9ca7a55ec95030e77107f70b15c8ae977a7d3b5d2b",
+      "bytes": 9624
+    },
+    {
+      "relative_path": "source_input_pins.json",
+      "sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+      "bytes": 36813
+    },
+    {
+      "relative_path": "spatial_match_distance_sensitivity.csv",
+      "sha256": "9a4e5dfe96794a3228e4c7c6d973bb3f4ffbc1145367964ad18d889bba3cd6fa",
+      "bytes": 14138
+    },
+    {
+      "relative_path": "spatial_matching_protocol.json",
+      "sha256": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128",
+      "bytes": 148
+    },
+    {
+      "relative_path": "spatial_metadata_and_precision_registry.csv",
+      "sha256": "07a59fe915c0a349adbff9ee4c5ffab4bd199edb4d926264a67c48d6a432b5c9",
+      "bytes": 547
+    },
+    {
+      "relative_path": "spatial_sensitivity_city_case_totals.csv",
+      "sha256": "81a29f82af24a9527559f37786a07c89dfebe99b3fac80ed586add57c035a0bb",
+      "bytes": 230
+    },
+    {
+      "relative_path": "student_authorization_ATER456.txt",
+      "sha256": "6bb47b4c6541a1fa8f3c0a3313bf25442df0855d06a9b78d7c7f983c71cd6e3d",
+      "bytes": 62387
+    },
+    {
+      "relative_path": "student_crs_addendum.md",
+      "sha256": "0632b367eac78c75c22dbd3ab199ebd717afdd80293ea22a678bef412d0f454d",
+      "bytes": 934
+    },
+    {
+      "relative_path": "time_qualification_summary.csv",
+      "sha256": "dd73a4c4eba42816159543bf704a37e7df0309ea61631fcd1d643d07b9af249c",
+      "bytes": 7117
+    },
+    {
+      "relative_path": "traffic_accident_comparability_registry.csv",
+      "sha256": "2c13c956759e6fb60eb90fb392f06a81d443e89ea9cf7b69289974aae0c6f2b3",
+      "bytes": 675096
+    },
+    {
+      "relative_path": "traffic_accident_vehicle_compatibility.csv",
+      "sha256": "7bf51f8415e1ab2dc71c6cad82c84be37c7d33d71ebb215075ec85247382c94d",
+      "bytes": 446
+    },
+    {
+      "relative_path": "vehicle_qualification_summary.csv",
+      "sha256": "76918bad268ae484c9ef7ab5ff9bee105925461c53fed5266ea62f55d9c03480",
+      "bytes": 3603
+    },
+    {
+      "relative_path": "vehicle_semantics_crosswalk_2024.csv",
+      "sha256": "cd8ead8dd25cd4d3ade26077cfb7b2ba852254b1aead3b39dc644aa603dd2310",
+      "bytes": 7141
+    },
+    {
+      "relative_path": "vehicle_semantics_crosswalk_2025.csv",
+      "sha256": "22fc8ef3bcd6699a357c01956e49eb63fe28cb695279cd6751358dc057d973f4",
+      "bytes": 7141
+    },
+    {
+      "relative_path": "village_accident_reconciliation.csv",
+      "sha256": "b2b4207db13dddb9d66d7fa741a7b8e69e614354cb8f8940e638ee7d58497912",
+      "bytes": 858
+    }
+  ],
+  "self_excluded": true,
+  "progress": 87,
+  "P21": "STOP",
+  "Git_writes": false
+}

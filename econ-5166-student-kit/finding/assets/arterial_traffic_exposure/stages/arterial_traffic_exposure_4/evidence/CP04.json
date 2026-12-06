@@ -1,0 +1,35 @@
+{
+  "checkpoint": "CP04",
+  "created": "2026-12-06T14:24:17.268275+08:00",
+  "status": "PASS",
+  "Protocols": {
+    "ATER_4_Spatial_Matching_Protocol.json": "135e6d87cbcf5aa395a21149023f1e1d8c4acbfaabeb2cd7e4db4f4caaad0e44",
+    "ATER_4_Vehicle_Semantics_Protocol.json": "caf7126270ed7c69742e2992812b26bd4839442d10de1b42042a987e8db1e855",
+    "spatial_matching_protocol.json": "e386bff4a2a0e4647d431f8e9a7e93bebdc504b4db6ea000d07bf06f2200f128"
+  },
+  "source_pins_sha256": "168be3e58c1f2ba4d58bae41c361ccfd6fbf9a770a7fc077f2a14e3203480b27",
+  "outputs": [
+    {
+      "path": "selected_original_edge_registry.csv",
+      "sha256": "6ee05145f403d76c177cb30e98fadacc2bb1d9ac01592832b7ded5146a0bf2ed",
+      "bytes": 43330
+    },
+    {
+      "path": "selected_survey_intersection_registry.csv",
+      "sha256": "23857a3a81b7c4df76d04a9ca7a55ec95030e77107f70b15c8ae977a7d3b5d2b",
+      "bytes": 9624
+    },
+    {
+      "path": "selected_case_analysis_unit_registry.csv",
+      "sha256": "22560398f6768cf9c17e3ad34ec0cc1ea4ca392569c01e40d4859f865604c313",
+      "bytes": 1936
+    }
+  ],
+  "next_step": "Classify all events under all frozen distances",
+  "limits": [
+    "CONDITIONAL_EXPLORATORY; datum/precision not certified",
+    "No causal or annual-exposure interpretation"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}
