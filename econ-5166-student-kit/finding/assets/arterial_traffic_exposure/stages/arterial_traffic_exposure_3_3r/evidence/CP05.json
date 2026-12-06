@@ -1,0 +1,42 @@
+{
+  "completed_at": "2026-12-06T10:25:14.302604+08:00",
+  "checkpoint": "CP05",
+  "Protocol_sha256": "d31e7ac6422995172c87de8f5d31b47596ace4705bfa49387928afd5598b13e0",
+  "input_pins_sha256": "010a729b3888e49d9fe45bfc7355836985e1dfd609c9fa0bdcc5a5faa64eaef7",
+  "outputs": [
+    {
+      "path": "type_A_revised_direct_context_registry.csv",
+      "sha256": "6c559ba80fcd57aa2ea45941c3843329da21deb36a6b43dd99d0448f321e9195",
+      "bytes": 404761
+    },
+    {
+      "path": "type_B_temporal_case_registry.csv",
+      "sha256": "c310a31b6d2a4651dd5e195be47125d541556ac39dffe778dc4107ee83fa1a4f",
+      "bytes": 185085
+    },
+    {
+      "path": "type_B_all_scope_comparison.csv",
+      "sha256": "69668711b85363d509a3c059324cf833e91fc7f7cb388ef309e1262638efc301",
+      "bytes": 2049420
+    },
+    {
+      "path": "revised_pair_gate_registry.csv",
+      "sha256": "30a7470a4f8b201719fb2eb991f13c1767bfbc88e009ceb986844595c0c173ae",
+      "bytes": 12386901
+    },
+    {
+      "path": "independent_E0_case_gate_reproduction.csv",
+      "sha256": "1ffd441a446e7c5bde33b0068e34ba42d37fe8ff0ea7c9ede40d26183d652d33",
+      "bytes": 179
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Original A and E0 case gates independently recomputed; seven B date applications",
+  "remaining_next_step": "C1/C2/D detailed comparison and old selection audit",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

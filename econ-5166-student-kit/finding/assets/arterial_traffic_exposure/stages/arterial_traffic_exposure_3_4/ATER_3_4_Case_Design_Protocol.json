@@ -1,0 +1,42 @@
+{
+  "task": "ATER-3.4",
+  "created": "2026-12-06T01:59:04.269290+08:00",
+  "status": "FROZEN_BEFORE_PACKAGE_ASSEMBLY",
+  "input3_3_seal_sha256": "8ac7ecf9a79f67cc107493bc8977b33c17f123e2421241fc4e1843c3ccf11b8e",
+  "priority": [
+    "A model discrepancy",
+    "B or C complementary activity/environment",
+    "D auxiliary reference"
+  ],
+  "target_distinct_villages": [
+    6,
+    8
+  ],
+  "not_forced_minimum": true,
+  "accepted_limits": [
+    "B MAIN absent may yield A/C/D",
+    "A-CONTEXT cannot be direct numeric contrast",
+    "MAIN/STRICT/RELAXED not interchanged",
+    "same source level endpoint averages only",
+    "No geographic expansion to fit old cases"
+  ],
+  "Plan_A": "First MAIN A from frozen display (DIRECT then STRICT first); first MAIN B else first MAIN C; one further complementary C or B with a new road if total<=8; add first MAIN D not yet included if total<8. No accident-direction sorting for B/C.",
+  "Plan_B": "First STRICT A, first STRICT C or B, first STRICT D, up to6distinct villages. If an individual category has no STRICT use clearest MAIN and label fallback. May have fewer than6.",
+  "Plan_C": "First MAIN C involving Xinglong saved crossyear context, otherwise first MAIN C on a road absent PlanA; next MAIN A not identical to PlanA pair; MAIN D outside current selection. Optional first RELAXED B not MAIN may be added only as EXPLORATORY replacement if total<=8, never upgraded.",
+  "scope_selection": "Carry all qualifying source scopes for each role; contexts carry per-village individually qualifying scopes and no direct numerical comparison. D joint scope verified separately; retain other ranges as background not a merged flow.",
+  "duplicate_rule": "Unique villages per plan; repeated roles preserved. Distinct logicalpair/nativeID/endpoint/workbook/edge and dates separately counted. No effective statisticalN.",
+  "geometry": "Read previously saved edge and clipped effective WKT only; no new road/overlay/route or accident points. OriginalNode candidates not official cutlines.",
+  "future_spatial_design": "10/20/30m search alternatives only; provisional20m discussion, no definitive main until source coordinate precision and formal future authorization. Explicit ambiguity/no-match labels, no nearest forced assignment.",
+  "prohibited": [
+    "ATER4/5/6 execution",
+    "raw crash event load",
+    "model/test/cluster/weights/exposure/rates",
+    "3.3 gate revision",
+    "final student acceptance claim",
+    "Git/PROJECT edits"
+  ],
+  "case_status": "PROPOSED_PENDING_STUDENT_ACCEPTANCE",
+  "progress": 87,
+  "P21": "STOP",
+  "Yellow_B_Orange_retained": true
+}

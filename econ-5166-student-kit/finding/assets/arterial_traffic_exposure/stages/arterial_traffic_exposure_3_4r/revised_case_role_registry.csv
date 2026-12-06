@@ -1,0 +1,16 @@
+﻿plan,role_id,case_type,unit_id,case_scenario,date_scenario,reason,status,exploratory
+A,A_A_1,A,6300600008|6300600011,MAIN,E0,Preserve original first STRICT A model-gap question; shared traffic proxy is not the proposed cause,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+A,A_B_2,B,6300400010|6300400025,MAIN,W14,"Earliest narrow-date MAIN B; fixed new source/environment displayrank1, not accident direction",PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+A,A_C1_3,C1,6300300012|6300300014,MAIN,E0,Original first STRICT C1 complementary road-environment question,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+A,A_D_4,D,6300300041,MAIN,E0,Original first reference after source completeness; retain actual MAIN ranges,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+B,B_A_1,A,6300600008|6300600011,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+B,B_C1_2,C1,6300300012|6300300014,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+B,B_D_3,D,6300300041,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+C,C_B_1,B,6300400010|6300400025,MAIN,W14,Traffic-contrast plan includes first newMAIN B,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+C,C_B_2,B,6300400031|6300400040,MAIN,W14,Second distinct newMAIN B; weaker one-context coverage explicitly retained,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+C,C_A_3,A,6300600008|6300600011,MAIN,E0,Keep important original model-gap contrast,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+C,C_D_4,D,6300300041,MAIN,E0,Reference; no C1 role forced into target scale,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+D,D_C1_1,C1,6300800014|6300800015,STRICT,E0,"Existing Xinglong two-year geographic context, not new expansion; original C rank12",PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+D,D_B_2,B,6300400010|6300400025,MAIN,W14,Maintain narrow-date distinct-source question while diversifying geography,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+D,D_A_3,A,6300600008|6300600011,MAIN,E0,Keep original important model-gap contrast,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False
+D,D_D_4,D,6300300041,MAIN,E0,Reference with explicit role/source overlap cost,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False

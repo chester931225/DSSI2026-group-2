@@ -1,0 +1,13 @@
+﻿figure,title,source_tables,attribution,accident_event_points,new_spatial_matching
+figures/01_population.png,固定交通候選母體：不重新選里,village_case_input_114.csv; fixed456 polygons,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/02_distances.png,"全6,441里對環境距離；各對相依",all_candidate_village_pairs_6441.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/03_RMS_max.png,MAIN須同時通過RMS與最大差異,environment_similarity_registry.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/04_model_ratio.png,既有條件平均比值分布；不重fit,model_mean_similarity_registry.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/05_gap_model.png,A類事故與條件平均門檻；非交通效果,all_candidate_village_pairs_6441.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/06_A_pairs.png,MAIN A類：全部合格里對，含DIRECT與CONTEXT,type_A_candidate_pairs.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/07_B_all_Q6.png,全部8組Q6；MAIN沒有合格B類，不刪反向範圍,type_B_exact_scope_comparison.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/08_C_network.png,精確共享代理與道路環境差異；非獨立流量,type_C_shared_corridor_candidates.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/09_D_reference.png,D類仍須Q1/Q2/Q4與實際範圍長度,type_D_reference_candidates.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/10_sensitivity.png,固定三情境敏感度；不以最多案例取代MAIN,case_threshold_sensitivity_summary.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/11_gates.png,完整未通過條件；一里對可有多個原因,candidate_exclusion_reason_registry.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/12_candidate_geometry.png,候選地理及保存原邊；沒有事故點／新吸附,candidate_display_priority_registry.csv; saved original edges,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False

@@ -1,0 +1,37 @@
+{
+  "completed_at": "2026-12-06T01:51:43.540257+08:00",
+  "checkpoint": "CP02",
+  "Protocol_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+  "input_pins_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+  "outputs": [
+    {
+      "path": "village_case_input_114.csv",
+      "sha256": "fcca8f8eca773ff1130a99fbc29068ac6736c76338495cdf2651b4f6acf57647",
+      "bytes": 184781
+    },
+    {
+      "path": "all_candidate_village_pairs_6441.csv",
+      "sha256": "a55ef0572472537f6868d746ac1d707a1391132cd6aad1c145e2bc0a91c690ee",
+      "bytes": 7109726
+    },
+    {
+      "path": "pair_traffic_scope_eligibility.csv",
+      "sha256": "9a9ba34a685a585f0707c77681ca5b2b96ba9a3bfe4729e242a53d9effa8f470",
+      "bytes": 5930702
+    },
+    {
+      "path": "pair_source_dependency_full_registry.csv",
+      "sha256": "49c41140d68210114168e7cca262967c1e309d4ef336a5a4fe9acb22391735f2",
+      "bytes": 5703645
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "114/6441 and exact source scopes saved",
+  "remaining_next_step": "A/B/C/D gates",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,646 @@
+{
+  "task": "ATER-3.4RA",
+  "stage": "arterial_traffic_exposure_3_3r",
+  "created": "2026-12-06T11:36:34.659141+08:00",
+  "files": [
+    {
+      "stage_relative_path": "ARCHIVAL_COMPLETION_ADDENDUM.md",
+      "bytes": 1319,
+      "local_archive_sha256": "6f7deb67c6cd3076e9ab93f9191cb0307404c53bf9621bd4ab89e212efc15f36",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "ARCHIVAL_SOURCE_MAP.csv",
+      "bytes": 54000,
+      "local_archive_sha256": "f44ebd665916c17768e23c9323d3b865e021976391051e57696dde986b69d0aa",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "ARCHIVAL_SOURCE_MAP_ADDENDUM.csv",
+      "bytes": 750,
+      "local_archive_sha256": "f132b3008e158845f18bf7e25bf4bb5ed52935371732399a3873ce908189812b",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "ARCHIVE_README.md",
+      "bytes": 1662,
+      "local_archive_sha256": "6de3943567cc56f40c0f1d45ce17577de2b40c9683548ac02654b522309dd1ac",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "ATER3_3R_Review.ipynb",
+      "bytes": 1216805,
+      "local_archive_sha256": "bb5d67b02f3233a0230ea4af2787c1041114333b32662fa1c7adae0c10f059a8",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "ATER_3_3R_Completion_Report.md",
+      "bytes": 16156,
+      "local_archive_sha256": "527c67eda69112a34fc4330a16a1caa78fe270e2f3efc7406adba230fc040317",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "ATER_3_3R_Revision_Protocol.json",
+      "bytes": 5849,
+      "local_archive_sha256": "d31e7ac6422995172c87de8f5d31b47596ace4705bfa49387928afd5598b13e0",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "calendar_input_pins.json",
+      "bytes": 2649,
+      "local_archive_sha256": "0c4b75c11f38ad8dc8969ed385c227d8c2618c80932b18c8adfa5f7eda5765ff",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "calendar_schema_review.csv",
+      "bytes": 580,
+      "local_archive_sha256": "efe4aa9438668259b9950db1dd0aa256d6f968a47770c1dd3f015b39015e018f",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "calendar_source_registry.csv",
+      "bytes": 2075,
+      "local_archive_sha256": "85b8352a8bda6770f40562b3968d6a65b5e0c595830f42d82380251409474f94",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "candidate_membership_transition_registry.csv",
+      "bytes": 6642,
+      "local_archive_sha256": "bd143bcc51fee64c461bd72dfa71ab93fdcc0abca93179fd325abb6dfe355df4",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "categorical_variable_summary.csv",
+      "bytes": 208772,
+      "local_archive_sha256": "082976ad246cdef4b53a43f010e81906af93b0e1f26d3e9ab5cd8ed385dc69d3",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/acquire_calendar.py",
+      "bytes": 1673,
+      "local_archive_sha256": "bb503743add2c0357f6aee61d978d0635f7a4e2e6df45035f8a84595d2a5ca4b",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/calendar_dates.py",
+      "bytes": 5665,
+      "local_archive_sha256": "3985c9d4ad03aecfa0a438436262341299f572610ffae4e5a95ed72e3be62ebf",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/common.py",
+      "bytes": 4880,
+      "local_archive_sha256": "e11095053d5d61fab7ef34a2b974d30b19925df1eed6ec48c1cbb9cc6c56fff1",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/control.public.py",
+      "bytes": 10498,
+      "local_archive_sha256": "dc81596cbac03e51c887483cb66f2de61c2199809745574fc0d0b0d63199ad15",
+      "classification": "PUBLIC_DERIVATIVE"
+    },
+    {
+      "stage_relative_path": "code/final_scope_audit.py",
+      "bytes": 3617,
+      "local_archive_sha256": "fa28ca0606a5511fda32bab0a6742b8a4fb0a8120ce15604d088d38102a8e81d",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/presentation.py",
+      "bytes": 10981,
+      "local_archive_sha256": "3aec01a07f1681870205b065f8089586750766e721da0067ceca503fd95d36d2",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/review_tools.py",
+      "bytes": 6628,
+      "local_archive_sha256": "4810759e62b78c778d0e1ca33c19dc89e26814236de149e990c05055ec7a470e",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/revise_cases.py",
+      "bytes": 9866,
+      "local_archive_sha256": "37fb7656a838d7f021f4b460427c7756051cd3aadab4cba098645346e1b4b73c",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/selection_audit.py",
+      "bytes": 10031,
+      "local_archive_sha256": "55b479ff92fdd281f8431d9e9baae74c96bc76a7e11568e9bdc30f83071256a2",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/temporal_scopes.py",
+      "bytes": 13244,
+      "local_archive_sha256": "1d1ee7d20eeebf1452bc4eaedefcc008e2b83a04d7256263ac9c2a52d5f59420",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "code/verify.py",
+      "bytes": 9999,
+      "local_archive_sha256": "ff84e85801a9fcf7bdbce966122ed84beba68c0cf6550658df6d7a9931492f46",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/calendar/dgpa_2024.csv",
+      "bytes": 6419,
+      "local_archive_sha256": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/calendar/dgpa_2025.csv",
+      "bytes": 6029,
+      "local_archive_sha256": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP00.json",
+      "bytes": 926,
+      "local_archive_sha256": "bd4f723736734dec60e98472b5fba3847f2d446fdbed855c015a182fb3e700a7",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP01.json",
+      "bytes": 1163,
+      "local_archive_sha256": "ba77a03017d033ab4d14e1efdf17b2162b57d4a55c9671075ebecd71e624db81",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP02.json",
+      "bytes": 1491,
+      "local_archive_sha256": "96e8895f11a5d05e5d329a26d9f3caceaffed1d93411aeaf875755fc2cec913e",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP03.json",
+      "bytes": 1212,
+      "local_archive_sha256": "f11ca5e3f2c0d18dce7546c3b3a5ffa611d3f621a49dbc0e4a44c7cdfeb52733",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP04.json",
+      "bytes": 1339,
+      "local_archive_sha256": "5de7473386ed1504ae51b09106f15bd0e8d93b245daaeb0532b1719656a240ca",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP05.json",
+      "bytes": 1538,
+      "local_archive_sha256": "abe7b0087597d65c739bfd8997d8daa0e9c49be4e0bad0a5fba879f432dab144",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP06.json",
+      "bytes": 1329,
+      "local_archive_sha256": "3a3ab6d672d0752079e2bbb2a50e54dc91236a85dacc8ef9200a7443b1728f62",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP07.json",
+      "bytes": 1690,
+      "local_archive_sha256": "1b52d54bf8ab87049fec18335e792f09c18a82fabb3b58607b93d568cc589b95",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP08.json",
+      "bytes": 1270,
+      "local_archive_sha256": "2aef91ea8177e27d2b79eb4bdfb40dd0f9a2a248eb1731395dccdfc7c9242f9f",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/CP09.json",
+      "bytes": 1147,
+      "local_archive_sha256": "139943545783f846021ddd02fda609b2e544f46b7d0415055dd8b87f62b99aeb",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/earlier_attempts/pre_scope_group_review.public.csv",
+      "bytes": 9872451,
+      "local_archive_sha256": "fade10b3ffe93813fd2d917061a7dfe0d8d86563bb242dfd06625df4b888378c",
+      "classification": "PUBLIC_DERIVATIVE"
+    },
+    {
+      "stage_relative_path": "evidence/final_scope_verification.json",
+      "bytes": 356,
+      "local_archive_sha256": "6757b7ac28c96908f326842260912c3e9b2d52a0d436da600f98d9fdb0930368",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/notebook_execution.json",
+      "bytes": 272,
+      "local_archive_sha256": "71e4ec522ddc34760922456e02e62502ac836cd78d5c54209eeb9dd2d096de39",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "evidence/original_sort_implementation.json",
+      "bytes": 443,
+      "local_archive_sha256": "a02d95078345077aca83fc98ab175cdae959786eb398d52b103e475dd11fd9b0",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figure_registry.csv",
+      "bytes": 4037,
+      "local_archive_sha256": "a895ec9745810593d8645ddb66e8b27ea65bac14659ddb25a3053f1996232af2",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/01_date_flow.png",
+      "bytes": 43847,
+      "local_archive_sha256": "9905e2a84b437712b3d4cebc0a99a92e5362fe386a34f22b4c23b818b7837962",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/02_temporal_pairs.png",
+      "bytes": 43109,
+      "local_archive_sha256": "3f4090be3aa4cfbc10882a4b31750c1e8805eaff0815fc5340dd3a0bbc44c045",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/03_date_case_grid.png",
+      "bytes": 60421,
+      "local_archive_sha256": "a3355597d6822020b9d05c0768300b9dd2e9734c6174678d8ddc68c1614b770f",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/04_attrition.png",
+      "bytes": 81860,
+      "local_archive_sha256": "7e3ff197c72bf511db69db791d3601821c48bb86e32e003b94e6ddccf6826012",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/05_A_context_conversion.png",
+      "bytes": 45042,
+      "local_archive_sha256": "a10db3449e90213015e982d1c3b18829da4196c3145736230a8e19dc284c3712",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/06_B_environment_scope.png",
+      "bytes": 47415,
+      "local_archive_sha256": "fcfd46c1172daade38f93a4bb10c7180776b9a6e40bfe7629d2b0dc915fd1526",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/07_B_actual_proxy.png",
+      "bytes": 44776,
+      "local_archive_sha256": "e1afc519a98b02cfe0364ef92fd9ae7a11a901298485319b6a6dee683dba1388",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/08_span_sensitivity.png",
+      "bytes": 65415,
+      "local_archive_sha256": "aa80faccbcef630f395dfc053a701d0d2aa947d6665dcbdfb4fb65d746436017",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/09_STRICT_C1_13.png",
+      "bytes": 41598,
+      "local_archive_sha256": "2d8b17f568bb6999db827c4095fa68121eeecdc41f82ec7db6efa02f2ec5e8d4",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/10_C1_C2.png",
+      "bytes": 59374,
+      "local_archive_sha256": "8a03afb89018c2bf761c8f8de804ff9830cd2119ea4ea3d5a9301a5ed9029f5f",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/11_STRICT_D_8.png",
+      "bytes": 51690,
+      "local_archive_sha256": "cad90f6ba9a0a2bdcb26d24e143195f698b6aab011f7a25b49d4a7797ce7dced",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/12_geographic_opportunity.png",
+      "bytes": 152523,
+      "local_archive_sha256": "e143b261ac0e2d21196df6210aa76ab60be73dabed836699d2e200b186575df3",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "figures/13_source_overlap.png",
+      "bytes": 56480,
+      "local_archive_sha256": "4ccb5187b4101d24577fa31769ba0d49540b07b6e9c37678b8f3dc800a6f89b5",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "final_scope_supplement.md",
+      "bytes": 393,
+      "local_archive_sha256": "577dd44dd385b7e5937801940afd370181a4e82bac142d24fbc7678aeada7677",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "git_preflight.json",
+      "bytes": 605,
+      "local_archive_sha256": "17124e28df9d023e3f3aed0d665eb21eb4405f41a54c88db7b66e8fe818f6a00",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "helper_provenance.json",
+      "bytes": 770,
+      "local_archive_sha256": "f7c4510aa9dd8f7dae3f02c4637c961df2dee011b7618a1ce3702ce3b7c83599",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "independent_E0_case_gate_reproduction.csv",
+      "bytes": 179,
+      "local_archive_sha256": "1ffd441a446e7c5bde33b0068e34ba42d37fe8ff0ea7c9ede40d26183d652d33",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "independent_verification.json",
+      "bytes": 779,
+      "local_archive_sha256": "100ea5ea47e1a5509b19847006a5c60d19aec30e00faa5ad7cf209ff1652d66b",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "LICENSE_AND_SOURCE_NOTICES.md",
+      "bytes": 1132,
+      "local_archive_sha256": "3f0afb3088f61c479f6fe3db16ffbb4e050af76a769574dc647c6deaab4b63a3",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "native_scope_date_profiles.csv",
+      "bytes": 631467,
+      "local_archive_sha256": "ebef05fe19ae8c7b84b797e991279e9b435fc6576b1ef7a4f849f27d235cb8fa",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "numeric_variable_summary.csv",
+      "bytes": 26765,
+      "local_archive_sha256": "e9c1acd37ce76379f50605b8926f45e8948c414d56887e0c2ba1caad6fd5b571",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "official_calendar_daytype_731.csv",
+      "bytes": 105021,
+      "local_archive_sha256": "1bc7057652dc621bd49a12cce4534bb1e7882f2bf6180b6a9fb645672eb931da",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "original_case_selection_audit.csv",
+      "bytes": 33259,
+      "local_archive_sha256": "ac4589ca03ea044377bd8b58f4a177eb9284e5cf3ad58d5795a89e86a66d6bea",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "original_E0_reproduction_audit.csv",
+      "bytes": 588,
+      "local_archive_sha256": "11715aae0924011da02851d4bde78c514acf7626f8fd7b8a44517f2bd606fef1",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "original_selected_environment_quintiles.csv",
+      "bytes": 15790,
+      "local_archive_sha256": "6ca8c1fa90f18d0128eef95bc32de5657b940446c67f20f0bf3d66c218df2a5e",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "ORIGINAL_SOURCE_SEAL_REFERENCE.json",
+      "bytes": 490,
+      "local_archive_sha256": "cc9396b81d473c6ba4b226282922a0b855b289cbe5e28e2db631f077b1916482",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "output_manifest.json",
+      "bytes": 17148,
+      "local_archive_sha256": "164019bec73f0096c82c88a86f1129097bd7cf4a18b175e43ced50bc6e7c70b5",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "processing_attempt_log.json",
+      "bytes": 1149,
+      "local_archive_sha256": "f7bce70d7316ddac9813524936488b000b1fbe3f2486d182d885f2f6c2f2d05f",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "PROGRAM_REDACTION_NOTICE.md",
+      "bytes": 465,
+      "local_archive_sha256": "48d8b10c59d8aae5b36b68a5d7d41315ea892e479fbb66a3e19881a0109f4eb7",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "q6_date_only_exclusion_registry.csv",
+      "bytes": 604995,
+      "local_archive_sha256": "0ec18ffbdd673d19bc41241479e35bc8c42bc8b9267fb15e92d8030d0d6232be",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "q6_temporal_pair_registry.csv",
+      "bytes": 101146,
+      "local_archive_sha256": "e8c7a5610a9fbd1f63ebd79a5a92d335e5a744bff56c7cdc0ae3667b7186f971",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "q6_temporal_qualification_registry.csv",
+      "bytes": 395873,
+      "local_archive_sha256": "fdb2738968b6fefdef38bfbdb03f96a9df6330f6bb71c10bf020c3ff23ee1f3c",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "README.md",
+      "bytes": 309,
+      "local_archive_sha256": "2f97a4d8721cfdfe53de011265431c0ce215a394eae4b1d0fec0de8591ecf574",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "REPLAY_PATH_MAPPING.md",
+      "bytes": 1382,
+      "local_archive_sha256": "51c83d5370eae74b176a89d60e95d05e4c5a5d26e6dc22b5b3afb9b116b99dee",
+      "classification": "GENERATED_SUPPORT"
+    },
+    {
+      "stage_relative_path": "revised_case_display_priority_registry.csv",
+      "bytes": 204573,
+      "local_archive_sha256": "5ee6f6b1df1e44b61e2dd129f3b50fa7d78267cce8eedb51baf0df2c8b99a9a2",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "revised_case_type_overlap_registry.csv",
+      "bytes": 7640204,
+      "local_archive_sha256": "b5d53ecbb2ec3abc34ee9b5fdb9ff4ce2219e9c47ed68a8c1f70c8cf3a80ed02",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "revised_pair_gate_registry.csv",
+      "bytes": 12386901,
+      "local_archive_sha256": "30a7470a4f8b201719fb2eb991f13c1767bfbc88e009ceb986844595c0c173ae",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "revised_type_A_display_priority_registry.csv",
+      "bytes": 1037237,
+      "local_archive_sha256": "52e6dd729cf97d0ec222aa352e9c475d6472949e69d2ea5c750f1c4fc4808d09",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "scope_pair_date_compatibility_registry.public.csv",
+      "bytes": 10210944,
+      "local_archive_sha256": "c2d9b2eeaaecba5e650045c3ae8c038945b31c10f157587d81d1ef781741747f",
+      "classification": "PUBLIC_DERIVATIVE"
+    },
+    {
+      "stage_relative_path": "source_dependency_scope_addendum.json",
+      "bytes": 1018,
+      "local_archive_sha256": "b6529e47132b149899d4075c0c98453fe64090d4505407463390164a798a3e1b",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "source_input_pins.json",
+      "bytes": 57709,
+      "local_archive_sha256": "010a729b3888e49d9fe45bfc7355836985e1dfd609c9fa0bdcc5a5faa64eaef7",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "station_date_validation_registry.csv",
+      "bytes": 316962,
+      "local_archive_sha256": "fd90449a51152b775f0045a97bb73c8faa021294a6712cf9f022d74361f6777b",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "student_authorization_ATER3_3R_3_4R.txt",
+      "bytes": 48149,
+      "local_archive_sha256": "f31280de0d2356a4c400493b6cbbe6b2f43015f2fa9ed3ec19eaf1a6305ad521",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "temporal_by_case_threshold_summary.csv",
+      "bytes": 3121,
+      "local_archive_sha256": "dd4c5589538bbdfabdd2a636840b5d10766c306da7541b8ec5f121cef9339285",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "temporal_decision_summary.csv",
+      "bytes": 182,
+      "local_archive_sha256": "e90d9308ccb170c80edb80c36ecdc02fbac8330b8e133b41e1eed63383919438",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "temporal_gate_attrition_summary.csv",
+      "bytes": 1481,
+      "local_archive_sha256": "cd5f75d87e5ffbff050bf2e7657c4b80490f4279c899d681e89b7afdfe65df07",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "temporal_scenario_registry.csv",
+      "bytes": 343,
+      "local_archive_sha256": "865aa5c8140fb5b580bc21f6aaa42e66731e2cb44447eca19b9ba75384b43f98",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "temporal_scope_span_sensitivity.csv",
+      "bytes": 459,
+      "local_archive_sha256": "dfc318cf104460d2750777d54708b4e0f119ce87f127446f7c88f4ce80e39b1e",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_A_all_scope_application.csv",
+      "bytes": 210821,
+      "local_archive_sha256": "c3516876bbfca3f4b53608fdf803700ec75adfe98b31cc32b1cc0337528d71dc",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_A_context_conversion_registry.csv",
+      "bytes": 4197,
+      "local_archive_sha256": "604f17e64c8c63a470f95407de531ea5df6fd415f300072a436c9c4477011d73",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_A_distinct_source_comparison.csv",
+      "bytes": 11625,
+      "local_archive_sha256": "1047fa57559b475f6a406e82876afdb1f09b1c39290ac81ff1238a5e45eded28",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_A_revised_direct_context_registry.csv",
+      "bytes": 404761,
+      "local_archive_sha256": "6c559ba80fcd57aa2ea45941c3843329da21deb36a6b43dd99d0448f321e9195",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_AB_overlap_registry.csv",
+      "bytes": 1769,
+      "local_archive_sha256": "1bf407720dff50ba7c7bad034908356cb223cc1456455867a93794610f094509",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_B_all_scope_comparison.public.csv",
+      "bytes": 483401,
+      "local_archive_sha256": "c43a2066ead96aa6be8f00365da7a032655e00d21b66d8b49c194c033381dcdd",
+      "classification": "PUBLIC_DERIVATIVE"
+    },
+    {
+      "stage_relative_path": "type_B_temporal_case_registry.csv",
+      "bytes": 185085,
+      "local_archive_sha256": "c310a31b6d2a4651dd5e195be47125d541556ac39dffe778dc4107ee83fa1a4f",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_C1_MAIN_49_comparison.csv",
+      "bytes": 327274,
+      "local_archive_sha256": "299e270a89ad8416f5d914ef43c5f5760557ad441b9e34c7cf96843c0dcf6aae",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_C1_preservation_audit.csv",
+      "bytes": 131,
+      "local_archive_sha256": "f2091d064e190261e591261e261b49a2b9569ead4ab1bf4719058a649761726a",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_C1_STRICT_13_comparison.csv",
+      "bytes": 88358,
+      "local_archive_sha256": "ac61617453012db5493aced1390d225a4867f6c295bb2ea9da07cdb6577de327",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_C2_partial_shared_registry.csv",
+      "bytes": 1718132,
+      "local_archive_sha256": "05f2a05efb43cd423be5eb79e49cbe5e549bb8b9efc94758ea20e15bce26215d",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_C2_temporal_comparison.public.csv",
+      "bytes": 4463335,
+      "local_archive_sha256": "b0cfb87ff9be60b7ab6f9ff86c4c6b2da90ac29db5606c0c6c922783917a00d0",
+      "classification": "PUBLIC_DERIVATIVE"
+    },
+    {
+      "stage_relative_path": "type_D_all_reference_environment_quintiles.csv",
+      "bytes": 24878,
+      "local_archive_sha256": "39e8800f59b404bad84fff8a5dac43cde03d6a36d28f9c7541a34367b82f09be",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_D_MAIN_19_comparison.csv",
+      "bytes": 323494,
+      "local_archive_sha256": "55f0ce011e65c720a5e79bf3e68704d56a12eba53371094d3b26c7602f186576",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "type_D_STRICT_8_comparison.csv",
+      "bytes": 134033,
+      "local_archive_sha256": "9efbad3a1e0f2c9341dd381a90da14e776317259876b4721ef3694de45b71f28",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "unresolved_date_semantics_registry.csv",
+      "bytes": 33176,
+      "local_archive_sha256": "cbdd10091afb3279e69cba9b39d4cc7da56e2c7f611f0c75107731f39feb0dd8",
+      "classification": "EXACT_COPY"
+    },
+    {
+      "stage_relative_path": "verify_archive_subset.py",
+      "bytes": 624,
+      "local_archive_sha256": "e992570a5c66bf7df2a1d0527bc66761098251483f73bdf734ee2bf16dc8abd9",
+      "classification": "GENERATED_SUPPORT"
+    }
+  ],
+  "file_count_excluding_seals": 105,
+  "excluded": [
+    "archive_subset_manifest.json",
+    "archive_joint_subset_manifest.json"
+  ],
+  "original_research_full_seal_sha256": "164019bec73f0096c82c88a86f1129097bd7cf4a18b175e43ced50bc6e7c70b5",
+  "not_original_full_seal": true,
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,12 @@
+﻿plan,case_type,unit_id,scenario,reason,status,role_id,strict_qualified,exploratory_not_MAIN
+A,A,6300600008|6300600011,MAIN,Frozen display priority,PROPOSED_PENDING_STUDENT_ACCEPTANCE,A_A_1,True,False
+A,C,6300300012|6300300014,MAIN,MAIN B absent -> C1 complementary question,PROPOSED_PENDING_STUDENT_ACCEPTANCE,A_C_2,True,False
+A,C,6300600006|6300600015,MAIN,Complementary MAIN case with a new road,PROPOSED_PENDING_STUDENT_ACCEPTANCE,A_C_3,True,False
+A,D,6300300041,MAIN,Frozen display priority,PROPOSED_PENDING_STUDENT_ACCEPTANCE,A_D_4,True,False
+B,A,6300600008|6300600011,MAIN,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,B_A_1,True,False
+B,C,6300300012|6300300014,MAIN,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,B_C_2,True,False
+B,D,6300300041,MAIN,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,B_D_3,True,False
+C,C,6300800014|6300800015,MAIN,MAIN C1 saved Xinglong crossyear alternative context,PROPOSED_PENDING_STUDENT_ACCEPTANCE,C_C_1,True,False
+C,A,6300300010|6300300049,MAIN,Next frozen MAIN A alternative; not accident-direction optimization,PROPOSED_PENDING_STUDENT_ACCEPTANCE,C_A_2,False,False
+C,D,6300300041,MAIN,Frozen display priority,PROPOSED_PENDING_STUDENT_ACCEPTANCE,C_D_3,True,False
+C,B,6300300007|6300300010,RELAXED,Exploratory alternative only; original MAIN environmental gates failed; never upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,C_B_4,False,True

@@ -1,0 +1,37 @@
+{
+  "completed_at": "2026-12-06T10:28:08.420529+08:00",
+  "checkpoint": "CP08",
+  "Protocol_sha256": "d31e7ac6422995172c87de8f5d31b47596ace4705bfa49387928afd5598b13e0",
+  "input_pins_sha256": "010a729b3888e49d9fe45bfc7355836985e1dfd609c9fa0bdcc5a5faa64eaef7",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "100ea5ea47e1a5509b19847006a5c60d19aec30e00faa5ad7cf209ff1652d66b",
+      "bytes": 779
+    },
+    {
+      "path": "ATER3_3R_Review.ipynb",
+      "sha256": "bb5d67b02f3233a0230ea4af2787c1041114333b32662fa1c7adae0c10f059a8",
+      "bytes": 1216805
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "a895ec9745810593d8645ddb66e8b27ea65bac14659ddb25a3053f1996232af2",
+      "bytes": 4037
+    },
+    {
+      "path": "ATER_3_3R_Completion_Report.md",
+      "sha256": "527c67eda69112a34fc4330a16a1caa78fe270e2f3efc7406adba230fc040317",
+      "bytes": 16156
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "3.3R independent technical PASS and saved Review",
+  "remaining_next_step": "Seal3.3R then read fixedSHA for3.4R",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

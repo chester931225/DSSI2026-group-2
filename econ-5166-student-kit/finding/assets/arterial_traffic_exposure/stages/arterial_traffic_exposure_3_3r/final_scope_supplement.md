@@ -1,0 +1,2 @@
+# 最終補充
+revised_type_A_display_priority_registry.csv保留新A顯示次序；原A排序另存不覆寫。type_D_all_reference_environment_quintiles.csv為全部19個MAIN／8個STRICT D的固定全456環境分位，含重複0切點。官方兩份原CSV的731日型及星期另以標準庫重讀核對。此補充不改任何資格或原數；見evidence/final_scope_verification.json。

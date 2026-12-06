@@ -1,0 +1,3 @@
+# 方案選擇理由
+所有案例均PROPOSED_PENDING_STUDENT_ACCEPTANCE。Plan A依事前規則先取MAIN A（DIRECT／STRICT優先），B MAIN不存在則取C1，再加入不同道路C1及D，沒有依B/C事故方向排序；Plan B保留STRICT優先，可少於6里；Plan C先使用興隆跨年地理情境，再取其他MAIN A及D，如原RELAXED B可容納則明示探索性而非MAIN。地理多樣性不能使不合格者升格。
+同里多角色只算一里。全部適用範圍另存selected_pair_scope_registry及selected_candidate_traffic_scope_registry；個別原生事件不是全里交通量。共享来源不是控制真实暴露，C1同一代理在不同里数值相同是来源定义而非两个独立测量。MAIN B缺席不得以替代门槛掩盖。各方案工程成本以来源、原边、范围及未完成语意义务呈现，不捏造工时。不执行道路事故配对或活动效果估计。

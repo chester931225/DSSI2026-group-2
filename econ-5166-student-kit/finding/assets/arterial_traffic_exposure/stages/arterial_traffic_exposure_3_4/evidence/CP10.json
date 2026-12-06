@@ -1,0 +1,42 @@
+{
+  "completed_at": "2026-12-06T02:04:36.137540+08:00",
+  "checkpoint": "CP10",
+  "Protocol_sha256": "b1b2a2f34afff0ddb5c7d4756c96d6295c19c375e6f2d4b3132e6b25559bf30c",
+  "input_pins_sha256": "30b671c10beac464bd2acd101c1d1b44ca26d3f2e041d195d6ad7eaa93b05a92",
+  "outputs": [
+    {
+      "path": "ATER_4_Spatial_Matching_Design.md",
+      "sha256": "6332d946a79af6915fb93cf1226a9a6b3f6ed080bf9155cb7fb4ebd1b29ae083",
+      "bytes": 3650
+    },
+    {
+      "path": "ATER_4_Vehicle_Semantics_Audit_Design.md",
+      "sha256": "949447c23bef81867228a5ce2c5e6334c454d25a7253a9351174ea99d01e064d",
+      "bytes": 1497
+    },
+    {
+      "path": "ATER_5_Case_Analysis_Design.md",
+      "sha256": "e055386aa9c61f01e6a8d598e665912b26adf92a0de54587d4fcebad32e4aae4",
+      "bytes": 2550
+    },
+    {
+      "path": "ATER_6_Research_Integration_Framework.md",
+      "sha256": "f21c693ce48d26f295082c4e984ef9c384350e0a0441963cddd250932cc8431d",
+      "bytes": 1702
+    },
+    {
+      "path": "case_analysis_unit_registry.csv",
+      "sha256": "f2d152ae9005f521cc17531ddb562472e192736c4d68ff36936e684b5f98d0f4",
+      "bytes": 25576
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Future research contracts only; no events or matching executed",
+  "remaining_next_step": "Figures/Notebook/independent verification",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

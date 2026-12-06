@@ -1,0 +1,32 @@
+{
+  "completed_at": "2026-12-06T02:10:15.799558+08:00",
+  "checkpoint": "CP11",
+  "Protocol_sha256": "b1b2a2f34afff0ddb5c7d4756c96d6295c19c375e6f2d4b3132e6b25559bf30c",
+  "input_pins_sha256": "30b671c10beac464bd2acd101c1d1b44ca26d3f2e041d195d6ad7eaa93b05a92",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "564e774735d65dd83fca8f537029cbd10bc09fb8da1edd23d7a0bc2b284feabe",
+      "bytes": 1094
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "ab8e03189ef73ba4ca6dab44bac8993912616508e591335cd88ea444885ae8fa",
+      "bytes": 3927
+    },
+    {
+      "path": "ATER3_4_Review.ipynb",
+      "sha256": "270524c988e65c972152885f46ad83bcc91331cea604f8342b6fc0349898b5e6",
+      "bytes": 3176889
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "3.4 independent roles/scopes/geometry/cards/Review PASS",
+  "remaining_next_step": "Final report/archival proposal/manifest then STOP",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

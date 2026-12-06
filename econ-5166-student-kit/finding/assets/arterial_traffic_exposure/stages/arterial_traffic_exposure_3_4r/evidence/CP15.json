@@ -1,0 +1,52 @@
+{
+  "completed_at": "2026-12-06T10:44:18.366768+08:00",
+  "checkpoint": "CP15",
+  "Protocol_sha256": "66eaaa67f7dea8b12040202c306bef8a4e65117de3a2847119a0b81a91dfa79a",
+  "input_pins_sha256": "af9e9e240dd035253af5a2af2316e5b5d6ec3d6cfc1537bbfac79588ebdacb3f",
+  "outputs": [
+    {
+      "path": "FINAL_DELIVERY_STATUS.md",
+      "sha256": "96ddddbeda1c697c92bf119b9c2fcf9c73a9e553986050ba3f2ca92db8b3fe1a",
+      "bytes": 2070
+    },
+    {
+      "path": "proposed_git_archive_allowlist.csv",
+      "sha256": "ca9e234176499adbb2243af3792c7f1d7b3733085e868dd7d50d93e1315b233b",
+      "bytes": 314353
+    },
+    {
+      "path": "incremental_publication_review.csv",
+      "sha256": "84e0c471b7e9efe790b6e00ed4df8f1a9454cdc28753d7972df551f18fd994f1",
+      "bytes": 339375
+    },
+    {
+      "path": "proposed_archive_source_mapping.csv",
+      "sha256": "4b00869b2eb746645f0d7306148696b8cec85efbbd6c1740419cfee18efe662e",
+      "bytes": 164259
+    },
+    {
+      "path": "publication_closeout_addendum.csv",
+      "sha256": "c648e8d0d666be97f6bc402d17d972be25be64e650f4ced235569e575c5ff63f",
+      "bytes": 1266
+    },
+    {
+      "path": "evidence/publication_proposal_verification.json",
+      "sha256": "d4840c0b81a0b4921a2b9b5c45348f1202ee85f1fcc9a7da297dcc4bae36f38e",
+      "bytes": 462
+    },
+    {
+      "path": "evidence/final_scope_verification.json",
+      "sha256": "8eaf8c137537f5185fa40008bed444fbeea7de96ae750dac43090892f6285e18",
+      "bytes": 417
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Both revisions complete, independentPASS; fourstage archival proposal only",
+  "remaining_next_step": "STOP: student research acceptance then separate archival/ATER4+5+6 authorization",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

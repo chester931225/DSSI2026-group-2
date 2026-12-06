@@ -1,0 +1,112 @@
+{
+  "completed_at": "2026-12-06T10:34:16.195916+08:00",
+  "checkpoint": "CP12",
+  "Protocol_sha256": "66eaaa67f7dea8b12040202c306bef8a4e65117de3a2847119a0b81a91dfa79a",
+  "input_pins_sha256": "af9e9e240dd035253af5a2af2316e5b5d6ec3d6cfc1537bbfac79588ebdacb3f",
+  "outputs": [
+    {
+      "path": "selected_vs_alternative_candidate_registry.csv",
+      "sha256": "b1e0813d2e1e7ea4c49a5bc52956bbe886571aa3586ad2c05dbb408080ed377f",
+      "bytes": 11895
+    },
+    {
+      "path": "case_role_qualification_evidence.csv",
+      "sha256": "686cf2174f820c4c75df4af1a9a6be74d0282ee36db5fe8da32cdca3a3575776",
+      "bytes": 3411
+    },
+    {
+      "path": "revised_case_research_question_matrix.csv",
+      "sha256": "22f5c3c8aa5b9c3b086b0a7f21a927188c7d7bd5e2c44caf12c5abec944d6c59",
+      "bytes": 8912
+    },
+    {
+      "path": "case_cards/6300300012.md",
+      "sha256": "1289762ee00a34737b22095a190441590563554a05ff120300a27746f5de24be",
+      "bytes": 8346
+    },
+    {
+      "path": "case_cards/6300300014.md",
+      "sha256": "9d58e442fd9e976dda6d9a85d773051b4dd7b05b66d00c89c9a55ad0afec7105",
+      "bytes": 8346
+    },
+    {
+      "path": "case_cards/6300300041.md",
+      "sha256": "b30c87e210ba81ce38b4bad1fd7443dfefd85d700c318b55b6e20e1fae0eccea",
+      "bytes": 18225
+    },
+    {
+      "path": "case_cards/6300400010.md",
+      "sha256": "311e8a7fe86bb19926630dc9e71abea87e9c317f7df049e265253a8c43e59066",
+      "bytes": 5561
+    },
+    {
+      "path": "case_cards/6300400025.md",
+      "sha256": "e062edac7e03c1d5e29ed18daaba5abc77c0b33e4835a58cde5f34280631ea33",
+      "bytes": 5560
+    },
+    {
+      "path": "case_cards/6300400031.md",
+      "sha256": "8a05fd73c658aff8c9dca75b95ed3db95daacd9a7e5ad73558e18cc45b5fd59c",
+      "bytes": 3999
+    },
+    {
+      "path": "case_cards/6300400040.md",
+      "sha256": "ca69b1d73c4c4dfaa9e2a7713a016da736b842811c2f996649b9846011df6eed",
+      "bytes": 4000
+    },
+    {
+      "path": "case_cards/6300600008.md",
+      "sha256": "8c4823b1118fbec65cb541d2903989ba8f82db0dad8e5f8470b25cb9c428ed45",
+      "bytes": 8673
+    },
+    {
+      "path": "case_cards/6300600011.md",
+      "sha256": "d7b687c313eb241ca8828199bd360b8e671aee43dc9a100a3df4ed2b538c78de",
+      "bytes": 8673
+    },
+    {
+      "path": "case_cards/6300800014.md",
+      "sha256": "fd49b8c78eda2e803fbe7b8778004a9542459799c84f3db6ae7840ee45b76ea9",
+      "bytes": 8155
+    },
+    {
+      "path": "case_cards/6300800015.md",
+      "sha256": "22f6842bdb8d4e642919e3282584dbf223ca3f1f4d6eed23f4012f5bc72b6e88",
+      "bytes": 8155
+    },
+    {
+      "path": "pair_cards/6300300012_6300300014.md",
+      "sha256": "49bde67fc6456f4d7037063b94397cf3930d39aa601d0f6e18b019ac93512b53",
+      "bytes": 15365
+    },
+    {
+      "path": "pair_cards/6300400010_6300400025.md",
+      "sha256": "56d846e935ee927c895c948129db53d4e8fe2c8c4da537f26ea04a8370c917c1",
+      "bytes": 8882
+    },
+    {
+      "path": "pair_cards/6300400031_6300400040.md",
+      "sha256": "14d3e2ddb186eb011c770b1768de0da0685c6edd8beb3f11f9300323230ede84",
+      "bytes": 5378
+    },
+    {
+      "path": "pair_cards/6300600008_6300600011.md",
+      "sha256": "0238045b517b089293d80baab01bf90c91578d546019441625c8136ded0129de",
+      "bytes": 17781
+    },
+    {
+      "path": "pair_cards/6300800014_6300800015.md",
+      "sha256": "3cc92488b0fbdf6368f34bf563f59f7f00b553669a85832b75da068d1de78eac",
+      "bytes": 13733
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "All revised cards and qualified alternatives with actual values saved",
+  "remaining_next_step": "RevisedATER4/5/6 contracts only",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

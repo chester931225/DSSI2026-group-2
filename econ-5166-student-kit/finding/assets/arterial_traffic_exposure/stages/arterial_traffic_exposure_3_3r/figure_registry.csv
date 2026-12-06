@@ -1,0 +1,14 @@
+﻿figure,title,source_tables,attribution,accident_event_points,new_spatial_matching
+figures/01_date_flow.png,日期核對：原生觀測與已保存星期衝突,native_scope_date_profiles.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/02_temporal_pairs.png,114池內不同來源日期資格（不是新增原Q6）,q6_temporal_pair_registry.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/03_date_case_grid.png,日期與原三種案例門檻交叉：B,temporal_by_case_threshold_summary.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/04_attrition.png,不同來源資格逐層耗損,temporal_gate_attrition_summary.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/05_A_context_conversion.png,原35組MAIN CONTEXT：新增不同來源機會,type_A_context_conversion_registry.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/06_B_environment_scope.png,MAIN B環境與實際範圍；重複日期情境另列,type_B_temporal_case_registry.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/07_B_actual_proxy.png,不同來源B原生數值；車種／窗逐列分開,type_B_all_scope_comparison.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/08_span_sensitivity.png,另加自身與四端點跨度限制（不施於E0）,temporal_scope_span_sensitivity.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/09_STRICT_C1_13.png,完整13組STRICT C1：原MAIN列數完整性,type_C1_STRICT_13_comparison.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/10_C1_C2.png,C1原資格不變；C2為另立探索性設計,temporal_by_case_threshold_summary.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/11_STRICT_D_8.png,完整8個STRICT D：MAIN100m與STRICT200m須分開,type_D_STRICT_8_comparison.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/12_geographic_opportunity.png,固定114池中的新日期機會,q6_temporal_pair_registry.csv；固定里界,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False
+figures/13_source_overlap.png,來源依賴：單一區段不共享仍可能整組共享,scope_pair_date_compatibility_registry.csv,既有臺北市研究／交工處及固定456里界；©OpenStreetMap contributors / ODbL。指定日原生事件代理，非完整交通暴露；Outcome-aware目的性案例。,False,False

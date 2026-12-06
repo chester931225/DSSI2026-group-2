@@ -1,0 +1,6 @@
+# 封存完成範圍補充
+ARCHIVE_README中的來源件數／HOLD為CP06首次建立副本時的快照；最後精確範圍以本stage archive_subset_manifest.json、修訂3.4R的archive_joint_subset_manifest.json及本輪Completion Report為準。
+後續發布審查補充：3份必要保存幾何的電話型態匹配經確認為WKT小數，原樣納入；2份含本機授權附件路徑的control.py原件仍本機，另製control.public.py，僅遮蔽1個字串，原SHA與差異記錄保留；沒有執行衍生程式。資料庫署名／ODbL仍適用，未因私人Repository免審。
+原fullseal output_manifest.json保留研究完整來源身分，不代表所有其成員都發布。新subset排除自身；修訂3.4R另排除jointseal避免循環，jointseal反向包含四個subset與三份獲准修改的導航，並排除jointseal自身。
+原導航bytes保存在修訂3.4R navigation_history，舊seal與expected不改；舊root驗證器對新導航的3差異是授權追加，新的joint驗證器同時核對舊快照及新bytes。原封存其餘檔案未改。
+所有原方案／失敗／反向證據仍可追溯；現行七里接受另記，不修改PROPOSED歷史。缺完整本機來源不能用public投影冒充精確重播。此輪未執行研究、Notebook或ATER4/5/6；正式87%，P21 STOP。

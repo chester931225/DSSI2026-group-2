@@ -1,0 +1,2 @@
+# 程式遮蔽版說明
+code/control.public.py僅將一個本機使用者授權附件路徑字串改為LOCAL_STUDENT_AUTHORIZATION_ATTACHMENT_REQUIRED.txt；原code/control.py及原SHA保持受控本機。沒有執行此衍生程式，沒有更改模型、資格或研究值。精確重播須恢復原目錄與授權資料，使用本機原程式，不以public版冒充原bytes。來源映射另見ARCHIVAL_SOURCE_MAP_ADDENDUM.csv；完整full seal仍指原檔。

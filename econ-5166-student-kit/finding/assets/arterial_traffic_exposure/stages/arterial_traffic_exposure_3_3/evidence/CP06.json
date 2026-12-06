@@ -1,0 +1,37 @@
+{
+  "completed_at": "2026-12-06T01:58:12.265810+08:00",
+  "checkpoint": "CP06",
+  "Protocol_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+  "input_pins_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "3449182709212cbe9826db6419e61ba0a3b0961a7e6c82c1cd59fedd0f9f4148",
+      "bytes": 747
+    },
+    {
+      "path": "ATER_3_3_Completion_Report.md",
+      "sha256": "b236d13962f58a759349114dba63f7f445f1eb847b3ff069b2c0c25245b51290",
+      "bytes": 5441
+    },
+    {
+      "path": "scope_threshold_qualification.csv",
+      "sha256": "ac4997a260e7ed0bede3f521c7c244cbfc4fbcd133e7682cff421f1e146b0299",
+      "bytes": 1034648
+    },
+    {
+      "path": "proposed_git_archive_allowlist.csv",
+      "sha256": "f96d7191904bb9adf8fbfb5a431213776acf6f8368ad154414e72a70f697b792",
+      "bytes": 28596
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "3.3技术PASS; final files frozen by manifest immediately after this checkpoint",
+  "remaining_next_step": "CP07 fixedSHA3.4 design; never change3.3 gates",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

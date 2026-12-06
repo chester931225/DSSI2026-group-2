@@ -1,0 +1,13 @@
+{
+  "created": "2026-12-06",
+  "status": "ORIGINAL_DEPENDENCY_IMPLEMENTATION_CLARIFICATION_NOT_NEW_THRESHOLD",
+  "original_source": "data/temp/arterial_traffic_exposure_3_1c/code/integrate.py",
+  "original_source_sha256": "87f7cc9361cb9c09cc4b4876d504183aa07de2ffc5bff18966dfaec9c71a07fb",
+  "original_implementation": "evidence(vv[v],True) unions all rows in same version/year/metric/window/road/direction/ordered-date group before direct-source checks",
+  "preserved_failed_attempt": "evidence/earlier_attempts/pre_scope_group_review.csv",
+  "failed_attempt_sha256": "707378babcc6c1d3360b4655adfd41ba228958ab4056b3cc5fea897ac77b628f",
+  "incorrect_row_only_E0_scopes": 48,
+  "original_expected_scopes": 36,
+  "difference": 12,
+  "resolution": "Source-group unions define distinct-source qualification; individual endpoint means/lengths remain separately retained, never aggregated. Group date conflict not removed by picking a favorable row. E0 scope set must reproduce before new effects interpreted."
+}

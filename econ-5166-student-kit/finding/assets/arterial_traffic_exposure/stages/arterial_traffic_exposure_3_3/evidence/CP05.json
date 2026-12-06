@@ -1,0 +1,32 @@
+{
+  "completed_at": "2026-12-06T01:56:38.123338+08:00",
+  "checkpoint": "CP05",
+  "Protocol_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+  "input_pins_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "3449182709212cbe9826db6419e61ba0a3b0961a7e6c82c1cd59fedd0f9f4148",
+      "bytes": 747
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "10a5cd61f44584bf4d3fb50124645f09601a58cc4db903652fe33504882a64bb",
+      "bytes": 3727
+    },
+    {
+      "path": "ATER3_3_Review.ipynb",
+      "sha256": "5e1fbd17d581c4d762826eacc03672ce8f2936e66fb77f220759bf73e2a90d16",
+      "bytes": 1805163
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Independent calculations/lengths/source+Git protection/Review PASS",
+  "remaining_next_step": "Seal3.3 then fixed-input3.4",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

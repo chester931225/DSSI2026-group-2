@@ -1,0 +1,53 @@
+﻿plan,role_id,case_type,unit_id,case_scenario,date_scenario,reason,status,exploratory,village_id,district_name,village_name,original_104_flag,new_10_flag
+A,A_A_1,A,6300600008|6300600011,MAIN,E0,Preserve original first STRICT A model-gap question; shared traffic proxy is not the proposed cause,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600008,大同區,光能里,True,False
+A,A_A_1,A,6300600008|6300600011,MAIN,E0,Preserve original first STRICT A model-gap question; shared traffic proxy is not the proposed cause,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600011,大同區,雙連里,True,False
+A,A_B_2,B,6300400010|6300400025,MAIN,W14,"Earliest narrow-date MAIN B; fixed new source/environment displayrank1, not accident direction",PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400010,中山區,恆安里,True,False
+A,A_B_2,B,6300400010|6300400025,MAIN,W14,"Earliest narrow-date MAIN B; fixed new source/environment displayrank1, not accident direction",PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400025,中山區,行仁里,True,False
+A,A_C1_3,C1,6300300012|6300300014,MAIN,E0,Original first STRICT C1 complementary road-environment question,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300012,大安區,龍泉里,True,False
+A,A_C1_3,C1,6300300012|6300300014,MAIN,E0,Original first STRICT C1 complementary road-environment question,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300014,大安區,古莊里,True,False
+A,A_D_4,D,6300300041,MAIN,E0,Original first reference after source completeness; retain actual MAIN ranges,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+B,B_A_1,A,6300600008|6300600011,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600008,大同區,光能里,True,False
+B,B_A_1,A,6300600008|6300600011,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600011,大同區,雙連里,True,False
+B,B_C1_2,C1,6300300012|6300300014,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300012,大安區,龍泉里,True,False
+B,B_C1_2,C1,6300300012|6300300014,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300014,大安區,古莊里,True,False
+B,B_D_3,D,6300300041,STRICT,E0,Conservative original E0/STRICT200m; fewer than6 villages allowed,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+C,C_B_1,B,6300400010|6300400025,MAIN,W14,Traffic-contrast plan includes first newMAIN B,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400010,中山區,恆安里,True,False
+C,C_B_1,B,6300400010|6300400025,MAIN,W14,Traffic-contrast plan includes first newMAIN B,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400025,中山區,行仁里,True,False
+C,C_B_2,B,6300400031|6300400040,MAIN,W14,Second distinct newMAIN B; weaker one-context coverage explicitly retained,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400031,中山區,中原里,True,False
+C,C_B_2,B,6300400031|6300400040,MAIN,W14,Second distinct newMAIN B; weaker one-context coverage explicitly retained,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400040,中山區,復華里,True,False
+C,C_A_3,A,6300600008|6300600011,MAIN,E0,Keep important original model-gap contrast,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600008,大同區,光能里,True,False
+C,C_A_3,A,6300600008|6300600011,MAIN,E0,Keep important original model-gap contrast,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600011,大同區,雙連里,True,False
+C,C_D_4,D,6300300041,MAIN,E0,Reference; no C1 role forced into target scale,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+D,D_C1_1,C1,6300800014|6300800015,STRICT,E0,"Existing Xinglong two-year geographic context, not new expansion; original C rank12",PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300800014,文山區,興光里,False,True
+D,D_C1_1,C1,6300800014|6300800015,STRICT,E0,"Existing Xinglong two-year geographic context, not new expansion; original C rank12",PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300800015,文山區,興家里,False,True
+D,D_B_2,B,6300400010|6300400025,MAIN,W14,Maintain narrow-date distinct-source question while diversifying geography,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400010,中山區,恆安里,True,False
+D,D_B_2,B,6300400010|6300400025,MAIN,W14,Maintain narrow-date distinct-source question while diversifying geography,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300400025,中山區,行仁里,True,False
+D,D_A_3,A,6300600008|6300600011,MAIN,E0,Keep original important model-gap contrast,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600008,大同區,光能里,True,False
+D,D_A_3,A,6300600008|6300600011,MAIN,E0,Keep original important model-gap contrast,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600011,大同區,雙連里,True,False
+D,D_D_4,D,6300300041,MAIN,E0,Reference with explicit role/source overlap cost,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+ORIGINAL_A_PLUS,ORIGINAL_A_PLUS_A_1,A,6300600008|6300600011,MAIN,E0,Discussed baseline only; no automatic acceptance or MAIN upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600008,大同區,光能里,True,False
+ORIGINAL_A_PLUS,ORIGINAL_A_PLUS_A_1,A,6300600008|6300600011,MAIN,E0,Discussed baseline only; no automatic acceptance or MAIN upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600011,大同區,雙連里,True,False
+ORIGINAL_A_PLUS,ORIGINAL_A_PLUS_C1_2,C1,6300300012|6300300014,MAIN,E0,Discussed baseline only; no automatic acceptance or MAIN upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300012,大安區,龍泉里,True,False
+ORIGINAL_A_PLUS,ORIGINAL_A_PLUS_C1_2,C1,6300300012|6300300014,MAIN,E0,Discussed baseline only; no automatic acceptance or MAIN upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300014,大安區,古莊里,True,False
+ORIGINAL_A_PLUS,ORIGINAL_A_PLUS_B_3,B,6300300007|6300300010,RELAXED,E0,Discussed baseline only; no automatic acceptance or MAIN upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,True,6300300007,大安區,民輝里,True,False
+ORIGINAL_A_PLUS,ORIGINAL_A_PLUS_B_3,B,6300300007|6300300010,RELAXED,E0,Discussed baseline only; no automatic acceptance or MAIN upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,True,6300300010,大安區,光武里,True,False
+ORIGINAL_A_PLUS,ORIGINAL_A_PLUS_D_4,D,6300300041,MAIN,E0,Discussed baseline only; no automatic acceptance or MAIN upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+ORIGINAL_A,ORIGINAL_A_A_A_1,A,6300600008|6300600011,MAIN,E0,Frozen display priority,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600008,大同區,光能里,True,False
+ORIGINAL_A,ORIGINAL_A_A_A_1,A,6300600008|6300600011,MAIN,E0,Frozen display priority,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600011,大同區,雙連里,True,False
+ORIGINAL_A,ORIGINAL_A_A_C_2,C1,6300300012|6300300014,MAIN,E0,MAIN B absent -> C1 complementary question,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300012,大安區,龍泉里,True,False
+ORIGINAL_A,ORIGINAL_A_A_C_2,C1,6300300012|6300300014,MAIN,E0,MAIN B absent -> C1 complementary question,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300014,大安區,古莊里,True,False
+ORIGINAL_A,ORIGINAL_A_A_C_3,C1,6300600006|6300600015,MAIN,E0,Complementary MAIN case with a new road,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600006,大同區,朝陽里,True,False
+ORIGINAL_A,ORIGINAL_A_A_C_3,C1,6300600006|6300600015,MAIN,E0,Complementary MAIN case with a new road,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600015,大同區,隆和里,True,False
+ORIGINAL_A,ORIGINAL_A_A_D_4,D,6300300041,MAIN,E0,Frozen display priority,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+ORIGINAL_B,ORIGINAL_B_B_A_1,A,6300600008|6300600011,MAIN,E0,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600008,大同區,光能里,True,False
+ORIGINAL_B,ORIGINAL_B_B_A_1,A,6300600008|6300600011,MAIN,E0,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300600011,大同區,雙連里,True,False
+ORIGINAL_B,ORIGINAL_B_B_C_2,C1,6300300012|6300300014,MAIN,E0,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300012,大安區,龍泉里,True,False
+ORIGINAL_B,ORIGINAL_B_B_C_2,C1,6300300012|6300300014,MAIN,E0,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300014,大安區,古莊里,True,False
+ORIGINAL_B,ORIGINAL_B_B_D_3,D,6300300041,MAIN,E0,STRICT conservative source-qualified case,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+ORIGINAL_C,ORIGINAL_C_C_C_1,C1,6300800014|6300800015,MAIN,E0,MAIN C1 saved Xinglong crossyear alternative context,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300800014,文山區,興光里,False,True
+ORIGINAL_C,ORIGINAL_C_C_C_1,C1,6300800014|6300800015,MAIN,E0,MAIN C1 saved Xinglong crossyear alternative context,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300800015,文山區,興家里,False,True
+ORIGINAL_C,ORIGINAL_C_C_A_2,A,6300300010|6300300049,MAIN,E0,Next frozen MAIN A alternative; not accident-direction optimization,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300010,大安區,光武里,True,False
+ORIGINAL_C,ORIGINAL_C_C_A_2,A,6300300010|6300300049,MAIN,E0,Next frozen MAIN A alternative; not accident-direction optimization,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300049,大安區,建安里,True,False
+ORIGINAL_C,ORIGINAL_C_C_D_3,D,6300300041,MAIN,E0,Frozen display priority,PROPOSED_PENDING_STUDENT_ACCEPTANCE,False,6300300041,大安區,龍門里,True,False
+ORIGINAL_C,ORIGINAL_C_C_B_4,B,6300300007|6300300010,RELAXED,E0,Exploratory alternative only; original MAIN environmental gates failed; never upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,True,6300300007,大安區,民輝里,True,False
+ORIGINAL_C,ORIGINAL_C_C_B_4,B,6300300007|6300300010,RELAXED,E0,Exploratory alternative only; original MAIN environmental gates failed; never upgrade,PROPOSED_PENDING_STUDENT_ACCEPTANCE,True,6300300010,大安區,光武里,True,False

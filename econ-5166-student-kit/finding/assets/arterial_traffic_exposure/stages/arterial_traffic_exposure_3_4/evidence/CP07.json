@@ -1,0 +1,27 @@
+{
+  "completed_at": "2026-12-06T01:59:04.285704+08:00",
+  "checkpoint": "CP07",
+  "Protocol_sha256": "b1b2a2f34afff0ddb5c7d4756c96d6295c19c375e6f2d4b3132e6b25559bf30c",
+  "input_pins_sha256": "30b671c10beac464bd2acd101c1d1b44ca26d3f2e041d195d6ad7eaa93b05a92",
+  "outputs": [
+    {
+      "path": "ATER_3_4_Case_Design_Protocol.json",
+      "sha256": "b1b2a2f34afff0ddb5c7d4756c96d6295c19c375e6f2d4b3132e6b25559bf30c",
+      "bytes": 2620
+    },
+    {
+      "path": "source_input_pins.json",
+      "sha256": "30b671c10beac464bd2acd101c1d1b44ca26d3f2e041d195d6ad7eaa93b05a92",
+      "bytes": 41459
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "3.3sealed and design frozen; source protection extended",
+  "remaining_next_step": "Assemble plans from fixed lexicographic lists",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

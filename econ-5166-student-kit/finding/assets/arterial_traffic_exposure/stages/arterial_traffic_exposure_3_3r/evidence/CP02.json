@@ -1,0 +1,42 @@
+{
+  "completed_at": "2026-12-06T10:12:56.771911+08:00",
+  "checkpoint": "CP02",
+  "Protocol_sha256": "d31e7ac6422995172c87de8f5d31b47596ace4705bfa49387928afd5598b13e0",
+  "input_pins_sha256": "010a729b3888e49d9fe45bfc7355836985e1dfd609c9fa0bdcc5a5faa64eaef7",
+  "outputs": [
+    {
+      "path": "official_calendar_daytype_731.csv",
+      "sha256": "1bc7057652dc621bd49a12cce4534bb1e7882f2bf6180b6a9fb645672eb931da",
+      "bytes": 105021
+    },
+    {
+      "path": "calendar_schema_review.csv",
+      "sha256": "efe4aa9438668259b9950db1dd0aa256d6f968a47770c1dd3f015b39015e018f",
+      "bytes": 580
+    },
+    {
+      "path": "native_scope_date_profiles.csv",
+      "sha256": "ebef05fe19ae8c7b84b797e991279e9b435fc6576b1ef7a4f849f27d235cb8fa",
+      "bytes": 631467
+    },
+    {
+      "path": "station_date_validation_registry.csv",
+      "sha256": "fd90449a51152b775f0045a97bb73c8faa021294a6712cf9f022d74361f6777b",
+      "bytes": 316962
+    },
+    {
+      "path": "calendar_input_pins.json",
+      "sha256": "0c4b75c11f38ad8dc8969ed385c227d8c2618c80932b18c8adfa5f7eda5765ff",
+      "bytes": 2649
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Official twoCSV pinned and dates/daytypes/conflicts preserved",
+  "remaining_next_step": "Build all samecontext combinations; reproduce originalE0",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

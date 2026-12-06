@@ -1,0 +1,2 @@
+# ATER-3.4：建議案例與微觀研究設計
+先讀ATER_3_4_Completion_Report.md、case_package_selection_rationale.md、Case／Pair Cards及Review Notebook。PlanA7里、PlanB5里、PlanC6里皆PROPOSED_PENDING_STUDENT_ACCEPTANCE。主要適用來源讀case_role_scope_application及applied_pair_scope_registry；PlanB為STRICT200m，CP08較廣MAIN來源是額外背景。source_input_pins綁定已seal3.3與原幾何，不改3.3。研究future contracts只是草案，不執行ATER4／5／6。程式依序control.py→packages.py→design_cards.py→presentation.py→execute_review.py→verify.py→closeout.py；完成階段不覆寫。重播用獨立副本，不讀原事故事件／執行舊producer。使用者明示data/temp與PROJECT保護覆蓋skills一般輸出／登記位置。正式87%，P21 STOP；待人工接受、另授權3.4A及學生Git提交。

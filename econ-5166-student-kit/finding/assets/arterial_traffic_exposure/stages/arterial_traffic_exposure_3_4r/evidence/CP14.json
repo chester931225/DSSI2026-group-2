@@ -1,0 +1,37 @@
+{
+  "completed_at": "2026-12-06T10:39:31.823435+08:00",
+  "checkpoint": "CP14",
+  "Protocol_sha256": "66eaaa67f7dea8b12040202c306bef8a4e65117de3a2847119a0b81a91dfa79a",
+  "input_pins_sha256": "af9e9e240dd035253af5a2af2316e5b5d6ec3d6cfc1537bbfac79588ebdacb3f",
+  "outputs": [
+    {
+      "path": "independent_verification.json",
+      "sha256": "312b0593af1efbf2a45b3e9c953a337caa3490d5c95e984d6b41c636852c7a06",
+      "bytes": 702
+    },
+    {
+      "path": "ATER_3_4R_Completion_Report.md",
+      "sha256": "9d9982ed2073c0e1b8697b1d1311e40cfdff12666ec9a18120bf5bf6b2a79e99",
+      "bytes": 49961
+    },
+    {
+      "path": "ATER3_4R_Review.ipynb",
+      "sha256": "d9decb9a6ba9a95586eeb196f51f2f61785683bc90f9e61e0f88a8f9fe0d8d54",
+      "bytes": 1480425
+    },
+    {
+      "path": "figure_registry.csv",
+      "sha256": "d642b2a3438e885d8a8a598678b9b5a90b3528708716f221a8d882e955373960",
+      "bytes": 3853
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "3.4R independent technical PASS; all revised cases still proposed",
+  "remaining_next_step": "Four-stage publication proposal and finalseal; no executionATER4/5/6",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

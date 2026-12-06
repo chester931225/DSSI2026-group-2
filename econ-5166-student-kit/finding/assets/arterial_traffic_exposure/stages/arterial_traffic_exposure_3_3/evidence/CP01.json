@@ -1,0 +1,32 @@
+{
+  "completed_at": "2026-12-06T01:49:17.820702+08:00",
+  "checkpoint": "CP01",
+  "Protocol_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+  "input_pins_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+  "outputs": [
+    {
+      "path": "ATER_3_3_Case_Matching_Protocol.json",
+      "sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+      "bytes": 4613
+    },
+    {
+      "path": "source_input_pins.json",
+      "sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+      "bytes": 36269
+    },
+    {
+      "path": "case_selection_threshold_registry.csv",
+      "sha256": "3238dc02148c9e3c79bbeb06603369966fc0ddd581c2d8ab26dcf268dbf82cdb",
+      "bytes": 428
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "All matching/selection rules frozen",
+  "remaining_next_step": "Build114/6441 and exact traffic scopes",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

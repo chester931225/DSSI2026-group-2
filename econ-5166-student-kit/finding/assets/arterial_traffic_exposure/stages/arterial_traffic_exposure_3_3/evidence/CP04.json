@@ -1,0 +1,32 @@
+{
+  "completed_at": "2026-12-06T01:51:56.808575+08:00",
+  "checkpoint": "CP04",
+  "Protocol_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+  "input_pins_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+  "outputs": [
+    {
+      "path": "case_threshold_sensitivity_summary.csv",
+      "sha256": "b5df194a6abd138d3b59ad3c01de745361b1195baab2cd099589466e73592299",
+      "bytes": 4228
+    },
+    {
+      "path": "one_threshold_at_a_time_sensitivity.csv",
+      "sha256": "2b36106ab1d0060561b0fd0c6fed04f3a553e8c320f1eebe89509841567066cd",
+      "bytes": 2914
+    },
+    {
+      "path": "candidate_display_priority_registry.csv",
+      "sha256": "f2c66215e810e5b97764e10d18502ca287981449a300cad019f5e3f27489ace1",
+      "bytes": 19827
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Fixed three scenarios and one-at-a-time sensitivity complete",
+  "remaining_next_step": "Figures,Notebook,independent verification and3.3seal",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

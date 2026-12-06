@@ -1,0 +1,113 @@
+{
+  "created": "2026-12-06T01:49:17.753743+08:00",
+  "task": "ATER-3.3",
+  "status": "FROZEN_BEFORE_NEW_PAIR_CALCULATION",
+  "Outcome_aware": true,
+  "population": 114,
+  "pairs": 6441,
+  "thresholds": {
+    "STRICT": {
+      "env": 0.35,
+      "max": 0.75,
+      "mu": 1.15,
+      "acc_ratio": 2.0,
+      "acc_gap": 30,
+      "traffic_ratio": 1.5,
+      "road_gap": 1.5,
+      "length": 200,
+      "ofr_low": 0.95,
+      "ofr_high": 1.05,
+      "resid": 5
+    },
+    "MAIN": {
+      "env": 0.5,
+      "max": 1.0,
+      "mu": 1.25,
+      "acc_ratio": 1.5,
+      "acc_gap": 20,
+      "traffic_ratio": 1.25,
+      "road_gap": 1.0,
+      "length": 100,
+      "ofr_low": 0.9,
+      "ofr_high": 1.1,
+      "resid": 10
+    },
+    "RELAXED": {
+      "env": 0.75,
+      "max": 1.5,
+      "mu": 1.5,
+      "acc_ratio": 1.25,
+      "acc_gap": 10,
+      "traffic_ratio": 1.15,
+      "road_gap": 0.75,
+      "length": 50,
+      "ofr_low": 0.8,
+      "ofr_high": 1.2,
+      "resid": 20
+    }
+  },
+  "environment": [
+    "RD",
+    "MR",
+    "JF",
+    "population_density",
+    "elderly_ratio",
+    "children_ratio",
+    "area_km2"
+  ],
+  "SD_reference": "Full456 sample SD ddof1; no remaining-variable rescaling; NA on missing/zeroSD",
+  "sensitivity": [
+    "Road RD/MR/JF RMS and maximum",
+    "Log density/area using corresponding full456 SD, no additive constants",
+    "One threshold changed to STRICT/RELAXED, all others MAIN"
+  ],
+  "case_version": "Urban_surface_candidate for matching and lengths; other versions retained as lineage/background, never independent observations",
+  "scope": "Single saved observation/logical source pair x direction x year x vehicle x window x ordered endpoint dates; no sums of unrelated paths; saved effective line union length, unique original edges",
+  "semantic_gate": "Eligible native stratum, finite value, dates known, positive effective length; unresolved_native_source_flag excluded from direct scopes. unadjusted_count_proxy only when originally provided, never inferred.",
+  "A": "Environment+model ratio+accident ratio+absolute gap+Q1+each one qualifying range. DIRECT if exact same road/year/vehicle/window/direction/ordered dates and each range long enough; shared status explicit; otherwise CONTEXT",
+  "B": "Only original8 poolQ6 pairs and original exact scopes; endpoint mean vs endpoint mean; no direct shared original endpoint/native/edge/logical pair. Environmental+traffic ratio+both exact lengths. Never filter/order by accidents or OFR.",
+  "C": "C1 same logical pair and exact ordered native endpoints plus context; C2 partial endpoint/source/edge; C3 name only. MAIN C1 only, scope length and max road standardized gap. No accident gate.",
+  "D": "Q1/Q2/Q4 flags plus OFR/absolute residual/individual range length; joint same-range crossyear and two-mode intersection separately audited, not inferred from Q flags.",
+  "ratio": "Larger/smaller only if smaller>0; zero ->NA with zero-case flag; original signed a-b differences retained",
+  "unknown_adjacency": "No new boundary overlay; shared administrative border leftNA unless exact saved evidence exists",
+  "display_order": {
+    "A": [
+      "MAIN_DIRECT",
+      "STRICT",
+      "D_env ascending",
+      "mu_ratio ascending",
+      "valid direct scope count descending",
+      "accident absolute gap descending",
+      "pair_id"
+    ],
+    "B": [
+      "MAIN exactQ6",
+      "STRICT",
+      "D_env ascending",
+      "distinct vehicle/window/direction completeness descending",
+      "scope length descending",
+      "pair_id"
+    ],
+    "C": [
+      "C1",
+      "MAIN",
+      "STRICT",
+      "shared scope completeness descending",
+      "max abs road standardized difference descending",
+      "pair_id"
+    ],
+    "D": [
+      "MAIN",
+      "STRICT",
+      "joint crossyear/two-mode scope completeness descending",
+      "abs(OFR-1) ascending",
+      "absolute residual ascending",
+      "village_id"
+    ]
+  },
+  "predeclared_package_algorithm_for_next_stage": "PlanA first MAIN A display, then first MAIN B else C, then complementary C/B with new road if total<=8 distinct villages, then MAIN D new village if total<8. No failed category forced. PlanB first STRICT A then STRICT C/B and STRICT D up to6; fallback best MAIN if category absent with label. PlanC different MAIN C road favor saved Xinglong cross-year, then next non-A-plan MAIN A and D; optional RELAXED only explicitly marked. Preserve all alternatives and no outcome-direction sorting B/C.",
+  "no_new_road_source_model_GIS_matching_weights_events": true,
+  "no_progress_Git_or_original_edits": true,
+  "progress": 87,
+  "P21": "STOP"
+}

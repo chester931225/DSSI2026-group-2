@@ -1,0 +1,26 @@
+{
+  "created": "2026-12-06T10:09:56.560488+08:00",
+  "events": [
+    {
+      "step": "temporal_scopes",
+      "status": "FAILED_ASSERTION_PRESERVED_AND_CORRECTED",
+      "issue": "Individual-row-only source check produced48 E0 scopes instead of36. Original full date-regime group unions restored.12 extras retained in earlier_attempts; no Protocol gate changes.",
+      "evidence": "source_dependency_scope_addendum.json"
+    },
+    {
+      "step": "selection_audit",
+      "status": "RESUMED_AT_DISPLAY_ONLY",
+      "issue": "Original rank/C1/D outputs completed before new case tables existed. New display attempted early and failed with missing file. Completed outputs not overwritten; resumed only display after CP06."
+    },
+    {
+      "step": "selection_audit",
+      "status": "CORRECTED_BEFORE_DISPLAY_OUTPUT",
+      "issue": "Missing sys import in resume flag; no research result output from failed resume."
+    },
+    {
+      "step": "inspection",
+      "status": "STDOUT_ONLY",
+      "issue": "PowerShell quoting in read-only inspection corrected using literal here-string; no result file changed."
+    }
+  ]
+}

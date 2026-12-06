@@ -1,0 +1,47 @@
+{
+  "completed_at": "2026-12-06T02:12:58.490743+08:00",
+  "checkpoint": "CP12",
+  "Protocol_sha256": "b1b2a2f34afff0ddb5c7d4756c96d6295c19c375e6f2d4b3132e6b25559bf30c",
+  "input_pins_sha256": "30b671c10beac464bd2acd101c1d1b44ca26d3f2e041d195d6ad7eaa93b05a92",
+  "outputs": [
+    {
+      "path": "ATER_3_4_Completion_Report.md",
+      "sha256": "557af4136a6586a707d69e5f45da6493f6a9722f8e7709a61a249b1c44e64e40",
+      "bytes": 21865
+    },
+    {
+      "path": "independent_verification.json",
+      "sha256": "564e774735d65dd83fca8f537029cbd10bc09fb8da1edd23d7a0bc2b284feabe",
+      "bytes": 1094
+    },
+    {
+      "path": "evidence/final_scope_verification.json",
+      "sha256": "e327aa1cd5597561062e6e051520cc7f42e54257789504cd5ef10ddb34a47e64",
+      "bytes": 282
+    },
+    {
+      "path": "proposed_git_archive_allowlist.csv",
+      "sha256": "ea1f67a474c7445f8d291f90203123535b3a38d69c3d1e0c4a61b51bcb2edc88",
+      "bytes": 43965
+    },
+    {
+      "path": "incremental_publication_review.csv",
+      "sha256": "04ab8751b5d97f389d9e2d50a74dc48514719a6d38075be1ca87e463ba6880fd",
+      "bytes": 47679
+    },
+    {
+      "path": "git_manual_execution_guide.md",
+      "sha256": "17552e94a840f8f57f8a39757497165a5a3f974d46eab69cbdc9d9937f5506c0",
+      "bytes": 1557
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Both3.3/3.4 technicalPASS; proposals only, final design pending human acceptance",
+  "remaining_next_step": "STOP: wait student design acceptance, separate3.4A and laterATER4/5/6 authorization",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

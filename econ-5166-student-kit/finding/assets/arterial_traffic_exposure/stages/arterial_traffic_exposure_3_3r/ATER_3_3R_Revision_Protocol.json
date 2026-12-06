@@ -1,0 +1,96 @@
+{
+  "task": "ATER-3.3R",
+  "created": "2026-12-06T10:09:56.481181+08:00",
+  "status": "FROZEN_BEFORE_REVISED_TEMPORAL_RESULTS",
+  "revision_after_known_Outcomes": true,
+  "original_thresholds": {
+    "STRICT": {
+      "env": 0.35,
+      "max": 0.75,
+      "mu": 1.15,
+      "acc_ratio": 2.0,
+      "acc_gap": 30,
+      "traffic_ratio": 1.5,
+      "road_gap": 1.5,
+      "length": 200,
+      "ofr_low": 0.95,
+      "ofr_high": 1.05,
+      "resid": 5
+    },
+    "MAIN": {
+      "env": 0.5,
+      "max": 1.0,
+      "mu": 1.25,
+      "acc_ratio": 1.5,
+      "acc_gap": 20,
+      "traffic_ratio": 1.25,
+      "road_gap": 1.0,
+      "length": 100,
+      "ofr_low": 0.9,
+      "ofr_high": 1.1,
+      "resid": 10
+    },
+    "RELAXED": {
+      "env": 0.75,
+      "max": 1.5,
+      "mu": 1.5,
+      "acc_ratio": 1.25,
+      "acc_gap": 10,
+      "traffic_ratio": 1.15,
+      "road_gap": 0.75,
+      "length": 50,
+      "ofr_low": 0.8,
+      "ofr_high": 1.2,
+      "resid": 20
+    }
+  },
+  "scenarios": {
+    "E0": 0,
+    "W14": 14,
+    "W28": 28,
+    "W56": 56,
+    "D14": 14,
+    "D28": 28,
+    "D56": 56
+  },
+  "priority": [
+    "E0",
+    "W14",
+    "W28",
+    "D14",
+    "D28"
+  ],
+  "wide_exploratory": [
+    "W56",
+    "D56"
+  ],
+  "population": 114,
+  "all_unordered_pairs": 6441,
+  "versions": "Urban_surface_candidate main; retain original full version lineage; not independent copies",
+  "source_scope": "Each original native observation and individual saved effective line union. No unrelated length totals or new weights.",
+  "calendar_metadata_only_authorized_urls": {
+    "2024": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202407%2F777152e9-fdd1-4a61-876c-2733e7692538.csv&name=113%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%94%BF%E5%BA%9C%E8%A1%8C%E6%94%BF%E6%A9%9F%E9%97%9C%E8%BE%A6%E5%85%AC%E6%97%A5%E6%9B%86%E8%A1%A8.csv&nfix=",
+    "2025": "https://www.dgpa.gov.tw/FileConversion?filename=dgpa%2Ffiles%2F202510%2Fb84cb88a-803c-4621-a843-d637b2775615.csv&name=114%E5%B9%B4%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B%E6%94%BF%E5%BA%9C%E8%A1%8C%E6%94%BF%E6%A9%9F%E9%97%9C%E8%BE%A6%E5%85%AC%E6%97%A5%E6%9B%86%E8%A1%A8%281141020%E6%9B%B4%E6%96%B0%29.csv&nfix="
+  },
+  "calendar_dataset": "https://data.gov.tw/dataset/14718",
+  "calendar_coding": "Official0=work,2=nonwork; weekdays recomputed from ISO. Holidays/specialworkdays separately flagged; UNKNOWN never regular workday.",
+  "calendar_use": "Only2024/2025 DGPA; latest2025 revision retained with version note. Government office type is proxy, not proof of school/industry/weather/event equivalence.",
+  "E0": "Exact old ordered endpoint-date regime, no new holiday, conflict,span gate; re-identify original36 poolscopes/8pairs and all case counts before temporal results interpreted.",
+  "new_W_D": "Same year/road/direction/vehicle/window and compatible original native lane/action semantics. Corresponding upstream-to-upstream/downstream-to-downstream only; finite each maxdelta. W requires sameweekday and same confirmed daytype; D same daytype. Ordinarywork/Saturday/Sunday primary; holiday/specialwork comparable only separate exploratory flag, not automatically primary.",
+  "multi_date": "Preserve original endpoint arrays. E0 exact canonical regime. New comparisons require each endpoint singleton; multidate with no unique original correspondence ->NA and reason, no sorting/picking favorable dates.",
+  "date_conflict": "Preserve source weekday labels/conflicts; newly unresolved conflict fails W/D. Actual weekday computed from ISO, not label. No existing anomaly evidence ->UNKNOWN, not assumed normal; no broad weather/event downloads.",
+  "internal_span": "Save own segment up-down spans and four-endpoint span separately; additionally14/28/56 limits for W/D only, never apply retroactively E0.",
+  "distinct_source": "Original scope-level logic fixed: no same logicalpair/endpoint_approach/nativeID/directed edge. Workbook/name only are weaker dependencies, not statistical independence.",
+  "A": "Original A qualification fixed1/40/477. Preserve originalDIRECT, add nonexclusive flags exactC1/distinctE0/distinctW/distinctD/partial exploratory/context per scenario and exact length. No numeric contrast from CONTEXT.",
+  "B": "All new date-qualified distinct-source pair scopes, not restricted to original8 except E0 reproduction. Original environment, traffic ratio and lengths fixed. No accident/OFR sorting.",
+  "C1_D": "Original counts13/49/72 C1 and8/19/30 D fixed. Review all13strictC1 and8strictD with values and full original rank.",
+  "C2": "Separate exploratory design: different logicalpair, confirmed shared nativeID/approach/edge, not C1; original C road gap/length, no B ratio gate, by7date scenarios. Name/workbook-only never C2.",
+  "updated_display_B": "MAIN first, earliest priority scenarioE0/W14/W28/D14/D28, STRICT case status, smaller frozenD_env, more distinct vehicle/window/direction contexts, shorter maximum own-span, longer minimum actual length, pair_id. No outcome fields.",
+  "updated_display_A": "OriginalMAIN then originalSTRICT, distinct-source comparable opportunity before context, ordered date priority, frozen D_env/model ratio, context completeness, pair_id. Preserve original rank separately; not rebrand old ranking.",
+  "original_rank_audit": "Reconstruct actual code keys including number-of-scopes completeness; compare richer context/vehicle/window measures as separate audit, never rewrite old sort. Unknown unsaved human judgment remainsUNKNOWN.",
+  "original_plan_selection_audit": "OriginalA chosen first MAIN DIRECT/STRICTA, first C rank, then first C new road, first D; record higher-ranked skipped candidates and exact saved reasons, no posthoc accident justifications.",
+  "no_new_traffic_events_models_weights_GIS_matching": true,
+  "no_Git_original_edits": true,
+  "progress": 87,
+  "P21": "STOP"
+}

@@ -1,0 +1,27 @@
+{
+  "completed_at": "2026-12-06T01:49:17.767010+08:00",
+  "checkpoint": "CP00",
+  "Protocol_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+  "input_pins_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+  "outputs": [
+    {
+      "path": "git_preflight.json",
+      "sha256": "e350e77d940d9b03bcaffb4bca365555acc1fb2bdb0115ae0dcd9d261dc16be9",
+      "bytes": 590
+    },
+    {
+      "path": "protection_baseline.json",
+      "sha256": "29f30e6df24d752674e13d36bfaf21064469b5bedc620fd9c4146f8e2ddc9237",
+      "bytes": 201167
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "Git118blobs and live remote verified; source seals checked",
+  "remaining_next_step": "CP01 protocol",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

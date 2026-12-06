@@ -1,0 +1,22 @@
+{
+  "created": "2026-12-06T10:44:16.148455+08:00",
+  "events": [
+    {
+      "step": "3_4Rcontrol",
+      "status": "CORRECTED_BEFORE_PINS_AND_PROTOCOL",
+      "issue": "Saved2025 official calendar iscp950; initial UTF8 schema read failed. Protection baseline already saved was compared byte-content-equivalent on resume, never replaced; encoding read corrected, original calendar unchanged."
+    },
+    {
+      "step": "Notebook",
+      "status": "PASS_ORIGINAL_CLEAN_KERNEL",
+      "issue": "Known sandbox secureconnection-file WinError5; originalDSSI local kernel used under approved escalation. No security/ACL/package/kernel changes; only new saved CSV/figures reviewed."
+    },
+    {
+      "step": "figure_review",
+      "status": "ADDITIONAL_ZOOMS_NOT_QUALIFICATION_EDITS",
+      "issue": "All25 core figures inspected in contact sheets; citywide labels small, so4 separate zoom maps and interpretation guide saved. Core Notebook PNG bytes unchanged."
+    }
+  ],
+  "old_research_changed": false,
+  "producer_rerun": false
+}

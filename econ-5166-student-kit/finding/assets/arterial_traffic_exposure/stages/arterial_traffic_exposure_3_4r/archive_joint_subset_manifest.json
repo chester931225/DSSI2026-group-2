@@ -1,0 +1,3187 @@
+{
+  "task": "ATER-3.4RA",
+  "created": "2026-12-06T11:36:35.413876+08:00",
+  "root": "Repositoryroot",
+  "files": [
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/all_candidate_village_pairs_6441.public.csv",
+      "bytes": 6593734,
+      "local_archive_sha256": "ced837decfd5d40a0e34010f6293a0fd1ea65bc618eda0a626f4496d8f52a083",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/alternative_environment_distance_diagnostic.csv",
+      "bytes": 311,
+      "local_archive_sha256": "84ec9b6d8553e68cd6c5b24a2fa2d63ae237a4358ed0944344c76f8e34061e4f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ARCHIVAL_COMPLETION_ADDENDUM.md",
+      "bytes": 1319,
+      "local_archive_sha256": "6f7deb67c6cd3076e9ab93f9191cb0307404c53bf9621bd4ab89e212efc15f36",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ARCHIVAL_SOURCE_MAP.csv",
+      "bytes": 40976,
+      "local_archive_sha256": "650acf32666b819b8146f2acca80bbbdd2f5504056220aead7643ac780a61513",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ARCHIVAL_SOURCE_MAP_ADDENDUM.csv",
+      "bytes": 745,
+      "local_archive_sha256": "2b116f941fe36e95411c186a746c84c514b7cba0dec78bf8856707210799aeb5",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ARCHIVE_README.md",
+      "bytes": 1660,
+      "local_archive_sha256": "0012a66f84d6f43bbbf537087179ba024e4888ed98d6354f0c54929efee6a8d8",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/archive_subset_manifest.json",
+      "bytes": 19698,
+      "local_archive_sha256": "e86cd3f804275916b9f810ec0c3352145df861b7a161e1c74d32c73ee4856df1",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ATER3_3_Review.ipynb",
+      "bytes": 1805163,
+      "local_archive_sha256": "5e1fbd17d581c4d762826eacc03672ce8f2936e66fb77f220759bf73e2a90d16",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ATER_3_3_Case_Matching_Protocol.json",
+      "bytes": 4613,
+      "local_archive_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ATER_3_3_Completion_Report.md",
+      "bytes": 5441,
+      "local_archive_sha256": "b236d13962f58a759349114dba63f7f445f1eb847b3ff069b2c0c25245b51290",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/candidate_display_priority_registry.csv",
+      "bytes": 19827,
+      "local_archive_sha256": "f2c66215e810e5b97764e10d18502ca287981449a300cad019f5e3f27489ace1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/candidate_exclusion_reason_registry.csv",
+      "bytes": 5977672,
+      "local_archive_sha256": "7c4296c5e20a6f37c123a68ba1d69dcae8d39c8e9a8ec74942b568d2f05a659e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/case_selection_threshold_registry.csv",
+      "bytes": 428,
+      "local_archive_sha256": "3238dc02148c9e3c79bbeb06603369966fc0ddd581c2d8ab26dcf268dbf82cdb",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/case_threshold_membership_registry.csv",
+      "bytes": 5116989,
+      "local_archive_sha256": "f326e67f85ed016873300af8ad652a2e638f9d92634e7ec245343dc9eeb499c6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/case_threshold_sensitivity_summary.csv",
+      "bytes": 4228,
+      "local_archive_sha256": "b5df194a6abd138d3b59ad3c01de745361b1195baab2cd099589466e73592299",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/case_type_overlap_registry.csv",
+      "bytes": 1169531,
+      "local_archive_sha256": "e1a208a786d97c13fb225130a098208dcc798c952298b6a1a361ca8efffbf818",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/categorical_variable_summary.csv",
+      "bytes": 125758,
+      "local_archive_sha256": "08a65ccb2b65e9172925d25ecb77da740a8afa8d108fc0d84ef5336ffbfb0ecb",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/common.py",
+      "bytes": 4880,
+      "local_archive_sha256": "e11095053d5d61fab7ef34a2b974d30b19925df1eed6ec48c1cbb9cc6c56fff1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/control.public.py",
+      "bytes": 8611,
+      "local_archive_sha256": "e465eab815b93ddce6877779e852b9dc4481698755e51be915525303fabf284f",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/execute_review.py",
+      "bytes": 294,
+      "local_archive_sha256": "82d6ad3e9b37b70f074fdefd64b24bd849720be1ccbb0d2542b11208fb86155c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/match_cases.py",
+      "bytes": 19591,
+      "local_archive_sha256": "ae3ad81d4673fc85fcab31e0a40e2d377860a3554bd35a9a6fb06d6feeef88dd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/presentation.py",
+      "bytes": 11447,
+      "local_archive_sha256": "bebd80408b285d9863bb9d2206759d5ba3f48ade1b5271028f1e6d74267b60b4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/review_tools.py",
+      "bytes": 6628,
+      "local_archive_sha256": "4810759e62b78c778d0e1ca33c19dc89e26814236de149e990c05055ec7a470e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/scope_audit.py",
+      "bytes": 1554,
+      "local_archive_sha256": "1e689b66efa35bc9481c9dd57b1ed152cbbdac24e76403be42f9709a3e18c029",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/scope_verify.py",
+      "bytes": 1131,
+      "local_archive_sha256": "127927ce7f0737d2b68ca5d989f3486a65418bedc9b660280779e324ca1b8ce4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/seal.py",
+      "bytes": 4648,
+      "local_archive_sha256": "64bb224259c3efdac6b7d083d74fde2c3053d210a4a68d19bb1972aa82ff10f3",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/code/verify.py",
+      "bytes": 7518,
+      "local_archive_sha256": "f5c6de72538dbc75b6bc2baa0349c8e3916ed84b71abdb82646ecf046ed83c0f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/D_joint_crossyear_vehicle_scope_audit.csv",
+      "bytes": 412233,
+      "local_archive_sha256": "442f813d8d78e9ee97d54cda1fcd3b420cbac6124809f3ef31be6ce2f8e5348c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/environment_similarity_registry.csv",
+      "bytes": 2799012,
+      "local_archive_sha256": "36dba937480eec4188857cc73557a63cbfd3da625352fd3068fa6a88ef3cdeb7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/CP00.json",
+      "bytes": 929,
+      "local_archive_sha256": "df9dba506d42ca0272b57f29990e39c4144ac8583b0a0bb19d00059c6c44e350",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/CP01.json",
+      "bytes": 1118,
+      "local_archive_sha256": "ca6bd30a384ea643e9f76a9f18fee28f1f06c2bc2deba77ef1a5ca70a8f5b2a1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/CP02.json",
+      "bytes": 1283,
+      "local_archive_sha256": "768019af7a1f89537073f8ba659fcee4122520745fc611da287413a25fcaa5b7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/CP03.json",
+      "bytes": 1290,
+      "local_archive_sha256": "969242fa57ffa46c1d521361cc6cc5c426f168e282ae474d4b49e4aa808530d4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/CP04.json",
+      "bytes": 1179,
+      "local_archive_sha256": "89eff671e2747c60a1bb8fdc91bed75f8e85dc7fad144855468df6ec1d4a87fa",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/CP05.json",
+      "bytes": 1113,
+      "local_archive_sha256": "d363515c1530af92386a967bad9725a8157d365cc6d49f4de09af67e3acccd79",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/CP06.json",
+      "bytes": 1338,
+      "local_archive_sha256": "892c7de1ca11c1b7124eb8d7e0f8330ca450f5f907f4c8b35a6c574417600406",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/notebook_execution.json",
+      "bytes": 321,
+      "local_archive_sha256": "c09305e2ec375b314f85ad19591a6df43870e24b47374d3d2512972e84f7cc16",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/evidence/scope_gate_verification.json",
+      "bytes": 148,
+      "local_archive_sha256": "1dad652b7afe942038d1aec36cf7b184bb068e1294a5d33990a43d7877846cc5",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figure_registry.csv",
+      "bytes": 3727,
+      "local_archive_sha256": "10a5cd61f44584bf4d3fb50124645f09601a58cc4db903652fe33504882a64bb",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/01_population.png",
+      "bytes": 192818,
+      "local_archive_sha256": "3cf761177ffe960c9ce0f34e89ebd7ac6d9ba6775f2b1458634c28da983cfb91",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/02_distances.png",
+      "bytes": 55210,
+      "local_archive_sha256": "bd3ab511b871e5542480d18e107103e7dcaf38bc601cf75fa3d927cd8f85eed1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/03_RMS_max.png",
+      "bytes": 147654,
+      "local_archive_sha256": "17e49bba48c206c0a69529a741448a06779cbcf035960f84459a72e3ae50fa6e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/04_model_ratio.png",
+      "bytes": 37178,
+      "local_archive_sha256": "5d6006c812432c2b44e0307717daf1773dd9f30a8335258d9f1d08a8d2469902",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/05_gap_model.png",
+      "bytes": 147958,
+      "local_archive_sha256": "309acf86e6b9bb909e399ec1c1845e8cfca8c484cd2d4414457bba3ca942d5b3",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/06_A_pairs.png",
+      "bytes": 81869,
+      "local_archive_sha256": "fe4686567de36ad2377f3d27b8febcd9f066b31d1a7d0353271b16f8e220e044",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/07_B_all_Q6.png",
+      "bytes": 77557,
+      "local_archive_sha256": "ac356e1b6e840930344b8e4113dd2c9f9387991337b0e1b0cd42d3c97562f598",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/08_C_network.png",
+      "bytes": 123359,
+      "local_archive_sha256": "d7f0d4c76bda0f3683b7b97f873c82b1701f1a11d8a26dcd72bb20186bdb7bba",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/09_D_reference.png",
+      "bytes": 55718,
+      "local_archive_sha256": "bac719419001a0af98b2f9705289108450e20c961d929bb8a99ba22a62830a94",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/10_sensitivity.png",
+      "bytes": 49289,
+      "local_archive_sha256": "73f5eaf8551c260af0d84b0a0e1a8c5d800a5653160ea62529279fe1652ceb38",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/11_gates.png",
+      "bytes": 85982,
+      "local_archive_sha256": "6d62cd1673985c1c0daffb2a3cc5b7cc427c71906e9461ab7b0408b07145d4b6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/figures/12_candidate_geometry.png",
+      "bytes": 178259,
+      "local_archive_sha256": "2e65984c3d4864b7c08afbc8a1fb7490b2b94ec29c8b5e27aa5c2fe4efae1a3c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/full_city_standardization_registry.csv",
+      "bytes": 686,
+      "local_archive_sha256": "d872f24836ed31ac5702c2d1cf746580a838a8dc51580e55a9e057f4f8139593",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/git_manual_execution_guide.md",
+      "bytes": 750,
+      "local_archive_sha256": "5569342660d6f49dd9211b95f23b9c28152208e1e0f2460dbee14371c0013c94",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/git_preflight.json",
+      "bytes": 590,
+      "local_archive_sha256": "e350e77d940d9b03bcaffb4bca365555acc1fb2bdb0115ae0dcd9d261dc16be9",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/incremental_publication_review.csv",
+      "bytes": 25930,
+      "local_archive_sha256": "49a9339ce02d45839d86038a29d37e1a53721d7032c579da105683b3e4ec685d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/independent_verification.json",
+      "bytes": 747,
+      "local_archive_sha256": "3449182709212cbe9826db6419e61ba0a3b0961a7e6c82c1cd59fedd0f9f4148",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/LICENSE_AND_SOURCE_NOTICES.md",
+      "bytes": 1132,
+      "local_archive_sha256": "3f0afb3088f61c479f6fe3db16ffbb4e050af76a769574dc647c6deaab4b63a3",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/matching_variable_dictionary.csv",
+      "bytes": 17855,
+      "local_archive_sha256": "61f6a915e8939455ed4301c397eb52e1a1a81ecf812010c3054d9162a2c87923",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/model_mean_similarity_registry.csv",
+      "bytes": 1002348,
+      "local_archive_sha256": "868d30b209b719e9c39ed685fa7d40e2c1c104942ed09bbe43fd9aada479a779",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/numeric_variable_summary.csv",
+      "bytes": 23464,
+      "local_archive_sha256": "fada892f2eec1d1c1e45aaa7cb1a99b88687b8d6cd781130b63d6c605e3366c3",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/one_threshold_at_a_time_sensitivity.csv",
+      "bytes": 2914,
+      "local_archive_sha256": "2b36106ab1d0060561b0fd0c6fed04f3a553e8c320f1eebe89509841567066cd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/ORIGINAL_SOURCE_SEAL_REFERENCE.json",
+      "bytes": 489,
+      "local_archive_sha256": "757c90a4eb1f2fa63a99ae7ca3eed5d96ee9e3297aa8cde523c860c6cc1bdbd1",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/output_manifest.json",
+      "bytes": 13045,
+      "local_archive_sha256": "8ac7ecf9a79f67cc107493bc8977b33c17f123e2421241fc4e1843c3ccf11b8e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/pair_source_dependency_full_registry.public.csv",
+      "bytes": 5187653,
+      "local_archive_sha256": "a3957c82f73ab978eb748b2ce5b941c48710fae27996d21dc7ce346813094dc7",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/pair_traffic_scope_eligibility.csv",
+      "bytes": 5930702,
+      "local_archive_sha256": "9a9ba34a685a585f0707c77681ca5b2b96ba9a3bfe4729e242a53d9effa8f470",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/processing_attempt_log.json",
+      "bytes": 657,
+      "local_archive_sha256": "f4793e6a5772a9f932bfec6907f0822ba76c9c6c09dec0afb71b26f7e0d9589c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/PROGRAM_REDACTION_NOTICE.md",
+      "bytes": 465,
+      "local_archive_sha256": "48d8b10c59d8aae5b36b68a5d7d41315ea892e479fbb66a3e19881a0109f4eb7",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/proposed_git_archive_allowlist.csv",
+      "bytes": 28596,
+      "local_archive_sha256": "f96d7191904bb9adf8fbfb5a431213776acf6f8368ad154414e72a70f697b792",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/README.md",
+      "bytes": 607,
+      "local_archive_sha256": "0f4e620ff56261f6496b86b8c76e195dcbf87c932aac8f256c2bf8234e0f0cd5",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/REPLAY_PATH_MAPPING.md",
+      "bytes": 1380,
+      "local_archive_sha256": "0d06cb1437451ad494d6f30d30f4c6d48e835c781cf5634ccc8d73e190e6715e",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/reviewed_case_traffic_observations.csv",
+      "bytes": 3865143,
+      "local_archive_sha256": "1c2b552c9ac948a6c73e25f067f426c5eac3f2e2598644f70ce8dfba825985f7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/scenario_overlap_registry.csv",
+      "bytes": 98,
+      "local_archive_sha256": "85a8e4af7cecff86826962bbc5c1a351b047f4644b2f542fe72c588403b3ff51",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/scope_threshold_qualification.csv",
+      "bytes": 1034648,
+      "local_archive_sha256": "ac4997a260e7ed0bede3f521c7c244cbfc4fbcd133e7682cff421f1e146b0299",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/source_input_pins.json",
+      "bytes": 36269,
+      "local_archive_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/student_authorization_ATER3_3_3_4.txt",
+      "bytes": 48827,
+      "local_archive_sha256": "485483b2f7b1169a7e926c07eb5901e8a31d1681fd811ff156f9fbcae1d8a431",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/type_A_candidate_pairs.public.csv",
+      "bytes": 4936208,
+      "local_archive_sha256": "91676ff81498f9e663ff20e5d0ed2dd2104c3a06ebff6dff954c80ce6eaadf81",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/type_A_direct_context_classification.csv",
+      "bytes": 2253897,
+      "local_archive_sha256": "c2252f663a35e985cd2a48c99e49d553baca9151b6afd88a5c090585fb154f75",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/type_B_exact_scope_comparison.csv",
+      "bytes": 125625,
+      "local_archive_sha256": "a67558ddd6ca304b84e8fa94484d82b9199334f6ee64f8d0ba65150f7246d65c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/type_B_q6_candidate_pairs.csv",
+      "bytes": 31380,
+      "local_archive_sha256": "b16d51411a1fde7876701290b291612f59e648d667ee71418777934ebd861e24",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/type_C_exact_shared_scope_registry.csv",
+      "bytes": 4940227,
+      "local_archive_sha256": "d4ff9325d12b0308c095f3f838c964e99a585ef05a2740c7e439295efec9c856",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/type_C_shared_corridor_candidates.public.csv",
+      "bytes": 3511300,
+      "local_archive_sha256": "1ea63ba22456ee24c362a7534357d2556440166ab617bc56f06752569ecf41b0",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/type_D_reference_candidates.csv",
+      "bytes": 567375,
+      "local_archive_sha256": "1ac320aad983e9b81b98cf29c27ea514d329c3e0e0c78b18291b1d3dc600fb84",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/verify_archive_subset.py",
+      "bytes": 624,
+      "local_archive_sha256": "e992570a5c66bf7df2a1d0527bc66761098251483f73bdf734ee2bf16dc8abd9",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3/village_case_input_114.csv",
+      "bytes": 184781,
+      "local_archive_sha256": "fcca8f8eca773ff1130a99fbc29068ac6736c76338495cdf2651b4f6acf57647",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/applied_case_source_sharing_registry.csv",
+      "bytes": 31074,
+      "local_archive_sha256": "f95ff910696fce50fbb4efde6595ed3688d2c541d25143063edbb6e504f33622",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/applied_pair_scope_registry.csv",
+      "bytes": 307669,
+      "local_archive_sha256": "d810637d26fdfe74c162603e58009e5930f5fb4c93f99e9888a3b25a64788d21",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ARCHIVAL_COMPLETION_ADDENDUM.md",
+      "bytes": 1319,
+      "local_archive_sha256": "6f7deb67c6cd3076e9ab93f9191cb0307404c53bf9621bd4ab89e212efc15f36",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ARCHIVAL_SOURCE_MAP.csv",
+      "bytes": 68198,
+      "local_archive_sha256": "1021f4a2b00af3840cd8a06b184c6e89c33dd682cc045b41f826f9cc22170e38",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ARCHIVAL_SOURCE_MAP_ADDENDUM.csv",
+      "bytes": 1482,
+      "local_archive_sha256": "fdc27d656c8a48def0e80ad06870999c2a3cac7e02ae9c7fc0aac595ca0794ea",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ARCHIVE_README.md",
+      "bytes": 1661,
+      "local_archive_sha256": "411bf10a544ec2d2f17be14eb65904cdc3ee3a9f366adeeb35134baa918a40e9",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/archive_subset_manifest.json",
+      "bytes": 30505,
+      "local_archive_sha256": "0df816346cde0c04b883dcbfe306cebd996b5712563a17f2cd7565a3a7b35ec4",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ATER3_4_Review.ipynb",
+      "bytes": 3176889,
+      "local_archive_sha256": "270524c988e65c972152885f46ad83bcc91331cea604f8342b6fc0349898b5e6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ATER_3_4_Case_Design_Protocol.json",
+      "bytes": 2620,
+      "local_archive_sha256": "b1b2a2f34afff0ddb5c7d4756c96d6295c19c375e6f2d4b3132e6b25559bf30c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ATER_3_4_Completion_Report.md",
+      "bytes": 21865,
+      "local_archive_sha256": "557af4136a6586a707d69e5f45da6493f6a9722f8e7709a61a249b1c44e64e40",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ATER_4_Spatial_Matching_Design.md",
+      "bytes": 3650,
+      "local_archive_sha256": "6332d946a79af6915fb93cf1226a9a6b3f6ed080bf9155cb7fb4ebd1b29ae083",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ATER_4_Vehicle_Semantics_Audit_Design.md",
+      "bytes": 1497,
+      "local_archive_sha256": "949447c23bef81867228a5ce2c5e6334c454d25a7253a9351174ea99d01e064d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ATER_5_Case_Analysis_Design.md",
+      "bytes": 2550,
+      "local_archive_sha256": "e055386aa9c61f01e6a8d598e665912b26adf92a0de54587d4fcebad32e4aae4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ATER_6_Research_Integration_Framework.md",
+      "bytes": 1702,
+      "local_archive_sha256": "f21c693ce48d26f295082c4e984ef9c384350e0a0441963cddd250932cc8431d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_analysis_unit_registry.csv",
+      "bytes": 25576,
+      "local_archive_sha256": "f2d152ae9005f521cc17531ddb562472e192736c4d68ff36936e684b5f98d0f4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300300007.md",
+      "bytes": 10036,
+      "local_archive_sha256": "ec027940fd65150d67e4c0200d6bfbc51499d77d45204fa3f4e9d0489b054738",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300300010.md",
+      "bytes": 13645,
+      "local_archive_sha256": "574f767a245ae14c4c045f7024de7067963d05fa6074c31694a245e16ed3b125",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300300012.md",
+      "bytes": 13265,
+      "local_archive_sha256": "100d50be47a1f960ee3896fe59c7e921fea850f9af3654edf961339986fcfdad",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300300014.md",
+      "bytes": 13305,
+      "local_archive_sha256": "6d7932cfad6640f0cc9c694ee7227b29f3e60580b17a6e3c5629c6b0b0f1a151",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300300041.md",
+      "bytes": 19154,
+      "local_archive_sha256": "5932c7ee656e74468ae2dd44616cdb37c3306f7daa8cba8dc6c8f644663e6e35",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300300049.md",
+      "bytes": 10224,
+      "local_archive_sha256": "627809976e8c3ab2c09cdcacde1ee9d3835b5fdc1c2e82d94275c1323a8f26a8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300600006.md",
+      "bytes": 11246,
+      "local_archive_sha256": "d39552194f07d9093f96a3b3977ba03ddf261a33a046913eb9d3a75c4b729202",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300600008.md",
+      "bytes": 12609,
+      "local_archive_sha256": "1f07701141356f14e60aeb892a07ed00fdcdeda4a6f712ed0c2fe622b7f2ca2e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300600011.md",
+      "bytes": 12642,
+      "local_archive_sha256": "c39beb88065dd8d7f451f6b772d6831ec9b5ecc09abce38145891a72749d32c6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300600015.md",
+      "bytes": 11280,
+      "local_archive_sha256": "664e5e10ce3e965abfcf339efb90bf5a178bab22370f100fd16e0b89bfbb4233",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300800014.md",
+      "bytes": 11703,
+      "local_archive_sha256": "efcc65858916e89e0ee7f9028d68f0ad5d03939964f95695cbc8115d8bd3f38c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_cards/6300800015.md",
+      "bytes": 11696,
+      "local_archive_sha256": "18fca1101853b390eedc037f4dd84279445d552dc64b57d620c91a59ad4d69ae",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_package_applied_source_inventory.csv",
+      "bytes": 961,
+      "local_archive_sha256": "91ce4f5c05d25e1e66a4e4a58daab62fc44702cb2f5dcb037bbf4c52fab9eb12",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_package_comparison.csv",
+      "bytes": 1793,
+      "local_archive_sha256": "13889a8cf59a5318b69e85157cc140afccf34149f012525ca2310f9c3e1c9d93",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_package_dependency_registry.csv",
+      "bytes": 62765,
+      "local_archive_sha256": "beb71a65159a598f64ca86d09ec3d0d785250d583c01ba3c237164560b490314",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_package_selection_rationale.md",
+      "bytes": 920,
+      "local_archive_sha256": "c537e137e6669647a5e8e2b10afd43d1b76d72841db86eb30ef713acce7d6328",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_research_question_matrix.csv",
+      "bytes": 7030,
+      "local_archive_sha256": "e5943d0ffdc38f8d2a84aab68af5be8d20d0240565ef3218da7b272fa38264a9",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_role_overlap_registry.csv",
+      "bytes": 703,
+      "local_archive_sha256": "fffd03f97d0282fadc896b4b8947c26acafbb6c9b5d35459b1e41e5e64185c71",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_role_registry.csv",
+      "bytes": 1478,
+      "local_archive_sha256": "0b2db02ba5bdc3698cea635c67c4ab4f6f99475cff78ce0eb32f0aa85b69e3bd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_role_scope_application.csv",
+      "bytes": 606125,
+      "local_archive_sha256": "46e9b3f3bfd6b3697ee1f1c2f34301d75c37a1dc1ed6f6ab4ebe6e64020a56d5",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_role_threshold_evidence.csv",
+      "bytes": 5961,
+      "local_archive_sha256": "5e3305765dc97ef42b7d6736275bcc0f127947a77c3fb5976623f52ec02b1c42",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/case_traffic_accident_comparability_matrix.csv",
+      "bytes": 156116,
+      "local_archive_sha256": "fe4266631e2d80254dfa6e726a5942d5695dcac0ea1ad419ffcc6adb7f2c71db",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/categorical_variable_summary.csv",
+      "bytes": 132157,
+      "local_archive_sha256": "9bd52e8f493f9ad161adcdf6c7bad47596a6293050f966144792f51375989d67",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/closeout.py",
+      "bytes": 8549,
+      "local_archive_sha256": "992f3ecc848637bd1c1529bc6fd3e97bd3bade9f55f900b98177ee3f2ad5330a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/common.py",
+      "bytes": 4880,
+      "local_archive_sha256": "e11095053d5d61fab7ef34a2b974d30b19925df1eed6ec48c1cbb9cc6c56fff1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/control.py",
+      "bytes": 5500,
+      "local_archive_sha256": "40dbea4bb3737caaf74c6117710408ae24b0bacbefbe0f26c1205f0e8aac8fe3",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/design_cards.py",
+      "bytes": 26017,
+      "local_archive_sha256": "3cbedb8226cb32b0597c151f20b01f8e53644505591107c5e8643c6c67d3dca6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/execute_review.py",
+      "bytes": 367,
+      "local_archive_sha256": "67e8b8fd82313a82bb7903c51fa3f0f8efe0d5bb34d62594f0a31f7c101cd715",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/final_scope_review.py",
+      "bytes": 5826,
+      "local_archive_sha256": "f748b2a9f49058e35a0cff844e5ebb7d778ee43f6f1d71b2bfed3b63a7108cdb",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/packages.py",
+      "bytes": 12478,
+      "local_archive_sha256": "e9433391476086bc649a19fb2abedef663132245e1b728d5afddb30048609d93",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/presentation.py",
+      "bytes": 20517,
+      "local_archive_sha256": "5994fb07092c8780902b97cff61aaf1e3bfb04ce0359b1cb8187869dba168e50",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/review_tools.py",
+      "bytes": 6628,
+      "local_archive_sha256": "4810759e62b78c778d0e1ca33c19dc89e26814236de149e990c05055ec7a470e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/code/verify.py",
+      "bytes": 9963,
+      "local_archive_sha256": "2b6e9b67714714cc9689ae0f93652496e0f49c6c200496aa113f530c89d04eb7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300300007.md",
+      "bytes": 8752,
+      "local_archive_sha256": "a2c213ed4f835e675fc0c9e6de176184c6bb08e8f041cb6e78c290805c4a9e26",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300300010.md",
+      "bytes": 11800,
+      "local_archive_sha256": "46cd9cbfe90ce7b87b747482c057efcebed024ae8c4a800297a880904b4faa5d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300300012.md",
+      "bytes": 11572,
+      "local_archive_sha256": "3b23b7bb26e4dff6141618fd039b5dc2464c95222d9a5dd72d04789e56c6ad89",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300300014.md",
+      "bytes": 11612,
+      "local_archive_sha256": "ff2cef73d93239a1c3d9bb0e020033175c2d6769d624b832731a3c3ac0a4553b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300300041.md",
+      "bytes": 16957,
+      "local_archive_sha256": "368350439e2b76b8e58956fa1a0cb8cb1895da6ca78c45f53e511e2126e3a709",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300300049.md",
+      "bytes": 9035,
+      "local_archive_sha256": "93a5d2d01f597a091bb976a8cdce3148127441e98f85524de2ebecf3924ea662",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300600006.md",
+      "bytes": 10057,
+      "local_archive_sha256": "f7cbed6ae2e3db8b5fb0075a9a6f1c85397f5acef228c2e6f672102acc9adc01",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300600008.md",
+      "bytes": 10916,
+      "local_archive_sha256": "2ff0d1b4d293e386fd03e7b8d02e5c815c16b28e54cc32f2f5d673a9bd04f8e0",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300600011.md",
+      "bytes": 10949,
+      "local_archive_sha256": "05984637da16a96c726eb9383cefce78646cfb5d9e08420613748d59e62898ea",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300600015.md",
+      "bytes": 10091,
+      "local_archive_sha256": "832a7e39c6a1c8a3c7c22e9c9aedcbbf7cb4e1d90449f06ff190d9908caff361",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300800014.md",
+      "bytes": 10514,
+      "local_archive_sha256": "a125fb0d80088f142aa5b688d0a5efac02cbd7004224640e496f592e992a7611",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/case_cards/6300800015.md",
+      "bytes": 10507,
+      "local_archive_sha256": "5601aa7284dd09fc8ff3c34fe9957cb79693471fae4bae7d5ac0ee2b17d75c53",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/pair_cards/A_b276c39dc10f.md",
+      "bytes": 5392,
+      "local_archive_sha256": "9a9ec555b115f997a71ed507fe402167af8bc0006ab0f572e145b9fdac752cd4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/pair_cards/A_e2c19eb28d65.md",
+      "bytes": 4325,
+      "local_archive_sha256": "0e93efec8372de4fb891b45dea1648d722cd785e6d0c66112d1043fa3a4f3d27",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/pair_cards/B_73959192e2ab.md",
+      "bytes": 4297,
+      "local_archive_sha256": "967c7ad2b89069413078c793dd6e2574eba7b0b2ef3e110544519eb505ee351d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/pair_cards/C_9f4921472c36.md",
+      "bytes": 5261,
+      "local_archive_sha256": "a6cc747d3849aacdeb60be9a8904fb057a7cf644de46f63a114ec87561ae4862",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/pair_cards/C_f8ee7f452e07.md",
+      "bytes": 5243,
+      "local_archive_sha256": "08e692cb76c7c38b1da962af78a5a495e142d121349194260baacee58132661a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/cards_before_threshold_append/pair_cards/C_fe9c2d3cccf4.md",
+      "bytes": 5334,
+      "local_archive_sha256": "2e45452d8687fe0fe04789c1508f7db8c2e859a8e4b0cfbfbd7c2a963035e512",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/case_card_threshold_append_history.csv",
+      "bytes": 5680,
+      "local_archive_sha256": "a9a5ae1dfc637a5774e458683a2ea423c772e1edd78cab9fe23c97c6e5f74086",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/CP07.json",
+      "bytes": 972,
+      "local_archive_sha256": "b7806c5be60cd2d9b001b68d5695f5b6f963d34a63ba199475303baca9f03293",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/CP08.json",
+      "bytes": 1470,
+      "local_archive_sha256": "80b2c34540d7be79e9c025c69928f71529d80ce442980199e7baec2ab936ffad",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/CP09.json",
+      "bytes": 1164,
+      "local_archive_sha256": "2e8b031684c95c84e3f8d171ae1fad1c1eac5faf40e9de234ae21a8e70c7d9af",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/CP10.json",
+      "bytes": 1498,
+      "local_archive_sha256": "1203d2e135382bff9896658e8ad5c56e77425118d57e2dc571aef01ccdc72eb8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/CP11.json",
+      "bytes": 1125,
+      "local_archive_sha256": "10fa44d3135f87d0725c1df1881429addf37b59b7bd7e7a75aee8105dd0d610c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/CP12.json",
+      "bytes": 1713,
+      "local_archive_sha256": "b71697331e7c1796b8a3a846b1f7535f736f2b9cc64bf437b64895b7418774e6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/final_scope_verification.json",
+      "bytes": 282,
+      "local_archive_sha256": "e327aa1cd5597561062e6e051520cc7f42e54257789504cd5ef10ddb34a47e64",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/notebook_execution.json",
+      "bytes": 321,
+      "local_archive_sha256": "bfead17e117164a0154a014bfb2514c47009e023559ec7bd7a59cd5e42eba972",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/presentation_first_interruption.json",
+      "bytes": 755,
+      "local_archive_sha256": "db8ee648016d5f50ba68e6a43f6fed5f5fcfae99cb30da8a21cf866c0d0ac5c6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/evidence/strict_application_clarification.json",
+      "bytes": 401,
+      "local_archive_sha256": "c01af3d1d17fa29d2d2ad3e21c031a226d2c8d06db82e962fef09e4ed3b90067",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figure_interpretation_guide.md",
+      "bytes": 961,
+      "local_archive_sha256": "7ea0b2be1ed5a5c68b0ea6eb3a6a853739fda0f55931cd736ac15a067040ed21",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figure_registry.csv",
+      "bytes": 3927,
+      "local_archive_sha256": "ab8e03189ef73ba4ca6dab44bac8993912616508e591335cd88ea444885ae8fa",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/01_all_plans.png",
+      "bytes": 299570,
+      "local_archive_sha256": "6702b9473e81571fadd7018cea9052239713f96e188cf67d3418fb2aa1cf7ec0",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/02_plan_A.png",
+      "bytes": 164268,
+      "local_archive_sha256": "52dc1fee603cfeccee0f699ff87c95dc894fff58745098ed13e048a563d0f305",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/03_plan_B.png",
+      "bytes": 163288,
+      "local_archive_sha256": "22490eb4f53f9109143a9a54fb17e996db6cdcf1d37a00b8726bd3c91d1ada62",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/04_plan_C.png",
+      "bytes": 166970,
+      "local_archive_sha256": "3e30d0326f9f7f0b3ac623f94ac6a2408c1835ed7689f1a8a7a4b7036283446f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/05_environment_profiles.png",
+      "bytes": 363711,
+      "local_archive_sha256": "4a562a67d40c65bce5e1acd1e0e797fe076545fcd8a248fd3d5ffb74295070aa",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/06_observed_fitted.png",
+      "bytes": 72930,
+      "local_archive_sha256": "ce212ba1b815166ea5a76f27635807f91fe026452db323a7a42f5876c66baf6e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/07_model_gaps.png",
+      "bytes": 89334,
+      "local_archive_sha256": "1324e0e891d405df01027a8b4e1f54ad2a436313bcfe0d420fbaf7781c4b0c5a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/08_each_case_scope.png",
+      "bytes": 363939,
+      "local_archive_sha256": "13f778ce84473362fece16c311e2bd4beec86f297d548255d35dde61df580e1a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/09_pair_geometry.png",
+      "bytes": 316730,
+      "local_archive_sha256": "0ce21d7963bb8bbe9697308bcbb00efd098a41a80ea1158511e41c0ffc256c90",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/10_source_network.png",
+      "bytes": 170488,
+      "local_archive_sha256": "394c467578f4bc7be293f86f344404de3029e842db1d50398c4cefb86757bc3b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/11_question_qualification.png",
+      "bytes": 54796,
+      "local_archive_sha256": "29f1a4d4cc60b5ab846b0a35177aef1d13104f6b953cb8bc7fa144681a80208e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/figures/12_research_flow.png",
+      "bytes": 68888,
+      "local_archive_sha256": "89d236896ddf3d66a08a15bd662df9c007c95ee752f4f05b8199357dc626b9bf",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/git_manual_execution_guide.md",
+      "bytes": 1557,
+      "local_archive_sha256": "17552e94a840f8f57f8a39757497165a5a3f974d46eab69cbdc9d9937f5506c0",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/helper_provenance.json",
+      "bytes": 825,
+      "local_archive_sha256": "d766247da7719e339a543d20bfdf23b315be5672f1b48455048f2ef195d548f1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/important_excluded_candidate_registry.csv",
+      "bytes": 19840,
+      "local_archive_sha256": "a6280006de4f7921a8f7d253a472ff9a20a313dc9de1c8980581003ca76e0e11",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/incremental_publication_review.csv",
+      "bytes": 47679,
+      "local_archive_sha256": "04ab8751b5d97f389d9e2d50a74dc48514719a6d38075be1ca87e463ba6880fd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/independent_verification.json",
+      "bytes": 1094,
+      "local_archive_sha256": "564e774735d65dd83fca8f537029cbd10bc09fb8da1edd23d7a0bc2b284feabe",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/LICENSE_AND_SOURCE_NOTICES.md",
+      "bytes": 1132,
+      "local_archive_sha256": "3f0afb3088f61c479f6fe3db16ffbb4e050af76a769574dc647c6deaab4b63a3",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/main_case_comparison_qualification_summary.csv",
+      "bytes": 2394,
+      "local_archive_sha256": "a3101fb2a80a41e126025a235618346d18b9ddd9b24be960ae2608668b701334",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/numeric_variable_summary.csv",
+      "bytes": 17146,
+      "local_archive_sha256": "7bc955d9625917b4efc60f3fb70e6dafd0fc8d96f5de0685b8ea1a9025564c33",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/ORIGINAL_SOURCE_SEAL_REFERENCE.json",
+      "bytes": 490,
+      "local_archive_sha256": "57180df3286f229e5ade730404f0e5ff5406afee0d260ae5a3523cb5ba2b23b2",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/output_manifest.json",
+      "bytes": 21738,
+      "local_archive_sha256": "388606d2800710d8d6e77302f302eeaad4fe9f9cd00c9c45f4b6371fbc80d80d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/output_schema_registry.json",
+      "bytes": 29920,
+      "local_archive_sha256": "4f620cf6b9474cbfc09f5d101a9399b6b9165ea31813ff123927fd53068fa440",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/pair_cards/A_b276c39dc10f.md",
+      "bytes": 7085,
+      "local_archive_sha256": "8706b1ac39fa1d4c05d9d17c3b3f7d1b5ebb547050e99043840228110769c1f8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/pair_cards/A_e2c19eb28d65.md",
+      "bytes": 5514,
+      "local_archive_sha256": "515abb712a61273f2089a81df46ce1bd16efabff01c9c6f42e251c076671c6a7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/pair_cards/B_73959192e2ab.md",
+      "bytes": 5581,
+      "local_archive_sha256": "e53b88ced462aa3fdfaaaf2cd6f777229f0f91b9f7b8cf404cb868ccaedd6907",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/pair_cards/C_9f4921472c36.md",
+      "bytes": 6450,
+      "local_archive_sha256": "433f7f81985444fdf847d4d6e7ea6cec37e9b653b04a4f7254dbbd16d51b1670",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/pair_cards/C_f8ee7f452e07.md",
+      "bytes": 6432,
+      "local_archive_sha256": "d7b4c208190f0aa100dc70836023f1137b2786d67f654683059056354923a12b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/pair_cards/C_fe9c2d3cccf4.md",
+      "bytes": 7027,
+      "local_archive_sha256": "ea52a17ebee9278d30bbd2e18dd72342797d371fa82f00d04779b4a0f2c694a9",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/processing_attempt_log.json",
+      "bytes": 1246,
+      "local_archive_sha256": "0ab45b8ee1c6c71cfaa16bd6d8fcca254ad31a9e7a735fa9d1069f141f553210",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/proposed_case_package_A.csv",
+      "bytes": 1389,
+      "local_archive_sha256": "4658d357c8683af2a1b83d0771ac11c41ff5cc2df33f16a359d281c90c2c5813",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/proposed_case_package_B.csv",
+      "bytes": 1071,
+      "local_archive_sha256": "fbc9243fa9a7ef3999849665995251321a10833005625f88462a5dc2b8881a98",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/proposed_case_package_C.csv",
+      "bytes": 1597,
+      "local_archive_sha256": "6f2423adc9d9c796127eb17afa680da33e330a82ea32f0e0204a996deab5cba5",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/proposed_final_case_registry.csv",
+      "bytes": 22025,
+      "local_archive_sha256": "c59350e39c7702da751b85017bf8691aec92129e467beea783349132944113e7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/proposed_git_archive_allowlist.csv",
+      "bytes": 43965,
+      "local_archive_sha256": "ea1f67a474c7445f8d291f90203123535b3a38d69c3d1e0c4a61b51bcb2edc88",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/README.md",
+      "bytes": 868,
+      "local_archive_sha256": "f4705256888f9d2a2571731af3fdeb0f5de65f2a603991fc44455c1def9f8728",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/REPLAY_PATH_MAPPING.md",
+      "bytes": 1380,
+      "local_archive_sha256": "fa6446d8b476e48c3a718ff96613d9b1c407472e9b4e1bb2724a81ccc4184cf1",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_candidate_accident_background.csv",
+      "bytes": 2646,
+      "local_archive_sha256": "d4a3d7bddb74f7e0610db6c1a16c71bee67ac1e25dacc61d228c96b664df23dd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_candidate_environment_profiles.csv",
+      "bytes": 2595,
+      "local_archive_sha256": "ec43f157b9bab975de4efd9cf6adb530ae0efc733988236802b5c060609806d1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_candidate_environment_quantiles.csv",
+      "bytes": 15790,
+      "local_archive_sha256": "6ca8c1fa90f18d0128eef95bc32de5657b940446c67f20f0bf3d66c218df2a5e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_candidate_model_background.csv",
+      "bytes": 1779,
+      "local_archive_sha256": "7da5d94ff6c0ad11b8c85a62e955752abdb90d8e67422487f18ec497b1160593",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_candidate_segment_geometry_registry.csv",
+      "bytes": 50970,
+      "local_archive_sha256": "ff60f30ca03c29648a478fa23b65f8ea53f6b9a896bd95c46369352e77788385",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_candidate_source_lineage.csv",
+      "bytes": 265205,
+      "local_archive_sha256": "0b0b07e1051b9d45cc3c70fac3d449ad12ee0d0a23a46dd4349193b88c82b9f3",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_candidate_traffic_scope_registry.csv",
+      "bytes": 382421,
+      "local_archive_sha256": "410652f7dfc5a2553a1b3b84df53e165d9ded023a977c4472d2d0ae645c1194b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_original_edge_node_way_registry.csv",
+      "bytes": 141563,
+      "local_archive_sha256": "ccba115ee8585b0087eba6a1c33a47a0fdb364a226608f519c0b272c3be04bcf",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/selected_pair_scope_registry.csv",
+      "bytes": 307324,
+      "local_archive_sha256": "fdb84c60d6821eb1f503cc97bae34411e260b71e0b2347a9ee0f56e243cf742c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/source_input_pins.json",
+      "bytes": 41459,
+      "local_archive_sha256": "30b671c10beac464bd2acd101c1d1b44ca26d3f2e041d195d6ad7eaa93b05a92",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/unresolved_issue_registry.csv",
+      "bytes": 1038,
+      "local_archive_sha256": "1a363a8632ad2970698293bb4d9ab19441ac2c1e2524200734839cd3cb75654c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4/verify_archive_subset.py",
+      "bytes": 624,
+      "local_archive_sha256": "e992570a5c66bf7df2a1d0527bc66761098251483f73bdf734ee2bf16dc8abd9",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ARCHIVAL_COMPLETION_ADDENDUM.md",
+      "bytes": 1319,
+      "local_archive_sha256": "6f7deb67c6cd3076e9ab93f9191cb0307404c53bf9621bd4ab89e212efc15f36",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ARCHIVAL_SOURCE_MAP.csv",
+      "bytes": 54000,
+      "local_archive_sha256": "f44ebd665916c17768e23c9323d3b865e021976391051e57696dde986b69d0aa",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ARCHIVAL_SOURCE_MAP_ADDENDUM.csv",
+      "bytes": 750,
+      "local_archive_sha256": "f132b3008e158845f18bf7e25bf4bb5ed52935371732399a3873ce908189812b",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ARCHIVE_README.md",
+      "bytes": 1662,
+      "local_archive_sha256": "6de3943567cc56f40c0f1d45ce17577de2b40c9683548ac02654b522309dd1ac",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/archive_subset_manifest.json",
+      "bytes": 24887,
+      "local_archive_sha256": "97b7e89b85bdc6e05ef4591e69224f389597f7594a5a105aa676a532fe0dc8d7",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ATER3_3R_Review.ipynb",
+      "bytes": 1216805,
+      "local_archive_sha256": "bb5d67b02f3233a0230ea4af2787c1041114333b32662fa1c7adae0c10f059a8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ATER_3_3R_Completion_Report.md",
+      "bytes": 16156,
+      "local_archive_sha256": "527c67eda69112a34fc4330a16a1caa78fe270e2f3efc7406adba230fc040317",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ATER_3_3R_Revision_Protocol.json",
+      "bytes": 5849,
+      "local_archive_sha256": "d31e7ac6422995172c87de8f5d31b47596ace4705bfa49387928afd5598b13e0",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/calendar_input_pins.json",
+      "bytes": 2649,
+      "local_archive_sha256": "0c4b75c11f38ad8dc8969ed385c227d8c2618c80932b18c8adfa5f7eda5765ff",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/calendar_schema_review.csv",
+      "bytes": 580,
+      "local_archive_sha256": "efe4aa9438668259b9950db1dd0aa256d6f968a47770c1dd3f015b39015e018f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/calendar_source_registry.csv",
+      "bytes": 2075,
+      "local_archive_sha256": "85b8352a8bda6770f40562b3968d6a65b5e0c595830f42d82380251409474f94",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/candidate_membership_transition_registry.csv",
+      "bytes": 6642,
+      "local_archive_sha256": "bd143bcc51fee64c461bd72dfa71ab93fdcc0abca93179fd325abb6dfe355df4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/categorical_variable_summary.csv",
+      "bytes": 208772,
+      "local_archive_sha256": "082976ad246cdef4b53a43f010e81906af93b0e1f26d3e9ab5cd8ed385dc69d3",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/acquire_calendar.py",
+      "bytes": 1673,
+      "local_archive_sha256": "bb503743add2c0357f6aee61d978d0635f7a4e2e6df45035f8a84595d2a5ca4b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/calendar_dates.py",
+      "bytes": 5665,
+      "local_archive_sha256": "3985c9d4ad03aecfa0a438436262341299f572610ffae4e5a95ed72e3be62ebf",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/common.py",
+      "bytes": 4880,
+      "local_archive_sha256": "e11095053d5d61fab7ef34a2b974d30b19925df1eed6ec48c1cbb9cc6c56fff1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/control.public.py",
+      "bytes": 10498,
+      "local_archive_sha256": "dc81596cbac03e51c887483cb66f2de61c2199809745574fc0d0b0d63199ad15",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/final_scope_audit.py",
+      "bytes": 3617,
+      "local_archive_sha256": "fa28ca0606a5511fda32bab0a6742b8a4fb0a8120ce15604d088d38102a8e81d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/presentation.py",
+      "bytes": 10981,
+      "local_archive_sha256": "3aec01a07f1681870205b065f8089586750766e721da0067ceca503fd95d36d2",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/review_tools.py",
+      "bytes": 6628,
+      "local_archive_sha256": "4810759e62b78c778d0e1ca33c19dc89e26814236de149e990c05055ec7a470e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/revise_cases.py",
+      "bytes": 9866,
+      "local_archive_sha256": "37fb7656a838d7f021f4b460427c7756051cd3aadab4cba098645346e1b4b73c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/selection_audit.py",
+      "bytes": 10031,
+      "local_archive_sha256": "55b479ff92fdd281f8431d9e9baae74c96bc76a7e11568e9bdc30f83071256a2",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/temporal_scopes.py",
+      "bytes": 13244,
+      "local_archive_sha256": "1d1ee7d20eeebf1452bc4eaedefcc008e2b83a04d7256263ac9c2a52d5f59420",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/code/verify.py",
+      "bytes": 9999,
+      "local_archive_sha256": "ff84e85801a9fcf7bdbce966122ed84beba68c0cf6550658df6d7a9931492f46",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/calendar/dgpa_2024.csv",
+      "bytes": 6419,
+      "local_archive_sha256": "365de663017f123a9f8100fec47706bdbae67ed7810a995659fa4743d89bbee8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/calendar/dgpa_2025.csv",
+      "bytes": 6029,
+      "local_archive_sha256": "b4bd40d4d1f4ffc20cb724a07bf3b7c5c1b32a9100e55dcf216f329af3513ca6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP00.json",
+      "bytes": 926,
+      "local_archive_sha256": "bd4f723736734dec60e98472b5fba3847f2d446fdbed855c015a182fb3e700a7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP01.json",
+      "bytes": 1163,
+      "local_archive_sha256": "ba77a03017d033ab4d14e1efdf17b2162b57d4a55c9671075ebecd71e624db81",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP02.json",
+      "bytes": 1491,
+      "local_archive_sha256": "96e8895f11a5d05e5d329a26d9f3caceaffed1d93411aeaf875755fc2cec913e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP03.json",
+      "bytes": 1212,
+      "local_archive_sha256": "f11ca5e3f2c0d18dce7546c3b3a5ffa611d3f621a49dbc0e4a44c7cdfeb52733",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP04.json",
+      "bytes": 1339,
+      "local_archive_sha256": "5de7473386ed1504ae51b09106f15bd0e8d93b245daaeb0532b1719656a240ca",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP05.json",
+      "bytes": 1538,
+      "local_archive_sha256": "abe7b0087597d65c739bfd8997d8daa0e9c49be4e0bad0a5fba879f432dab144",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP06.json",
+      "bytes": 1329,
+      "local_archive_sha256": "3a3ab6d672d0752079e2bbb2a50e54dc91236a85dacc8ef9200a7443b1728f62",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP07.json",
+      "bytes": 1690,
+      "local_archive_sha256": "1b52d54bf8ab87049fec18335e792f09c18a82fabb3b58607b93d568cc589b95",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP08.json",
+      "bytes": 1270,
+      "local_archive_sha256": "2aef91ea8177e27d2b79eb4bdfb40dd0f9a2a248eb1731395dccdfc7c9242f9f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/CP09.json",
+      "bytes": 1147,
+      "local_archive_sha256": "139943545783f846021ddd02fda609b2e544f46b7d0415055dd8b87f62b99aeb",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/earlier_attempts/pre_scope_group_review.public.csv",
+      "bytes": 9872451,
+      "local_archive_sha256": "fade10b3ffe93813fd2d917061a7dfe0d8d86563bb242dfd06625df4b888378c",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/final_scope_verification.json",
+      "bytes": 356,
+      "local_archive_sha256": "6757b7ac28c96908f326842260912c3e9b2d52a0d436da600f98d9fdb0930368",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/notebook_execution.json",
+      "bytes": 272,
+      "local_archive_sha256": "71e4ec522ddc34760922456e02e62502ac836cd78d5c54209eeb9dd2d096de39",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/evidence/original_sort_implementation.json",
+      "bytes": 443,
+      "local_archive_sha256": "a02d95078345077aca83fc98ab175cdae959786eb398d52b103e475dd11fd9b0",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figure_registry.csv",
+      "bytes": 4037,
+      "local_archive_sha256": "a895ec9745810593d8645ddb66e8b27ea65bac14659ddb25a3053f1996232af2",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/01_date_flow.png",
+      "bytes": 43847,
+      "local_archive_sha256": "9905e2a84b437712b3d4cebc0a99a92e5362fe386a34f22b4c23b818b7837962",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/02_temporal_pairs.png",
+      "bytes": 43109,
+      "local_archive_sha256": "3f4090be3aa4cfbc10882a4b31750c1e8805eaff0815fc5340dd3a0bbc44c045",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/03_date_case_grid.png",
+      "bytes": 60421,
+      "local_archive_sha256": "a3355597d6822020b9d05c0768300b9dd2e9734c6174678d8ddc68c1614b770f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/04_attrition.png",
+      "bytes": 81860,
+      "local_archive_sha256": "7e3ff197c72bf511db69db791d3601821c48bb86e32e003b94e6ddccf6826012",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/05_A_context_conversion.png",
+      "bytes": 45042,
+      "local_archive_sha256": "a10db3449e90213015e982d1c3b18829da4196c3145736230a8e19dc284c3712",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/06_B_environment_scope.png",
+      "bytes": 47415,
+      "local_archive_sha256": "fcfd46c1172daade38f93a4bb10c7180776b9a6e40bfe7629d2b0dc915fd1526",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/07_B_actual_proxy.png",
+      "bytes": 44776,
+      "local_archive_sha256": "e1afc519a98b02cfe0364ef92fd9ae7a11a901298485319b6a6dee683dba1388",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/08_span_sensitivity.png",
+      "bytes": 65415,
+      "local_archive_sha256": "aa80faccbcef630f395dfc053a701d0d2aa947d6665dcbdfb4fb65d746436017",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/09_STRICT_C1_13.png",
+      "bytes": 41598,
+      "local_archive_sha256": "2d8b17f568bb6999db827c4095fa68121eeecdc41f82ec7db6efa02f2ec5e8d4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/10_C1_C2.png",
+      "bytes": 59374,
+      "local_archive_sha256": "8a03afb89018c2bf761c8f8de804ff9830cd2119ea4ea3d5a9301a5ed9029f5f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/11_STRICT_D_8.png",
+      "bytes": 51690,
+      "local_archive_sha256": "cad90f6ba9a0a2bdcb26d24e143195f698b6aab011f7a25b49d4a7797ce7dced",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/12_geographic_opportunity.png",
+      "bytes": 152523,
+      "local_archive_sha256": "e143b261ac0e2d21196df6210aa76ab60be73dabed836699d2e200b186575df3",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/figures/13_source_overlap.png",
+      "bytes": 56480,
+      "local_archive_sha256": "4ccb5187b4101d24577fa31769ba0d49540b07b6e9c37678b8f3dc800a6f89b5",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/final_scope_supplement.md",
+      "bytes": 393,
+      "local_archive_sha256": "577dd44dd385b7e5937801940afd370181a4e82bac142d24fbc7678aeada7677",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/git_preflight.json",
+      "bytes": 605,
+      "local_archive_sha256": "17124e28df9d023e3f3aed0d665eb21eb4405f41a54c88db7b66e8fe818f6a00",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/helper_provenance.json",
+      "bytes": 770,
+      "local_archive_sha256": "f7c4510aa9dd8f7dae3f02c4637c961df2dee011b7618a1ce3702ce3b7c83599",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/independent_E0_case_gate_reproduction.csv",
+      "bytes": 179,
+      "local_archive_sha256": "1ffd441a446e7c5bde33b0068e34ba42d37fe8ff0ea7c9ede40d26183d652d33",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/independent_verification.json",
+      "bytes": 779,
+      "local_archive_sha256": "100ea5ea47e1a5509b19847006a5c60d19aec30e00faa5ad7cf209ff1652d66b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/LICENSE_AND_SOURCE_NOTICES.md",
+      "bytes": 1132,
+      "local_archive_sha256": "3f0afb3088f61c479f6fe3db16ffbb4e050af76a769574dc647c6deaab4b63a3",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/native_scope_date_profiles.csv",
+      "bytes": 631467,
+      "local_archive_sha256": "ebef05fe19ae8c7b84b797e991279e9b435fc6576b1ef7a4f849f27d235cb8fa",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/numeric_variable_summary.csv",
+      "bytes": 26765,
+      "local_archive_sha256": "e9c1acd37ce76379f50605b8926f45e8948c414d56887e0c2ba1caad6fd5b571",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/official_calendar_daytype_731.csv",
+      "bytes": 105021,
+      "local_archive_sha256": "1bc7057652dc621bd49a12cce4534bb1e7882f2bf6180b6a9fb645672eb931da",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/original_case_selection_audit.csv",
+      "bytes": 33259,
+      "local_archive_sha256": "ac4589ca03ea044377bd8b58f4a177eb9284e5cf3ad58d5795a89e86a66d6bea",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/original_E0_reproduction_audit.csv",
+      "bytes": 588,
+      "local_archive_sha256": "11715aae0924011da02851d4bde78c514acf7626f8fd7b8a44517f2bd606fef1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/original_selected_environment_quintiles.csv",
+      "bytes": 15790,
+      "local_archive_sha256": "6ca8c1fa90f18d0128eef95bc32de5657b940446c67f20f0bf3d66c218df2a5e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/ORIGINAL_SOURCE_SEAL_REFERENCE.json",
+      "bytes": 490,
+      "local_archive_sha256": "cc9396b81d473c6ba4b226282922a0b855b289cbe5e28e2db631f077b1916482",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/output_manifest.json",
+      "bytes": 17148,
+      "local_archive_sha256": "164019bec73f0096c82c88a86f1129097bd7cf4a18b175e43ced50bc6e7c70b5",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/processing_attempt_log.json",
+      "bytes": 1149,
+      "local_archive_sha256": "f7bce70d7316ddac9813524936488b000b1fbe3f2486d182d885f2f6c2f2d05f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/PROGRAM_REDACTION_NOTICE.md",
+      "bytes": 465,
+      "local_archive_sha256": "48d8b10c59d8aae5b36b68a5d7d41315ea892e479fbb66a3e19881a0109f4eb7",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/q6_date_only_exclusion_registry.csv",
+      "bytes": 604995,
+      "local_archive_sha256": "0ec18ffbdd673d19bc41241479e35bc8c42bc8b9267fb15e92d8030d0d6232be",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/q6_temporal_pair_registry.csv",
+      "bytes": 101146,
+      "local_archive_sha256": "e8c7a5610a9fbd1f63ebd79a5a92d335e5a744bff56c7cdc0ae3667b7186f971",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/q6_temporal_qualification_registry.csv",
+      "bytes": 395873,
+      "local_archive_sha256": "fdb2738968b6fefdef38bfbdb03f96a9df6330f6bb71c10bf020c3ff23ee1f3c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/README.md",
+      "bytes": 309,
+      "local_archive_sha256": "2f97a4d8721cfdfe53de011265431c0ce215a394eae4b1d0fec0de8591ecf574",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/REPLAY_PATH_MAPPING.md",
+      "bytes": 1382,
+      "local_archive_sha256": "51c83d5370eae74b176a89d60e95d05e4c5a5d26e6dc22b5b3afb9b116b99dee",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/revised_case_display_priority_registry.csv",
+      "bytes": 204573,
+      "local_archive_sha256": "5ee6f6b1df1e44b61e2dd129f3b50fa7d78267cce8eedb51baf0df2c8b99a9a2",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/revised_case_type_overlap_registry.csv",
+      "bytes": 7640204,
+      "local_archive_sha256": "b5d53ecbb2ec3abc34ee9b5fdb9ff4ce2219e9c47ed68a8c1f70c8cf3a80ed02",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/revised_pair_gate_registry.csv",
+      "bytes": 12386901,
+      "local_archive_sha256": "30a7470a4f8b201719fb2eb991f13c1767bfbc88e009ceb986844595c0c173ae",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/revised_type_A_display_priority_registry.csv",
+      "bytes": 1037237,
+      "local_archive_sha256": "52e6dd729cf97d0ec222aa352e9c475d6472949e69d2ea5c750f1c4fc4808d09",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/scope_pair_date_compatibility_registry.public.csv",
+      "bytes": 10210944,
+      "local_archive_sha256": "c2d9b2eeaaecba5e650045c3ae8c038945b31c10f157587d81d1ef781741747f",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/source_dependency_scope_addendum.json",
+      "bytes": 1018,
+      "local_archive_sha256": "b6529e47132b149899d4075c0c98453fe64090d4505407463390164a798a3e1b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/source_input_pins.json",
+      "bytes": 57709,
+      "local_archive_sha256": "010a729b3888e49d9fe45bfc7355836985e1dfd609c9fa0bdcc5a5faa64eaef7",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/station_date_validation_registry.csv",
+      "bytes": 316962,
+      "local_archive_sha256": "fd90449a51152b775f0045a97bb73c8faa021294a6712cf9f022d74361f6777b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/student_authorization_ATER3_3R_3_4R.txt",
+      "bytes": 48149,
+      "local_archive_sha256": "f31280de0d2356a4c400493b6cbbe6b2f43015f2fa9ed3ec19eaf1a6305ad521",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/temporal_by_case_threshold_summary.csv",
+      "bytes": 3121,
+      "local_archive_sha256": "dd4c5589538bbdfabdd2a636840b5d10766c306da7541b8ec5f121cef9339285",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/temporal_decision_summary.csv",
+      "bytes": 182,
+      "local_archive_sha256": "e90d9308ccb170c80edb80c36ecdc02fbac8330b8e133b41e1eed63383919438",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/temporal_gate_attrition_summary.csv",
+      "bytes": 1481,
+      "local_archive_sha256": "cd5f75d87e5ffbff050bf2e7657c4b80490f4279c899d681e89b7afdfe65df07",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/temporal_scenario_registry.csv",
+      "bytes": 343,
+      "local_archive_sha256": "865aa5c8140fb5b580bc21f6aaa42e66731e2cb44447eca19b9ba75384b43f98",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/temporal_scope_span_sensitivity.csv",
+      "bytes": 459,
+      "local_archive_sha256": "dfc318cf104460d2750777d54708b4e0f119ce87f127446f7c88f4ce80e39b1e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_A_all_scope_application.csv",
+      "bytes": 210821,
+      "local_archive_sha256": "c3516876bbfca3f4b53608fdf803700ec75adfe98b31cc32b1cc0337528d71dc",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_A_context_conversion_registry.csv",
+      "bytes": 4197,
+      "local_archive_sha256": "604f17e64c8c63a470f95407de531ea5df6fd415f300072a436c9c4477011d73",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_A_distinct_source_comparison.csv",
+      "bytes": 11625,
+      "local_archive_sha256": "1047fa57559b475f6a406e82876afdb1f09b1c39290ac81ff1238a5e45eded28",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_A_revised_direct_context_registry.csv",
+      "bytes": 404761,
+      "local_archive_sha256": "6c559ba80fcd57aa2ea45941c3843329da21deb36a6b43dd99d0448f321e9195",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_AB_overlap_registry.csv",
+      "bytes": 1769,
+      "local_archive_sha256": "1bf407720dff50ba7c7bad034908356cb223cc1456455867a93794610f094509",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_B_all_scope_comparison.public.csv",
+      "bytes": 483401,
+      "local_archive_sha256": "c43a2066ead96aa6be8f00365da7a032655e00d21b66d8b49c194c033381dcdd",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_B_temporal_case_registry.csv",
+      "bytes": 185085,
+      "local_archive_sha256": "c310a31b6d2a4651dd5e195be47125d541556ac39dffe778dc4107ee83fa1a4f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_C1_MAIN_49_comparison.csv",
+      "bytes": 327274,
+      "local_archive_sha256": "299e270a89ad8416f5d914ef43c5f5760557ad441b9e34c7cf96843c0dcf6aae",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_C1_preservation_audit.csv",
+      "bytes": 131,
+      "local_archive_sha256": "f2091d064e190261e591261e261b49a2b9569ead4ab1bf4719058a649761726a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_C1_STRICT_13_comparison.csv",
+      "bytes": 88358,
+      "local_archive_sha256": "ac61617453012db5493aced1390d225a4867f6c295bb2ea9da07cdb6577de327",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_C2_partial_shared_registry.csv",
+      "bytes": 1718132,
+      "local_archive_sha256": "05f2a05efb43cd423be5eb79e49cbe5e549bb8b9efc94758ea20e15bce26215d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_C2_temporal_comparison.public.csv",
+      "bytes": 4463335,
+      "local_archive_sha256": "b0cfb87ff9be60b7ab6f9ff86c4c6b2da90ac29db5606c0c6c922783917a00d0",
+      "classification": "PUBLIC_DERIVATIVE",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_D_all_reference_environment_quintiles.csv",
+      "bytes": 24878,
+      "local_archive_sha256": "39e8800f59b404bad84fff8a5dac43cde03d6a36d28f9c7541a34367b82f09be",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_D_MAIN_19_comparison.csv",
+      "bytes": 323494,
+      "local_archive_sha256": "55f0ce011e65c720a5e79bf3e68704d56a12eba53371094d3b26c7602f186576",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/type_D_STRICT_8_comparison.csv",
+      "bytes": 134033,
+      "local_archive_sha256": "9efbad3a1e0f2c9341dd381a90da14e776317259876b4721ef3694de45b71f28",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/unresolved_date_semantics_registry.csv",
+      "bytes": 33176,
+      "local_archive_sha256": "cbdd10091afb3279e69cba9b39d4cc7da56e2c7f611f0c75107731f39feb0dd8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_3r/verify_archive_subset.py",
+      "bytes": 624,
+      "local_archive_sha256": "e992570a5c66bf7df2a1d0527bc66761098251483f73bdf734ee2bf16dc8abd9",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_3r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/accepted_case_scope_reading_guide.csv",
+      "bytes": 45144,
+      "local_archive_sha256": "008791c4472de8e937b1306dd018d9976a64c367dff14fdc29da05dd5c846a69",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/accepted_case_selection.md",
+      "bytes": 2892,
+      "local_archive_sha256": "dd35359d243d6918dbc362c2cfd9049b76cc31d723c92c578675bfa9b36addae",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/all_plan_membership_registry.csv",
+      "bytes": 10253,
+      "local_archive_sha256": "f0b461999f571f309b1af58649b3a2f3439065c8275dcdfc30358c447ff64fdd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/all_plan_role_registry.csv",
+      "bytes": 4571,
+      "local_archive_sha256": "00db7dc36af69c38a5e3d6af28c4b7460f52263d26d9b046c713fa1b2416ef77",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/applied_pair_scope_registry.csv",
+      "bytes": 629778,
+      "local_archive_sha256": "e0eaac6976ceeecba2d9a5a8c745660fb54406712be92314dcd47ba713d13d82",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ARCHIVAL_COMPLETION_ADDENDUM.md",
+      "bytes": 1319,
+      "local_archive_sha256": "6f7deb67c6cd3076e9ab93f9191cb0307404c53bf9621bd4ab89e212efc15f36",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ARCHIVAL_SOURCE_MAP.csv",
+      "bytes": 60934,
+      "local_archive_sha256": "712613eabece746f2f3e3df967f5a6ee81ac90a352ce3e72aa7f5dc7e0da22d1",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ARCHIVAL_SOURCE_MAP_ADDENDUM.csv",
+      "bytes": 837,
+      "local_archive_sha256": "3a1fad9c4ce7517d29e4e77b353c3a0f3266e50f9764ce7ac07f3a48520a4a49",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ARCHIVE_README.md",
+      "bytes": 1663,
+      "local_archive_sha256": "f8a7093479c0397145ad7f33a5cc2b3d999eb2f4bc9f5a127b749aa83094195c",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/archive_subset_manifest.json",
+      "bytes": 30336,
+      "local_archive_sha256": "496f9fb13685ff0585ce143c9a1a3083bb6699b58e5bbea24fa348b2441d6ff3",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ATER3_4R_Review.ipynb",
+      "bytes": 1480425,
+      "local_archive_sha256": "d9decb9a6ba9a95586eeb196f51f2f61785683bc90f9e61e0f88a8f9fe0d8d54",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ATER_3_4R_Case_Design_Protocol.json",
+      "bytes": 3441,
+      "local_archive_sha256": "66eaaa67f7dea8b12040202c306bef8a4e65117de3a2847119a0b81a91dfa79a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ATER_3_4R_Completion_Report.md",
+      "bytes": 49961,
+      "local_archive_sha256": "9d9982ed2073c0e1b8697b1d1311e40cfdff12666ec9a18120bf5bf6b2a79e99",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ATER_4_Revised_Spatial_Matching_Design.md",
+      "bytes": 1272,
+      "local_archive_sha256": "5a022d8dd6a82422cbed9fba778b8dfc5597efda9f7996465f91b0b09ddf7ac5",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ATER_4_Revised_Vehicle_Semantics_Audit_Design.md",
+      "bytes": 1018,
+      "local_archive_sha256": "bf98f4e2263cadbf3597aa0bea7657e833fb4cb56bc3835ce38d4de4e85b209e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ATER_5_Revised_Case_Analysis_Design.md",
+      "bytes": 1234,
+      "local_archive_sha256": "6bd1aa723bf13f97dc4f5a1cf74a4d76857295a1cbee1d1015013184ab05acb8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ATER_6_Revised_Integration_Framework.md",
+      "bytes": 996,
+      "local_archive_sha256": "7fac9fd59f609a1d38d5013713ca0facff709f213b78181444de01dde4c14483",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/C2_design_vs_date_transition_audit.csv",
+      "bytes": 683,
+      "local_archive_sha256": "f3a2db5bd079ea8930532d3cd8fd764b63847592744b304bb94b4ce3cdac9ca1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300300012.md",
+      "bytes": 8346,
+      "local_archive_sha256": "1289762ee00a34737b22095a190441590563554a05ff120300a27746f5de24be",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300300014.md",
+      "bytes": 8346,
+      "local_archive_sha256": "9d58e442fd9e976dda6d9a85d773051b4dd7b05b66d00c89c9a55ad0afec7105",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300300041.md",
+      "bytes": 18225,
+      "local_archive_sha256": "b30c87e210ba81ce38b4bad1fd7443dfefd85d700c318b55b6e20e1fae0eccea",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300400010.md",
+      "bytes": 5561,
+      "local_archive_sha256": "311e8a7fe86bb19926630dc9e71abea87e9c317f7df049e265253a8c43e59066",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300400025.md",
+      "bytes": 5560,
+      "local_archive_sha256": "e062edac7e03c1d5e29ed18daaba5abc77c0b33e4835a58cde5f34280631ea33",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300400031.md",
+      "bytes": 3999,
+      "local_archive_sha256": "8a05fd73c658aff8c9dca75b95ed3db95daacd9a7e5ad73558e18cc45b5fd59c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300400040.md",
+      "bytes": 4000,
+      "local_archive_sha256": "ca69b1d73c4c4dfaa9e2a7713a016da736b842811c2f996649b9846011df6eed",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300600008.md",
+      "bytes": 8673,
+      "local_archive_sha256": "8c4823b1118fbec65cb541d2903989ba8f82db0dad8e5f8470b25cb9c428ed45",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300600011.md",
+      "bytes": 8673,
+      "local_archive_sha256": "d7b687c313eb241ca8828199bd360b8e671aee43dc9a100a3df4ed2b538c78de",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300800014.md",
+      "bytes": 8155,
+      "local_archive_sha256": "fd49b8c78eda2e803fbe7b8778004a9542459799c84f3db6ae7840ee45b76ea9",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_cards/6300800015.md",
+      "bytes": 8155,
+      "local_archive_sha256": "22f6842bdb8d4e642919e3282584dbf223ca3f1f4d6eed23f4012f5bc72b6e88",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/case_role_qualification_evidence.csv",
+      "bytes": 3411,
+      "local_archive_sha256": "686cf2174f820c4c75df4af1a9a6be74d0282ee36db5fe8da32cdca3a3575776",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/categorical_variable_summary.csv",
+      "bytes": 25117,
+      "local_archive_sha256": "a4185d7e6d1425b01fca9bd20a3c07f7cfc85ea3d23ad07a9598b75c118ed919",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/cards_design.py",
+      "bytes": 17089,
+      "local_archive_sha256": "0110613f3d7a3439d61efacee6b407b92a08236a902283885bdef7ec52a7fe11",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/closeout.py",
+      "bytes": 7939,
+      "local_archive_sha256": "623eacd50a1d3d20fea1387237aa4e547be12250f6dd8e288ef241a6066a3b4f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/common.py",
+      "bytes": 4880,
+      "local_archive_sha256": "e11095053d5d61fab7ef34a2b974d30b19925df1eed6ec48c1cbb9cc6c56fff1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/control.py",
+      "bytes": 4877,
+      "local_archive_sha256": "1830d87d71fbe8e9d6595ae7480102cdbc641aec25fd6177df59620bccd1060c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/final_scope_review.py",
+      "bytes": 4798,
+      "local_archive_sha256": "c61622b7b393aa78d1d36af9d615dbf04ac35ab7e758b2c824c5fef930438107",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/packages.py",
+      "bytes": 13607,
+      "local_archive_sha256": "431140c71c906911a56a2a79c2f93a3a11c10fbfb048d135c1320d10f1121754",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/presentation.py",
+      "bytes": 22234,
+      "local_archive_sha256": "c88d89fe1622787f05659bf1659a7222e2136f812a59ae89f65a412350baa044",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/publication.py",
+      "bytes": 7511,
+      "local_archive_sha256": "3d24c5c905f5bbb36ddfd1551bc9aac1f3b6d565b174505c0ab2dd46907fabd9",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/review_tools.py",
+      "bytes": 6628,
+      "local_archive_sha256": "4810759e62b78c778d0e1ca33c19dc89e26814236de149e990c05055ec7a470e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/code/verify.py",
+      "bytes": 9201,
+      "local_archive_sha256": "21c6dafc2e19b33a93302f5a9582de6a1e50d4e139cb1d8bb6be6cece0aa6460",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/comparison_baseline_scope_application.csv",
+      "bytes": 839987,
+      "local_archive_sha256": "0099fae778eb30665c53540f3ef61a6d0dddc7501289c63931cc5e040b2eb718",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/CURRENT_ACCEPTED_RESEARCH_GUIDE.md",
+      "bytes": 1145,
+      "local_archive_sha256": "4cfbedefb388f39f5620d398f6b6057446d013ebdfd7a2e5c43c178ae5a023ad",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/CP10.json",
+      "bytes": 1151,
+      "local_archive_sha256": "6d50d64e9b4b1980419a988099b4b727895a85eae7907523f9e1471a061c0bdb",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/CP11.json",
+      "bytes": 1841,
+      "local_archive_sha256": "65a20c30f2aede5bde2fc0aaa557914875d6fc99cfb440794ad4699e393901d0",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/CP12.json",
+      "bytes": 3777,
+      "local_archive_sha256": "ba2f636f6a687c4e195ea68a204d72b35d9de23dfa007629fe513dc811182280",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/CP13.json",
+      "bytes": 1715,
+      "local_archive_sha256": "eda2f52a502989c8160665667a202aad947acac8de66ee907334586674ac102e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/CP14.json",
+      "bytes": 1320,
+      "local_archive_sha256": "10485ee01d1342c68d21d4b3f74680cf6e076b11819cdea2e65636781d28aa1c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/CP15.json",
+      "bytes": 1893,
+      "local_archive_sha256": "0e5f099f72ee8b06d023bdabdc0e2a42a7886d2f76b066a99d39c9dcfcb3bceb",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/final_processing_notes.json",
+      "bytes": 1031,
+      "local_archive_sha256": "81141fe86d150d6e5437bc5e4e1587905a77aafd847789ec3c19f9d8d0194551",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/final_scope_verification.json",
+      "bytes": 417,
+      "local_archive_sha256": "8eaf8c137537f5185fa40008bed444fbeea7de96ae750dac43090892f6285e18",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/notebook_execution.json",
+      "bytes": 272,
+      "local_archive_sha256": "51af35ab86bff9720a8645c2a156aa50cf82fbc933633d38f6423c0e3d8e0847",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/evidence/publication_proposal_verification.json",
+      "bytes": 462,
+      "local_archive_sha256": "d4840c0b81a0b4921a2b9b5c45348f1202ee85f1fcc9a7da297dcc4bae36f38e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figure_interpretation_guide.md",
+      "bytes": 888,
+      "local_archive_sha256": "b5972850d5a3c2340100b4b85e8d43f6baa30fd58f7edc4be8c9609e7bf2957a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figure_registry.csv",
+      "bytes": 3853,
+      "local_archive_sha256": "d642b2a3438e885d8a8a598678b9b5a90b3528708716f221a8d882e955373960",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/01_plan_A.png",
+      "bytes": 150894,
+      "local_archive_sha256": "554bb5dab56c382690f5b7f4028295a0d3157c0cdcb621aac2daf4a372ba34a8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/02_plan_B.png",
+      "bytes": 148839,
+      "local_archive_sha256": "64ef6d29beedda80cf73e9145633a03f70e471b834e0dc5c735bf0e226e1cb99",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/03_plan_C.png",
+      "bytes": 151002,
+      "local_archive_sha256": "3ecb43d824aeb6e49948a1372032f72046c671645a81de3b07c2a449b7eda13a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/04_plan_D.png",
+      "bytes": 151746,
+      "local_archive_sha256": "ba60b77ec81683bd1413ed367a9c4853c129aaa6177be5e53813645934f82a83",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/05_plan_villages.png",
+      "bytes": 48177,
+      "local_archive_sha256": "2bcac69acdbd48625a0b233e80722f231e05746ce9aa331422fee1d320b0f093",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/06_native_sources.png",
+      "bytes": 55853,
+      "local_archive_sha256": "a5421a12c5fd2849e8405374b0ed7fb6032e7d1ed4d66ee1c14f688df71da10d",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/07_actual_B_values.png",
+      "bytes": 50262,
+      "local_archive_sha256": "254baa8dff1cd11aec17ad2693e14dbeb8d04acc6102c074b7a47b277b18fa43",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/08_date_span.png",
+      "bytes": 45434,
+      "local_archive_sha256": "c6199773f704094bced857eabba66ad999573d5c90475a7768155376f2b722a4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/09_source_dependence.png",
+      "bytes": 39609,
+      "local_archive_sha256": "28d2ae58727fe08be6d638aa6c1178638dd77632571f8a3a6b1efa35a2b0bc3c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/10_role_mix.png",
+      "bytes": 28866,
+      "local_archive_sha256": "ccdaea7b4563a5fe9e967e441b73e0dc6f02e49cbf13df76331c9226c873d3f0",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/11_B_C2_opportunities.png",
+      "bytes": 58453,
+      "local_archive_sha256": "7859a69def164b427bfec7e1de69b7e8759bc428b53d32783d17abe6141a5072",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/12_engineering_tradeoff.png",
+      "bytes": 58750,
+      "local_archive_sha256": "556d7183e368ca28caaa3b0775863d473f1dd902649f2b41fc6b567b61140274",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/zoom_plan_A.png",
+      "bytes": 123649,
+      "local_archive_sha256": "dd013ab1545b5fe60cdfcc887d1cbcdccd57c28264165dcbf2e811514c197d4b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/zoom_plan_B.png",
+      "bytes": 121244,
+      "local_archive_sha256": "941e2cde8735a8a30455276b1821c7197f1ebe81bb56c8cad3c3767083ce40c9",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/zoom_plan_C.png",
+      "bytes": 127054,
+      "local_archive_sha256": "93a928f23626c8bce0ec1d5061b6bb6c851c0d8f8b591f19a4b96c0577384fc4",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/figures/zoom_plan_D.png",
+      "bytes": 142295,
+      "local_archive_sha256": "42c7bd7fb245a8f2636017f58d71c7402072c73673a3bfbbce62f03a4e44137e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/FINAL_DELIVERY_STATUS.md",
+      "bytes": 2070,
+      "local_archive_sha256": "96ddddbeda1c697c92bf119b9c2fcf9c73a9e553986050ba3f2ca92db8b3fe1a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/four_stage_archival_proposal_summary.csv",
+      "bytes": 316,
+      "local_archive_sha256": "43ec53e064df1fca5e2365368da4102f0231b681e88eac12ed623b5e99690c38",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/git_manual_execution_guide.md",
+      "bytes": 1678,
+      "local_archive_sha256": "73b3fc5676446a1604894092f7333df370438eb1d25db30789629a8f88fc851a",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/helper_provenance.json",
+      "bytes": 714,
+      "local_archive_sha256": "c2e0b9cff89fc80de990f77c5c6453ec28c8e3cf5530e0ca2853878514bd4f04",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/historical_navigation_seal_transition.json",
+      "bytes": 2254,
+      "local_archive_sha256": "f5fafb16daa56727925c281f435345756122d5c0cc10900db539343e50e9849f",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/incremental_publication_review.csv",
+      "bytes": 339375,
+      "local_archive_sha256": "84e0c471b7e9efe790b6e00ed4df8f1a9454cdc28753d7972df551f18fd994f1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/independent_verification.json",
+      "bytes": 702,
+      "local_archive_sha256": "312b0593af1efbf2a45b3e9c953a337caa3490d5c95e984d6b41c636852c7a06",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/LICENSE_AND_SOURCE_NOTICES.md",
+      "bytes": 1132,
+      "local_archive_sha256": "3f0afb3088f61c479f6fe3db16ffbb4e050af76a769574dc647c6deaab4b63a3",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/macro_micro_research_continuity.md",
+      "bytes": 2294,
+      "local_archive_sha256": "bdcde20d9022ea0ec15f4af500caea27302fe4e2fbcc640c5195c56da60d6503",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/navigation_history/pre_3_4RA/data/code/arterial_traffic_exposure/README.md",
+      "bytes": 1020,
+      "local_archive_sha256": "bd4433f5707cf83e078e20f0e1b59d664d6a9e13db45822b59b74500184dddd3",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/navigation_history/pre_3_4RA/data/processed/arterial_traffic_exposure/README.md",
+      "bytes": 1261,
+      "local_archive_sha256": "d6d342123d1f6e0ab4e350eadd13601a0f4a3863a1be1ec6508f2a9ab0f52c35",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/navigation_history/pre_3_4RA/report/arterial-traffic-exposure-archival-index.md",
+      "bytes": 1894,
+      "local_archive_sha256": "cc804d7e32d9d190ea0bc5d2e97ca3b4b2cef15b0dd2e7dfd41fbfb1b92a132c",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/numeric_variable_summary.csv",
+      "bytes": 4015,
+      "local_archive_sha256": "38b8e95363955ce60b8334290d9c5dbf562e9cc18d8a00324b49a28f20d1070c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/original_and_revised_plan_comparison.csv",
+      "bytes": 5192,
+      "local_archive_sha256": "9d3bc014e7b4e4a989680368b5512a8e75be20531f8e162eaf8fe185886066dd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/original_plan_A_selection_audit.csv",
+      "bytes": 1234,
+      "local_archive_sha256": "dea13e4823594721a56d78bbf8dcf1f5d96c6141be10b42bcb85f5fac1677354",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/original_seven_village_selection_audit.csv",
+      "bytes": 922,
+      "local_archive_sha256": "a0c97106c8a03c59e28e0d98b04ca707439be64504fbdb31fb4be8f300bbf4be",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/ORIGINAL_SOURCE_SEAL_REFERENCE.json",
+      "bytes": 491,
+      "local_archive_sha256": "c955867ba3f7160937a6943760d051937495193d4b62dc8d82893e9e03cc4a38",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/output_manifest.json",
+      "bytes": 19288,
+      "local_archive_sha256": "e91e49069b52d080b1e267a6074d5bea82356fc46d76c436593a380c2ed6c038",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/pair_cards/6300300012_6300300014.md",
+      "bytes": 15365,
+      "local_archive_sha256": "49bde67fc6456f4d7037063b94397cf3930d39aa601d0f6e18b019ac93512b53",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/pair_cards/6300400010_6300400025.md",
+      "bytes": 8882,
+      "local_archive_sha256": "56d846e935ee927c895c948129db53d4e8fe2c8c4da537f26ea04a8370c917c1",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/pair_cards/6300400031_6300400040.md",
+      "bytes": 5378,
+      "local_archive_sha256": "14d3e2ddb186eb011c770b1768de0da0685c6edd8beb3f11f9300323230ede84",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/pair_cards/6300600008_6300600011.md",
+      "bytes": 17781,
+      "local_archive_sha256": "0238045b517b089293d80baab01bf90c91578d546019441625c8136ded0129de",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/pair_cards/6300800014_6300800015.md",
+      "bytes": 13733,
+      "local_archive_sha256": "3cc92488b0fbdf6368f34bf563f59f7f00b553669a85832b75da068d1de78eac",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/plan_source_identity_registry.csv",
+      "bytes": 133281,
+      "local_archive_sha256": "7f10d6a64731a708f71c3284035206036007a7b5089d17929ef73949809a3119",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/processing_attempt_log.json",
+      "bytes": 68,
+      "local_archive_sha256": "12274070d5bc683da64d7ac36617539bc7751886e66f11a0d9a0b94eb065befd",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/proposed_archive_source_mapping.csv",
+      "bytes": 164259,
+      "local_archive_sha256": "4b00869b2eb746645f0d7306148696b8cec85efbbd6c1740419cfee18efe662e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/proposed_case_replacement_registry.csv",
+      "bytes": 6587,
+      "local_archive_sha256": "8f57ac3243e63469e0143b62e678b55bca8b974f3d82e725f5a165c0fb141873",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/proposed_git_archive_allowlist.csv",
+      "bytes": 314353,
+      "local_archive_sha256": "ca9e234176499adbb2243af3792c7f1d7b3733085e868dd7d50d93e1315b233b",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/publication_closeout_addendum.csv",
+      "bytes": 1266,
+      "local_archive_sha256": "c648e8d0d666be97f6bc402d17d972be25be64e650f4ced235569e575c5ff63f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/publication_plan_scope_note.md",
+      "bytes": 560,
+      "local_archive_sha256": "9f023f288804485c4c1849ba3624ea75343f7f4a8d02a88b861bf61846e25ed9",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/README.md",
+      "bytes": 431,
+      "local_archive_sha256": "e6c83ffc60088315e7c86f7909b87705b3484ee5ae254022b7458d549b44c941",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/recommended_actual_traffic_values.csv",
+      "bytes": 9329,
+      "local_archive_sha256": "95709e9aaac32a6c98fb262da91345ad720ba693ec6e5d180ed4be62b8f902be",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/recommended_plan_A_decision_table.csv",
+      "bytes": 2858,
+      "local_archive_sha256": "60754a0eb8796fc8ace194575612228813688be85718ce0f9e24186c9e8fbb3c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/REPLAY_PATH_MAPPING.md",
+      "bytes": 1382,
+      "local_archive_sha256": "42210c72e6494194c19b1bca0dc9217953a9349b005fc91c128f1b0c73511d97",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/reproduction_dependency_registry.csv",
+      "bytes": 153682,
+      "local_archive_sha256": "65bdba2507cd168505953a525fdc75e1dffa0ce7d526992cbc6afc461e6f16e4",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_analysis_unit_registry.csv",
+      "bytes": 6196,
+      "local_archive_sha256": "1857b50094ad612337774f505378ed7fc8d7d9ff4d24f77a6ef2afac7b84b0cf",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_date_qualification_registry.csv",
+      "bytes": 104520,
+      "local_archive_sha256": "0beff994726d6bbbff962614666a375f4e40f400de61cc5f6962e56a7d263661",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_research_question_matrix.csv",
+      "bytes": 8912,
+      "local_archive_sha256": "22f5c3c8aa5b9c3b086b0a7f21a927188c7d7bd5e2c44caf12c5abec944d6c59",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_role_registry.csv",
+      "bytes": 2295,
+      "local_archive_sha256": "bd68dd51c089d1a84902bea765e325d824bd335b9a986a42baec1549b786b704",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_role_scope_application.csv",
+      "bytes": 773984,
+      "local_archive_sha256": "cc82e4445272434bc0984dd7c4361026c3d7e8279d5230d91e9fc1c98fcd3d50",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_segment_geometry_registry.csv",
+      "bytes": 48571,
+      "local_archive_sha256": "8c12d639f80789d80f5a1980b5438018d7a8f68923b1affa32ee2da70b2936bc",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_selection_rationale.md",
+      "bytes": 732,
+      "local_archive_sha256": "03c7d4e2247398439b4f632ad36aa411f0fac1014e424265208863b2b8423c02",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_source_dependency_registry.csv",
+      "bytes": 35562,
+      "local_archive_sha256": "9de973d16dc793b2fef036585e8cfd4e2714ad58353565d866be193208c419df",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_source_lineage.csv",
+      "bytes": 187467,
+      "local_archive_sha256": "b21c40f650abcf1cb514318e89fbcde1ff16f0d66eac218038fcb41cdd4e665e",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_case_traffic_scope_registry.csv",
+      "bytes": 301604,
+      "local_archive_sha256": "abc9f2e32d2203da61199902c3b3e0839e964dc27280d04f18a9768cfbc9f5d8",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_plan_A.csv",
+      "bytes": 1621,
+      "local_archive_sha256": "86fe520edf8075c86c25d8820a49eca1bc54b6389ba0e95062ee4a90da5fec52",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_plan_B.csv",
+      "bytes": 1109,
+      "local_archive_sha256": "25a90c4fb7379aff45958aea5f252e515d26ca7ad5e782da2140b4d9ed1438f6",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_plan_C.csv",
+      "bytes": 1394,
+      "local_archive_sha256": "3e5a49f13cd9cd1eee2bdbe08b44ea2f8f8b9a3bc569fae7bfa29e30867bee94",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_plan_D.csv",
+      "bytes": 1480,
+      "local_archive_sha256": "6af65f8c4c4dd7cebcbfc6721f79d364798167ebed8cf4bf065a3407cd143f78",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/revised_proposed_final_case_registry.csv",
+      "bytes": 19837,
+      "local_archive_sha256": "bc42229728d3d23910d2ecfa2e96719b1a0d7b278a19be8fbec68147b131ce61",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/selected_vs_alternative_candidate_registry.csv",
+      "bytes": 11895,
+      "local_archive_sha256": "b1e0813d2e1e7ea4c49a5bc52956bbe886571aa3586ad2c05dbb408080ed377f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/source_input_pins.json",
+      "bytes": 135764,
+      "local_archive_sha256": "af9e9e240dd035253af5a2af2316e5b5d6ec3d6cfc1537bbfac79588ebdacb3f",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/student_case_acceptance_record.json",
+      "bytes": 33855,
+      "local_archive_sha256": "96d22a3ad2e1b10253d384abe316b16052cbcbf7585c730408d5381f8edb9ddc",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/student_decision_registry.csv",
+      "bytes": 961,
+      "local_archive_sha256": "cd3fb9ee31cab7782dfd69bf0395abc260b2825768f29e6f5e3e9e4120bf7267",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/unresolved_issue_registry.csv",
+      "bytes": 1107,
+      "local_archive_sha256": "38fee98c84e61601d76c73fdb0ef0902aa92adf804d52b7548d63b69754a4a3c",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/verify_archive_subset.py",
+      "bytes": 624,
+      "local_archive_sha256": "e992570a5c66bf7df2a1d0527bc66761098251483f73bdf734ee2bf16dc8abd9",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/verify_joint_archive_subset.py",
+      "bytes": 1291,
+      "local_archive_sha256": "1e8c11e8fc39ea29dcc967fcb0bd8678761702267829a2d24588706379f1f224",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_4r/zoom_figure_registry.csv",
+      "bytes": 1453,
+      "local_archive_sha256": "04bf525b4a3a6f498f2048962a737c9d192b38eb5414144ea82c0ca1405d7871",
+      "classification": "EXACT_COPY",
+      "stage": "arterial_traffic_exposure_3_4r"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/report/arterial-traffic-exposure-archival-index.md",
+      "bytes": 4113,
+      "local_archive_sha256": "c82880d18f68e15c7dbff0ec0f00fef30eb0acbf6d843bb1a89519c50ed3c693",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "JOINT_NAVIGATION"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/data/code/arterial_traffic_exposure/README.md",
+      "bytes": 2004,
+      "local_archive_sha256": "02d9822688adde2fcbce4aea90b26469cf211f5c101f2d3c826c7c4e782806dc",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "JOINT_NAVIGATION"
+    },
+    {
+      "archive_relative_path": "econ-5166-student-kit/data/processed/arterial_traffic_exposure/README.md",
+      "bytes": 2184,
+      "local_archive_sha256": "f39ffbe0bdea75a6b3d89bb05ee2719499aa66c92fadfde3592586d5f44116a9",
+      "classification": "GENERATED_SUPPORT",
+      "stage": "JOINT_NAVIGATION"
+    }
+  ],
+  "file_count_excluding_self": 450,
+  "bytes_excluding_self": 130458974,
+  "self_excluded": true,
+  "self_policy": "Globaljointseal includes fourstage subsets and3currentnavigationfiles; eachstage subset excludes jointseal,self; no circular/selfSHA claim",
+  "historical_formal_subset_seals": [
+    {
+      "path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/archive_subset_manifest.json",
+      "sha256": "e7aa695a76cb4655184a9fc68246a70c6d1597644c314b9ad8f3f3550aeca7ea"
+    },
+    {
+      "path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_1/archive_subset_manifest.json",
+      "sha256": "58375a30ea22f824fbbe0dd03f0983188554a290cdce4549a850a8a0e5e410a1"
+    },
+    {
+      "path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_1b/archive_subset_manifest.json",
+      "sha256": "f7b9d16f6e86bcbda0c0baa6c4605c6f75436e1e430b47e8d534120543995aa3"
+    },
+    {
+      "path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_1c/archive_subset_manifest.json",
+      "sha256": "31eee113fb67d16dfd69e8dffc1d2a5bc88bc8df50d9ecb9ea60ae6c4e21eb60"
+    },
+    {
+      "path": "econ-5166-student-kit/finding/assets/arterial_traffic_exposure/stages/arterial_traffic_exposure_3_2/archive_subset_manifest.json",
+      "sha256": "5aa278ad7cc28bde4ec3a5af632d839129fa1b24d24193681d5e9debe9aca046"
+    }
+  ],
+  "oldnavigation_originalbytes_preserved": true,
+  "actual_Git_commit_or_push": "NOT_PERFORMED",
+  "progress": 87,
+  "P21": "STOP"
+}

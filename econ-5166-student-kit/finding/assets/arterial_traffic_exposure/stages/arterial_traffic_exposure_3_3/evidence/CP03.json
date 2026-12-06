@@ -1,0 +1,37 @@
+{
+  "completed_at": "2026-12-06T01:51:51.652915+08:00",
+  "checkpoint": "CP03",
+  "Protocol_sha256": "ee68c07c0d615792753cd1cdd7b687f5206ea318024b6795f91ec5df9a04bb08",
+  "input_pins_sha256": "32a86eb423778ed18db9a00f1bc872c3c53bf75f377020622184eaf313931eca",
+  "outputs": [
+    {
+      "path": "type_A_candidate_pairs.csv",
+      "sha256": "e8e5f9026ce60d596b2134f917af88f503a28442de04e6fa3d27ee88cc1eb2d4",
+      "bytes": 26017938
+    },
+    {
+      "path": "type_B_q6_candidate_pairs.csv",
+      "sha256": "b16d51411a1fde7876701290b291612f59e648d667ee71418777934ebd861e24",
+      "bytes": 31380
+    },
+    {
+      "path": "type_C_shared_corridor_candidates.csv",
+      "sha256": "786043e6df2c5deded27ade847ed5a492f0c4a0a3c8cbb5fc21ae8aa430093da",
+      "bytes": 26393593
+    },
+    {
+      "path": "type_D_reference_candidates.csv",
+      "sha256": "1ac320aad983e9b81b98cf29c27ea514d329c3e0e0c78b18291b1d3dc600fb84",
+      "bytes": 567375
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "A/B/C/D all success/failure outcomes saved",
+  "remaining_next_step": "Sensitivity and fixed display",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

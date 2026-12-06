@@ -1,0 +1,32 @@
+{
+  "completed_at": "2026-12-06T10:16:12.642428+08:00",
+  "checkpoint": "CP03",
+  "Protocol_sha256": "d31e7ac6422995172c87de8f5d31b47596ace4705bfa49387928afd5598b13e0",
+  "input_pins_sha256": "010a729b3888e49d9fe45bfc7355836985e1dfd609c9fa0bdcc5a5faa64eaef7",
+  "outputs": [
+    {
+      "path": "original_E0_reproduction_audit.csv",
+      "sha256": "11715aae0924011da02851d4bde78c514acf7626f8fd7b8a44517f2bd606fef1",
+      "bytes": 588
+    },
+    {
+      "path": "scope_pair_date_compatibility_registry.csv",
+      "sha256": "84e672d02e4669589a4c625456b602709f71175a1adc696ffa1afe63fab6df5a",
+      "bytes": 20608533
+    },
+    {
+      "path": "q6_temporal_qualification_registry.csv",
+      "sha256": "fdb2738968b6fefdef38bfbdb03f96a9df6330f6bb71c10bf020c3ff23ee1f3c",
+      "bytes": 395873
+    }
+  ],
+  "technical_status": "PASS",
+  "completed": "E0 exact scope set/36/8 and all original case totals reproduced",
+  "remaining_next_step": "Seven temporal qualifications/attrition/span sensitivities; then fixedcase gates",
+  "limits": [
+    "Outcome-aware purposeful cases; not causal/independent/representative",
+    "No event data loaded; no new roads/models/weights"
+  ],
+  "progress": 87,
+  "P21": "STOP"
+}

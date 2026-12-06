@@ -1,0 +1,75 @@
+{
+  "created": "2026-12-06T10:30:09.236016+08:00",
+  "status": "FROZEN_BEFORE_REVISED_PACKAGE_ASSEMBLY",
+  "known_results": "Outcome-aware post-original review; original3.3R B2MAINW14 known, not new blind experiment",
+  "input_manifest_sha256": "164019bec73f0096c82c88a86f1129097bd7cf4a18b175e43ced50bc6e7c70b5",
+  "population": 114,
+  "status_all_cases": "PROPOSED_PENDING_STUDENT_ACCEPTANCE",
+  "original_thresholds": {
+    "STRICT": {
+      "env": 0.35,
+      "max": 0.75,
+      "mu": 1.15,
+      "acc_ratio": 2.0,
+      "acc_gap": 30,
+      "traffic_ratio": 1.5,
+      "road_gap": 1.5,
+      "length": 200,
+      "ofr_low": 0.95,
+      "ofr_high": 1.05,
+      "resid": 5
+    },
+    "MAIN": {
+      "env": 0.5,
+      "max": 1.0,
+      "mu": 1.25,
+      "acc_ratio": 1.5,
+      "acc_gap": 20,
+      "traffic_ratio": 1.25,
+      "road_gap": 1.0,
+      "length": 100,
+      "ofr_low": 0.9,
+      "ofr_high": 1.1,
+      "resid": 10
+    },
+    "RELAXED": {
+      "env": 0.75,
+      "max": 1.5,
+      "mu": 1.5,
+      "acc_ratio": 1.25,
+      "acc_gap": 10,
+      "traffic_ratio": 1.15,
+      "road_gap": 0.75,
+      "length": 50,
+      "ofr_low": 0.8,
+      "ofr_high": 1.2,
+      "resid": 20
+    }
+  },
+  "date_priority": [
+    "E0",
+    "W14",
+    "W28",
+    "D14",
+    "D28"
+  ],
+  "wide_dates_exploratory": [
+    "W56",
+    "D56"
+  ],
+  "length": "Each actual observation in each village; STRICT200/MAIN100/RELAXED50, no unrelated road length sums",
+  "PlanA": "Original first STRICT A preferred; earliest narrow-date MAIN B then its frozen displayrank; original first C1; first MAIN/STRICT D not already selected. Target6-8, no force.",
+  "PlanB": "Original first STRICT A+C1+D, all E0/STRICT actual200m; may remain5 villages.",
+  "PlanC": "Traffic-contrast alternative: up to first two distinct MAIN B units at earliest narrow scenario, original first STRICT A and first D; no requirement of C1 or6-8 if insufficient.",
+  "PlanD": "Existing Xinglong crossyear STRICT C1 if available, earliest MAIN B, original first STRICT A, first D; diversify existing geography not new data. C2 optional only if it adds a specific source-dependence question within8 villages; do not force it.",
+  "Aplus": "Previously discussed original7 alternative is only a comparison baseline. Its B remains originalRELAXED unless a new fixedMAIN/date gate actually passes.",
+  "alternatives": "For each selected role list at least3 closest other qualified candidates if available, by fixed D_env distance for pair roles or absolute_residual distance for D as a separate review. Preserve actual original/new priority rank. B/C selection keys contain no accidents/residual/OFR. If only2 MAIN B then only1 other exists; do not invent3.",
+  "source_application": "Same-level single original logical-pair endpoint means; no2580weighted-stratum mixing. Selected role/date/threshold application is authoritative, broader saved context not substituted.",
+  "C1": "Exact same logicalpair and native sources, original dates; keep13strict/49main audit.",
+  "C2": "Exploratory partial native/approach/edge sharing only, no independent exposure. If omitted retain qualified alternatives and reason.",
+  "D": "Use actual original first reference after completeness then OFR/residual. Show STRICT200 separately from MAIN100, own temporal span caveats.",
+  "decision_not_acceptance": true,
+  "no_event_new_GIS_models_tests_weights_Git": true,
+  "progress": 87,
+  "P21": "STOP"
+}
